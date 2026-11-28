@@ -13075,3 +13075,32 @@ Ruch o 51% wyższy niż 26.11 (107 wobec 71). Wzrost dały: płatny ChatGPT (18 
 **Dowód:** /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen „znajduje się w Google”, ostatnie skanowanie 15.11.2026 17:37:41; /strefa-wiedzy/biala-lista-vat-nowe-api „znajduje się w Google”, skan 25.11.2026 04:22:18. Oba skany sprzed commitów Z2 (08:46) i Z3 (10:44): linków jeszcze nie widział. Linia Z12 w cykl/plan-ruchu.md.
 **Dla Pawła:**
 **Zostało otwarte:** Z13 od 22:40, Z14-Z17 w nocy. Nowe zadanie nie było możliwe przed 22:40, więc cykl kończy się na Z12.
+
+## 2026-11-28 23:00
+**Kanał:** pomiar (plan ruchu Z13, bilans dnia).
+**Co zrobione:** bilans 28.11 policzony kalendarzowo (00:00 do 22:55) tą samą metodą co 27.11 (wiersze() + odsiew() z pomiar-kanalow.py, bez /mail/, b2b-email, /grupa-ksef, par i serii; źródło z pierwszej odsłony).
+**Ruch:** 65 sesji, 70 odsłon po odsiewie (27.11: 107 / 117).
+
+Bilans 28.11:
+
+| Kanał | 28.11 | 27.11 |
+|---|---|---|
+| Ludzie (sesje / odsłony) | 65 / 70 | 107 / 117 |
+| fb-ads | 1 (automatyzacje → /tansze-automatyzacje) | 0 |
+| fb (kampanie z id) | 0 | 1 |
+| www.google.com | 1 (/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen) | 6 |
+| google-ads | 8 (24472439947 3 i 24471841621 2 → /ksef-integracja-erp, n8n-procesy 3 → /wdrozenie-n8n-cena) | 15 |
+| chatgpt płatne / naturalne | 23 (n8n-firma 12 → /n8n, crm-firma 8 → /wlasny-crm, ksef-test2 3 → /ksef-integracja-erp) / 0 | 18 / 1 |
+| Facebook naturalny / Instagram | 9 (www 7, m 2; /narzedzia 3, artykuły 4, /koszt-recznej-obslugi-leadow 2) / 2 (rolka-uokik-promocje → /regulamin-sklepu-z-ankiety, bio → /narzedzia) | 14 / 0 |
+| YouTube | 2 (→ /strefa-wiedzy/automatyzacja-obslugi-klienta) | 1 |
+| b2b (b2b-firmy) | 8 (wszystkie → /) | 23 |
+| Bez odsyłacza | 11 (/ 8) | 27 |
+| Uruchomienia narzędzi | 0 | 1 |
+| form_start / lead_* | 0 / 0 | 4 / 1 |
+| Przejścia z Z9: czy-firma-ma-adres-do-e-doreczen → /adresy-do-edoreczen | 0 (1 sesja z Google, bez kliknięcia dalej) | n.d. |
+| Przejścia z Z9: biala-lista-vat-nowe-api → /weryfikacja-rachunkow | 0 (0 sesji wejścia) | n.d. |
+| Sesje z utm_campaign=proforma-ksef | 0 | 0 |
+
+**Dowód:** linia Z13 w cykl/plan-ruchu.md; skrypt jednorazowy /tmp/bilans28.py na funkcjach cykl/pomiar-kanalow.py (27.11 odtworzone: 107 / 117, zgodnie z poprzednim bilansem).
+**Dla Pawła:**
+**Zostało otwarte:** Z14 od 29.11 00:40, Z15 od 02:40. Linki z Z2 i Z3 bez przejść, Google dał 1 wejście; proforma-ksef 0 sesji.
