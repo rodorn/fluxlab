@@ -13067,3 +13067,11 @@ Ruch o 51% wyższy niż 26.11 (107 wobec 71). Wzrost dały: płatny ChatGPT (18 
 **Dowód:** cykl/z11-pytania-ai-2026-11-28.txt, linia Z11 w cykl/plan-ruchu.md. Najmocniejsze: „jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?” → /strefa-wiedzy/kategoria/narzedzia (20 wyśw., poz. 6,3); „jak sprawdzić firmę przed przelewem” → /sprawdz-kontrahenta (18, 12,2); „jak sprawdzić czy mam adres do e doręczeń” → /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen (15, 7,8); „najlepsze firmy do automatyzacji raportowania finansowego?” → /automatyzacja-raportowania (7 z 11, 5,4). GSC zalogowane (suma 28 dni: 149 klik., 6,5 tys. wyśw.).
 **Dla Pawła:**
 **Zostało otwarte:** Z12 od 20:40, Z13 od 22:40, Z14-Z17 w nocy. Uwaga dla narzędzia: adres GSC z num_of_days=28 otwiera się w zakresie 3 miesięcy, trzeba kliknąć przycisk „28 dni” (button role=radio); tabela trzyma wszystkie wiersze w DOM po wyborze 500.
+
+## 2026-11-28 20:55
+**Kanał:** Google (Z12, pomiar).
+**Co zrobione:** sprawdzono w GSC (bez prośby), czy Googlebot widział strony z nowymi linkami z Z2 i Z3.
+**Ruch:** bez nowego odczytu w tym cyklu (ostatni: 807 odsłon, 342 osoby, patrz wpis Z11).
+**Dowód:** /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen „znajduje się w Google”, ostatnie skanowanie 15.11.2026 17:37:41; /strefa-wiedzy/biala-lista-vat-nowe-api „znajduje się w Google”, skan 25.11.2026 04:22:18. Oba skany sprzed commitów Z2 (08:46) i Z3 (10:44): linków jeszcze nie widział. Linia Z12 w cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z13 od 22:40, Z14-Z17 w nocy. Nowe zadanie nie było możliwe przed 22:40, więc cykl kończy się na Z12.
