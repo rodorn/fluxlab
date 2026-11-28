@@ -13104,3 +13104,13 @@ Bilans 28.11:
 **Dowód:** linia Z13 w cykl/plan-ruchu.md; skrypt jednorazowy /tmp/bilans28.py na funkcjach cykl/pomiar-kanalow.py (27.11 odtworzone: 107 / 117, zgodnie z poprzednim bilansem).
 **Dla Pawła:**
 **Zostało otwarte:** Z14 od 29.11 00:40, Z15 od 02:40. Linki z Z2 i Z3 bez przejść, Google dał 1 wejście; proforma-ksef 0 sesji.
+
+<!-- WYSLANO 2026-11-29 00:37 -->
+
+## 2026-11-29 00:50
+**Kanał:** 2 (widoczność w asystentach i Google), zadanie Z14 z planu.
+**Co zrobione:** sprawdzono zmiany w app, lib/wiedza-integracje i next.config.ts od 28.11 08:40: tylko 3 adresy, wszystkie zgłoszone już w Z2, Z3 i Z5, więc IndexNow dnia nie ma nowych adresów; sitemap ma 279 `<loc>`, kalkulator-zus zwraca 200.
+**Ruch:** bilans doby 28.11 z Z13 (wpis wyżej); w nocy bez nowych danych.
+**Dowód:** linia Z14 w cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z15 od 02:40.
