@@ -13059,3 +13059,11 @@ Ruch o 51% wyższy niż 26.11 (107 wobec 71). Wzrost dały: płatny ChatGPT (18 
 **Dowód:** linie Z9 i Z10 w cykl/plan-ruchu.md, plik cykl/z10-strony-2026-11-28.txt.
 **Dla Pawła:**
 **Zostało otwarte:** Z11 od 18:40, Z12 od 20:40, Z13 od 22:40, Z14-Z17 w nocy. Dla stratega: temat kalendarza 30.11 (faktura do paragonu) ma już stronę /strefa-wiedzy/faktura-do-paragonu-ksef (17 wyśw., poz. 7,8, 0 kliknięć), więc Z15 powinno dać rozbudowę albo inny temat, nie duplikat. Przy odczycie GSC zamknięto 17 starych kart search-console w Chrome 9228 (pozostałości po wcześniejszych cyklach).
+
+## 2026-11-28 18:52
+**Kanał:** pomiar (plan ruchu Z11), widoczność w asystentach AI.
+**Co zrobione:** Z11: z 522 zapytań GSC (28 dni, 30.10-26.11) wybrano 8 pytań w stylu asystenta z ≥ 5 wyświetleniami i przypisano im strony; wszystkie mają 0 kliknięć, cztery strony stoją na poz. ≤ 12 i są kandydatami na krótką odpowiedź w pierwszym akapicie w planie 29.11.
+**Ruch:** ostatnia doba 807 odsłon, 342 osoby (−26% wobec średniej); źródła: b2b-email 263, www.facebook.com 108, google-ads 59, b2b 55, m.facebook.com 45; YouTube 18 sesji, Threads 1, LinkedIn 0, X 0; uruchomienia narzędzi 0; lejek 7 dni: 36 form_start, 3 zapytania.
+**Dowód:** cykl/z11-pytania-ai-2026-11-28.txt, linia Z11 w cykl/plan-ruchu.md. Najmocniejsze: „jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?” → /strefa-wiedzy/kategoria/narzedzia (20 wyśw., poz. 6,3); „jak sprawdzić firmę przed przelewem” → /sprawdz-kontrahenta (18, 12,2); „jak sprawdzić czy mam adres do e doręczeń” → /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen (15, 7,8); „najlepsze firmy do automatyzacji raportowania finansowego?” → /automatyzacja-raportowania (7 z 11, 5,4). GSC zalogowane (suma 28 dni: 149 klik., 6,5 tys. wyśw.).
+**Dla Pawła:**
+**Zostało otwarte:** Z12 od 20:40, Z13 od 22:40, Z14-Z17 w nocy. Uwaga dla narzędzia: adres GSC z num_of_days=28 otwiera się w zakresie 3 miesięcy, trzeba kliknąć przycisk „28 dni” (button role=radio); tabela trzyma wszystkie wiersze w DOM po wyborze 500.

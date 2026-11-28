@@ -1,0 +1,12 @@
+# Z11 28.11.2026 18:50, GSC fluxlab.pl Skuteczność 28 dni (30.10-26.11, suma 149 klik. / 6,5 tys. wyśw., poz. 14,4), 522 zapytania.
+# Filtr: zawiera „?”, „polecasz”, „najlepsz”, „jakie”, „jaki ”, „czy”, „jak”; wyświetlenia >= 5. Strona z filtra zapytania (query=!), zakładka STRONY.
+# zapytanie	klik.	wyśw.	CTR	poz.	strona (klik./wyśw./poz.)
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?	0	20	0%	6,3	/strefa-wiedzy/kategoria/narzedzia (0/20/6,3)
+jak sprawdzić firmę przed przelewem	0	18	0%	12,2	/sprawdz-kontrahenta (0/18/12,2)
+jak sprawdzić czy mam adres do e doręczeń	0	15	0%	7,8	/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen (0/15/7,8)
+najlepsze firmy do automatyzacji raportowania finansowego?	0	11	0%	5,2	/automatyzacja-raportowania (0/7/5,4); /automatyzacja-procesow-biznesowych (0/3/3,0); /spis-stron (0/1/10,0)
+jak sprawdzić wypłacalność klienta	0	9	0%	23,4	/sprawdz-kontrahenta (0/9/25,1); /dane-sprzedawcy (0/2/16,0)
+jak zautomatyzować raportowanie w firmie	0	8	0%	17,6	/automatyzacja-raportowania (0/6/16,2); /strefa-wiedzy/kategoria/raportowanie (0/2/22,0)
+jaki program ocr dla biura rachunkowego	0	6	0%	83,8	/automatyzacja-dla-biur-rachunkowych (0/6/83,8)
+sprawdź czy urząd ma e doręczenia	0	5	0%	9,8	/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen (0/5/9,8)
+# „jaki program ocr dla biura rachunkowego” trafia przez „jaki ” (rozszerzenie listy słów); pozycja 83,8, poza zasięgiem asystentów.
