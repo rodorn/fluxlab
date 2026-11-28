@@ -13051,3 +13051,11 @@ Ruch o 51% wyższy niż 26.11 (107 wobec 71). Wzrost dały: płatny ChatGPT (18 
 **Dowód:** Bing „URLs submitted today” 0 → 5 (czy-firma-ma-adres-do-e-doreczen, adresy-do-edoreczen, biala-lista-vat-nowe-api, weryfikacja-rachunkow, narzedzia/kalkulator-zus). cykl/z8-facebook-utm-2026-11-28.txt: 152 sesje FB w 7 dni, z utm 4, bez utm 148, z tego 130 (88%) na cele komentarzy z linkiem; 8 sesji na adresy sklejone z następnym słowem (/koszt-recznej-obslugi-leadowleady 404). „Doręczono do FL_meta (14:48)”.
 **Dla Pawła:**
 **Zostało otwarte:** Z9 (pomiar popołudnia) i Z10 (strony GSC bez kliknięć) od 16:40.
+
+## 2026-11-28 16:43
+**Kanał:** pomiar (plan ruchu Z9 i Z10), podstawa celów Google na 29.11.
+**Co zrobione:** Z9: pomiar popołudnia z przejściami po linkach z Z2 i Z3; Z10: lista 34 stron z GSC (28 dni) z ≥ 15 wyświetleniami na poz. ≤ 10, 18 z nich bez kliknięcia, z datą ostatniego commitu i listą zakazów.
+**Ruch:** raport_ruchu ostatnia doba: 821 odsłon, 353 osoby (−24% wobec średniej 1075); źródła: b2b-email 273, www.facebook.com 115, b2b 63, google-ads 62, m.facebook.com 51; YouTube 16 sesji, Threads 2, LinkedIn 0, X 0; uruchomienia narzędzi 0; lejek 7 dni: 2632 sesje → 36 form_start → 3 zapytania. pomiar-kanalow 24 h: 67 ludzi, 70 odsłon (chatgpt płatne 14-16, google-ads 13, b2b 12, Facebook naturalny 14, Google naturalne 1, chatgpt.com 1, Bing 0, DDG 0), form_start i lead_* 0. Przejścia od 08:40: czy-firma-ma-adres-do-e-doreczen → /adresy-do-edoreczen 0 z 1 sesji; biala-lista-vat-nowe-api → /weryfikacja-rachunkow 0 z 0.
+**Dowód:** linie Z9 i Z10 w cykl/plan-ruchu.md, plik cykl/z10-strony-2026-11-28.txt.
+**Dla Pawła:**
+**Zostało otwarte:** Z11 od 18:40, Z12 od 20:40, Z13 od 22:40, Z14-Z17 w nocy. Dla stratega: temat kalendarza 30.11 (faktura do paragonu) ma już stronę /strefa-wiedzy/faktura-do-paragonu-ksef (17 wyśw., poz. 7,8, 0 kliknięć), więc Z15 powinno dać rozbudowę albo inny temat, nie duplikat. Przy odczycie GSC zamknięto 17 starych kart search-console w Chrome 9228 (pozostałości po wcześniejszych cyklach).
