@@ -13043,3 +13043,11 @@ Ruch o 51% wyższy niż 26.11 (107 wobec 71). Wzrost dały: płatny ChatGPT (18 
 **Dowód:** commit f8e1d833, https://fluxlab.pl/narzedzia/kalkulator-zus z <title> „Kalkulator ZUS 2027: Mały ZUS Plus i zdrowotna | Fluxlab”, 200; IndexNow 2 z 3 punktów; GSC 28 dni tej strony: 0 klik., 53 wyśw., poz. 28,7 (pełna lista zapytań w planie przy Z5). Z6: „Doręczono do FL_meta (12:45)”. Lokalny build nadal niemożliwy (node_modules na /mnt/xpg), sprawdzenie przez tsc i spojnosc, efekt potwierdzony curlem na produkcji.
 **Dla Pawła:**
 **Zostało otwarte:** Z7 (Bing, adresy zmienione dziś) i Z8 (utm z postów FL_meta) od 14:40.
+
+## 2026-11-28 14:43
+**Kanał:** 2 (wyszukiwarki, Bing) i pomiar kanału Facebook, Z7 i Z8 z planu.
+**Co zrobione:** w Bing zgłoszone 5 adresów zmienionych dziś (Z7). Ustalone, skąd się bierze 148 sesji z Facebooka bez utm (Z8): to kliknięcia w krótkie adresy z komentarzy FL_meta, z których tresc_linku() wycina utm. FL_meta dostała prośbę o ?utm_campaign=<id posta>.
+**Ruch:** doba 869 odsłon, 379 osób (−18% wobec średniej); źródła: b2b-email 301, www.facebook.com 104, b2b 80, google-ads 64, m.facebook.com 58; YouTube 18 sesji.
+**Dowód:** Bing „URLs submitted today” 0 → 5 (czy-firma-ma-adres-do-e-doreczen, adresy-do-edoreczen, biala-lista-vat-nowe-api, weryfikacja-rachunkow, narzedzia/kalkulator-zus). cykl/z8-facebook-utm-2026-11-28.txt: 152 sesje FB w 7 dni, z utm 4, bez utm 148, z tego 130 (88%) na cele komentarzy z linkiem; 8 sesji na adresy sklejone z następnym słowem (/koszt-recznej-obslugi-leadowleady 404). „Doręczono do FL_meta (14:48)”.
+**Dla Pawła:**
+**Zostało otwarte:** Z9 (pomiar popołudnia) i Z10 (strony GSC bez kliknięć) od 16:40.

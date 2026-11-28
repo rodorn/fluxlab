@@ -1,0 +1,33 @@
+Z8 28.11 15:00: sesje z Facebooka, 7 dni (21-28.11), licznik po odsiewie jak w pomiar-kanalow.py (bez par, serii, salw, /grupa-ksef)
+
+Sesje z odsyłaczem Facebooka: 152 (www.facebook.com 79, m.facebook.com 68, facebook 4, facebook.com 1)
+  z utm_campaign: 4 (wszystkie „profil”, wejście /narzedzia, czyli pole Witryna profilu)
+  bez utm_campaign: 148
+Bez utm wg dni: 21.11 5, 22.11 34, 23.11 41, 24.11 24, 25.11 19, 26.11 4, 27.11 14, 28.11 7
+Bez utm wg urządzenia: Chrome Windows 76, Chrome Android (telefon) 56, Safari iOS 7, inne 9; 10 z 148 ma więcej niż 1 odsłonę
+
+Strony wejścia bez utm (top 10):
+  /narzedzia 20
+  /strefa-wiedzy/faktura-dla-kontrahenta-zagranicznego-ksef 6
+  /rezerwacje-online 5
+  /koszt-recznej-obslugi-leadow 4
+  /kalkulator-wyceny 4
+  /automatyzacja-formularza-do-pipedrive 4
+  /formularz-do-arkusza-i-teams 4
+  /strefa-wiedzy/monitoring-konkurencji-co-sprawdzac 3
+  /automatyzacja-dla-biur-rachunkowych 3
+  /paczka-miesieczna-dla-biura 3
+
+Posty FL_meta: tekst posta nie ma adresu (kolejka.json, pole tekst). Link idzie w komentarzu przez
+narzedzia/link_komentarz.py tresc_linku(): „fluxlab.pl/<ścieżka>” bez https i bez utm (audyt 7.11, limit linków Meta).
+link_komentarze.json: 592-gutschrift-od-klienta-z-niemiec-ksef 27.11 16:34, 591-produkt-kalendarz-terminow 27.11 09:08,
+590-pytanie-telefon-o-godzine 28.11 12:38: zapisany link z utm, ale w komentarzu ląduje krótki adres bez utm; klikalny=False.
+Od 21.11 201 komentarzy z linkiem, klikalny=False w 200.
+
+Zestawienie: 130 ze 148 sesji bez utm (88%) wchodzi na stronę, która od 20.11 była celem komentarza z linkiem.
+Facebook zamienia krótki adres w odnośnik u czytelnika (odsyłacz facebook.com), choć test DOM po stronie profilu
+widzi zwykły tekst. Utm odcina tresc_linku(), więc wejść nie da się przypisać do posta.
+Uboczne: 8 sesji weszło na adres sklejony z następnym słowem (/narzedziaprzepisanie 307, /sprawdzenie-nipmniej 308,
+/koszt-recznej-obslugi-leadowleady 404, /sprawdzenie-nipdokumentów, /narzedziaspotkań).
+
+Wniosek: 148 sesji z Facebooka bez utm to w ~88% kliknięcia w krótkie adresy z komentarzy FL_meta, a utm ginie, bo tresc_linku() go obcina.
