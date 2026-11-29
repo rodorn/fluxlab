@@ -13139,3 +13139,20 @@ Bilans 28.11:
 - Zgłoszenie z /kontakt 27.11 (Ryszard Zalski, miniatury, Useme): bez odpowiedzi na prośbę o próbkę. https://mail.zoho.eu, 3 min.
 - Zoho INBOX: zapytanie o dedykowany CRM dla firmy handlowej B2B (Damian Michalik) oraz CEZ i Thulium z NDA do podpisu; cykl nie odpowiada (bramka CRM). https://mail.zoho.eu, 15 min.
 - FL_meta uśpiona od 29.11 04:53: Z11 i Z17 wyślą jej tematy postów; gdy nie odbierze, wpis w dzienniku. Wybudzenie w panelu sesji, 1 min.
+
+## 2026-11-29 06:43
+**Kanał:** brak (plan ruchu nie ma jeszcze dostępnego zadania).
+**Co zrobione:** nic poza pomiarem; Z1 i Z2 są „nie wcześniej niż 08:40", Z18 dopiero 30.11 06:40. Czekam na Z1 o 08:40.
+**Ruch:** ostatnia doba 790 odsłon, 303 osoby (raport_ruchu); po odsiewie 71 sesji ludzi, 76 odsłon: chatgpt 24, bez odsyłacza 15, b2b 9, google-ads 8, www.facebook.com 7, www.google.com 3, youtube 2, fb-ads 1. Wyjścia do grupy KSeF 0 (24 h), 1 (7 dni). 7 dni: 847 sesji (bez odsyłacza 190, fb-ads 170, google-ads 124, chatgpt 64).
+**Dowód:** brak commitu, nic nie zmieniano.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z1 i Z2 od 08:40.
+<!-- WYSLANO 2026-11-29 07:10 -->
+
+## 2026-11-29 08:50
+**Kanał:** Google (pomiar, Z1 planu).
+**Co zrobione:** odczytano z GSC wszystkie 8 przyczyn niezindeksowania 440 stron i oceniono każdą; żadna nie jest wadą kodu.
+**Ruch:** bez nowego pomiaru w tym przebiegu (ostatni: wpis 06:43, 790 odsłon, 71 sesji ludzi po odsiewie).
+**Dowód:** cykl/z1-indeksowanie-2026-11-29.txt. Alternatywna z canonical 117 i przekierowanie 53 to głównie stary host mta-sts.fluxlab.pl (dziś 301 na fluxlab.pl), 404 13 (urwane slugi, stare czcionki), noindex 3 (zamierzone), robots 1 (oferta.fluxlab.pl), 4xx 4 (api na mta-sts). Zostaje 167 zeskanowanych i 82 wykrytych, niezindeksowanych: nie noindex ani canonical, tylko brak sygnałów.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z2 od 08:40 i kolejne zadania planu; do rozważenia: źródło urwanych linków (/naprawa-, /strefa-).
