@@ -20,10 +20,13 @@ Zasady dla każdego wpisu:
   (zamiana z 21.12, strateg 22.11: bramka CRM 11.11 blokuje temat CRM; temat świąteczny opublikowany 4 tygodnie wcześniej zdąży do indeksu przed świętami)
 - [ ] 30.11 | KSeF | Kasa fiskalna i KSeF od 1 stycznia 2027: faktura do paragonu po końcu przepisów przejściowych. Link: /ksef-2027.
 - [ ] 07.12 | KSeF | Numer KSeF w przelewie od 2027: kiedy trzeba go podać i jak program bankowy ma go wziąć sam. Link: /numer-ksef.
+  (duplikat strony /strefa-wiedzy/numer-ksef-w-przelewie, zmień kąt na: numer KSeF na przelewie, gdy faktury płaci księgowość albo bank firmowy: skąd wziąć numer z faktury i co wpisać przy płatności zbiorczej; albo weź następny temat bez strony)
 - [ ] 14.12 | podatki | Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć, czy się opłaca (nie dubluj ryczalt-czy-liniowy, tylko termin i decyzja). Link: /kalkulator-podatkowy.
+  (częściowy duplikat stron /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026, /strefa-wiedzy/ryczalt-czy-liniowy i /strefa-wiedzy/skala-czy-liniowy-jdg, zmień kąt na: sam termin i procedura zmiany formy na 2027, bez porównania form, z linkiem do tych trzech stron)
 - [ ] 21.12 | CRM | Zamknięcie roku w CRM: porządek w lejku i dane do raportu rocznego w jeden dzień. Link: /automatyzacja-raportowania.
   (bramka CRM 11.11: jeśli 21.12 nadal obowiązuje, pomiń i weź następny temat)
 - [ ] 28.12 | KSeF | Pięć rzeczy do sprawdzenia w programie do faktur przed 1 stycznia 2027 (skrót z listy kontrolnej, nie kopia). Link: /ksef-2027, /strefa-wiedzy/numeracja-faktur-ksef-2027.
+  (strona /ksef-2027 i /strefa-wiedzy/numeracja-faktur-ksef-2027 istnieją; wpis jest skrótem, więc zmień kąt na: pięć rzeczy do sprawdzenia w programie, których nie ma w liście na /ksef-2027, po przeczytaniu obu stron; bez nich weź następny temat)
 - [ ] 04.01 | KSeF | Sankcje KSeF: co obowiązuje od 2027, a co przesunięto (stan projektu ustawy z dnia pisania). Link: /ksef-2027.
 - [ ] 11.01 | raporty | Raport sprzedaży za 2026 z CRM: pięć liczb, które warto policzyć na start roku. Link: /raportowanie-z-pipedrive.
 - [ ] 18.01 | KSeF | OCR faktur po KSeF: co jeszcze trzeba skanować, a co przychodzi gotowe w XML (zapytania „ocr dla biur rachunkowych” 34 wyśw., poz. 44,8 i „ksef ocr” 20 wyśw., poz. 69,9; GSC 21.11). Link: /ksef-integracja, /strefa-wiedzy/faktury-kosztowe-z-ksef.
