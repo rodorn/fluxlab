@@ -13156,3 +13156,11 @@ Bilans 28.11:
 **Dowód:** cykl/z1-indeksowanie-2026-11-29.txt. Alternatywna z canonical 117 i przekierowanie 53 to głównie stary host mta-sts.fluxlab.pl (dziś 301 na fluxlab.pl), 404 13 (urwane slugi, stare czcionki), noindex 3 (zamierzone), robots 1 (oferta.fluxlab.pl), 4xx 4 (api na mta-sts). Zostaje 167 zeskanowanych i 82 wykrytych, niezindeksowanych: nie noindex ani canonical, tylko brak sygnałów.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z2 od 08:40 i kolejne zadania planu; do rozważenia: źródło urwanych linków (/naprawa-, /strefa-).
+
+## 2026-11-29 09:00
+**Kanał:** widoczność w asystentach AI (pomiar, Z2 planu).
+**Co zrobione:** rozdzielono 73 sesje z asystentów AI z 7 dni na naturalne i płatne.
+**Ruch:** 9 naturalnych (wszystkie chatgpt.com, 8 z aktywnością 10 s, 0 form_start) wchodzi na /dobor-samochodu (3), / (3), /audyt-kurierski, /kalkulator-podatkowy, /sprawdz-auto; 64 to płatne utm chatgpt (ksef-test2 23, crm-firma 21, n8n-firma 19, strony-www 1; 4 form_start). Czyli naturalny ruch z asystentów to ok. 1 sesja dziennie, a ludzie przychodzą na narzędzia, nie na artykuły.
+**Dowód:** cykl/z2-ai-zrodla-2026-11-29.txt.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 i dalsze zadania planu; wniosek do strategii: narzędzia (/dobor-samochodu) są tym, co asystenci polecają.

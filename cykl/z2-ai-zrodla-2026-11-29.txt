@@ -1,0 +1,87 @@
+Z2, sesje z asystentów AI, 7 dni po odsiewie (pomiar-kanalow.py), 29.11.2026
+Razem 73; naturalne (bez utm) 9; z utm/kampanią 64
+
+== NATURALNE (9)
+źródła: [('chatgpt.com', 9)]
+kampanie: [('', 9)]
+strony wejścia top: [('/dobor-samochodu', 3), ('/', 3), ('/audyt-kurierski', 1), ('/kalkulator-podatkowy', 1), ('/sprawdz-auto', 1)]
+aktywny_10s: 8 sesji; form_start: 0 sesji; sesje z >1 odsłoną: 3
+  chatgpt.com | - | / | odsł 2 | akt10s 1 | form 0
+  chatgpt.com | - | / | odsł 1 | akt10s 0 | form 0
+  chatgpt.com | - | / | odsł 1 | akt10s 1 | form 0
+  chatgpt.com | - | /audyt-kurierski | odsł 2 | akt10s 1 | form 0
+  chatgpt.com | - | /dobor-samochodu | odsł 1 | akt10s 1 | form 0
+  chatgpt.com | - | /dobor-samochodu | odsł 1 | akt10s 1 | form 0
+  chatgpt.com | - | /dobor-samochodu | odsł 2 | akt10s 1 | form 0
+  chatgpt.com | - | /kalkulator-podatkowy | odsł 1 | akt10s 1 | form 0
+  chatgpt.com | - | /sprawdz-auto | odsł 1 | akt10s 1 | form 0
+
+== UTM (64)
+źródła: [('chatgpt', 64)]
+kampanie: [('ksef-test2', 23), ('crm-firma', 21), ('n8n-firma', 19), ('strony-www', 1)]
+strony wejścia top: [('/ksef-integracja-erp', 23), ('/wlasny-crm', 21), ('/n8n', 19), ('/strony-www', 1)]
+aktywny_10s: 19 sesji; form_start: 4 sesji; sesje z >1 odsłoną: 1
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 1
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 1
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 1
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 1 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | ksef-test2 | /ksef-integracja-erp | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 1 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 1 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 1 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 1 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | n8n-firma | /n8n | odsł 1 | akt10s 0 | form 0
+  chatgpt | strony-www | /strony-www | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 4 | akt10s 3 | form 2
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 0 | form 0
+  chatgpt | crm-firma | /wlasny-crm | odsł 1 | akt10s 1 | form 0
