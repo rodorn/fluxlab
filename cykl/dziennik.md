@@ -13164,3 +13164,11 @@ Bilans 28.11:
 **Dowód:** cykl/z2-ai-zrodla-2026-11-29.txt.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z3 i dalsze zadania planu; wniosek do strategii: narzędzia (/dobor-samochodu) są tym, co asystenci polecają.
+
+## 2026-11-29 10:43
+**Kanał:** Widoczność w Google/AI (plan Z3).
+**Co zrobione:** pierwszy akapit /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen zastąpiony dwuzdaniową odpowiedzią (Biznes.gov.pl dla firmy, gov.pl dla urzędu, lista NIP u nas), krótszy niż poprzedni; tytuł i meta bez zmian.
+**Ruch:** pełne liczby w raport_ruchu.py (lejek 7 dni: 2763 sesji, 34 form_start, 3 zapytania).
+**Dowód:** commit ebac23bd, 200 z produkcji, fraza obecna w HTML, zrzut telefonu odczytany. Lokalny build nie działa (znany problem node_modules), build robi Vercel; IndexNow w Z7.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 od 12:40.
