@@ -81,9 +81,9 @@ export default function CzyFirmaMaAdresArticle() {
               Jak sprawdzić, czy kontrahent albo urząd ma adres do e-Doręczeń
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Chcesz wysłać wezwanie do zapłaty z dowodem doręczenia i nie
-              wiesz, czy dłużnik ma skrzynkę. Sprawdzenie zajmuje minutę, jeśli
-              wiesz, gdzie patrzeć.
+              Adres firmy sprawdzisz w wyszukiwarce na Biznes.gov.pl, a urzędu
+              w wyszukiwarce na gov.pl. Listę firm z NIP sprawdzisz za darmo u
+              nas.
             </p>
           </div>
         </section>
