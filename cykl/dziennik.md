@@ -13241,3 +13241,13 @@ Bilans 29.11:
 | form_start / lead_* | 0 / 0 | 0 / 0 |
 | Pobrania PDF | 6 (ebook-ksef-2027, poradnik-seo ×2, schemat-integracji, checklista-ksef-2027, arkusz-automatyzacja-czy-etat) | n.d. |
 | Sesje z utm_campaign=proforma-ksef | 0 | 0 |
+
+<!-- WYSLANO 2026-11-29 23:12 -->
+
+## 2026-11-30 00:43
+**Kanał:** 3 (KSeF jako magnes) i 2 (treść pod pytania do asystentów), zadanie Z15 z planu.
+**Co zrobione:** Opublikowano artykuł o oznaczeniu FP na fakturze do paragonu w KSeF (kąt wybrany, bo istniejąca strona faktura-do-paragonu-ksef nie opisywała FP, a GSC pokazuje zapytanie „faktura do paragonu jakie oznaczenie ksef”); link z istniejącej strony, wpis w categories i sekcje, kalendarz 30.11 odhaczony.
+**Ruch:** ostatnia doba (29.11): 70 sesji / 88 odsłon; źródła: b2b-firmy 20, google-ads 12, chatgpt płatny 9 i naturalny 1, bez odsyłacza 13, Facebook naturalny 4, YouTube 4, www.google.com 4, fb z kampanii 1; 6 pobrań PDF, 0 form_start i lead.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (200), commit 454963a4, IndexNow 2 z 3 punktów. Lokalny build niedostępny (znany problem z node_modules), sprawdzone tsc, spojnosc.mjs dla zmienionych plików i build Vercela (200 po ok. 2 min). jakosc.mjs nie dało się uruchomić bez lokalnego buildu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 02:40 (GSC dla nowego adresu), Z17 od 04:40.
