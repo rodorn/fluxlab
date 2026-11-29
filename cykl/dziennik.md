@@ -13172,3 +13172,19 @@ Bilans 28.11:
 **Dowód:** commit ebac23bd, 200 z produkcji, fraza obecna w HTML, zrzut telefonu odczytany. Lokalny build nie działa (znany problem node_modules), build robi Vercel; IndexNow w Z7.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z4 od 12:40.
+
+## 2026-11-29 12:43
+**Kanał:** Widoczność w Google/AI (plan Z4).
+**Co zrobione:** pierwszy akapit /sprawdz-kontrahenta zastąpiony odpowiedzią na „jak sprawdzić firmę przed przelewem” (status VAT, rachunek na białej liście, KRS, CEIDG, po NIP), krótszy niż poprzedni; tytuł bez zmian.
+**Ruch:** pełne liczby w raport_ruchu.py (lejek 7 dni: 2763 sesji, 34 form_start, 3 zapytania).
+**Dowód:** commit e32627a0, 200 z produkcji, fraza w HTML, zrzut telefonu odczytany, IndexNow zgłoszony. Lokalny build niemożliwy (znany problem node_modules), build robi Vercel; spojnosc.mjs zgłasza istniejące uwagi w innych plikach, nie w tej zmianie. Commit objął też zmianę formatowania pliku przez formatter (bez zmian treści).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 (formularze) w następnym cyklu.
+
+## 2026-11-29 14:43
+**Kanał:** Pomiar i dystrybucja (plan Z5, Z6, Z7).
+**Co zrobione:** lejek formularzy per strona (największa strata /tansze-automatyzacje: 35 widoków, 7 start, 0 wysłań; formularz mieści się na iPhonie), zapytania sezonowe z GSC (z „2027” tylko 1 zapytanie, 13 wyświetleń; strony zapytań na poz. ≤ 15 wszystkie ruszane 22-28.11, więc czekają), adresy z Z3 i Z4 zgłoszone w IndexNow i Bing (2 adresy).
+**Ruch:** raport_ruchu.py: 7 dni 2778 sesji → 34 form_start → 3 zapytania; pełne źródła w raporcie.
+**Dowód:** cykl/z5-formularze-2026-11-29.txt, cykl/z6-sezon-2027-2026-11-29.txt, IndexNow 2 adresy, Bing quota 96. Hipoteza na 30.11: chipy w FormularzKrotki per strona (obecne generyczne nie pasują do /tansze-automatyzacje, /e-doreczenia-integracja, /ksef-integracja-erp). Uwaga: filtr zapytania i strony w URL GSC dziś nie działał (zwracał pełną tabelę), mapowanie zapytanie→strona z repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 od 16:40, Z14 od 22:40.
