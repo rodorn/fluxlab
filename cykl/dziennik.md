@@ -13114,3 +13114,19 @@ Bilans 28.11:
 **Dowód:** linia Z14 w cykl/plan-ruchu.md.
 **Dla Pawła:**
 **Zostało otwarte:** Z15 od 02:40.
+
+## 2026-11-29 02:55
+**Kanał:** 2 (widoczność w Google i asystentach), zadanie Z15 z planu: dane pod artykuł z 30.11.
+**Co zrobione:** odczyt GSC za 28 dni (30.10-26.11, 522 zapytania): „paragon” 2 zapytania, „kasa fiskalna” 0, „faktura do paragonu” 1; razem 3 wyświetlenia, 0 kliknięć, pozycje 22-28. Temat 30.11 ma już stronę `app/strefa-wiedzy/faktura-do-paragonu-ksef`, więc artykuł z poniedziałku to rozszerzenie lub inna fraza, nie nowa strona. Bez zmian treści.
+**Ruch:** ostatnia doba 757 odsłon, 295 osób; źródła: b2b-email 205, facebook 113, b2b 47, chatgpt 47, google-ads 43.
+**Dowód:** cykl/z15-kalendarz-30-11.txt; linia Z15 w cykl/plan-ruchu.md. Uwaga techniczna: w GSC przycisk „28 dni” ma twardą spacją, zwykły klik JS jest ignorowany, działa Input.dispatchMouseEvent po współrzędnych.
+**Dla Pawła:**
+**Zostało otwarte:** Z16 od 04:40, Z17 od 06:40.
+
+## 2026-11-29 04:58
+**Kanał:** 2 (widoczność w Google), zadanie Z16 z planu: efekt Z4.
+**Co zrobione:** GSC „Sprawdź URL” (bez prośby) dla 3 adresów z Z4: wszystkie „znajduje się w Google”, „Strona jest w indeksie”; skan /adresy-do-edoreczen 28.11 10:50:41, /weryfikacja-rachunkow 28.11 10:49:38, /raport-edoreczen 28.11 10:50:41. Wobec Z1 (08:50): dwa „wykryte, bez skanu”, trzeci nie w Google. Prośba z Z4 podziałała w kilka godzin.
+**Ruch:** ostatnia doba 766 odsłon, 297 osób; źródła: b2b-email 205, facebook 113, b2b 47, chatgpt 47, google-ads 43.
+**Dowód:** linia Z16 w cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z17 od 06:40 (pomiar dla stratega). Sprawdzić, czy indeks zacznie dawać wyświetlenia tych 3 stron.
