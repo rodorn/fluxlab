@@ -368,6 +368,13 @@ export const categories: Category[] = [
         bezOkladki: true,
       },
       {
+        href: "/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef",
+        title: "Oznaczenie FP w KSeF",
+        description:
+          "Faktura do paragonu z oznaczeniem FP nie podwaja sprzedaży ani VAT.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/limit-10-tys-poza-ksef",
         title: "Limit 10 tys. zł poza KSeF",
         description:

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -104,7 +105,8 @@ export default function FakturaDoParagonuKsefArticle() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Sprawdź, czy Twój program do faktur ma już połączenie z KSeF i
                 kto z obsługi kasy ma w nim uprawnienia. Numer z paragonu
-                wpisujesz do faktury tak jak dotąd.
+                wpisujesz do faktury tak jak dotąd, a w KSeF faktura dostaje{" "}
+                <Link href="/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef" className="text-accent hover:underline">oznaczenie FP</Link>.
               </p>
             </section>
             <section>

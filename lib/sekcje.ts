@@ -322,6 +322,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/zaw-fa-ksef", "ZAW-FA w spółce"),
           s("/strefa-wiedzy/gutschrift-ksef", "Gutschrift a KSeF"),
           s("/strefa-wiedzy/faktura-do-paragonu-ksef", "Faktura do paragonu a KSeF"),
+          s("/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef", "Oznaczenie FP w KSeF"),
           s("/strefa-wiedzy/proforma-ksef", "Proforma a KSeF"),
           s("/strefa-wiedzy/limit-10-tys-poza-ksef", "Limit 10 tys. zł poza KSeF"),
           s("/strefa-wiedzy/certyfikat-ksef", "Certyfikat KSeF"),
