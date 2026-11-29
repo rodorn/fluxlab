@@ -13198,3 +13198,11 @@ Bilans 28.11:
 **Dowód:** plan-ruchu.md (Z8 [!], Z9 [x]). GSC, filtr strony, 19.09-27.11: /adresy-do-edoreczen, /weryfikacja-rachunkow, /raport-edoreczen po 0 wyświetleń i 0 kliknięć (dane do 27.11, strony weszły do indeksu 28.11, więc za wcześnie na wnioski).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 i Z11 od 18:40, Z12 i Z13 od 20:40, Z14 od 22:40. Pomiar GSC tych trzech stron powtórzyć po 1.12.
+
+## 2026-11-29 18:43
+**Kanał:** Pomiar (plan Z10, Z11).
+**Co zrobione:** Z10: werdykt dla YouTube, kanał to wejścia bez zaangażowania. Z11 pominięte: post o sprawdzaniu kontrahenta przed przelewem poszedł na Facebooka 22.11 (w oknie 14 dni), więc nie dubluję tematu.
+**Ruch:** 7 dni po odsiewie: YouTube 144 sesje (nie 20), 62 aktywne 10 s, 0 przewinięć 50%, 0 wejść na drugą stronę, 0 form_start; wszystkie na dwóch artykułach z kilkudziesięciu utm_campaign po 2 sesje, wzór wskazuje na ruch maszynowy lub podglądy linków. Dla porównania google 38/48 aktywnych.
+**Dowód:** cykl/z10-youtube-2026-11-29.txt, plan-ruchu.md (Z10, Z11 oznaczone).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 i Z13 od 20:40, Z14 od 22:40. Do rozważenia przez FL_meta: nie inwestować w YouTube.
