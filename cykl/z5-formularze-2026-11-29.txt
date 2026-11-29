@@ -1,0 +1,33 @@
+zdarzenia [('otwarcie_maila', 1783), ('odslona', 1768), ('aktywny_10s', 796), ('przewiniecie_25', 781), ('widok_formularza', 439), ('przewiniecie_50', 397), ('aktywny_30s', 314), ('wyjscie_0s', 229), ('wyjscie_30s', 222), ('klik_maila', 174), ('przewiniecie_75', 159), ('widok_narzedzia', 147), ('wyjscie_1s', 107), ('h1_wariant_1', 104), ('wyjscie_2s', 60), ('zgoda_tak', 52), ('wyjscie_3s', 47), ('wyjscie_26s', 46), ('wyjscie_9s', 41), ('wyjscie_10s', 40), ('wyjscie_27s', 37), ('form_start', 36), ('zgoda_nie', 36), ('wyjscie_4s', 35), ('wyjscie_25s', 31), ('wyjscie_6s', 29), ('wyjscie_5s', 27), ('pobranie', 26), ('wyjscie_24s', 25), ('wyjscie_8s', 23), ('wyjscie_7s', 23), ('wyjscie_11s', 22), ('dotyk_pola', 22), ('wyjscie_12s', 20), ('wyjscie_28s', 18), ('wyjscie_17s', 16), ('wyjscie_13s', 15), ('wyjscie_19s', 14), ('wyjscie_23s', 14), ('klik_whatsapp', 12)]
+strona                                              widok  start   wysł
+/tansze-automatyzacje                                  35      7      0
+/e-doreczenia-integracja                               33      6      0
+/ksef-integracja-erp                                   55      5      0
+/strony-www                                            33      4      0
+/kontakt                                               20      4      1
+/                                                      16      3      0
+/wlasny-crm                                            36      2      2
+/crm-dla-posrednikow-kredytowych                        6      1      0
+/automatyzacja-leadow-crm                              12      1      0
+/ksef-integracja                                        2      1      0
+/n8n                                                   11      1      1
+/sprawdz-auto                                           2      1      0
+/weryfikacja-rachunkow                                  1      0      0
+/raport-edoreczen                                       1      0      0
+/wdrozenie-n8n-cena                                    11      0      0
+/automatyzacja-procesow-biznesowych                     3      0      0
+/integracje-api                                         1      0      0
+/strefa-wiedzy/automatyzacja-obslugi-klienta          108      0      0
+/strefa-wiedzy/ksef-2027-w-malej-firmie                32      0      0
+/audyt-kurierski                                        1      0      0
+/kontrola-faktur-kosztowych                             1      0      0
+/narzedzia                                              1      0      0
+/ksef-2027                                              1      0      0
+/audyt-strony                                           1      0      0
+/czat-ai-na-strone                                      1      0      0
+/newsletter-z-bloga                                     1      0      0
+/landing-z-formularza                                   1      0      0
+
+Wniosek (7 dni, po odsiewie): 36 form_start na ok. 14 stronach, wysłań 3 (/kontakt, /wlasny-crm x2, /n8n; sesje liczone per strona). Największa strata: /tansze-automatyzacje (35 widoków, 7 start, 0 wysłań), potem /e-doreczenia-integracja (6/0) i /ksef-integracja-erp (5/0).
+Telefon (iPhone 390 px, zrzuty /tmp/z5_5600.png, /tmp/z5_6600.png): formularz /tansze-automatyzacje mieści się, pole, chipy i przycisk "Zamawiam wycenę" widoczne bez przycięcia, błędów konsoli 0. Formularz leży na samym dole strony (ok. 5600 px od góry, po sekcjach cen, FAQ i listach); sam sticky przycisk "Wycena" ma prowadzić tam.
+Hipoteza poprawki na 30.11: w FormularzKrotki chipy są generyczne (Nowa strona, Sklep internetowy, Automatyzacja, Połączenie z CRM, Raporty, Nie wiem), a na /tansze-automatyzacje, /e-doreczenia-integracja i /ksef-integracja-erp pasuje tylko jeden. Podać formularzowi chipy per strona (np. "Zapier", "Make", "Ile scenariuszy") i zostawić pole "Czego potrzebujesz?" opcjonalnym przy wybranym chipie. Mierzyć: form_start → lead na tych 3 stronach.
