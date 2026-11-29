@@ -1,0 +1,18 @@
+# GSC fluxlab.pl, 28 dni, zapytania z wyświetleniami >= 3 (odczyt 29.11.2026 14:5x; tabela 790 wierszy, filtr zapytania w URL nie zadziałał, filtrowane lokalnie)
+"2027": 1 wiersz: kalkulator mały zus plus 2027 | 0 klik | 13 wyśw. | poz. 9,1 (strona zmieniona 28.11, pomijam)
+"zus": ten sam wiersz.
+"ksef" (0 klik, poz. <= 15, wyśw. >= 3), strona z repo (filtr strony przez GSC nie zadziałał):
+ ksef błąd 440 | 19 | 8,6 | numeracja-faktur-ksef-2027 (zmieniona 27.11, pomijam)
+ błąd 440 ksef | 10 | 9,0 | jw.
+ faktury wewnętrzne a ksef | 19 | 8,6 | faktura-wewnetrzna-ksef (zmieniona 22.11, pomijam; zapytanie bez 's' ma 1 klik, poz. 7,0)
+ sprawdz numer ksef | 9 | 7,8 | /numer-ksef (zmieniona 27.11, pomijam)
+ czy proforma trafia do ksef | 3 | 7,7 | proforma-ksef (zmieniona 23.11, pomijam)
+ bfk ksef | 3 | 8,0 | oznaczenia-jpk-ksef (zmieniona 23.11, pomijam)
+ ksef a faktury elektroniczne w gw-max | 5 | 10,4 | brak własnej strony o GW-Max (wspomnienia w faktura-dla-kontrahenta-zagranicznego-ksef, zmieniona 22.11)
+ "ksef" (cudzysłów) | 19 | 4,7 | strona niepotwierdzona
+
+Kandydaci [T] na plan 30.11 (strony niezmienione 21-28.11 nie znalezione; wszystkie strony zapytań pozycji <= 15 były ruszane w tym tygodniu):
+1. "ksef a faktury elektroniczne w gw-max" (5 wyśw., poz. 10,4): osobna krótka sekcja lub strona o GW-Max po stronie sprzedawcy; wymaga potwierdzenia, która strona jest w GSC.
+2. "faktury wewnętrzne a ksef" (19 wyśw., poz. 8,6): zapytanie w liczbie mnogiej, dodać wariant w tytule/H2 /strefa-wiedzy/faktura-wewnetrzna-ksef, ale dopiero po 5.12 (strona z 22.11 jeszcze się ustala).
+3. "ksef błąd 440" / "błąd 440 ksef" (29 wyśw. łącznie, poz. 8,6-9,0): pierwszy akapit odpowiedzią, jak Z3 i Z4, po 4.12 (zmiana tytułu 27.11).
+Sezon "2027" w GSC prawie nie istnieje (jedno zapytanie, 13 wyśw.): brak sezonowego popytu do wykorzystania poza kalkulatorem ZUS.
