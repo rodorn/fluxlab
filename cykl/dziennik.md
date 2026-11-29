@@ -13206,3 +13206,11 @@ Bilans 28.11:
 **Dowód:** cykl/z10-youtube-2026-11-29.txt, plan-ruchu.md (Z10, Z11 oznaczone).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z12 i Z13 od 20:40, Z14 od 22:40. Do rozważenia przez FL_meta: nie inwestować w YouTube.
+
+## 2026-11-29 20:43
+**Kanał:** Pomiar Google i porządek w kalendarzu (plan Z12, Z13).
+**Co zrobione:** Z12: GSC „Sprawdź URL” bez prośby dla 4 adresów, wszystkie w Google, ale po commitach z 28.11 skan mają tylko /adresy-do-edoreczen (28.11 10:50) i /weryfikacja-rachunkow (28.11 10:49); /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen ma skan z 15.11 17:37, /strefa-wiedzy/biala-lista-vat-nowe-api z 25.11 04:22. Strona odsyłająca „Nie wykryto” we wszystkich czterech. Z13: w kalendarzu oznaczone duplikaty tematów 07.12 (numer-ksef-w-przelewie), 14.12 (jaka-forma-opodatkowania-jdg-2026, ryczalt-czy-liniowy, skala-czy-liniowy-jdg) i 28.12 (ksef-2027, numeracja-faktur-ksef-2027) z nowymi kątami; 21.12 bez duplikatu.
+**Ruch:** doba 844 odsłony, 307 osób; źródła: b2b-email 281, b2b 98, www.google.com 47, google-ads 45, www.facebook.com 36; 7 dni: threads 9, linkedin 1.
+**Dowód:** commit 74bb33ae (kalendarz), plan-ruchu.md (Z12, Z13 [x]).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 22:40 (bilans 29.11), Z15 od 00:40, Z16 od 02:40, Z17 od 04:40, Z18 od 06:40.
