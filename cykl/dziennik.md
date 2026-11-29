@@ -13188,3 +13188,13 @@ Bilans 28.11:
 **Dowód:** cykl/z5-formularze-2026-11-29.txt, cykl/z6-sezon-2027-2026-11-29.txt, IndexNow 2 adresy, Bing quota 96. Hipoteza na 30.11: chipy w FormularzKrotki per strona (obecne generyczne nie pasują do /tansze-automatyzacje, /e-doreczenia-integracja, /ksef-integracja-erp). Uwaga: filtr zapytania i strony w URL GSC dziś nie działał (zwracał pełną tabelę), mapowanie zapytanie→strona z repo.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 od 16:40, Z14 od 22:40.
+
+<!-- WYSLANO 2026-11-29 15:10 -->
+
+## 2026-11-29 16:43
+**Kanał:** Pomiar i Google (plan Z8, Z9).
+**Co zrobione:** Z8 pominięte: pula próśb GSC z 29.11 zużyta przez fl-seo-straz (3 prośby, w kolejce 4), więc nie dubluję. Z9: pomiar 24 h i GSC dla trzech stron z 28.11.
+**Ruch:** raport_ruchu/pomiar-kanalow 24 h: 74 sesji, 93 odsłon; b2b 20, bez odsyłacza 17, chatgpt 11, google-ads 11, www.google.com 4, youtube 4, Facebook naturalny 5, Threads 1. 7 dni: 846 sesji.
+**Dowód:** plan-ruchu.md (Z8 [!], Z9 [x]). GSC, filtr strony, 19.09-27.11: /adresy-do-edoreczen, /weryfikacja-rachunkow, /raport-edoreczen po 0 wyświetleń i 0 kliknięć (dane do 27.11, strony weszły do indeksu 28.11, więc za wcześnie na wnioski).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 i Z11 od 18:40, Z12 i Z13 od 20:40, Z14 od 22:40. Pomiar GSC tych trzech stron powtórzyć po 1.12.
