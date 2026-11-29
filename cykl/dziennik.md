@@ -13130,3 +13130,12 @@ Bilans 28.11:
 **Dowód:** linia Z16 w cykl/plan-ruchu.md.
 **Dla Pawła:**
 **Zostało otwarte:** Z17 od 06:40 (pomiar dla stratega). Sprawdzić, czy indeks zacznie dawać wyświetlenia tych 3 stron.
+
+## Strategia dobowa 2026-11-29
+**Wynik doby (24 h do 29.11 06:15, po odsiewie):** 69 ludzi (doba wcześniej 102), tydzień 845 (827). Źródła 24 h / 7 dni: chatgpt płatne 24 / 73, bez odsyłacza 14 / 189, Facebook naturalny 9 / 152, google-ads 8 / 124, b2b 8 / 59, Google 3 / 53, fb-ads 1 / 170, YouTube 2 / 20, LinkedIn 0 / 2, X 0 / 0, Bing 0 / 1. GSC 28 dni: 150 klik., 6,64 tys. wyśw., CTR 2,3%, poz. 14,4; 7 dni: 37 klik., 2,25 tys. wyśw. Indeks: 191 zindeksowanych, 440 nie, mapa 279. Lejek 7 dni: 2636 sesji → 34 form_start → 3 zapytania; narzędzia 0 uruchomień.
+**Trzy najważniejsze zadania na dziś:** Z3 i Z4 (odpowiedź na pytanie z GSC w pierwszym akapicie /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen i /sprawdz-kontrahenta, test hipotezy CTR); Z1 (powody 440 niezindeksowanych stron: tu leży największy niewykorzystany zasób); Z15 (artykuł z kalendarza na poniedziałek 30.11, kąt zmieniony, bo faktura-do-paragonu-ksef już istnieje).
+**Zmiany w planie:** 18 zadań, 2 zmiany treści [T] i 1 artykuł [K] (maxKamieni 2, budżet „utrzymaj” 57%); reszta pomiary. Nowe: Z5 (gdzie ginie lejek formularza 34 → 3), Z2 (naturalny ruch z asystentów AI osobno od płatnego chatgpt), Z10 (czy YouTube przyprowadza czytających), Z18 (ocena progu X/Threads z 30.11). Wyłączone z godzin: X, LinkedIn, Bing (poza adresami zmienionymi dziś), outreach (stop 19.11). Uwaga: fb-ads spadło do 1 sesji doby przy 170 w tygodniu (FL_adsMeta).
+**Dla Pawła (stan z 28.11, dziś nie zweryfikowany; Zoho sprawdzi Z18):**
+- Zgłoszenie z /kontakt 27.11 (Ryszard Zalski, miniatury, Useme): bez odpowiedzi na prośbę o próbkę. https://mail.zoho.eu, 3 min.
+- Zoho INBOX: zapytanie o dedykowany CRM dla firmy handlowej B2B (Damian Michalik) oraz CEZ i Thulium z NDA do podpisu; cykl nie odpowiada (bramka CRM). https://mail.zoho.eu, 15 min.
+- FL_meta uśpiona od 29.11 04:53: Z11 i Z17 wyślą jej tematy postów; gdy nie odbierze, wpis w dzienniku. Wybudzenie w panelu sesji, 1 min.
