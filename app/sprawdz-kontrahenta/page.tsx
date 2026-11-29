@@ -13,8 +13,7 @@ export const metadata: Metadata = {
     "Sprawdź status VAT, odpis KRS i czy konto jest na białej liście. Przelew ponad 15 tys. zł na konto spoza wykazu to ryzyko. Wpisz NIP, werdykt za darmo.",
   alternates: { canonical: "/sprawdz-kontrahenta" },
   openGraph: {
-    title:
-      "Jak sprawdzić firmę przed przelewem? Za darmo | Fluxlab",
+    title: "Jak sprawdzić firmę przed przelewem? Za darmo | Fluxlab",
     description:
       "Sprawdź status VAT, odpis KRS i czy konto jest na białej liście. Przelew ponad 15 tys. zł na konto spoza wykazu to ryzyko. Wpisz NIP, werdykt za darmo.",
     locale: "pl_PL",
@@ -87,24 +86,25 @@ const faq = [
     q: "Czy zielony werdykt gwarantuje uczciwość firmy?",
     a: "Nie. Znaczy tylko, że w danych publicznych nie ma nic niepokojącego. To analiza ryzyka, nie porada prawna.",
   },
-]
+];
 
 export default function SprawdzKontrahentaPage() {
   return (
     <>
       <Header />
       <main>
-        <Breadcrumbs href="/sprawdz-kontrahenta" items={[{ label: "Sprawdź kontrahenta" }]} />
+        <Breadcrumbs
+          href="/sprawdz-kontrahenta"
+          items={[{ label: "Sprawdź kontrahenta" }]}
+        />
 
         <section className="container-wide pt-6 pb-14">
           <div className="max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Narzędzie</p>
-            <h1 className="h1-strony">
-              Sprawdź firmę, zanim wyślesz przelew
-            </h1>
+            <h1 className="h1-strony">Sprawdź firmę, zanim wyślesz przelew</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Sprawdź konto na białej liście, firmę w KRS i wiek domeny.
-              Podaj NIP, konto i stronę, dostaniesz werdykt.
+              Przed przelewem sprawdź status VAT, rachunek na białej liście, KRS
+              i CEIDG. Narzędzie robi to po NIP.
             </p>
           </div>
 
@@ -142,9 +142,7 @@ export default function SprawdzKontrahentaPage() {
           </p>
 
           <div className="mt-16">
-            <h2 className="h2-sekcji">
-              Cennik
-            </h2>
+            <h2 className="h2-sekcji">Cennik</h2>
             <div className="mt-8 grid gap-6 md:grid-cols-2 items-stretch">
               {pricing.map((t) => (
                 <div
@@ -202,9 +200,7 @@ export default function SprawdzKontrahentaPage() {
           </div>
 
           <div className="mt-16">
-            <h2 className="h2-sekcji">
-              Najczęstsze pytania
-            </h2>
+            <h2 className="h2-sekcji">Najczęstsze pytania</h2>
             <div className="mt-6 space-y-4">
               {faq.map((item) => (
                 <details
