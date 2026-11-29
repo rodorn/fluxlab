@@ -13214,3 +13214,30 @@ Bilans 28.11:
 **Dowód:** commit 74bb33ae (kalendarz), plan-ruchu.md (Z12, Z13 [x]).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 od 22:40 (bilans 29.11), Z15 od 00:40, Z16 od 02:40, Z17 od 04:40, Z18 od 06:40.
+
+## 2026-11-29 22:50
+**Kanał:** pomiar (plan ruchu Z14, bilans dnia).
+**Co zrobione:** bilans 29.11 po odsiewie z `cykl/pomiar-kanalow.py`, układ jak „Bilans 28.11”.
+**Ruch:** doba 71 sesji / 89 odsłon (po odsiewie 70 / 88 od północy); źródła w tabeli.
+**Dowód:** linia Z14 w cykl/plan-ruchu.md.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 00:40 (30.11), Z16 od 02:40.
+
+Bilans 29.11:
+
+| Kanał | 29.11 | 28.11 |
+|---|---|---|
+| Ludzie (sesje / odsłony) | 70 / 88 | 66 / 71 |
+| fb-ads | 0 | 1 |
+| fb (kampanie z id) | 1 (lm.facebook.com 640 → /strefa-wiedzy/numeracja-faktur-ksef-2027) | 0 |
+| www.google.com | 4 (wszystkie → /) | 1 |
+| google-ads | 12 (24472439947 7 i 24533980454 1 → /ksef-integracja-erp, e-doreczenia 3 → /e-doreczenia-integracja, strony-www 1) | 8 |
+| chatgpt płatne / naturalne | 9 (n8n-firma 5 → /n8n, crm-firma 4 → /wlasny-crm) / 1 (/sprawdz-auto) | 23 / 0 |
+| Facebook naturalny / Instagram | 4 (www 2, m 2; /narzedzia 1, artykuł KSeF 1, /sprawdzenie-nip 1, /koszt-recznej-obslugi-leadow 1) / 0 | 9 / 2 |
+| YouTube | 4 (→ /strefa-wiedzy/automatyzacja-obslugi-klienta) | 2 |
+| b2b (b2b-firmy) | 20 (wszystkie → /) | 8 |
+| Bez odsyłacza | 13 (/ 11) | 11 |
+| Uruchomienia narzędzi | 1 (audyt-strony, useme.com) | 0 |
+| form_start / lead_* | 0 / 0 | 0 / 0 |
+| Pobrania PDF | 6 (ebook-ksef-2027, poradnik-seo ×2, schemat-integracji, checklista-ksef-2027, arkusz-automatyzacja-czy-etat) | n.d. |
+| Sesje z utm_campaign=proforma-ksef | 0 | 0 |
