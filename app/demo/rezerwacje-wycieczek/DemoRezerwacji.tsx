@@ -4,6 +4,11 @@ import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const MIEJSCA_START = 12;
+const MIESIAC = "maj 2027";
+const PRZESUNIECIE = 5;
+const DNI_MIESIACA = 31;
+const DNI_TYG = ["pon", "wt", "śr", "czw", "pt", "sob", "ndz"];
+const TERMINY_START: Record<number, number> = { 8: 12, 15: 4, 22: 0, 29: 9 };
 const CENA_OSOBY = 4290;
 const ZALICZKA_PROC = 30;
 const PLN = (n: number) => `${n.toLocaleString("pl-PL")} zł`;
@@ -11,13 +16,15 @@ const PLN = (n: number) => `${n.toLocaleString("pl-PL")} zł`;
 type Krok = "wybor" | "potwierdzenie" | "dokumenty" | "wyslane";
 
 export default function DemoRezerwacji() {
-  const [wolne, setWolne] = useState(MIEJSCA_START);
+  const [terminy, setTerminy] = useState<Record<number, number>>(TERMINY_START);
+  const [dzien, setDzien] = useState(8);
+  const wolne = terminy[dzien];
   const [osoby, setOsoby] = useState(2);
   const [imie, setImie] = useState("");
   const [mail, setMail] = useState("");
   const [krok, setKrok] = useState<Krok>("wybor");
   const [numer, setNumer] = useState("");
-  const [rez, setRez] = useState({ osoby: 0, imie: "" });
+  const [rez, setRez] = useState({ osoby: 0, imie: "", dzien: 8 });
 
   const kwota = rez.osoby * CENA_OSOBY;
   const zaliczka = Math.round((kwota * ZALICZKA_PROC) / 100);
@@ -27,8 +34,8 @@ export default function DemoRezerwacji() {
     e.preventDefault();
     if (osoby > wolne) return;
     zglosZdarzenie("demo_rezerwacja");
-    setWolne((w) => w - osoby);
-    setRez({ osoby, imie: imie.trim() || "Jan Kowalski" });
+    setTerminy((t) => ({ ...t, [dzien]: t[dzien] - osoby }));
+    setRez({ osoby, imie: imie.trim() || "Jan Kowalski", dzien });
     setNumer(`DEMO-${Math.floor(1000 + Math.random() * 9000)}`);
     setKrok("potwierdzenie");
   }
@@ -57,10 +64,51 @@ export default function DemoRezerwacji() {
         {PLN(CENA_OSOBY)} od osoby, zaliczka {ZALICZKA_PROC}% po rezerwacji.
       </p>
 
+      <div className="mt-5">
+        <p className="text-sm font-semibold text-gray-900 dark:text-white">Wybierz termin: {MIESIAC}</p>
+        <div className="mt-2 grid grid-cols-7 gap-1 text-center text-xs sm:gap-1.5">
+          {DNI_TYG.map((d) => (
+            <div key={d} className="py-1 text-gray-500 dark:text-gray-400">{d}</div>
+          ))}
+          {Array.from({ length: PRZESUNIECIE }, (_, i) => (
+            <div key={`p${i}`} />
+          ))}
+          {Array.from({ length: DNI_MIESIACA }, (_, i) => i + 1).map((d) => {
+            const w = terminy[d];
+            if (w === undefined) {
+              return (
+                <div key={d} className="rounded-lg py-2 text-gray-400 dark:text-gray-600">{d}</div>
+              );
+            }
+            const pelny = w === 0;
+            const wybrany = d === dzien;
+            return (
+              <button
+                key={d}
+                type="button"
+                disabled={pelny || krok !== "wybor"}
+                aria-pressed={wybrany}
+                onClick={() => setDzien(d)}
+                className={`rounded-lg border px-0 py-1.5 leading-tight transition-colors ${
+                  pelny
+                    ? "border-gray-200 bg-gray-100 text-gray-400 line-through dark:border-gray-800 dark:bg-gray-900 dark:text-gray-600"
+                    : wybrany
+                      ? "border-indigo-600 bg-indigo-600 text-white"
+                      : "border-indigo-300 bg-white text-gray-900 hover:bg-indigo-50 dark:border-indigo-700 dark:bg-gray-900 dark:text-white"
+                } ${krok !== "wybor" && !wybrany ? "opacity-60" : ""}`}
+              >
+                <span className="block text-sm font-semibold">{d}</span>
+                <span className="block text-[10px]">{pelny ? "pełny" : `${w} wolnych`}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       <div className="mt-5" aria-live="polite">
         <div className="flex items-baseline justify-between text-sm">
           <span className="font-semibold text-gray-900 dark:text-white">
-            {wolne > 0 ? `Wolne miejsca: ${wolne} z ${MIEJSCA_START}` : "Brak wolnych miejsc"}
+            {wolne > 0 ? `Termin ${dzien} maja: wolne miejsca ${wolne} z ${MIEJSCA_START}` : "Brak wolnych miejsc"}
           </span>
           {wolne > 0 && wolne <= 4 && (
             <span className="text-amber-700 dark:text-amber-300">Ostatnie miejsca</span>
@@ -119,16 +167,17 @@ export default function DemoRezerwacji() {
 
       {krok === "wybor" && wolne === 0 && (
         <div className="mt-6">
-          <p className="text-gray-700 dark:text-gray-300">Wycieczka wyprzedana.</p>
+          <p className="text-gray-700 dark:text-gray-300">Ten termin jest wyprzedany, wybierz inną datę w kalendarzu.</p>
           <button
             type="button"
             onClick={() => {
-              setWolne(MIEJSCA_START);
+              setTerminy(TERMINY_START);
+              setDzien(8);
               od_nowa();
             }}
             className="mt-3 text-sm font-semibold text-indigo-600 dark:text-indigo-400 underline"
           >
-            Zacznij demo od nowa
+            Zacznij demo od nowa (przywróć wszystkie terminy)
           </button>
         </div>
       )}
@@ -139,7 +188,7 @@ export default function DemoRezerwacji() {
             Rezerwacja przyjęta, numer {numer}
           </h3>
           <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-            {rez.imie}, zarezerwowano {rez.osoby} {rez.osoby === 1 ? "miejsce" : "miejsca"}. Zostało {wolne} z {MIEJSCA_START}.
+            {rez.imie}, zarezerwowano {rez.osoby} {rez.osoby === 1 ? "miejsce" : "miejsca"} na termin {rez.dzien} maja 2027. Zostało {terminy[rez.dzien]} z {MIEJSCA_START}.
           </p>
           <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
             <dt className="text-gray-600 dark:text-gray-400">Cena łącznie</dt>

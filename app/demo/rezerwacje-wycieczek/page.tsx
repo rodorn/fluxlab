@@ -5,13 +5,13 @@ import DemoRezerwacji from "./DemoRezerwacji";
 export const metadata: Metadata = {
   title: "Demo rezerwacji wycieczek dla biura podróży | Fluxlab",
   description:
-    "Wersja demonstracyjna: licznik wolnych miejsc, rezerwacja, automatyczny mail z prośbą o dokumenty i kwotą zaliczki.",
+    "Wersja demonstracyjna: kalendarz terminów, licznik wolnych miejsc, rezerwacja, automatyczny mail z prośbą o dokumenty i kwotą zaliczki.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/demo/rezerwacje-wycieczek" },
 };
 
 const KROKI = [
-  "Klient wybiera wycieczkę na stronie biura i rezerwuje miejsca. Licznik wolnych miejsc spada od razu, dla wszystkich odwiedzających.",
+  "Klient wybiera termin w kalendarzu (przy każdej dacie widać liczbę wolnych miejsc, pełne terminy są wyszarzone) i rezerwuje miejsca. Licznik wybranego terminu spada od razu, dla wszystkich odwiedzających.",
   "Po rezerwacji klient dostaje mail z numerem, kwotą zaliczki i linkiem do przesłania dokumentów.",
   "Biuro widzi, kto przesłał dokumenty, a kto nie, i wysyła przypomnienia przed terminem zaliczki.",
   "Całość wpinamy w obecną stronę biura, bez przenoszenia jej na nową platformę.",
