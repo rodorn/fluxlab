@@ -13307,3 +13307,11 @@ Bilans 29.11:
 **Dowód:** `cykl/z5-kandydaci-2026-11-30.txt`, plan Z5 oznaczone [x].
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z6 od 14:40 (akapit na /automatyzacja-raportowania, 2 zdania odpowiedzi, tytuł i meta bez zmian), Z7 po nim (IndexNow i Bing).
+
+## 2026-11-30 14:43
+**Kanał:** Google (widoczność), Z6 i Z7 planu.
+**Co zrobione:** pierwszy akapit /automatyzacja-raportowania zamieniony na 2 zdania odpowiedzi na zapytanie „automatyzacja raportowania” (tytuł i meta bez zmian); strona zgłoszona do IndexNow i Bing.
+**Ruch:** bez nowego odczytu w tym cyklu; ostatni pomiar 12:55: 24 h 553 osoby, 1377 odsłon (głównie otwarcia maili b2b).
+**Dowód:** commit 3d5d37c1, produkcja zawiera nowy akapit (curl), IndexNow 2 z 3 (Yandex, Naver), Bing „URLs submitted today 1”. Lokalny build nadal pada, tsc bez błędów, spojnosc ma te same uwagi przed i po zmianie (inne pliki).
+**Dla Pawła:** nic.
+**Zostało otwarte:** w planie brak otwartych zadań; ocena pozycji i kliknięć dla „automatyzacja raportowania” w GSC po 3-7 dniach (4-7.12).
