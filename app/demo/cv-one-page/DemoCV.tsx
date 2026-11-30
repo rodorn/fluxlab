@@ -107,13 +107,13 @@ export default function DemoCV() {
   return (
     <div>
       <style>{`@media print { @page { size: A4; margin: 12mm; } body { background: #fff !important; } .cv-karta { box-shadow: none !important; border: 0 !important; padding: 0 !important; } }`}</style>
-      <div className="mb-3 flex items-center justify-between print:hidden">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-3 print:hidden">
         <p className="inline-block rounded-full bg-amber-100 dark:bg-amber-900/40 px-3 py-1 text-xs font-semibold text-amber-800 dark:text-amber-200">
           Demo: dane przykładowe
         </p>
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <div
-            className="inline-flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-700"
+            className="inline-flex shrink-0 overflow-hidden rounded-lg border border-gray-300 dark:border-gray-700"
             role="group"
             aria-label="Język"
           >
@@ -129,7 +129,7 @@ export default function DemoCV() {
               </button>
             ))}
           </div>
-          <button onClick={pdf} className="btn-primary text-sm">
+          <button onClick={pdf} className="btn-primary whitespace-nowrap text-sm">
             {t.pdf}
           </button>
         </div>
