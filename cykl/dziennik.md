@@ -13251,3 +13251,11 @@ Bilans 29.11:
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (200), commit 454963a4, IndexNow 2 z 3 punktów. Lokalny build niedostępny (znany problem z node_modules), sprawdzone tsc, spojnosc.mjs dla zmienionych plików i build Vercela (200 po ok. 2 min). jakosc.mjs nie dało się uruchomić bez lokalnego buildu.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 od 02:40 (GSC dla nowego adresu), Z17 od 04:40.
+
+## 2026-11-30 02:43
+**Kanał:** 2 (widoczność w asystentach AI / Google), zadanie Z16 z planu.
+**Co zrobione:** Zgłoszono artykuł o oznaczeniu FP w KSeF: IndexNow i prośba indeksowania w Search Console (adres był jeszcze poza indeksem Google, prośba przesłana).
+**Ruch:** bez nowego odczytu, ostatni pomiar w tym samym dobowym oknie: 29.11 70 sesji / 88 odsłon (patrz wpis 00:43); Z18 zrobi pomiar o 06:40.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (200), IndexNow 2 z 3 punktów, GSC „prośba przesłana” 02:43:45.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 04:40 (Facebook), Z18 od 06:40 (pomiar). W puli GSC 30.11 zostają 2 sloty dla automatu FL_SEO.
