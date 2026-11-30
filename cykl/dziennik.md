@@ -13299,3 +13299,11 @@ Bilans 29.11:
 **Dowód:** commit c986c188, produkcja zawiera nowe chipy, zrzut telefonu 390 px odczytany, konsola 0; IndexNow 2 z 3 punktów.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 od 12:40; ocena form_start→wysłania na /tansze-automatyzacje po 7 dniach. Lokalny build nadal pada (node_modules), sprawdzono tsc i spojnosc, build robi Vercel.
+
+## 2026-11-30 12:55
+**Kanał:** Google (widoczność), Z5 planu: pomiar kandydatów do akapitu, bez kanału wysyłającego.
+**Co zrobione:** z GSC (28 dni, 528 zapytań) wybrano 3 pary zapytanie–strona; nr 1 to „automatyzacja raportowania” (61 wyśw., poz. 14,2) → /automatyzacja-raportowania. Odpadły strony zmieniane po 22.11 (/sprawdz-kontrahenta, /narzedzia/kalkulator-zus, artykuły strefy wiedzy).
+**Ruch:** 24 h: 553 osoby, 1377 odsłon (b2b-email 727, b2b 167, www.google.com 70, google-ads 49, useme.com 32); to w większości otwarcia maili b2b, nie ludzie. 7 dni: 2693 osoby → 31 form_start → 3 zapytania.
+**Dowód:** `cykl/z5-kandydaci-2026-11-30.txt`, plan Z5 oznaczone [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 od 14:40 (akapit na /automatyzacja-raportowania, 2 zdania odpowiedzi, tytuł i meta bez zmian), Z7 po nim (IndexNow i Bing).

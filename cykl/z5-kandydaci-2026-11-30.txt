@@ -1,0 +1,17 @@
+# Z5 kandydaci do akapitu, GSC fluxlab.pl, 28 dni, odczyt 30.11.2026 12:50
+# Filtr: wyświetlenia >= 5, pozycja 6-20, strona bez zmian od 22.11, bez reklam, indeksu /strefa-wiedzy, CRM.
+# Odpadły (zmiana po 22.11): /sprawdz-kontrahenta (29.11), /narzedzia/kalkulator-zus (28.11), strefa-wiedzy (indeks i artykuły 22.11).
+
+1. zapytanie "automatyzacja raportowania": 61 wyśw., 0 klik., poz. 14,2 (strona /automatyzacja-raportowania: 36 wyśw., poz. 21,0; ostatnia zmiana 15.11)
+   Strona: https://fluxlab.pl/automatyzacja-raportowania
+   Odpowiedź do wstawienia (pierwszy akapit, 2 zdania): "Automatyzacja raportowania to scenariusz, który sam pobiera dane z CRM, faktur i reklam i składa je w jeden raport o stałej porze, bez przeklejania do arkusza. Wdrożenie jednego źródła kosztuje u nas od 790 zł."
+
+2. zapytanie "weryfikacja nip": 10 wyśw., 0 klik., poz. 18,6 (ostatnia zmiana strony 4.11)
+   Strona: https://fluxlab.pl/sprawdzenie-nip
+   Odpowiedź: "Weryfikacja NIP polega na sprawdzeniu w wykazie podatników VAT Ministerstwa Finansów, czy firma jest czynnym podatnikiem, i odczytaniu jej nazwy oraz rachunków. Nasze narzędzie robi to w 10 s, bez logowania."
+
+3. zapytanie "lokalizacja biura": 8 wyśw., 0 klik., poz. 6,9 (ostatnia zmiana strony 29.10)
+   Strona: https://fluxlab.pl/analiza-lokalizacji
+   Odpowiedź: do ustalenia przy zadaniu, tylko jeśli Z6 nie weźmie pary 1; słabe (8 wyśw.).
+
+Z6 bierze parę 1.
