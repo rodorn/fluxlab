@@ -13259,3 +13259,18 @@ Bilans 29.11:
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (200), IndexNow 2 z 3 punktów, GSC „prośba przesłana” 02:43:45.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 04:40 (Facebook), Z18 od 06:40 (pomiar). W puli GSC 30.11 zostają 2 sloty dla automatu FL_SEO.
+
+## 2026-11-30 04:43
+**Kanał:** 2/Facebook naturalny, zadanie Z17 z planu.
+**Co zrobione:** Wysłano temat posta o oznaczeniu FP w KSeF (inny kąt niż post 656 z 29.11); FL_meta śpi, wiadomość doręczono do FL_SoMe.
+**Ruch:** bez nowego pełnego odczytu, ostatnia doba wg wpisu 02:43 bez zmian; pomiar w Z18 od 06:40.
+**Dowód:** `sesja napisz` doręczone 04:43, link z utm_campaign=oznaczenie-fp-ksef.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 od 06:40 (pomiar, sesje utm_campaign=oznaczenie-fp-ksef).
+
+## Strategia dobowa 2026-11-30
+
+**Wynik doby (po odsiewie):** 70 sesji / 90 odsłon (doba wcześniej 69), 7 dni 726 sesji. Źródła 24 h: b2b 21, bez odsyłacza 15, google-ads 12, chatgpt 10, youtube 4, Facebook naturalny 5, Google 2, Threads 1. Narzędzia 0 uruchomień. Lejek 7 dni: 726 sesji, 34 form_start, 3 zapytania. Search Console nie odczytane przez stratega (odczyt w Z1 o 08:40). Resend: 1 wysyłka formularza, outreach 0. Zoho: bez odpowiedzi.
+**Plan na 30.11 08:40 do 1.12 08:40:** 18 zadań (2 zmiany treści: formularz /tansze-automatyzacje, akapit pod zapytanie z GSC; reszta pomiary, indeksowanie, szkic na 7.12). Artykuł tygodnia wyszedł 30.11, następny 7.12. Outreach nadal zatrzymany.
+**Trzy najważniejsze zadania na dziś:** Z3 (formularz /tansze-automatyzacje: 35 widoków, 7 startów, 0 wysłań), Z8 (które kampanie płatne mają sesje bez form_start), Z10 (czy b2b-firmy, 80 sesji/7 dni, to ludzie czy skaner).
+**Dla Pawła:** nic nowego do zrobienia przez cykl; po Z8 (16:40) w dzienniku pojawi się lista kampanii płatnych z ≥ 15 sesjami i 0 form_start; decyzja o ich budżecie jest Pawła (panel reklam, ok. 10 min).
