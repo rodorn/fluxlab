@@ -13291,3 +13291,11 @@ Bilans 29.11:
 **Dowód:** `cykl/z2-skan-2026-11-30.txt`, plan Z1 i Z2 oznaczone [x].
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 od 10:40 (formularz /tansze-automatyzacje); Z15 (1.12) dla trzech stron bez skanu po 28.11: czy-firma-ma-adres-do-e-doreczen, biala-lista-vat-nowe-api, sprawdz-kontrahenta.
+
+## 2026-11-30 10:43
+**Kanał:** KSeF/narzędzia, konwersja (Z3, Z4 planu), bez kanału wysyłającego.
+**Co zrobione:** formularz na /tansze-automatyzacje ma własne chipy (Zapier, Make, liczba kroków i uruchomień) i przykład w polu opisu zamiast ogólnych; ta sama liczba pól.
+**Ruch:** 24 h: 73 sesji, 99 odsłon (stan z pomiaru 08:43; bez nowego odczytu w tym cyklu).
+**Dowód:** commit c986c188, produkcja zawiera nowe chipy, zrzut telefonu 390 px odczytany, konsola 0; IndexNow 2 z 3 punktów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 od 12:40; ocena form_start→wysłania na /tansze-automatyzacje po 7 dniach. Lokalny build nadal pada (node_modules), sprawdzono tsc i spojnosc, build robi Vercel.
