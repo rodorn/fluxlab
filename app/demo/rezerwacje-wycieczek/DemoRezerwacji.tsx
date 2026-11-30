@@ -14,6 +14,19 @@ const CENA_OSOBY = 4290;
 const ZALICZKA_PROC = 30;
 const PLN = (n: number) => `${n.toLocaleString("pl-PL")} zł`;
 
+type Rezerwowy = { id: number; imie: string; tel: string; osoby: number; status: "czeka" | "powiadomiony" };
+const LISTA_START: Record<number, Rezerwowy[]> = {
+  8: [],
+  15: [],
+  22: [
+    { id: 1, imie: "Anna Wiśniewska", tel: "600 111 222", osoby: 2, status: "czeka" },
+    { id: 2, imie: "Marek Zieliński", tel: "601 333 444", osoby: 1, status: "czeka" },
+    { id: 3, imie: "Ewa Lis", tel: "602 555 666", osoby: 2, status: "czeka" },
+  ],
+  29: [],
+};
+const LICZBA_OSOB = (l: Rezerwowy[]) => l.reduce((a, r) => a + r.osoby, 0);
+
 type Krok = "wybor" | "potwierdzenie" | "dokumenty" | "wyslane";
 
 export default function DemoRezerwacji() {
@@ -26,6 +39,12 @@ export default function DemoRezerwacji() {
   const [krok, setKrok] = useState<Krok>("wybor");
   const [numer, setNumer] = useState("");
   const [rez, setRez] = useState({ osoby: 0, imie: "", dzien: 8 });
+  const [lista, setLista] = useState<Record<number, Rezerwowy[]>>(LISTA_START);
+  const [rImie, setRImie] = useState("");
+  const [rTel, setRTel] = useState("");
+  const [rOsoby, setROsoby] = useState(2);
+  const [rPotw, setRPotw] = useState("");
+  const [biuroKomunikat, setBiuroKomunikat] = useState("");
 
   const kwota = rez.osoby * CENA_OSOBY;
   const zaliczka = Math.round((kwota * ZALICZKA_PROC) / 100);
@@ -39,6 +58,44 @@ export default function DemoRezerwacji() {
     setRez({ osoby, imie: imie.trim() || "Jan Kowalski", dzien });
     setNumer(`DEMO-${Math.floor(1000 + Math.random() * 9000)}`);
     setKrok("potwierdzenie");
+  }
+
+  function naListe(e: React.FormEvent) {
+    e.preventDefault();
+    zglosZdarzenie("demo_lista_rezerwowa");
+    const nowy: Rezerwowy = {
+      id: Date.now(),
+      imie: rImie.trim() || "Jan Kowalski",
+      tel: rTel.trim() || "600 000 000",
+      osoby: rOsoby,
+      status: "czeka",
+    };
+    const poz = lista[dzien].length + 1;
+    setLista((l) => ({ ...l, [dzien]: [...l[dzien], nowy] }));
+    setRPotw(`${nowy.imie}, jesteś na liście rezerwowej wyjazdu ${dzien} maja, pozycja ${poz}. Gdy zwolni się miejsce, dostaniesz SMS na numer ${nowy.tel}.`);
+    setRImie("");
+    setRTel("");
+  }
+
+  function rezygnacja(d: number, ile: number) {
+    zglosZdarzenie("demo_rezygnacja");
+    const nowe = Math.min(MIEJSCA_START, terminy[d] + ile);
+    setTerminy((t) => ({ ...t, [d]: nowe }));
+    const l = lista[d];
+    const pierwszy = l[0];
+    if (pierwszy && pierwszy.status === "czeka" && pierwszy.osoby <= nowe) {
+      setLista((x) => ({ ...x, [d]: x[d].map((r, i) => (i === 0 ? { ...r, status: "powiadomiony" } : r)) }));
+      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc. System wysłał SMS do ${pierwszy.imie} (${pierwszy.tel}): „Zwolniło się ${pierwszy.osoby} ${pierwszy.osoby === 1 ? "miejsce" : "miejsca"} na wyjazd ${d} maja, Lizbona i Sintra. Potwierdź w ciągu 24 godzin: link do rezerwacji.”`);
+    } else {
+      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc, wolnych jest teraz ${nowe}.${l.length ? " Pierwsza osoba z listy potrzebuje więcej miejsc, czeka dalej." : ""}`);
+    }
+  }
+
+  function przenies(d: number, r: Rezerwowy) {
+    zglosZdarzenie("demo_przeniesienie");
+    setTerminy((t) => ({ ...t, [d]: Math.max(0, t[d] - r.osoby) }));
+    setLista((x) => ({ ...x, [d]: x[d].filter((z) => z.id !== r.id) }));
+    setBiuroKomunikat(`Przeniesiono: ${r.imie}, ${r.osoby} ${r.osoby === 1 ? "osoba" : "osoby"}, na listę uczestników wyjazdu ${d} maja. Klient dostaje mail z kwotą zaliczki i prośbą o dokumenty.`);
   }
 
   function dalej(nast: Krok, zdarzenie: string) {
@@ -68,7 +125,7 @@ export default function DemoRezerwacji() {
       <div className="mt-5">
         <p className="text-sm font-semibold text-gray-900 dark:text-white">Wybierz termin: {MIESIAC}</p>
         <p className="text-xs text-gray-600 dark:text-gray-400">Pod datą: nazwa wycieczki i wolne miejsca z {MIEJSCA_START}.</p>
-        <p className="mt-1 flex flex-wrap gap-x-3 text-[11px] text-gray-600 dark:text-gray-400"><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-emerald-500" />dużo</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-amber-500" />ostatnie miejsca</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-gray-400" />brak miejsc</span><span>szare liczby: tego dnia nie ma wyjazdu</span></p>
+        <p className="mt-1 flex flex-wrap gap-x-3 text-[11px] text-gray-600 dark:text-gray-400"><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-emerald-500" />dużo</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-amber-500" />ostatnie miejsca</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-gray-400" />brak miejsc</span><span><i className="mr-1 inline-block rounded bg-indigo-600 px-1 text-[8px] font-bold text-white">+3 rez.</i>osoby na liście rezerwowej</span><span>szare liczby: tego dnia nie ma wyjazdu</span></p>
         <div className="mt-2 grid grid-cols-7 gap-1 text-center text-xs sm:gap-1.5">
           {DNI_TYG.map((d) => (
             <div key={d} className="py-1 text-gray-500 dark:text-gray-400">{d}</div>
@@ -84,21 +141,22 @@ export default function DemoRezerwacji() {
               );
             }
             const pelny = w === 0;
+            const rez_os = LICZBA_OSOB(lista[d] ?? []);
             const wybrany = d === dzien;
             const kol = pelny ? "bg-gray-400" : w <= 4 ? "bg-amber-500" : "bg-emerald-500";
             return (
               <button
                 key={d}
                 type="button"
-                disabled={pelny || krok !== "wybor"}
+                disabled={krok !== "wybor"}
                 aria-pressed={wybrany}
-                aria-label={`${d} maja, ${NAZWA_KROTKA}, ${pelny ? "brak miejsc" : `${w} z ${MIEJSCA_START} wolnych`}`}
+                aria-label={`${d} maja, ${NAZWA_KROTKA}, ${pelny ? `brak miejsc, na liście rezerwowej ${rez_os}` : `${w} z ${MIEJSCA_START} wolnych`}`}
                 onClick={() => setDzien(d)}
                 className={`rounded-lg border px-0.5 py-1 leading-tight transition-colors ${
-                  pelny
-                    ? "border-gray-200 bg-gray-100 text-gray-400 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-500"
-                    : wybrany
-                      ? "border-indigo-600 bg-indigo-50 text-gray-900 ring-2 ring-indigo-600 dark:bg-indigo-950 dark:text-white"
+                  wybrany
+                    ? "border-indigo-600 bg-indigo-50 text-gray-900 ring-2 ring-indigo-600 dark:bg-indigo-950 dark:text-white"
+                    : pelny
+                      ? "border-gray-300 bg-gray-100 text-gray-500 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-400"
                       : "border-gray-300 bg-white text-gray-900 hover:bg-indigo-50 dark:border-gray-700 dark:bg-gray-900 dark:text-white"
                 } ${krok !== "wybor" && !wybrany ? "opacity-60" : ""}`}
               >
@@ -108,6 +166,9 @@ export default function DemoRezerwacji() {
                   <span className={`block h-full ${kol}`} style={{ width: `${(w / MIEJSCA_START) * 100}%` }} />
                 </span>
                 <span className="block text-[10px] font-semibold">{pelny ? "brak" : `${w}/${MIEJSCA_START}`}</span>
+                {pelny && rez_os > 0 && (
+                  <span className="mt-0.5 block rounded bg-indigo-600 px-0.5 text-[9px] font-bold text-white">+{rez_os} rez.</span>
+                )}
               </button>
             );
           })}
@@ -117,7 +178,7 @@ export default function DemoRezerwacji() {
       <div className="mt-5" aria-live="polite">
         <div className="flex items-baseline justify-between text-sm">
           <span className="font-semibold text-gray-900 dark:text-white">
-            {wolne > 0 ? `Termin ${dzien} maja: wolne miejsca ${wolne} z ${MIEJSCA_START}` : "Brak wolnych miejsc"}
+            {wolne > 0 ? `Termin ${dzien} maja: wolne miejsca ${wolne} z ${MIEJSCA_START}` : `Termin ${dzien} maja: brak wolnych miejsc, na liście rezerwowej ${LICZBA_OSOB(lista[dzien])} os.`}
           </span>
           {wolne > 0 && wolne <= 4 && (
             <span className="text-amber-700 dark:text-amber-300">Ostatnie miejsca</span>
@@ -175,16 +236,67 @@ export default function DemoRezerwacji() {
       )}
 
       {krok === "wybor" && wolne === 0 && (
-        <div className="mt-6">
-          <p className="text-gray-700 dark:text-gray-300">Ten termin jest wyprzedany, wybierz inną datę w kalendarzu.</p>
+        <div className="mt-6 rounded-xl border border-indigo-300/60 dark:border-indigo-800 bg-indigo-50/60 dark:bg-indigo-950/30 p-5">
+          <h3 className="font-bold text-gray-900 dark:text-white">Ten termin jest wyprzedany</h3>
+          <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+            Zapisz się na listę rezerwową. Gdy ktoś zrezygnuje, pierwsza osoba z listy dostaje SMS z propozycją miejsca.
+          </p>
+          {rPotw ? (
+            <div className="mt-3 rounded-lg bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-300/60 dark:border-emerald-800 p-3 text-sm text-gray-900 dark:text-white" role="status">
+              {rPotw}
+            </div>
+          ) : null}
+          <form onSubmit={naListe} className="mt-4 grid gap-4 sm:grid-cols-2">
+            <label className="text-sm font-medium text-gray-900 dark:text-white">
+              Imię i nazwisko
+              <input
+                value={rImie}
+                onChange={(e) => setRImie(e.target.value)}
+                placeholder="Jan Kowalski"
+                className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-base"
+              />
+            </label>
+            <label className="text-sm font-medium text-gray-900 dark:text-white">
+              Telefon
+              <input
+                type="tel"
+                value={rTel}
+                onChange={(e) => setRTel(e.target.value)}
+                placeholder="600 100 200"
+                className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-base"
+              />
+            </label>
+            <label className="text-sm font-medium text-gray-900 dark:text-white">
+              Liczba osób
+              <select
+                value={rOsoby}
+                onChange={(e) => setROsoby(Number(e.target.value))}
+                className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-3 py-2 text-base"
+              >
+                {[1, 2, 3, 4].map((n) => (
+                  <option key={n} value={n}>
+                    {n}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <div className="flex items-end">
+              <button type="submit" className="btn-primary w-full sm:w-auto">
+                Zapisz na listę rezerwową
+              </button>
+            </div>
+          </form>
           <button
             type="button"
             onClick={() => {
               setTerminy(TERMINY_START);
+              setLista(LISTA_START);
+              setRPotw("");
+              setBiuroKomunikat("");
               setDzien(8);
               od_nowa();
             }}
-            className="mt-3 text-sm font-semibold text-indigo-600 dark:text-indigo-400 underline"
+            className="mt-4 text-sm font-semibold text-indigo-600 dark:text-indigo-400 underline"
           >
             Zacznij demo od nowa (przywróć wszystkie terminy)
           </button>
@@ -258,6 +370,68 @@ export default function DemoRezerwacji() {
           </button>
         </div>
       )}
+
+      <div className="mt-8 rounded-xl border border-gray-300 dark:border-gray-700 p-5">
+        <h3 className="font-bold text-gray-900 dark:text-white">Widok biura: wyjazdy i listy rezerwowe</h3>
+        <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
+          Tak widzi to pracownik biura. Przycisk „Klient rezygnuje” pokazuje, co dzieje się, gdy ktoś odwoła wyjazd.
+        </p>
+        {biuroKomunikat && (
+          <p className="mt-3 rounded-lg bg-amber-50 dark:bg-amber-950/30 border border-amber-300/60 dark:border-amber-800 p-3 text-sm text-gray-900 dark:text-white" role="status">
+            {biuroKomunikat}
+          </p>
+        )}
+        <ul className="mt-3 space-y-3">
+          {Object.keys(TERMINY_START)
+            .map(Number)
+            .map((d) => {
+              const l = lista[d] ?? [];
+              const zajete = MIEJSCA_START - terminy[d];
+              return (
+                <li key={d} className="rounded-lg bg-gray-100 dark:bg-gray-900 p-3 text-sm">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-semibold text-gray-900 dark:text-white">
+                      Wyjazd {d} maja: zajęte {zajete}/{MIEJSCA_START}
+                    </span>
+                    <button
+                      type="button"
+                      disabled={zajete < 2}
+                      onClick={() => rezygnacja(d, 2)}
+                      className="rounded-lg border border-gray-400 dark:border-gray-600 px-3 py-1 text-xs font-semibold text-gray-900 dark:text-white disabled:opacity-40"
+                    >
+                      Klient rezygnuje (2 os.)
+                    </button>
+                  </div>
+                  {l.length === 0 ? (
+                    <p className="mt-2 text-xs text-gray-600 dark:text-gray-400">Lista rezerwowa pusta.</p>
+                  ) : (
+                    <ol className="mt-2 space-y-1.5">
+                      {l.map((r, i) => (
+                        <li key={r.id} className="flex flex-wrap items-center justify-between gap-2 rounded-md bg-white dark:bg-gray-800 px-2 py-1.5">
+                          <span className="text-gray-900 dark:text-white">
+                            {i + 1}. {r.imie}, {r.osoby} os., {r.tel}
+                            {r.status === "powiadomiony" && (
+                              <span className="ml-2 rounded bg-emerald-600 px-1.5 py-0.5 text-[10px] font-bold text-white">SMS wysłany</span>
+                            )}
+                          </span>
+                          {r.status === "powiadomiony" && (
+                            <button
+                              type="button"
+                              onClick={() => przenies(d, r)}
+                              className="btn-primary !px-3 !py-1 text-xs"
+                            >
+                              Przenieś na listę uczestników
+                            </button>
+                          )}
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                </li>
+              );
+            })}
+        </ul>
+      </div>
     </div>
   );
 }
