@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const MIEJSCA_START = 12;
@@ -31,6 +31,9 @@ const ZAKRYJ = (t: string) => {
 };
 const LICZBA_OSOB = (l: Rezerwowy[]) => l.reduce((a, r) => a + r.osoby, 0);
 
+const KLUCZ_TRYB = "demo_rez_tryb";
+const KLUCZ_WIDOK = "demo_rez_widok";
+
 type Krok = "wybor" | "potwierdzenie" | "dokumenty" | "wyslane";
 
 export default function DemoRezerwacji() {
@@ -49,6 +52,35 @@ export default function DemoRezerwacji() {
   const [rOsoby, setROsoby] = useState(2);
   const [rPotw, setRPotw] = useState("");
   const [biuroKomunikat, setBiuroKomunikat] = useState("");
+  const [ciemny, setCiemny] = useState(false);
+  const [widok, setWidok] = useState<"klient" | "biuro">("klient");
+
+  useEffect(() => {
+    let t = "jasny";
+    try {
+      t = localStorage.getItem(KLUCZ_TRYB) === "ciemny" ? "ciemny" : "jasny";
+      if (localStorage.getItem(KLUCZ_WIDOK) === "biuro") setWidok("biuro");
+    } catch {}
+    setCiemny(t === "ciemny");
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("dark", ciemny);
+  }, [ciemny]);
+
+  function ustawTryb(c: boolean) {
+    setCiemny(c);
+    try {
+      localStorage.setItem(KLUCZ_TRYB, c ? "ciemny" : "jasny");
+    } catch {}
+  }
+
+  function ustawWidok(w: "klient" | "biuro") {
+    setWidok(w);
+    try {
+      localStorage.setItem(KLUCZ_WIDOK, w);
+    } catch {}
+  }
 
   const kwota = rez.osoby * CENA_OSOBY;
   const zaliczka = Math.round((kwota * ZALICZKA_PROC) / 100);
@@ -119,6 +151,20 @@ export default function DemoRezerwacji() {
       <p className="inline-block rounded-full bg-amber-100 dark:bg-amber-900/40 px-3 py-1 text-xs font-semibold text-amber-800 dark:text-amber-200">
         Demo: wycieczka, ceny i dane są przykładowe
       </p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {([
+          ["Jasny", "Ciemny", !ciemny, (v: boolean) => ustawTryb(!v), "Tryb"],
+          ["Widok klienta", "Widok biura", widok === "klient", (v: boolean) => ustawWidok(v ? "klient" : "biuro"), "Widok"],
+        ] as const).map(([a, b, lewy, zmien, nazwa]) => (
+          <div key={nazwa} role="group" aria-label={nazwa} className="inline-flex overflow-hidden rounded-lg border border-gray-300 dark:border-gray-600 text-xs font-semibold">
+            <button type="button" aria-pressed={lewy} onClick={() => zmien(true)} className={`px-3 py-1.5 ${lewy ? "bg-indigo-600 text-white" : "bg-white text-gray-900 dark:bg-gray-900 dark:text-white"}`}>{a}</button>
+            <button type="button" aria-pressed={!lewy} onClick={() => zmien(false)} className={`px-3 py-1.5 ${!lewy ? "bg-indigo-600 text-white" : "bg-white text-gray-900 dark:bg-gray-900 dark:text-white"}`}>{b}</button>
+          </div>
+        ))}
+      </div>
+
+      {widok === "klient" && (
+      <>
       <h2 className="mt-3 text-xl font-bold text-gray-900 dark:text-white">
         Przykładowa wycieczka: Lizbona i Sintra, 7 dni
       </h2>
@@ -374,8 +420,11 @@ export default function DemoRezerwacji() {
           </button>
         </div>
       )}
+      </>
+      )}
 
-      <div className="mt-8 rounded-xl border border-gray-300 dark:border-gray-700 p-5">
+      {widok === "biuro" && (
+      <div className="mt-5 rounded-xl border border-gray-300 dark:border-gray-700 p-5">
         <p className="mb-3 flex items-start gap-2 rounded-lg bg-gray-900 px-3 py-2 text-sm font-semibold text-white dark:bg-gray-100 dark:text-gray-900">
           <svg aria-hidden="true" viewBox="0 0 24 24" className="mt-0.5 h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
           <span>Panel biura, dostęp po zalogowaniu. Klienci tego nie widzą.</span>
@@ -440,6 +489,7 @@ export default function DemoRezerwacji() {
             })}
         </ul>
       </div>
+      )}
     </div>
   );
 }
