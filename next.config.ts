@@ -310,6 +310,12 @@ const nextConfig: NextConfig = {
         destination: "/ksef-integracja",
         permanent: false,
       },
+      // 30.11: /naleznosci zwracalo 404 (FL_marketing), strona jest pod dluzszym adresem.
+      {
+        source: "/naleznosci",
+        destination: "/naleznosci-i-przeterminowane-faktury",
+        permanent: false,
+      },
       // Facebook skleja link z kolejnym slowem posta (21.11: /narzedziaprzepisanie
       // i /narzedziaspotkań z m.facebook.com konczyly sie 404).
       {

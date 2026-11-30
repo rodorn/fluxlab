@@ -25,6 +25,7 @@ export default function Page() {
       h1="Masz wizytówkę w Google, a nie masz strony?"
       lead="Podajesz nazwę firmy i miasto albo link do Map Google. Pobieramy publiczne dane Twojej wizytówki i w kilka minut po płatności wysyłamy adres strony: opis, adres, godziny otwarcia, telefon, mapa i opinie klientów. Strona działa 30 dni, potem ją przedłużasz albo nie."
       ctaLabel="Zbuduj stronę"
+      cena="99 zł netto"
       ctaNote="99 zł netto, jednorazowo, 30 dni działania"
       checks={[
         {
