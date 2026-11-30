@@ -13274,3 +13274,20 @@ Bilans 29.11:
 **Plan na 30.11 08:40 do 1.12 08:40:** 18 zadań (2 zmiany treści: formularz /tansze-automatyzacje, akapit pod zapytanie z GSC; reszta pomiary, indeksowanie, szkic na 7.12). Artykuł tygodnia wyszedł 30.11, następny 7.12. Outreach nadal zatrzymany.
 **Trzy najważniejsze zadania na dziś:** Z3 (formularz /tansze-automatyzacje: 35 widoków, 7 startów, 0 wysłań), Z8 (które kampanie płatne mają sesje bez form_start), Z10 (czy b2b-firmy, 80 sesji/7 dni, to ludzie czy skaner).
 **Dla Pawła:** nic nowego do zrobienia przez cykl; po Z8 (16:40) w dzienniku pojawi się lista kampanii płatnych z ≥ 15 sesjami i 0 form_start; decyzja o ich budżecie jest Pawła (panel reklam, ok. 10 min).
+
+## 2026-11-30 06:43
+**Kanał:** brak, czekam na Z1 o 08:40.
+**Co zrobione:** nic, plan 30.11 obowiązuje od 08:40, a pierwsze zadanie (Z1) ma „nie wcześniej niż 08:40”.
+**Ruch:** 24 h: 71 sesji, 91 odsłon (b2b 21, bez odsyłacza 15, google-ads 12, chatgpt 9+1, youtube 4, Google 3, Facebook 5, Threads 1, useme.com 1). 7 dni: 724 sesje, 890 odsłon. Wyjścia do grupy KSeF: 0 w 24 h, 1 w 7 dni.
+**Dowód:** `python3 cykl/pomiar-kanalow.py` 30.11 06:43.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 od 08:40, potem Z2 (08:40), Z3 (10:40).
+<!-- WYSLANO 2026-11-30 07:04 -->
+
+## 2026-11-30 08:43
+**Kanał:** pomiar (Z1, Z2 planu), bez kanału wysyłającego.
+**Co zrobione:** pomiar poranka z GSC i skan czterech stron po zmianach z 28.11, wyniki w `cykl/z2-skan-2026-11-30.txt`.
+**Ruch:** 24 h: 73 sesji, 99 odsłon (b2b 21, bez odsyłacza 19, google-ads 13, chatgpt 9+1, Google 4, Facebook 6, youtube 2, Threads 1, useme 1). 7 dni: 728 sesji, 894 odsłon. GSC 7 dni: 35 kliknięć, 2,28 tys. wyświetleń; 28 dni: 148 kliknięć, 6,67 tys. Indeks 194 zindeksowane, 448 nie; mapa 280 adresów, Sukces. Wyjścia do grupy KSeF: 0 w 24 h, 1 w 7 dni. Werdykt X: 0 sesji w 7 dni, wyłączyć z planu.
+**Dowód:** `cykl/z2-skan-2026-11-30.txt`, plan Z1 i Z2 oznaczone [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 od 10:40 (formularz /tansze-automatyzacje); Z15 (1.12) dla trzech stron bez skanu po 28.11: czy-firma-ma-adres-do-e-doreczen, biala-lista-vat-nowe-api, sprawdz-kontrahenta.
