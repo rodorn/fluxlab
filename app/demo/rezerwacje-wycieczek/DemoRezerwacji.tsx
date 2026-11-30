@@ -25,10 +25,6 @@ const LISTA_START: Record<number, Rezerwowy[]> = {
   ],
   29: [],
 };
-const ZAKRYJ = (t: string) => {
-  const c = t.replace(/\D/g, "");
-  return c.length >= 6 ? `${c.slice(0, 3)} *** ${c.slice(-3)}` : "*** ***";
-};
 const LICZBA_OSOB = (l: Rezerwowy[]) => l.reduce((a, r) => a + r.osoby, 0);
 
 const KLUCZ_TRYB = "demo_rez_tryb";
@@ -121,7 +117,7 @@ export default function DemoRezerwacji() {
     const pierwszy = l[0];
     if (pierwszy && pierwszy.status === "czeka" && pierwszy.osoby <= nowe) {
       setLista((x) => ({ ...x, [d]: x[d].map((r, i) => (i === 0 ? { ...r, status: "powiadomiony" } : r)) }));
-      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc. System wysłał SMS do ${pierwszy.imie} (${ZAKRYJ(pierwszy.tel)}): „Zwolniło się ${pierwszy.osoby} ${pierwszy.osoby === 1 ? "miejsce" : "miejsca"} na wyjazd ${d} maja, Lizbona i Sintra. Potwierdź w ciągu 24 godzin: link do rezerwacji.”`);
+      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc. System wysłał SMS do ${pierwszy.imie} (${pierwszy.tel}): „Zwolniło się ${pierwszy.osoby} ${pierwszy.osoby === 1 ? "miejsce" : "miejsca"} na wyjazd ${d} maja, Lizbona i Sintra. Potwierdź w ciągu 24 godzin: link do rezerwacji.”`);
     } else {
       setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc, wolnych jest teraz ${nowe}.${l.length ? " Pierwsza osoba z listy potrzebuje więcej miejsc, czeka dalej." : ""}`);
     }
@@ -466,7 +462,7 @@ export default function DemoRezerwacji() {
                       {l.map((r, i) => (
                         <li key={r.id} className="flex flex-wrap items-center justify-between gap-2 rounded-md bg-white dark:bg-gray-800 px-2 py-1.5">
                           <span className="text-gray-900 dark:text-white">
-                            {i + 1}. {r.imie}, {r.osoby} os., {ZAKRYJ(r.tel)}
+                            {i + 1}. {r.imie}, {r.osoby} os., {r.tel}
                             {r.status === "powiadomiony" && (
                               <span className="ml-2 rounded bg-emerald-600 px-1.5 py-0.5 text-[10px] font-bold text-white">SMS wysłany</span>
                             )}
