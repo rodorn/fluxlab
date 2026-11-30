@@ -25,6 +25,10 @@ const LISTA_START: Record<number, Rezerwowy[]> = {
   ],
   29: [],
 };
+const ZAKRYJ = (t: string) => {
+  const c = t.replace(/\D/g, "");
+  return c.length >= 6 ? `${c.slice(0, 3)} *** ${c.slice(-3)}` : "*** ***";
+};
 const LICZBA_OSOB = (l: Rezerwowy[]) => l.reduce((a, r) => a + r.osoby, 0);
 
 type Krok = "wybor" | "potwierdzenie" | "dokumenty" | "wyslane";
@@ -72,7 +76,7 @@ export default function DemoRezerwacji() {
     };
     const poz = lista[dzien].length + 1;
     setLista((l) => ({ ...l, [dzien]: [...l[dzien], nowy] }));
-    setRPotw(`${nowy.imie}, jesteś na liście rezerwowej wyjazdu ${dzien} maja, pozycja ${poz}. Gdy zwolni się miejsce, dostaniesz SMS na numer ${nowy.tel}.`);
+    setRPotw(`Jesteś ${poz}. na liście rezerwowej wyjazdu ${dzien} maja, damy znać SMS-em.`);
     setRImie("");
     setRTel("");
   }
@@ -85,7 +89,7 @@ export default function DemoRezerwacji() {
     const pierwszy = l[0];
     if (pierwszy && pierwszy.status === "czeka" && pierwszy.osoby <= nowe) {
       setLista((x) => ({ ...x, [d]: x[d].map((r, i) => (i === 0 ? { ...r, status: "powiadomiony" } : r)) }));
-      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc. System wysłał SMS do ${pierwszy.imie} (${pierwszy.tel}): „Zwolniło się ${pierwszy.osoby} ${pierwszy.osoby === 1 ? "miejsce" : "miejsca"} na wyjazd ${d} maja, Lizbona i Sintra. Potwierdź w ciągu 24 godzin: link do rezerwacji.”`);
+      setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc. System wysłał SMS do ${pierwszy.imie} (${ZAKRYJ(pierwszy.tel)}): „Zwolniło się ${pierwszy.osoby} ${pierwszy.osoby === 1 ? "miejsce" : "miejsca"} na wyjazd ${d} maja, Lizbona i Sintra. Potwierdź w ciągu 24 godzin: link do rezerwacji.”`);
     } else {
       setBiuroKomunikat(`Wyjazd ${d} maja: klient zrezygnował z ${ile} miejsc, wolnych jest teraz ${nowe}.${l.length ? " Pierwsza osoba z listy potrzebuje więcej miejsc, czeka dalej." : ""}`);
     }
@@ -372,6 +376,10 @@ export default function DemoRezerwacji() {
       )}
 
       <div className="mt-8 rounded-xl border border-gray-300 dark:border-gray-700 p-5">
+        <p className="mb-3 flex items-start gap-2 rounded-lg bg-gray-900 px-3 py-2 text-sm font-semibold text-white dark:bg-gray-100 dark:text-gray-900">
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="mt-0.5 h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
+          <span>Panel biura, dostęp po zalogowaniu. Klienci tego nie widzą.</span>
+        </p>
         <h3 className="font-bold text-gray-900 dark:text-white">Widok biura: wyjazdy i listy rezerwowe</h3>
         <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
           Tak widzi to pracownik biura. Przycisk „Klient rezygnuje” pokazuje, co dzieje się, gdy ktoś odwoła wyjazd.
@@ -409,7 +417,7 @@ export default function DemoRezerwacji() {
                       {l.map((r, i) => (
                         <li key={r.id} className="flex flex-wrap items-center justify-between gap-2 rounded-md bg-white dark:bg-gray-800 px-2 py-1.5">
                           <span className="text-gray-900 dark:text-white">
-                            {i + 1}. {r.imie}, {r.osoby} os., {r.tel}
+                            {i + 1}. {r.imie}, {r.osoby} os., {ZAKRYJ(r.tel)}
                             {r.status === "powiadomiony" && (
                               <span className="ml-2 rounded bg-emerald-600 px-1.5 py-0.5 text-[10px] font-bold text-white">SMS wysłany</span>
                             )}
