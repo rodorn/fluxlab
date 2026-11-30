@@ -42,6 +42,8 @@ interface Props {
   h1?: boolean;
   /** Dodatkowe, nieobowiązkowe pole tekstowe, wysyłane jako „skala”. */
   pole?: { etykieta: string; placeholder: string };
+  /** Własne chipy i przykład w polu opisu zamiast ogólnych. */
+  opis?: { podpowiedzi: string[]; placeholder: string };
   /** Treść pod wstępem, przed formularzem (pole oddzwonienia na telefonie). */
   poWstepie?: React.ReactNode;
 }
@@ -56,6 +58,7 @@ export default function LandingForm({
   microCopy,
   h1 = false,
   pole,
+  opis,
   poWstepie,
 }: Props) {
   const Naglowek = h1 ? "h1" : "h2";
@@ -295,11 +298,13 @@ export default function LandingForm({
             rows={3}
             required
             maxLength={1000}
-            placeholder="Jedno zdanie, np. „strona dla firmy budowlanej”"
+            placeholder={
+              opis?.placeholder ?? "Jedno zdanie, np. „strona dla firmy budowlanej”"
+            }
             className={inputClass}
           />
           <div className="mt-2 flex flex-wrap gap-2">
-            {PODPOWIEDZI.map((p) => (
+            {(opis?.podpowiedzi ?? PODPOWIEDZI).map((p) => (
               <button
                 key={p}
                 type="button"

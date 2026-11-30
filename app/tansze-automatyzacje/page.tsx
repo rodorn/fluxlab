@@ -105,6 +105,10 @@ export default function Page() {
       formHeading="Zamów przeniesienie automatyzacji"
       formIntro="Napisz, z czego korzystasz i ile masz scenariuszy. Odeślemy wycenę i opinię, czy migracja ma sens."
       submitLabel="Zamawiam wycenę"
+      opisFormularza={{
+        placeholder: "np. Zapier, 5 kroków, 3 000 uruchomień miesięcznie",
+        podpowiedzi: ["Zapier", "Make", "Ponad 5 kroków", "Ponad 1 000 uruchomień", "Nie wiem, ile kroków"],
+      }}
       microCopy="Do wyceny nie potrzebujemy dostępów, wystarczy opis scenariuszy."
       serviceName="Migracja automatyzacji na własny serwer"
       serviceDesc="Przeniesienie istniejących scenariuszy z usług rozliczanych za każdy krok na własną instancję n8n, wraz z utrzymaniem serwera. Od 790 zł."

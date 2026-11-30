@@ -71,6 +71,7 @@ export interface ProductLandingProps {
   microCopy: string;
   /** Dodatkowe pole formularza, np. liczba pism miesięcznie. */
   poleFormularza?: { etykieta: string; placeholder: string };
+  opisFormularza?: { podpowiedzi: string[]; placeholder: string };
   /** Domyślna forma kontaktu w formularzu. */
   serviceName: string;
   serviceDesc: string;
@@ -393,6 +394,7 @@ export default function ProductLanding(p: ProductLandingProps) {
               submitLabel={p.submitLabel}
               microCopy={p.microCopy}
               pole={p.poleFormularza}
+              opis={p.opisFormularza}
             />
             {p.poFormularzu && <div className="mt-8">{p.poFormularzu}</div>}
           </div>
