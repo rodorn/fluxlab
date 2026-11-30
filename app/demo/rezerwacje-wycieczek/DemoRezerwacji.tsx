@@ -7,6 +7,7 @@ const MIEJSCA_START = 12;
 const MIESIAC = "maj 2027";
 const PRZESUNIECIE = 5;
 const DNI_MIESIACA = 31;
+const NAZWA_KROTKA = "Lizbona";
 const DNI_TYG = ["pon", "wt", "śr", "czw", "pt", "sob", "ndz"];
 const TERMINY_START: Record<number, number> = { 8: 12, 15: 4, 22: 0, 29: 9 };
 const CENA_OSOBY = 4290;
@@ -66,7 +67,8 @@ export default function DemoRezerwacji() {
 
       <div className="mt-5">
         <p className="text-sm font-semibold text-gray-900 dark:text-white">Wybierz termin: {MIESIAC}</p>
-        <p className="text-xs text-gray-600 dark:text-gray-400">Pod datą: liczba wolnych miejsc z {MIEJSCA_START}.</p>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Pod datą: nazwa wycieczki i wolne miejsca z {MIEJSCA_START}.</p>
+        <p className="mt-1 flex flex-wrap gap-x-3 text-[11px] text-gray-600 dark:text-gray-400"><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-emerald-500" />dużo</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-amber-500" />ostatnie miejsca</span><span><i className="mr-1 inline-block h-2 w-2 rounded-full bg-gray-400" />brak miejsc</span><span>szare liczby: tego dnia nie ma wyjazdu</span></p>
         <div className="mt-2 grid grid-cols-7 gap-1 text-center text-xs sm:gap-1.5">
           {DNI_TYG.map((d) => (
             <div key={d} className="py-1 text-gray-500 dark:text-gray-400">{d}</div>
@@ -83,23 +85,29 @@ export default function DemoRezerwacji() {
             }
             const pelny = w === 0;
             const wybrany = d === dzien;
+            const kol = pelny ? "bg-gray-400" : w <= 4 ? "bg-amber-500" : "bg-emerald-500";
             return (
               <button
                 key={d}
                 type="button"
                 disabled={pelny || krok !== "wybor"}
                 aria-pressed={wybrany}
+                aria-label={`${d} maja, ${NAZWA_KROTKA}, ${pelny ? "brak miejsc" : `${w} z ${MIEJSCA_START} wolnych`}`}
                 onClick={() => setDzien(d)}
-                className={`rounded-lg border px-0 py-1.5 leading-tight transition-colors ${
+                className={`rounded-lg border px-0.5 py-1 leading-tight transition-colors ${
                   pelny
-                    ? "border-gray-200 bg-gray-100 text-gray-400 line-through dark:border-gray-800 dark:bg-gray-900 dark:text-gray-600"
+                    ? "border-gray-200 bg-gray-100 text-gray-400 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-500"
                     : wybrany
-                      ? "border-indigo-600 bg-indigo-600 text-white"
-                      : "border-indigo-300 bg-white text-gray-900 hover:bg-indigo-50 dark:border-indigo-700 dark:bg-gray-900 dark:text-white"
+                      ? "border-indigo-600 bg-indigo-50 text-gray-900 ring-2 ring-indigo-600 dark:bg-indigo-950 dark:text-white"
+                      : "border-gray-300 bg-white text-gray-900 hover:bg-indigo-50 dark:border-gray-700 dark:bg-gray-900 dark:text-white"
                 } ${krok !== "wybor" && !wybrany ? "opacity-60" : ""}`}
               >
-                <span className="block text-sm font-semibold">{d}</span>
-                <span className="block text-[10px]">{pelny ? "pełny" : `${w} z ${MIEJSCA_START}`}</span>
+                <span className="block text-sm font-bold">{d}</span>
+                <span className="block truncate text-[8px] text-gray-600 dark:text-gray-400">{NAZWA_KROTKA}</span>
+                <span className="mx-auto mt-0.5 block h-1.5 w-full overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+                  <span className={`block h-full ${kol}`} style={{ width: `${(w / MIEJSCA_START) * 100}%` }} />
+                </span>
+                <span className="block text-[10px] font-semibold">{pelny ? "brak" : `${w}/${MIEJSCA_START}`}</span>
               </button>
             );
           })}
