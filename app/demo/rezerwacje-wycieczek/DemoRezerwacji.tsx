@@ -66,6 +66,7 @@ export default function DemoRezerwacji() {
 
       <div className="mt-5">
         <p className="text-sm font-semibold text-gray-900 dark:text-white">Wybierz termin: {MIESIAC}</p>
+        <p className="text-xs text-gray-600 dark:text-gray-400">Pod datą: liczba wolnych miejsc z {MIEJSCA_START}.</p>
         <div className="mt-2 grid grid-cols-7 gap-1 text-center text-xs sm:gap-1.5">
           {DNI_TYG.map((d) => (
             <div key={d} className="py-1 text-gray-500 dark:text-gray-400">{d}</div>
@@ -98,7 +99,7 @@ export default function DemoRezerwacji() {
                 } ${krok !== "wybor" && !wybrany ? "opacity-60" : ""}`}
               >
                 <span className="block text-sm font-semibold">{d}</span>
-                <span className="block text-[10px]">{pelny ? "pełny" : `${w} wolnych`}</span>
+                <span className="block text-[10px]">{pelny ? "pełny" : `${w} z ${MIEJSCA_START}`}</span>
               </button>
             );
           })}
