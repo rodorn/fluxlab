@@ -67,18 +67,21 @@ export default function AutomatyzacjaRaportowania() {
     <>
       <Header />
       <main className="pt-16">
-        <Breadcrumbs href="/automatyzacja-raportowania" items={[{ label: "Automatyzacja raportowania" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-raportowania"
+          items={[{ label: "Automatyzacja raportowania" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Usługa</p>
-            <h1 className="h1-strony mb-6">
-              Automatyzacja raportowania
-            </h1>
+            <h1 className="h1-strony mb-6">Automatyzacja raportowania</h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Dane z różnych źródeł zbierają się same, a raport przychodzi o
-              stałej porze. Jedno źródło od 790 zł.
+              Automatyzacja raportowania to scenariusz, który sam pobiera dane z
+              CRM, faktur i reklam i składa je w jeden raport o stałej porze,
+              bez przeklejania do arkusza. Wdrożenie jednego źródła kosztuje od
+              790 zł.
             </p>
             <div data-poza-reklama="">
               <a href="#sekcje" className="btn-primary">
@@ -99,12 +102,10 @@ export default function AutomatyzacjaRaportowania() {
                 content: (
                   <section className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-3">
-                        Ile to kosztuje
-                      </h2>
+                      <h2 className="h2-sekcji mb-3">Ile to kosztuje</h2>
                       <p className="text-gray-600 dark:text-gray-300 mb-8">
-                        Zaznacz, co u Ciebie występuje, a zobaczysz zakres
-                        ceny od razu.
+                        Zaznacz, co u Ciebie występuje, a zobaczysz zakres ceny
+                        od razu.
                       </p>
                       <ZakresWyceny wycena={WYCENA_RAPORTOWANIE} />
                     </div>
@@ -116,9 +117,7 @@ export default function AutomatyzacjaRaportowania() {
                 content: (
                   <section className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-8">
-                        Co automatyzujemy
-                      </h2>
+                      <h2 className="h2-sekcji mb-8">Co automatyzujemy</h2>
                       <ul className="grid gap-4">
                         {useCases.map((item) => (
                           <li
@@ -138,9 +137,7 @@ export default function AutomatyzacjaRaportowania() {
                 content: (
                   <section className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-8">
-                        Najczęstsze pytania
-                      </h2>
+                      <h2 className="h2-sekcji mb-8">Najczęstsze pytania</h2>
                       <div className="space-y-4">
                         {faqs.map((faq) => (
                           <details
@@ -191,7 +188,7 @@ export default function AutomatyzacjaRaportowania() {
             ]}
           />
         </div>
-      <CTA naglowek="Sprawdź, czy Twój raport może składać się sam" />
+        <CTA naglowek="Sprawdź, czy Twój raport może składać się sam" />
       </main>
 
       {/* Service Schema */}
