@@ -13315,3 +13315,98 @@ Bilans 29.11:
 **Dowód:** commit 3d5d37c1, produkcja zawiera nowy akapit (curl), IndexNow 2 z 3 (Yandex, Naver), Bing „URLs submitted today 1”. Lokalny build nadal pada, tsc bez błędów, spojnosc ma te same uwagi przed i po zmianie (inne pliki).
 **Dla Pawła:** nic.
 **Zostało otwarte:** w planie brak otwartych zadań; ocena pozycji i kliknięć dla „automatyzacja raportowania” w GSC po 3-7 dniach (4-7.12).
+<!-- WYSLANO 2026-11-30 15:11 -->
+
+## 2026-11-30 16:43
+**Kanał:** pomiar kanałów płatnych (Z8 i Z9 planu).
+**Co zrobione:** zmierzone reklamy (google-ads, fb-ads) i płatne wejścia z ChatGPT za 7 dni po odsiewie; zapisane `cykl/z8-reklamy-2026-11-30.txt` i `cykl/z9-chatgpt-2026-11-30.txt`.
+**Ruch:** licznik po odsiewie, 7 dni: reklamy 177 sesji, 58 aktywnych 10 s, 14 form_start, 1 zapytanie (google-ads fluxcrm); najwięcej: fb-ads automatyzacje 51 (6 form_start), google-ads 24472439947 47 (1 form_start), google-ads e-doreczenia 30 (6 form_start). ChatGPT płatne 71 sesji, 25% aktywnych, 4 form_start, werdykt „odbijają się” (n8n-firma 27 sesji, 0 form_start). Koszt: brak danych.
+**Dowód:** pliki jak wyżej, Z8 i Z9 oznaczone [x] w planie.
+**Dla Pawła:** kampanie z ≥ 15 sesjami i 0 form_start: brak. Najsłabsze: google-ads 24472439947 (47 sesji, 1 form_start na /ksef-integracja-erp) i chatgpt n8n-firma (27 sesji, 0 form_start, 4 aktywne); decyzja o budżecie jest Pawła.
+**Zostało otwarte:** w planie brak otwartych zadań; ocena „automatyzacja raportowania” w GSC 4-7.12.
+
+## 2026-11-30 18:52
+**Kanał:** pomiar kanałów (Z10 planu, b2b-firmy).
+**Co zrobione:** zmierzone b2b / b2b-firmy za 7 dni; werdykt „ludzie”, bez zmian w odsiewie.
+**Ruch:** b2b-firmy 141 sesji, po odsiewie 91, aktywnych 10 s 72 (79%), przewinięcie 50% 20, druga strona 13, form_start 1, leadów 0; wejście zawsze na stronie głównej, 100 z 141 wejść między 6 a 11 rano, brak serii o stałej minucie.
+**Dowód:** `cykl/z10-b2b-2026-11-30.txt`, Z10 oznaczone [x] w planie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 (useme/zleca), potem zadania od 20:40; luka: 9 osób widzi formularz, 1 zaczyna, 0 wysyła.
+
+## 2026-11-30 18:58
+**Kanał:** pomiar kanałów (Z11 planu, useme i zleca).
+**Co zrobione:** zmierzone wejścia z useme.com i zleca.pl za 7 dni; werdykt „link do utrzymania”.
+**Ruch:** useme.com 12 sesji po odsiewie (11 na /realizacje, 1 na /audyt-strony), 8 aktywnych 10 s, 0 form_start; zleca.pl 1 sesja, aktywna. W repo ani w fluxlab-meta nie ma śladu własnego linku, profil jest poza repo.
+**Dowód:** Z11 oznaczone [x] w planie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 i Z13 od 20:40, Z14 od 22:40, dalej 1.12.
+
+Bilans 30.11 (od 00:00 do 20:45, po odsiewie pomiar-kanalow):
+
+| Kanał | 30.11 | 29.11 |
+|---|---|---|
+| Ludzie (sesje / odsłony) | 107 / 148 | 70 / 88 |
+| fb-ads | 0 | 0 |
+| fb (kampanie z id) | 1 (www.facebook.com 698 → /strefa-wiedzy/monitoring-konkurencji-co-sprawdzac) | 1 |
+| www.google.com | 19 (biala-lista-vat-nowe-api 7, czy-firma-ma-adres-do-e-doreczen 5, / 2, /kontakt 1, reszta 4 po 1) | 4 (wszystkie → /) |
+| www.bing.com | 1 (→ biala-lista-vat-nowe-api) | 0 |
+| google-ads | 15 (24472439947 9 i 24533980454 1 → /ksef-integracja-erp, e-doreczenia 2, 24456876167 → /wdrozenie-n8n-cena) | 12 |
+| chatgpt płatne / naturalne | 10 (crm-firma 5, n8n-firma 4, ksef-test2 1) / 2 (→ kiedy-odliczyc-vat-z-faktury-ksef) | 9 / 1 |
+| Facebook naturalny / Instagram | 8 (www 4, m 2, facebook/profil 1 → /narzedzia) / 1 (bio → /narzedzia) | 4 / 0 |
+| YouTube | 0 | 4 |
+| b2b (b2b-firmy) | 25 (wszystkie → /) | 20 |
+| useme.com | 3 (wszystkie → /realizacje) | 1 |
+| Bez odsyłacza | 24 (/ 16, /demo/rezerwacje-wycieczek 4, /realizacje 2, /audyt-strony 1) | 13 |
+| Uruchomienia narzędzi | 3 (demo rezerwacji 2, kalkulator-zus 1) | 1 |
+| form_start / lead_* | 1 (/wlasny-crm) / 0 | 0 / 0 |
+| Pobrania PDF | 2 (checklista-ksef-2027, ebook-ksef-2027-w-firmie) | 6 |
+| Sesje z utm_campaign=proforma-ksef | 0 | 0 |
+
+Wniosek: Google naturalny wzrósł z 4 do 19 sesji, a prawie wszystkie wejścia idą na dwa artykuły ze skanu po 28.11 (biala-lista-vat-nowe-api, czy-firma-ma-adres-do-e-doreczen), nie na stronę główną.
+
+## 2026-11-30 21:05
+**Kanał:** 3 (KSeF jako magnes) i 2 (treść pod pytania do asystentów), zadania Z12 i Z13 z planu.
+**Co zrobione:** Bilans 30.11 w dzienniku; przygotowany szkic wpisu na 7.12 (numer KSeF w przelewie, kąt: księgowość i płatność zbiorcza) z zapytaniami GSC i faktami z gov.pl, bez publikacji.
+**Ruch:** 30.11 do 20:45: 107 sesji / 148 odsłon po odsiewie; b2b 25, bez odsyłacza 24, www.google.com 19 (wzrost z 4; biala-lista-vat-nowe-api 7, czy-firma-ma-adres-do-e-doreczen 5), google-ads 15, chatgpt płatne 10 i naturalne 2, Facebook 8, useme.com 3; 2 pobrania PDF, 1 form_start (/wlasny-crm), 0 lead.
+**Dowód:** cykl/z13-kandydat-2026-12-07.txt, tabela „Bilans 30.11” w tym pliku; Z12 i Z13 oznaczone [x] w planie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 22:40, dalej Z15-Z18 1.12.
+
+## 2026-11-30 22:45
+**Kanał:** ochrona istniejącego ruchu (zadanie Z14, kontrola techniczna).
+**Co zrobione:** Sprawdzone 200 dla 9 najczęściej otwieranych stron doby, /tansze-automatyzacje (bez noindex), /sitemap.xml (280 adresów) i /robots.txt; fluxlab-strona.timer enabled i active; HEAD b67e4944.
+**Ruch:** ostatnia doba 1550 odsłon, 601 osób (wzrost 38% wobec średniej); b2b-email 766, b2b 181, www.google.com 126, google-ads 66, useme.com 46; threads 9 i YouTube 128 w 7 dni, LinkedIn i X 0; formularze w 7 dni: 2634 sesji, 27 form_start, 3 zapytania; uruchomienia narzędzi 0.
+**Dowód:** Z14 oznaczone [x] w cykl/plan-ruchu.md, bez commitu (brak zmian w kodzie).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 00:40 (1.12), Z16 od 02:40, Z17 od 04:40, Z18 od 06:40.
+<!-- WYSLANO 2026-11-30 23:30 -->
+
+## 2026-12-01 00:45
+**Kanał:** Google / widoczność (zadanie Z15, prośby indeksowania, pula 1.12).
+**Co zrobione:** Trzy prośby indeksowania w GSC (czy-firma-ma-adres-do-e-doreczen, biala-lista-vat-nowe-api, sprawdz-kontrahenta); FL_SEO bezczynna, w jej dzienniku brak wpisów GSC z 1.12; GSC przed prośbą pokazywał „znajduje się w Google”.
+**Ruch:** ostatnia doba 1577 odsłon, 603 osoby (wzrost 44% wobec średniej); b2b-email 763, b2b 181, www.google.com 126, google-ads 66, useme.com 46; threads 9 w 7 dni, LinkedIn i X 0; uruchomienia narzędzi 1.
+**Dowód:** wynik gsc_seria.sh 00:43-00:44 „prośba przesłana” x3; Z15 oznaczone [x] w cykl/plan-ruchu.md, bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 02:40 (IndexNow dla tych adresów i status mapy), Z17 od 04:40, Z18 od 06:40.
+
+## 2026-12-01 02:47
+**Kanał:** Google / widoczność (zadanie Z16, IndexNow i mapa witryn).
+**Co zrobione:** `node scripts/indexnow.mjs` zgłosił 240 adresów (Yandex 200, Naver 200, wspólny punkt 403 jak zwykle); GSC Mapy witryn pokazuje https://fluxlab.pl/sitemap.xml: Sukces, 280 wykrytych stron, odczyt 30.11.
+**Ruch:** ostatnia doba 1554 odsłony, 597 osób (wzrost 42% wobec średniej); b2b-email 759, b2b 169, www.google.com 126, google-ads 66, useme.com 46; threads 9 w 7 dni, LinkedIn i X 0; formularze w 7 dni: 2643 sesji, 26 form_start, 3 zapytania; uruchomienia narzędzi 1.
+**Dowód:** Z16 oznaczone [x] w cykl/plan-ruchu.md, bez commitu (brak zmian w kodzie).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 04:40, Z18 od 06:40.
+
+## 2026-12-01 04:50
+**Kanał:** Facebook naturalny (zadanie Z17, temat dla FL_meta).
+**Co zrobione:** Wysłano do FL_meta (obszar prowadzi FL_SoMe, doręczono 04:43) temat posta: /automatyzacja-raportowania (strona z Z6, nie było jej w dzienniku postów z 14 dni), z `?utm_source=facebook&utm_campaign=automatyzacja-raportowania`.
+**Ruch:** ostatnia doba 1555 odsłon, 599 osób (wzrost 43% wobec średniej); b2b-email 761, b2b 169, www.google.com 126, google-ads 68, useme.com 46; threads 9 w 7 dni, LinkedIn i X 0; formularze w 7 dni: 2643 sesji, 26 form_start, 3 zapytania; uruchomienia narzędzi 1.
+**Dowód:** Z17 oznaczone [x] w cykl/plan-ruchu.md, bez commitu (brak zmian w kodzie).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 od 06:40.
+
+## Strategia dobowa 2026-12-01
+**Wynik doby (24 h do 1.12 06:16, po odsiewie):** 112 sesji / 152 odsłony (doba wcześniej 70 / 90), 7 dni 685 sesji. Źródła 24 h / 7 dni: bez odsyłacza 28 / 181, b2b 24 / 91, Google 19 / 58, google-ads 16 / 111, chatgpt płatne 12 / 76, Facebook naturalny ok. 13 / 97, fb-ads 0 / 42, YouTube 0 / 20, Threads 0 / 4, X i LinkedIn 0. `raport_ruchu.py` podaje 600 osób, ale b2b-email to piksele otwarć. Search Console 7 dni (`gsc-domeny`): 222 kliknięcia, ok. 11 tys. wyświetleń (skok względem 35 / 2,28 tys. z 30.11, do potwierdzenia w Z1). Lejek 7 dni: 2645 sesji → 26 form_start → 3 zapytania. Outreach 0 (stop 19.11), Zoho: zero odpowiedzi na outreach.
+**Plan na 1.12 06:40 do 2.12 08:40:** 19 zadań (2 zmiany treści [T]: akapity pod pary zapytanie–strona z GSC; reszta pomiary, indeksowanie, szkic na 14.12, kontrola menu po zmianach 30.11). Artykuł tygodnia wyszedł 30.11, następny 7.12.
+**Trzy najważniejsze zadania na dziś:** Z1 pomiar poranka i weryfikacja skoku w GSC (06:40); Z2 kandydaci do akapitu z 5 stron o największych wyświetleniach i małym CTR (08:40); Z3 akapit pod parę nr 1 z Z2 (10:40).
+**Dla Pawła:** nic nowego (bez konta, płatności ani decyzji). Wątek Thulium (NDA) nie dotyczy ruchu.
