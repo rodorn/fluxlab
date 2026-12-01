@@ -154,6 +154,16 @@ export default function HeaderKlient({
   const MOB_LINK =
     "block py-2 text-sm text-gray-700 dark:text-gray-200 hover:text-accent transition-colors";
 
+  const PODPIS_GRUPY: Record<string, string> = {
+    strony: "nowa strona, naprawa, mail firmowy",
+    automatyzacja: "CRM, n8n, raporty, e-commerce",
+    narzedzia: "NIP, KSeF, listy kontrolne",
+    produkty: "gotowe usługi od 29 zł/mies.",
+    cennik: "ceny usług w jednym miejscu",
+    wiedza: "poradniki i słownik",
+    "o-nas": "realizacje, zmiany, kontakt",
+  };
+
   const mobGrupaPrzycisk = (
     id: string,
     etykieta: string,
@@ -167,7 +177,12 @@ export default function HeaderKlient({
         onClick={() => setMobGrupa((g) => (g === id ? null : id))}
         className="flex w-full items-center justify-between py-2.5 text-sm font-medium text-gray-700 dark:text-gray-200"
       >
-        {etykieta}
+        <span>
+          {etykieta}
+          {PODPIS_GRUPY[id] && (
+            <span className="block text-xs font-normal text-gray-500 dark:text-white/50">{PODPIS_GRUPY[id]}</span>
+          )}
+        </span>
         <Strzalka otwarte={mobGrupa === id} />
       </button>
       <div id={`mob-${id}`} hidden={mobGrupa !== id} className="pb-2 pl-3">
@@ -301,6 +316,34 @@ export default function HeaderKlient({
       {open && (
         <div className="menu-mob xl:hidden h-[calc(100dvh-4rem)] overflow-y-auto border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-gray-950 px-5 py-4">
           <nav aria-label="Menu mobilne" className="flex flex-col">
+            <button
+              type="button"
+              onClick={() => {
+                zamknij();
+                setSzukaj(true);
+              }}
+              className="mb-3 flex w-full items-center gap-2 rounded-xl border border-gray-200 dark:border-gray-700 px-4 py-3 text-left text-sm text-gray-500 dark:text-gray-400"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              Czego szukasz? Wpisz usługę lub temat
+            </button>
+            <div className="mb-3 grid grid-cols-2 gap-2">
+              {[
+                { nazwa: "Darmowy audyt strony", href: "/audyt-strony" },
+                { nazwa: "Cennik", href: menu.find((m) => m.id === "cennik")?.href ?? "/cennik" },
+                { nazwa: "Narzędzia", href: menu.find((m) => m.id === "narzedzia")?.href ?? "/narzedzia" },
+                { nazwa: "Kontakt", href: "/kontakt" },
+              ].map((x) => (
+                <Link
+                  key={x.href}
+                  href={x.href}
+                  onClick={zamknij}
+                  className="rounded-xl bg-gray-100 dark:bg-gray-900 px-3 py-3 text-center text-sm font-semibold text-gray-900 dark:text-white"
+                >
+                  {x.nazwa}
+                </Link>
+              ))}
+            </div>
             {menu.map((p) => (
               <div key={p.id}>
                 {mobGrupaPrzycisk(
