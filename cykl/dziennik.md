@@ -13452,3 +13452,47 @@ Wniosek: Google naturalny wzrósł z 4 do 19 sesji, a prawie wszystkie wejścia 
 **Dowód:** `cykl/z7-platne-2026-12-01.txt`, dziennik.log FL_meta 04:46, Z7 i Z8 oznaczone [x].
 **Dla Pawła:** nic. Żaden kanał nie spełnia progu 100+ sesji i 0 zapytań; koszt reklam niemierzalny bez konta reklamowego.
 **Zostało otwarte:** Z9 od 16:40.
+<!-- WYSLANO 2026-12-01 15:10 -->
+
+## 2026-12-01 16:55
+**Kanał:** widoczność w asystentach AI (Z9 planu).
+**Co zrobione:** odczytany Bing Webmaster AI Performance (30 D i 3 M) i zapisane strony oraz zapytania cytowane przez Copilota; wskazany kandydat na krótką stronę.
+**Ruch:** bez nowego pomiaru od 14:44 (24 h: 69 sesji, chatgpt 9+2). Copilot 30 D: 106 cytowań, 3 M: 171; top strony: /sprawdzenie-nip 30, proforma-ksef 15, gutschrift-ksef 10, ryczalt-czy-liniowy 9, jak-zautomatyzowac-raportowanie 8. Zapytań AI Performance pokazuje tylko 1 („sprawdzenie nip firmy za darmo”, 6 cytowań).
+**Dowód:** `cykl/z9-bing-ai-2026-12-01.txt`, Z9 oznaczone [x]. Kandydat na szkic 14.12 lub 21.12: „KSeF błąd 440”.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 według planu.
+
+## 2026-12-01 17:05
+**Kanał:** pomiar YouTube (Z10 planu).
+**Co zrobione:** policzone zaangażowanie sesji z YouTube za 7 dni po odsiewie par i serii.
+**Ruch:** 16 sesji (surowo 114, reszta to sprawdzanie linków), 8 z aktywnością 10 s, zero z 30 s i zero form_start. Wejścia: /strefa-wiedzy/automatyzacja-obslugi-klienta 10, /strefa-wiedzy/ksef-2027-w-malej-firmie 6.
+**Dowód:** linia Z10 w cykl/plan-ruchu.md.
+**Dla Pawła:** nic.
+**Zostało otwarte:** werdykt: połowa wchodzi i wychodzi w 10 s, nikt nie czyta dłużej; kanał bez dalszego wysiłku. Strona ksef-2027-w-malej-firmie linkuje tylko do /ksef-integracja, bez darmowego narzędzia (np. /numer-ksef); do rozważenia przy okazji. Z11 od 18:40.
+
+## 2026-12-01 18:55
+**Kanał:** 3 (KSeF jako magnes) i 2 (treść pod zapytania), zadania Z11 i Z12 z planu.
+**Co zrobione:** Szkic wpisu na 14.12 o zmianie formy opodatkowania na 2027 (termin i procedura) z tytułem, 4 zdaniami odpowiedzi i 3 stronami do linkowania, bez publikacji; bilans dnia poniżej.
+**Ruch:** ostatnie 24 h (odczyt 18:49): 66 sesji ludzi, 76 odsłon. Źródła: google-ads 19, bez odsyłacza 14, chatgpt 8 (+2 chatgpt.com), useme.com 5, b2b 5, www.google.com 4, Facebook 7 (m 3, www 3, l 1), Instagram 2. 7 dni: 594 sesji, 729 odsłon.
+**Dowód:** cykl/z11-kandydat-2026-12-14.txt; tabela „Bilans 1.12” niżej; Z11 i Z12 oznaczone [x] w planie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** GSC dla fluxlab.pl nie pokazuje zapytań o zmianę formy (filtr „zawiera” w UI nie działa, strony JDG mają po 1 wyświetleniu), więc temat to sezonowa hipoteza. Przed publikacją 14.12 potwierdzić termin: 20.02.2027 to sobota.
+
+Bilans 1.12 (24 h do 18:49, po odsiewie pomiar-kanalow; „doba wcześniej” z bilansu 30.11 do 20:45, więc nie w pełni porównywalne):
+
+| Kanał | 1.12 (24 h) | 30.11 |
+|---|---|---|
+| Ludzie (sesje) | 66 (dziś od 00:00: 44; odsłony 76) | 107 (odsłony 148) |
+| www.google.com | 4 | 19 |
+| www.bing.com | 1 (7 dni) | 1 |
+| google-ads | 19 | 15 |
+| chatgpt płatne + naturalne | 8 + 2 (chatgpt.com) | 10 / 2 |
+| Facebook naturalny / Instagram | 7 / 2 | 8 / 1 |
+| YouTube | 0 (7 dni: 16) | 0 |
+| b2b | 5 | 25 |
+| useme.com | 5 | 3 |
+| Bez odsyłacza | 14 | 24 |
+| Pobrania PDF (7 dni) | checklista-forma-opodatkowania-2027 5, schemat-integracji 5, ebook-ksef 5 | 2 |
+| form_start (7 dni) | e-doreczenia-integracja 3, wlasny-crm 3, kontakt 3, ksef-integracja-erp 2 | 1 |
+
+Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utrzymał się), b2b spadło z 25 do 5, a płatne wejścia (google-ads, chatgpt) trzymają poziom.

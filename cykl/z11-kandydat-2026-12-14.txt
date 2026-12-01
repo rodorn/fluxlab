@@ -1,0 +1,18 @@
+Z11 kandydat na wpis 14.12.2026, odczyt GSC 1.12.2026 18:50 (28 dni, okres 2-29.11.2026).
+
+POMIAR GSC (uczciwie): zapytań „zmiana formy opodatkowania”, „termin” i „ryczałt 2027” GSC dla fluxlab.pl nie ujawnia. Filtr zapytania „zawiera” nie zadziałał w UI, a filtr strony dla 4 artykułów JDG daje: jaka-forma-opodatkowania-jdg-2026 1 wyśw. (poz. 3,0), skala-czy-liniowy-jdg 1 (poz. 5,0), ryczalt-czy-liniowy 1 (poz. 8,0), kalkulator-jdg brak danych; zapytania ukryte jako anonimowe. Jedyny popyt widoczny: /kalkulator-podatkowy 244 wyśw., 10 klik., poz. 15,9; /pobierz/checklista-forma-opodatkowania-2027.pdf 12 wyśw. poz. 10,3; /narzedzia/porownanie-form-opodatkowania 2 wyśw. poz. 17,5; /strefa-wiedzy/kategoria/jdg-i-podatki 5 wyśw. Sezon zmiany formy startuje w styczniu, więc wejście dla artykułu to sezonowa hipoteza, nie zmierzone zapytanie.
+
+TYTUŁ: Zmiana formy opodatkowania na 2027: do kiedy i jak to zgłosić
+
+4 ZDANIA ODPOWIEDZI (kąt: termin i procedura, bez porównania form):
+1. Formę opodatkowania na 2027 rok zmieniasz do 20 lutego 2027 i obowiązuje ona od 1 stycznia 2027.
+2. Ponieważ 20 lutego 2027 wypada w sobotę, ostatnim dniem jest najpewniej poniedziałek 22 lutego (do potwierdzenia w przepisach przed publikacją).
+3. Ryczałt i podatek liniowy zgłaszasz wpisem w CEIDG albo oświadczeniem w urzędzie skarbowym, a bez zgłoszenia zostajesz przy dotychczasowej formie.
+4. Zmienisz ją raz w roku, dlatego przelicz ją na danych z 2026, zanim klikniesz zgłoszenie.
+
+3 STRONY DO LINKOWANIA:
+- /kalkulator-podatkowy (244 wyśw., jedyna strona z realnym popytem)
+- /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026
+- /pobierz/checklista-forma-opodatkowania-2027.pdf
+
+UWAGA DLA ZADANIA [K] 14.12: sprawdzić termin w przepisach (sobota 20.02.2027) i sposób zgłoszenia dla skali, liniowego i ryczałtu, zanim wpis wyjdzie; artykuł krótki (akapity 2-3 zdania, FAQ do 4 pytań), forma „my”, do klienta na „ty”, bez długich myślników i bez wzmianek o klientach.
