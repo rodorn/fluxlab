@@ -12,7 +12,7 @@ export default function NazwaNarzedzia({ href, dane = false }: { href: string; d
   return (
     <>
       <p className="mb-3 text-sm font-semibold text-gray-500 dark:text-gray-400">
-        Darmowe narzędzie: <span className="text-gray-900 dark:text-white">{narzedzie.title}</span>
+        Wypróbuj za darmo: <span className="text-gray-900 dark:text-white">{narzedzie.title}</span>
       </p>
       {dane && (
         <script
