@@ -13436,3 +13436,11 @@ Wniosek: Google naturalny wzrósł z 4 do 19 sesji, a prawie wszystkie wejścia 
 **Dowód:** commit 9b86d669; IndexNow 2 z 3 punktów; Bing URL Submission 2 adresy. Poprawka do Z2: nowy adres to wykazpodatnikowvat.mf.gov.pl/api, nie wl-api. Lokalny build nie działa (znany problem node_modules), build robi Vercel; produkcja zawiera zmianę.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 od 12:40 (kalkulator-podatkowy, zapytanie "kalkulator jdg 2026").
+
+## 2026-12-01 13:05
+**Kanał:** Google (Z5 i Z6 planu).
+**Co zrobione:** lead strony /kalkulator-podatkowy podaje stawki 2026 (skala 12% do 120 000 zł i 32% powyżej, liniowy 19%, ryczałt 2 do 17%), pod zapytanie "kalkulator jdg 2026"; adres zgłoszony do IndexNow i Bing.
+**Ruch:** bez nowego pomiaru od 06:55 (24 h: 109 sesji / 149 odsłon).
+**Dowód:** commit dbcd1587; produkcja zawiera zmianę; telefon-test 390 px: 200, konsola 0; IndexNow 2 z 3; Bing URL Submission 1 adres.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 od 14:40 (kanały płatne, werdykt z danych).
