@@ -1,0 +1,27 @@
+Z13 lejek formularzy, 7 dni do 2026-12-01 20:43, po odsiewie botów (raport_ruchu.bez_botow), sesje liczone per strona
+strona widok start wysl
+/wlasny-crm                                           35     3     2
+/kontakt                                               8     3     1
+/tansze-automatyzacje                                 15     2     0
+/e-doreczenia-integracja                              23     2     0
+/                                                     13     2     0
+/ksef-integracja-erp                                  40     1     0
+/strony-www                                           12     1     0
+/ksef-integracja                                       1     1     0
+/n8n                                                  17     1     1
+/sprawdz-auto                                          2     1     0
+/strefa-wiedzy/automatyzacja-obslugi-klienta          80     0     0
+/audyt-strony                                          1     0     0
+/wdrozenie-n8n-cena                                   12     0     0
+/czat-ai-na-strone                                     1     0     0
+/strefa-wiedzy/ksef-2027-w-malej-firmie               36     0     0
+/newsletter-z-bloga                                    1     0     0
+/automatyzacja-procesow-biznesowych                    1     0     0
+/landing-z-formularza                                  1     0     0
+/kalkulator-wyceny                                     1     0     0
+RAZEM 17 4
+
+Wniosek: 17 form_start na 19 stronach, 4 wysłania (/wlasny-crm 2, /kontakt 1, /n8n 1). Formularze z ruchem i 0 wysłań: /ksef-integracja-erp (40 widoków, 1 start), /e-doreczenia-integracja (23, 2), /tansze-automatyzacje (15, 2), /strefa-wiedzy/* (116 widoków, 0 startów).
+Kandydat na [T] 2.12: /ksef-integracja-erp. Największy ruch do formularza (40 widoków) i tylko 1 start, więc strata jest przed polem, nie w jego długości. Formularz stoi na dole długiej strony (FormularzKrotki, components/FormularzKrotki.tsx:243, pole wymagane "Czego potrzebujesz? Jedno zdanie *").
+Hipoteza: wejście z narzędzia/KSeF nie widzi formularza (miejsce przycisku). Poprawka: pole opisu opcjonalne przy wybranym temacie plus przycisk "Wycena" w górnej części strony prowadzący do formularza. Mierzyć: widok_formularza -> form_start na /ksef-integracja-erp przez 7 dni (baza: 1 z 40).
+Uwaga: kandydat z 29.11 (chipy per strona na /tansze-automatyzacje) nie dotyczy komponentu bez chipów; w FormularzKrotki chipów nie ma.

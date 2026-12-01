@@ -13496,3 +13496,11 @@ Bilans 1.12 (24 h do 18:49, po odsiewie pomiar-kanalow; „doba wcześniej” z 
 | form_start (7 dni) | e-doreczenia-integracja 3, wlasny-crm 3, kontakt 3, ksef-integracja-erp 2 | 1 |
 
 Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utrzymał się), b2b spadło z 25 do 5, a płatne wejścia (google-ads, chatgpt) trzymają poziom.
+
+## 2026-12-01 20:55
+**Kanał:** pomiar własnej konwersji (plan ruchu Z13, Z14).
+**Co zrobione:** lejek formularzy z 7 dni (17 form_start, 4 wysłania) z kandydatem na 2.12: /ksef-integracja-erp (40 widoków, 1 start); kontrola mobilna strony głównej i /narzedzia po zmianach menu, bez błędów.
+**Ruch:** z raportu: 2480 sesji w 7 dni, 16 rozpoczęło formularz, 3 wysłały zapytanie (po odsiewie botów i własnej automatyki).
+**Dowód:** cykl/z13-formularze-2026-12-01.txt, plan-ruchu.md Z13 i Z14 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 (22:40), Z16 (00:40), Z17-Z19; kandydat [T] 2.12 na /ksef-integracja-erp (przycisk Wycena wyżej, pole opisu opcjonalne).
