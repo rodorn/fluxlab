@@ -68,9 +68,10 @@ export default function KalkulatorPodatkowyPage() {
                 <p className="section-label mb-3">Narzędzie</p>
                 <h1 className="h1-strony">Kalkulator JDG 2026</h1>
                 <p className="mt-3 text-lg text-gray-600 dark:text-gray-400">
-                  Przy niskich kosztach i stawce ryczałtu do 12% zwykle wygrywa
-                  ryczałt, przy wysokich kosztach liniowy albo skala. Wpisz
-                  przychód i koszty, a policzymy wszystkie trzy formy.
+                  W 2026 skala to 12% do 120 000 zł i 32% powyżej, liniowy 19%,
+                  ryczałt od 2 do 17%. Przy niskich kosztach zwykle wygrywa
+                  ryczałt, przy wysokich liniowy albo skala. Wpisz przychód i
+                  koszty, a policzymy wszystkie trzy.
                 </p>
                 <ul className="mt-4 space-y-2">
                   {[
