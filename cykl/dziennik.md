@@ -13444,3 +13444,11 @@ Wniosek: Google naturalny wzrósł z 4 do 19 sesji, a prawie wszystkie wejścia 
 **Dowód:** commit dbcd1587; produkcja zawiera zmianę; telefon-test 390 px: 200, konsola 0; IndexNow 2 z 3; Bing URL Submission 1 adres.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 od 14:40 (kanały płatne, werdykt z danych).
+
+## 2026-12-01 14:44
+**Kanał:** pomiar kanałów płatnych i Facebooka naturalnego (Z7 i Z8 planu).
+**Co zrobione:** zmierzone google-ads, chatgpt, fb-ads na tle Google naturalnego i Facebooka naturalnego za 7 dni; sprawdzony post tematyczny o /automatyzacja-raportowania.
+**Ruch:** 24 h: 69 sesji (google-ads 17, bez odsyłacza 16, chatgpt 9+2, www.google.com 7, useme.com 5, b2b 4). 7 dni po odsiewie: google-ads 109 sesji/18 aktywnych 30 s/1 zapytanie, chatgpt 76/7/1, fb-ads 36/5/0, Google naturalny 48/26/1, Facebook naturalny 72/8/0. Post 740 wyszedł 04:46, sesji z jego utm: 0.
+**Dowód:** `cykl/z7-platne-2026-12-01.txt`, dziennik.log FL_meta 04:46, Z7 i Z8 oznaczone [x].
+**Dla Pawła:** nic. Żaden kanał nie spełnia progu 100+ sesji i 0 zapytań; koszt reklam niemierzalny bez konta reklamowego.
+**Zostało otwarte:** Z9 od 16:40.

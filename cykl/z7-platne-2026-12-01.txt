@@ -1,0 +1,11 @@
+Z7 1.12 14:44: kanały płatne vs naturalne, 7 dni (24.11-1.12), licznik po odsiewie jak w pomiar-kanalow.py (bez par, serii, salw, /grupa-ksef).
+Kolumny: sesje, aktywni 30 s, przewinęli 50%, form_start, zapytania (lead_*).
+google-ads            109 sesji, 18 aktywnych 30 s (17%), 33 przewinęło 50%, 4 form_start, 1 zapytanie
+chatgpt (utm + org.)   76 sesji,  7 aktywnych 30 s (9%),   4 przewinęło 50%, 4 form_start, 1 zapytanie
+fb-ads                 36 sesji,  5 aktywnych 30 s (14%),  3 przewinęło 50%, 3 form_start, 0 zapytań
+Google naturalny       48 sesji, 26 aktywnych 30 s (54%), 26 przewinęło 50%, 2 form_start, 1 zapytanie
+Facebook/IG naturalny  72 sesje,  8 aktywnych 30 s (11%), 22 przewinęło 50%, 3 form_start, 0 zapytań
+Koszt: nie da się zmierzyć bez konta reklamowego (brak danych w dzienniku i w repo), więc koszt zapytania nieznany.
+Werdykt: google-ads mierzyć dalej (czytają, 1 zapytanie, 4 form_start); chatgpt mierzyć dalej (najsłabsza jakość: 9% aktywnych, 4 przewinęło połowę); fb-ads kandydat do cięcia (36 sesji, 0 zapytań), ale poniżej progu 100 sesji, więc bez wpisu w „Dla Pawła”.
+Próg „100+ sesji i 0 zapytań”: żaden kanał go nie spełnia (google-ads 109 sesji, ale 1 zapytanie).
+Google naturalny ma ponad 3 razy więcej aktywnych 30 s na sesję (54%) niż jakikolwiek kanał płatny.
