@@ -13,6 +13,14 @@ interface Firma {
   vat?: string;
   branza?: string;
   pkd?: string;
+  forma?: string;
+  wpisKrs?: string;
+  vatOd?: string;
+  kapital?: string;
+  zarzad?: string;
+  reprezentacja?: string;
+  prokura?: string;
+  rachunki?: number;
 }
 
 export default function PodgladDanychFirmy() {
@@ -54,7 +62,15 @@ export default function PodgladDanychFirmy() {
         ["NIP", firma.nip],
         ["KRS", firma.krs || "brak wpisu w KRS"],
         ["REGON", firma.regon],
+        ["Forma prawna", firma.forma],
         ["Status VAT", firma.vat],
+        ["Płatnik VAT od", firma.vatOd],
+        ["Rachunki w wykazie", firma.rachunki != null ? String(firma.rachunki) : undefined],
+        ["Wpis do KRS", firma.wpisKrs],
+        ["Kapitał zakładowy", firma.kapital],
+        ["Zarząd", firma.zarzad],
+        ["Prokura", firma.prokura],
+        ["Reprezentacja", firma.reprezentacja],
         ["Branża", firma.branza ? `${firma.branza} (PKD ${firma.pkd})` : firma.krs ? "brak w KRS" : "firma bez wpisu w KRS, branży z rejestru nie podajemy"],
       ]
     : [];
@@ -101,7 +117,7 @@ export default function PodgladDanychFirmy() {
           <dl className="mt-3 grid gap-y-2 text-sm">
             {wiersze.map(([k, v]) => (
               <div key={k} className="flex flex-col gap-0.5 sm:flex-row sm:gap-3">
-                <dt className="w-28 shrink-0 text-gray-500 dark:text-gray-400">{k}</dt>
+                <dt className="w-36 shrink-0 text-gray-500 dark:text-gray-400">{k}</dt>
                 <dd className="font-medium text-gray-900 dark:text-white">{v || "brak danych"}</dd>
               </div>
             ))}

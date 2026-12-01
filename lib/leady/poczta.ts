@@ -51,7 +51,7 @@ export function mailKarta(panel: string, pola: Record<string, string>, firma: Fi
   if (firma && !firma.blad)
     h +=
       `<p style='margin:0 0 4px'><b>Dane firmy z rejestrów</b></p><table style='border-collapse:collapse;margin:0 0 16px'>` +
-      wiersze({ Nazwa: firma.nazwa, Adres: firma.adres, NIP: firma.nip, KRS: firma.krs, REGON: firma.regon, "Status VAT": firma.vat, Branża: firma.branza ?? firma.branza_uwaga }, {}) +
+      wiersze({ Nazwa: firma.nazwa, Adres: firma.adres, NIP: firma.nip, KRS: firma.krs, REGON: firma.regon, "Forma prawna": firma.forma, "Status VAT": firma.vat, "Płatnik VAT od": firma.vatOd, "Wpis do KRS": firma.wpisKrs, "Kapitał zakładowy": firma.kapital, Zarząd: firma.zarzad, Prokura: firma.prokura, Reprezentacja: firma.reprezentacja, Branża: firma.branza ?? firma.branza_uwaga }, {}) +
       "</table>";
   else if (firma?.blad) h += `<p style='color:#a04000'>Dane firmy: ${esc(firma.blad)}</p>`;
   return `${h}<p style='margin:0'><a href='${PANEL_URL}${esc(panel)}'>Wszystkie zgłoszenia i ustawienia</a></p></div>`;
