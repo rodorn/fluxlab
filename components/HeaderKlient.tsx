@@ -157,9 +157,9 @@ export default function HeaderKlient({
   const PODPIS_GRUPY: Record<string, string> = {
     strony: "nowa strona, naprawa, mail firmowy",
     automatyzacja: "CRM, n8n, raporty, e-commerce",
-    narzedzia: "NIP, KSeF, listy kontrolne",
-    produkty: "gotowe usługi od 29 zł/mies.",
-    cennik: "ceny usług w jednym miejscu",
+    narzedzia: "sprawdź NIP, KSeF, stronę, bez opłat",
+    produkty: "abonamenty od 19 zł/mies.",
+    cennik: "ile kosztuje strona, CRM, automatyzacja",
     wiedza: "poradniki i słownik",
     "o-nas": "realizacje, zmiany, kontakt",
   };
@@ -332,7 +332,7 @@ export default function HeaderKlient({
               {[
                 { nazwa: "Darmowy audyt strony", href: "/audyt-strony" },
                 { nazwa: "Cennik", href: menu.find((m) => m.id === "cennik")?.href ?? "/cennik" },
-                { nazwa: "Narzędzia", href: menu.find((m) => m.id === "narzedzia")?.href ?? "/narzedzia" },
+                { nazwa: "Darmowe narzędzia", href: menu.find((m) => m.id === "narzedzia")?.href ?? "/narzedzia" },
                 { nazwa: "Kontakt", href: "/kontakt" },
               ].map((x) => (
                 <Link

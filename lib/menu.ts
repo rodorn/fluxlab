@@ -134,7 +134,7 @@ export const MENU: PozycjaMenu[] = [
   },
   {
     id: "narzedzia",
-    etykieta: "Narzędzia",
+    etykieta: "Darmowe narzędzia",
     href: "/narzedzia",
     kolumny: [
       {
@@ -180,7 +180,7 @@ export const MENU: PozycjaMenu[] = [
   },
   {
     id: "produkty",
-    etykieta: "Produkty",
+    etykieta: "Gotowe usługi",
     href: "/produkty",
     kolumny: [
       {
