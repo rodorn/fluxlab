@@ -13410,3 +13410,29 @@ Wniosek: Google naturalny wzrósł z 4 do 19 sesji, a prawie wszystkie wejścia 
 **Plan na 1.12 06:40 do 2.12 08:40:** 19 zadań (2 zmiany treści [T]: akapity pod pary zapytanie–strona z GSC; reszta pomiary, indeksowanie, szkic na 14.12, kontrola menu po zmianach 30.11). Artykuł tygodnia wyszedł 30.11, następny 7.12.
 **Trzy najważniejsze zadania na dziś:** Z1 pomiar poranka i weryfikacja skoku w GSC (06:40); Z2 kandydaci do akapitu z 5 stron o największych wyświetleniach i małym CTR (08:40); Z3 akapit pod parę nr 1 z Z2 (10:40).
 **Dla Pawła:** nic nowego (bez konta, płatności ani decyzji). Wątek Thulium (NDA) nie dotyczy ruchu.
+
+## 2026-12-01 06:55
+**Kanał:** pomiar (Z1 planu, Google).
+**Co zrobione:** pomiar poranka i weryfikacja skoku w Search Console, bez zmian na stronie; Z2 dopiero od 08:40.
+**Ruch:** 24 h: 109 sesji / 149 odsłon (bez odsyłacza 27, b2b 23, www.google.com 18, google-ads 16, chatgpt 12, Facebook 5). 7 dni: 685 sesji. GSC 7 dni: 222 kliknięcia, ok. 11 tys. wyświetleń, CTR 2%, pozycja 16,7; najwięcej wyświetleń: kiedy-odliczyc-vat-z-faktury-ksef 1 062, numer-ksef 698, e-doręczenia 771. Lejek 7 dni: 2645 sesji → 26 form_start → 3 zapytania.
+**Dowód:** cykl/plan-ruchu.md, Z1 oznaczone [x]. Werdykt: skok GSC prawdziwy (suma stron zgadza się z kliknięciami). Indeksowania i map witryn w UI nie sprawdzano, `gsc-domeny` ich nie podaje.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z2 od 08:40.
+
+<!-- WYSLANO 2026-12-01 07:12 -->
+
+## 2026-12-01 08:53
+**Kanał:** Google (Z2 planu, kandydaci do akapitu).
+**Co zrobione:** odczyt zapytań w GSC dla 5 stron i wybór 2 par pod akapit (Z3 o 10:40, Z5 o 12:40), bez zmian na stronie.
+**Ruch:** bez nowego pomiaru od 06:55 (24 h: 109 sesji / 149 odsłon, patrz wpis wyżej).
+**Dowód:** cykl/z2-kandydaci-2026-12-01.txt; para 1 /strefa-wiedzy/biala-lista-vat-nowe-api ("biała lista vat api", 16 wyśw., poz. 6,6), para 2 /kalkulator-podatkowy ("kalkulator jdg 2026", 7 wyśw., poz. 16,9). Strona kiedy-odliczyc-vat ma 1 062 wyśw., ale GSC ukrywa zapytania. Okres w UI nie potwierdzony tekstem "z okresu od".
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 od 10:40 (akapit biała lista, nowy adres API zweryfikować w treści strony).
+
+## 2026-12-01 10:50
+**Kanał:** Google (Z3 i Z4 planu).
+**Co zrobione:** lead strony /strefa-wiedzy/biala-lista-vat-nowe-api podaje wprost nowy adres API i że od 2.12 stary przestaje działać (tekst krótszy o 2 słowa); adres zgłoszony do IndexNow i Bing.
+**Ruch:** bez nowego pomiaru od 06:55 (24 h: 109 sesji / 149 odsłon).
+**Dowód:** commit 9b86d669; IndexNow 2 z 3 punktów; Bing URL Submission 2 adresy. Poprawka do Z2: nowy adres to wykazpodatnikowvat.mf.gov.pl/api, nie wl-api. Lokalny build nie działa (znany problem node_modules), build robi Vercel; produkcja zawiera zmianę.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 od 12:40 (kalkulator-podatkowy, zapytanie "kalkulator jdg 2026").
