@@ -177,7 +177,7 @@ export default function HeaderKlient({
         onClick={() => setMobGrupa((g) => (g === id ? null : id))}
         className="flex w-full items-center justify-between py-2.5 text-sm font-medium text-gray-700 dark:text-gray-200"
       >
-        <span>
+        <span className="text-left">
           {etykieta}
           {PODPIS_GRUPY[id] && (
             <span className="block text-xs font-normal text-gray-500 dark:text-white/50">{PODPIS_GRUPY[id]}</span>
