@@ -23,6 +23,9 @@ export type PolaZgloszenia = {
   gclid?: string;
   gbraid?: string;
   wbraid?: string;
+  fbclid?: string;
+  fbc?: string;
+  fbp?: string;
 };
 
 export type LadunekZgloszenia = {
@@ -44,6 +47,9 @@ export type LadunekZgloszenia = {
   gclid: string;
   gbraid: string;
   wbraid: string;
+  fbclid: string;
+  fbc: string;
+  fbp: string;
 };
 
 // Te same granice, co w kolektorze: kolektor i tak utnie, ale nie ma powodu
@@ -67,6 +73,9 @@ const LIMITY: Record<keyof LadunekZgloszenia, number> = {
   gclid: 300,
   gbraid: 300,
   wbraid: 300,
+  fbclid: 500,
+  fbc: 600,
+  fbp: 200,
 };
 
 function utnij(wartosc: unknown, max: number): string {

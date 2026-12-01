@@ -16,6 +16,7 @@ export interface UtmFields {
   referrer: string;
   gclid: string;
   gbraid: string;
+  fbclid: string;
   wbraid: string;
 }
 
@@ -42,6 +43,7 @@ export const PUSTE_UTM: UtmFields = {
   referrer: "",
   gclid: "",
   gbraid: "",
+  fbclid: "",
   wbraid: "",
 };
 
@@ -57,6 +59,7 @@ function zAdresu(): UtmFields {
     referrer: document.referrer ?? "",
     gclid: p.get("gclid") ?? "",
     gbraid: p.get("gbraid") ?? "",
+    fbclid: p.get("fbclid") ?? "",
     wbraid: p.get("wbraid") ?? "",
   };
 }
@@ -65,7 +68,7 @@ export function zapamietajZrodlo(): void {
   if (typeof window === "undefined") return;
   const teraz = zAdresu();
   if (!teraz.utm_source) {
-    if (teraz.gclid || teraz.gbraid || teraz.wbraid)
+    if (teraz.gclid || teraz.gbraid || teraz.wbraid || teraz.fbclid)
       try {
         const z = JSON.parse(localStorage.getItem(KLUCZ) ?? "{}");
         localStorage.setItem(
@@ -74,6 +77,7 @@ export function zapamietajZrodlo(): void {
             ...z,
             gclid: teraz.gclid,
             gbraid: teraz.gbraid,
+            fbclid: teraz.fbclid,
             wbraid: teraz.wbraid,
             czas: z.czas ?? Date.now(),
           }),
@@ -127,6 +131,7 @@ export function readUtm(): UtmFields {
     referrer: z.referrer || teraz.referrer,
     gclid: teraz.gclid || z.gclid,
     gbraid: teraz.gbraid || z.gbraid,
+    fbclid: teraz.fbclid || z.fbclid,
     wbraid: teraz.wbraid || z.wbraid,
   };
 }

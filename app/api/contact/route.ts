@@ -212,6 +212,9 @@ export async function POST(req: Request) {
     gclid: str(body.gclid, 300),
     gbraid: str(body.gbraid, 300),
     wbraid: str(body.wbraid, 300),
+    fbclid: str(body.fbclid, 500),
+    fbc: str(body.fbc, 600),
+    fbp: str(body.fbp, 200),
   };
   if (!utm.utm_source) {
     const ciastko = /(?:^|;\s*)fl_zrodlo=([^;]+)/.exec(

@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { event as gaEvent, konwersjaAds } from "@/lib/gtag";
 import { readUtm } from "@/lib/zrodlo";
 
-const KLIK = ["gclid", "gbraid", "wbraid"] as const;
+const KLIK = ["gclid", "gbraid", "wbraid", "fbclid"] as const;
 
 const OFERTY: [string, string[]][] = [
   ["n8n", ["n8n", "make-vs-n8n", "tansze-automatyzacje"]],
@@ -62,6 +62,14 @@ function identyfikatoryKlikniecia(): Record<string, string> {
     const gb = ciastko("_gcl_gb");
     if (aw) wynik.gclid = decodeURIComponent(aw);
     if (gb) wynik.gbraid = decodeURIComponent(gb);
+  }
+  if (zgoda()) {
+    const fb = (nazwa: string) =>
+      new RegExp(`(?:^|;\\s*)${nazwa}=([^;]+)`).exec(document.cookie)?.[1];
+    const fbc = fb("_fbc");
+    const fbp = fb("_fbp");
+    if (fbc) wynik.fbc = decodeURIComponent(fbc);
+    if (fbp) wynik.fbp = decodeURIComponent(fbp);
   }
   return wynik;
 }
