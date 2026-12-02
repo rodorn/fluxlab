@@ -85,7 +85,7 @@ export default function PodgladKalkulatoraWyceny() {
             </span>
           </div>
 
-          <div className="grid md:grid-cols-[1fr_1.25fr]">
+          <div className="grid grid-cols-[minmax(0,1fr)] md:grid-cols-[1fr_1.25fr]">
             <div
               className="relative flex flex-col justify-between gap-10 overflow-hidden p-7 text-white sm:p-9"
               style={{
