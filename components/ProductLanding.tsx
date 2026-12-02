@@ -151,10 +151,11 @@ export default function ProductLanding(p: ProductLandingProps) {
   const typ = p.typ ?? (p.tool ? "narzedzie" : "usluga");
   const etykietaTypu = typ === "narzedzie" ? "Narzędzie" : "Usługa";
   const narzedzieNajpierw = Boolean(p.tool) && typ === "narzedzie";
+  const obok = p.pricing.length === 1 && Boolean(p.tool) && !narzedzieNajpierw;
   const narzedzie = p.tool && (
     <div
       id="narzedzie"
-      className="mt-6 md:mt-12 scroll-mt-24 [&>*]:!mx-0 [&>*]:!max-w-none"
+      className={`scroll-mt-24 [&>*]:!mx-0 [&>*]:!max-w-none ${obok ? "min-w-0" : "mt-6 md:mt-12"}`}
     >
       <NazwaNarzedzia href={`/${p.slug}`} dane={typ === "narzedzie" && !WLASNA_WEBAPP.has(p.slug)} />
       {p.tool}
@@ -218,7 +219,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           <div id="cennik" className="mt-16 scroll-mt-20">
             <h2 className="h2-sekcji text-center">{p.pricing.length === 1 ? "Cena" : "Cennik"}</h2>
             <div
-              className={`mt-8 grid gap-6 ${p.pricing.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-2"} ${p.pricing.length === 3 ? "lg:grid-cols-3" : ""}`}
+              className={`mt-8 grid gap-6 ${obok ? "lg:grid-cols-[24rem_minmax(0,1fr)] lg:items-start" : p.pricing.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-2"} ${p.pricing.length === 3 ? "lg:grid-cols-3" : ""}`}
             >
               {p.pricing.map((t) => (
                 <div
@@ -309,6 +310,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                   )}
                 </div>
               ))}
+              {obok && narzedzie}
             </div>
             {p.poCenniku && (
               <div className="mt-6 text-center text-sm text-gray-600 dark:text-gray-400">
@@ -317,7 +319,7 @@ export default function ProductLanding(p: ProductLandingProps) {
             )}
           </div>
 
-          {!narzedzieNajpierw && narzedzie}
+          {!narzedzieNajpierw && !obok && narzedzie}
 
           <details className="mt-16 mx-auto max-w-3xl group">
             <summary className="cursor-pointer list-none text-center [&::-webkit-details-marker]:hidden">
