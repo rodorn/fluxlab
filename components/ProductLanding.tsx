@@ -218,7 +218,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           <div id="cennik" className="mt-16 scroll-mt-20">
             <h2 className="h2-sekcji text-center">{p.pricing.length === 1 ? "Cena" : "Cennik"}</h2>
             <div
-              className={`mt-8 grid gap-6 md:grid-cols-2 ${p.pricing.length === 3 ? "lg:grid-cols-3" : ""}`}
+              className={`mt-8 grid gap-6 ${p.pricing.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-2"} ${p.pricing.length === 3 ? "lg:grid-cols-3" : ""}`}
             >
               {p.pricing.map((t) => (
                 <div
