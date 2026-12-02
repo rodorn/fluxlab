@@ -3,22 +3,17 @@
 import { useEffect, useRef, useState } from "react";
 
 const POZYCJE = [
-  {
-    nazwa: "Przegląd dachu",
-    opis: "Oględziny i raport ze zdjęciami",
-    cena: 350,
-  },
-  { nazwa: "Naprawa rynien", opis: "Wymiana uszkodzonych odcinków", cena: 900 },
-  {
-    nazwa: "Wymiana obróbek blacharskich",
-    opis: "Kominy, okna dachowe, wiatrownice",
-    cena: 1800,
-  },
-  {
-    nazwa: "Malowanie dachu",
-    opis: "Czyszczenie i dwie warstwy farby",
-    cena: 4200,
-  },
+  { nazwa: "Przegląd dachu", opis: "Oględziny i raport ze zdjęciami", stala: 350, m2: 0 },
+  { nazwa: "Naprawa rynien", opis: "Wymiana uszkodzonych odcinków", stala: 0, m2: 8 },
+  { nazwa: "Wymiana obróbek blacharskich", opis: "Kominy, okna dachowe, wiatrownice", stala: 0, m2: 15 },
+  { nazwa: "Malowanie dachu", opis: "Czyszczenie i dwie warstwy farby", stala: 0, m2: 35 },
+];
+
+const MIASTA = [
+  { nazwa: "Warszawa", mn: 1.2 },
+  { nazwa: "Kraków", mn: 1.1 },
+  { nazwa: "Poznań", mn: 1.05 },
+  { nazwa: "Inna lokalizacja", mn: 1 },
 ];
 
 const zl = (n: number) => `${Math.round(n).toLocaleString("pl-PL")} zł`;
@@ -46,7 +41,10 @@ function Licznik({ wartosc }: { wartosc: number }) {
 export default function PodgladKalkulatoraWyceny() {
   const [wybrane, setWybrane] = useState<number[]>([0, 1]);
   const [wyslane, setWyslane] = useState(false);
-  const suma = wybrane.reduce((s, i) => s + POZYCJE[i].cena, 0);
+  const [m2, setM2] = useState(120);
+  const [miasto, setMiasto] = useState(0);
+  const cenaPozycji = (i: number) => (POZYCJE[i].stala + POZYCJE[i].m2 * m2) * MIASTA[miasto].mn;
+  const suma = wybrane.reduce((s, i) => s + cenaPozycji(i), 0);
   const przelacz = (i: number) => {
     setWyslane(false);
     setWybrane((w) => (w.includes(i) ? w.filter((x) => x !== i) : [...w, i]));
@@ -61,7 +59,7 @@ export default function PodgladKalkulatoraWyceny() {
         Tak wygląda to na stronie Twojej firmy
       </h2>
       <p className="mt-2 max-w-2xl text-sm text-gray-600 dark:text-gray-400">
-        Kliknij usługi i zobacz sumę. To podgląd na przykładowych pozycjach, nic
+        Przesuń suwak powierzchni, wybierz miasto i usługi, a cena policzy się sama. To podgląd na przykładowych pozycjach, nic
         nie wysyłamy ani nie zapisujemy. W abonamencie wpisujesz własne usługi i
         ceny.
       </p>
@@ -192,7 +190,7 @@ export default function PodgladKalkulatoraWyceny() {
                       <span
                         className={`whitespace-nowrap text-sm font-bold ${on ? "text-indigo-700" : "text-gray-700"}`}
                       >
-                        {zl(p.cena)}
+                        {zl(cenaPozycji(i))}
                       </span>
                     </button>
                   );
