@@ -146,11 +146,46 @@ export default function PodgladKalkulatoraWyceny() {
             </div>
 
             <div className="bg-gradient-to-b from-white to-slate-50 p-6 text-gray-900 sm:p-8">
-              <p className="text-sm font-semibold text-gray-500">
-                Wybierz, czego potrzebujesz
-              </p>
+              <div className="flex items-end justify-between">
+                <p className="text-sm font-semibold text-gray-500">Powierzchnia dachu</p>
+                <p className="text-2xl font-extrabold tabular-nums text-indigo-700">{m2} m²</p>
+              </div>
+              <input
+                type="range"
+                min={40}
+                max={300}
+                step={5}
+                value={m2}
+                onChange={(e) => {
+                  setWyslane(false);
+                  setM2(Number(e.target.value));
+                }}
+                aria-label="Powierzchnia dachu w metrach kwadratowych"
+                className="mt-2 w-full accent-indigo-600"
+              />
+              <p className="mt-4 text-sm font-semibold text-gray-500">Lokalizacja</p>
+              <div className="mt-2 flex flex-wrap gap-2" role="radiogroup" aria-label="Lokalizacja">
+                {MIASTA.map((m, i) => (
+                  <button
+                    key={m.nazwa}
+                    type="button"
+                    role="radio"
+                    aria-checked={miasto === i}
+                    onClick={() => {
+                      setWyslane(false);
+                      setMiasto(i);
+                    }}
+                    className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
+                      miasto === i ? "border-indigo-600 bg-indigo-600 text-white shadow" : "border-gray-300 bg-white text-gray-700 hover:border-indigo-400"
+                    }`}
+                  >
+                    {m.nazwa}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-5 text-sm font-semibold text-gray-500">Zakres prac</p>
               <div
-                className="mt-3 space-y-2.5"
+                className="mt-2 space-y-2"
                 role="group"
                 aria-label="Usługi"
               >
