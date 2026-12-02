@@ -13504,3 +13504,43 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z13-formularze-2026-12-01.txt, plan-ruchu.md Z13 i Z14 [x].
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 (22:40), Z16 (00:40), Z17-Z19; kandydat [T] 2.12 na /ksef-integracja-erp (przycisk Wycena wyżej, pole opisu opcjonalne).
+
+## 2026-12-01 22:45
+**Kanał:** kontrola techniczna (plan ruchu Z15).
+**Co zrobione:** 12 adresów (10 najczęściej otwieranych z doby, sitemap.xml, robots.txt, llms.txt) zwraca 200; fluxlab-strona.timer enabled; ostatni commit 3744b6be ma status Vercel success.
+**Ruch:** 972 odsłony, 406 osób w dobie; b2b-email 555, google-ads 84, facebook 74, b2b 31, google 28; YouTube 14 sesji.
+**Dowód:** plan-ruchu.md Z15 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (00:40 2.12), Z17-Z19.
+
+<!-- WYSLANO 2026-12-01 23:27 -->
+
+## 2026-12-02 00:45
+**Kanał:** Google (plan ruchu Z16, prośby indeksowania).
+**Co zrobione:** 2 prośby o ponowne zindeksowanie przyjęte w Search Console: /strefa-wiedzy/biala-lista-vat-nowe-api (Z3) i /kalkulator-podatkowy (Z5); oba adresy były już w Google.
+**Ruch:** 951 odsłon, 395 osób w dobie; b2b-email 552, google-ads 84, facebook 70, b2b 31, youtube 30; uruchomienia narzędzi 0.
+**Dowód:** gsc_seria.sh 00:43:59 i 00:44:37 „prośba przesłana"; plan-ruchu.md Z16 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 (IndexNow i mapa witryn, po 02:40), Z18-Z19; pula indeksowania: 1 wolne żądanie do 3.12 00:44.
+
+## 2026-12-02 02:50
+**Kanał:** Widoczność w wyszukiwarkach i asystentach (pomiar, Z17 planu).
+**Co zrobione:** IndexNow zgłoszony (Yandex 200, Naver 200, wspólny punkt Bing 403, dochodzi mimo 403); sprawdzono mapę witryn w GSC.
+**Ruch:** raport_ruchu.py uruchomiony na początku cyklu, bez zmian w stosunku do planu (kanały jak w planie z 2.12).
+**Dowód:** GSC Mapy witryn: Sukces, ostatni odczyt 30.11, 280 adresów, zgodne z 280 w sitemap.xml. Zmiany w cykl/plan-ruchu.md (Z17 [x]).
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne zadania planu po swoich godzinach.
+
+## 2026-12-02 04:50
+**Kanał:** Facebook naturalny (plan ruchu Z18).
+**Co zrobione:** temat posta o kalkulatorze JDG 2026 (/kalkulator-podatkowy, ryczałt, liniowy, skala i ZUS) przekazany do FL_SoMe, bo FL_meta śpi; strony nie było w dzienniku postów z 14 dni.
+**Ruch:** raport_ruchu.py uruchomiony na początku cyklu; wejścia z 1.12 22:45 to 972 odsłony, b2b-email 555, google-ads 84, facebook 74 (ostatnie dane w dzienniku, pełny pomiar w Z19).
+**Dowód:** sesja napisz, doręczono do FL_SoMe 04:43; plan-ruchu.md Z18 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z19 (pomiar po 06:40).
+
+## Strategia dobowa 2026-12-02
+**Wynik doby (24 h do 2.12 06:15, po odsiewie):** 70 sesji / 78 odsłon (doba wcześniej 112 / 152), 7 dni 571 sesji. Źródła 7 dni: bez odsyłacza 153, google-ads 110, b2b 93, chatgpt 64, Google 44, Facebook 33. Resend: 100 ostatnich wysyłek, 94 dostarczone, 4 odbite, 2 wstrzymane; ostatnia wysyłka 1.12. Nie zmierzono w tym przebiegu: GSC i Zoho (zaplanowane jako Z2, Z3).
+**Plan na 2.12 06:40 do 3.12 08:40:** 17 zadań (2 zmiany [T]: outreach do 12 maili w dzień roboczy, krótka strona „KSeF błąd 440”; reszta pomiary, indeksowanie, kontrola). Budżet: „zwolnij”, 88% tygodnia, maxKamieni 1.
+**Trzy najważniejsze zadania na dziś:** Z1 pomiar poranka (06:40); Z3 odczyt GSC (08:40); Z4 outreach z raportem (10:40).
+**Dla Pawła:** nic nowego (bez konta, płatności ani decyzji).
