@@ -801,13 +801,13 @@ export default function PodgladKalkulatoraWyceny() {
               </div>
 
               <div className="mt-5 rounded-xl bg-gray-900 px-5 py-4 text-white shadow-lg">
-                <div className="flex items-end justify-between gap-4">
+                <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
                   <div>
                     <p className="whitespace-nowrap text-xs uppercase tracking-wider text-gray-400">
                       {b.sumaEtykieta}
                     </p>
                     <p
-                      className="text-3xl font-extrabold tabular-nums"
+                      className="whitespace-nowrap text-3xl font-extrabold tabular-nums"
                       aria-live="polite"
                     >
                       <Licznik wartosc={suma} />
