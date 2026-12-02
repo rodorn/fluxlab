@@ -169,7 +169,7 @@ const BRANZE: Branza[] = [
       {
         id: "pow",
         typ: "suwak",
-        etykieta: "Średni metraż pokoju",
+        etykieta: "Metraż pokoju",
         min: 10,
         max: 60,
         krok: 2,
@@ -453,7 +453,7 @@ const BRANZE: Branza[] = [
       {
         id: "km",
         typ: "suwak",
-        etykieta: "Odległość od nas",
+        etykieta: "Dojazd",
         min: 0,
         max: 200,
         krok: 10,
@@ -574,7 +574,7 @@ export default function PodgladKalkulatoraWyceny() {
       <div
         role="tablist"
         aria-label="Branża"
-        className="-mx-1 mt-6 flex gap-2 overflow-x-auto px-1 pb-2"
+        className="mt-6 flex flex-wrap gap-2"
       >
         {BRANZE.map((x, i) => (
           <button
@@ -677,18 +677,16 @@ export default function PodgladKalkulatoraWyceny() {
                   ))}
                 </ul>
               </div>
-              <dl className="relative grid grid-cols-3 gap-2">
+              <dl className="relative divide-y divide-white/10 rounded-xl bg-white/10 px-4 py-1 ring-1 ring-white/15 backdrop-blur">
                 {fakty.map(([k, v]) => (
                   <div
                     key={k}
-                    className="rounded-xl bg-white/10 px-3 py-2.5 ring-1 ring-white/15 backdrop-blur"
+                    className="flex items-baseline justify-between gap-3 py-2"
                   >
-                    <dt className="text-[10px] font-semibold uppercase tracking-wider text-white/65">
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-white/65">
                       {k}
                     </dt>
-                    <dd className="mt-0.5 text-sm font-bold tabular-nums leading-tight">
-                      {v}
-                    </dd>
+                    <dd className="text-sm font-bold tabular-nums">{v}</dd>
                   </div>
                 ))}
               </dl>
@@ -703,7 +701,7 @@ export default function PodgladKalkulatoraWyceny() {
                         <p className="text-sm font-semibold text-gray-500">
                           {p.etykieta}
                         </p>
-                        <p className="text-xl font-extrabold tabular-nums text-[var(--ak)]">
+                        <p className="whitespace-nowrap text-xl font-extrabold tabular-nums text-[var(--ak)]">
                           {liczba(par[p.id])}
                           {p.jedn && ` ${p.jedn}`}
                         </p>
@@ -805,7 +803,7 @@ export default function PodgladKalkulatoraWyceny() {
               <div className="mt-5 rounded-xl bg-gray-900 px-5 py-4 text-white shadow-lg">
                 <div className="flex items-end justify-between gap-4">
                   <div>
-                    <p className="text-xs uppercase tracking-wider text-gray-400">
+                    <p className="whitespace-nowrap text-xs uppercase tracking-wider text-gray-400">
                       {b.sumaEtykieta}
                     </p>
                     <p
@@ -815,7 +813,7 @@ export default function PodgladKalkulatoraWyceny() {
                       <Licznik wartosc={suma} />
                     </p>
                     <p className="mt-0.5 text-xs text-gray-400">
-                      lub {zl(suma / 12)}/mies. w 12 ratach 0%
+                      lub 12 × {zl(suma / 12)}, raty 0%
                     </p>
                   </div>
                   <button
