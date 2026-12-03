@@ -172,6 +172,14 @@ export const businessTools: Narzedzie[] = [
     ikona: "lupa",
   },
   {
+    title: "Widget opinii na stronę",
+    pytanie: "Jak pokazać na stronie opinie z Google, Facebooka i Booksy naraz?",
+    description:
+      "Ustaw karuzelę, siatkę albo plakietkę, wybierz kolory i od razu zobacz efekt. Każda opinia prowadzi do oryginału, a średnia z Google odświeża się sama.",
+    href: "/widget-opinii",
+    ikona: "lupa",
+  },
+  {
     title: "Kalkulator wyceny na stronę",
     pytanie: "Jak pokazać klientowi cenę, zanim zadzwoni?",
     description:

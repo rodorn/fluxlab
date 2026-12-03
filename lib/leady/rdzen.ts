@@ -7,6 +7,7 @@ import { parsujRez, dniZeSlotami, etykieta, terazWarszawa } from "@/lib/leady/re
 import { odpowiedzCzatu, type Wiadomosc } from "@/lib/leady/czat";
 import { kryteria, bladKryteriow, pobierz as bzpPobierz, dopasuj as bzpDopasuj } from "@/lib/leady/bzp";
 import { parsujWycene } from "@/lib/leady/wycena";
+import { oczysc as oczyscWidget, parsuj as parsujWidget, ocenaGoogle } from "@/lib/opinie-widget";
 import { PRODUKTY, mailKarta, mailNps, mailRezerwacjaGosc, mailRezerwacjaKlient, mailOpinia, mailDoLeada, mailPowitalny, mailPrzeprosiny, mailBzp, wyslij } from "@/lib/leady/poczta";
 
 export type Klient = {
@@ -169,6 +170,14 @@ export async function kalkulatorInfo(token: string) {
   return { firma: k.dane.ustawienia.firma || k.dane.nazwa || "", pozycje: poz };
 }
 
+export async function widgetOpiniiInfo(token: string) {
+  const k = await db.pobierz<Klient>("klienci", token);
+  if (!k || !k.dane.aktywny || !k.dane.produkty.includes("lead-widget-opinii")) return null;
+  const u = parsujWidget(k.dane.ustawienia.opinie_widget);
+  if (!u) return null;
+  return { u, google: await ocenaGoogle(u.googleId) };
+}
+
 export async function wyslijProsbeOpinia(p: string, wej: Record<string, unknown>): Promise<{ kod: number; blad?: string }> {
   const [k] = await db.lista<Klient>("klienci", { klucz: p, limit: 1 });
   if (!k || !k.dane.aktywny || !k.dane.produkty.includes("lead-opinia")) return { kod: 404, blad: "Nieznany albo wyłączony panel." };
@@ -206,13 +215,19 @@ export async function zapiszUstawienia(p: string, wej: Record<string, unknown>):
   const [k] = await db.lista<Klient>("klienci", { klucz: p, limit: 1 });
   if (!k) return { kod: 404, blad: "Nie ma takiego panelu." };
   const u: Record<string, string> = {};
-  for (const [a, m] of [["firma", 120], ["oferta", 2000], ["kalendarz", 300], ["opinia", 500], ["wycena", 2000], ["wiedza", 6000], ["bzp_slowa", 400], ["bzp_cpv", 200], ["bzp_woj", 4], ["rez_dni", 7], ["rez_od", 5], ["rez_do", 5], ["rez_min", 3]] as const) u[a] = String(wej[a] ?? "").trim().slice(0, m);
+  for (const [a, m] of [["firma", 120], ["oferta", 2000], ["kalendarz", 300], ["opinia", 500], ["wycena", 2000], ["wiedza", 6000], ["bzp_slowa", 400], ["bzp_cpv", 200], ["bzp_woj", 4], ["rez_dni", 7], ["rez_od", 5], ["rez_do", 5], ["rez_min", 3], ["opinie_widget", 60000]] as const) u[a] = String(wej[a] ?? "").trim().slice(0, m);
   if (u.kalendarz && !u.kalendarz.startsWith("https://")) return { kod: 400, blad: "Link do kalendarza musi zaczynać się od https://." };
   if (u.opinia && !u.opinia.startsWith("https://")) return { kod: 400, blad: "Link do opinii musi zaczynać się od https://." };
   const rez = parsujRez(u);
   if (typeof rez === "string") return { kod: 400, blad: rez };
   const poz = parsujWycene(u.wycena);
   if (typeof poz === "string") return { kod: 400, blad: poz };
+  if (u.opinie_widget)
+    try {
+      u.opinie_widget = JSON.stringify(oczyscWidget(JSON.parse(u.opinie_widget)));
+    } catch {
+      return { kod: 400, blad: "Ustawienia widgetu opinii są uszkodzone. Odśwież panel i spróbuj ponownie." };
+    }
   const bzpBlad = bladKryteriow(u);
   if (bzpBlad) return { kod: 400, blad: bzpBlad };
   const bylo = JSON.stringify(kryteria(k.dane.ustawienia));

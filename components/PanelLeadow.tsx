@@ -1,7 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import KonfiguratorOpinii from "@/components/KonfiguratorOpinii";
 import { WOJEWODZTWA } from "@/lib/leady/bzp";
+import { type GoogleOcena, parsuj as parsujWidget } from "@/lib/opinie-widget";
 
 export interface LeadWiersz {
   id: string;
@@ -53,7 +55,7 @@ export default function PanelLeadow({
   rezerwacje,
   bzp,
   ustawienia,
-}: {
+ google,}: {
   panel: string;
   token: string;
   produkty: string[];
@@ -63,6 +65,7 @@ export default function PanelLeadow({
   rezerwacje: RezerwacjaWiersz[];
   bzp: { nr: string; tytul: string; org: string; miasto: string; termin: string; url: string }[];
   ustawienia: Record<string, string>;
+  google?: GoogleOcena | null;
 }) {
   const [ust, setUst] = useState(ustawienia);
   const [stan, setStan] = useState<"" | "zapis" | "ok" | "blad">("");
@@ -74,6 +77,8 @@ export default function PanelLeadow({
   const bz = produkty.includes("lead-bzp");
   const kalk = produkty.includes("lead-kalkulator");
   const opinia = produkty.includes("lead-opinia");
+  const wid = produkty.includes("lead-widget-opinii");
+  const tylkoWidget = produkty.every((p) => p === "lead-widget-opinii");
   const [pr, setPr] = useState({ email: "", imie: "" });
   const [lista, setLista] = useState(opinie);
   const [prStan, setPrStan] = useState("");
@@ -116,8 +121,33 @@ export default function PanelLeadow({
 
   const adresForm = `https://fluxlab.pl/leady/formularz/${token}`;
 
+  async function zapiszWidget(json: string) {
+    const nowe = { ...ust, opinie_widget: json };
+    const r = await fetch(`/api/lead-ustawienia/${panel}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(nowe),
+    }).catch(() => null);
+    const d = await r?.json().catch(() => ({}));
+    if (!r?.ok) return d?.error || "Nie udało się zapisać.";
+    setUst(nowe);
+    return "Zapisane, widget na stronie już pokazuje zmiany.";
+  }
+
   return (
     <div className="grid gap-10">
+      {wid && (
+        <section>
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">Widget opinii</h2>
+          <p className="mt-2 mb-4 text-sm text-gray-600 dark:text-gray-400">
+            Ustaw wygląd, wybierz wizytówkę Google i dodaj opinie. Po zapisaniu skopiuj kod i wklej go na stronę.{" "}
+            <a className="text-accent underline" href={`/embed/opinie/${token}`} target="_blank" rel="noopener">
+              Podgląd widgetu
+            </a>
+          </p>
+          <KonfiguratorOpinii tryb="panel" token={token} start={parsujWidget(ust.opinie_widget)} google={google} onZapisz={zapiszWidget} />
+        </section>
+      )}
       {bz && (
         <section>
           <h2 className="text-xl font-bold text-gray-900 dark:text-white">Zamówienia publiczne BZP</h2>
@@ -260,6 +290,7 @@ export default function PanelLeadow({
           </form>
         </section>
       )}
+      {!tylkoWidget && (
       <section>
         <h2 className="text-xl font-bold text-gray-900 dark:text-white">Zgłoszenia</h2>
         <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
@@ -299,6 +330,7 @@ export default function PanelLeadow({
           </ul>
         )}
       </section>
+      )}
     </div>
   );
 }

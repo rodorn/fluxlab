@@ -34,6 +34,7 @@ export const SEKCJE: Sekcja[] = [
           s("/zamowienia-publiczne-bzp", "Zamówienia publiczne BZP"),
           s("/czat-ai-na-strone", "Czat AI na stronę"),
           s("/kalkulator-wyceny", "Kalkulator wyceny na stronę"),
+          s("/widget-opinii", "Widget opinii na stronę"),
           s("/prosba-o-opinie-google", "Prośba o opinię Google"),
           s("/formularz-leadow", "Formularz leadów z listą zgłoszeń"),
           s("/ocena-leada-ai", "Ocena leada przez AI"),

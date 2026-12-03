@@ -472,6 +472,12 @@ export const OFERTA: Record<string, Oferta> = {
     miesiecznie: true,
     strona: "/kalkulator-wyceny",
   },
+  "lead-widget-opinii": {
+    nazwa: "Widget opinii na stronę",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/widget-opinii",
+  },
   "lead-czat": {
     nazwa: "Czat AI z wiedzy strony",
     netto: 99,

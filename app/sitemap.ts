@@ -175,6 +175,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${baseUrl}/widget-opinii`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/kalkulator-wyceny`,
       changeFrequency: "monthly" as const,
       priority: 0.7,

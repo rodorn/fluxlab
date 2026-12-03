@@ -11,6 +11,7 @@ const ETYKIETA: Record<string, string> = { imie: "Imię", email: "E-mail", telef
 export const PRODUKTY: Record<string, { nazwa: string; opis: string }> = {
   "lead-bzp": { nazwa: "Zamówienia publiczne BZP", opis: "codzienny mail z nowymi ogłoszeniami z Biuletynu Zamówień Publicznych dopasowanymi do Twoich słów kluczowych, kodów CPV i województwa" },
   "lead-opinia": { nazwa: "Prośba o opinię Google", opis: "mail z prośbą o opinię Google wysyłany Twoim klientom z panelu albo z Zapier i Make" },
+  "lead-widget-opinii": { nazwa: "Widget opinii na stronę", opis: "widget z opiniami klientów z Google, Facebooka, Booksy i innych źródeł, z linkami do oryginałów i średnią z Google" },
   "lead-kalkulator": { nazwa: "Kalkulator wyceny na stronę", opis: "kalkulator wyceny do osadzenia na stronie, a zgłoszenia z wyceną trafiają do panelu i na Twój mail" },
   "lead-czat": { nazwa: "Czat AI z wiedzy strony", opis: "czat AI do osadzenia na stronie, który odpowiada klientom wyłącznie na podstawie informacji, które wkleisz w panelu" },
   "lead-rezerwacje": { nazwa: "Rezerwacje online", opis: "kalendarz rezerwacji do osadzenia na stronie, potwierdzenia wysyłamy mailem Tobie i klientowi" },
@@ -91,8 +92,8 @@ export function mailPowitalny(token: string, panel: string, nowe: string[], nowy
   const api = `https://fluxlab.pl/api/lead/${token}`;
   const iframe = `<iframe src="${form}" title="Formularz kontaktowy" width="100%" height="520" style="border:0;max-width:520px"></iframe>`;
   let h = `<div style='${STYL}'><p>Dzień dobry,</p><p>usługa działa od teraz: ${nowe.map((p) => esc(PRODUKTY[p].nazwa)).join(", ")}.</p><ul>${nowe.map((p) => `<li>${esc(PRODUKTY[p].opis)}</li>`).join("")}</ul>`;
-  h += nowe.every((p) => p === "lead-bzp")
-    ? `<p><a href='${PANEL_URL}${panel}'>Panel</a>: tam ustawisz kryteria. Ten link jest tajny, nie udostępniaj go.</p>`
+  h += nowe.every((p) => p === "lead-bzp" || p === "lead-widget-opinii")
+    ? nowe.includes("lead-bzp") ? `<p><a href='${PANEL_URL}${panel}'>Panel</a>: tam ustawisz kryteria. Ten link jest tajny, nie udostępniaj go.</p>` : ""
     : nowyKlient
     ? `<p><b>1. Formularz.</b> Wklej na swoją stronę ten kod albo podlinkuj <a href='${form}'>gotową stronę z formularzem</a>:</p>` +
       `<pre style='white-space:pre-wrap;background:#f4f4f4;padding:10px;font-size:13px'>${esc(iframe)}</pre>` +
@@ -102,6 +103,8 @@ export function mailPowitalny(token: string, panel: string, nowe: string[], nowy
     : `<p>Działa na tym samym formularzu co wcześniej. <a href='${PANEL_URL}${panel}'>Panel</a>.</p>`;
   if (nowe.includes("lead-opinia"))
     h += `<p><b>Prośba o opinię Google.</b> W <a href='${PANEL_URL}${panel}'>panelu</a> wklej link do wizytówki Google, a potem wpisuj adresy klientów, którym chcesz wysłać prośbę. Z Zapier i Make wyślij POST JSON (pola: email, imie) na <code>https://fluxlab.pl/api/opinia/${panel}</code>. Ten adres jest tajny.</p>`;
+  if (nowe.includes("lead-widget-opinii"))
+    h += `<p><b>Widget opinii.</b> W <a href='${PANEL_URL}${panel}'>panelu</a> wybierz wizytówkę Google, ustaw wygląd i dodaj opinie z linkami do oryginałów. Ten link jest tajny, nie udostępniaj go. Potem wklej na stronę, w miejscu, gdzie mają być opinie:</p><pre style='white-space:pre-wrap;background:#f4f4f4;padding:10px;font-size:13px'>${esc(`<div data-fl-opinie="${token}"></div>\n<script src="https://fluxlab.pl/opinie.js" async></script>`)}</pre><p>Zmiany zapisane w panelu działają na stronie od razu, bez ponownego wklejania kodu. Gdy strona nie pozwala na skrypty, użyj ramki: <code>${esc(`<iframe src="https://fluxlab.pl/embed/opinie/${token}" title="Opinie klientów" width="100%" height="520" style="border:0"></iframe>`)}</code></p>`;
   if (nowe.includes("lead-kalkulator"))
     h += `<p><b>Kalkulator wyceny.</b> W <a href='${PANEL_URL}${panel}'>panelu</a> wpisz usługi i ceny (jedna linia: Nazwa | cena). Potem wklej na stronę: </p><pre style='white-space:pre-wrap;background:#f4f4f4;padding:10px;font-size:13px'>${esc(`<iframe src="https://fluxlab.pl/leady/kalkulator/${token}" title="Kalkulator wyceny" width="100%" height="640" style="border:0;max-width:520px"></iframe>`)}</pre><p>Klient zaznacza usługi, widzi sumę i zostawia kontakt. Zgłoszenie z wyceną dostajesz mailem i na liście w panelu.</p>`;
   if (nowe.includes("lead-czat"))
