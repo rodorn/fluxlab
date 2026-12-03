@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import KupOnline from "@/components/KupOnline";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 /** Ramka z ofertą w połowie artykułu (makieta 3 ze zlecenia z 19.11).
@@ -11,11 +12,15 @@ export default function RamkaOferty({
   tekst,
   przycisk = "Zapytaj o cenę",
   href,
+  kup,
+  demo,
 }: {
   tytul: string;
   tekst: string;
   przycisk?: string;
   href: string;
+  kup?: string;
+  demo?: string;
 }) {
   return (
     <aside
@@ -28,13 +33,28 @@ export default function RamkaOferty({
         </p>
         <p className="mt-1 text-gray-700 dark:text-gray-300">{tekst}</p>
       </div>
-      <Link
-        href={href}
-        onClick={() => zglosZdarzenie("klik_ramka")}
-        className="btn-primary mt-4 w-full shrink-0 text-center sm:mt-0 sm:w-auto"
-      >
-        {przycisk}
-      </Link>
+      {kup ? (
+        <div
+          className="mt-4 flex w-full shrink-0 flex-col gap-3 sm:mt-0 sm:w-72"
+          onClick={() => zglosZdarzenie("klik_ramka")}
+        >
+          <KupOnline id={kup} className="btn-primary w-full text-center" />
+          <Link
+            href={demo ?? href}
+            className="btn-secondary w-full text-center"
+          >
+            {przycisk}
+          </Link>
+        </div>
+      ) : (
+        <Link
+          href={href}
+          onClick={() => zglosZdarzenie("klik_ramka")}
+          className="btn-primary mt-4 w-full shrink-0 text-center sm:mt-0 sm:w-auto"
+        >
+          {przycisk}
+        </Link>
+      )}
     </aside>
   );
 }

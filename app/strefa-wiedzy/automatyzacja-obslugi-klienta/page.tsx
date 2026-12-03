@@ -6,13 +6,24 @@ export async function generateMetadata() {
 }
 
 export default function Page() {
-  return <ArtykulWideo
+  return (
+    <ArtykulWideo
       d={d}
-      formularz={{ formId: "obsluga", naglowek: "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną w godzinę", opis: "Co chcesz zautomatyzować? Jedno zdanie *", przycisk: "Wyślij, bezpłatna wycena" }}
+      formularz={{
+        formId: "obsluga",
+        naglowek:
+          "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną w godzinę",
+        opis: "Co chcesz zautomatyzować? Jedno zdanie *",
+        przycisk: "Wyślij, bezpłatna wycena",
+      }}
       ramka={{
         tytul: "Zapytania klientów giną w skrzynce?",
-        tekst: "Ustawimy automatyczne potwierdzenie i przypisanie do osoby. Cena w 1 dzień.",
-        href: "/automatyzacja-procesow-biznesowych",
+        tekst:
+          "Czat AI na Twoją stronę odpowiada klientom o każdej porze i zbiera kontakt do leada. Włączysz go dziś, bez wdrożenia.",
+        href: "/czat-ai-na-strone",
+        przycisk: "Zobacz demo czatu",
+        kup: "lead-czat",
       }}
-    />;
+    />
+  );
 }

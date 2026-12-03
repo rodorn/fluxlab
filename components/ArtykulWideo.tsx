@@ -68,8 +68,20 @@ export default function ArtykulWideo({
   formularz,
 }: {
   d: ArtykulWideoDane;
-  formularz?: { formId: string; naglowek: string; opis: string; przycisk: string };
-  ramka?: { tytul: string; tekst: string; href: string; przycisk?: string };
+  formularz?: {
+    formId: string;
+    naglowek: string;
+    opis: string;
+    przycisk: string;
+  };
+  ramka?: {
+    tytul: string;
+    tekst: string;
+    href: string;
+    przycisk?: string;
+    kup?: string;
+    demo?: string;
+  };
 }) {
   const url = `https://fluxlab.pl${adres(d)}`;
   const film = d.youtubeId && `https://www.youtube.com/watch?v=${d.youtubeId}`;
@@ -269,14 +281,14 @@ export default function ArtykulWideo({
         </div>
         <div className="container-wide pb-12">
           {formularz && (
-              <FormularzKrotki
-                formId={`dol_${formularz.formId}`}
-                zawsze
-                naglowek={formularz.naglowek}
-                opisPlaceholder={formularz.opis}
-                przycisk={formularz.przycisk}
-              />
-            )}
+            <FormularzKrotki
+              formId={`dol_${formularz.formId}`}
+              zawsze
+              naglowek={formularz.naglowek}
+              opisPlaceholder={formularz.opis}
+              przycisk={formularz.przycisk}
+            />
+          )}
         </div>
         <CTA
           naglowek={d.cta.naglowek}
