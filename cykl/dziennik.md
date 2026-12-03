@@ -13706,3 +13706,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** 10 stron 200 i bez noindex (w HTML i w nagłówku), w tym /n8n, /wlasny-crm, /audyt-strony, gutschrift-ksef, /widget-opinii; sitemap.xml 200, 281 adresów.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 od 22:40, Z15 od 01:00, Z16 od 06:40.
+
+<!-- WYSLANO 2026-12-03 21:41 -->
+
+## 2026-12-03 22:43
+**Kanał:** pomiar techniczny (plan Z14), dotyczy kanału 2 i 3.
+**Co zrobione:** zgłoszono przez IndexNow strony zmienione w Z8 i Z10 (/audyt-strony, /strefa-wiedzy/gutschrift-ksef) oraz 3 adresy z nowszym lastmod; sprawdzono mapę witryny w GSC.
+**Ruch:** nie mierzono w tym cyklu (pomiar poranka to Z16, 4.12); odniesienie z planu: 24 h 77 ludzi, 7 dni 562.
+**Dowód:** IndexNow Yandex 200 i Naver 200 (wspólny punkt 403 jak zwykle, 2 z 3 przyjęły); GSC Mapy witryn: Sukces, odczyt 2.12, 280 wykrytych; sitemap.xml na produkcji 281 adresów, różnica to adres dodany po odczycie Google. Bez zmian w kodzie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z15 od 01:00 (4.12), Z16 od 06:40 (4.12).
