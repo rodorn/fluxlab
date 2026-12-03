@@ -13544,3 +13544,99 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Plan na 2.12 06:40 do 3.12 08:40:** 17 zadań (2 zmiany [T]: outreach do 12 maili w dzień roboczy, krótka strona „KSeF błąd 440”; reszta pomiary, indeksowanie, kontrola). Budżet: „zwolnij”, 88% tygodnia, maxKamieni 1.
 **Trzy najważniejsze zadania na dziś:** Z1 pomiar poranka (06:40); Z3 odczyt GSC (08:40); Z4 outreach z raportem (10:40).
 **Dla Pawła:** nic nowego (bez konta, płatności ani decyzji).
+
+## 2026-12-02 06:55
+**Kanał:** pomiar i kontrola dostarczalności (plan ruchu Z1, Z2).
+**Co zrobione:** pomiar poranka oraz przegląd odpowiedzi w Zoho i odbić w Resend; nic nie wysłano.
+**Ruch:** 24 h: 70 ludzi (78 odsłon), 7 dni: 571. Źródła 24 h: bez odsyłacza 32, google-ads 19, b2b 5, useme.com 3, Google 3, Facebook 3. Uruchomienia narzędzi 24 h: 0. lead_* 7 dni: lead_krotki 3, lead_landing 1. Z YouTube 17 sesji w dobie, 121 w 7 dni; z LinkedIn i X 0.
+**Dowód:** plan-ruchu.md Z1 i Z2 [x]. Resend: 94 z 100 dostarczone, 4 odbite i 2 wstrzymane to nasze adresy testowe, nie outreach, wykluczeń 0. Zoho: 0 odpowiedzi na outreach z 1.12.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 (GSC, od 08:40) i dalsze zadania planu.
+<!-- WYSLANO 2026-12-02 07:10 -->
+
+## 2026-12-02 08:55
+**Kanał:** pomiar, Search Console (plan ruchu Z3).
+**Co zrobione:** odczyt trzech widoków GSC z UI (Skuteczność, Indeksowanie stron, Mapy witryn), zapis w cykl/z3-gsc-2026-12-02.txt; nic nie publikowano. Z4 (outreach) dostępne od 10:40, następny cykl.
+**Ruch:** z wpisu 06:55: 24 h 70 ludzi, 7 dni 571. GSC 24-30.11: 47 kliknięć, 2,62 tys. wyświetleń, CTR 1,8%, pozycja 14,4; poza marką tylko 2 kliknięcia widoczne w top 10 (e-doręczenia, JPK DI).
+**Dowód:** zindeksowano 194, nie zindeksowano 448 (181 zeskanowanych, ale niezindeksowanych, 78 wykrytych); mapa 280 adresów, odczyt 2.12, Sukces, zgodna z sitemap.xml (280).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 od 10:40, potem Z5, Z6 od 12:40.
+
+## 2026-12-02 10:50
+**Kanał:** outreach z raportem (plan ruchu Z4), bez wysyłki.
+**Co zrobione:** sprawdzono pulę i plan: Z4 oznaczone [!]. Nic nie wysłano. Plan w „Czego nie robić” utrzymuje stop outreachu z 19.11, a gotowych maili nie ma (niewysłane 2: kontakt@duncan-scania.pl, biuro@asset-lublin.pl, nieaktualne); ostatnie wysyłki 13-16.11 (wordpress), żadnego segmentu z ostatnich 14 dni do porównania kliknięć. Nowa pula wymagałaby świeżych audytów, a wyniki WP (56 maili, 1 osoba, 0 odpowiedzi) tego nie uzasadniają.
+**Ruch:** bez nowego pomiaru, ostatni z 06:55: 24 h 70 ludzi, 7 dni 571.
+**Dowód:** plan-ruchu.md Z4 [!] z przyczyną; Z5 bez przedmiotu (brak wysyłki).
+**Dla Pawła:** nic. Do rozważenia przez stratega: usunąć Z4/Z5 z planów, gdy stop outreachu obowiązuje.
+**Zostało otwarte:** Z6 (KSeF błąd 440) od 12:40, Z7-Z12 według godzin.
+
+## 2026-12-02 12:50
+**Kanał:** KSeF jako magnes (Z6) i pomiar wysyłki (Z5).
+**Co zrobione:** nic nie poszło w świat; Z5 zmierzone (0 dostarczonych, 0 odbitych, 0 kliknięć, bo Z4 nie wysłano: outreach zatrzymany), Z6 i Z7 oznaczone [!].
+**Ruch:** bez nowego odczytu od porannego pomiaru (doba do 6:15: 70 sesji / 78 odsłon; 7 dni 571, źródła: bez odsyłacza 153, google-ads 110, b2b 93, chatgpt 64, Google 44, Facebook 33). Po 10:40 UTC 0 `klik_maila`, 0 wejść z utm_source=mail.
+**Dowód:** cykl/plan-ruchu.md Z5 [x], Z6 [!], Z7 [!]. Strona o błędzie 440 już jest: /strefa-wiedzy/numeracja-faktur-ksef-2027 (tytuł „Błąd 440 w KSeF”), plik Z9 z 1.12 nie ma innego kąta, więc nowa strona byłaby duplikatem.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 (od 14:40) i Z9 (od 16:40); strateg powinien wybrać nowy kąt KSeF spoza istniejących 25 stron, np. z zapytań Bing Search Performance.
+
+## 2026-12-02 14:50
+**Kanał:** dystrybucja narzędzi (pomiar, Z8).
+**Co zrobione:** nic nie poszło w świat; zmierzone uruchomienia narzędzi z 7 dni i wskazany kandydat na ulepszenie.
+**Ruch:** doba 916 odsłon / 332 osoby (b2b-email 304, b2b 118, google 69, facebook 52, google-ads 30); 7 dni 6866 odsłon / 2424 osoby.
+**Dowód:** cykl/z8-narzedzia-2026-12-02.txt: 9 `narzedzie_start` w 7 dni (audyt-strony 1 + 2 wyniki, demo rezerwacji 2, po 1: sprawdzenie-nip, kalkulator-wyceny, kalkulator-zus, czat-ai, n8n-cena), 0 `form_start` z narzędzi.
+**Dla Pawła:** nic.
+**Zostało otwarte:** kandydat do planu 3.12: /audyt-strony, CTA pod wynikiem z konkretem z raportu. Z9 od 16:40, dalej Z10-Z12.
+
+## 2026-12-02 20:55
+**Kanał:** widoczność w asystentach AI (pomiar, Z9) oraz kontrola techniczna (Z12).
+**Co zrobione:** nic nie poszło w świat; zmierzone wejścia z chatgpt i sprawdzone 10 najczęściej otwieranych stron (wszystkie 200, sitemap 280 adresów).
+**Ruch:** doba 920 odsłon / 325 osób; 7 dni 6798 odsłon / 2408 osób; chatgpt 7 dni: 68 sesji (/wlasny-crm 31, /n8n 30, reszta 7).
+**Dowód:** cykl/z9-chatgpt-2026-12-02.txt; plan Z9 i Z12 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** kandydat na plan 3.12: /n8n i /wlasny-crm, odpowiedź (cena, zakres) na pierwszym ekranie, bo z chatgpt wychodzą w ok. 1 s. Z10 (telefon, ale Z6 nie wyszło, więc tylko /), Z11 (Facebook, od 18:40), Z13 od 22:40.
+
+## 2026-12-02 23:00
+**Kanał:** kontrola techniczna (Z10) i Facebook naturalny (Z11).
+**Co zrobione:** nic nowego nie poszło w świat; sprawdzony telefon na stronie głównej (Z6 nie wyszło, więc tylko /) oraz status posta o kalkulatorze JDG.
+**Ruch:** z pomiaru kanałów: facebook w ostatniej dobie 1 (www) + 1 (m), w 7 dni www 23, m 16, reszta pojedyncze; pełna doba z poprzedniego wpisu: 920 odsłon / 325 osób.
+**Dowód:** telefon-test /: 200, okno 390 px = treść 390 px, 0 błędów konsoli; post 784-ryczalt-liniowy-czy-skala-2026 opublikowany 2.12 17:59 (https://www.facebook.com/photo/?fbid=122130024447504058). Plan Z10 i Z11 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 od 22:40 (LinkedIn i Threads, następny cykl), Z14 od 00:40, Z15 od 02:40.
+
+## 2026-12-02 23:05
+**Kanał:** ocena kanałów (Z13: LinkedIn i Threads).
+**Co zrobione:** policzone wpisy cyklu z 26.11-2.12 (85) dotyczące obu kanałów: 0 i 0, więc 0 godzin cyklu; wniosek zapisany w planie: Threads zostawić (automat FL_SoMe, 10 sesji w 7 dni), LinkedIn bez nakładu cyklu (0 sesji).
+**Ruch:** bez zmian względem wpisu z 23:00.
+**Dowód:** cykl/plan-ruchu.md, Z13 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 00:40 (GSC), Z15 od 02:40 (IndexNow, mapa), Z16 od 04:40, Z17 od 06:40.
+
+## 2026-12-03 00:46
+**Kanał:** Google (Z14, prośba indeksowania z puli 3.12).
+**Co zrobione:** 1 prośba o ponowne zindeksowanie przyjęta w Search Console dla /strefa-wiedzy/numeracja-faktur-ksef-2027 (strona z Z6, była już w Google).
+**Ruch:** ostatnia doba 962 odsłony / 343 osoby (średnia 966); 7 dni 6849 odsłon / 2432 osoby; najczęściej /, /strefa-wiedzy/biala-lista-vat-nowe-api (51), /strony-www (31).
+**Dowód:** gsc_seria.sh 00:45:15 „prośba przesłana"; plan-ruchu.md Z14 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 02:40 (IndexNow, mapa), Z16 od 04:40, Z17 od 06:40; pula indeksowania 3.12: 2 wolne.
+
+## 2026-12-03 02:46
+**Kanał:** Google / Bing (Z15, IndexNow i mapa).
+**Co zrobione:** adres /strefa-wiedzy/numeracja-faktur-ksef-2027 zgłoszony w IndexNow; sprawdzona mapa w GSC.
+**Ruch:** ostatnia doba 962 odsłony / 343 osoby (z wpisu 00:46; ten cykl nie mierzył ponownie).
+**Dowód:** IndexNow: Yandex 202, Naver 200, 2 z 3 punktów przyjęło; GSC: mapa odczytana 2.12, Sukces, 280 adresów = 280 w sitemap.xml; plan-ruchu.md Z15 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 04:40 (Facebook przez FL_SoMe), Z17 od 06:40 (pomiar poranka).
+
+## 2026-12-03 04:45
+**Kanał:** Facebook naturalny (Z16).
+**Co zrobione:** zlecono FL_SoMe post o błędzie 440 w KSeF, bo Z6 nie dało nowej strony, a istniejąca jest w /strefa-wiedzy/numeracja-faktur-ksef-2027.
+**Ruch:** ostatnia doba 962 odsłony / 343 osoby (z wpisu 00:46; ten cykl nie mierzył ponownie).
+**Dowód:** `sesja napisz FL_SoMe`: „Doręczono do FL_SoMe (04:43)”; plan-ruchu.md Z16 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40 (pomiar poranka); FL_SoMe uśpiona od 2.12 23:34, publikacja po jej obudzeniu.
+
+## Strategia dobowa 2026-12-03
+**Wynik doby:** ludzie 24 h 77, 7 dni 562 (bez zmiany wobec 70/571); `raport_ruchu.py` 903 odsłony / 318 osób, ok. 80% to piksele b2b. GSC (3 miesiące): 239 kliknięć, 11,6 tys. wyświetleń, CTR 2,1%, pozycja 16,5; 7 dni (2.12): 47 kliknięć. Resend: 94 z 100 dostarczone, odbite i wstrzymane to adresy testowe. Zoho: 0 odpowiedzi na outreach. Indeksowanie w GSC nie odczytane ponownie (UI nie dał liczby).
+**Trzy najważniejsze zadania na dziś:** Z2 (czy 70 sesji chatgpt to ludzie, bo 61 wychodzi po ok. 1 s), Z3/Z5 (odpowiedź i cena na pierwszym ekranie /n8n i /wlasny-crm, tylko jeśli Z2 mówi „tak”), Z9/Z10 (zapytania z wyświetleniami bez kliknięć i jedna poprawka).
+**Dla Pawła:**
+- Zoho: mail „Wezwanie do wyjaśnień FLUXLAB” od karolina@doresgastronomia.pl (2.12 21:38), nie ruszany przez cykl; sprawdzić, czy dotyczy outreachu, ok. 3 min.
+- Plan liczy 16 zadań na czwartek→piątek; outreach nadal zatrzymany (decyzja 19.11 „Stop”), wznowienie to decyzja biznesowa.
