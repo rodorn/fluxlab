@@ -71,8 +71,7 @@ export default function N8nPage() {
             <p className="section-label mb-3">Usługa</p>
             <h1 className="h1-strony mb-6">Automatyzacja z n8n</h1>
             <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
-              Łączymy systemy i API w jeden workflow, z pełną kontrolą nad
-              danymi.
+              Łączymy systemy i API: workflow od 790 zł netto, diagnoza gratis.
             </p>
             <div data-poza-reklama="" className="mt-8">
               <a href="#sekcje" className="btn-primary">
