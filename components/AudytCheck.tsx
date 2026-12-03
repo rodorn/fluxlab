@@ -1395,7 +1395,7 @@ export default function AudytCheck() {
                 </p>
               )}
               <a
-                href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}#kontakt`}
+                href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt`}
                 onClick={() => {
                   zglosZdarzenie("audyt_klik_zlecam");
                   zglosZdarzenie("klik_po_wyniku");
@@ -1466,6 +1466,19 @@ export default function AudytCheck() {
               </p>
             </div>
           </Skladane>
+
+          {wynik.wycena.pakiet <= 0 && (
+            <p className="text-sm text-gray-700 dark:text-gray-300">
+              Chcesz, żebyśmy spojrzeli na coś jeszcze?{" "}
+              <a
+                href="/kontakt?utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt"
+                onClick={() => zglosZdarzenie("klik_po_wyniku")}
+                className="font-semibold text-accent underline"
+              >
+                Napisz do nas
+              </a>
+            </p>
+          )}
         </div>
       )}
     </div>
