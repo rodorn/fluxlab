@@ -299,7 +299,7 @@ export default function KonfiguratorOpinii({
   ][];
 
   return (
-    <div className="grid gap-6">
+    <div className="grid min-w-0 max-w-full grid-cols-[minmax(0,1fr)] gap-6">
       {zDemo && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-accent/40 bg-accent/5 p-4 text-sm">
           <span className="text-gray-800 dark:text-gray-200">
@@ -345,7 +345,7 @@ export default function KonfiguratorOpinii({
         </div>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <section className="grid content-start gap-4 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white/70 dark:bg-gray-900/50 p-5">
           <h3 className="text-base font-bold text-gray-900 dark:text-white">
             1. Wygląd
