@@ -3,10 +3,9 @@ import KonfiguratorOpinii from "@/components/KonfiguratorOpinii";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title:
-    "Widget opinii na stronę, Google, Facebook, Booksy, 39 zł/mies. | Fluxlab",
+  title: "Widget opinii na stronę, 39 zł/mies. | Fluxlab",
   description:
-    "Opinie z Google, Facebooka, Booksy, ZnanegoLekarza i innych w jednym widgecie na Twojej stronie. Każda opinia prowadzi do oryginału, średnia z Google odświeża się sama. 39 zł netto miesięcznie.",
+    "Opinie z Google, Facebooka, Booksy i ZnanegoLekarza w jednym widgecie na stronie. Każda prowadzi do oryginału, średnia z Google sama się odświeża. 39 zł/mies.",
   alternates: { canonical: "/widget-opinii" },
   openGraph: {
     title: "Widget opinii na stronę, 39 zł/mies. | Fluxlab",
