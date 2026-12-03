@@ -304,6 +304,12 @@ const nextConfig: NextConfig = {
           "/hajs?utm_source=hajsmetrics&utm_medium=youtube&utm_campaign=partner",
         permanent: false,
       },
+      // 3.12: adres wydrukowany na wizytowce; liczy wejscia przepisane z kartki.
+      {
+        source: "/wizytowka",
+        destination: "/narzedzia?utm_source=wizytowka&utm_medium=link",
+        statusCode: 302,
+      },
       // 24.11: reklama Meta KSeF kierowala na /ksef (404); query z utm zostaje.
       {
         source: "/ksef",
