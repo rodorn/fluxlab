@@ -13682,3 +13682,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 6ff00138, https://fluxlab.pl/audyt-strony 200, IndexNow Naver 200 (2 z 3 punktów). Plik cykl/z9-gsc-3zapytania-2026-12-03.txt: gutschrift co to poz. 5,1 (32 wysw., 0 klik), kalkulator mały zus plus 2027 poz. 9,1 (33, 0), faktura wewnętrzna a ksef poz. 7,0 (32, 1 klik). Lokalny build i jakosc.mjs niedostępne (node_modules na /mnt/xpg), kod sprawdzony czytaniem, Vercel buduje.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z10 od 16:40 (akapit gutschrift-ksef), Z11 od 16:40, Z12 od 18:40, dalsze.
+
+## 2026-12-03 16:55
+**Kanał:** 2 (widoczność w wyszukiwarce i asystentach) i Google, zadanie Z10 z planu.
+**Co zrobione:** Strona gutschrift-ksef: pierwszy akapit i opis najpierw definiują słowo „Gutschrift” (niemieckie rozliczenie wystawiane przez klienta za Ciebie), potem KSeF; tytułu nie ruszano; akapit 24 -> 21 słów.
+**Ruch:** raport_ruchu.py: 905 odsłon i 321 osób w okresie raportu, w tym ok. 80% to piksele b2b; wg planu z Z1 24 h: ludzie 78, głównie bez odsyłacza 43, b2b 14, google 14, instagram 3, chatgpt 3, bing 1.
+**Dowód:** commit 4ef682ca, https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef (200, nowy akapit w HTML), IndexNow 2 z 3 punktów. Lokalny `next build` i `jakosc.mjs` niemożliwe (node_modules to dowiązanie na /mnt/xpg, Turbopack pada), spojnosc.mjs bez nowych uwag; Vercel zbudował poprawnie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** w planie nie ma już „- [ ]”; sprawdzić w GSC za 3-7 dni pozycję i klikalność „gutschrift co to” (poz. 5,1, 32 wyśw., 0 klik przed zmianą).
