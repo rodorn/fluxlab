@@ -99,7 +99,10 @@ export default function ZapisRuchow() {
           .length >= 3
           ? 1
           : 0;
-      k.push([teraz, x, y, etykieta(inter ?? cel), inter ? 0 : 1, szal]);
+      const opis = inter
+        ? etykieta(inter)
+        : `${cel.tagName.toLowerCase()}:${((cel as HTMLElement).innerText ?? "").replace(/\s+/g, " ").trim().slice(0, 40)} | ${nazwaSekcji(cel.closest("section,footer,header") ?? document.body)}`;
+      k.push([teraz, x, y, opis.slice(0, 120), inter ? 0 : 1, szal]);
       if (k.length > 300) k.shift();
     }
 
