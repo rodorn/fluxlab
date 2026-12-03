@@ -9,12 +9,12 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Gutschrift to rozliczenie, które klient z Niemiec wystawia za Ciebie. Bez umowy o samofakturowanie to nie faktura: fakturę wystawiasz w KSeF sam.";
+  "Gutschrift to niemieckie rozliczenie, które klient wystawia za Ciebie. Nie trafia do KSeF, a bez umowy o samofakturowanie fakturę wystawiasz sam.";
 
 export const metadata: Metadata = {
   title: "Gutschrift: co to jest i czy trafia do KSeF? | Fluxlab",
   description:
-    "Gutschrift to rozliczenie, które klient z Niemiec wystawia za Ciebie. Bez umowy o samofakturowanie to nie faktura: fakturę wystawiasz w KSeF sam.",
+    "Gutschrift to niemieckie rozliczenie, które klient wystawia za Ciebie. Nie trafia do KSeF, a bez umowy o samofakturowanie fakturę wystawiasz sam.",
   openGraph: {
     title: "Gutschrift: co to jest i czy trafia do KSeF? | Fluxlab",
     description: OPIS,
@@ -73,9 +73,9 @@ export default function GutschriftKsefArticle() {
               Gutschrift od klienta z Niemiec a KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Gutschrift od klienta z Niemiec nie trafia do KSeF. Bez umowy o
-              samofakturowanie nie jest fakturą, więc fakturę za usługę
-              wystawiasz w KSeF Ty.
+              Gutschrift to niemieckie rozliczenie, które klient wystawia za
+              Ciebie. Nie trafia do KSeF, a bez umowy o samofakturowanie
+              fakturę wystawiasz Ty.
             </p>
           </div>
         </section>
