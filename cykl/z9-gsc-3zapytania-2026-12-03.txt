@@ -1,0 +1,22 @@
+Z9, 3.12.2026 14:55, GSC (19.09 do 1.12), filtr page=!url, zapytania z kliknieciami, wyswietleniami, CTR, pozycja
+
+narzedzia/kalkulator-zus
+  kalkulator maly zus plus 2027  33 wysw.  0 klik  CTR 0%    poz. 9,1
+  kalkulator 2026                 7        0        0%       60,7
+  kalkulator skladek              3        0        0%       34,3
+  (title: "Kalkulator ZUS 2027: Maly ZUS Plus i zdrowotna", pasuje do zapytania)
+
+strefa-wiedzy/faktura-wewnetrzna-ksef
+  faktura wewnetrzna a ksef       32       1        3,1%     7,0
+  faktury wewnetrzne a ksef       20       0        0%       8,4
+  czy faktury wewnetrzne ida do ksef 2     0        0%       10,0
+  (title i akapit odpowiadaja na zapytanie)
+
+strefa-wiedzy/gutschrift-ksef
+  gutschrift                      37       0        0%       10,8
+  gutschrift co to                32       0        0%       5,1
+  co to jest gutschrift           6        0        0%       5,0
+  gutschrift po polsku            4        0        0%       5,5
+  (lacznie 84 wysw. przy pozycji 5-11, 0 klikniec)
+
+KANDYDAT (1): strefa-wiedzy/gutschrift-ksef. Pozycja 5 na "gutschrift co to" i 0 klikniec: pierwszy akapit zaczyna od KSeF, nie definiuje slowa. Zmiana pierwszego akapitu i opisu: najpierw jedno zdanie "Gutschrift to niemiecka nota uznaniowa/rozliczenie wystawiane przez nabywce", potem KSeF. Dlugosc rowna lub mniejsza. Tytulu nie ruszac (zakaz z "Czego nie robic").

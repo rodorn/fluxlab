@@ -13640,3 +13640,45 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dla Pawła:**
 - Zoho: mail „Wezwanie do wyjaśnień FLUXLAB” od karolina@doresgastronomia.pl (2.12 21:38), nie ruszany przez cykl; sprawdzić, czy dotyczy outreachu, ok. 3 min.
 - Plan liczy 16 zadań na czwartek→piątek; outreach nadal zatrzymany (decyzja 19.11 „Stop”), wznowienie to decyzja biznesowa.
+
+## 2026-12-03 06:55
+**Kanał:** pomiar (Z1, Z2 planu), kanał 2 (asystenci AI).
+**Co zrobione:** pomiar poranka i rozstrzygnięcie, czy wejścia z chatgpt to ludzie: z 70 sesji 7 dni 28 ma interakcję (mediana 24,5 s), 42 to odsłona i wyjście w 0 s (głównie Safari iOS, podglądy), 24 ludzi trafiło na /n8n i /wlasny-crm, więc Z3 i Z5 mają sens.
+**Ruch:** 24 h ludzie 78 (pary 35, 116 odsłon), 7 dni 563; źródła 24 h: bez odsyłacza 43, b2b 14, google 14, instagram 3, chatgpt 3, bing 1. `raport_ruchu.py`: 905 odsłon, 321 osób (ok. 80% piksele b2b). Resend 24 h: 1 wysyłka, Zoho: 0 odpowiedzi na outreach.
+**Dowód:** cykl/z2-chatgpt-ludzie-2026-12-03.txt; plan-ruchu.md Z1, Z2 [x].
+**Dla Pawła:** mail „Wezwanie do wyjaśnień FLUXLAB” od karolina@doresgastronomia.pl (2.12 21:38) czeka w Zoho, cykl go nie ruszał.
+**Zostało otwarte:** Z3 i Z5 (odpowiedź i cena na pierwszym ekranie /n8n i /wlasny-crm) odblokowane.
+
+<!-- WYSLANO 2026-12-03 07:05 -->
+
+## 2026-12-03 08:43
+**Kanał:** 2 i 3 (konwersja ruchu z asystentów AI na /n8n), zadania Z3 i Z4 planu.
+**Co zrobione:** w hero /n8n jedno zdanie z zakresem i ceną „od 790 zł netto, diagnoza gratis” zamiast ogólnika; tekst strony 690 -> 689 słów; test na telefonie czysty.
+**Ruch:** bez nowego odczytu w tym cyklu, pomiar poranka w wpisie 06:55 (24 h ludzie 78, 7 dni 563).
+**Dowód:** commit 7a8b0497, https://fluxlab.pl/n8n 200 z nowym tekstem, IndexNow 2 z 3 przyjęło. Lokalny build nadal pada (node_modules to dowiązanie), `jakosc.mjs` nie mógł się uruchomić; Vercel zbudował poprawnie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z5 (/wlasny-crm, nie wcześniej niż 10:40), Z6, Z7 i dalsze.
+
+## 2026-12-03 10:55
+**Kanał:** 2 i 3 (konwersja ruchu z asystentów AI na /wlasny-crm), zadania Z5 i Z6 planu.
+**Co zrobione:** w hero /wlasny-crm cena i wdrożenie 1 zł w pierwszym zdaniu, usunięta powtórzona sekcja „System i dane są Twoje”, skrócone cztery opisy funkcji.
+**Ruch:** bez nowego odczytu, pomiar poranka w wpisie 06:55 (24 h ludzie 78, 7 dni 563).
+**Dowód:** commit 804231c8, https://fluxlab.pl/wlasny-crm 200 z nowym tekstem, telefon-test bez błędów. IndexNow: Naver 200, wspólny punkt 403 (znane), Yandex błąd połączenia. `spojnosc.mjs` wypisuje błędy w plikach demo, których nie ruszałem; lokalny build i `jakosc.mjs` nadal niedostępne.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Bing URL Submission dla /n8n i /wlasny-crm (brak narzędzia, ręcznie w Bing Webmaster), Z7 i Z8 od 12:40, dalsze.
+
+## 2026-12-03 12:46
+**Kanał:** 2 i 3 (indeksowanie stron zmienionych pod ruch z asystentów AI), zadanie Z7 planu.
+**Co zrobione:** prośby o ponowne zindeksowanie /n8n i /wlasny-crm (zmienione w Z3 i Z5) przesłane w Search Console; odczytany raport Indeksowania stron.
+**Ruch:** bez nowego odczytu w tym kroku; `raport_ruchu.py`: 24 h 1008 odsłon / 344 osoby (ok. 80% to piksele b2b), 7 dni 7057 / 2495; z YouTube 13 sesji w dobie, 113 w 7 dni; ludzie wg pomiaru poranka (wpis 06:55): 24 h 78, 7 dni 563.
+**Dowód:** `gsc_seria.sh`: 12:43 /n8n i 12:44 /wlasny-crm „prośba przesłana", obie strony wcześniej w Google. Indeks GSC (mapa z 30.11): zindeksowane 209 (2.12: 194), niezindeksowane 437 (2.12: 448).
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z8 i dalsze od ich godzin; Z16 jutro od 06:40; Bing URL Submission dla /n8n i /wlasny-crm ręcznie.
+
+## 2026-12-03 14:58
+**Kanał:** 2 i 3 (konwersja wejść z asystentów AI i Google), zadania Z8 i Z9 planu.
+**Co zrobione:** pod wynikiem /audyt-strony jest przycisk/link do /kontakt z utm (także gdy nie ma nic do naprawy); odczytane 3 strony z wyświetleniami bez kliknięć, wskazany kandydat do Z10 (gutschrift-ksef).
+**Ruch:** `raport_ruchu.py` w tym cyklu nie przeliczany od nowa; ostatni odczyt (12:46): 24 h 1008 odsłon / 344 osoby (ok. 80% piksele b2b), ludzie wg poranka 78 w dobie, 563 w 7 dni.
+**Dowód:** commit 6ff00138, https://fluxlab.pl/audyt-strony 200, IndexNow Naver 200 (2 z 3 punktów). Plik cykl/z9-gsc-3zapytania-2026-12-03.txt: gutschrift co to poz. 5,1 (32 wysw., 0 klik), kalkulator mały zus plus 2027 poz. 9,1 (33, 0), faktura wewnętrzna a ksef poz. 7,0 (32, 1 klik). Lokalny build i jakosc.mjs niedostępne (node_modules na /mnt/xpg), kod sprawdzony czytaniem, Vercel buduje.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z10 od 16:40 (akapit gutschrift-ksef), Z11 od 16:40, Z12 od 18:40, dalsze.
