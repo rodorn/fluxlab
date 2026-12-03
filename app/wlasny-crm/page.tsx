@@ -45,7 +45,7 @@ export default function WlasnyCrm() {
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
       h1="Własny CRM dla Twojej firmy"
-      lead="Lead z formularza, telefonu i poczty trafia sam do opiekuna, z zadaniem „zadzwoń w 15 minut”. Aplikacja na komputerze i telefonie każdego handlowca. Pierwsza działająca wersja w 3 tygodnie, pełne wdrożenie w 4⁠–⁠8 tygodni."
+      lead="CRM od 499 zł miesięcznie, wdrożenie 1 zł: lead z formularza, telefonu i poczty trafia sam do opiekuna z zadaniem „zadzwoń w 15 minut”. Pierwsza wersja działa po 3 tygodniach."
       podLeadem={
         <>
           Pośrednik kredytowy?{" "}
@@ -69,19 +69,19 @@ export default function WlasnyCrm() {
         },
         {
           title: "Wspólna skrzynka odpowiedzi",
-          desc: "Odpowiedzi klientów trafiają do jednej skrzynki zespołu. Rozmowę przypisujesz opiekunowi z listy, a filtry „Moje” i „Bez opiekuna” pokazują, co jest Twoje, a co czeka na przydział. Każdy login ma własny licznik nieprzeczytanych.",
+          desc: "Odpowiedzi klientów trafiają do jednej skrzynki zespołu. Rozmowę przypisujesz opiekunowi, a filtry „Moje” i „Bez opiekuna” pokazują, co czeka na przydział.",
         },
         {
           title: "Telefony z Twojej centrali",
-          desc: "Centrala (Twilio, CloudTalk, Cisco albo inna, która po rozmowie wysyła webhook) przekazuje koniec każdej rozmowy do CRM. Rozmowa trafia do leada po numerze, nowy numer zakłada leada, a nieodebrane połączenie daje opiekunowi zadanie „Oddzwonić”.",
+          desc: "Centrala (Twilio, CloudTalk, Cisco albo inna z webhookiem) przekazuje każdą rozmowę do CRM. Rozmowa trafia do leada po numerze, a nieodebrane połączenie daje opiekunowi zadanie „Oddzwonić”.",
         },
         {
           title: "Kalendarz zespołu",
-          desc: "Zadania całego zespołu na dzień i tydzień w siatce godzin. Na komputerze przeciągasz zadanie na inny dzień albo godzinę i możesz to cofnąć, na telefonie widzisz je jako listę. Gdy klient przyjmie albo odrzuci zaproszenie z Kalendarza Google, jego odpowiedź sama trafia na kartę leada razem z linkiem do spotkania w Meet.",
+          desc: "Zadania zespołu na dzień i tydzień w siatce godzin, z przeciąganiem na komputerze. Odpowiedź klienta na zaproszenie z Kalendarza Google sama trafia na kartę leada razem z linkiem do Meet.",
         },
         {
           title: "Własny landing, import leadów i reguły",
-          desc: "Landing z własnymi pytaniami (tekst, wybór, liczba, kwota), także w trybie krok po kroku. Wybierasz, do którego lejka trafia nowy lead. Leady z formularzy TikTok i LinkedIn wgrywasz z pliku CSV, a raport źródeł pokazuje, skąd przyszły. Kontakty i szanse z innego CRM przenosisz kreatorem importu z pliku CSV, XLSX albo JSON, a pola zagnieżdżone w JSON, na przykład adres.miasto, stają się osobnymi kolumnami. Reguły automatyczne przenoszą leada do innego lejka i powiadamiają opiekuna.",
+          desc: "Landing z własnymi pytaniami, także krok po kroku, i wybór lejka dla nowego leada. Leady z TikToka i LinkedIna wgrywasz z CSV, kontakty z innego CRM kreatorem importu (CSV, XLSX, JSON). Reguły automatyczne przenoszą leada do innego lejka i powiadamiają opiekuna.",
         },
         {
           title: "WhatsApp, Messenger i Instagram",
@@ -94,10 +94,6 @@ export default function WlasnyCrm() {
         {
           title: "Dostęp tylko do wybranych lejków",
           desc: "W Uprawnieniach do danych ustawiasz, że rola albo konto widzi tylko wybrane lejki, na przykład handlowiec tylko Leasing. Szanse z innych lejków znikają mu z list i raportów, a CRM blokuje ich zmianę, przeniesienie do obcego lejka i import poza zakresem. Działa razem z ustawieniem „tylko swoje szanse”.",
-        },
-        {
-          title: "System i dane są Twoje",
-          desc: "Osobna instancja na serwerze w UE, kopie i aktualizacje w abonamencie. Eksport danych w każdej chwili, rezygnacja w dowolnym dniu.",
         },
         {
           title: "Otwarte API i konfiguracja bez kodu",
