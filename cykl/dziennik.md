@@ -13690,3 +13690,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 4ef682ca, https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef (200, nowy akapit w HTML), IndexNow 2 z 3 punktów. Lokalny `next build` i `jakosc.mjs` niemożliwe (node_modules to dowiązanie na /mnt/xpg, Turbopack pada), spojnosc.mjs bez nowych uwag; Vercel zbudował poprawnie.
 **Dla Pawła:** nic.
 **Zostało otwarte:** w planie nie ma już „- [ ]”; sprawdzić w GSC za 3-7 dni pozycję i klikalność „gutschrift co to” (poz. 5,1, 32 wyśw., 0 klik przed zmianą).
+
+## 2026-12-03 18:50
+**Kanał:** 2 (widoczność, pomiar) i Facebook, zadania Z11 i Z12 z planu.
+**Co zrobione:** Z11: post 440 nie poszedł (brak w logu fb-post, choć dziś 29 postów), FL_SoMe dostała przypomnienie z tematem kalkulator-zus. Z12: tabele wizyt 7 dni dla useme.com i www.google.com.
+**Ruch:** wg tabel z 7 dni: google 56 sesji (biala-lista-vat-nowe-api 18, strona główna 12, czy-firma-ma-adres-do-e-doreczen 11; 2 form_start), useme.com 10 sesji (8 na /realizacje, 0 form_start); mediana czasu 39-50 s.
+**Dowód:** cykl/z12-useme-google-2026-12-03.txt, sesja napisz do FL_SoMe doręczona 18:43.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z13 od 20:40, Z14 od 22:40, Z15 od 01:00, Z16 od 06:40; odpowiedź FL_SoMe o poście 440.
+
+## 2026-12-03 20:45
+**Kanał:** 2 (ochrona ruchu), zadanie Z13 z planu.
+**Co zrobione:** kontrola techniczna 10 stron i mapy witryny, bez zmian w kodzie.
+**Ruch:** ostatnia doba 1230 odsłon, 437 osób (ok. 80% to piksele b2b-email); źródła: b2b-email 472, b2b 132, chatgpt 82, www.google.com 61, www.facebook.com 39.
+**Dowód:** 10 stron 200 i bez noindex (w HTML i w nagłówku), w tym /n8n, /wlasny-crm, /audyt-strony, gutschrift-ksef, /widget-opinii; sitemap.xml 200, 281 adresów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 22:40, Z15 od 01:00, Z16 od 06:40.
