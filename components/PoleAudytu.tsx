@@ -16,7 +16,7 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
  * salonami samochodowymi. Badania zeszły niżej, na miejsce dowodu, a tu jest
  * jedyna rzecz, która dotyczy każdego, kto tu trafił: jego własna strona.
  */
-export default function PoleAudytu() {
+export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { zdarzenie?: string }) {
   const router = useRouter();
   const [domena, setDomena] = useState("");
 
@@ -24,7 +24,7 @@ export default function PoleAudytu() {
     e.preventDefault();
     const czysta = domena.trim();
     if (!czysta) return;
-    zglosZdarzenie("audyt_ze_strony_glownej");
+    zglosZdarzenie(zdarzenie);
     router.push(`/audyt-strony?domena=${encodeURIComponent(czysta)}`);
   }
 

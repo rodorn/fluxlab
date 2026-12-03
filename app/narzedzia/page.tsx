@@ -14,6 +14,7 @@ import CtaNadNarzedziem from "@/components/CtaNadNarzedziem";
 import CTA from "@/components/CTA";
 import LandingForm from "@/components/LandingForm";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import PoleAudytu from "@/components/PoleAudytu";
 
 const NAJCZESCIEJ = ["/kalkulator-podatkowy", "/sprawdzenie-nip"];
 const pierwsze = (lista: Narzedzie[]) =>
@@ -257,6 +258,17 @@ export default function Narzedzia() {
                 </Link>
                 .
               </p>
+            </div>
+            <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-accent/30 bg-white/80 p-5 text-center shadow-sm sm:p-7 dark:border-accent/40 dark:bg-gray-800/60">
+              <p className="section-label mb-2">Zacznij tutaj</p>
+              <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl dark:text-white">
+                Darmowy audyt Twojej strony
+              </h2>
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                Wpisz adres strony firmy. Dostaniesz listę błędów z ceną
+                naprawy przy każdej pozycji.
+              </p>
+              <PoleAudytu zdarzenie="audyt_z_narzedzi" />
             </div>
           </div>
         </section>
