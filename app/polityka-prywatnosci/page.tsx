@@ -46,7 +46,7 @@ export default function PolitykaPrywatnosci() {
 
             <h1 className="h1-strony mt-8 mb-4">Polityka prywatności</h1>
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              Ostatnia aktualizacja: 14 listopada 2026
+              Ostatnia aktualizacja: 3 grudnia 2026
             </p>
           </div>
         </section>
@@ -252,7 +252,13 @@ export default function PolitykaPrywatnosci() {
                         </h2>
                         <p>
                           Vercel Analytics działa bez plików cookie i nie
-                          identyfikuje użytkowników. Google Analytics oraz
+                          identyfikuje użytkowników. Własny licznik Serwisu,
+                          także bez plików cookie, zapisuje anonimowo odsłony,
+                          kliknięcia w elementy strony, przewijanie, położenie
+                          kursora i czas oglądania sekcji, żeby poprawiać
+                          czytelność Serwisu. Nie zapisuje treści wpisywanej w
+                          pola ani adresu IP, a losowy identyfikator wizyty
+                          znika po zamknięciu karty. Google Analytics oraz
                           pomiar skuteczności reklam Google Ads (zliczanie
                           wysłanych zgłoszeń i kliknięć w numer telefonu)
                           zapisują pliki cookie wyłącznie po kliknięciu
