@@ -286,8 +286,8 @@ export default function WidgetOpinii({
         window.parent.postMessage(
           {
             flOpinie: {
-              h: Math.ceil(el.scrollHeight),
-              w: Math.ceil(el.scrollWidth),
+              h: Math.ceil(el.offsetHeight),
+              w: Math.ceil(el.offsetWidth),
               plywa: u.uklad === "plakietka",
               otwarta,
             },

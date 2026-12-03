@@ -20,7 +20,7 @@
       if (d.plywa) {
         f.style.cssText =
           "border:0;position:fixed;left:12px;bottom:12px;z-index:2147483000;background:transparent;color-scheme:normal;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);width:" +
-          Math.ceil(d.w) +
+          (d.otwarta ? Math.min(404, window.innerWidth - 24) : Math.ceil(d.w)) +
           "px;height:" +
           Math.ceil(d.h) +
           "px";
