@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { stripe } from "@/lib/stripe";
-import { OFERTA } from "@/lib/sprzedaz";
+import { OFERTA, poZaplacie } from "@/lib/sprzedaz";
+import { opcjeCheckout } from "@/lib/stripe-opcje";
 
 const limit = utworzLimit();
 
@@ -9,16 +10,24 @@ export async function POST(req: Request) {
   if (!originDozwolony(req.headers.get("origin")))
     return NextResponse.json({ error: "origin" }, { status: 403 });
   if (limit(req))
-    return NextResponse.json({ error: "Za dużo prób, spróbuj za minutę." }, { status: 429 });
+    return NextResponse.json(
+      { error: "Za dużo prób, spróbuj za minutę." },
+      { status: 429 },
+    );
 
   const dane = await req.json().catch(() => ({}));
   const koszyk = Array.isArray(dane.ids);
-  const ids: string[] = koszyk ? [...new Set<string>(dane.ids)].slice(0, 20) : [dane.id];
+  const ids: string[] = koszyk
+    ? [...new Set<string>(dane.ids)].slice(0, 20)
+    : [dane.id];
   const oferty = ids.map((k) => OFERTA[k]);
   if (!ids.length || oferty.some((o) => !o))
     return NextResponse.json({ error: "Nieznany produkt." }, { status: 400 });
   if (koszyk && dane.regulamin !== true)
-    return NextResponse.json({ error: "Zaakceptuj regulamin." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Zaakceptuj regulamin." },
+      { status: 400 },
+    );
   const id = koszyk ? "koszyk" : ids[0];
   const miesiecznie = oferty.some((o) => o.miesiecznie);
 
@@ -28,11 +37,12 @@ export async function POST(req: Request) {
     billing_address_collection: "required",
     "tax_id_collection[enabled]": "true",
     "phone_number_collection[enabled]": "true",
-    success_url: !koszyk && oferty[0].dostep
-      ? `https://fluxlab.pl${oferty[0].dostep}?sesja={CHECKOUT_SESSION_ID}`
-      : !koszyk && oferty[0].wgraj
-      ? `https://fluxlab.pl/wgraj-umowe?p=${id}&sesja={CHECKOUT_SESSION_ID}`
-      : `https://fluxlab.pl/zakup/dziekujemy?p=${id}&sesja={CHECKOUT_SESSION_ID}`,
+    success_url:
+      !koszyk && oferty[0].dostep
+        ? `https://fluxlab.pl${oferty[0].dostep}?sesja={CHECKOUT_SESSION_ID}`
+        : !koszyk && oferty[0].wgraj
+          ? `https://fluxlab.pl/wgraj-umowe?p=${id}&sesja={CHECKOUT_SESSION_ID}`
+          : `https://fluxlab.pl/zakup/dziekujemy?p=${id}&sesja={CHECKOUT_SESSION_ID}`,
     cancel_url: `https://fluxlab.pl${koszyk ? "/koszyk" : oferty[0].strona}`,
   });
   oferty.forEach((o, i) => {
@@ -51,7 +61,10 @@ export async function POST(req: Request) {
     p.set("custom_fields[0][key]", "dane");
     p.set("custom_fields[0][type]", "text");
     p.set("custom_fields[0][label][type]", "custom");
-    p.set("custom_fields[0][label][custom]", pola.length === 1 ? pola[0]! : "Adres strony i dane do zamówionych usług");
+    p.set(
+      "custom_fields[0][label][custom]",
+      pola.length === 1 ? pola[0]! : "Adres strony i dane do zamówionych usług",
+    );
   }
   const pole2 = oferty.find((o) => o.pole2)?.pole2;
   if (pole2) {
@@ -63,7 +76,17 @@ export async function POST(req: Request) {
     p.set(`custom_fields[${i}][label][type]`, "custom");
     p.set(`custom_fields[${i}][label][custom]`, pole2);
   }
-  const meta: Record<string, string> = { produkt: ids.join(","), zrodlo: koszyk ? "koszyk" : "strona" };
+  opcjeCheckout(
+    p,
+    miesiecznie,
+    koszyk
+      ? "Po płatności odezwiemy się w sprawie każdej pozycji z zamówienia."
+      : poZaplacie(id, oferty[0]),
+  );
+  const meta: Record<string, string> = {
+    produkt: ids.join(","),
+    zrodlo: koszyk ? "koszyk" : "strona",
+  };
   if (koszyk) meta.regulamin = new Date().toISOString();
   const cel = miesiecznie ? "subscription_data" : "payment_intent_data";
   for (const [k, v] of Object.entries(meta)) {
@@ -77,7 +100,10 @@ export async function POST(req: Request) {
   } catch (e) {
     console.error("zakup", id, e);
     return NextResponse.json(
-      { error: "Płatność chwilowo niedostępna. Napisz do nas, a wyślemy link do zakupu." },
+      {
+        error:
+          "Płatność chwilowo niedostępna. Napisz do nas, a wyślemy link do zakupu.",
+      },
       { status: 502 },
     );
   }

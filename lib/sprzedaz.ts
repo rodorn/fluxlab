@@ -15,103 +15,643 @@ const ADRES = "Adres strony";
 const KONKURENCI = "Konkurenci: adresy po przecinku (opcjonalnie)";
 
 export const OFERTA: Record<string, Oferta> = {
-  "wlamanie-diagnoza": { nazwa: "Diagnoza strony po włamaniu", netto: 49, miesiecznie: false, strona: "/strona-po-wlamaniu", pole: ADRES },
-  "pogotowie-diagnoza": { nazwa: "Diagnoza automatyzacji", netto: 49, miesiecznie: false, strona: "/pogotowie-automatyzacji" },
-  "pogotowie-opieka": { nazwa: "Opieka nad automatyzacjami", netto: 299, miesiecznie: true, strona: "/pogotowie-automatyzacji" },
-  "chatbot-audyt": { nazwa: "Audyt chatbota", netto: 69, miesiecznie: false, strona: "/audyt-chatbota", pole: ADRES },
-  "chatbot-regresja": { nazwa: "Audyt chatbota z regresją", netto: 199, miesiecznie: true, strona: "/audyt-chatbota", pole: ADRES },
-  "marze-audyt": { nazwa: "Audyt marż", netto: 49, miesiecznie: false, strona: "/audyt-marz" },
-  "marze-rachunek": { nazwa: "Comiesięczny rachunek marż", netto: 149, miesiecznie: true, strona: "/audyt-marz" },
-  "wizytowka-prowadzenie": { nazwa: "Prowadzenie profilu firmy w Google", netto: 349, miesiecznie: true, strona: "/profil-firmy-google", pole: "Nazwa firmy lub link do wizytówki" },
-  "sprzedaz-stripe-dzien": { nazwa: "Sprzedaż ze Stripe co dzień", netto: 19, miesiecznie: true, strona: "/sprzedaz-stripe-codziennie", pole: "Klucz API Stripe tylko do odczytu (rk_live_…)" },
-  "formularz-zgloszenia": { nazwa: "Formularz do arkusza i Teams lub Slacka", netto: 19, miesiecznie: true, strona: "/formularz-do-arkusza-i-teams", pole: "Nazwa formularza (np. Zapytania ze strony)" },
-  "firma-raport": { nazwa: "Firma w internecie: raport PDF", netto: 29, miesiecznie: false, strona: "/raport-o-firmie-w-internecie", pole: "Adres strony firmy (np. twojafirma.pl)" },
-  "wcag-raport": { nazwa: "Raport dostępności WCAG", netto: 49, miesiecznie: false, strona: "/raport-dostepnosci-wcag", pole: "Adres strony (np. twojafirma.pl)" },
-  "zalaczniki-z-maila": { nazwa: "Załączniki z maila do folderów na Dysku", netto: 19, miesiecznie: true, strona: "/zalaczniki-z-maila-do-folderow", pole: "Adresy nadawców po przecinku (np. biuro@firma.pl, kadry@firma.pl)", dostep: "/polacz-google" },
-  "faktury-z-maila": { nazwa: "Faktury z maila na Dysk i do arkusza", netto: 29, miesiecznie: true, strona: "/faktury-z-maila-na-dysk", pole: "Adresy nadawców faktur po przecinku (albo wpisz: wszyscy)", dostep: "/polacz-google" },
-  "transkrypcja-nagran": { nazwa: "Transkrypcja nagrań ze streszczeniem", netto: 49, miesiecznie: true, strona: "/transkrypcja-nagran", pole: "Link do pierwszego nagrania (do 25 MB)" },
-  "protokol-spotkania": { nazwa: "Protokół ze spotkania z listą zadań", netto: 79, miesiecznie: true, strona: "/protokol-ze-spotkania", pole: "Link do pierwszego nagrania (do 25 MB)" },
-  "posty-z-artykulow": { nazwa: "Posty z artykułów: LinkedIn i Facebook", netto: 49, miesiecznie: true, strona: "/posty-z-artykulow-bloga", pole: "Adres bloga (np. twojafirma.pl/blog)" },
-  "omnibus-sklep": { nazwa: "Omnibus w sklepie: raport", netto: 29, miesiecznie: false, strona: "/omnibus-w-sklepie", pole: "Adres sklepu (np. twojsklep.pl)" },
-  "benchmarking-miesiac": { nazwa: "Benchmarking konkurencji raz w miesiącu", netto: 39, miesiecznie: true, strona: "/benchmarking-konkurencji", pole: ADRES, pole2: KONKURENCI },
-  "benchmarking-tydzien": { nazwa: "Benchmarking konkurencji raz w tygodniu", netto: 49, miesiecznie: true, strona: "/benchmarking-konkurencji", pole: ADRES, pole2: KONKURENCI },
-  "benchmarking-dzien": { nazwa: "Benchmarking konkurencji codziennie", netto: 69, miesiecznie: true, strona: "/benchmarking-konkurencji", pole: ADRES, pole2: KONKURENCI },
-  "domeny-wyszukiwanie": { nazwa: "Skaner domen: wyszukiwanie", netto: 29, miesiecznie: false, strona: "/skaner-domen", pole: "Frazy albo nazwa firmy" },
-  "spf-dkim-dmarc": { nazwa: "SPF, DKIM i DMARC z instrukcją", netto: 19, miesiecznie: false, strona: "/spf-dkim-dmarc", pole: "Domena firmowej poczty (firma.pl)" },
-  "polityka-hasel": { nazwa: "Polityka haseł dla firmy", netto: 19, miesiecznie: false, strona: "/polityka-hasel", pole: "Nazwa firmy" },
-  "dns-pilnowanie": { nazwa: "Pilnowanie rekordów DNS jednej domeny", netto: 9, miesiecznie: true, strona: "/pilnowanie-dns", pole: "Domena do pilnowania (firma.pl)" },
-  "bezpieczny-odbior": { nazwa: "Bezpieczny odbiór plików od klientów", netto: 19, miesiecznie: true, strona: "/bezpieczny-odbior-plikow", pole: "Nazwa firmy (widoczna dla nadawców)" },
-  "cookies-skan": { nazwa: "Polityka cookies ze skanu strony", netto: 49, miesiecznie: false, strona: "/polityka-cookies", pole: "Adres strony (firma.pl)" },
-  "kopia-wp": { nazwa: "Kopia zapasowa WordPressa", netto: 29, miesiecznie: true, strona: "/kopia-wordpressa", pole: "Adres strony na WordPressie (firma.pl)" },
-  "wp-wtyczki": { nazwa: "Miesięczny skan wtyczek WordPressa", netto: 29, miesiecznie: true, strona: "/skan-wtyczek-wordpress", pole: "Adres strony na WordPressie (firma.pl)" },
-  "konkurenci-pilnowanie": { nazwa: "Pilnowanie zmian u konkurentów", netto: 29, miesiecznie: true, strona: "/pilnowanie-konkurentow", pole: "Adresy stron konkurentów (do 3, po spacji)" },
-  "artykul-z-filmu": { nazwa: "Artykuł z filmu YouTube co tydzień", netto: 99, miesiecznie: true, strona: "/artykul-z-filmu-youtube", pole: "Link do kanału albo do dowolnego filmu na YouTube" },
-  "baner-cookies": { nazwa: "Kontrola banera cookies i Consent Mode v2", netto: 19, miesiecznie: false, strona: "/kontrola-banera-cookies", pole: "Adres strony (firma.pl)" },
-  "wizytowka-strona": { nazwa: "Strona firmy z wizytówki Google", netto: 99, miesiecznie: false, strona: "/strona-wizytowka", pole: "Nazwa firmy i miasto albo link do Map Google" },
-  "wizytowka-utrzymanie": { nazwa: "Utrzymanie strony z wizytówki Google", netto: 19, miesiecznie: true, strona: "/strona-wizytowka" },
-  "ga4-raport": { nazwa: "Raport Google Analytics prostym językiem", netto: 29, miesiecznie: true, strona: "/raport-google-analytics", pole: "Numer usługi Google Analytics 4 (same cyfry)" },
-  "ads-raport": { nazwa: "Raport Google Ads z alertem przepalania", netto: 49, miesiecznie: true, strona: "/raport-google-ads" },
-  "czytelnosc-tekstow": { nazwa: "Czytelność i poprawność tekstów strony", netto: 19, miesiecznie: false, strona: "/czytelnosc-tekstow", pole: "Adres strony (firma.pl)" },
-  "domeny-pilnowanie": { nazwa: "Skaner domen: pilnowanie do 20 domen", netto: 9, miesiecznie: true, strona: "/skaner-domen", pole: "Domeny do pilnowania, po przecinku" },
-  "jezyki-monitoring": { nazwa: "Monitoring wersji językowych", netto: 99, miesiecznie: true, strona: "/kontrola-jezykow", pole: ADRES },
-  "ceny-skan": { nazwa: "Skan przecen w sklepie", netto: 49, miesiecznie: false, strona: "/rejestr-cen", pole: "Adres sklepu" },
-  "ceny-rejestr": { nazwa: "Rejestr cen", netto: 99, miesiecznie: true, strona: "/rejestr-cen", pole: "Adres sklepu" },
-  "paliwo-monitoring": { nazwa: "Monitoring kart paliwowych", netto: 149, miesiecznie: true, strona: "/kontrola-paliwa" },
-  "mapa-pilnowanie": { nazwa: "Pilnowanie mapy strony", netto: 99, miesiecznie: true, strona: "/mapa-strony", pole: ADRES },
-  "monitoring-dostepnosc": { nazwa: "Monitoring dostępności strony", netto: 19, miesiecznie: true, strona: "/monitoring-dostepnosci", pole: "Adres strony" },
-  "monitoring-ceny": { nazwa: "Pilnowanie cen konkurencji", netto: 39, miesiecznie: true, strona: "/pilnowanie-cen-konkurencji", pole: "Adresy produktów (do 3, po spacji)" },
-  "monitoring-szybkosc": { nazwa: "Szybkość strony co miesiąc", netto: 19, miesiecznie: true, strona: "/szybkosc-strony-co-miesiac", pole: "Adres strony" },
-  "monitoring-wizytowka": { nazwa: "Pilnowanie wizytówki Google", netto: 29, miesiecznie: true, strona: "/pilnowanie-wizytowki-google", pole: "Nazwa firmy i miasto" },
-  "monitoring-widocznosc": { nazwa: "Widoczność na frazy w Google", netto: 39, miesiecznie: true, strona: "/widocznosc-na-frazy-w-google", pole: "Domena, potem frazy po przecinku (do 20)" },
-  "monitoring-audyt": { nazwa: "Audyt strony co miesiąc", netto: 19, miesiecznie: true, strona: "/audyt-strony-co-miesiac", pole: "Adres strony" },
-  "monitoring-konwersje": { nazwa: "Strażnik konwersji", netto: 29, miesiecznie: true, strona: "/straznik-konwersji", pole: "Adresy stron ze znacznikami (do 3, po spacji)" },
-  "monitoring-krs": { nazwa: "Zmiany w KRS kontrahentów", netto: 29, miesiecznie: true, strona: "/zmiany-w-krs-kontrahentow", pole: "Numery KRS lub NIP firm (do 20, po spacji)" },
-  "monitoring-msig": { nazwa: "Alert MSiG", netto: 39, miesiecznie: true, strona: "/alert-msig", pole: "Numery KRS lub NIP firm (do 20, po spacji)" },
-  "monitoring-wyciek": { nazwa: "Alert wycieku haseł", netto: 19, miesiecznie: true, strona: "/alert-wycieku-hasel" },
-  "monitoring-formularz": { nazwa: "Strażnik formularza kontaktowego", netto: 19, miesiecznie: true, strona: "/straznik-formularza", pole: "Adres strony z formularzem" },
-  "https-pilnowanie": { nazwa: "Pilnowanie ważności certyfikatu", netto: 39, miesiecznie: true, strona: "/naprawa-https", pole: ADRES },
-  "google-monitoring": { nazwa: "Monitoring widoczności w Google", netto: 39, miesiecznie: true, strona: "/widocznosc-w-google", pole: ADRES },
-  "domena-pilnowanie": { nazwa: "Pilnowanie domeny", netto: 49, miesiecznie: true, strona: "/wlasnosc-domeny", pole: "Domena" },
-  "landing-kampania": { nazwa: "Landing na jedną kampanię", netto: 299, miesiecznie: false, strona: "/landing-z-platnoscia" },
-  "landing-platnosc": { nazwa: "Landing z płatnością", netto: 790, miesiecznie: false, strona: "/landing-z-platnoscia" },
-  "landing-kolejna": { nazwa: "Landing na kolejną kampanię", netto: 190, miesiecznie: false, strona: "/landing-z-platnoscia" },
-  "ai-warunki": { nazwa: "Naprawa warunków wstępnych widoczności w AI", netto: 890, miesiecznie: false, strona: "/widocznosc-w-ai", pole: ADRES },
-  "n8n-przeplyw": { nazwa: "Wdrożenie pojedynczego przepływu n8n", netto: 790, miesiecznie: false, strona: "/wdrozenie-n8n-cena" },
-  "n8n-opieka": { nazwa: "Opieka nad n8n", netto: 190, miesiecznie: true, strona: "/wdrozenie-n8n-cena" },
-  "lead-formularz": { nazwa: "Formularz leadów z listą zgłoszeń", netto: 49, miesiecznie: true, strona: "/formularz-leadow" },
-  "lead-odpowiedz": { nazwa: "Odpowiedź na leada w minutę", netto: 29, miesiecznie: true, strona: "/odpowiedz-na-leada" },
-  "lead-opinia": { nazwa: "Prośba o opinię Google", netto: 29, miesiecznie: true, strona: "/prosba-o-opinie-google" },
-  "lead-kalkulator": { nazwa: "Kalkulator wyceny na stronę", netto: 49, miesiecznie: true, strona: "/kalkulator-wyceny" },
-  "lead-czat": { nazwa: "Czat AI z wiedzy strony", netto: 99, miesiecznie: true, strona: "/czat-ai-na-strone" },
-  "lead-bzp": { nazwa: "Zamówienia publiczne BZP", netto: 49, miesiecznie: true, strona: "/zamowienia-publiczne-bzp" },
-  "lead-rezerwacje": { nazwa: "Rezerwacje online", netto: 39, miesiecznie: true, strona: "/rezerwacje-online" },
-  "lead-nps": { nazwa: "Ankieta NPS", netto: 29, miesiecznie: true, strona: "/ankieta-nps" },
-  "lead-ocena": { nazwa: "Ocena leada przez AI", netto: 29, miesiecznie: true, strona: "/ocena-leada-ai" },
-  "lead-nip": { nazwa: "Dane firmy do leada z NIP", netto: 19, miesiecznie: true, strona: "/dane-firmy-z-nip" },
-  "asystent-audyt": { nazwa: "Audyt asystenta AI", netto: 69, miesiecznie: false, strona: "/asystent-ai-na-stronie", pole: ADRES },
-  "umowa-streszczenie": { nazwa: "Streszczenie umowy i ryzyk", netto: 29, miesiecznie: false, strona: "/streszczenie-umowy", wgraj: "umowa" },
-  "umowa-porownanie": { nazwa: "Porównanie dwóch wersji umowy", netto: 19, miesiecznie: false, strona: "/porownanie-umow", wgraj: "porownanie" },
-  "faktury-excel": { nazwa: "Faktury PDF do Excela", netto: 49, miesiecznie: true, strona: "/faktury-pdf-do-excela", wgraj: "faktury" },
-  "tlumaczenie-strony": { nazwa: "Tłumaczenie strony na angielski i niemiecki", netto: 199, miesiecznie: false, strona: "/tlumaczenie-strony-en-de", wgraj: "adres" },
-  "regulamin-ankieta": { nazwa: "Regulamin sklepu i polityka prywatności", netto: 99, miesiecznie: false, strona: "/regulamin-sklepu-z-ankiety", wgraj: "ankieta" },
-  "tax-ai": { nazwa: "Wstępna odpowiedź podatkowa", netto: 29, miesiecznie: false, strona: "/odpowiedz-podatkowa", wgraj: "pytanie" },
-  "opieka-300": { nazwa: "Opieka nad stroną: 2 poprawki na kwartał, monitoring", netto: 300, miesiecznie: true, strona: "/strony-www", pole: ADRES },
-  "opieka-600": { nazwa: "Opieka nad stroną: 5 poprawek na kwartał, monitoring", netto: 600, miesiecznie: true, strona: "/strony-www", pole: ADRES },
-  "opieka-1280": { nazwa: "Opieka nad stroną: 10 poprawek na kwartał, monitoring", netto: 1280, miesiecznie: true, strona: "/strony-www", pole: ADRES },
+  "wlamanie-diagnoza": {
+    nazwa: "Diagnoza strony po włamaniu",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/strona-po-wlamaniu",
+    pole: ADRES,
+  },
+  "pogotowie-diagnoza": {
+    nazwa: "Diagnoza automatyzacji",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/pogotowie-automatyzacji",
+  },
+  "pogotowie-opieka": {
+    nazwa: "Opieka nad automatyzacjami",
+    netto: 299,
+    miesiecznie: true,
+    strona: "/pogotowie-automatyzacji",
+  },
+  "chatbot-audyt": {
+    nazwa: "Audyt chatbota",
+    netto: 69,
+    miesiecznie: false,
+    strona: "/audyt-chatbota",
+    pole: ADRES,
+  },
+  "chatbot-regresja": {
+    nazwa: "Audyt chatbota z regresją",
+    netto: 199,
+    miesiecznie: true,
+    strona: "/audyt-chatbota",
+    pole: ADRES,
+  },
+  "marze-audyt": {
+    nazwa: "Audyt marż",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/audyt-marz",
+  },
+  "marze-rachunek": {
+    nazwa: "Comiesięczny rachunek marż",
+    netto: 149,
+    miesiecznie: true,
+    strona: "/audyt-marz",
+  },
+  "wizytowka-prowadzenie": {
+    nazwa: "Prowadzenie profilu firmy w Google",
+    netto: 349,
+    miesiecznie: true,
+    strona: "/profil-firmy-google",
+    pole: "Nazwa firmy lub link do wizytówki",
+  },
+  "sprzedaz-stripe-dzien": {
+    nazwa: "Sprzedaż ze Stripe co dzień",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/sprzedaz-stripe-codziennie",
+    pole: "Klucz API Stripe tylko do odczytu (rk_live_…)",
+  },
+  "formularz-zgloszenia": {
+    nazwa: "Formularz do arkusza i Teams lub Slacka",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/formularz-do-arkusza-i-teams",
+    pole: "Nazwa formularza (np. Zapytania ze strony)",
+  },
+  "firma-raport": {
+    nazwa: "Firma w internecie: raport PDF",
+    netto: 29,
+    miesiecznie: false,
+    strona: "/raport-o-firmie-w-internecie",
+    pole: "Adres strony firmy (np. twojafirma.pl)",
+  },
+  "wcag-raport": {
+    nazwa: "Raport dostępności WCAG",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/raport-dostepnosci-wcag",
+    pole: "Adres strony (np. twojafirma.pl)",
+  },
+  "zalaczniki-z-maila": {
+    nazwa: "Załączniki z maila do folderów na Dysku",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/zalaczniki-z-maila-do-folderow",
+    pole: "Adresy nadawców po przecinku (np. biuro@firma.pl, kadry@firma.pl)",
+    dostep: "/polacz-google",
+  },
+  "faktury-z-maila": {
+    nazwa: "Faktury z maila na Dysk i do arkusza",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/faktury-z-maila-na-dysk",
+    pole: "Adresy nadawców faktur po przecinku (albo wpisz: wszyscy)",
+    dostep: "/polacz-google",
+  },
+  "transkrypcja-nagran": {
+    nazwa: "Transkrypcja nagrań ze streszczeniem",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/transkrypcja-nagran",
+    pole: "Link do pierwszego nagrania (do 25 MB)",
+  },
+  "protokol-spotkania": {
+    nazwa: "Protokół ze spotkania z listą zadań",
+    netto: 79,
+    miesiecznie: true,
+    strona: "/protokol-ze-spotkania",
+    pole: "Link do pierwszego nagrania (do 25 MB)",
+  },
+  "posty-z-artykulow": {
+    nazwa: "Posty z artykułów: LinkedIn i Facebook",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/posty-z-artykulow-bloga",
+    pole: "Adres bloga (np. twojafirma.pl/blog)",
+  },
+  "omnibus-sklep": {
+    nazwa: "Omnibus w sklepie: raport",
+    netto: 29,
+    miesiecznie: false,
+    strona: "/omnibus-w-sklepie",
+    pole: "Adres sklepu (np. twojsklep.pl)",
+  },
+  "benchmarking-miesiac": {
+    nazwa: "Benchmarking konkurencji raz w miesiącu",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/benchmarking-konkurencji",
+    pole: ADRES,
+    pole2: KONKURENCI,
+  },
+  "benchmarking-tydzien": {
+    nazwa: "Benchmarking konkurencji raz w tygodniu",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/benchmarking-konkurencji",
+    pole: ADRES,
+    pole2: KONKURENCI,
+  },
+  "benchmarking-dzien": {
+    nazwa: "Benchmarking konkurencji codziennie",
+    netto: 69,
+    miesiecznie: true,
+    strona: "/benchmarking-konkurencji",
+    pole: ADRES,
+    pole2: KONKURENCI,
+  },
+  "domeny-wyszukiwanie": {
+    nazwa: "Skaner domen: wyszukiwanie",
+    netto: 29,
+    miesiecznie: false,
+    strona: "/skaner-domen",
+    pole: "Frazy albo nazwa firmy",
+  },
+  "spf-dkim-dmarc": {
+    nazwa: "SPF, DKIM i DMARC z instrukcją",
+    netto: 19,
+    miesiecznie: false,
+    strona: "/spf-dkim-dmarc",
+    pole: "Domena firmowej poczty (firma.pl)",
+  },
+  "polityka-hasel": {
+    nazwa: "Polityka haseł dla firmy",
+    netto: 19,
+    miesiecznie: false,
+    strona: "/polityka-hasel",
+    pole: "Nazwa firmy",
+  },
+  "dns-pilnowanie": {
+    nazwa: "Pilnowanie rekordów DNS jednej domeny",
+    netto: 9,
+    miesiecznie: true,
+    strona: "/pilnowanie-dns",
+    pole: "Domena do pilnowania (firma.pl)",
+  },
+  "bezpieczny-odbior": {
+    nazwa: "Bezpieczny odbiór plików od klientów",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/bezpieczny-odbior-plikow",
+    pole: "Nazwa firmy (widoczna dla nadawców)",
+  },
+  "cookies-skan": {
+    nazwa: "Polityka cookies ze skanu strony",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/polityka-cookies",
+    pole: "Adres strony (firma.pl)",
+  },
+  "kopia-wp": {
+    nazwa: "Kopia zapasowa WordPressa",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/kopia-wordpressa",
+    pole: "Adres strony na WordPressie (firma.pl)",
+  },
+  "wp-wtyczki": {
+    nazwa: "Miesięczny skan wtyczek WordPressa",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/skan-wtyczek-wordpress",
+    pole: "Adres strony na WordPressie (firma.pl)",
+  },
+  "konkurenci-pilnowanie": {
+    nazwa: "Pilnowanie zmian u konkurentów",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/pilnowanie-konkurentow",
+    pole: "Adresy stron konkurentów (do 3, po spacji)",
+  },
+  "artykul-z-filmu": {
+    nazwa: "Artykuł z filmu YouTube co tydzień",
+    netto: 99,
+    miesiecznie: true,
+    strona: "/artykul-z-filmu-youtube",
+    pole: "Link do kanału albo do dowolnego filmu na YouTube",
+  },
+  "baner-cookies": {
+    nazwa: "Kontrola banera cookies i Consent Mode v2",
+    netto: 19,
+    miesiecznie: false,
+    strona: "/kontrola-banera-cookies",
+    pole: "Adres strony (firma.pl)",
+  },
+  "wizytowka-strona": {
+    nazwa: "Strona firmy z wizytówki Google",
+    netto: 99,
+    miesiecznie: false,
+    strona: "/strona-wizytowka",
+    pole: "Nazwa firmy i miasto albo link do Map Google",
+  },
+  "wizytowka-utrzymanie": {
+    nazwa: "Utrzymanie strony z wizytówki Google",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/strona-wizytowka",
+  },
+  "ga4-raport": {
+    nazwa: "Raport Google Analytics prostym językiem",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/raport-google-analytics",
+    pole: "Numer usługi Google Analytics 4 (same cyfry)",
+  },
+  "ads-raport": {
+    nazwa: "Raport Google Ads z alertem przepalania",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/raport-google-ads",
+  },
+  "czytelnosc-tekstow": {
+    nazwa: "Czytelność i poprawność tekstów strony",
+    netto: 19,
+    miesiecznie: false,
+    strona: "/czytelnosc-tekstow",
+    pole: "Adres strony (firma.pl)",
+  },
+  "domeny-pilnowanie": {
+    nazwa: "Skaner domen: pilnowanie do 20 domen",
+    netto: 9,
+    miesiecznie: true,
+    strona: "/skaner-domen",
+    pole: "Domeny do pilnowania, po przecinku",
+  },
+  "jezyki-monitoring": {
+    nazwa: "Monitoring wersji językowych",
+    netto: 99,
+    miesiecznie: true,
+    strona: "/kontrola-jezykow",
+    pole: ADRES,
+  },
+  "ceny-skan": {
+    nazwa: "Skan przecen w sklepie",
+    netto: 49,
+    miesiecznie: false,
+    strona: "/rejestr-cen",
+    pole: "Adres sklepu",
+  },
+  "ceny-rejestr": {
+    nazwa: "Rejestr cen",
+    netto: 99,
+    miesiecznie: true,
+    strona: "/rejestr-cen",
+    pole: "Adres sklepu",
+  },
+  "paliwo-monitoring": {
+    nazwa: "Monitoring kart paliwowych",
+    netto: 149,
+    miesiecznie: true,
+    strona: "/kontrola-paliwa",
+  },
+  "mapa-pilnowanie": {
+    nazwa: "Pilnowanie mapy strony",
+    netto: 99,
+    miesiecznie: true,
+    strona: "/mapa-strony",
+    pole: ADRES,
+  },
+  "monitoring-dostepnosc": {
+    nazwa: "Monitoring dostępności strony",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/monitoring-dostepnosci",
+    pole: "Adres strony",
+  },
+  "monitoring-ceny": {
+    nazwa: "Pilnowanie cen konkurencji",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/pilnowanie-cen-konkurencji",
+    pole: "Adresy produktów (do 3, po spacji)",
+  },
+  "monitoring-szybkosc": {
+    nazwa: "Szybkość strony co miesiąc",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/szybkosc-strony-co-miesiac",
+    pole: "Adres strony",
+  },
+  "monitoring-wizytowka": {
+    nazwa: "Pilnowanie wizytówki Google",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/pilnowanie-wizytowki-google",
+    pole: "Nazwa firmy i miasto",
+  },
+  "monitoring-widocznosc": {
+    nazwa: "Widoczność na frazy w Google",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/widocznosc-na-frazy-w-google",
+    pole: "Domena, potem frazy po przecinku (do 20)",
+  },
+  "monitoring-audyt": {
+    nazwa: "Audyt strony co miesiąc",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/audyt-strony-co-miesiac",
+    pole: "Adres strony",
+  },
+  "monitoring-konwersje": {
+    nazwa: "Strażnik konwersji",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/straznik-konwersji",
+    pole: "Adresy stron ze znacznikami (do 3, po spacji)",
+  },
+  "monitoring-krs": {
+    nazwa: "Zmiany w KRS kontrahentów",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/zmiany-w-krs-kontrahentow",
+    pole: "Numery KRS lub NIP firm (do 20, po spacji)",
+  },
+  "monitoring-msig": {
+    nazwa: "Alert MSiG",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/alert-msig",
+    pole: "Numery KRS lub NIP firm (do 20, po spacji)",
+  },
+  "monitoring-wyciek": {
+    nazwa: "Alert wycieku haseł",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/alert-wycieku-hasel",
+  },
+  "monitoring-formularz": {
+    nazwa: "Strażnik formularza kontaktowego",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/straznik-formularza",
+    pole: "Adres strony z formularzem",
+  },
+  "https-pilnowanie": {
+    nazwa: "Pilnowanie ważności certyfikatu",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/naprawa-https",
+    pole: ADRES,
+  },
+  "google-monitoring": {
+    nazwa: "Monitoring widoczności w Google",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/widocznosc-w-google",
+    pole: ADRES,
+  },
+  "domena-pilnowanie": {
+    nazwa: "Pilnowanie domeny",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/wlasnosc-domeny",
+    pole: "Domena",
+  },
+  "landing-kampania": {
+    nazwa: "Landing na jedną kampanię",
+    netto: 299,
+    miesiecznie: false,
+    strona: "/landing-z-platnoscia",
+  },
+  "landing-platnosc": {
+    nazwa: "Landing z płatnością",
+    netto: 790,
+    miesiecznie: false,
+    strona: "/landing-z-platnoscia",
+  },
+  "landing-kolejna": {
+    nazwa: "Landing na kolejną kampanię",
+    netto: 190,
+    miesiecznie: false,
+    strona: "/landing-z-platnoscia",
+  },
+  "ai-warunki": {
+    nazwa: "Naprawa warunków wstępnych widoczności w AI",
+    netto: 890,
+    miesiecznie: false,
+    strona: "/widocznosc-w-ai",
+    pole: ADRES,
+  },
+  "n8n-przeplyw": {
+    nazwa: "Wdrożenie pojedynczego przepływu n8n",
+    netto: 790,
+    miesiecznie: false,
+    strona: "/wdrozenie-n8n-cena",
+  },
+  "n8n-opieka": {
+    nazwa: "Opieka nad n8n",
+    netto: 190,
+    miesiecznie: true,
+    strona: "/wdrozenie-n8n-cena",
+  },
+  "lead-formularz": {
+    nazwa: "Formularz leadów z listą zgłoszeń",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/formularz-leadow",
+  },
+  "lead-odpowiedz": {
+    nazwa: "Odpowiedź na leada w minutę",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/odpowiedz-na-leada",
+  },
+  "lead-opinia": {
+    nazwa: "Prośba o opinię Google",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/prosba-o-opinie-google",
+  },
+  "lead-kalkulator": {
+    nazwa: "Kalkulator wyceny na stronę",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/kalkulator-wyceny",
+  },
+  "lead-czat": {
+    nazwa: "Czat AI z wiedzy strony",
+    netto: 99,
+    miesiecznie: true,
+    strona: "/czat-ai-na-strone",
+  },
+  "lead-bzp": {
+    nazwa: "Zamówienia publiczne BZP",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/zamowienia-publiczne-bzp",
+  },
+  "lead-rezerwacje": {
+    nazwa: "Rezerwacje online",
+    netto: 39,
+    miesiecznie: true,
+    strona: "/rezerwacje-online",
+  },
+  "lead-nps": {
+    nazwa: "Ankieta NPS",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/ankieta-nps",
+  },
+  "lead-ocena": {
+    nazwa: "Ocena leada przez AI",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/ocena-leada-ai",
+  },
+  "lead-nip": {
+    nazwa: "Dane firmy do leada z NIP",
+    netto: 19,
+    miesiecznie: true,
+    strona: "/dane-firmy-z-nip",
+  },
+  "asystent-audyt": {
+    nazwa: "Audyt asystenta AI",
+    netto: 69,
+    miesiecznie: false,
+    strona: "/asystent-ai-na-stronie",
+    pole: ADRES,
+  },
+  "umowa-streszczenie": {
+    nazwa: "Streszczenie umowy i ryzyk",
+    netto: 29,
+    miesiecznie: false,
+    strona: "/streszczenie-umowy",
+    wgraj: "umowa",
+  },
+  "umowa-porownanie": {
+    nazwa: "Porównanie dwóch wersji umowy",
+    netto: 19,
+    miesiecznie: false,
+    strona: "/porownanie-umow",
+    wgraj: "porownanie",
+  },
+  "faktury-excel": {
+    nazwa: "Faktury PDF do Excela",
+    netto: 49,
+    miesiecznie: true,
+    strona: "/faktury-pdf-do-excela",
+    wgraj: "faktury",
+  },
+  "tlumaczenie-strony": {
+    nazwa: "Tłumaczenie strony na angielski i niemiecki",
+    netto: 199,
+    miesiecznie: false,
+    strona: "/tlumaczenie-strony-en-de",
+    wgraj: "adres",
+  },
+  "regulamin-ankieta": {
+    nazwa: "Regulamin sklepu i polityka prywatności",
+    netto: 99,
+    miesiecznie: false,
+    strona: "/regulamin-sklepu-z-ankiety",
+    wgraj: "ankieta",
+  },
+  "tax-ai": {
+    nazwa: "Wstępna odpowiedź podatkowa",
+    netto: 29,
+    miesiecznie: false,
+    strona: "/odpowiedz-podatkowa",
+    wgraj: "pytanie",
+  },
+  "opieka-300": {
+    nazwa: "Opieka nad stroną: 2 poprawki na kwartał, monitoring",
+    netto: 300,
+    miesiecznie: true,
+    strona: "/strony-www",
+    pole: ADRES,
+  },
+  "opieka-600": {
+    nazwa: "Opieka nad stroną: 5 poprawek na kwartał, monitoring",
+    netto: 600,
+    miesiecznie: true,
+    strona: "/strony-www",
+    pole: ADRES,
+  },
+  "opieka-1280": {
+    nazwa: "Opieka nad stroną: 10 poprawek na kwartał, monitoring",
+    netto: 1280,
+    miesiecznie: true,
+    strona: "/strony-www",
+    pole: ADRES,
+  },
 };
 
 const DLA_KOGO = "Dla kogo: dom czy firma";
 
-OFERTA["dotacje-oze"] = { nazwa: "Nabory dotacji OZE: alert o zmianach na stronach programów", netto: 19, miesiecznie: true, strona: "/nabory-dotacji-oze", pole: DLA_KOGO };
-OFERTA["faktury-kosztowe"] = { nazwa: "Faktury kosztowe z KSeF na maila, codziennie", netto: 29, miesiecznie: true, strona: "/faktury-kosztowe-z-ksef-na-mail", dostep: "/ksef-dostep" };
-OFERTA["kontrola-faktur"] = { nazwa: "Kontrola faktur kosztowych z KSeF przed zapłatą", netto: 39, miesiecznie: true, strona: "/kontrola-faktur-kosztowych", dostep: "/ksef-dostep" };
-OFERTA["faktury-z-excela"] = { nazwa: "Faktury z Excela do KSeF", netto: 49, miesiecznie: true, strona: "/faktury-z-excela-do-ksef", dostep: "/ksef-wystawianie" };
-OFERTA["paragon-do-arkusza"] = { nazwa: "Paragon do arkusza", netto: 29, miesiecznie: true, strona: "/paragon-do-arkusza", dostep: "/paragony-dostep" };
-OFERTA["wzmianki"] = { nazwa: "Wzmianki o firmie w sieci co tydzień", netto: 39, miesiecznie: true, strona: "/wzmianki-o-firmie-w-sieci", dostep: "/wzmianki-dostep" };
-OFERTA["nowe-firmy"] = { nazwa: "Nowe spółki w branży i regionie co tydzień", netto: 49, miesiecznie: true, strona: "/nowe-spolki-w-branzy-i-regionie", dostep: "/nowe-firmy-dostep" };
-OFERTA["przypomnienia"] = { nazwa: "Przypomnienia o płatnościach faktur z KSeF", netto: 39, miesiecznie: true, strona: "/przypomnienia-o-platnosciach", dostep: "/ksef-dostep" };
-OFERTA["naleznosci"] = { nazwa: "Należności i przeterminowane faktury z KSeF co tydzień", netto: 29, miesiecznie: true, strona: "/naleznosci-i-przeterminowane-faktury", dostep: "/ksef-dostep" };
-OFERTA["paczka-biuro"] = { nazwa: "Paczka miesięczna faktur z KSeF dla biura rachunkowego", netto: 19, miesiecznie: true, strona: "/paczka-miesieczna-dla-biura", dostep: "/ksef-dostep" };
+OFERTA["dotacje-oze"] = {
+  nazwa: "Nabory dotacji OZE: alert o zmianach na stronach programów",
+  netto: 19,
+  miesiecznie: true,
+  strona: "/nabory-dotacji-oze",
+  pole: DLA_KOGO,
+};
+OFERTA["faktury-kosztowe"] = {
+  nazwa: "Faktury kosztowe z KSeF na maila, codziennie",
+  netto: 29,
+  miesiecznie: true,
+  strona: "/faktury-kosztowe-z-ksef-na-mail",
+  dostep: "/ksef-dostep",
+};
+OFERTA["kontrola-faktur"] = {
+  nazwa: "Kontrola faktur kosztowych z KSeF przed zapłatą",
+  netto: 39,
+  miesiecznie: true,
+  strona: "/kontrola-faktur-kosztowych",
+  dostep: "/ksef-dostep",
+};
+OFERTA["faktury-z-excela"] = {
+  nazwa: "Faktury z Excela do KSeF",
+  netto: 49,
+  miesiecznie: true,
+  strona: "/faktury-z-excela-do-ksef",
+  dostep: "/ksef-wystawianie",
+};
+OFERTA["paragon-do-arkusza"] = {
+  nazwa: "Paragon do arkusza",
+  netto: 29,
+  miesiecznie: true,
+  strona: "/paragon-do-arkusza",
+  dostep: "/paragony-dostep",
+};
+OFERTA["wzmianki"] = {
+  nazwa: "Wzmianki o firmie w sieci co tydzień",
+  netto: 39,
+  miesiecznie: true,
+  strona: "/wzmianki-o-firmie-w-sieci",
+  dostep: "/wzmianki-dostep",
+};
+OFERTA["nowe-firmy"] = {
+  nazwa: "Nowe spółki w branży i regionie co tydzień",
+  netto: 49,
+  miesiecznie: true,
+  strona: "/nowe-spolki-w-branzy-i-regionie",
+  dostep: "/nowe-firmy-dostep",
+};
+OFERTA["przypomnienia"] = {
+  nazwa: "Przypomnienia o płatnościach faktur z KSeF",
+  netto: 39,
+  miesiecznie: true,
+  strona: "/przypomnienia-o-platnosciach",
+  dostep: "/ksef-dostep",
+};
+OFERTA["naleznosci"] = {
+  nazwa: "Należności i przeterminowane faktury z KSeF co tydzień",
+  netto: 29,
+  miesiecznie: true,
+  strona: "/naleznosci-i-przeterminowane-faktury",
+  dostep: "/ksef-dostep",
+};
+OFERTA["paczka-biuro"] = {
+  nazwa: "Paczka miesięczna faktur z KSeF dla biura rachunkowego",
+  netto: 19,
+  miesiecznie: true,
+  strona: "/paczka-miesieczna-dla-biura",
+  dostep: "/ksef-dostep",
+};
 
 OFERTA["alert-stop"] = {
   nazwa: "Alert zmian stóp NBP i WIRON",
@@ -170,7 +710,8 @@ OFERTA["pv"] = {
   miesiecznie: true,
   strona: "/kalkulator-pv-z-magazynem",
   pole: "Nazwa firmy i kontakt dla klientów (telefon lub e-mail)",
-  pole2: "Cena instalacji za kWp i magazynu za kWh w zł, np. 4500 i 2000 (opcjonalnie)",
+  pole2:
+    "Cena instalacji za kWp i magazynu za kWh w zł, np. 4500 i 2000 (opcjonalnie)",
 };
 
 OFERTA["newsletter"] = {
@@ -190,7 +731,8 @@ OFERTA["landing-formularz"] = {
   dostep: "/landing-ankieta",
 };
 
-export const cenaOferty = (o: Oferta) => `${zl(o.netto)}${o.miesiecznie ? "/mies." : ""}`;
+export const cenaOferty = (o: Oferta) =>
+  `${zl(o.netto)}${o.miesiecznie ? "/mies." : ""}`;
 
 const OFERTY_POZYCJI: Record<string, string[]> = {
   strona: ["opieka-300", "opieka-600", "opieka-1280"],
@@ -205,17 +747,34 @@ export type Wariant = { oferta?: string; etykieta: string; cena: string };
 
 /** Warianty pozycji koszyka: oferty ze stałą ceną do zapłaty online
  *  i wycena, gdy cena wejścia z cennika nie odpowiada żadnej z nich. */
-export function warianty(p: { id: string; nazwa: string; cena: string; href: string }) {
+export function warianty(p: {
+  id: string;
+  nazwa: string;
+  cena: string;
+  href: string;
+}) {
   const ids =
     OFERTY_POZYCJI[p.id] ??
-    Object.keys(OFERTA).filter((k) => OFERTA[k].strona === p.href && !k.startsWith("opieka-"));
-  const wejscie = Number(p.cena.replace(/(\d)\s(?=\d)/g, "$1").match(/\d+/)?.[0] ?? NaN);
+    Object.keys(OFERTA).filter(
+      (k) => OFERTA[k].strona === p.href && !k.startsWith("opieka-"),
+    );
+  const wejscie = Number(
+    p.cena.replace(/(\d)\s(?=\d)/g, "$1").match(/\d+/)?.[0] ?? NaN,
+  );
   const lista: Wariant[] = ids.map((k) => {
     const o = OFERTA[k];
-    const reszta = o.nazwa.toLocaleLowerCase("pl").startsWith(p.nazwa.toLocaleLowerCase("pl"))
+    const reszta = o.nazwa
+      .toLocaleLowerCase("pl")
+      .startsWith(p.nazwa.toLocaleLowerCase("pl"))
       ? o.nazwa.slice(p.nazwa.length).replace(/^[\s:,]+/, "")
       : "";
-    return { oferta: k, etykieta: reszta ? reszta[0].toLocaleUpperCase("pl") + reszta.slice(1) : o.nazwa, cena: cenaOferty(o) };
+    return {
+      oferta: k,
+      etykieta: reszta
+        ? reszta[0].toLocaleUpperCase("pl") + reszta.slice(1)
+        : o.nazwa,
+      cena: cenaOferty(o),
+    };
   });
   if (lista.length && !ids.some((k) => OFERTA[k].netto === wejscie))
     lista.unshift({ etykieta: `${p.nazwa}: zakres do wyceny`, cena: p.cena });
@@ -261,3 +820,29 @@ OFERTA["porownanie-seo"] = {
   strona: "/porownanie-seo",
   pole: "Twoja domena i do 3 domen konkurentów, oddzielone spacją",
 };
+
+export const brutto = (netto: number) => Math.round(netto * 123) / 100;
+
+export const zlGr = (kwota: number) =>
+  `${kwota.toLocaleString("pl-PL", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} zł`;
+
+/** Jedno zdanie: co klient dostaje zaraz po zapłacie (zgodne ze stroną /zakup/dziekujemy). */
+export function poZaplacie(id: string, o: Oferta): string {
+  if (o.dostep) return "Dostęp otwiera się od razu po płatności.";
+  if (o.wgraj)
+    return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem.";
+  if (["omnibus-sklep", "firma-raport", "wcag-raport"].includes(id))
+    return "Raport robi się sam i w kilka minut przychodzi na Twój adres e-mail.";
+  if (
+    [
+      "sprzedaz-stripe-dzien",
+      "posty-z-artykulow",
+      "transkrypcja-nagran",
+      "protokol-spotkania",
+      "formularz-zgloszenia",
+    ].includes(id) ||
+    id.startsWith("lead-")
+  )
+    return "Usługa uruchamia się sama, w kilka minut dostajesz mail startowy.";
+  return "Dostajesz potwierdzenie mailem, a w 1 dzień roboczy odzywamy się, żeby zacząć pracę.";
+}

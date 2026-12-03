@@ -4,7 +4,7 @@ import Link from "next/link";
 import SkadWiesz from "@/components/SkadWiesz";
 import { useState } from "react";
 import { usun, useKoszyk, type PozycjaKoszyka } from "@/lib/koszyk";
-import { OFERTA } from "@/lib/sprzedaz";
+import { OFERTA, brutto, zlGr } from "@/lib/sprzedaz";
 import { zl } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -31,7 +31,13 @@ export default function KoszykWidok() {
   const platne = koszyk.filter(platna);
   const reszta = koszyk.filter((p) => !platna(p));
   const suma = (mies: boolean) =>
-    platne.reduce((s, p) => (OFERTA[p.oferta!].miesiecznie === mies ? s + OFERTA[p.oferta!].netto : s), 0);
+    platne.reduce(
+      (s, p) =>
+        OFERTA[p.oferta!].miesiecznie === mies
+          ? s + OFERTA[p.oferta!].netto
+          : s,
+      0,
+    );
 
   async function zaplac(e: React.FormEvent) {
     e.preventDefault();
@@ -48,7 +54,10 @@ export default function KoszykWidok() {
       if (!d.url) throw new Error(d.error);
       window.location.href = d.url;
     } catch (err) {
-      setBladPlatnosci((err as Error).message || "Płatność chwilowo niedostępna. Napisz na pawel@fluxlab.pl.");
+      setBladPlatnosci(
+        (err as Error).message ||
+          "Płatność chwilowo niedostępna. Napisz na pawel@fluxlab.pl.",
+      );
       setPlaci(false);
     }
   }
@@ -69,14 +78,20 @@ export default function KoszykWidok() {
           problemType: "Koszyk usług",
           problemScale: `Pozycji do wyceny: ${reszta.length}`,
           message: [
-            ...reszta.map((p, i) => `${i + 1}. ${p.nazwa} (${p.cena}) https://fluxlab.pl${p.href}`),
+            ...reszta.map(
+              (p, i) =>
+                `${i + 1}. ${p.nazwa} (${p.cena}) https://fluxlab.pl${p.href}`,
+            ),
             uwagi ? `\nUwagi: ${uwagi}` : "",
           ].join("\n"),
           landing_page: "/koszyk",
         }),
       });
       const d = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(d.error || "Nie udało się wysłać. Napisz na pawel@fluxlab.pl.");
+      if (!r.ok)
+        throw new Error(
+          d.error || "Nie udało się wysłać. Napisz na pawel@fluxlab.pl.",
+        );
       zglosZdarzenie("koszyk_wyslany");
       setWyslane(reszta);
       reszta.forEach((p) => usun(p.id));
@@ -89,10 +104,15 @@ export default function KoszykWidok() {
 
   const potwierdzenie = stan === "wyslane" && (
     <div className="mt-10 max-w-2xl rounded-2xl border border-accent/30 bg-accent/5 p-6">
-      <p className="text-lg font-semibold text-gray-900 dark:text-white">Zapytanie wysłane</p>
+      <p className="text-lg font-semibold text-gray-900 dark:text-white">
+        Zapytanie wysłane
+      </p>
       <p className="mt-2 text-gray-700 dark:text-gray-300">
-        Wycenę {wyslane.length === 1 ? "wybranej pozycji" : `${wyslane.length} wybranych pozycji`} wyślemy na {email}.
-        Cenę i termin potwierdzamy w godzinę.
+        Wycenę{" "}
+        {wyslane.length === 1
+          ? "wybranej pozycji"
+          : `${wyslane.length} wybranych pozycji`}{" "}
+        wyślemy na {email}. Cenę i termin potwierdzamy w godzinę.
       </p>
     </div>
   );
@@ -101,9 +121,12 @@ export default function KoszykWidok() {
     return (
       potwierdzenie || (
         <div className="mt-10 max-w-2xl rounded-2xl border border-dashed border-gray-300 p-8 text-center dark:border-white/15">
-          <p className="font-semibold text-gray-900 dark:text-white">Koszyk jest pusty</p>
+          <p className="font-semibold text-gray-900 dark:text-white">
+            Koszyk jest pusty
+          </p>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-            W cenniku przy każdej usłudze, abonamencie i dodatku jest przycisk dodania do koszyka.
+            W cenniku przy każdej usłudze, abonamencie i dodatku jest przycisk
+            dodania do koszyka.
           </p>
           <Link href="/produkty" className="btn-primary mt-5 inline-flex">
             Przejdź do cennika
@@ -127,7 +150,10 @@ export default function KoszykWidok() {
                 </h2>
                 <ul className="mt-3 divide-y divide-gray-100 rounded-2xl border border-gray-200 dark:divide-white/5 dark:border-white/10">
                   {lista.map((p) => (
-                    <li key={p.id} className="flex items-center gap-4 px-5 py-4">
+                    <li
+                      key={p.id}
+                      className="flex items-center gap-4 px-5 py-4"
+                    >
                       <Link
                         href={p.href}
                         className="min-w-0 flex-1 font-medium text-gray-900 hover:text-accent dark:text-white"
@@ -137,15 +163,28 @@ export default function KoszykWidok() {
                           {platna(p) ? "płatność online" : "cena po wycenie"}
                         </span>
                       </Link>
-                      <span className="shrink-0 text-sm font-semibold text-gray-700 dark:text-gray-300">{p.cena}</span>
+                      <span className="shrink-0 text-sm font-semibold text-gray-700 dark:text-gray-300">
+                        {p.cena}
+                      </span>
                       <button
                         type="button"
                         onClick={() => usun(p.id)}
                         aria-label={`Usuń z koszyka: ${p.nazwa}`}
                         className="grid h-9 w-9 shrink-0 place-items-center rounded-lg text-gray-400 hover:text-red-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                       >
-                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
-                          <path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 14 14"
+                          fill="none"
+                          aria-hidden
+                        >
+                          <path
+                            d="M3 3l8 8M11 3l-8 8"
+                            stroke="currentColor"
+                            strokeWidth="1.7"
+                            strokeLinecap="round"
+                          />
                         </svg>
                       </button>
                     </li>
@@ -157,35 +196,61 @@ export default function KoszykWidok() {
           <p className="text-sm text-gray-600 dark:text-gray-400">
             {reszta.length > 0 &&
               "Przy pozycjach do wyceny podajemy najniższe pakiety netto z cennika, ostateczną kwotę po przejrzeniu zestawu. "}
-            <Link href="/produkty" className="font-medium text-accent hover:underline">
+            <Link
+              href="/produkty"
+              className="font-medium text-accent hover:underline"
+            >
               Dodaj kolejne pozycje
             </Link>
           </p>
         </div>
         <div className="flex h-fit flex-col gap-6 lg:sticky lg:top-24">
           {platne.length > 0 && (
-            <form onSubmit={zaplac} className="rounded-2xl border border-accent/40 p-6">
-              <p className="text-lg font-semibold text-gray-900 dark:text-white">Zapłać online</p>
+            <form
+              onSubmit={zaplac}
+              className="rounded-2xl border border-accent/40 p-6"
+            >
+              <p className="text-lg font-semibold text-gray-900 dark:text-white">
+                Zapłać online
+              </p>
               <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                {platne.length === 1 ? "1 pozycja" : `${platne.length} pozycje`} ze stałą ceną, jedna płatność.
+                {platne.length === 1 ? "1 pozycja" : `${platne.length} pozycje`}{" "}
+                ze stałą ceną, jedna płatność.
               </p>
               <dl className="mt-4 space-y-1 text-sm">
                 {suma(false) > 0 && (
                   <div className="flex justify-between gap-3">
-                    <dt className="text-gray-600 dark:text-gray-400">Jednorazowo</dt>
-                    <dd className="font-semibold text-gray-900 dark:text-white">{zl(suma(false))}</dd>
+                    <dt className="text-gray-600 dark:text-gray-400">
+                      Jednorazowo
+                    </dt>
+                    <dd className="font-semibold text-gray-900 dark:text-white">
+                      {zl(suma(false))}
+                    </dd>
                   </div>
                 )}
                 {suma(true) > 0 && (
                   <div className="flex justify-between gap-3">
-                    <dt className="text-gray-600 dark:text-gray-400">Co miesiąc</dt>
-                    <dd className="font-semibold text-gray-900 dark:text-white">{zl(suma(true))}/mies.</dd>
+                    <dt className="text-gray-600 dark:text-gray-400">
+                      Co miesiąc
+                    </dt>
+                    <dd className="font-semibold text-gray-900 dark:text-white">
+                      {zl(suma(true))}/mies.
+                    </dd>
                   </div>
                 )}
               </dl>
               <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
-                Kwoty netto, do zapłaty doliczamy 23% VAT. Fakturę VAT wysyłamy w ciągu 1 dnia roboczego.
-                {suma(true) > 0 && " Z abonamentu rezygnujesz w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze."}
+                Kwoty netto, do zapłaty doliczamy 23% VAT:{" "}
+                {suma(false) > 0
+                  ? `teraz ${zlGr(brutto(suma(false)))} brutto`
+                  : "teraz 0 zł"}
+                {suma(true) > 0 &&
+                  `, abonamenty ${zlGr(brutto(suma(true)))} brutto miesięcznie`}
+                . Fakturę VAT wysyłamy w ciągu 1 dnia roboczego.
+                {suma(true) > 0 &&
+                  " Abonamenty mają 14 dni za darmo, pierwsza opłata abonamentowa dopiero po okresie próbnym."}
+                {suma(true) > 0 &&
+                  " Z abonamentu rezygnujesz w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze."}
               </p>
               <label className="mt-4 flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
                 <input
@@ -196,8 +261,12 @@ export default function KoszykWidok() {
                   className="mt-0.5 h-4 w-4 shrink-0 accent-[rgb(var(--accent-solid))]"
                 />
                 <span>
-                  Akceptuję{" "} {/* // głos klienta */}
-                  <Link href="/regulamin" target="_blank" className="font-medium text-accent hover:underline">
+                  Akceptuję {/* // głos klienta */}
+                  <Link
+                    href="/regulamin"
+                    target="_blank"
+                    className="font-medium text-accent hover:underline"
+                  >
                     regulamin
                   </Link>{" "}
                   i{" "}
@@ -210,22 +279,37 @@ export default function KoszykWidok() {
                   </Link>
                 </span>
               </label>
-              <button type="submit" disabled={placi} className="btn-primary mt-5 w-full disabled:opacity-60">
+              <button
+                type="submit"
+                disabled={placi}
+                className="btn-primary mt-5 w-full disabled:opacity-60"
+              >
                 {placi ? "Przechodzimy do płatności…" : "Przejdź do płatności"}
               </button>
-              <p className="mt-2 text-center text-xs text-gray-500 dark:text-gray-400">Płatność obsługuje Stripe.</p>
+              <p className="mt-2 text-center text-xs text-gray-500 dark:text-gray-400">
+                Płatność obsługuje Stripe.
+              </p>
               {bladPlatnosci && (
-                <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                <p
+                  role="alert"
+                  className="mt-3 text-sm text-red-600 dark:text-red-400"
+                >
                   {bladPlatnosci}
                 </p>
               )}
             </form>
           )}
           {reszta.length > 0 && (
-            <form onSubmit={wyslij} className="rounded-2xl border border-gray-200 p-6 dark:border-white/10">
-              <p className="text-lg font-semibold text-gray-900 dark:text-white">Zapytanie o wycenę</p>
+            <form
+              onSubmit={wyslij}
+              className="rounded-2xl border border-gray-200 p-6 dark:border-white/10"
+            >
+              <p className="text-lg font-semibold text-gray-900 dark:text-white">
+                Zapytanie o wycenę
+              </p>
               <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                {reszta.length === 1 ? "1 pozycja" : `${reszta.length} pozycji`} do wyceny, bez zobowiązań.
+                {reszta.length === 1 ? "1 pozycja" : `${reszta.length} pozycji`}{" "}
+                do wyceny, bez zobowiązań.
               </p>
               <label className="mt-5 block text-sm font-medium text-gray-700 dark:text-gray-300">
                 E-mail
@@ -284,7 +368,10 @@ export default function KoszykWidok() {
                 {stan === "wysylamy" ? "Wysyłamy…" : "Wyślij zapytanie"}
               </button>
               {blad && (
-                <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                <p
+                  role="alert"
+                  className="mt-3 text-sm text-red-600 dark:text-red-400"
+                >
                   {blad}
                 </p>
               )}

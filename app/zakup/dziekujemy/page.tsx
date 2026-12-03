@@ -8,7 +8,8 @@ import { OFERTA } from "@/lib/sprzedaz";
 
 export const metadata: Metadata = {
   title: "Zamówienie opłacone | Fluxlab",
-  description: "Płatność przyjęta. Fakturę VAT wyślemy w ciągu 1 dnia roboczego.",
+  description:
+    "Płatność przyjęta. Fakturę VAT wyślemy w ciągu 1 dnia roboczego.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/zakup/dziekujemy" },
 };
@@ -30,19 +31,42 @@ export default async function ZakupDziekujemy({
               <div className="flex justify-center">
                 <AnimacjaWyslania />
               </div>
-              <h1 className="h1-strony mb-4">Dziękujemy, płatność przyjęta</h1>
+              <h1 className="h1-strony mb-4">
+                {o?.miesiecznie
+                  ? "Dziękujemy, zamówienie przyjęte"
+                  : "Dziękujemy, płatność przyjęta"}
+              </h1>
               {p === "koszyk" && <CzyscOplacone />}
-              {o && <p className="mb-3 font-semibold text-gray-900 dark:text-white">{o.nazwa}</p>}
+              {o && (
+                <p className="mb-3 font-semibold text-gray-900 dark:text-white">
+                  {o.nazwa}
+                </p>
+              )}
               <p className="text-gray-600 dark:text-gray-300">
-                {p === "omnibus-sklep" || p === "firma-raport" || p === "wcag-raport"
+                {p === "omnibus-sklep" ||
+                p === "firma-raport" ||
+                p === "wcag-raport"
                   ? "Raport robi się sam. W ciągu kilku minut wyślemy go na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                  : p === "sprzedaz-stripe-dzien" || p === "posty-z-artykulow" || p === "transkrypcja-nagran" || p === "protokol-spotkania" || p === "formularz-zgloszenia"
-                  ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                  : p.startsWith("lead-")
-                  ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                  : "Fakturę VAT wyślemy w ciągu 1 dnia roboczego na adres e-mail podany przy płatności. W tym samym czasie odezwiemy się, żeby zacząć pracę."}
+                  : p === "sprzedaz-stripe-dzien" ||
+                      p === "posty-z-artykulow" ||
+                      p === "transkrypcja-nagran" ||
+                      p === "protokol-spotkania" ||
+                      p === "formularz-zgloszenia"
+                    ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                    : p.startsWith("lead-")
+                      ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                      : "Fakturę VAT wyślemy w ciągu 1 dnia roboczego na adres e-mail podany przy płatności. W tym samym czasie odezwiemy się, żeby zacząć pracę."}
               </p>
-              <Link href={o?.strona ?? "/"} className="btn-secondary mt-8 inline-block">
+              {o?.miesiecznie && (
+                <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                  Masz 14 dni za darmo. Pierwsza opłata abonamentowa dopiero po
+                  okresie próbnym, rezygnujesz jednym mailem.
+                </p>
+              )}
+              <Link
+                href={o?.strona ?? "/"}
+                className="btn-secondary mt-8 inline-block"
+              >
                 Wróć na stronę
               </Link>
             </div>

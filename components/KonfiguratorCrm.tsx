@@ -96,7 +96,9 @@ export default function KonfiguratorCrm() {
     const tekst =
       `Konfiguracja FluxCRM: ${osoby} ${osoby === 1 ? "osoba" : "osób"}, wariant: ${nazwa}. ` +
       (moduly.length
-        ? `Moduły AI: ${MODULY_CRM.filter((m) => moduly.includes(m.id)).map((m) => m.nazwa).join(", ")}. `
+        ? `Moduły AI: ${MODULY_CRM.filter((m) => moduly.includes(m.id))
+            .map((m) => m.nazwa)
+            .join(", ")}. `
         : "") +
       `Abonament ${zl(miesiecznie)} zł netto miesięcznie, wdrożenie 1 zł, ` +
       `rok ${zl(rok)} zł netto.`;
@@ -120,7 +122,11 @@ export default function KonfiguratorCrm() {
   }
 
   return (
-    <section id="kup" className="mt-16 scroll-mt-24" aria-labelledby="konf-crm-h">
+    <section
+      id="kup"
+      className="mt-16 scroll-mt-24"
+      aria-labelledby="konf-crm-h"
+    >
       <div className="mx-auto max-w-3xl text-center">
         <h2 id="konf-crm-h" className="h2-sekcji">
           Policz abonament dla swojego zespołu
@@ -204,7 +210,9 @@ export default function KonfiguratorCrm() {
                   aria-checked={aktywny}
                   onClick={() =>
                     setModuly((x) =>
-                      x.includes(m.id) ? x.filter((y) => y !== m.id) : [...x, m.id],
+                      x.includes(m.id)
+                        ? x.filter((y) => y !== m.id)
+                        : [...x, m.id],
                     )
                   }
                   className={`flex items-start justify-between gap-3 rounded-xl border px-4 py-3 transition disabled:cursor-default ${
@@ -227,7 +235,9 @@ export default function KonfiguratorCrm() {
                   <span
                     aria-hidden="true"
                     className={`relative mt-0.5 h-6 w-11 shrink-0 rounded-full transition-all duration-200 ${
-                      aktywny ? "bg-accent-solid" : "bg-gray-300 dark:bg-gray-600"
+                      aktywny
+                        ? "bg-accent-solid"
+                        : "bg-gray-300 dark:bg-gray-600"
                     }`}
                   >
                     <span
@@ -281,8 +291,8 @@ export default function KonfiguratorCrm() {
           <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
             Pierwsza płatność:{" "}
             <span className="font-semibold tabular-nums text-gray-900 dark:text-white">
-              {brutto.toLocaleString("pl-PL", { minimumFractionDigits: 2 })}&nbsp;zł
-              brutto
+              {brutto.toLocaleString("pl-PL", { minimumFractionDigits: 2 })}
+              &nbsp;zł brutto
             </span>{" "}
             (abonament i wdrożenie z VAT 23%)
           </p>
@@ -298,12 +308,23 @@ export default function KonfiguratorCrm() {
             <button type="button" onClick={wyslij} className="btn-secondary">
               Wyślij tę konfigurację
             </button>
-            <button type="button" onClick={pobierzPdf} className="btn-secondary">
+            <button
+              type="button"
+              onClick={pobierzPdf}
+              className="btn-secondary"
+            >
               Pobierz wycenę PDF
             </button>
           </div>
+          <p className="mt-3 text-xs text-gray-600 dark:text-gray-400">
+            14 dni za darmo: abonament naliczamy dopiero po okresie próbnym,
+            rezygnujesz jednym mailem. Wdrożenie płatne od razu.
+          </p>
           {bladZakupu && (
-            <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+            <p
+              role="alert"
+              className="mt-3 text-sm text-red-600 dark:text-red-400"
+            >
               {bladZakupu}
             </p>
           )}
