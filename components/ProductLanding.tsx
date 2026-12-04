@@ -44,6 +44,8 @@ export interface ProductLandingProps {
   /** Ceny widoczne w pierwszym ekranie tylko dla reklam, z przyciskiem do formularza. */
   cenyReklama?: { nazwa: string; cena: string }[];
   ctaReklama?: string;
+  /** Własny tekst punktu „Harmonogram i odbiór” w bloku dla księgowości. */
+  harmonogram?: string;
   slug: string;
   /** Darmowe narzedzie renderowane tuz pod naglowkiem, przed opisem zakresu.
       Odwiedzajacy dostaje dzialajacy wynik, zanim zacznie czytac oferte. */
@@ -426,7 +428,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           )}
           </details>
 
-          <DlaZakupow className="mt-16" />
+          <DlaZakupow className="mt-16" harmonogram={p.harmonogram} />
 
           <div className="mt-16 mx-auto max-w-3xl">
             <h2 className="h2-sekcji text-center">Pytania i odpowiedzi</h2>

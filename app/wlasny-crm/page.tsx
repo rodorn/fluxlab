@@ -1,23 +1,22 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import ProductLanding from "@/components/ProductLanding";
 import KalkulatorLeadow from "@/components/KalkulatorLeadow";
 import KonfiguratorCrm from "@/components/KonfiguratorCrm";
 import PodgladCrm from "@/components/PodgladCrm";
 
 export const metadata: Metadata = {
-  title: "Własny CRM dla firmy, pierwsza wersja w 3 tygodnie | Fluxlab",
+  title: "Gotowy CRM dla firmy: 499 zł/mies. za 3 osoby | Fluxlab",
   description:
     "Własny CRM: lead z formularza, telefonu i poczty sam trafia do handlowca. Wdrożenie 1 zł, abonament od 499 zł miesięcznie za 3 osoby.",
   alternates: { canonical: "/wlasny-crm" },
   openGraph: {
-    title: "Własny CRM dla firmy, pierwsza wersja w 3 tygodnie | Fluxlab",
+    title: "Gotowy CRM dla firmy: 499 zł/mies. za 3 osoby | Fluxlab",
     description:
       "Lead z każdego źródła trafia sam do opiekuna z zadaniem na 15 minut. Pierwsza wersja w 3 tygodnie, pełne wdrożenie 4⁠–⁠8 tygodni, dane zawsze Twoje.",
     locale: "pl_PL",
     type: "website",
     images: [
-      "/og?t=W%C5%82asny%20CRM%20dla%20firmy%2C%20pierwsza%20wersja%20w%203%20tygodnie%20%7C%20Fluxlab",
+      "/og?t=Gotowy%20CRM%20dla%20firmy%3A%20499%20z%C5%82%2Fmies.%20za%203%20osoby%20%7C%20Fluxlab",
     ],
   },
 };
@@ -52,18 +51,8 @@ export default function WlasnyCrm() {
       eyebrow="FluxCRM"
       h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
       start1zl
+      harmonogram="Termin jest w ofercie: konto działa tego samego dnia. Przez 30 dni po odbiorze poprawki są bezpłatne, a błędy z naszej strony także później."
       lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
-      podLeadem={
-        <>
-          Pośrednik kredytowy?{" "}
-          <Link
-            href="/crm-dla-posrednikow-kredytowych"
-            className="font-semibold text-accent hover:underline"
-          >
-            Umów 30 minut demo FluxCRM
-          </Link>
-        </>
-      }
       ctaLabel="Policz, ile kosztują cię gubione leady"
       checks={[
         {

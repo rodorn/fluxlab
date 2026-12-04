@@ -17,7 +17,7 @@ const PUNKTY = [
   ],
 ];
 
-export default function DlaZakupow({ className = "" }: { className?: string }) {
+export default function DlaZakupow({ className = "", harmonogram }: { className?: string; harmonogram?: string }) {
   return (
     <section aria-labelledby="dla-zakupow" className={className}>
       <div className="rounded-2xl bg-gray-50 p-6 dark:bg-white/5">
@@ -25,12 +25,15 @@ export default function DlaZakupow({ className = "" }: { className?: string }) {
           Dla księgowości i działu zakupów
         </h2>
         <dl className="mt-4 grid gap-4 sm:grid-cols-2">
-          {PUNKTY.map(([t, o]) => (
+          {PUNKTY.map(([t, o0]) => {
+            const o = t === "Harmonogram i odbiór" && harmonogram ? harmonogram : o0;
+            return (
             <div key={t}>
               <dt className="text-sm font-semibold text-gray-900 dark:text-white">{t}</dt>
               <dd className="text-sm text-gray-600 dark:text-gray-400">{o}</dd>
             </div>
-          ))}
+            );
+          })}
         </dl>
         <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
           Wszystko na jednej stronie do przesłania w firmie:{" "}
