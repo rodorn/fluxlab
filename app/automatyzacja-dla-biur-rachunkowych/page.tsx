@@ -125,9 +125,8 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
               Automatyzacja dla biur rachunkowych
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Automatyzujemy OCR faktur, KSeF, przypomnienia, raporty i
-                  onboarding. Zespół ma czas na doradztwo, a nie na
-                  przepisywanie.
+              OCR dla biura rachunkowego czyta skany, a faktury z KSeF wchodzą
+              do Optimy i enovy bez niego.
             </p>
             <div>
               <Link href="/ksef-2027" className="btn-primary" > Lista kontrolna KSeF 2027 </Link>
