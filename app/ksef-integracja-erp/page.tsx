@@ -112,7 +112,6 @@ export default function KsefIntegracjaErp() {
           </p>
           <span id="kontakt" className="block scroll-mt-16" />
           <FormularzKrotki
-            nip
             samNumer
             zawsze
             formId="ksef_erp"
