@@ -38,6 +38,19 @@ export default function KontaktPage() {
         <div className="pt-8 lg:pt-12">
           <LiveDiagnosis />
         </div>
+        <section className="container-wide pb-4" aria-labelledby="dane-firmy">
+          <div className="mx-auto max-w-2xl rounded-2xl border border-gray-200 px-6 py-5 text-sm text-gray-700 dark:border-white/10 dark:text-white/75">
+            <h2 id="dane-firmy" className="mb-2 text-base font-semibold text-gray-900 dark:text-white">
+              Dane firmy
+            </h2>
+            <p>Paweł Iwanek (FluxLab)</p>
+            <p>ul. Żołnierska 10/36, 20-801 Lublin</p>
+            <p>NIP 7123336008, REGON 366862577</p>
+            <p className="mt-2 text-xs text-gray-500 dark:text-white/50">
+              Jednoosobowa działalność gospodarcza wpisana do CEIDG.
+            </p>
+          </div>
+        </section>
         <FaqSekcja pytania={PYTANIA_KONTAKT} sciezka="/kontakt" className="container-wide py-14" />
       </main>
       <Footer />

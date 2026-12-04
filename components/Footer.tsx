@@ -147,7 +147,7 @@ export default function Footer() {
           <p className="mx-auto mt-3 flex max-w-4xl flex-col items-center gap-y-1.5 [&_a]:inline-flex [&_a]:min-h-6 [&_a]:items-center sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-2">
             <span>Fluxlab © {new Date().getFullYear()}</span>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
-            <span>Paweł Iwanek, NIP 7123336008, REGON 366862577</span>
+            <span>Paweł Iwanek (FluxLab), ul. Żołnierska 10/36, 20-801 Lublin, NIP 7123336008, REGON 366862577</span>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
             <a
               href="https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka"
