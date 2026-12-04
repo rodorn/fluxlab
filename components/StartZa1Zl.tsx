@@ -6,14 +6,14 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const WARIANTY = {
   crm: {
-    cena: "Dziś płacisz 1 zł za wdrożenie. 14 dni za darmo, potem 499 zł netto miesięcznie za 3 osoby.",
+    cena: "Dziś 1 zł netto za wdrożenie, 14 dni za darmo, potem 499 zł netto miesięcznie.",
     przycisk: "Zacznij za 1 zł",
     endpoint: "/api/crm-zakup",
     body: { wariant: "pilotaz", osoby: 3, moduly: [] },
     oferta: "crm_pilotaz",
   },
   ksef: {
-    cena: "Faktury kosztowe z KSeF na maila: 14 dni za darmo, potem 29 zł netto miesięcznie.",
+    cena: "Gotowe faktury kosztowe z KSeF na maila: 14 dni za darmo, potem 29 zł netto miesięcznie.",
     przycisk: "Zacznij za 0 zł",
     endpoint: "/api/zakup",
     body: { id: "faktury-kosztowe" },
@@ -47,7 +47,7 @@ export default function StartZa1Zl({ wariant }: { wariant: keyof typeof WARIANTY
   }
 
   return (
-    <div className="mx-auto mt-3 w-full max-w-xl text-center">
+    <div className="mx-auto mt-4 w-full max-w-xl text-center">
       <p className="text-sm text-gray-700 dark:text-gray-300">{w.cena}</p>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <button

@@ -183,7 +183,10 @@ export default function ProductLanding(p: ProductLandingProps) {
               <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">{p.podLeadem}</p>
             )}
             {(p.cena ?? cenaOd(p.pricing)) && (
-              <p className="mt-4 text-base font-semibold text-gray-900 dark:text-white">
+              <p
+                {...(p.start1zl === "crm" ? { "data-poza-reklama": "" } : {})}
+                className="mt-4 text-base font-semibold text-gray-900 dark:text-white"
+              >
                 {p.cena ?? cenaOd(p.pricing)}
               </p>
             )}
@@ -204,6 +207,11 @@ export default function ProductLanding(p: ProductLandingProps) {
               )}
             </div>
             )}
+            {p.start1zl && (
+              <div data-tylko-reklama="">
+                <StartZa1Zl wariant={p.start1zl} />
+              </div>
+            )}
             <FormularzKrotki
               formId={`krotki_${p.formId}`}
               {...(p.krotkiZawsze
@@ -215,11 +223,6 @@ export default function ProductLanding(p: ProductLandingProps) {
                   }
                 : {})}
             />
-            {p.start1zl && (
-              <div data-tylko-reklama="">
-                <StartZa1Zl wariant={p.start1zl} />
-              </div>
-            )}
           </div>
 
           {narzedzieNajpierw && narzedzie}
