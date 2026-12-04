@@ -13748,3 +13748,29 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dla Pawła:**
 - Zoho: wątek „Re: wyjaśnienia RNC do oferty w odpowiedzi na zapytanie 3/1” od karolina@doresgastronomia.pl (3.12 09:17) i wcześniejsze „Wezwanie do wyjaśnień FLUXLAB” czekają, cykl ich nie rusza; ok. 3 min.
 - Plan liczy 17 zadań (piątek→sobota, bez wysyłek maili); outreach nadal zatrzymany (decyzja 19.11 „Stop”), wznowienie to decyzja biznesowa.
+
+## 2026-12-04 06:50
+**Kanał:** pomiar (zadanie Z1 planu), bez kanału dystrybucji.
+**Co zrobione:** pomiar poranka i ocena zmian hero na /n8n i /wlasny-crm z 3.12; nic nie opublikowano.
+**Ruch:** 24 h: 101 ludzi (pary 39), 7 dni: 582 (odniesienie 102 i 582). Źródła 24 h: bez odsyłacza 62, b2b 15, facebook 13, google 9, chatgpt 3, bing 1, google-ads 1, instagram 1.
+**Dowód:** po zmianie /n8n (od 3.12 09:00): 1 sesja, 0 form_start; 7 dni przed: 35 sesji, 1 form_start. /wlasny-crm (od 3.12 11:00): 1 sesja, 0 form_start; przed: 57 sesji, 2 form_start. Wniosek: za wcześnie, próba po zmianie ma 1 sesję na stronę (kampanie chatgpt n8n-firma i crm-firma nie przyszły po 3.12).
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne zadania planu mają „nie wcześniej niż" w przyszłości; powtórzyć pomiar /n8n i /wlasny-crm, gdy będzie kilkadziesiąt sesji po zmianie.
+
+<!-- WYSLANO 2026-12-04 07:07 -->
+
+## 2026-12-04 08:50
+**Kanał:** 2 (widoczność w asystentach AI) i pomiar GSC pod kanał wyszukiwarki.
+**Co zrobione:** Z3: 5 botów AI (OAI-SearchBot, GPTBot, ChatGPT-User, PerplexityBot, Google-Extended) × 4 adresy, wszystkie 200, robots.txt bez blokad, llms.txt istnieje. Z2: odczyt GSC 7 dni, wskazano 2 kandydatów do poprawki akapitu (e-doreczenia-w-firmie, automatyzacja-dla-biur-rachunkowych).
+**Ruch:** z planu strategicznego na 4.12: ludzie 24 h 102 (pary 39), 7 dni 582; GSC 39 klik. / 2,7 tys. wyświetleń / CTR 1,4% / poz. 14,1.
+**Dowód:** cykl/z2-gsc-strony-2026-12-04.txt, plan-ruchu.md Z2 i Z3 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 (kandydat K1) nie wcześniej niż 10:40, potem Z5.
+
+## 2026-12-04 10:55
+**Kanał:** 2 (widoczność w wyszukiwarce i asystentach AI), poprawka kandydata K1 z Z2.
+**Co zrobione:** Z4: lead i opis /strefa-wiedzy/e-doreczenia-w-firmie odpowiadają wprost na zapytania o założenie i aktywację skrzynki oraz moment doręczenia (lead 43→34 słów, opis 23→21). Z5: telefon-test bez błędów konsoli, IndexNow zgłoszony.
+**Ruch:** ostatnia doba wg planu strategicznego: ludzie 102 (pary 39), 7 dni 582; GSC 7 dni 39 klik. / 2,7 tys. wyświetleń / poz. 14,1 (K1: 0 klików na 183 wyświetlenia).
+**Dowód:** commit 1d746857, 200 na produkcji, IndexNow 2 z 3 punktów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 i Z7 nie wcześniej niż 12:40. Lokalny build dalej pada (node_modules to dowiązanie), spojność ma stare uwagi poza zakresem (dotknięcie w demo/audyt-strony-uczelni); pomiar K1 za 1-3 dni.
