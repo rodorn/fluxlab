@@ -110,22 +110,6 @@ export default function KsefIntegracjaErp() {
             Integracja KSeF od 1 900 zł netto. Termin liczymy od dostępu do API systemu i danych
             testowych, które dostajemy w 1 dzień roboczy.
           </p>
-          <div className="mx-auto mt-4 flex max-w-xl flex-col gap-2.5 sm:flex-row sm:justify-center">
-            <a
-              href="tel:+48665466565"
-              data-cta="diagnoza_15min"
-              className="btn-primary btn-lg w-full sm:w-auto"
-            >
-              Diagnoza 15 min, 0 zł: zadzwoń
-            </a>
-            <a
-              href="#wycena"
-              data-cta="wycena_hero"
-              className="btn-secondary btn-lg w-full sm:w-auto"
-            >
-              Odbierz wycenę
-            </a>
-          </div>
           <span id="kontakt" className="block scroll-mt-16" />
           <FormularzKrotki
             nip

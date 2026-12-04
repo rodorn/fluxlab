@@ -169,15 +169,15 @@ export default function ProductLanding(p: ProductLandingProps) {
 
         <section className="container-wide pt-6 pb-14">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="section-label mb-3">{etykietaTypu}</p>
+            <p data-poza-reklama="" className="section-label mb-3">{etykietaTypu}</p>
             <h1 className="h1-strony" style={{ viewTransitionName: "vt-cel" }}>
               {zSzeryfem(p.h1)}
             </h1>
-            <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
+            <p className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
               {p.lead}
             </p>
             {p.podLeadem && (
-              <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">{p.podLeadem}</p>
+              <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">{p.podLeadem}</p>
             )}
             {(p.cena ?? cenaOd(p.pricing)) && (
               <p className="mt-4 text-base font-semibold text-gray-900 dark:text-white">
