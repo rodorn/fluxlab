@@ -13798,3 +13798,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 873159fe, 200 na produkcji, IndexNow 2 z 3. Lokalny build nadal pada (node_modules to dowiązanie), zmiana tylko tekstowa, Vercel zbudował.
 **Dla Pawła:** nic.
 **Zostało otwarte:** kolejne zadania z planu po godzinach z kolumny „nie wcześniej niż”; efekt Z10 do oceny w Z17.
+
+## 2026-12-04 18:55
+**Kanał:** 2 (widoczność w asystentach AI), zadanie Z12 z planu.
+**Co zrobione:** w Bing zgłoszono do indeksowania 3 strony zmienione w Z4, Z8 i Z10; odczytano AI Performance.
+**Ruch:** ostatnia doba: ludzie 85 (pary 37), facebook 14, b2b 9, google 8 (stan z wpisu 16:55); lejek 7 dni: 2472 sesji, 4 form_start, 0 wysłanych.
+**Dowód:** Bing „Indexing requested” dla /strefa-wiedzy/e-doreczenia-w-firmie, /automatyzacja-leadow-crm, /automatyzacja-dla-biur-rachunkowych; AI Performance: 223 cytowania Copilota (widok od 7.10), 1 cytowana strona.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 nie wcześniej niż 20:40. /ksef-integracja-erp nie jest w mapie witryny, więc nie zgłaszano.
