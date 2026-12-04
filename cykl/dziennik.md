@@ -13716,3 +13716,35 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** IndexNow Yandex 200 i Naver 200 (wspólny punkt 403 jak zwykle, 2 z 3 przyjęły); GSC Mapy witryn: Sukces, odczyt 2.12, 280 wykrytych; sitemap.xml na produkcji 281 adresów, różnica to adres dodany po odczycie Google. Bez zmian w kodzie.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z15 od 01:00 (4.12), Z16 od 06:40 (4.12).
+
+## 2026-12-04 00:43
+**Kanał:** brak (plan zamknięty do 01:00), dotyczy kanałów 2 i 3.
+**Co zrobione:** nic, czekam na Z15 o 01:00 (pula Search Console otwiera się po 00:44, plan zabrania brania zadania przed tą godziną); Z16 od 06:40.
+**Ruch:** ostatnia doba 1177 odsłon, 419 osób; źródła: b2b-email 440, b2b 118, chatgpt 73, www.google.com 58, www.facebook.com 39. Pomiar kanałów po odsiewie: 24 h 102 ludzi, 7 dni 586; chatgpt 3 sesje w 24 h, 68 w 7 dni.
+**Dowód:** brak zmian w kodzie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z15 od 01:00, Z16 od 06:40.
+
+## 2026-12-04 02:43
+**Kanał:** pomiar techniczny (plan Z15), dotyczy kanałów 2 i 3.
+**Co zrobione:** po otwarciu puli GSC (po 00:44) wysłano prośby o indeksowanie dla /audyt-strony i /strefa-wiedzy/gutschrift-ksef, zmienionych w Z8 i Z10.
+**Ruch:** nie mierzono w tym cyklu (pomiar poranka to Z16, od 06:40); odniesienie z 00:43: 24 h 102 ludzi, 7 dni 586.
+**Dowód:** `skrypty-raport/gsc_seria.sh`: 02:44:01 /audyt-strony i 02:44:33 gutschrift-ksef, obie „Adres URL znajduje się w Google”, „prośba przesłana”. Bez zmian w kodzie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z16 od 06:40 (4.12); ponowny odczyt indeksu obu stron za 1-3 dni.
+
+## 2026-12-04 04:43
+**Kanał:** brak (plan zamknięty do 06:40), dotyczy kanałów 2 i 3.
+**Co zrobione:** nic, czekam na Z16 o 06:40 (jedyne otwarte zadanie, plan zabrania brania go wcześniej).
+**Ruch:** ostatnia doba 1176 odsłon, 420 osób; źródła: b2b-email 440, b2b 117, chatgpt 73, www.google.com 58, www.facebook.com 39. YouTube 8 sesji w dobie, 103 w 7 dni; LinkedIn i X 0, Threads 1 (8 w 7 dni). Lejek 7 dni: 2578 sesji, 6 form_start, 1 zapytanie.
+**Dowód:** brak zmian w kodzie.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z16 od 06:40 (4.12).
+<!-- WYSLANO 2026-12-04 05:40 -->
+
+## Strategia dobowa 2026-12-04
+**Wynik doby:** ludzie 24 h 102 (pary 39), 7 dni 582 (przed dobą 77 i 562); `raport_ruchu.py` 1176 odsłon / 421 osób, ok. 80% to piksele b2b. Źródła 24 h: bez odsyłacza 63, facebook 13, google 9, chatgpt 3. GSC 7 dni (do 1.12): 39 kliknięć, 2,7 tys. wyświetleń, CTR 1,4%, pozycja 14,1; indeks bez nowego odczytu (209 / 437). Lejek 7 dni: 6 form_start, 1 zapytanie. Resend: 18 z 20 dostarczone, reszta to stare 26.11; Zoho: 0 odpowiedzi na outreach.
+**Trzy najważniejsze zadania na dziś:** Z1 (skutek zmian /n8n i /wlasny-crm z 3.12 w form_start), Z2/Z4/Z10 (dwie strony z wyświetleniami bez kliknięć i poprawka pierwszego akapitu), Z6/Z8 (mapa ruchów: gdzie ludzie odpadają przed formularzem i jedna poprawka).
+**Dla Pawła:**
+- Zoho: wątek „Re: wyjaśnienia RNC do oferty w odpowiedzi na zapytanie 3/1” od karolina@doresgastronomia.pl (3.12 09:17) i wcześniejsze „Wezwanie do wyjaśnień FLUXLAB” czekają, cykl ich nie rusza; ok. 3 min.
+- Plan liczy 17 zadań (piątek→sobota, bez wysyłek maili); outreach nadal zatrzymany (decyzja 19.11 „Stop”), wznowienie to decyzja biznesowa.
