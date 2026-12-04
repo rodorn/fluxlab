@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PomiarZakupu from "@/components/PomiarZakupu";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import CzyscOplacone from "@/components/CzyscOplacone";
 import { OFERTA } from "@/lib/sprzedaz";
@@ -23,6 +24,7 @@ export default async function ZakupDziekujemy({
   const o = OFERTA[p];
   return (
     <>
+      <PomiarZakupu wartosc={o?.miesiecznie ? 0 : (o?.netto ?? 0)} produkt={p} />
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">

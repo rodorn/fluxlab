@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import StartZa1Zl from "@/components/StartZa1Zl";
 import RelatedProducts from "@/components/RelatedProducts";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import { cenaWejscia } from "@/lib/products";
@@ -54,6 +55,8 @@ export interface ProductLandingProps {
   ctaLabel: string;
   ctaNote?: string;
   ctaZamow?: string;
+  /** Druga ścieżka tylko dla ruchu z reklam: płatność Stripe z okresem próbnym. */
+  start1zl?: "crm" | "ksef";
   bezPrzyciskowHero?: boolean;
   checks: { title: string; desc: ReactNode }[];
   /** Zdania z odnosnikiem do pokrewnej strony, wstawiane pod opisem zakresu. */
@@ -212,6 +215,11 @@ export default function ProductLanding(p: ProductLandingProps) {
                   }
                 : {})}
             />
+            {p.start1zl && (
+              <div data-tylko-reklama="">
+                <StartZa1Zl wariant={p.start1zl} />
+              </div>
+            )}
           </div>
 
           {narzedzieNajpierw && narzedzie}

@@ -45,6 +45,7 @@ export default function WlasnyCrm() {
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
       h1="Własny CRM dla Twojej firmy"
+      start1zl="crm"
       lead="CRM od 499 zł miesięcznie, wdrożenie 1 zł: lead z formularza, telefonu i poczty trafia sam do opiekuna z zadaniem „zadzwoń w 15 minut”. Pierwsza wersja działa po 3 tygodniach."
       podLeadem={
         <>
