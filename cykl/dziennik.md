@@ -13774,3 +13774,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 1d746857, 200 na produkcji, IndexNow 2 z 3 punktów.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z6 i Z7 nie wcześniej niż 12:40. Lokalny build dalej pada (node_modules to dowiązanie), spojność ma stare uwagi poza zakresem (dotknięcie w demo/audyt-strony-uczelni); pomiar K1 za 1-3 dni.
+
+## 2026-12-04 12:55
+**Kanał:** 1 i 3 (pomiar: dystrybucja narzędzi), zadania Z6 i Z7 z planu.
+**Co zrobione:** Z6: mapa ruchów dla czterech stron (dane skąpe: 47 wizyt z zapisem ruchów w 7 dniach, /n8n i /wlasny-crm bez żadnej), kandydat /automatyzacja-leadow-crm (nikt nie schodzi poniżej 25% strony). Z7: tabela narzędzi, kandydat /kalkulator-podatkowy (5 wejść z wyszukiwarki, social i AI, 0 uruchomień).
+**Ruch:** ostatnia doba: ludzie 85 (pary 37), bez odsyłacza 53, facebook 14 (www 10, m 4), b2b 9, google 8, instagram 2; 7 dni: ludzie 548.
+**Dowód:** cykl/z6-ruchy-2026-12-04.txt, cykl/z7-narzedzia-2026-12-04.txt, plan-ruchu.md Z6 i Z7 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 (nie wcześniej niż 14:40) na kandydacie z Z6, Z9 (14:40). Z16 użyje kandydata z Z7.
+
+## 2026-12-04 14:50
+**Kanał:** 1 (dystrybucja narzędzi i konwersja), zadania Z8 i Z9 z planu.
+**Co zrobione:** Z8: na /automatyzacja-leadow-crm przycisk „Diagnoza 0 zł” stoi teraz tuż pod wyborem etapu, gdzie ludzie spędzali całą uwagę, a link do cennika usunięty (tekst nie rośnie). Z9: post o małym ZUS plus 2027 wyszedł na Facebooka 3.12 19:52, posty z 4.12 też idą.
+**Ruch:** ostatnia doba: ludzie 85 (pary 37), facebook 14, b2b 9, google 8 (stan z poprzedniego wpisu 12:55).
+**Dowód:** commit 76acc694, 200 na produkcji, telefon-test bez błędów konsoli, IndexNow 2 z 3.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 i Z11 nie wcześniej niż 16:40. Efekt Z8 (próba n=5) do oceny w Z17.
