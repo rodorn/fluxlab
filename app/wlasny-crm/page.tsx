@@ -38,15 +38,21 @@ export default function WlasnyCrm() {
       }
       cena="Wdrożenie 1 zł, abonament od 499 zł miesięcznie, ceny netto"
       krotkiZawsze={{
-        naglowek: "Zostaw kontakt, odpiszemy z wyceną CRM w godzinę",
-        opis: "Ilu handlowców i skąd masz leady? *",
-        przycisk: "Wyślij, bezpłatna wycena CRM",
+        naglowek: "Zostaw numer, oddzwonimy dziś",
+        opis: "",
+        przycisk: "Oddzwońcie do mnie",
+      }}
+      krotkiTelefon={{
+        naglowek: "Zostaw numer, oddzwonimy dziś",
+        przycisk: "Oddzwońcie do mnie",
+        pytanie: "Ile osób obsługuje zapytania",
+        opcje: ["1", "2–5", "6–20", "20+"],
       }}
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
-      h1="Własny CRM dla Twojej firmy"
-      start1zl="crm"
-      lead="CRM od 499 zł miesięcznie, wdrożenie 1 zł: lead z formularza, telefonu i poczty trafia sam do opiekuna z zadaniem „zadzwoń w 15 minut”. Pierwsza wersja działa po 3 tygodniach."
+      h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
+      start1zl
+      lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
       podLeadem={
         <>
           Pośrednik kredytowy?{" "}

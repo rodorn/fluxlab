@@ -21,6 +21,7 @@ export default function FormularzKrotki({
   przycisk = "Wyślij, bezpłatna wycena",
   nip = false,
   samNumer = false,
+  telefon,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -33,7 +34,10 @@ export default function FormularzKrotki({
   nip?: boolean;
   /** Link „zostaw sam numer”: ukrywa opis potrzeby. */
   samNumer?: boolean;
+  /** Tryb „oddzwońcie”: jedno obowiązkowe pole Telefon, pod nim nieobowiązkowy wybór. */
+  telefon?: { pytanie: string; opcje: string[] };
 }) {
+  const [wybor, setWybor] = useState("");
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
@@ -92,11 +96,15 @@ export default function FormularzKrotki({
     setBladKontakt(null);
     setBladOpis(null);
     const kontakt = polaKontakt.value.trim();
-    const maEmail = kontakt.includes("@");
+    const maEmail = !telefon && kontakt.includes("@");
     if (!maEmail && kontakt.replace(/\D/g, "").length < 9) {
       polaKontakt.setAttribute("aria-invalid", "true");
       polaKontakt.focus();
-      setBladKontakt("Wpisz telefon albo e-mail, na który odpiszemy.");
+      setBladKontakt(
+        telefon
+          ? "Wpisz numer telefonu, na który oddzwonimy."
+          : "Wpisz telefon albo e-mail, na który odpiszemy.",
+      );
       return;
     }
     if (maEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(kontakt)) {
@@ -105,7 +113,7 @@ export default function FormularzKrotki({
       setBladKontakt("Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
-    if (!tylkoNumer && !polaOpis.value.trim()) {
+    if (!telefon && !tylkoNumer && !polaOpis.value.trim()) {
       polaOpis.setAttribute("aria-invalid", "true");
       polaOpis.focus();
       setBladOpis("Napisz jednym zdaniem, czego potrzebujesz.");
@@ -117,9 +125,11 @@ export default function FormularzKrotki({
       company: firma || (nip ? wartosc("nip") : ""),
       problemType: document.title.split("|")[0].trim() || formId,
       problemScale: "nie-wiemy",
-      message: tylkoNumer
-        ? "Prośba o oddzwonienie: klient zostawił sam numer."
-        : wartosc("message"),
+      message: telefon
+        ? `Prośba o oddzwonienie: klient zostawił sam numer.${wybor ? ` ${telefon.pytanie}: ${wybor}.` : ""}`
+        : tylkoNumer
+          ? "Prośba o oddzwonienie: klient zostawił sam numer."
+          : wartosc("message"),
       contactPref: maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       termin: "",
@@ -218,11 +228,11 @@ export default function FormularzKrotki({
         <input
           id={`krotki-kontakt-${formId}`}
           name="kontakt"
-          type="text"
-          inputMode="email"
+          type={telefon ? "tel" : "text"}
+          inputMode={telefon ? "tel" : "email"}
           required
-          autoComplete="email"
-          placeholder="Telefon albo e-mail *"
+          autoComplete={telefon ? "tel" : "email"}
+          placeholder={telefon ? "Telefon *" : "Telefon albo e-mail *"}
           className={pole}
         />
         {bladKontakt && (
@@ -230,7 +240,31 @@ export default function FormularzKrotki({
             {bladKontakt}
           </p>
         )}
-        {!tylkoNumer && (
+        {telefon && (
+          <fieldset className="mt-0.5">
+            <legend className="text-sm text-gray-700 dark:text-gray-300">
+              {telefon.pytanie} <span className="text-gray-500">(opcjonalnie)</span>
+            </legend>
+            <div className="mt-1.5 flex flex-wrap gap-2">
+              {telefon.opcje.map((o) => (
+                <button
+                  key={o}
+                  type="button"
+                  aria-pressed={wybor === o}
+                  onClick={() => setWybor((w) => (w === o ? "" : o))}
+                  className={`min-h-10 rounded-full border px-3.5 text-sm transition-colors ${
+                    wybor === o
+                      ? "border-accent bg-accent/10 font-semibold text-accent"
+                      : "border-gray-300 text-gray-800 dark:border-gray-600 dark:text-gray-200"
+                  }`}
+                >
+                  {o}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        )}
+        {!telefon && !tylkoNumer && (
           <>
             <label className="sr-only" htmlFor={`krotki-msg-${formId}`}>
               {opisEtykieta}
@@ -300,7 +334,7 @@ export default function FormularzKrotki({
         </p>
       )}
       <p className="mt-2 text-center text-sm font-medium text-gray-800 dark:text-gray-200">
-        Oddzwonimy w ciągu 2 godzin, w godz. 11–24.
+        {telefon ? "Oddzwonimy dziś." : "Oddzwonimy w ciągu 2 godzin, w godz. 11–24."}
       </p>
       <p className="mt-1 text-center text-xs text-gray-600 dark:text-gray-400">
         Bez newslettera.{" "}

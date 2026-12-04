@@ -39,10 +39,10 @@ function useAnimowana(cel: number) {
 }
 
 export default function KonfiguratorCrm() {
-  const [osoby, setOsoby] = useState(5);
+  const [osoby, setOsoby] = useState(3);
   const [moduly, setModuly] = useState<string[]>([]);
 
-  const [wariant, setWariant] = useState<WariantCrm>("integracje");
+  const [wariant, setWariant] = useState<WariantCrm>("pilotaz");
   const { baza, platne, miesiecznie } = abonamentCrm(wariant, osoby, moduly);
   const rok = 1 + 12 * miesiecznie;
 

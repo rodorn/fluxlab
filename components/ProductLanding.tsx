@@ -37,6 +37,13 @@ export interface Tier {
 export interface ProductLandingProps {
   /** Krótki formularz w hero widoczny dla każdego, nie tylko dla wejść z reklamy. */
   krotkiZawsze?: { naglowek: string; opis: string; przycisk: string };
+  /** Formularz „oddzwońcie”: jedno pole Telefon i nieobowiązkowy wybór. */
+  krotkiTelefon?: { naglowek: string; przycisk: string; pytanie: string; opcje: string[] };
+  /** H1 tylko dla ruchu z reklam (organiczny dostaje `h1`). */
+  h1Reklama?: string;
+  /** Ceny widoczne w pierwszym ekranie tylko dla reklam, z przyciskiem do formularza. */
+  cenyReklama?: { nazwa: string; cena: string }[];
+  ctaReklama?: string;
   slug: string;
   /** Darmowe narzedzie renderowane tuz pod naglowkiem, przed opisem zakresu.
       Odwiedzajacy dostaje dzialajacy wynik, zanim zacznie czytac oferte. */
@@ -56,7 +63,7 @@ export interface ProductLandingProps {
   ctaNote?: string;
   ctaZamow?: string;
   /** Druga ścieżka tylko dla ruchu z reklam: płatność Stripe z okresem próbnym. */
-  start1zl?: "crm" | "ksef";
+  start1zl?: boolean;
   bezPrzyciskowHero?: boolean;
   checks: { title: string; desc: ReactNode }[];
   /** Zdania z odnosnikiem do pokrewnej strony, wstawiane pod opisem zakresu. */
@@ -174,7 +181,14 @@ export default function ProductLanding(p: ProductLandingProps) {
           <div className="mx-auto max-w-3xl text-center">
             <p data-poza-reklama="" className="section-label mb-3">{etykietaTypu}</p>
             <h1 className="h1-strony" style={{ viewTransitionName: "vt-cel" }}>
-              {zSzeryfem(p.h1)}
+              {p.h1Reklama ? (
+                <>
+                  <span className="[html[data-reklama]_&]:hidden">{zSzeryfem(p.h1)}</span>
+                  <span className="hidden [html[data-reklama]_&]:inline">{zSzeryfem(p.h1Reklama)}</span>
+                </>
+              ) : (
+                zSzeryfem(p.h1)
+              )}
             </h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
               {p.lead}
@@ -184,7 +198,7 @@ export default function ProductLanding(p: ProductLandingProps) {
             )}
             {(p.cena ?? cenaOd(p.pricing)) && (
               <p
-                {...(p.start1zl === "crm" ? { "data-poza-reklama": "" } : {})}
+                {...(p.start1zl ? { "data-poza-reklama": "" } : {})}
                 className="mt-4 text-base font-semibold text-gray-900 dark:text-white"
               >
                 {p.cena ?? cenaOd(p.pricing)}
@@ -207,25 +221,61 @@ export default function ProductLanding(p: ProductLandingProps) {
               )}
             </div>
             )}
-            {p.start1zl && (
-              <div data-tylko-reklama="">
-                <StartZa1Zl wariant={p.start1zl} />
+            {p.cenyReklama && (
+              <div data-tylko-reklama="" className="mx-auto mt-4 grid max-w-xl grid-cols-3 gap-2 text-center">
+                {p.cenyReklama.map((c) => (
+                  <div key={c.nazwa} className="rounded-xl border border-gray-200 bg-white/70 px-2 py-2 dark:border-gray-700 dark:bg-gray-900/50">
+                    <p className="text-sm font-bold text-gray-900 dark:text-white">{c.cena}</p>
+                    <p className="text-xs leading-tight text-gray-700 dark:text-gray-300">{c.nazwa}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+            {p.ctaReklama && (
+              <div data-tylko-reklama="" className="mt-3">
+                <a href={`#krotki-krotki_${p.formId}`} className="btn-primary btn-lg w-full max-w-xl">
+                  {p.ctaReklama}
+                </a>
               </div>
             )}
             <FormularzKrotki
               formId={`krotki_${p.formId}`}
-              {...(p.krotkiZawsze
+              {...(p.krotkiTelefon
                 ? {
-                    zawsze: true,
-                    naglowek: p.krotkiZawsze.naglowek,
-                    opisPlaceholder: p.krotkiZawsze.opis,
-                    przycisk: p.krotkiZawsze.przycisk,
+                    zawsze: p.krotkiZawsze ? true : false,
+                    naglowek: p.krotkiTelefon.naglowek,
+                    przycisk: p.krotkiTelefon.przycisk,
+                    telefon: { pytanie: p.krotkiTelefon.pytanie, opcje: p.krotkiTelefon.opcje },
                   }
-                : {})}
+                : p.krotkiZawsze
+                  ? {
+                      zawsze: true,
+                      naglowek: p.krotkiZawsze.naglowek,
+                      opisPlaceholder: p.krotkiZawsze.opis,
+                      przycisk: p.krotkiZawsze.przycisk,
+                    }
+                  : {})}
             />
+            {p.krotkiTelefon && (
+              <div data-tylko-reklama="" className="mt-3">
+                <a
+                  href="tel:+48665466565"
+                  data-cta="telefon_start_1zl"
+                  className="btn-secondary w-full max-w-xl"
+                >
+                  Zadzwoń teraz: 665 466 565
+                </a>
+              </div>
+            )}
           </div>
 
           {narzedzieNajpierw && narzedzie}
+
+          {p.start1zl && (
+            <div data-tylko-reklama="">
+              <StartZa1Zl />
+            </div>
+          )}
 
           <div id="cennik" className="mt-16 scroll-mt-20">
             <h2 className="h2-sekcji text-center">{p.pricing.length === 1 ? "Cena" : "Cennik"}</h2>

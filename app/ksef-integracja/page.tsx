@@ -35,7 +35,19 @@ export default function KsefIntegracja() {
       breadcrumb="Integracja z KSeF"
       eyebrow="KSeF"
       h1="Integracja z KSeF"
-      start1zl="ksef"
+      h1Reklama="Integracja KSeF z Twoim systemem od 1 900 zł netto"
+      cenyReklama={[
+        { nazwa: "rozpoznanie", cena: "0 zł" },
+        { nazwa: "odbiór faktur kosztowych", cena: "1 900 zł" },
+        { nazwa: "wystawianie i odbiór", cena: "3 900 zł" },
+      ]}
+      ctaReklama="Sprawdzimy Twój system za 0 zł"
+      krotkiTelefon={{
+        naglowek: "Zostaw numer, oddzwonimy dziś",
+        przycisk: "Oddzwońcie do mnie",
+        pytanie: "W czym wystawiasz faktury",
+        opcje: ["ERP", "sklep internetowy", "własny program", "inne"],
+      }}
       lead="KSeF jest obowiązkowy, ale faktur nie trzeba przeklejać ręcznie. Spinamy z nim system, którego już używasz: wystawiasz faktury i odbierasz je w jednym miejscu, a numer KSeF i UPO zapisują się przy dokumencie."
       ctaLabel="Sprawdź, co cię obowiązuje"
       ctaZamow="Wycena w godzinę, 0 zł"
