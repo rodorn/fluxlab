@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ProductLanding from "@/components/ProductLanding";
 import KalkulatorLeadow from "@/components/KalkulatorLeadow";
 import KonfiguratorCrm from "@/components/KonfiguratorCrm";
@@ -51,8 +52,18 @@ export default function WlasnyCrm() {
       eyebrow="FluxCRM"
       h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
       start1zl
-      harmonogram="Termin jest w ofercie: konto działa tego samego dnia. Przez 30 dni po odbiorze poprawki są bezpłatne, a błędy z naszej strony także później."
       lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
+      podLeadem={
+        <>
+          Pośrednik kredytowy?{" "}
+          <Link
+            href="/crm-dla-posrednikow-kredytowych"
+            className="font-semibold text-accent hover:underline"
+          >
+            Umów 30 minut demo FluxCRM
+          </Link>
+        </>
+      }
       ctaLabel="Policz, ile kosztują cię gubione leady"
       checks={[
         {
