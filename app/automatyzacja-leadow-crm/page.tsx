@@ -178,6 +178,17 @@ export default function AutomatyzacjaLeadowCRM() {
             czegokolwiek. Katalog produktow czeka nizej. */}
         <section className="container-wide pb-16">
           <DrogaLeada />
+          <div className="mt-8 text-center">
+            <TrackedCTA
+              href="#sekcje"
+              location="lp_leadow_po_drodze"
+              label="Bezpłatna diagnoza"
+              eventName="cta_click_landing_audit"
+              className="btn-primary"
+            >
+              Diagnoza 0 zł
+            </TrackedCTA>
+          </div>
         </section>
 
         <section className="container-wide pb-16">
@@ -189,11 +200,6 @@ export default function AutomatyzacjaLeadowCRM() {
               ),
             )}
           </div>
-          <p className="mt-6 text-center">
-            <Link href="/produkty" className="text-sm font-semibold text-accent hover:underline">
-              Zobacz cały cennik →
-            </Link>
-          </p>
         </section>
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
