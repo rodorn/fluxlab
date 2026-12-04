@@ -4,7 +4,7 @@
 set -uo pipefail
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
 # Model wybiera hamulec limitu: lepszy, dopóki budżet pozwala.
-MODEL=$(cat "$HOME/.claude-session-manager/modele/fluxlab-strona-raport" 2>/dev/null || echo opus)
+MODEL=$(cat "$HOME/.claude-session-manager/modele/fluxlab-strona-raport" 2>/dev/null || echo sonnet)
 LOG="$HOME/Projekty/fluxlab-site/cykl/raport.log"
 cd "$HOME/Projekty/fluxlab-site" || exit 1
 {

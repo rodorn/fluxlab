@@ -13806,3 +13806,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** Bing „Indexing requested” dla /strefa-wiedzy/e-doreczenia-w-firmie, /automatyzacja-leadow-crm, /automatyzacja-dla-biur-rachunkowych; AI Performance: 223 cytowania Copilota (widok od 7.10), 1 cytowana strona.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13 nie wcześniej niż 20:40. /ksef-integracja-erp nie jest w mapie witryny, więc nie zgłaszano.
+
+## 2026-12-04 20:50
+**Kanał:** 2 (widoczność w asystentach AI), zadanie Z13 z planu (kontrola techniczna).
+**Co zrobione:** sprawdzono kody i indeksowalność kluczowych stron po zmianach z Z4, Z8 i Z10; wszystko działa, bez poprawek.
+**Ruch:** ostatnia doba: 817 odsłon, 322 osoby; źródła: b2b-email 407, facebook 57+13, google 32, b2b 30. Najczęściej: / (170), /automatyzacja-leadow-crm (32), /monitoring-dostepnosci (21).
+**Dowód:** 10 adresów 200, sitemap.xml 200 z 281 adresami, brak noindex na stronach z Z4, Z8, Z10.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 nie wcześniej niż 22:40.

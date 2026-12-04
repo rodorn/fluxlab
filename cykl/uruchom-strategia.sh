@@ -7,7 +7,7 @@ LOG="$HOME/Projekty/fluxlab-site/cykl/strategia.log"
 cd "$HOME/Projekty/fluxlab-site" || exit 1
 {
   echo "=== $(date '+%F %T') start"
-  WYNIK=$(timeout 5400 claude --model claude-opus-5-5 --dangerously-skip-permissions \
+  WYNIK=$(timeout 5400 claude --model claude-sonnet-5-5 --dangerously-skip-permissions \
     -p "$(cat "$HOME/Projekty/fluxlab-site/cykl/prompt-strategia.txt")" 2>&1)
   KOD=$?
   echo "$WYNIK" | tail -40

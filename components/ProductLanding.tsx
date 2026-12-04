@@ -180,7 +180,7 @@ export default function ProductLanding(p: ProductLandingProps) {
         <section className="container-wide pt-6 pb-14">
           <div className="mx-auto max-w-3xl text-center">
             <p data-poza-reklama="" className="section-label mb-3">{etykietaTypu}</p>
-            <h1 className="h1-strony" style={{ viewTransitionName: "vt-cel" }}>
+            <h1 className="h1-strony [html[data-reklama]_&]:!text-[2rem] [html[data-reklama]_&]:!leading-[1.1]" style={{ viewTransitionName: "vt-cel" }}>
               {p.h1Reklama ? (
                 <>
                   <span className="[html[data-reklama]_&]:hidden">{zSzeryfem(p.h1)}</span>
@@ -190,7 +190,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                 zSzeryfem(p.h1)
               )}
             </h1>
-            <p className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
+            <p {...(p.cenyReklama ? { "data-poza-reklama": "" } : {})} className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
               {p.lead}
             </p>
             {p.podLeadem && (
@@ -198,7 +198,7 @@ export default function ProductLanding(p: ProductLandingProps) {
             )}
             {(p.cena ?? cenaOd(p.pricing)) && (
               <p
-                {...(p.start1zl ? { "data-poza-reklama": "" } : {})}
+                {...(p.start1zl || p.cenyReklama ? { "data-poza-reklama": "" } : {})}
                 className="mt-4 text-base font-semibold text-gray-900 dark:text-white"
               >
                 {p.cena ?? cenaOd(p.pricing)}
@@ -222,13 +222,15 @@ export default function ProductLanding(p: ProductLandingProps) {
             </div>
             )}
             {p.cenyReklama && (
-              <div data-tylko-reklama="" className="mx-auto mt-4 grid max-w-xl grid-cols-3 gap-2 text-center">
-                {p.cenyReklama.map((c) => (
-                  <div key={c.nazwa} className="rounded-xl border border-gray-200 bg-white/70 px-2 py-2 dark:border-gray-700 dark:bg-gray-900/50">
-                    <p className="text-sm font-bold text-gray-900 dark:text-white">{c.cena}</p>
-                    <p className="text-xs leading-tight text-gray-700 dark:text-gray-300">{c.nazwa}</p>
-                  </div>
-                ))}
+              <div data-tylko-reklama="">
+                <div className="mx-auto mt-3 grid max-w-xl grid-cols-3 gap-2 text-center">
+                  {p.cenyReklama.map((c) => (
+                    <div key={c.nazwa} className="rounded-xl border border-gray-200 bg-white/70 px-1.5 py-1.5 dark:border-gray-700 dark:bg-gray-900/50">
+                      <p className="text-sm font-bold text-gray-900 dark:text-white">{c.cena}</p>
+                      <p className="text-xs leading-tight text-gray-700 dark:text-gray-300">{c.nazwa}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
             {p.ctaReklama && (
