@@ -13790,3 +13790,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 76acc694, 200 na produkcji, telefon-test bez błędów konsoli, IndexNow 2 z 3.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 i Z11 nie wcześniej niż 16:40. Efekt Z8 (próba n=5) do oceny w Z17.
+
+## 2026-12-04 16:55
+**Kanał:** 1 (dystrybucja narzędzi i konwersja), zadania Z10 i Z11 z planu.
+**Co zrobione:** Z10: lead /automatyzacja-dla-biur-rachunkowych odpowiada teraz wprost na zapytania „ocr dla biura rachunkowego / ocr a ksef” (17 słów przed i po). Z11: telefon-test stron z Z8 i Z10 czysty, IndexNow zgłoszony.
+**Ruch:** ostatnia doba (stan z wpisu 14:50, raport ruchu nie zdążył się wypisać w tym przebiegu): ludzie 85 (pary 37), facebook 14, b2b 9, google 8.
+**Dowód:** commit 873159fe, 200 na produkcji, IndexNow 2 z 3. Lokalny build nadal pada (node_modules to dowiązanie), zmiana tylko tekstowa, Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne zadania z planu po godzinach z kolumny „nie wcześniej niż”; efekt Z10 do oceny w Z17.
