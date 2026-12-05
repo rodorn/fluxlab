@@ -315,8 +315,8 @@ export default function PanelLeadow({
             <a className="btn-secondary" href={`/api/cookies-eksport/${panel}`}>Pobierz całe archiwum (CSV)</a>
           </p>
           {zgody.wiersze.length > 0 && (
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full text-left text-xs text-gray-700 dark:text-gray-300">
+            <div className="mt-4 w-[calc(100vw-3rem)] max-w-full overflow-x-auto">
+              <table className="w-full min-w-[30rem] text-left text-xs text-gray-700 dark:text-gray-300">
                 <thead>
                   <tr className="text-gray-500">
                     <th className="py-1 pr-3">Czas</th>
@@ -329,7 +329,7 @@ export default function PanelLeadow({
                 <tbody>
                   {zgody.wiersze.map((z, i) => (
                     <tr key={i} className="border-t border-gray-200 dark:border-gray-800">
-                      <td className="py-1 pr-3 whitespace-nowrap">{new Date(z.czas).toLocaleString("pl-PL")}</td>
+                      <td className="py-1 pr-3 whitespace-nowrap">{new Date(z.czas).toLocaleString("pl-PL", { timeZone: "Europe/Warsaw" })}</td>
                       <td className="py-1 pr-3">{z.akcja === "akceptuj" ? "Akceptuję wszystkie" : z.akcja === "odrzuc" ? "Odrzucam wszystkie" : "Wybór szczegółowy"}</td>
                       <td className="py-1 pr-3">{z.a ? "tak" : "nie"}</td>
                       <td className="py-1 pr-3">{z.m ? "tak" : "nie"}</td>
