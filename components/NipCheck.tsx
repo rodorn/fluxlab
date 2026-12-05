@@ -145,8 +145,8 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
         Sprawdź firmę teraz, za darmo
       </h2>
       <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-        Wpisz NIP, a od razu sprawdzimy go w wykazie podatników VAT Ministerstwa
-        Finansów. Bez zakładania konta i bez czekania.
+        Wpisz NIP albo kliknij przykład. Po kilku sekundach zobaczysz status
+        VAT, rachunki z białej listy, KRS i CEIDG. Bez konta.
       </p>
       <Przyklady
         pozycje={[
