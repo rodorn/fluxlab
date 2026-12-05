@@ -13814,3 +13814,41 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** 10 adresów 200, sitemap.xml 200 z 281 adresami, brak noindex na stronach z Z4, Z8, Z10.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 nie wcześniej niż 22:40.
+
+## 2026-12-04 22:50
+**Kanał:** 2 (widoczność w asystentach AI), zadanie Z14 z planu (IndexNow i mapa).
+**Co zrobione:** zgłoszono IndexNow zmienione adresy (2) i potwierdzono, że mapa w GSC zna wszystkie 281 adresów.
+**Ruch:** lejek 7 dni: 2461 sesji, 3 form_start, 0 wysłanych; ostatnie wpisy dziennika: ludzie ok. 85 na dobę, b2b-email, facebook, google.
+**Dowód:** IndexNow: Yandex 200, Naver 200, wspólny punkt 403 (jak dotąd); GSC Mapy witryn: 281 adresów, odczyt 3.12, Sukces; sitemap.xml: 281 adresów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 nie wcześniej niż 01:00 (5.12), po resecie puli GSC.
+
+## 2026-12-05 00:50
+**Kanał:** 2 (widoczność w asystentach AI), bez zadania: plan nie ma dostępnego zadania.
+**Co zrobione:** nic nie dowieziono, czekam na Z15 o 01:00 (pula GSC); Z16 dostępne od 04:40, Z17 od 06:40.
+**Ruch:** ostatnia doba: 851 odsłon, 329 osób; źródła: b2b-email 421, facebook 58, b2b 47, google 29, google-ads 14. Odsiew 24 h: ludzie 58, pary 29; 7 dni: ludzie 535, pary 278.
+**Dowód:** brak (pomiar: cykl/pomiar-kanalow.py, raport_ruchu.py).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 01:00, Z16 od 04:40, Z17 od 06:40.
+
+## 2026-12-05 02:45
+**Kanał:** 2 (widoczność w asystentach AI), zadanie Z15 z planu (Search Console, nowa pula).
+**Co zrobione:** po resecie puli GSC wysłano prośby o indeksowanie dla stron z Z4 i Z10.
+**Ruch:** ostatnia doba: 851 odsłon, 329 osób (pomiar z 00:50); lejek 7 dni: 2444 sesji, 3 form_start, 0 wysłanych.
+**Dowód:** `skrypty-raport/gsc_seria.sh` 02:44: /strefa-wiedzy/e-doreczenia-w-firmie i /automatyzacja-dla-biur-rachunkowych, obie „Adres URL znajduje się w Google", „prośba przesłana". Odczyt Indeksowania stron nie powtórzony w tym przebiegu (ostatni: zindeksowane 209, niezindeksowane 437).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 04:40, Z17 od 06:40.
+
+## 2026-12-05 04:55
+**Kanał:** 3/1 (narzędzia), zadanie Z16 z planu (ulepszenie narzędzia z Z7).
+**Co zrobione:** w /kalkulator-podatkowy dodano rząd „Wypróbuj: 6000 / 15000 / 30000 zł/mies.”, który jednym kliknięciem ustawia przychód i przelicza wszystkie trzy formy; kalkulator miał już wynik od wejścia, więc brakowało zachęty do pierwszej interakcji.
+**Ruch:** ostatnia doba (pomiar z 00:50): 851 odsłon, 329 osób; google 29, facebook 58, google-ads 14, reszta b2b. Nowy pomiar w Z17 o 06:40.
+**Dowód:** commit 73783f58, https://fluxlab.pl/kalkulator-podatkowy 200, zrzut 390 px czytelny; IndexNow Yandex 202, Naver 200. Lokalny build nie działa (znany problem node_modules), sprawdzono tsc bez błędów w pliku i wdrożenie Vercela.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40; skutek Z16 mierzyć uruchomieniami `uruchomiono_kalkulator_podatkowy`.
+
+## Strategia dobowa 2026-12-05
+**Wynik doby:** ludzie 24 h 58 (pary 29), 7 dni 536 (przed dobą 102 i 582); `raport_ruchu.py` 847 odsłon / 326 osób w 24 h, 6 977 / 2 443 w 7 dni (ok. 80% to piksele b2b). Źródła 24 h: bez odsyłacza 30, b2b 10, facebook 9, google-ads 4, google 3. 7 dni: google 52, chatgpt 54, facebook ok. 45, bing 3, LinkedIn 0, X 0. GSC 3 miesiące: 255 kliknięć, 12,6 tys. wyświetleń, CTR 2%, poz. 16,1 (7 dni z 4.12: 39 kliknięć). Lejek 7 dni: 3 form_start → 0 zapytań; uruchomienia narzędzi 1 w dobie. Resend: bez outreachu, 1 test odbity; Zoho: 0 odpowiedzi na outreach.
+**Plan:** 16 zadań (Z1-Z16, 5.12 08:40 → 6.12 08:40, weekend bez maili). Godziny dostaje chatgpt (strony wejścia), narzędzie e-Doręczeń (jedyne z dowodem użycia 3.12), Google (2 kandydaci z GSC), ulepszenia dwóch narzędzi.
+**Trzy najważniejsze na dziś:** Z2 (strony wejścia z chatgpt, 54 sesje / 7 dni), Z1 i Z3 (GSC: dwóch kandydatów i poprawka pierwszego akapitu), Z5-Z6 (narzędzie adresów e-Doręczeń: realni użytkownicy 3.12, link ze strony o 506 wyświetleniach).
+**Dla Pawła:** nic.
