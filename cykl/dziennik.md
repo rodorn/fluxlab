@@ -13902,3 +13902,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 8038119a, https://fluxlab.pl/sprawdz-kontrahenta 200, IndexNow 2 z 3, posty FB wyszły 14:23 i 16:25 (kolejka 14).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 od 06:40 (6.12); lokalny build nadal pada (node_modules), weryfikacja przez Vercel.
+
+## 2026-12-05 18:50
+**Kanał:** 2 (widoczność w asystentach AI), plan ruchu Z11.
+**Co zrobione:** zgłoszono w Bing URL Submission 5 zmienionych adresów (/numer-ksef, /n8n, /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen, /sprawdz-kontrahenta, /sprawdzenie-nip) i odczytano AI Performance.
+**Ruch:** ostatnia doba 804 odsłony, 327 osób (b2b-email 281, b2b 73, google-ads 28, www.facebook.com 16, m.facebook.com 13); 7 dni 7084 odsłony, 2489 osób; z bing 0 sesji w 7 dni.
+**Dowód:** lista „Submitted Urls” w Bing Webmaster, wszystkie 5 z godz. 18:43; cytowania Copilota 223 od 7.10, 78 w ostatnich 8 dniach (31 w dniu 1.12).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 06:40 (6.12); w planie nie ma już innych otwartych zadań na dziś.
