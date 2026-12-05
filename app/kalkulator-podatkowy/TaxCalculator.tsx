@@ -1603,6 +1603,27 @@ export default function TaxCalculator() {
                     + Dodaj źródło
                   </button>
                 </div>
+                <div className="flex flex-wrap items-center gap-2 mb-2">
+                  <span className="text-xs text-gray-600 dark:text-gray-400">
+                    Wypróbuj:
+                  </span>
+                  {[6000, 15000, 30000].map((kwota) => (
+                    <button
+                      key={kwota}
+                      type="button"
+                      onClick={() =>
+                        setRyczaltSources((prev) =>
+                          prev.map((x, i) =>
+                            i === 0 ? { ...x, amount: kwota } : x,
+                          ),
+                        )
+                      }
+                      className="rounded-full border border-gray-300 dark:border-gray-600 px-3 py-1 text-xs font-medium text-gray-700 dark:text-gray-300 hover:border-accent hover:text-accent transition"
+                    >
+                      {pln(kwota)}/mies.
+                    </button>
+                  ))}
+                </div>
                 <div className="space-y-3">
                   {ryczaltSources.map((src) => {
                     const selectedOpt = RYCZALT_OPTIONS.find((o) =>
