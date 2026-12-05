@@ -13886,3 +13886,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z5-edoreczenia-narzedzie-2026-12-05.txt, commit a7310fb3, produkcja 200, zrzut telefonu czytelny, IndexNow 200 (1 z 3 punktów). Build lokalny niemożliwy (znany błąd node_modules), Vercel zbudował.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 i Z8 od 14:40, dalej Z9-Z16.
+
+## 2026-12-05 14:55
+**Kanał:** dystrybucja narzędzi (Z7 planu, kontrola po Z3, Z4, Z6).
+**Co zrobione:** sprawdzenie na telefonie i zgłoszenie do IndexNow stron /numer-ksef, /n8n i /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen.
+**Ruch:** bez nowego odczytu w tym przebiegu, ostatni pomiar 824 odsłony, 313 osób (wpis 08:43).
+**Dowód:** zrzuty 390 px czytelne, 0 błędów konsoli; IndexNow: Yandex 200, Naver 200, wspólny punkt Binga 403 (znane, pamięć reference_bing_zglaszanie).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 (/sprawdz-kontrahenta) od 14:40, dalej Z9-Z16.
+
+## 2026-12-05 16:50
+**Kanał:** 3 (narzędzia, przy okazji 1), plan ruchu Z8, Z9, Z10.
+**Co zrobione:** w /sprawdz-kontrahenta i /sprawdzenie-nip lead pod nagłówkiem mówi, co użytkownik zobaczy po kliknięciu przykładu (krótszy niż wcześniej); kalkulator podatkowy miał 0 uruchomień w 7 dni, więc nie kopiowano jego wzoru.
+**Ruch:** ostatnia doba 675 odsłon, 281 osób (b2b-email 260, b2b 71, google-ads 21, www.facebook.com 16, m.facebook.com 13); 7 dni 6980 odsłon, 2449 osób; lejek formularzy 7 dni: 3 rozpoczęło, 0 wysłało.
+**Dowód:** commit 8038119a, https://fluxlab.pl/sprawdz-kontrahenta 200, IndexNow 2 z 3, posty FB wyszły 14:23 i 16:25 (kolejka 14).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 06:40 (6.12); lokalny build nadal pada (node_modules), weryfikacja przez Vercel.
