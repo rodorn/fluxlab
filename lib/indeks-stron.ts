@@ -243,6 +243,51 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Duże firmy od 1 lutego 2026, pozostałe od 1 kwietnia, sprzedaż do 10 tys. zł miesięcznie i kasy od 1 stycznia 2027. Sprawdź swój termin, bez rejestracji."
   },
   {
+    "url": "/narzedzia/mapa-procesow",
+    "tytul": "Mapa procesów do automatyzacji: co zautomatyzować najpierw",
+    "opis": "Dodaj procesy firmy, a narzędzie oceni opłacalność i łatwość wdrożenia, ułoży je na macierzy i poda kolejność oraz oszczędność w godzinach i złotych."
+  },
+  {
+    "url": "/narzedzia/koszt-recznej-pracy",
+    "tytul": "Koszt ręcznej pracy i zwrot z automatyzacji, kalkulator",
+    "opis": "Policz, ile rocznie kosztuje ręczna praca, ile da automatyzacja, jaki będzie ROI i po ilu miesiącach zwróci się wdrożenie. Wykres zysku i założenia do zmiany."
+  },
+  {
+    "url": "/narzedzia/generator-promptu-chatbota",
+    "tytul": "Generator promptu dla chatbota firmowego za darmo",
+    "opis": "Wpisz dane firmy, a dostaniesz gotowy prompt systemowy dla czatu AI: rola, zasady, eskalacja, odmowy, RODO i przykłady. Z listą kontrolną braków."
+  },
+  {
+    "url": "/narzedzia/planer-mvp",
+    "tytul": "Planer MVP: zakres, koszt i harmonogram za darmo",
+    "opis": "Wpisz funkcje z wartością i dniami, oznacz Must, Should, Could, Won't, a planer wyliczy zakres MVP w budżecie, harmonogram, widełki kosztu i ryzyka."
+  },
+  {
+    "url": "/narzedzia/etat-b2b-outsourcing",
+    "tytul": "Etat, B2B czy outsourcing: kalkulator kosztu dla firmy 2026",
+    "opis": "Porównaj roczny koszt programisty na etacie, B2B i outsourcingu: składki ZUS pracodawcy 2026, urlop, rekrutacja, sprzęt i wdrożenie. Założenia zmienisz."
+  },
+  {
+    "url": "/narzedzia/porownywarka-ofert-it",
+    "tytul": "Porównywarka ofert IT: ukryte koszty i luki w ofercie",
+    "opis": "Wpisz lub wklej 2 do 4 ofert na system, stronę lub aplikację. Policzymy koszt na 12 i 36 miesięcy, wskażemy luki i ukryte koszty oraz ułożymy ranking."
+  },
+  {
+    "url": "/narzedzia/koszt-obslugi-zamowienia",
+    "tytul": "Koszt obsługi zamówienia w sklepie: kalkulator",
+    "opis": "Policz, ile kosztuje obsługa jednego zamówienia w sklepie online: praca, opakowanie, płatność, kurier i zwroty, a potem ile oszczędza automatyzacja kroków."
+  },
+  {
+    "url": "/narzedzia/narzedzia-integratora",
+    "tytul": "Narzędzia integratora: cron, JWT, JSON, HMAC",
+    "opis": "Wyjaśnij wyrażenie cron, odczytaj token JWT, sprawdź JSON i podpis HMAC SHA-256 webhooka. Wszystko w przeglądarce, bez wysyłania danych na serwer."
+  },
+  {
+    "url": "/narzedzia/generator-dokumentow",
+    "tytul": "Generator dokumentów dla małej firmy: umowy, NDA, checklisty",
+    "opis": "Wypełnij pola, a obok powstaje gotowy wzór umowy, NDA lub pełnomocnictwa. Drukuj do PDF, kopiuj albo pobierz .doc. Dane zostają w przeglądarce. Za darmo."
+  },
+  {
     "url": "/kursy-nbp",
     "tytul": "Kursy NBP do faktur walutowych w arkuszu za darmo",
     "opis": "Kurs średni NBP z dnia poprzedzającego fakturę: sprawdź go od ręki albo wklej wzór do Google Arkuszy, a kursy będą się dopisywać same. Bez rejestracji."

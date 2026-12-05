@@ -23,6 +23,87 @@ export type Narzedzie = {
 
 export const businessTools: Narzedzie[] = [
   {
+    title: "Generator dokumentów",
+    pytanie: "Jak szybko przygotować umowę lub pismo?",
+    description:
+      "Wypełnij pola, a obok powstaje gotowy wzór umowy, NDA lub pełnomocnictwa. Drukuj do PDF, kopiuj albo pobierz .doc. Dane zostają w przeglądarce. Za darmo.",
+    href: "/narzedzia/generator-dokumentow",
+    ikona: "pieczec",
+    badge: "Nowość",
+  },
+  {
+    title: "Mapa procesów",
+    pytanie: "Co zautomatyzować w firmie najpierw?",
+    description:
+      "Dodaj procesy firmy, a narzędzie oceni opłacalność i łatwość wdrożenia, ułoży je na macierzy i poda kolejność oraz oszczędność w godzinach i złotych.",
+    href: "/narzedzia/mapa-procesow",
+    ikona: "mapa",
+    badge: "Nowość",
+  },
+  {
+    title: "Koszt ręcznej pracy",
+    pytanie: "Ile kosztuje ręczna praca i kiedy zwróci się automatyzacja?",
+    description:
+      "Policz, ile rocznie kosztuje ręczna praca, ile da automatyzacja, jaki będzie ROI i po ilu miesiącach zwróci się wdrożenie. Wykres zysku i założenia do zmiany.",
+    href: "/narzedzia/koszt-recznej-pracy",
+    ikona: "zwrot",
+    badge: "Nowość",
+  },
+  {
+    title: "Generator promptu chatbota",
+    pytanie: "Jak napisać prompt, który wie, kiedy oddać rozmowę człowiekowi?",
+    description:
+      "Wpisz dane firmy, a dostaniesz gotowy prompt systemowy dla czatu AI: rola, zasady, eskalacja, odmowy, RODO i przykłady. Z listą kontrolną braków.",
+    href: "/narzedzia/generator-promptu-chatbota",
+    ikona: "lista",
+    badge: "Nowość",
+  },
+  {
+    title: "Planer MVP",
+    pytanie: "Co zbudować najpierw, ile to kosztuje i ile potrwa?",
+    description:
+      "Wpisz funkcje z wartością i dniami, oznacz Must, Should, Could, Won't, a planer wyliczy zakres MVP w budżecie, harmonogram, widełki kosztu i ryzyka.",
+    href: "/narzedzia/planer-mvp",
+    ikona: "kalkulator",
+    badge: "Nowość",
+  },
+  {
+    title: "Etat, B2B czy outsourcing",
+    pytanie: "Ile naprawdę kosztuje programista na etacie, B2B i w outsourcingu?",
+    description:
+      "Porównaj roczny koszt programisty na etacie, B2B i outsourcingu: składki ZUS pracodawcy 2026, urlop, rekrutacja, sprzęt i wdrożenie. Założenia zmienisz.",
+    href: "/narzedzia/etat-b2b-outsourcing",
+    ikona: "kalkulator",
+    badge: "Nowość",
+  },
+  {
+    title: "Porównywarka ofert IT",
+    pytanie: "Która oferta IT jest naprawdę najtańsza i czego w niej brakuje?",
+    description:
+      "Wpisz lub wklej 2 do 4 ofert na system, stronę lub aplikację. Policzymy koszt na 12 i 36 miesięcy, wskażemy luki i ukryte koszty oraz ułożymy ranking.",
+    href: "/narzedzia/porownywarka-ofert-it",
+    ikona: "lista",
+    badge: "Nowość",
+  },
+  {
+    title: "Koszt obsługi zamówienia",
+    pytanie: "Ile kosztuje Cię jedno zamówienie w sklepie?",
+    description:
+      "Policz, ile kosztuje obsługa jednego zamówienia w sklepie online: praca, opakowanie, płatność, kurier i zwroty, a potem ile oszczędza automatyzacja kroków.",
+    href: "/narzedzia/koszt-obslugi-zamowienia",
+    ikona: "paczka",
+    badge: "Nowość",
+  },
+  {
+    title: "Narzędzia integratora",
+    pytanie: "Co jest nie tak z tym cronem, tokenem, JSON-em lub podpisem webhooka?",
+    description:
+      "Wyjaśnij wyrażenie cron, odczytaj token JWT, sprawdź JSON i podpis HMAC SHA-256 webhooka. Wszystko w przeglądarce, bez wysyłania danych na serwer.",
+    href: "/narzedzia/narzedzia-integratora",
+    ikona: "klucz",
+    badge: "Nowość",
+  },
+  {
     title: "Integracja z KSeF",
     pytanie: "Czy wszystko z KSeF obowiązuje cię już dziś?",
     description:

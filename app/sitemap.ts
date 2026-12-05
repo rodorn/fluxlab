@@ -1,3 +1,4 @@
+import { wszystkiePoradniki } from "@/lib/poradniki";
 import type { MetadataRoute } from "next";
 import datyStron from "@/lib/daty-stron.json";
 import { wszystkieStrony } from "@/lib/sekcje";
@@ -705,6 +706,51 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/narzedzia/mapa-procesow`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/koszt-recznej-pracy`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/generator-promptu-chatbota`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/planer-mvp`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/etat-b2b-outsourcing`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/porownywarka-ofert-it`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/koszt-obslugi-zamowienia`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/narzedzia-integratora`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/narzedzia/generator-dokumentow`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/narzedzia/kalkulator-zus`,
       changeFrequency: "monthly" as const,
       priority: 0.9,
@@ -984,7 +1030,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .map((s) => s.slice("/strefa-wiedzy/".length))
     .sort();
 
-  const articlePages = articles.map((slug) => ({
+  const articlePages = [
+    ...new Set([...articles, ...wszystkiePoradniki.map((p) => p.slug)]),
+  ].map((slug) => ({
     url: `${baseUrl}/strefa-wiedzy/${slug}`,
     changeFrequency: "monthly" as const,
     priority: 0.7,

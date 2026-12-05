@@ -193,7 +193,7 @@ export const SEKCJE: Sekcja[] = [
       },
       {
         nazwa: "Podatki i ZUS",
-        strony: [s("/narzedzia/kalkulator-zus", "Kalkulator ZUS 2026 i 2027"), s("/narzedzia/kalkulator-pit", "Kalkulator PIT 2026 i 2027"), s("/narzedzia/porownanie-form-opodatkowania", "Porównanie form opodatkowania"), s("/kursy-nbp", "Kursy NBP"), s("/kalendarz-terminow", "Kalendarz terminów")],
+        strony: [s("/narzedzia/kalkulator-zus", "Kalkulator ZUS 2026 i 2027"), s("/narzedzia/kalkulator-pit", "Kalkulator PIT 2026 i 2027"), s("/narzedzia/porownanie-form-opodatkowania", "Porównanie form opodatkowania"), s("/kursy-nbp", "Kursy NBP"), s("/kalendarz-terminow", "Kalendarz terminów"), s("/narzedzia/mapa-procesow", "Mapa procesów"), s("/narzedzia/koszt-recznej-pracy", "Koszt ręcznej pracy"), s("/narzedzia/generator-promptu-chatbota", "Generator promptu chatbota"), s("/narzedzia/planer-mvp", "Planer MVP"), s("/narzedzia/etat-b2b-outsourcing", "Etat, B2B czy outsourcing"), s("/narzedzia/porownywarka-ofert-it", "Porównywarka ofert IT"), s("/narzedzia/koszt-obslugi-zamowienia", "Koszt obsługi zamówienia"), s("/narzedzia/narzedzia-integratora", "Narzędzia integratora"), s("/narzedzia/generator-dokumentow", "Generator dokumentów")],
       },
       {
         nazwa: "KSeF i e-Doręczenia",

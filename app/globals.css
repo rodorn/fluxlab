@@ -1993,3 +1993,18 @@ form[data-obszyta] .btn-primary::after {
 @media (prefers-reduced-motion: reduce) {
   .stopka-cta-swiatlo { animation: none; }
 }
+
+@keyframes fl-przeplyw {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+.fl-przeplyw {
+  stroke-dasharray: 6 8;
+  animation: fl-przeplyw 2.2s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fl-przeplyw {
+    animation: none;
+  }
+}

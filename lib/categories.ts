@@ -1,3 +1,5 @@
+import { poradnikiKategorie } from "@/lib/poradniki";
+
 export interface Article {
   href: string;
   title: string;
@@ -681,6 +683,7 @@ export const categories: Category[] = [
       },
     ],
   },
+  ...poradnikiKategorie,
 ];
 
 export function getCategoryBySlug(slug: string): Category | undefined {
