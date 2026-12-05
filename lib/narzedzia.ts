@@ -173,10 +173,19 @@ export const businessTools: Narzedzie[] = [
   },
   {
     title: "Widget opinii na stronę",
-    pytanie: "Jak pokazać na stronie opinie z Google, Facebooka i Booksy naraz?",
+    pytanie:
+      "Jak pokazać na stronie opinie z Google, Facebooka i Booksy naraz?",
     description:
       "Ustaw karuzelę, siatkę albo plakietkę, wybierz kolory i od razu zobacz efekt. Każda opinia prowadzi do oryginału, a średnia z Google odświeża się sama.",
     href: "/widget-opinii",
+    ikona: "lupa",
+  },
+  {
+    title: "Baner cookies z Consent Mode v2",
+    pytanie: "Jak dodać baner zgód, który nie spowalnia strony?",
+    description:
+      "Wpisz nazwę firmy, wybierz kolory i od razu zobacz baner. Skrypt ma ok. 3 KB, blokuje analitykę i reklamy do czasu zgody i ustawia Consent Mode v2.",
+    href: "/baner-cookies",
     ikona: "lupa",
   },
   {
