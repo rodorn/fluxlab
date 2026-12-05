@@ -5,9 +5,9 @@ import ListaKsef2027 from "@/components/ListaKsef2027";
 import { PODATNICY } from "@/lib/terminy-ksef";
 
 export const metadata: Metadata = {
-  title: "Od kiedy KSeF jest obowiązkowy? Terminy dla firm | Fluxlab",
+  title: "Integracja z KSeF od 1 900 zł netto, wycena w godzinę | Fluxlab",
   description:
-    "Duże firmy od 1 lutego 2026, pozostałe od 1 kwietnia, sprzedaż do 10 tys. zł miesięcznie i kasy od 1 stycznia 2027. Sprawdź swój termin, bez rejestracji.",
+    "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Rozpoznanie 0 zł, wycena w godzinę, wdrożenie w kilka tygodni.",
   alternates: { canonical: "/ksef-integracja" },
   openGraph: {
     title:
