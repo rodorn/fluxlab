@@ -31,7 +31,7 @@ const l = (href: string, cena?: string): LinkMenu => {
   return cena ? { href, nazwa, cena } : { href, nazwa };
 };
 
-const kategorie = categories.map((c) => ({
+const kategorie = categories.filter((c) => !c.slug.startsWith("poradniki-")).map((c) => ({
   href: `/strefa-wiedzy/kategoria/${c.slug}`,
   nazwa: c.name,
 }));
