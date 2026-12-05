@@ -170,6 +170,11 @@ export async function kalkulatorInfo(token: string) {
   return { firma: k.dane.ustawienia.firma || k.dane.nazwa || "", pozycje: poz };
 }
 
+export async function cookiesAktywne(token: string) {
+  const k = await db.pobierz<Klient>("klienci", token);
+  return !!k && k.dane.aktywny && k.dane.produkty.includes("lead-cookies");
+}
+
 export async function widgetOpiniiInfo(token: string) {
   const k = await db.pobierz<Klient>("klienci", token);
   if (!k || !k.dane.aktywny || !k.dane.produkty.includes("lead-widget-opinii")) return null;

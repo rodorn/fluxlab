@@ -478,6 +478,12 @@ export const OFERTA: Record<string, Oferta> = {
     miesiecznie: true,
     strona: "/widget-opinii",
   },
+  "lead-cookies": {
+    nazwa: "Baner cookies i Consent Mode v2",
+    netto: 29,
+    miesiecznie: true,
+    strona: "/baner-cookies",
+  },
   "lead-czat": {
     nazwa: "Czat AI z wiedzy strony",
     netto: 99,
