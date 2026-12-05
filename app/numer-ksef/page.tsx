@@ -83,8 +83,8 @@ export default function NumerKsefPage() {
               Sprawdzenie numeru KSeF przed przelewem
             </h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Od 1 stycznia 2027 numer KSeF trafia do tytułu przelewu (art. 108g ustawy o VAT). Wklej
-              numery, a sprawdzimy, czy nie ma w nich literówki.
+              Sprawdź numer KSeF faktury: wklej go, a pokażemy NIP sprzedawcy, datę przyjęcia i sumę
+              kontrolną. Od 1 stycznia 2027 trafia do przelewu (art. 108g).
             </p>
           </div>
 
