@@ -82,8 +82,14 @@ export default function CzyFirmaMaAdresArticle() {
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Adres firmy sprawdzisz w wyszukiwarce na Biznes.gov.pl, a urzędu
-              w wyszukiwarce na gov.pl. Listę firm z NIP sprawdzisz za darmo u
-              nas.
+              w wyszukiwarce na gov.pl. Listę firm z NIP sprawdzisz za darmo{" "}
+              <Link
+                href="/adresy-do-edoreczen"
+                className="text-accent underline hover:no-underline"
+              >
+                u nas
+              </Link>
+              .
             </p>
           </div>
         </section>

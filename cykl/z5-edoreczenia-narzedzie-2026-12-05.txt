@@ -1,0 +1,20 @@
+Z5 | narzędzie e-Doręczeń: kto go używa | 5.12.2026 12:50, okno 30 dni (od 5.11)
+Źródła: baza ruchu na VPS (wizyty), Resend (314 maili od 6.11, temat „Adresy do e-Doręczeń”), app/api/adresy-edoreczen/route.ts.
+
+REALNE UŻYCIA (maile wysłane, bez adresów @resend.dev): 3, wszystkie 3.12, jedna osoba (marcodebica@gmail.com x2, marcobiuro@wp.pl x1), każdy po 1 NIP, wynik „0 z 1 firm ma adres”, status delivered.
+Testy własne (do pominięcia): 15.11 i 16.11, 3 maile na delivered@resend.dev.
+Wołania API bez maila: brak śladu w logu zdarzeń (narzędzie nie wysyła zdarzenia uruchomienia; „widok_narzedzia” to tylko wejście na widok).
+
+Skąd weszła ta osoba (sesje 3.12):
+- 11:51:54 google.com -> /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen, 11:54 mail nr 1 (2 min po wejściu, bez przejścia na /adresy-do-edoreczen: formularz wypełniony z innej karty lub po przejściu poza logiem; przejście /adresy-do-edoreczen widać dopiero 12:11)
+- 12:09 mail nr 2 i 12:11 mail nr 3, sesje z facebook.com na /adresy-do-edoreczen (3 sesje facebook 3.12, widok_formularza 3)
+Wniosek: jedna osoba, trzy próby w 17 min, z Google przez stronę o adresach, potem 2 razy z facebooka. Nikt inny w 30 dniach.
+
+Ruch na stronach (30 dni, odsłony / sesje):
+- /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen: google 27/19, facebook 3/3, bez odsyłacza 3/3
+- /adresy-do-edoreczen: facebook 3/3, youtube 3/3, google 1/1, bez odsyłacza 1/1
+- zdarzenie „zgoda_tak” to zgoda na cookies, NIE użycie narzędzia (wcześniejsze założenie planu było błędne).
+
+Czy widzieli wynik: maile z wynikiem doszły (delivered) przy wszystkich 3; zdarzenia „wynik” w logu brak.
+
+Konwersja strony czy-firma-ma-adres -> narzędzie: 19 sesji z Google, 1 osoba użyła narzędzia (ok. 5%); link do /adresy-do-edoreczen stoi dopiero w trzeciej sekcji („Jak sprawdzić firmę”), pod dwoma akapitami i dwoma śródtytułami.
