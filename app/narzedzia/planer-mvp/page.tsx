@@ -33,7 +33,7 @@ export default function Page() {
       tool={<PlanerMvp />}
       breadcrumb="Planer MVP"
       eyebrow="Start produktu"
-      h1="Planer MVP: co zbudować najpierw, ile to kosztuje i ile potrwa"
+      h1="Planer MVP: co zbudować najpierw i ile to kosztuje"
       lead="Wpisujesz funkcje z wartością od 1 do 5 i liczbą dni, oznaczasz je metodą MoSCoW, podajesz zespół, stawkę i budżet. Dostajesz zakres, który mieści się w pieniądzach, harmonogram w tygodniach, widełki kosztu z założeniami, listę rzeczy odłożonych i ryzyka."
       ctaLabel="Zaplanuj MVP"
       ctaNote="Za darmo, bez rejestracji. Dane zostają w przeglądarce."

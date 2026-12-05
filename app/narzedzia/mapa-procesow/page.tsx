@@ -27,7 +27,7 @@ export default function Page() {
       tool={<MapaProcesow />}
       breadcrumb="Mapa procesów"
       eyebrow="Automatyzacja"
-      h1="Mapa procesów: od czego zacząć automatyzację w firmie"
+      h1="Mapa procesów: co zautomatyzować najpierw"
       lead="Wpisujesz procesy, które ktoś w firmie robi ręcznie: ile razy w miesiącu, ile minut, ilu osobom, ile błędów i w ilu systemach. Dostajesz macierz opłacalności i łatwości, kolejność wdrożeń oraz oszczędność w godzinach i złotych."
       ctaLabel="Zbuduj mapę"
       ctaNote="Za darmo, bez rejestracji i bez maila"
