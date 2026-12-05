@@ -37,6 +37,17 @@ export interface OpiniaWiersz {
   imie: string;
 }
 
+export interface ZgodaWiersz {
+  czas: string;
+  v: string;
+  a: number;
+  m: number;
+  akcja: string;
+  w: string;
+  host: string;
+  strona: string;
+}
+
 const POLE =
   "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-3.5 py-2.5 text-sm text-gray-900 dark:text-white outline-none focus:border-accent";
 const KOLOR: Record<string, string> = {
@@ -55,7 +66,8 @@ export default function PanelLeadow({
   rezerwacje,
   bzp,
   ustawienia,
- google,}: {
+ google,
+  zgody,}: {
   panel: string;
   token: string;
   produkty: string[];
@@ -66,6 +78,7 @@ export default function PanelLeadow({
   bzp: { nr: string; tytul: string; org: string; miasto: string; termin: string; url: string }[];
   ustawienia: Record<string, string>;
   google?: GoogleOcena | null;
+  zgody?: { razem: number; wiersze: ZgodaWiersz[] } | null;
 }) {
   const [ust, setUst] = useState(ustawienia);
   const [stan, setStan] = useState<"" | "zapis" | "ok" | "blad">("");
@@ -78,7 +91,8 @@ export default function PanelLeadow({
   const kalk = produkty.includes("lead-kalkulator");
   const opinia = produkty.includes("lead-opinia");
   const wid = produkty.includes("lead-widget-opinii");
-  const tylkoWidget = produkty.every((p) => p === "lead-widget-opinii");
+  const ck = produkty.includes("lead-cookies");
+  const tylkoWidget = produkty.every((p) => p === "lead-widget-opinii" || p === "lead-cookies");
   const [pr, setPr] = useState({ email: "", imie: "" });
   const [lista, setLista] = useState(opinie);
   const [prStan, setPrStan] = useState("");
@@ -288,6 +302,48 @@ export default function PanelLeadow({
               {stan === "blad" && <span className="text-sm text-red-700 dark:text-red-400">{blad}</span>}
             </div>
           </form>
+        </section>
+      )}
+      {ck && zgody && (
+        <section>
+          <h2 className="text-xl font-bold text-gray-900 dark:text-white">Archiwum zgód na cookies</h2>
+          <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+            To dowód zgody w rozumieniu art. 7 ust. 1 RODO: losowy identyfikator przeglądarki, wybór, data i godzina, wersja baneru, domena i podstrona. Nie zapisujemy adresu IP. Wpisy przechowujemy 3 lata, a po rezygnacji z usługi 30 dni.
+            Zapisanych wyborów: <strong>{zgody.razem}</strong>.
+          </p>
+          <p className="mt-3">
+            <a className="btn-secondary" href={`/api/cookies-eksport/${panel}`}>Pobierz całe archiwum (CSV)</a>
+          </p>
+          {zgody.wiersze.length > 0 && (
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-left text-xs text-gray-700 dark:text-gray-300">
+                <thead>
+                  <tr className="text-gray-500">
+                    <th className="py-1 pr-3">Czas</th>
+                    <th className="py-1 pr-3">Wybór</th>
+                    <th className="py-1 pr-3">Analityczne</th>
+                    <th className="py-1 pr-3">Marketingowe</th>
+                    <th className="py-1">Domena</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {zgody.wiersze.map((z, i) => (
+                    <tr key={i} className="border-t border-gray-200 dark:border-gray-800">
+                      <td className="py-1 pr-3 whitespace-nowrap">{new Date(z.czas).toLocaleString("pl-PL")}</td>
+                      <td className="py-1 pr-3">{z.akcja === "akceptuj" ? "Akceptuję wszystkie" : z.akcja === "odrzuc" ? "Odrzucam wszystkie" : "Wybór szczegółowy"}</td>
+                      <td className="py-1 pr-3">{z.a ? "tak" : "nie"}</td>
+                      <td className="py-1 pr-3">{z.m ? "tak" : "nie"}</td>
+                      <td className="py-1">{z.host}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="mt-2 text-xs text-gray-500">Ostatnie {zgody.wiersze.length} wpisów, pełna lista w pliku CSV.</p>
+            </div>
+          )}
+          <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+            Umowa powierzenia przetwarzania danych: <a className="text-accent underline" href="/baner-cookies/umowa-powierzenia">fluxlab.pl/baner-cookies/umowa-powierzenia</a>.
+          </p>
         </section>
       )}
       {!tylkoWidget && (

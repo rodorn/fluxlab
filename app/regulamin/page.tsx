@@ -287,6 +287,18 @@ export default function Regulamin() {
                           </a>
                           .
                         </p>
+                        <p>
+                          Dla usługi Baner cookies i Consent Mode v2, w której
+                          FluxLab prowadzi archiwum zgód na zlecenie klienta,
+                          obowiązuje{" "}
+                          <Link
+                            href="/baner-cookies/umowa-powierzenia"
+                            className="text-accent hover:underline"
+                          >
+                            umowa powierzenia przetwarzania danych
+                          </Link>
+                          , zawierana z chwilą zamówienia usługi.
+                        </p>
                       </section>
                     </div>
                   </div>

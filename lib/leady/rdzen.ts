@@ -12,7 +12,7 @@ import { PRODUKTY, mailKarta, mailNps, mailRezerwacjaGosc, mailRezerwacjaKlient,
 
 export type Klient = {
   email: string; nazwa: string; produkty: string[]; subskrypcje: Record<string, string>;
-  aktywny: boolean; ustawienia: Record<string, string>; wylaczono?: string;
+  aktywny: boolean; ustawienia: Record<string, string>; wylaczono?: string; cookiesWylaczono?: string;
 };
 export type Zgloszenie = { pola: Record<string, string>; firma: Firma | null; ocena: Ocena | null; status: string };
 
@@ -202,6 +202,37 @@ export async function wyslijProsbeOpinia(p: string, wej: Record<string, unknown>
   return { kod: 202 };
 }
 
+export type ZgodaCookies = { v: string; a: 0 | 1; m: 0 | 1; akcja: string; w: string; strona: string; host: string };
+const AKCJE_COOKIES = new Set(["akceptuj", "odrzuc", "wybor"]);
+
+export async function zapiszZgodeCookies(token: string, tekst: string, origin: string): Promise<{ kod: number }> {
+  if (tekst.length > 1000 || !(await cookiesAktywne(token))) return { kod: 404 };
+  let o: Record<string, unknown>;
+  try {
+    o = JSON.parse(tekst);
+  } catch {
+    return { kod: 400 };
+  }
+  const v = String(o.v ?? "");
+  const akcja = String(o.akcja ?? "");
+  if (!/^[a-f0-9]{16,32}$/.test(v) || !AKCJE_COOKIES.has(akcja) || ![0, 1].includes(Number(o.a)) || ![0, 1].includes(Number(o.m))) return { kod: 400 };
+  if ((await db.licz("zgody_cookies", { klucz: token, od: new Date().toISOString().slice(0, 10) })) >= 50000) return { kod: 429 };
+  let host = "";
+  try {
+    host = new URL(origin).host;
+  } catch {}
+  const dane_: ZgodaCookies = { v, a: Number(o.a) as 0 | 1, m: Number(o.m) as 0 | 1, akcja, w: String(o.w ?? "").slice(0, 8), strona: String(o.p ?? "").replace(/[?#].*$/, "").slice(0, 200), host: host.slice(0, 100) };
+  await db.dodaj("zgody_cookies", { klucz: token, dane: dane_ });
+  return { kod: 204 };
+}
+
+export async function zgodyCookiesPanel(p: string, limit: number) {
+  const [k] = await db.lista<Klient>("klienci", { klucz: p, limit: 1 });
+  if (!k || !k.dane.produkty.includes("lead-cookies")) return null;
+  const wiersze = (await db.lista<ZgodaCookies>("zgody_cookies", { klucz: k.id, limit, kolejnosc: "desc" })).map((d) => ({ czas: d.utworzono, ...d.dane }));
+  return { razem: await db.licz("zgody_cookies", { klucz: k.id }), wiersze };
+}
+
 export async function panel(p: string) {
   const [k] = await db.lista<Klient>("klienci", { klucz: p, limit: 1 });
   if (!k) return null;
@@ -213,7 +244,8 @@ export async function panel(p: string) {
     .sort((a, b) => a.slot.localeCompare(b.slot))
     .filter((r) => r.slot >= terazWarszawa().data);
   const bzp = (await db.lista<{ nr: string; tytul: string; org: string; miasto: string; termin: string; url: string }>("bzp", { klucz: k.id, limit: 50, kolejnosc: "desc" })).map((d) => d.dane);
-  return { token: k.id, aktywny: k.dane.aktywny, produkty: k.dane.produkty, ustawienia: k.dane.ustawienia, leady, ankiety, opinie, rezerwacje, bzp };
+  const zgody = k.dane.produkty.includes("lead-cookies") ? await zgodyCookiesPanel(p, 20) : null;
+  return { token: k.id, aktywny: k.dane.aktywny, produkty: k.dane.produkty, ustawienia: k.dane.ustawienia, leady, ankiety, opinie, rezerwacje, bzp, zgody };
 }
 
 export async function zapiszUstawienia(p: string, wej: Record<string, unknown>): Promise<{ kod: number; blad?: string }> {
@@ -359,8 +391,14 @@ export async function sprzatanie() {
       }
       if (Object.keys(zostaja).length !== Object.keys(d.subskrypcje).length) {
         const wylaczone = Object.keys(d.subskrypcje).filter((p) => !(p in zostaja));
-        await db.ustaw("klienci", k.id, { klucz: k.klucz ?? undefined, dane: { ...d, produkty: Object.keys(zostaja), subskrypcje: zostaja, aktywny: Object.keys(zostaja).length > 0, wylaczono: Object.keys(zostaja).length ? undefined : new Date().toISOString() } });
+        const cookiesWylaczono = wylaczone.includes("lead-cookies") ? new Date().toISOString() : d.cookiesWylaczono;
+        await db.ustaw("klienci", k.id, { klucz: k.klucz ?? undefined, dane: { ...d, produkty: Object.keys(zostaja), subskrypcje: zostaja, aktywny: Object.keys(zostaja).length > 0, wylaczono: Object.keys(zostaja).length ? undefined : new Date().toISOString(), cookiesWylaczono } });
         raport.push(`${d.email}: wyłączono ${wylaczone.join(",")}`);
+      }
+      if (d.cookiesWylaczono && !d.produkty.includes("lead-cookies") && teraz - Date.parse(d.cookiesWylaczono) > PO_REZYGNACJI_DNI * 86400000) {
+        await db.usunKlucz(k.id, "zgody_cookies");
+        await db.ustaw("klienci", k.id, { klucz: k.klucz ?? undefined, dane: { ...d, cookiesWylaczono: undefined } });
+        raport.push(`${d.email}: usunięto archiwum zgód cookies po rezygnacji`);
       }
     } else if (d.wylaczono && teraz - Date.parse(d.wylaczono) > PO_REZYGNACJI_DNI * 86400000) {
       await db.usunKlucz(k.id, "zgloszenia");
@@ -370,6 +408,7 @@ export async function sprzatanie() {
       await db.usunKlucz(k.id, "czat");
       await db.usunKlucz(k.id, "bzp");
       await db.usunKlucz(k.id, "bzp_stan");
+      await db.usunKlucz(k.id, "zgody_cookies");
       await db.usun("klienci", k.id);
       await db.usun("indeks", d.email);
       raport.push(`${d.email}: usunięto dane po rezygnacji`);
@@ -378,6 +417,7 @@ export async function sprzatanie() {
   await db.usunPrzed("zgloszenia", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
   await db.usunPrzed("rezerwacje", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
   await db.usunPrzed("czat", new Date(teraz - 30 * 86400000).toISOString());
+  await db.usunPrzed("zgody_cookies", new Date(teraz - 3 * 365 * 86400000).toISOString());
   await db.usunPrzed("bzp", new Date(teraz - 60 * 86400000).toISOString());
   await db.usunPrzed("opinie", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
   await db.usunPrzed("ankiety", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
