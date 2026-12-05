@@ -13910,3 +13910,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** lista „Submitted Urls” w Bing Webmaster, wszystkie 5 z godz. 18:43; cytowania Copilota 223 od 7.10, 78 w ostatnich 8 dniach (31 w dniu 1.12).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 od 06:40 (6.12); w planie nie ma już innych otwartych zadań na dziś.
+
+## 2026-12-05 20:45
+**Kanał:** kontrola techniczna (Z12), ochrona ruchu.
+**Co zrobione:** sprawdzono 10 najczęściej otwieranych i zmienianych stron (wszystkie 200), sitemap.xml 200 z 362 adresami, brak noindex na stronach z Z3, Z4, Z6, Z8.
+**Ruch:** ostatnia doba 853 odsłony, 339 osób; źródła: b2b-email (284), b2b (73), google-ads (31), m.facebook.com (9), youtube (9). Lejek 7 dni: 2511 sesji, 3 form_start, 0 wysłanych zapytań.
+**Dowód:** wyniki curl w planie przy Z12 (cykl/plan-ruchu.md).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 (Search Console, nie wcześniej niż 01:00 6.12).
+
+## 2026-12-05 22:50
+**Kanał:** utrzymanie widoczności (Z13), IndexNow i mapa witryny.
+**Co zrobione:** zgłoszono IndexNow 12 zmienionych adresów (Yandex 200, Naver 200, wspólny punkt 403 jak zawsze) i odczytano Mapy witryn w Search Console.
+**Ruch:** ostatnia doba 808 odsłon, 322 osoby (b2b-email 275, b2b 56, google-ads 26, m.facebook.com 16, youtube 9); Threads 8 sesji w 7 dni.
+**Dowód:** GSC Mapy witryn: Sukces, ostatni odczyt 5.12, 362 wykryte adresy, sitemap.xml na produkcji 362 (zgodne).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 (nie wcześniej niż 01:00 6.12), Z15 (04:40), Z16 (06:40).
