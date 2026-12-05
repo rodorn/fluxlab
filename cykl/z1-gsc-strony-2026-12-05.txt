@@ -1,0 +1,21 @@
+# Z1, GSC fluxlab.pl, 7 dni (ostatni dostępny zakres, odczyt UI 5.12 ok. 08:50, profil 9228)
+Razem: 48 klik., 2,82 tys. wyświetleń, CTR 1,7%, pozycja 13,7; 118 stron.
+Strony wg wyświetleń (klik/wyśw.), porównanie z 4.12 (25.11-1.12):
+1. /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen 9/516 (było 8/506)
+2. /strefa-wiedzy/biala-lista-vat-nowe-api 17/267 (było 11/260)
+3. /strefa-wiedzy/e-doreczenia-w-firmie 0/207 (183) wyłączone
+4. /numer-ksef 0/129 (2/120)
+5. /strefa-wiedzy/numer-ksef-w-przelewie 1/101
+6. /narzedzia/kalkulator-zus 0/96 (0/70), osobno Z15
+7. /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef 1/93 (1/145), brak zapytań (anonimowe)
+8. /strefa-wiedzy/numeracja-faktur-ksef-2027 0/78 (błąd 440, nie ruszać)
+9. /strefa-wiedzy/faktura-vat-rr-ksef 0/72
+10. /strefa-wiedzy 0/72 (indeks)
+Zapytania (wyśw. | pozycja), okres filtra nie potwierdzony tekstem, przyjęto 7 dni:
+- /numer-ksef: numer ksef faktury 17 | 63,3; sprawdz numer ksef 9 | 7,8; weryfikacja faktury ksef 4 | 70; sprawdz ksef 3 | 8,7; ksef sprawdzenie faktury 2 | 9,5; sprawdz fakture ksef po numerze 2 | 11
+- /numer-ksef-w-przelewie: numer ksef w przelewie 19 | 30,8; od kiedy 2 | 21 (strona odpowiada w meta i FAQ, bez zmiany)
+- /kalkulator-zus: kalkulator mały zus plus 2027 38 | 8,4
+- /faktura-vat-rr-ksef: faktura rr 2 | 6,0; faktura rr co to 2 | 11,5; faktura rr online 1 | 3,0; rolnik ryczałtowy a ksef 1 | 4,0
+KANDYDACI (pierwszy akapit nie odpowiada na zapytanie):
+K1 /numer-ksef: „sprawdź numer ksef” poz. 7,8 i 8,7 bez kliknięć; pierwszy akapit/meta ma mówić wprost, że narzędzie sprawdza fakturę po numerze KSeF.
+K2 /strefa-wiedzy/faktura-vat-rr-ksef: „faktura rr”, „co to” poz. 3-11, 0 klików; pierwszy akapit ma zaczynać od definicji faktury VAT RR i jej losu w KSeF.

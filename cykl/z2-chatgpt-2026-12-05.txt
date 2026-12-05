@@ -1,0 +1,11 @@
+# Z2, sesje z chatgpt (utm chatgpt, n8n-firma, crm-firma, ksef-test2, chatgpt.com), 7 dni, odczyt 5.12 ok. 09:00
+Sesje: 54 (chatgpt 50, chatgpt.com 4), 56 odsłon, 195 zdarzeń.
+Strona wejścia | sesji | odsł./sesję | sesje z widokiem formularza | form_start | wyjście
+/n8n | 24 | 1,0 | 6 | 0 | 12 z 24 w 0-1 s
+/wlasny-crm | 22 | 1,1 | 5 | 1 | 19 z 22, mediana 1 s
+/ksef-integracja-erp | 4 | 1,0 | 0 | 0
+/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 2 | 1,0 | 0 | 0
+/sprawdz-auto 1, /audyt-kurierski 1
+Zachowanie: /n8n 3 sesje aktywne 10 s, 1 aktywna 30 s, 3 przewinęły 25-50%; /wlasny-crm 6 aktywnych 10 s, 4 aktywne 30 s, 2 dotknęły pola, 1 form_start, 1 uruchomienie skanu.
+Wniosek: większość to wejście i wyjście w 1 s (nieczytane / podgląd). Ruch niesie do jednej strony wejścia bez działania.
+KANDYDAT: /n8n (24 sesje, 0 form_start, 12 wyjść w 0-1 s, 6 widoków formularza bez rozpoczęcia). Pierwszy ekran ma prowadzić do jednego działania (np. jedno pole/CTA nad zgięciem), bez nowego tekstu.

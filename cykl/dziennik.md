@@ -13852,3 +13852,21 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Plan:** 16 zadań (Z1-Z16, 5.12 08:40 → 6.12 08:40, weekend bez maili). Godziny dostaje chatgpt (strony wejścia), narzędzie e-Doręczeń (jedyne z dowodem użycia 3.12), Google (2 kandydaci z GSC), ulepszenia dwóch narzędzi.
 **Trzy najważniejsze na dziś:** Z2 (strony wejścia z chatgpt, 54 sesje / 7 dni), Z1 i Z3 (GSC: dwóch kandydatów i poprawka pierwszego akapitu), Z5-Z6 (narzędzie adresów e-Doręczeń: realni użytkownicy 3.12, link ze strony o 506 wyświetleniach).
 **Dla Pawła:** nic.
+
+## 2026-12-05 06:43
+**Kanał:** brak (plan ruchu nie dopuszcza żadnego zadania przed 08:40).
+**Co zrobione:** nic poza pomiarem; czekam na Z1 o 08:40, bo wszystkie otwarte zadania mają „nie wcześniej niż" 08:40 lub później.
+**Ruch:** `pomiar-kanalow.py` 24 h: 58 sesji ludzi (pary 29), 77 odsłon; źródła: bez odsyłacza 30, b2b 10, facebook 9 (www 6, m 3), google-ads 4, google 3, youtube 2, chatgpt 1, instagram 1, threads 1. 7 dni: 536 sesji, 711 odsłon (bez odsyłacza 213, b2b 97, google-ads 60, google 52).
+**Dowód:** brak zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 i Z2 od 08:40, dalej Z3-Z16 wg planu.
+
+<!-- WYSLANO 2026-12-05 07:15 -->
+
+## 2026-12-05 08:43
+**Kanał:** widoczność w asystentach AI i Google (pomiar, Z1 i Z2 planu).
+**Co zrobione:** odczyt GSC (7 dni: 48 klik., 2,82 tys. wyświetleń, CTR 1,7%, poz. 13,7) z dwoma kandydatami do poprawki akapitu (/numer-ksef, /strefa-wiedzy/faktura-vat-rr-ksef) oraz analiza 54 sesji z chatgpt z kandydatem /n8n (24 sesje, 0 form_start, połowa wyjść w 0-1 s).
+**Ruch:** ostatnia doba 824 odsłony, 313 osób (raport_ruchu); źródła: b2b-email 399, facebook 58, b2b 48, google 29, google-ads 14; YouTube 4 sesje (80 / 7 dni), LinkedIn 0, X 0.
+**Dowód:** cykl/z1-gsc-strony-2026-12-05.txt, cykl/z2-chatgpt-2026-12-05.txt; zmian w kodzie brak.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 (K1 /numer-ksef) i Z4 (/n8n) od 10:40, Z5-Z6 od 12:40, dalej Z7-Z16.
