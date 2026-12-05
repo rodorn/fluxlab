@@ -13878,3 +13878,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit a2600b3d, produkcja 200 na obu adresach, zrzut /n8n czytelny, build lokalny niemożliwy (znany błąd node_modules), Vercel zbudował.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 od 12:40, dalej Z6-Z16; pomiar skutku Z3/Z4 w Z16.
+
+## 2026-12-05 12:55
+**Kanał:** dystrybucja narzędzi (Z5, Z6 planu).
+**Co zrobione:** pomiar użyć narzędzia e-Doręczeń (30 dni: 3 realne użycia, jedna osoba, 3.12; zgoda_tak w logu to cookies, nie użycie) i link „u nas” do /adresy-do-edoreczen w leadzie strony czy-firma-ma-adres-do-e-doreczen (wcześniej link dopiero w 3. sekcji).
+**Ruch:** bez nowego odczytu w tym przebiegu, ostatni pomiar 824 odsłony, 313 osób (wpis 08:43); strona czy-firma-ma-adres: 27 odsłon / 19 sesji z Google w 30 dni, 1 osoba użyła narzędzia (ok. 5%).
+**Dowód:** cykl/z5-edoreczenia-narzedzie-2026-12-05.txt, commit a7310fb3, produkcja 200, zrzut telefonu czytelny, IndexNow 200 (1 z 3 punktów). Build lokalny niemożliwy (znany błąd node_modules), Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 i Z8 od 14:40, dalej Z9-Z16.
