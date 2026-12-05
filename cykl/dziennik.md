@@ -13870,3 +13870,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z1-gsc-strony-2026-12-05.txt, cykl/z2-chatgpt-2026-12-05.txt; zmian w kodzie brak.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 (K1 /numer-ksef) i Z4 (/n8n) od 10:40, Z5-Z6 od 12:40, dalej Z7-Z16.
+
+## 2026-12-05 10:43
+**Kanał:** widoczność w asystentach AI i Google (Z3, Z4 planu).
+**Co zrobione:** /numer-ksef: pierwszy akapit zaczyna się od „Sprawdź numer KSeF faktury” (zapytania poz. 7,8 bez klików); /n8n: w pierwszym ekranie formularz krótki zamiast przycisku kotwicy (24 sesje z chatgpt, 0 form_start).
+**Ruch:** bez nowego odczytu w tym przebiegu, ostatni pomiar w wpisie 08:43 (824 odsłony, 313 osób).
+**Dowód:** commit a2600b3d, produkcja 200 na obu adresach, zrzut /n8n czytelny, build lokalny niemożliwy (znany błąd node_modules), Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 od 12:40, dalej Z6-Z16; pomiar skutku Z3/Z4 w Z16.
