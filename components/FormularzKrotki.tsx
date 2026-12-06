@@ -188,7 +188,7 @@ export default function FormularzKrotki({
         {naglowek}
       </p>
       <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-        Wolisz rozmowę? Zadzwoń:{" "}
+        Wolisz zadzwonić sam?{" "}
         <a
           href="tel:+48665466565"
           data-cta="telefon_formularz"

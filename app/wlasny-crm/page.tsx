@@ -38,12 +38,12 @@ export default function WlasnyCrm() {
       }
       cena="Wdrożenie 1 zł, abonament od 499 zł miesięcznie, ceny netto"
       krotkiZawsze={{
-        naglowek: "Zostaw numer, oddzwonimy dziś",
+        naglowek: "Zostaw numer, oddzwonimy w godzinach pracy",
         opis: "",
         przycisk: "Oddzwońcie do mnie",
       }}
       krotkiTelefon={{
-        naglowek: "Zostaw numer, oddzwonimy dziś",
+        naglowek: "Zostaw numer, oddzwonimy w godzinach pracy",
         przycisk: "Oddzwońcie do mnie",
         pytanie: "Ile osób obsługuje zapytania",
         opcje: ["1", "2–5", "6–20", "20+"],

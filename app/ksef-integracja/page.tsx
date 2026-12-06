@@ -43,7 +43,7 @@ export default function KsefIntegracja() {
       ]}
       ctaReklama="Sprawdzimy Twój system za 0 zł"
       krotkiTelefon={{
-        naglowek: "Zostaw numer, oddzwonimy dziś",
+        naglowek: "Zostaw numer, oddzwonimy w godzinach pracy",
         przycisk: "Oddzwońcie do mnie",
         pytanie: "W czym wystawiasz faktury",
         opcje: ["ERP", "sklep internetowy", "własny program", "inne"],
