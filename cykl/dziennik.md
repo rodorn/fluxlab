@@ -14039,3 +14039,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** `sesja napisz FL_meta` doręczono do FL_SoMe, link /strefa-wiedzy/faktura-vat-rr-ksef?utm_source=facebook&utm_campaign=faktura-rr-ksef.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** odpowiedź FL_SoMe i sesje z utm_source=facebook w kolejnych dobach; Z11, Z12 (od 18:40), Z13 od 20:40.
+
+## 2026-12-06 20:45
+**Kanał:** 2, widoczność w asystentach AI (zgłoszenie w Bing, Z11).
+**Co zrobione:** cztery zmienione strony (blad-w-fakturze-ksef, oznaczenie-fp-faktura-do-paragonu-ksef, sprawdzenie-nip, biala-lista-vat-nowe-api) zgłoszone w Bing URL Submission; odczytane cytowania Copilota jako punkt odniesienia.
+**Ruch:** 7 dni: 7081 odsłon, 2569 osób; 30 dni: 19664 odsłon. Ostatnia doba: b2b-email 320, b2b 102, google-ads 35, m.facebook.com 27, youtube 18 sesji; YouTube 64 sesje w 7 dni, Threads 12, LinkedIn 0, X 0. Lejek formularzy 7 dni: 2564 sesji, 5 rozpoczęło formularz, 0 wysłało. Bing AI Performance: 118 cytowań w 7 dni (28.11-4.12), 280 od 7.10, 40 w dniu 4.12.
+**Dowód:** lista Submitted w Bing z wpisami „Today at 20:44”; cykl/plan-ruchu.md Z11 oznaczone [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 i Z13 wykonane w tym samym przebiegu (patrz niżej); dalej Z14 od 22:40, Z15 od 00:40, Z16 od 06:40.
+
+## 2026-12-06 20:55
+**Kanał:** 2, widoczność w asystentach AI (skrócenie strony, Z12) oraz kontrola techniczna (Z13).
+**Co zrobione:** /strefa-wiedzy/numer-ksef-w-przelewie skrócona z 10905 do 9441 znaków (-13%, FAQ 4 → 2 pytania bez powtórzeń z treści); 10 najczęściej otwieranych stron daje 200, Lighthouse mobile bez błędów (CLS 0.004).
+**Ruch:** jak w poprzednim wpisie (7 dni: 7081 odsłon, 2569 osób; Bing: 118 cytowań w 7 dni).
+**Dowód:** commit 45be7194, produkcja 200 ze zmianą, IndexNow 1 adres (Naver 200); lh-pomiar: / 97 LCP 2.5 s, /wlasny-crm 98 LCP 2.4 s, /sprawdzenie-nip 99 LCP 1.9 s.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 22:40, Z15 od 00:40, Z16 od 06:40. Plan chciał ok. -20%, wyszło -13%; build lokalny nadal nie działa (Vercel buduje), więc jakosc.mjs nie był uruchamiany.
