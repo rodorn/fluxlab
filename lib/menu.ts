@@ -192,7 +192,6 @@ export const MENU: PozycjaMenu[] = [
           l("/kalkulator-wyceny", "49 zł/mies."),
           l("/widget-opinii", "39 zł/mies."),
           l("/baner-cookies", "29 zł/mies."),
-          l("/kody-qr", "0 zł"),
         ],
       },
       {
