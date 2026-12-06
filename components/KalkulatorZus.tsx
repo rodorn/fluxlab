@@ -84,8 +84,8 @@ function Wybor<T extends string | number>({
 }
 
 export default function KalkulatorZus() {
-  const [rok, setRok] = useState<Rok>(2026);
-  const [wariant, setWariant] = useState<Wariant>("duzy");
+  const [rok, setRok] = useState<Rok>(2027);
+  const [wariant, setWariant] = useState<Wariant>("maly-zus-plus");
   const [forma, setForma] = useState<Forma>("skala");
   const [chorobowa, setChorobowa] = useState(false);
   const [dochod, setDochod] = useState("10000");
