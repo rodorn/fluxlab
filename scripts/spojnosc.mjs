@@ -247,7 +247,7 @@ for (const href of FILARY_HREFY) {
 const POWIERZCHNIE_NAWIGACJI = [
   "components/Header.tsx",
   "components/Footer.tsx",
-  "app/page.tsx",
+  "components/StronaGlowna.tsx",
   "components/Strona404.tsx",
   "lib/menu.ts",
 ];

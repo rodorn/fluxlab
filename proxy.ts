@@ -4,6 +4,7 @@ import {
   type NextRequest,
 } from "next/server";
 import sciezki from "@/lib/sciezki.json";
+import { wybierzWariant } from "@/lib/warianty-haka";
 
 const ISTNIEJACE = new Set<string>(sciezki);
 const PO_DLUGOSCI = [...ISTNIEJACE].sort((a, b) => b.length - a.length);
@@ -14,6 +15,7 @@ const PO_DLUGOSCI = [...ISTNIEJACE].sort((a, b) => b.length - a.length);
 export function proxy(req: NextRequest, event: NextFetchEvent) {
   const { pathname } = req.nextUrl;
   if (pathname.startsWith("/pobierz/")) return licznikPobran(req, event);
+  if (pathname === "/") return hakStrony(req);
   if (ISTNIEJACE.has(pathname)) return NextResponse.next();
   const cel = PO_DLUGOSCI.find(
     (s) =>
@@ -25,6 +27,21 @@ export function proxy(req: NextRequest, event: NextFetchEvent) {
   const url = req.nextUrl.clone();
   url.pathname = cel;
   return NextResponse.redirect(url, 301);
+}
+
+// Strona glowna ma hak zalezny od zrodla i urzadzenia; adres zostaje "/".
+function hakStrony(req: NextRequest) {
+  const q = req.nextUrl.searchParams;
+  const utm = `${q.get("utm_source") ?? ""} ${q.get("utm_medium") ?? ""}`;
+  const wariant = wybierzWariant(
+    utm,
+    req.headers.get("referer") ?? "",
+    req.headers.get("user-agent") ?? "",
+  );
+  if (wariant === "strony") return NextResponse.next();
+  const url = req.nextUrl.clone();
+  url.pathname = `/start/${wariant}`;
+  return NextResponse.rewrite(url);
 }
 
 /** Licznik pobrań materiałów: każde pobranie /pobierz/*.pdf trafia do
