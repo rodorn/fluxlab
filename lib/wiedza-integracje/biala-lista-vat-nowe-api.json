@@ -114,12 +114,12 @@
       ],
       "linki": [
         {
-          "tekst": "Sprawdź kontrahenta przed przelewem: konto, status VAT i KRS",
-          "href": "/sprawdz-kontrahenta"
+          "tekst": "Numer KSeF w tytule przelewu",
+          "href": "/strefa-wiedzy/numer-ksef-w-przelewie"
         },
         {
-          "tekst": "Integracje API i łączenie systemów w firmie",
-          "href": "/integracje-api"
+          "tekst": "Kiedy odliczyć VAT z faktury KSeF",
+          "href": "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef"
         }
       ]
     }
