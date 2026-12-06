@@ -13991,3 +13991,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 8d6ea65e, produkcja 200 ze zmianą, znaki 7658 przed i po, IndexNow 2 z 3 punktów; cykl/z3-indeksowanie-2026-12-06.log. Lokalny build nie działa (node_modules na /mnt/xpg), build zrobił Vercel.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z3 ponowić po północy CET, Z5 (od 12:40), Z7 i dalej wg godzin.
+
+## 2026-12-06 12:55
+**Kanał:** widoczność w Google (Z5).
+**Co zrobione:** pierwszy akapit /strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef zaczyna się od definicji oznaczenia FP (kandydat K4 z Z2).
+**Ruch:** bez nowego odczytu od 08:55; `raport_ruchu.py` 24 h 898 odsłon / 394 osoby (głównie b2b-email 323, b2b 68, google-ads 29, m.facebook.com 21, threads 12), 7 dni 6925 odsłon / 2469 osób.
+**Dowód:** commit fd3a1f77, produkcja 200 ze zmianą, znaki 7609 → 7583, IndexNow 2 z 3 punktów. Lokalny build nie działa (node_modules na /mnt/xpg), buduje Vercel; spojnosc.mjs zgłasza tylko istniejące 2 wartości spoza skali w WizytowkaPodglad.tsx.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 ponowić po północy CET, Z6 (od 12:40, chatgpt), Z7 i dalej wg godzin.
