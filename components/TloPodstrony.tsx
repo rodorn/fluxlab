@@ -1,10 +1,10 @@
 "use client";
 
-import { usePathname } from "next/navigation";
+import { useSciezka } from "@/lib/use-sciezka";
 import SwiatloFraktal from "./SwiatloFraktal";
 
 export default function TloPodstrony() {
-  const sciezka = usePathname();
+  const sciezka = useSciezka();
   if (!sciezka || sciezka === "/") return null;
   let hz = 0;
   for (const ch of sciezka) hz = (hz * 31 + ch.charCodeAt(0)) % 1000;

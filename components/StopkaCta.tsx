@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useSciezka } from "@/lib/use-sciezka";
 
 const BEZ = new Set(["/", "/kontakt", "/dziekuje", "/panel", "/cv"]);
 
 /** Ekran z wezwaniem nad stopką. Na stronie głównej jest formularz, więc tam go nie ma. */
 export default function StopkaCta() {
-  const sciezka = usePathname();
+  const sciezka = useSciezka();
   if (BEZ.has(sciezka)) return null;
   return (
     <section aria-label="Kontakt" className="stopka-cta relative isolate mb-10 overflow-hidden py-16 text-white lg:py-24">

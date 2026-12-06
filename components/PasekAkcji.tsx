@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useSciezka } from "@/lib/use-sciezka";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const BEZ_PASKA = [
@@ -34,7 +34,7 @@ const LANDINGI_REKLAM = [
    (albo do /kontakt, gdy strona go nie ma) i chowa się przy formularzu,
    żeby nie zasłaniał pól. */
 export default function PasekAkcji() {
-  const sciezka = usePathname();
+  const sciezka = useSciezka();
   const wylaczony = BEZ_PASKA.some(
     (p) => sciezka === p || sciezka.startsWith(`${p}/`) || sciezka.startsWith(`${p}-`),
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useSciezka } from "@/lib/use-sciezka";
 
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { czyOnline } from "@/components/StatusOnline";
@@ -133,7 +133,7 @@ function Glosnik({ tekst }: { tekst: string }) {
 }
 
 export default function Czat() {
-  const sciezka = usePathname() || "/";
+  const sciezka = useSciezka() || "/";
   const [dymek, setDymek] = useState(false);
   const [otwarty, setOtwarty] = useState(false);
   const [historia, setHistoria] = useState<Wiadomosc[]>([POWITANIE]);

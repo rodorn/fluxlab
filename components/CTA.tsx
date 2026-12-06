@@ -1,6 +1,6 @@
 "use client";
 
-import { usePathname } from "next/navigation";
+import { useSciezka } from "@/lib/use-sciezka";
 import TrackedCTA from "@/components/TrackedCTA";
 import LandingForm from "@/components/LandingForm";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
@@ -22,7 +22,7 @@ export default function CTA({
   etykieta = "Bezpłatna diagnoza",
   href = "/kontakt",
 }: CTAProps = {}) {
-  const pathname = usePathname();
+  const pathname = useSciezka();
   if (pathname === "/kontakt") return <CTAFormularz />;
   return (
     <section className="py-4 lg:py-7" aria-label="Kontakt">
