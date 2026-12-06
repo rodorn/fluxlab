@@ -14007,3 +14007,35 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z6-chatgpt-2026-12-06.txt.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z3 po północy CET, Z7 (od 14:40) i dalej wg godzin.
+
+## 2026-12-06 14:55
+**Kanał:** dystrybucja narzędzi (Z7).
+**Co zrobione:** po wyniku w /sprawdzenie-nip dochodzi jedna linia z linkiem do /sprawdz-kontrahenta (przykłady pod polem już były).
+**Ruch:** bez nowego odczytu od 13:10 (24 h 898 odsłon / 394 osoby, głównie b2b-email).
+**Dowód:** commit 0c87930a, produkcja 200, telefon-test 0 błędów konsoli, IndexNow 1 z 3 punktów. Lokalny build nie działa, tsc przechodzi.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z8 (telefon i IndexNow po Z4, Z5, Z7), Z9 i dalej wg godzin.
+
+## 2026-12-06 16:50
+**Kanał:** dystrybucja narzędzi i widoczność AI (Z8, kontrola zmian z Z4, Z5, Z7).
+**Co zrobione:** telefon-test trzech zmienionych stron, zrzuty czytelne, 0 błędów konsoli; IndexNow dla tych trzech adresów.
+**Ruch:** 24 h 857 odsłon / 379 osób (spadek 14% wobec średniej), 7 dni 6986 / 2530; YouTube 7 sesji w dobie, Threads 5, LinkedIn 0, X 0.
+**Dowód:** /strefa-wiedzy/blad-w-fakturze-ksef, /strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef, /sprawdzenie-nip; IndexNow: Yandex 200, Naver 200, wspólny punkt 403 (znane).
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z9 i dalej wg godzin.
+
+## 2026-12-06 19:00
+**Kanał:** widoczność AI i wyszukiwarka (Z9, linki wewnętrzne).
+**Co zrobione:** z najsilniejszej strony tematycznej biala-lista-vat-nowe-api dwa linki prowadzą teraz do numer-ksef-w-przelewie i kiedy-odliczyc-vat-z-faktury-ksef (strony z ok. 100 wyświetleniami i 1 kliknięciem w tygodniu). Zamieniono dwie etykiety linków, nie dodano akapitu.
+**Ruch:** bez nowego odczytu od 16:50 (24 h 857 odsłon / 379 osób).
+**Dowód:** commit 505f87a8, produkcja 200, oba linki widoczne w źródle strony, JSON 8847 -> 8855 znaków. Lokalny build nadal nie działa (Turbopack, node_modules), tsc bez błędów.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z10 (zlecenie dla FL_meta, temat faktura RR a KSeF), Z11 i Z12 (od 18:40), Z13 od 20:40.
+
+## 2026-12-06 19:05
+**Kanał:** dystrybucja (Z10, Facebook).
+**Co zrobione:** zlecono post o fakturze RR a KSeF z linkiem i utm. FL_meta śpi, więc wiadomość poszła do FL_SoMe (18:46).
+**Ruch:** bez nowego odczytu od 16:50.
+**Dowód:** `sesja napisz FL_meta` doręczono do FL_SoMe, link /strefa-wiedzy/faktura-vat-rr-ksef?utm_source=facebook&utm_campaign=faktura-rr-ksef.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** odpowiedź FL_SoMe i sesje z utm_source=facebook w kolejnych dobach; Z11, Z12 (od 18:40), Z13 od 20:40.
