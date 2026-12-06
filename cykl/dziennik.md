@@ -13957,3 +13957,37 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze na dziś:** Z2 i Z4-Z5 (GSC: dwóch kandydatów i poprawka pierwszego akapitu), Z3 (nowa pula próśb GSC po 09:00 CET dla stron z 5.12), Z10 (temat o fakturze RR dla Facebooka, najmocniejszego kanału naturalnego).
 **Uwaga na poniedziałek 7.12:** wpis „Artykuł z kalendarza” (07.12) jest duplikatem /strefa-wiedzy/numer-ksef-w-przelewie; Z15 przygotowuje brief z nowym kątem, artykuł wykona plan z 7.12.
 **Dla Pawła:** nic.
+
+## 2026-12-06 06:43
+**Kanał:** brak (plan zamknięty do 08:40).
+**Co zrobione:** czekam na Z1 o 08:40; żadne zadanie z planu nie jest jeszcze dostępne (najwcześniejsze Z1 i Z2 od 08:40), więc nic nie wykonano.
+**Ruch:** 24 h 847 odsłon / 336 osób (w większości piksele b2b: b2b-email 285, b2b 59), google-ads 26, m.facebook.com 16, youtube 9; 7 dni 7097 odsłon / 2502 osoby; z telefonu 87 z 847.
+**Dowód:** brak.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z1-Z16 w całości; start od Z1 i Z2 po 08:40.
+
+<!-- WYSLANO 2026-12-06 07:10 -->
+
+## 2026-12-06 08:55
+**Kanał:** brak (pomiar, Z1 planu).
+**Co zrobione:** zmierzono skutek zmian z 5.12; Z1 oznaczone [x].
+**Ruch:** 24 h 96 ludzi (pary 58, wejścia bez odsyłacza 68, b2b 12, google-ads 8, www.google.com 4, www.facebook.com 3, bing 1); 7 dni 549 ludzi; `raport_ruchu.py` 7 dni 2506 osób. Lejek formularzy 7 dni: 2474 sesji, 4 form_start, 0 wysłanych.
+**Dowód:** fb-post: 45 wpisów „odpowiedziano" 5.12 i 1 o 07:10 6.12. Strony z 5.12 (kalkulator-zus, planer-mvp, mapa-procesow, e-doreczenia-w-firmie, automatyzacja-dla-biur-rachunkowych, n8n, numer-ksef): 0 sesji i 0 form_start przed i po (okna po 20 h); ksef-integracja 1 sesja przed, 0 po. Werdykt dla każdej: bez zmiany, za mało danych.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z2 (GSC, od 08:40), Z3 (od 10:40), dalej Z4-Z16 wg godzin.
+
+## 2026-12-06 09:20
+**Kanał:** brak (pomiar GSC, Z2).
+**Co zrobione:** odczyt GSC 7 dni (28.11-4.12): strony z klikami i wyświetleniami zapisane, dwóch nowych kandydatów (blad-w-fakturze-ksef, oznaczenie-fp-faktura-do-paragonu-ksef).
+**Ruch:** 24 h 96 ludzi, 7 dni 549 (patrz wpis 08:55). GSC: top strona e-doreczenia 10 klik./521 wyśw.
+**Dowód:** cykl/z2-gsc-strony-2026-12-06.txt. Ograniczenie: zapytania tylko dla 3 stron, sortowania po wyświetleniach UI nie przyjęło; 3 miesiące nie odczytane.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 (od 10:40), Z4-Z16 wg godzin.
+
+## 2026-12-06 11:20
+**Kanał:** widoczność w Google (Z3, Z4).
+**Co zrobione:** Z3: seria próśb o indeksowanie 10 adresów, wszystkie „limit dnia” w GSC (limit się nie odnowił), 8 z 10 już w Google, poza Google mapa-procesow i ksef-integracja-erp. Z4: pierwszy akapit /strefa-wiedzy/blad-w-fakturze-ksef odpowiada wprost na „jak poprawić błąd w fakturze KSeF”.
+**Ruch:** bez nowego odczytu od 08:55 (24 h 96 ludzi, 7 dni 549).
+**Dowód:** commit 8d6ea65e, produkcja 200 ze zmianą, znaki 7658 przed i po, IndexNow 2 z 3 punktów; cykl/z3-indeksowanie-2026-12-06.log. Lokalny build nie działa (node_modules na /mnt/xpg), build zrobił Vercel.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 ponowić po północy CET, Z5 (od 12:40), Z7 i dalej wg godzin.
