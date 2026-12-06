@@ -13926,3 +13926,27 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** GSC Mapy witryn: Sukces, ostatni odczyt 5.12, 362 wykryte adresy, sitemap.xml na produkcji 362 (zgodne).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 (nie wcześniej niż 01:00 6.12), Z15 (04:40), Z16 (06:40).
+
+## 2026-12-06 00:45
+**Kanał:** brak (plan ruchu).
+**Co zrobione:** nic nie dowieziono: czekam na Z14 o 01:00 (6.12); Z15 od 04:40, Z16 od 06:40, wcześniej plan nie pozwala brać zadań.
+**Ruch:** ostatnia doba 803 odsłony, 316 osób; źródła: b2b-email (269), b2b (56), google-ads (26), m.facebook.com (16), youtube (9). Lejek 7 dni: 2503 sesji, 3 form_start, 0 wysłanych zapytań. Narzędzia: 3 uruchomienia w dobie. pomiar-kanalow.py nie znaleziono pod żadną ścieżką.
+**Dowód:** brak.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 (od 01:00), Z15 (04:40), Z16 (06:40).
+
+## 2026-12-06 02:46
+**Kanał:** brak (plan ruchu, Z14).
+**Co zrobione:** nic nie dowieziono: `gsc_seria.sh` dla /numer-ksef, /n8n i /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen dał trzy razy „limit dnia" (0 przyjętych próśb), więc Z14 oznaczone [!].
+**Ruch:** ostatnia doba 803 odsłony, 316 osób (b2b-email 269, b2b 56, google-ads 26, m.facebook.com 16, youtube 9), dane z raportu 00:45; w tym przebiegu bez nowego odczytu.
+**Dowód:** log gsc_seria 02:43:57, 02:44:41, 02:45:25, wszystkie strony „znajduje się w Google"; plan: Z14 [!]. Indeks bez nowego odczytu (ostatni 209 / 437).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 (od 04:40), Z16 (od 06:40). Prośby o indeksowanie ponowić po 09:00 CET, gdy limit GSC się odnowi.
+
+## 2026-12-06 04:55
+**Kanał:** KSeF/narzędzia (plan ruchu, Z15, kalkulator ZUS).
+**Co zrobione:** w /narzedzia/kalkulator-zus wartości domyślne to teraz rok 2027 i Mały ZUS Plus, zgodnie z postem z 3.12, więc wynik (1423,98 zł miesięcznie) widać od razu po wejściu; tekst bez zmian.
+**Ruch:** ostatnia doba 803 odsłony, 316 osób (b2b-email 269, b2b 56, google-ads 26, m.facebook.com 16, youtube 9), dane z raportu 00:45; w tym przebiegu bez nowego odczytu.
+**Dowód:** commit c554a278, produkcja 200, telefon-test /tmp/telefon-1796528930150.png (zrzut czytelny, 0 błędów konsoli). Lokalny build niedostępny (node_modules to martwe dowiązanie), build zrobił Vercel. IndexNow: „brak adresów zmienionych", nic nie wysłano.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (od 06:40). Prośby GSC z Z14 ponowić po 09:00 CET.
