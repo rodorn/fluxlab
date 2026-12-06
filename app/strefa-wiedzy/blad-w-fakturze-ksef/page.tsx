@@ -69,8 +69,8 @@ export default function BladWFakturzeKsefArticle() {
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="mt-4 h1-artykulu">Błąd w fakturze w KSeF</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Faktury przyjętej przez KSeF nie da się edytować ani usunąć.
-              Poprawia ją sprzedawca, a sposób zależy od rodzaju błędu.
+              Błąd w fakturze z numerem KSeF poprawiasz korektą, bo edycja i
+              usunięcie są niemożliwe. Odrzucony plik wyślij od nowa.
             </p>
           </div>
         </section>
