@@ -28,20 +28,6 @@ import SwiatloFraktal from "@/components/SwiatloFraktal";
 // FluxCRM jako produkt flagowy, katalog małych usług jako wejście.
 const OFERTA = [
   {
-    href: "/automatyzacja-leadow-crm",
-    nazwa: nazwaFilaru("/automatyzacja-leadow-crm"),
-    cena: "od 900 zł",
-    opis: "Jeden proces od początku do końca: dokumenty, raporty, KSeF, połączenie CRM z ERP.",
-    punkty: [
-      "pierwszy krok: 900 / 1 200 / 1 500 zł w 5 dni, cała ścieżka od 2 500 zł",
-      "integracje przez API",
-      "cena z góry, bez rozliczania godzin",
-    ],
-    cta: "Zobacz automatyzacje",
-    ikona: "automatyzacje" as NazwaIlustracji,
-    wyrozniona: true,
-  },
-  {
     href: "/strony-www",
     nazwa: nazwaFilaru("/strony-www"),
     cena: "naprawa od 150 zł",
@@ -54,6 +40,20 @@ const OFERTA = [
     ],
     cta: "Zobacz strony",
     ikona: "strony" as NazwaIlustracji,
+    wyrozniona: true,
+  },
+  {
+    href: "/automatyzacja-leadow-crm",
+    nazwa: nazwaFilaru("/automatyzacja-leadow-crm"),
+    cena: "od 900 zł",
+    opis: "Jeden proces od początku do końca: dokumenty, raporty, KSeF, połączenie CRM z ERP.",
+    punkty: [
+      "pierwszy krok: 900 / 1 200 / 1 500 zł w 5 dni, cała ścieżka od 2 500 zł",
+      "integracje przez API",
+      "cena z góry, bez rozliczania godzin",
+    ],
+    cta: "Zobacz automatyzacje",
+    ikona: "automatyzacje" as NazwaIlustracji,
   },
   {
     href: "/wlasny-crm",
@@ -170,8 +170,8 @@ export default function Home() {
           <WitajPonownie />
           <EtykietaNocna />
           <NaglowekSklada
-            tekst={"Strony internetowe i\u00a0narzędzia dla firm"}
-            wyroznione={["dla", "firm"]}
+            tekst={"Strona, która przynosi zapytania"}
+            wyroznione={["przynosi", "zapytania"]}
           />
           <PodtytulZrodlo />
           <div data-poza-reklama="" className="animate-fade-up-1 mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
@@ -183,14 +183,14 @@ export default function Home() {
               Wycena w godzinę, 0 zł
             </a>
             <a
-              href="#handlowiec"
+              href="/strony-www"
               className="btn-secondary btn-lg w-full sm:w-60"
             >
-              Dobierz usługi
+              Zobacz ceny stron
             </a>
           </div>
           <p data-poza-reklama="" className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60">
-            0 zł, cena i termin w godzinę
+            Landing od 790 zł, naprawa obecnej strony od 150 zł
           </p>
           <FormularzKrotki formId="krotki_home" />
           <HeroNic />
