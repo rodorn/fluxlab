@@ -260,6 +260,17 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
             </ul>
           )}
 
+          {dalej && wynik.status === "znaleziony" && (
+            <p className="mt-4 text-sm">
+              <a
+                href="/sprawdz-kontrahenta?utm_source=narzedzie&utm_campaign=sprawdzenie-nip"
+                className="font-semibold text-accent underline underline-offset-2"
+              >
+                Płacisz tej firmie? Sprawdź ją przed przelewem
+              </a>
+            </p>
+          )}
+
           {dalej && (
             <p className="mt-4 text-sm">
               <a
@@ -281,8 +292,8 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
 
             {leadStan === "ok" ? (
               <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                Mamy zgłoszenie. Odpiszemy na {email} z pełnym raportem
-                w godzinę.
+                Mamy zgłoszenie. Odpiszemy na {email} z pełnym raportem w
+                godzinę.
               </p>
             ) : (
               <form data-kontaktowy onSubmit={zamowRaport} className="mt-4">
