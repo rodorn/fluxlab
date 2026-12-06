@@ -13950,3 +13950,10 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit c554a278, produkcja 200, telefon-test /tmp/telefon-1796528930150.png (zrzut czytelny, 0 błędów konsoli). Lokalny build niedostępny (node_modules to martwe dowiązanie), build zrobił Vercel. IndexNow: „brak adresów zmienionych", nic nie wysłano.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (od 06:40). Prośby GSC z Z14 ponowić po 09:00 CET.
+
+## Strategia dobowa 2026-12-06
+**Wynik doby:** ludzie 24 h 89 (pary 52), 7 dni 555 (przed dobą 58 i 536); `raport_ruchu.py` 828 odsłon / 329 osób w 24 h, 7 111 / 2 506 w 7 dni (ok. 80% to piksele b2b). Źródła 24 h: bez odsyłacza 66, b2b 9, google-ads 8, google 3, facebook 3. 7 dni: google 52, chatgpt 30, facebook ok. 42, bing 4, LinkedIn 0, X 0. GSC 3 miesiące: 267 kliknięć, 13,5 tys. wyświetleń, CTR 2%, poz. 15,8 (255 / 12,6 tys. dobę wcześniej). Lejek 7 dni: 3 form_start → 0 zapytań; Resend: bez outreachu, 22 testy formularzy dostarczone; Zoho: 0 odpowiedzi na outreach.
+**Plan:** 16 zadań (Z1-Z16, 6.12 08:40 → 7.12 08:40, bez maili). Godziny dostaje GSC (nowa pula próśb o indeksowanie, dwóch kandydatów, skrócenie najdłuższej strony), chatgpt (pomiar skutku), Facebook (temat dla FL_meta: faktura RR), Bing (pierwszy odczyt cytowań), narzędzie /sprawdzenie-nip.
+**Trzy najważniejsze na dziś:** Z2 i Z4-Z5 (GSC: dwóch kandydatów i poprawka pierwszego akapitu), Z3 (nowa pula próśb GSC po 09:00 CET dla stron z 5.12), Z10 (temat o fakturze RR dla Facebooka, najmocniejszego kanału naturalnego).
+**Uwaga na poniedziałek 7.12:** wpis „Artykuł z kalendarza” (07.12) jest duplikatem /strefa-wiedzy/numer-ksef-w-przelewie; Z15 przygotowuje brief z nowym kątem, artykuł wykona plan z 7.12.
+**Dla Pawła:** nic.
