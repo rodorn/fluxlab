@@ -120,7 +120,9 @@ export default function RootLayout({
     <html lang="pl" suppressHydrationWarning>
       <head>
         <style>
-          {"html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}"}
+          {
+            "html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}@media (max-width:767px){html[data-reklama] .cookie-consent{top:.5rem;bottom:auto;z-index:60}}"
+          }
         </style>
         <script
           dangerouslySetInnerHTML={{
