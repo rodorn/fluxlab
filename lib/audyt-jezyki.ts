@@ -309,7 +309,9 @@ function bezOpinii(html: string): string {
   return wynik;
 }
 
-export function analizujJezyk(html: string): AnalizaJezyka {
+export function analizujJezyk(surowy: string): AnalizaJezyka {
+  // Opinie klientów (np. z Google po angielsku) to nie tłumaczenie strony.
+  const html = bezOpinii(surowy);
   const lang =
     html
       .match(/<html[^>]*\blang\s*=\s*["']?([a-zA-Z]{2,3})/i)?.[1]
@@ -577,7 +579,7 @@ export async function zbadajWersje(
     // Trafiliśmy na wersję polską: pomijamy ją zamiast raportować jej własny
     // język jako niedokończone tłumaczenie.
     if (lang && /^pl/i.test(lang)) return;
-    const bloki = blokiTekstu(html);
+    const bloki = blokiTekstu(bezOpinii(html));
     const polskie = bloki
       .map((b) => ({ tekst: b.slice(0, 160), trafienia: polskiBlok(b) }))
       .filter((b) => b.trafienia.length);
