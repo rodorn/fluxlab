@@ -73,9 +73,8 @@ export default function OznaczenieFpFakturaDoParagonuKsefArticle() {
               Oznaczenie FP: faktura do paragonu w KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Gdy klient prosi o fakturę po zakupie na kasie, faktura w KSeF
-              musi nieść oznaczenie FP. Dzięki niemu sprzedaż nie liczy się
-              dwa razy.
+              Oznaczenie FP to znacznik w KSeF na fakturze wystawionej do
+              paragonu z kasy. Dzięki niemu sprzedaż nie liczy się dwa razy.
             </p>
           </div>
         </section>
