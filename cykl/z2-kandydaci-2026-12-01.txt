@@ -1,0 +1,14 @@
+Z2 kandydaci do akapitu, odczyt GSC 1.12.2026 08:50 (filtr strony, zakładka Zapytania; okres w UI nie potwierdzony tekstem, więc traktować jako ok. 28 dni z zastrzeżeniem). Wyłączone strony zmieniane 21-30.11: /czy-firma-ma-adres-do-e-doreczen, /numer-ksef, /kiedy-odliczyc-vat-z-faktury-ksef (ostatnie zmiany biala-lista i kalkulator: 11-12.11, więc wolne).
+Uwaga: /kiedy-odliczyc-vat... ma 1 062 wyświetleń, ale GSC ujawnia tylko 4 zapytania po 1 wyświetleniu (reszta ukryta), brak podstawy do pary.
+
+PARA 1
+Zapytanie: "biała lista vat api" (+ "wykaz podatników vat api" 4 wyśw. poz. 6,3; "api mf" 4 wyśw. poz. 7,0)
+Strona: /strefa-wiedzy/biala-lista-vat-nowe-api
+Wyświetlenia: 16 (razem z pokrewnymi 24), pozycja 6,6, kliknięcia 0
+Brakująca odpowiedź: pierwszy akapit mówi, że adres się zmienił i że stary działa do 1.12.2026, ale nie podaje wprost nowego adresu API ani tego, że stary przestaje działać dziś (1.12). Dopisać 2 zdania: nowy adres (wl-api.mf.gov.pl, zweryfikować w treści strony przed wpisaniem) i że od 2.12 zapytania na stary adres przestają działać.
+
+PARA 2
+Zapytanie: "kalkulator jdg 2026" (+ "kalkulator jdg" 7 wyśw. poz. 19,1)
+Strona: /kalkulator-podatkowy
+Wyświetlenia: 7 (razem z pokrewnymi 14), pozycja 16,9, kliknięcia 0
+Brakująca odpowiedź: akapit mówi, co zwykle wygrywa, ale nie podaje progów 2026 (stawki ryczałtu, 12% i 32% skali, 19% liniowy, minimalna składka zdrowotna). Dopisać 2 zdania z konkretnymi stawkami 2026 zgodnymi z sekcją "Aktualne stawki i progi 2026" na stronie.

@@ -1,0 +1,9 @@
+# Z13 31.10.2026 20:50, kandydat na kamień 1.11
+kandydat: https://fluxlab.pl/strefa-wiedzy/proforma-ksef (0 klik. / 39 wyśw. / poz. 5,8 w 28 dni)
+Filtr z gsc-strony-2026-10-31.txt (23-29.10): poz. <= 8, >= 20 wyśw., <= 1 klik.: 8 stron.
+Odpadły: /numer-ksef 1/56/8,0 i /ksef-2027 1/37/5,8 (embargo, cudza zmiana), /strefa-wiedzy/numeracja-faktur-ksef-2027 0/68/6,8 (embargo), /pobierz/checklista-forma-opodatkowania-2027.pdf 0/47/6,9 (PDF), /strefa-wiedzy/faktura-wewnetrzna-ksef 0/43/4,7 (Z2), /strefa-wiedzy/automatyzacja-vs-zatrudnienie 0/23/2,3 (embargo do 5.11), /strefa-wiedzy/faktura-vat-rr-ksef 0/20/7,5 (embargo do 6.11).
+Kandydat 7 dni: 0 klik. / 29 wyśw. / poz. 6,0; ostatnia zmiana page.tsx 21.10 09:54 (943bcbf8).
+GSC filtr strony 28 dni (2-29.10): 0 klik. / 39 wyśw. / CTR 0% / poz. 5,8. Widoczne zapytania (1, 38 z 39 wyśw. zanonimizowane):
+  czy proformy idą do ksef 0/1 poz. 1,0
+Produkcja: title "Proforma a KSeF: czy wystawiać ją w KSeF | Fluxlab"; H1 "Proforma a KSeF: czy wystawiać ją w systemie"; description "Proformy nie wystawiasz w KSeF, bo w rozumieniu ustawy o VAT nie jest fakturą. Wysyłasz ją PDF-em jak dotąd, a fakturę wystawiasz w KSeF po zapłacie."
+Uwaga dla stratega: jedyne widoczne zapytanie stoi na poz. 1 i description już zaczyna się od odpowiedzi (ocena Z5 30.10: pasuje, bez zmiany). Bez widocznych fraz brak podstawy do konkretnej zmiany; jedyna ruchoma rzecz to title z powtórzonym „KSeF" (np. „Proforma a KSeF: czy proformy idą do KSeF"), słaba przesłanka przy 1 wyświetleniu frazy.

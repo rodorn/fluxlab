@@ -1,0 +1,36 @@
+Z8, uruchomienia narzędzi, 7 dni do 2026-12-02 14:50 (źródło: ruch.sqlite przez raport_ruchu.pobierz, bez botów)
+Uwaga: form_start dotyczy formularza kontaktowego (na narzędziach 0 wszędzie), narzedzie_start to uruchomienie narzędzia.
+
+sciezka | sesje | widok_narzedzia | narzedzie_start | form_start | wyniki audytu | pobranie
+/wdrozenie-n8n-cena | 15 | 7 | 1 | 0 | 0 | 0
+/strony-www | 13 | 8 | 0 | 1 | 0 | 0
+/tansze-automatyzacje | 8 | 5 | 0 | 1 | 0 | 0
+/audyt-strony | 3 | 3 | 1 | 0 | 2 | 0
+/demo/rezerwacje-wycieczek | 3 | 3 | 2 | 0 | 0 | 0
+/czat-ai-na-strone | 2 | 2 | 1 | 0 | 0 | 0
+/pobierz/ebook-ksef-2027-w-firmie.pdf | 1 | 0 | 0 | 0 | 0 | 4
+/sprawdzenie-nip | 3 | 3 | 1 | 0 | 0 | 0
+/pobierz/checklista-forma-opodatkowania-2027.pdf | 1 | 0 | 0 | 0 | 0 | 3
+/pobierz/poradnik-seo-mala-firma.pdf | 1 | 0 | 0 | 0 | 0 | 3
+/czarne-listy | 3 | 3 | 0 | 0 | 0 | 0
+/audyt-poczty | 3 | 3 | 0 | 0 | 0 | 0
+/kalkulator-wyceny | 1 | 1 | 1 | 0 | 0 | 0
+/embed/newsletter | 2 | 2 | 0 | 0 | 0 | 0
+/produkty | 2 | 2 | 0 | 0 | 0 | 0
+/numer-ksef | 2 | 2 | 0 | 0 | 0 | 0
+/ocena-leada-ai | 2 | 2 | 0 | 0 | 0 | 0
+/pobierz/arkusz-automatyzacja-czy-etat.pdf | 1 | 0 | 0 | 0 | 0 | 2
+/pobierz/schemat-integracji-crm-erp.pdf | 1 | 0 | 0 | 0 | 0 | 2
+/pobierz/checklista-ksef-2027.pdf | 1 | 0 | 0 | 0 | 0 | 2
+/narzedzia/kalkulator-zus | 1 | 1 | 1 | 0 | 0 | 0
+/sprawdz-kontrahenta | 2 | 2 | 0 | 0 | 0 | 0
+/widocznosc-w-ai | 1 | 1 | 0 | 0 | 0 | 0
+/automatyzacja-dla-biur-rachunkowych | 1 | 1 | 0 | 0 | 0 | 0
+/czujka-rejestrowa | 1 | 1 | 0 | 0 | 0 | 0
+/pobierz/checklista-koniec-roku-jdg.pdf | 1 | 0 | 0 | 0 | 0 | 1
+/embed/landing | 1 | 1 | 0 | 0 | 0 | 0
+
+Uruchomienia (narzedzie_start) razem: 9 w 7 dni, z czego audyt-strony 1 (+2 wyniki audytu), demo/rezerwacje-wycieczek 2, pozostałe po 1: sprawdzenie-nip, kalkulator-wyceny, kalkulator-zus, czat-ai-na-strone, wdrozenie-n8n-cena, strona główna.
+Widoków narzędzi bez uruchomienia: czarne-listy 3, audyt-poczty 3, numer-ksef 2, ocena-leada-ai 2, sprawdz-kontrahenta 2.
+
+KANDYDAT NA ULEPSZENIE (plan 3.12): /audyt-strony, jedyne narzędzie z uruchomieniem i wynikiem (2 wyniki audytu) przy 0 form_start, czyli wynik nie prowadzi do kontaktu. Dodać pod wynikiem jedno CTA z konkretem z raportu. Drugi w kolejce: /czarne-listy i /audyt-poczty (3 widoki, 0 uruchomień).

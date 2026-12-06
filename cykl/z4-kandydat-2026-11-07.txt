@@ -1,0 +1,14 @@
+Z4 kandydat Z14: /wdrozenie-n8n-cena (2026-11-07)
+GSC 23-29.10: 57 wyświetleń, pozycja 8,7, 0 kliknięć. Zapytania: "wdrożenie n8n" 10 wyśw. poz. 12,6; "n8n cena" 8 poz. 9,8; "n8n ile kosztuje" 6 poz. 8,8; "wdrożenia n8n" 6 poz. 9,3.
+
+OBECNE (produkcja, curl 7.11 10:45)
+title (44): Ile kosztuje n8n? Wdrożenie i cena | Fluxlab
+description (131): Ile kosztuje n8n: licencja 0 zł, serwer 30 do 90 zł miesięcznie, praca od 790 zł za przepływ, opieka 190 zł. Policz w kalkulatorze.
+H1: Ile kosztuje wdrożenie n8n
+
+PROPOZYCJA
+title (48): Wdrożenie n8n: ile kosztuje, od 790 zł | Fluxlab
+description (146): Wdrożenie n8n: licencja 0 zł, serwer 30 do 90 zł miesięcznie, praca od 790 zł za przepływ, opieka 190 zł miesięcznie. Policz koszt w kalkulatorze.
+H1: bez zmian.
+
+Ceny z app/wdrozenie-n8n-cena/page.tsx: linia 8 (0 zł, 30 do 90 zł, 790 zł, 190 zł), 49 (790 zł za przepływ), 53 (190 zł miesięcznie). Żadna liczba nowa.

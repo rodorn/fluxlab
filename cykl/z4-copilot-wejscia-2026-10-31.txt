@@ -1,0 +1,20 @@
+Z4 31.10.2026 11:50, licznik ruchu 30 dni (od 1.10), po bez_botow i odsiewie par/serii z pomiar-kanalow.py
+Odsyłacz copilot.microsoft.com: 0 sesji. bing.com / www.bing.com: 12 sesji.
+
+  2026-10-12 08:51 www.bing.com / 1  
+  2026-10-12 14:13 www.bing.com /sprawdzenie-nip 1 uruchomiono_skan CYT
+  2026-10-15 09:15 bing.com / 1  
+  2026-10-15 09:19 bing.com / 1  
+  2026-10-15 14:48 www.bing.com /kalkulator-podatkowy 1  CYT
+  2026-10-20 03:59 www.bing.com /sprawdzenie-nip 1 uruchomiono_skan CYT
+  2026-10-22 17:40 www.bing.com / 2 audyt_uruchomiony,audyt_wynik_slaby 
+  2026-10-26 08:06 www.bing.com / 1  
+  2026-10-29 20:33 www.bing.com /sprawdzenie-nip 1  CYT
+  2026-10-30 08:38 www.bing.com /sprawdzenie-nip 1 uruchomiono_skan CYT
+  2026-10-30 12:21 www.bing.com /kalkulator-podatkowy 1  CYT
+  2026-10-30 13:35 www.bing.com /sprawdzenie-nip 1 uruchomiono_skan CYT
+
+Na strony cytowane przez Copilota (lista 30 dni z z19): 7 sesji (/sprawdzenie-nip 5, /kalkulator-podatkowy 2), 4 z uruchomieniem skanu.
+Na inne strony: 5 (wszystkie /).
+Na 3 strony cytowane 28.10 (ryczalt-czy-liniowy 9, jak-zautomatyzowac-raportowanie 4, automatyzacja-raportowania 3): 0 sesji.
+Wniosek: odsyłacz bing.com nie odróżnia Copilota od wyszukiwarki; rekord 16 cytowań 28.10 nie dał ani jednego wejścia na cytowane strony, wejścia z Binga to /sprawdzenie-nip i kalkulator (wyszukiwarka narzędzi).

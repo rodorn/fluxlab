@@ -1,0 +1,39 @@
+# Z13 30.11.2026 21:00, szkic na kamień 07.12 (zadanie [K] z planu 7.12)
+
+Temat kalendarza: „Numer KSeF w przelewie od 2027”. Strona /strefa-wiedzy/numer-ksef-w-przelewie i narzędzie /numer-ksef już istnieją (ostatnia zmiana 27.11, 5a1af24e), więc kąt z uwagi w kalendarzu:
+numer KSeF na przelewie, gdy faktury płaci księgowość albo bank firmowy: skąd wziąć numer z faktury i co wpisać przy płatności zbiorczej.
+
+## Zapytania GSC, 28 dni (1-28.11), wyświetlenia / pozycja, 0 kliknięć
+numer ksef faktury 15 / 63,6
+jak sprawdzić firmę przed przelewem 19 / 12,8 (nie ten temat)
+sprawdz numer ksef 5 / 6,6
+numer ksef w przelewie od kiedy 5 / 17,8
+numer ksef w przelewie 3 / 25,0
+numer ksef w tytule przelewu 2 / 13,5
+numer ksef na przelewie 1 / 10,0
+nr ksef na przelewie 1 / 18,0
+przelewy z numerem ksef 1 / 19,0
+numer ksef w przelewach 1 / 8,0
+ksef przelewy 1 / 21,0
+Razem ok. 30 wyświetleń fraz „numer ksef + przelew”, pozycje 7-25: strona istnieje, ale nie jest w pierwszej dziesiątce; nowy wpis ma odpowiadać na „kto i skąd bierze numer”, nie powtarzać „od kiedy”.
+
+## Proponowany tytuł
+Numer KSeF w przelewie: skąd go wziąć, gdy płaci księgowość
+
+## Odpowiedź (4 zdania, do pierwszego akapitu)
+Od 1 stycznia 2027 nabywca będący czynnym podatnikiem VAT, który płaci przelewem za fakturę z KSeF innemu czynnemu podatnikowi VAT, podaje w tytule przelewu numer KSeF faktury. Numer nadaje KSeF po przyjęciu faktury i zwraca go w UPO, a w pliku XML go nie ma, więc księgowość bierze go z KSeF albo z programu, nie z PDF-a. Przy jednej płatności za kilka faktur jednego sprzedawcy zamiast kilku numerów można podać zbiorczy identyfikator (od dwóch faktur, do 500 numerów w identyfikatorze). Decyzja, czy płacisz pojedynczo, czy zbiorczo, należy do podatnika.
+
+## Fakty i źródła
+- gov.pl, https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/numer-ksef-i-zbiorczy-identyfikator/ (odczyt 30.11): od 1.01.2027 obowiązek dotyczy zapłaty za faktury ustrukturyzowane i wystawione offline (niedostępność KSeF, offline24) na rzecz innego czynnego podatnika VAT, poleceniem przelewu lub innym instrumentem z tytułem transferu; dotyczy też wystawcy przy poleceniu zapłaty i podatników innych niż nabywca, którzy płacą za jego faktury; MPP także.
+- Wyjątek: faktury wystawione w trybie awaryjnym oraz offline, które nie zostały wprowadzone do systemu w związku z ogłoszoną awarią.
+- Identyfikator zbiorczy: co najmniej dwie faktury, ten sam sprzedawca (nabywcy mogą być różni), do 500 numerów (w Aplikacji Podatnika KSeF 50), można dodać kwotę, walutę i opis do 512 znaków, przydatne przy płatnościach częściowych.
+- lib/terminy-ksef.ts: KONIEC_PRZEJSCIOWYCH = 2027-01-01, ten sam dzień co koniec limitu 10 tys. zł.
+- art. 108g ustawy o VAT; liczy się dzień płatności, nie wystawienia (istniejąca strona numer-ksef-w-przelewie, FAQ).
+
+## Struktura wpisu (krótko, FAQ max 4)
+1. Odpowiedź w 4 zdaniach (wyżej).
+2. Skąd księgowość weźmie numer: UPO, lista faktur w KSeF, program; PDF bez numeru nie wystarczy.
+3. Płatność zbiorcza: kiedy identyfikator zbiorczy zamiast listy numerów, limit pola tytułu.
+4. Linki: /numer-ksef (sprawdzenie numeru, suma kontrolna), /strefa-wiedzy/numer-ksef-w-przelewie (od kiedy i kto).
+FAQ: Skąd mam numer KSeF, jeśli dostałem PDF? / Czy mogę zapłacić kilka faktur jednym przelewem? / Czy karta i BLIK też wymagają numeru? (nie: obowiązek dotyczy instrumentów z tytułem transferu; weryfikować przed publikacją) / Co przy fakturze offline?
+Przed publikacją: git log -3 dla obu istniejących stron, link do nowego wpisu z numer-ksef-w-przelewie, brak CRM w treści (bramka 11.11).

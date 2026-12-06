@@ -1,0 +1,10 @@
+Lejek HAJS METRICS (zrodlo=hajsmetrics, kampania=partner), 7 dni do 5.11 08:50, jedno zapytanie do ruch.sqlite
+Wszystkie wejścia od 4.11 10:41 (wcześniej 0). Sesje: 19, w tym 4 salwa 4.11 12:04:06-08 (bez odsyłacza, 1 odsłona) = 15 ludzi.
+Strona wejścia: /kalkulator-podatkowy 13, / 1, /hajs 1.
+Uruchomienia kalkulatora (uruchomiono_kalkulator_podatkowy): 5 zdarzeń w 3 sesjach z 15 (20%).
+klik_po_wyniku: 0. form_start: 0. lead_*: 0.
+Sesje z 1 odsłoną: 8 z 15; 7 ma 2 lub więcej odsłon, ale 5 z nich to ponowne wejście na kalkulator.
+Następna strona po kalkulatorze: /kontakt 1 (4yflx4qt, 8 s, potem / i koniec), /automatyzacja-procesow-biznesowych 1 (odoeem70, 12 s, z utm youtube).
+Powroty: 4 sesje wróciły na kalkulator po 10 min do 3 h (6s4k7w7e, jq3ce42m, uo4t7kqq, v3xi6q3b), bez kliknięcia dalej.
+Urządzenia: komputer 14 (macOS 7, Windows 7), iOS Safari 1 (wejście na /hajs, 1 odsłona, flaga telefon=0). Telefon: 0.
+Wniosek: odpada się przed uruchomieniem (12 z 15 nie liczy) i po wyniku (0 kliknięć dalej, 0 formularzy).

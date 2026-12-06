@@ -1,0 +1,8 @@
+Z10 30.11 18:50: b2b / b2b-firmy, 7 dni (23-30.11), licznik na VPS.
+Sesje przed odsiewem 141, odsiane przez pomiar-kanalow.py 50 (31 z nich z aktywny_10s, 18 pustych: jedna odsłona), po odsiewie 91.
+Po odsiewie 91 sesji: aktywny_10s 72 (79%), aktywny_30s 48, przewiniecie_50 20, widok_formularza 9, zgoda_tak 12, druga strona 13, form_start 1, lead 0.
+Wejście zawsze na / (141 z 141). Przeglądarki (przed odsiewem): Chrome Windows 72, bez nazwy 41, Firefox Windows 11, Safari iOS 6, Edge 4, Android 4.
+Godziny: 6-11 rano 100 z 141 (dni robocze), reszta rozproszona; sekundy i minuty wejść bez stałej wartości (najczęstsza 10 z 141), więc nie ma serii o stałej minucie.
+Dni: 24.11 3, 25.11 4, 26.11 14, 27.11 40, 28.11 19, 29.11 31, 30.11 30.
+Werdykt: LUDZIE. Skanery już wycina istniejący odsiew (puste sesje z 1 odsłoną, salwy), nowa reguła niepotrzebna; pomiar-kanalow.py bez zmian.
+Luka: 9 widzi formularz, 1 zaczyna, 0 wysyła. Ruch z katalogu firm czyta stronę główną i wychodzi; strona główna ma jedno wejście i nie prowadzi do narzędzi.

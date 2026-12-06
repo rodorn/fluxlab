@@ -1,0 +1,15 @@
+Z3 kandydat Z13: /strefa-wiedzy/faktura-wewnetrzna-ksef (2026-11-07)
+GSC 23-29.10: 43 wyświetlenia, pozycja 4,7, 0 kliknięć; 1 wejście z Google w 7 dni.
+
+OBECNE (produkcja, curl 7.11 10:45)
+title (51): Faktura wewnętrzna a KSeF: czy ją wysyłać | Fluxlab
+description (138): Faktury wewnętrznej nie wystawiasz w KSeF. Od 2014 roku nie jest fakturą w rozumieniu ustawy o VAT, tylko dokumentem dla Twojej ewidencji.
+H1: Faktura wewnętrzna a KSeF: czy ją wysyłać
+Pierwszy akapit: Nie. KSeF przyjmuje tylko faktury, a faktura wewnętrzna nią nie jest. Zostaje w Twoim programie jako dokument do ewidencji VAT.
+
+PROPOZYCJA
+title (52): Czy fakturę wewnętrzną wysyła się do KSeF? | Fluxlab
+description (143): Czy fakturę wewnętrzną wysyła się do KSeF? Nie, od 2014 roku nie jest fakturą w rozumieniu ustawy o VAT, zostaje w ewidencji jako dokument WEW.
+H1: bez zmian.
+
+Fakty sprawdzone w treści strony: "Nie", 2014 rok, "nie jest fakturą", typ WEW w ewidencji (akapit 3). Teza bez zmian.

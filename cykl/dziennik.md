@@ -13999,3 +13999,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit fd3a1f77, produkcja 200 ze zmianą, znaki 7609 → 7583, IndexNow 2 z 3 punktów. Lokalny build nie działa (node_modules na /mnt/xpg), buduje Vercel; spojnosc.mjs zgłasza tylko istniejące 2 wartości spoza skali w WizytowkaPodglad.tsx.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z3 ponowić po północy CET, Z6 (od 12:40, chatgpt), Z7 i dalej wg godzin.
+
+## 2026-12-06 13:10
+**Kanał:** widoczność w asystentach AI (Z6, pomiar).
+**Co zrobione:** pomiar chatgpt po zmianach z 5.12, zapis w cykl/z6-chatgpt-2026-12-06.txt.
+**Ruch:** chatgpt 7 dni: 30 sesji (/wlasny-crm 13, /n8n 12), 1,53 odsł./sesję wobec 1,0-1,1 przed, form_start 1, uruchomień skanu 2, wyjść w 0 s 10 z 30. Okno 7 dni obejmuje też dni sprzed zmian i n=30, więc bez wniosku.
+**Dowód:** cykl/z6-chatgpt-2026-12-06.txt.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 po północy CET, Z7 (od 14:40) i dalej wg godzin.

@@ -1,0 +1,14 @@
+== useme.com: sesji 10, mediana czasu 50 s, mediana odsłon 1.0, form_start 0
+    8  /realizacje
+    2  /audyt-strony
+== www.google.com: sesji 56, mediana czasu 39 s, mediana odsłon 1.0, form_start 2
+   18  /strefa-wiedzy/biala-lista-vat-nowe-api
+   12  /
+   11  /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen
+    2  /numer-ksef
+    2  /strefa-wiedzy/gutschrift-ksef
+    2  /kontakt
+    1  /jak-pracuje
+    1  /narzedzia/kalkulator-zus
+
+Wniosek: godziny dostaje google (56 sesji, wejścia na biala-lista-vat-nowe-api 18 i czy-firma-ma-adres-do-e-doreczen 11, 2 form_start); useme.com to 10 sesji prawie wyłącznie na /realizacje, 0 form_start.

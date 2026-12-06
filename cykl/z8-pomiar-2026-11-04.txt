@@ -1,0 +1,348 @@
+# Pomiar kanałów, 2026-11-04 14:44
+
+## Odsiew, 24 h: ludzie 53, pary 5, serie testowe 0, salwy 33 (Chrome Windows 33, z odsyłaczem 0)
+## Wyjścia do grupy KSeF, 24 h: 0
+
+## Odsiew, 7 dni: ludzie 176, pary 29, serie testowe 0, salwy 37 (Chrome Windows 35, z odsyłaczem 0)
+## Wyjścia do grupy KSeF, 7 dni: 5, facebook 5
+
+## Źródła, 24 h: 53 sesji, 71 odsłon
+  (bez odsyłacza)                             34
+  www.google.com                               8
+  hajsmetrics                                  7
+  t.co                                         2
+  m.facebook.com                               1
+  x                                            1
+
+## Źródła, 7 dni: 176 sesji, 236 odsłon
+  (bez odsyłacza)                             88
+  www.google.com                              31
+  b2b                                         16
+  instagram                                    9
+  www.bing.com                                 8
+  hajsmetrics                                  7
+  duckduckgo.com                               5
+  x                                            5
+  m.facebook.com                               4
+  com.linkedin.android                         2
+  t.co                                         2
+  www.facebook.com                             1
+  www.fluxlab.pl                               1
+  youtube                                      1
+  scriblihelp.com                              1
+  chatgpt.com                                  1
+  narzedzie                                    1
+
+## Kampanie utm, 7 dni (sesje)
+  b2b / b2b-firmy                             16
+  hajsmetrics / partner                        7
+  instagram / wrzutki-o                        5
+  instagram / wrzutki-a                        2
+  instagram / bank-pytan                       1
+  youtube / film                               1
+  narzedzie / numer-ksef                       1
+
+## Zdarzenia, 7 dni (uruchomienia narzędzi, lead_*, klik_po_wyniku)
+  klik_maila  /mail/a895f71ac8?cel=/          29
+  pobranie  /pobierz/checklista-ksef-2027.pdf    12
+  otwarcie_maila  /mail/144429db12            10
+  uruchomiono_skan  /sprawdzenie-nip           9
+  otwarcie_maila  /mail/769203a55c             8
+  otwarcie_maila  /mail/ac8845f393             7
+  otwarcie_maila  /mail/6cfc03675b             7
+  otwarcie_maila  /mail/1f87aca121             7
+  otwarcie_maila  /mail/c2a1783a73             6
+  otwarcie_maila  /mail/5c39e6cdc0             6
+  otwarcie_maila  /mail/989772b0a3             6
+  uruchomiono_numer_ksef  /numer-ksef          6
+  otwarcie_maila  /mail/f9acdd5f9d             6
+  otwarcie_maila  /mail/673784bdf6             6
+  otwarcie_maila  /mail/8a14f7f555             6
+  otwarcie_maila  /mail/93305d8f60             6
+  otwarcie_maila  /mail/25d8286e86             5
+  otwarcie_maila  /mail/ab9301d069             5
+  otwarcie_maila  /mail/6aadb49743             5
+  otwarcie_maila  /mail/cfdd0b4a3d             5
+  otwarcie_maila  /mail/1d1f856a57             5
+  otwarcie_maila  /mail/91726c0493             5
+  otwarcie_maila  /mail/e012fa9ae9             5
+  otwarcie_maila  /mail/6e62e051f3             5
+  uruchomiono_skan  /sprawdz-kontrahenta       4
+  otwarcie_maila  /mail/5342c852bb             4
+  otwarcie_maila  /mail/e32223ba41             4
+  otwarcie_maila  /mail/74e9198c38             4
+  uruchomiono_kalkulator_podatkowy  /kalkulator-podatkowy     4
+  otwarcie_maila  /mail/21055f366c             4
+  otwarcie_maila  /mail/5080d7bb0a             4
+  otwarcie_maila  /mail/6d1679a63b             4
+  otwarcie_maila  /mail/d1f0c749fd             4
+  otwarcie_maila  /mail/b780e61dfd             4
+  otwarcie_maila  /mail/6fd87dfaf8             4
+  otwarcie_maila  /mail/37c56b8220             4
+  otwarcie_maila  /mail/f689849fbe             3
+  czat_otwarty  /                              3
+  otwarcie_maila  /mail/3756f9315e             3
+  otwarcie_maila  /mail/667fa79870             3
+  otwarcie_maila  /mail/0ab6a0368d             3
+  otwarcie_maila  /mail/05c61209c7             3
+  otwarcie_maila  /mail/00f33cbfe4             3
+  otwarcie_maila  /mail/dfa1ec7f71             3
+  otwarcie_maila  /mail/b432633dba             3
+  otwarcie_maila  /mail/4743133562             3
+  otwarcie_maila  /mail/8e49e98e65             3
+  otwarcie_maila  /mail/269debe229             3
+  otwarcie_maila  /mail/36524c81f0             3
+  otwarcie_maila  /mail/0219db5d38             3
+  otwarcie_maila  /mail/e2018f4ba3             3
+  otwarcie_maila  /mail/ac25f6178e             3
+  otwarcie_maila  /mail/44418b3987             3
+  otwarcie_maila  /mail/248314100a             3
+  otwarcie_maila  /mail/228f19c55f             3
+  otwarcie_maila  /mail/b3fbd3144a             3
+  otwarcie_maila  /mail/33e4121be1             3
+  otwarcie_maila  /mail/43644e2a08             3
+  otwarcie_maila  /mail/6f23e2847e             3
+  otwarcie_maila  /mail/0abaf37ff0             2
+  otwarcie_maila  /mail/365698d84f             2
+  otwarcie_maila  /mail/a570419e72             2
+  otwarcie_maila  /mail/9de4443373             2
+  otwarcie_maila  /mail/a7306cf5bc             2
+  scena_leada  /                               2
+  otwarcie_maila  /mail/71cb21e746             2
+  otwarcie_maila  /mail/d7976d4aec             2
+  otwarcie_maila  /mail/b0080ffa9f             2
+  otwarcie_maila  /mail/108c0a3b42             2
+  otwarcie_maila  /mail/f9e889f8a0             2
+  otwarcie_maila  /mail/31c42a02e3             2
+  otwarcie_maila  /mail/38bbb291d9             2
+  otwarcie_maila  /mail/00f760b96f             2
+  otwarcie_maila  /mail/f5437a9408             2
+  otwarcie_maila  /mail/336f87ba82             2
+  otwarcie_maila  /mail/727fc9075e             2
+  audyt_uruchomiony  /audyt-strony             2
+  uruchomiono_numer_ksef_przyklad  /numer-ksef     2
+  audyt_rozwin_szybkosc  /audyt-strony         2
+  uruchomiono_skan  /widocznosc-w-ai           2
+  otwarcie_maila  /mail/a384d4e779             2
+  otwarcie_maila  /mail/1c0a258529             2
+  otwarcie_maila  /mail/20b196f737             2
+  otwarcie_maila  /mail/0c21de725b             2
+  otwarcie_maila  /mail/f16057b6a5             2
+  otwarcie_maila  /mail/8d5b330057             2
+  otwarcie_maila  /mail/49a8c7008d             2
+  otwarcie_maila  /mail/b1f2d9a6af             2
+  otwarcie_maila  /mail/fe1fc5a69d             2
+  otwarcie_maila  /mail/b5ceebea38             2
+  pobranie  /pobierz/checklista-forma-opodatkowania-2027.pdf     2
+  pobranie  /pobierz/poradnik-seo-mala-firma.pdf     2
+  pobranie  /pobierz/ebook-ksef-2027-w-firmie.pdf     2
+  otwarcie_maila  /mail/5b131e4a5e             2
+  otwarcie_maila  /mail/5c61fc09c9             2
+  otwarcie_maila  /mail/71d71701f2             2
+  otwarcie_maila  /mail/beb0b88b4c             2
+  otwarcie_maila  /mail/3d372a03ce             2
+  otwarcie_maila  /mail/12a812e8b4             2
+  otwarcie_maila  /mail/77d4f147df             2
+  otwarcie_maila  /mail/6b74a68021             2
+  otwarcie_maila  /mail/21af5e7b12             2
+  klik_maila  /mail/43644e2a08?cel=/           2
+  otwarcie_maila  /mail/602aacf78b             2
+  otwarcie_maila  /mail/e34e5a49e5             2
+  otwarcie_maila  /mail/4df32615c5             2
+  klik_maila  /mail/4df32615c5?cel=/           2
+  otwarcie_maila  /mail/395fb49e04             2
+  otwarcie_maila  /mail/c63dab190d             2
+  otwarcie_maila  /mail/3c125d9111             2
+  otwarcie_maila  /mail/44db425fd4             2
+  otwarcie_maila  /mail/300441760d             2
+  otwarcie_maila  /mail/ff7aac5c8e             2
+  otwarcie_maila  /mail/c7dcc42c7c             2
+  otwarcie_maila  /mail/c7e51fce99             2
+  otwarcie_maila  /mail/596c948546             2
+  otwarcie_maila  /mail/c2d4360f76             2
+  otwarcie_maila  /mail/106f66a7ea             2
+  otwarcie_maila  /mail/d94740ddaf             2
+  otwarcie_maila  /mail/56a09b9233             2
+  otwarcie_maila  /mail/2e7415815f             2
+  otwarcie_maila  /mail/449d72720c             2
+  otwarcie_maila  /mail/adb57d43ac             1
+  otwarcie_maila  /mail/8834ffa2c3             1
+  otwarcie_maila  /mail/4c63edcbbd             1
+  otwarcie_maila  /mail/08156486ef             1
+  otwarcie_maila  /mail/a66a96bd22             1
+  otwarcie_maila  /mail/b5a80746c2             1
+  klik_maila  /mail/ac8845f393?cel=/           1
+  klik_maila  /mail/4b4d08a3a8?cel=/           1
+  otwarcie_maila  /mail/776ef70133             1
+  otwarcie_maila  /mail/0da3560b5e             1
+  otwarcie_maila  /mail/faf2e7d22d             1
+  klik_maila  /mail/25d8286e86?cel=/           1
+  otwarcie_maila  /mail/44b743a7cb             1
+  otwarcie_maila  /mail/e0b7277d82             1
+  otwarcie_maila  /mail/15e4104a01             1
+  otwarcie_maila  /mail/6712ba8856             1
+  otwarcie_maila  /mail/460702b560             1
+  klik_maila  /mail/98d8c8e489?cel=/           1
+  otwarcie_maila  /mail/74e825597a             1
+  otwarcie_maila  /mail/7f7a1e970d             1
+  otwarcie_maila  /mail/6ff58e4164             1
+  otwarcie_maila  /mail/970431051a             1
+  otwarcie_maila  /mail/ed7f89ee15             1
+  czat_pytanie  /                              1
+  otwarcie_maila  /mail/09e13254ec             1
+  otwarcie_maila  /mail/8bc8090a23             1
+  otwarcie_maila  /mail/9a20981a86             1
+  otwarcie_maila  /mail/9e6cb8dc94             1
+  otwarcie_maila  /mail/0466c31722             1
+  otwarcie_maila  /mail/a5e54b24c7             1
+  otwarcie_maila  /mail/418d0a59d6             1
+  otwarcie_maila  /mail/1a595ded3d             1
+  otwarcie_maila  /mail/5fd39cef29             1
+  otwarcie_maila  /mail/e207aa94a2             1
+  otwarcie_maila  /mail/5c62bb9490             1
+  otwarcie_maila  /mail/afefd5daa2             1
+  otwarcie_maila  /mail/22cb797bad             1
+  otwarcie_maila  /mail/985e79b357             1
+  otwarcie_maila  /mail/4577f3309c             1
+  audyt_wynik_sredni  /audyt-strony            1
+  klik_po_wyniku  /audyt-strony                1
+  otwarcie_maila  /mail/ae2fc96ba9             1
+  otwarcie_maila  /mail/33b84b288e             1
+  audyt_wynik_dobry  /audyt-strony             1
+  audyt_rozwin_metodyka  /audyt-strony         1
+  wynik_zielony  /widocznosc-w-ai              1
+  wynik_zolty  /widocznosc-w-ai                1
+  otwarcie_maila  /mail/ebf8208c24             1
+  otwarcie_maila  /mail/f47cbe5018             1
+  otwarcie_maila  /mail/4f63f6ccb7             1
+  otwarcie_maila  /mail/49b5688c14             1
+  otwarcie_maila  /mail/e4c178cbc5             1
+  klik_maila  /mail/e32223ba41?cel=/           1
+  otwarcie_maila  /mail/13fc66fcad             1
+  otwarcie_maila  /mail/d07aba1d16             1
+  otwarcie_maila  /mail/37debfb262             1
+  klik_maila  /mail/37debfb262?cel=/           1
+  otwarcie_maila  /mail/9bcfd91708             1
+  otwarcie_maila  /mail/d72273ba2a             1
+  otwarcie_maila  /mail/2c8cbf5cec             1
+  pobranie  /pobierz/checklista-koniec-roku-jdg.pdf     1
+  otwarcie_maila  /mail/cdef67267b             1
+  otwarcie_maila  /mail/4034bd6b18             1
+  klik_maila  /mail/4034bd6b18?cel=/           1
+  otwarcie_maila  /mail/184f08447b             1
+  otwarcie_maila  /mail/c757ba3193             1
+  otwarcie_maila  /mail/51facd4229             1
+  otwarcie_maila  /mail/c515c3772c             1
+  otwarcie_maila  /mail/5badca89a6             1
+  otwarcie_maila  /mail/fc9e6ba42f             1
+  otwarcie_maila  /mail/97c74a371a             1
+  otwarcie_maila  /mail/2b673770f5             1
+  otwarcie_maila  /mail/04667b1b1b             1
+  otwarcie_maila  /mail/1be03a4fd4             1
+  otwarcie_maila  /mail/5f36784ffe             1
+  otwarcie_maila  /mail/d0d76d2c0e             1
+  otwarcie_maila  /mail/64547e0110             1
+  otwarcie_maila  /mail/583f8bf21e             1
+  otwarcie_maila  /mail/8681df1e85             1
+  otwarcie_maila  /mail/f288490545             1
+  otwarcie_maila  /mail/be8d4bd0ab             1
+  lead_landing  /e-doreczenia-integracja       1
+  otwarcie_maila  /mail/5256d9e94c             1
+  otwarcie_maila  /mail/258ba68ccd             1
+  otwarcie_maila  /mail/134d29dfea             1
+  otwarcie_maila  /mail/285d2db511             1
+  klik_po_wyniku  /numer-ksef                  1
+  otwarcie_maila  /mail/1767c24704             1
+  otwarcie_maila  /mail/c697211c1a             1
+  otwarcie_maila  /mail/1d8d1efb9c             1
+  otwarcie_maila  /mail/dbaf73a9a2             1
+  otwarcie_maila  /mail/aba43712be             1
+  otwarcie_maila  /mail/fc2d0773b1             1
+  otwarcie_maila  /mail/bd026ca0ed             1
+  otwarcie_maila  /mail/6e76d269ba             1
+  otwarcie_maila  /mail/09912b11b3             1
+  otwarcie_maila  /mail/cc22d689d6             1
+  otwarcie_maila  /mail/d4f9e56311             1
+  otwarcie_maila  /mail/188b5b0718             1
+  otwarcie_maila  /mail/1f1136af11             1
+  otwarcie_maila  /mail/ffd7166744             1
+  otwarcie_maila  /mail/11c40077ba             1
+  otwarcie_maila  /mail/ec3bcb3592             1
+  otwarcie_maila  /mail/1b882b11a9             1
+  otwarcie_maila  /mail/57871a1cd7             1
+  otwarcie_maila  /mail/a70c648b22             1
+  otwarcie_maila  /mail/724171f3d2             1
+  otwarcie_maila  /mail/d1b4686d2c             1
+  otwarcie_maila  /mail/ac965081c9             1
+  otwarcie_maila  /mail/5a1804146c             1
+  otwarcie_maila  /mail/9e382ddba8             1
+  otwarcie_maila  /mail/ec0f2f0cec             1
+  otwarcie_maila  /mail/74e4ecd8d9             1
+  otwarcie_maila  /mail/b61441809a             1
+  otwarcie_maila  /mail/17da931877             1
+  otwarcie_maila  /mail/906aaaf678             1
+  otwarcie_maila  /mail/4a99d026a4             1
+  otwarcie_maila  /mail/d77911a3fe             1
+  otwarcie_maila  /mail/b12bfd4773             1
+  otwarcie_maila  /mail/3d9f80e537             1
+  otwarcie_maila  /mail/9d2ce81d66             1
+  otwarcie_maila  /mail/8f29aaf66e             1
+  otwarcie_maila  /mail/7b093d9c0c             1
+  otwarcie_maila  /mail/161af31bd0             1
+  otwarcie_maila  /mail/779ac8ba64             1
+  otwarcie_maila  /mail/702e08c647             1
+  otwarcie_maila  /mail/e3df7ce32f             1
+  otwarcie_maila  /mail/292ac6eb72             1
+
+## Sesje dziennie, 14 dni
+  2026-10-21 Wed     5  #####
+  2026-10-22 Thu    34  ##################################
+  2026-10-23 Fri    40  ########################################
+  2026-10-24 Sat    84  ####################################################################################
+  2026-10-25 Sun    60  ############################################################
+  2026-10-26 Mon    27  ###########################
+  2026-10-27 Tue    30  ##############################
+  2026-10-28 Wed    30  ##############################
+  2026-10-29 Thu    26  ##########################
+  2026-10-30 Fri    14  ##############
+  2026-10-31 Sat    23  #######################
+  2026-11-01 Sun    13  #############
+  2026-11-02 Mon    20  ####################
+  2026-11-03 Tue    35  ###################################
+  2026-11-04 Wed    41  #########################################
+
+## Resend, wysłane w 24 h: 0
+
+## Zoho, wiadomości przychodzące w 24 h
+  INBOX: 20
+    Rafał Bugajski <rafal@prokonsumencki.pl> | Fwd: Współpraca reklamowa: FluxLab x Prokonsumencki.pl
+    Zoho Store Notification <notification@zohostore.eu | Zoho Workplace – dane zostały zmienione
+    Zoho Team <noreply@zohoaccounts.eu> | A domain has been updated in your Zoho account.
+    Zoho Team <noreply@zohoaccounts.eu> | A domain has been updated in your Zoho account.
+    Zoho Team <noreply@zohoaccounts.eu> | A domain has been updated in your Zoho account.
+    Zoho Team <noreply@zohoaccounts.eu> | A domain has been updated in your Zoho account.
+    Pinterest <recommendations@discover.pinterest.com> | Nieskazitelne
+    Mail Delivery Subsystem <mailer-daemon@googlemail. | Delivery Status Notification (Failure)
+    Mail Delivery Subsystem <mailer-daemon@googlemail. | Delivery Status Notification (Failure)
+    Mail Delivery Subsystem <mailer-daemon@googlemail. | Delivery Status Notification (Failure)
+    Mail Delivery Subsystem <mailer-daemon@googlemail. | Delivery Status Notification (Failure)
+    Wiktoria Jagielska <wiktoriajagielska13@gmail.com> | Re: FINREAL: podsumowanie po spotkaniu 13.10
+    Waldemar Wróbel <waldemar.wrobel@xtb.com> | Zaakceptowano: FluxLab x XTB - e-Doręczenia - śr. 4 lis 2026 2:45pm - 
+    "OLX" <powiadomienia@marketing.olx.pl> | Stwórz swoją wizytówkę na OLX i zdobywaj nowych klientów
+    Tom Bastard <ddbehance@gmail.com> | Re: Współpraca reklamowa: FluxLab x HAJS METRICS
+    Tom Bastard <ddbehance@gmail.com> | Re: Współpraca reklamowa: FluxLab x HAJS METRICS
+    Magdalena Witos <magdalena.witos@xtb.com> | Re: Spotkanie w środę 4.11 o 14:45, FluxLab
+    Wiktoria Jagielska <wiktoriajagielska13@gmail.com> | Re: FINREAL: podsumowanie po spotkaniu 13.10
+    mailer-daemon@mail.zoho.eu | Undelivered Mail Returned to Sender
+    Philipp Stapleton <philipp@click-socialgrowth-hub. | Partnership Proposal for @fluxlab.pl
+  Spam: 0
+
+## Z8, od 2026-11-04 08:30 do 14:45 (po odsiewie)
+ludzie od 08:30: 51
+{'b2b-email': 22, '(bez odsyłacza)': 14, 'hajsmetrics': 11, 't.co': 2, 'x': 1, 'www.google.com': 1}
+/strefa-wiedzy/numeracja-faktur-ksef-2027 0 []
+/strefa-wiedzy/proforma-ksef 0 []
+/e-doreczenia-integracja 1 [('11:09', 'www.google.com')]
+lead: []
+zdarzenia: [(('otwarcie_maila', '/mail/144429db12'), 8), (('otwarcie_maila', '/mail/1f87aca121'), 7), (('otwarcie_maila', '/mail/93305d8f60'), 6), (('otwarcie_maila', '/mail/e012fa9ae9'), 5), (('otwarcie_maila', '/mail/6e62e051f3'), 5), (('otwarcie_maila', '/mail/8a14f7f555'), 2), (('otwarcie_maila', '/mail/56a09b9233'), 2), (('otwarcie_maila', '/mail/2e7415815f'), 2), (('otwarcie_maila', '/mail/449d72720c'), 2), (('uruchomiono_kalkulator_podatkowy', '/kalkulator-podatkowy'), 2), (('otwarcie_maila', '/mail/c7e51fce99'), 1), (('otwarcie_maila', '/mail/3d9f80e537'), 1), (('otwarcie_maila', '/mail/9d2ce81d66'), 1), (('otwarcie_maila', '/mail/8f29aaf66e'), 1), (('otwarcie_maila', '/mail/7b093d9c0c'), 1)]
+bez samych otwarć maila: 29 {'(bez odsyłacza)': 14, 'hajsmetrics': 11, 't.co': 2, 'x': 1, 'www.google.com': 1} otwarcia maila sesje: 22

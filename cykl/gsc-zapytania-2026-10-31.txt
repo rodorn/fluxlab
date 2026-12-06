@@ -1,0 +1,26 @@
+# GSC fluxlab.pl, 7 dni (23-29.10), zakładka Zapytania, stan 31.10.2026 19:50: zapytanie	kliknięcia	wyświetlenia	pozycja (152 wierszy w tabeli, zapisane pierwsze 25); suma 14 klik. / 1,14 tys. wyśw., CTR 1,2%, poz. 18,1
+fluxlab	3	11	1,0
+numer ksef w tytule przelewu od kiedy	1	1	10,0
+automatyzacja procesów biznesowych	0	21	64,2
+porównanie kosztów automatyzacji vs zatrudniania	0	19	1,5
+"ksef"	0	14	3,7
+wdrożenie n8n	0	10	12,6
+automatyzacja procesów	0	10	61,1
+system ticketowy dla e-commerce	0	10	73,6
+asystent ai na stronie	0	9	13,3
+automatyzacja biznesu	0	9	56,1
+n8n cena	0	8	9,8
+automatyzacja crm ai	0	8	29,9
+integracja api	0	8	60,5
+asystent na strone ai	0	7	8,0
+ksef błąd 440	0	7	8,6
+automatyzacja crm	0	7	18,3
+integracja crm	0	7	36,3
+integracje api	0	7	59,4
+automatyzacja procesów biznesowych firmy	0	7	79,1
+crm dla firmy meblarskiej	0	6	4,2
+n8n ile kosztuje	0	6	8,8
+wdrożenia n8n	0	6	9,3
+automatyzacja raportowania	0	6	21,7
+scraping danych	0	6	51,7
+poczta firmowa	0	6	89,0

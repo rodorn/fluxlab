@@ -1,0 +1,4 @@
+Z15 1.11.2026 01:50, Bing Webmaster Tools, AI Performance (Microsoft Copilots and Partners). Dane do 29.10 (poprzednio do 28.10).
+7 dni (25-29.10): 16 cytowań, wszystkie 28.10; 29.10: 0. 30 dni (7-29.10): 65 cytowań (29.10 przy danych do 28.10 było 49 w 30 dniach, okno liczy też dni z 0).
+Cytowane strony 30 dni: /strefa-wiedzy/ryczalt-czy-liniowy 17, /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026 12, /strefa-wiedzy/jak-zautomatyzowac-raportowanie-w-firmie 12, /automatyzacja-raportowania 9, /strefa-wiedzy/jak-liczyc-zdrowotna-jdg 9, /sprawdzenie-nip 4, /kalkulator-podatkowy 2.
+Grounding Queries: brak danych (0 wierszy).

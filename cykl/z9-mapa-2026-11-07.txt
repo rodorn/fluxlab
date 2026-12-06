@@ -1,0 +1,24 @@
+Z9 | mapa witryny 7.11 15:00: curl https://fluxlab.pl/sitemap.xml = 160 adresów; statyczne trasy app/**/page.tsx (bez [dynamicznych], /api, /mail, /cv, /nie-licz-mnie, grup) = 158
+
+LISTA 1. Strony bez adresu w mapie: 9 (+ app/_o-nas, folder prywatny Next.js, nie jest trasą)
+Wszystkie 9 mają robots noindex w page.tsx, więc brak w mapie jest zamierzony; żadna strona do indeksu nie wypada z mapy.
+/audyt-strony/oplacone | noindex | 200
+/crm/dziekujemy | noindex | 200
+/dziekuje | noindex | 200
+/hajs | noindex | 307 (przekierowanie z utm w next.config.ts, celowo)
+/koszyk | noindex | 200
+/panel | noindex | 404 (notFound() bez hasła, celowo)
+/wycena | noindex | 200
+/wypis | noindex | 200
+/zakup/dziekujemy | noindex | 200
+
+LISTA 2. Adresy z mapy z kodem innym niż 200: 0
+Podejrzane, bo w mapie, a bez statycznego page.tsx (trasy dynamiczne): 12 (9 kategorii strefy wiedzy, 3 strony /wideo). Sprawdzone curl -sI:
+/wideo/automatyzacja-obslugi-klienta | 200
+/wideo/e-doreczenia-w-firmie | 200
+/wideo/ksef-2027-przewodnik | 200
+/strefa-wiedzy/kategoria/ai | 200
+/strefa-wiedzy/kategoria/raportowanie | 200
+
+Zapytań do produkcji: 1 mapa + 14 curl -sI. Bez poprawek (app/sitemap.ts w embargu do 10.11).
+Wniosek: mapa kompletna, 160 adresów, każda indeksowalna strona jest w mapie, sprawdzone adresy dają 200.

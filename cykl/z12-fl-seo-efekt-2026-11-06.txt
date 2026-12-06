@@ -1,0 +1,26 @@
+# Z12 6.11.2026 18:50: efekt zmian FL_SEO (git log --since=2026-10-27 --until=2026-11-01 --grep=FL_SEO, 9 commitów, wszystkie z 1.11)
+# Sesje ludzi po odsiewie (pomiar-kanalow.odsiew), wejście na stronę z wyszukiwarki (google, bing, duckduckgo, yahoo, ecosia, yandex, seznam, brave, qwant, startpage).
+# Po zmianie minęło 5,0-5,5 dnia, nie 7; obok 7 dni przed podane okno przed o tej samej długości.
+
+f0d7335e 01.11 07:28 /strefa-wiedzy/hubspot-vs-pipedrive: przed 7 dni 0, przed 5.5 dnia 0, po 5.5 dnia 0 
+   zmiana: HubSpot vs Pipedrive: pytanie FAQ pod zapytanie „Pipedrive czy HubSpot” (FL_SEO, cykl 31; FAQ nadal 4, odpowiedź nie dłuższa)
+b37bfcde 01.11 08:32 /strefa-wiedzy/oznaczenia-jpk-ksef: przed 7 dni 0, przed 5.4 dnia 0, po 5.4 dnia 0 
+   zmiana: Oznaczenia JPK a KSeF: dwa pytania FAQ w formie zapytań „symbol OFF” i „BFK w KSeF” (FL_SEO, cykl 32; FAQ nadal 4, odpowiedzi nie dłuższe)
+8d805e33 01.11 09:36 /strefa-wiedzy/n8n-vs-zapier: przed 7 dni 0, przed 5.4 dnia 0, po 5.4 dnia 0 
+   zmiana: n8n vs Zapier: pytania FAQ „Ile kosztuje n8n?” i „Ile kosztuje Zapier?” pod zapytania o cenę (FL_SEO, cykl 33; FAQ nadal 4, odpowiedzi króts
+4ff58cab 01.11 10:40 /strefa-wiedzy/pipedrive-vs-salesforce: przed 7 dni 0, przed 5.3 dnia 0, po 5.3 dnia 0 
+   zmiana: Pipedrive vs Salesforce: pytanie FAQ „Pipedrive czy Salesforce: co wybrać dla małej firmy?” (FL_SEO, cykl 34; FAQ nadal 4, odpowiedź krótsza
+302de029 01.11 11:44 /strefa-wiedzy/salesforce-dla-malej-firmy: przed 7 dni 0, przed 5.3 dnia 0, po 5.3 dnia 0 
+   zmiana: Salesforce dla małej firmy: FAQ pod frazy „ile kosztuje Salesforce” i „Salesforce dla małej firmy, czy warto” (FL_SEO, cykl 35; 4 pytania, p
+40b00f46 01.11 12:51 /strefa-wiedzy/samofakturowanie-ksef: przed 7 dni 0, przed 5.2 dnia 0, po 5.2 dnia 0 
+   zmiana: Samofakturowanie w KSeF: pytania FAQ z frazą „samofakturowanie w KSeF” i oznaczeniem P_17 (FL_SEO, cykl 36; 3 pytania, pary krótsze)
+19bfc718 01.11 13:55 /strefa-wiedzy/e-doreczenia-adres-prywatny-i-firmowy: przed 7 dni 0, przed 5.2 dnia 0, po 5.2 dnia 1 {'www.google.com': 1}
+   zmiana: SEO: opis meta e-doręczenia adres prywatny i firmowy (cykl 37 FL_SEO)
+fef12676 01.11 14:58 /strefa-wiedzy/blad-w-fakturze-ksef: przed 7 dni 0, przed 5.2 dnia 0, po 5.2 dnia 0 
+   zmiana: SEO: FAQ błąd w fakturze KSeF, pytania o korektę (cykl 38 FL_SEO)
+2a656255 01.11 18:10 /strefa-wiedzy/ai-w-automatyzacji-firm: przed 7 dni 0, przed 5.0 dnia 0, po 5.0 dnia 0 
+   zmiana: AI w automatyzacji firm: pytanie 2 FAQ pod „automatyzacje AI dla firm” zamiast duplikatu o CRM z /automatyzacja-ai (FL_SEO cykl 41)
+SUMA: przed 7 dni 0; okno równej długości: przed 0 -> po 1
+
+Kontrola: wszystkie odsłony ludzi tych stron w 14 dni (każde źródło): hubspot-vs-pipedrive 1, n8n-vs-zapier 1, blad-w-fakturze-ksef 1, e-doreczenia-adres-prywatny-i-firmowy 1, pozostałe 5 stron 0.
+Wniosek: próbka za mała na ocenę typu zmian; GSC wylogowany od 1.11, więc brak wyświetleń i pozycji dla tych stron.

@@ -1,0 +1,41 @@
+Z6, ruchy 7 dni do 2026-12-04 12:50 (ruchy --dni 7 --sciezka). Uwaga: /n8n i /wlasny-crm 0 wizyt z zapisem ruchów, /realizacje 1, /kontakt 1; w całym serwisie 47 wizyt z zapisem.
+
+== /n8n
+Wizyt z zapisem ruchów (7 dni): 0
+== /wlasny-crm
+Wizyt z zapisem ruchów (7 dni): 0
+== /realizacje
+Wizyt z zapisem ruchów (7 dni): 1
+
+== /realizacje: 1 odsłon (0 telefon), mediana 31.7 s, bez kliknięcia 0
+   czas: <10s 0, 10-30s 0, 30s-2min 1, 2-10min 0, >10min 0
+   doszło do: 25% strony: 100%, 50% strony: 100%, 75% strony: 100%, 90% strony: 100%
+   kliknięcia:
+        1  a:Ostatnie zmiany na stronie → Co zmieniliśmy ostatn →/zmiany
+   sekcje (średnio s na ekranie, ile odsłon):
+        8.7 s     1  147 adresów, 12 dni, strona główna 6,4 raza lżejsza
+        2.7 s     1  footer
+        1.2 s     1  Nasze produkty, działające na produkcji
+        0.8 s     1  Wersja z czerwonym testem nie trafia na produkcję
+        0.3 s     1  Sprawdź, jak podobne wdrożenie wyglądałoby w Twojej firmie
+== /kontakt
+Wizyt z zapisem ruchów (7 dni): 1
+
+== /kontakt: 1 odsłon (0 telefon), mediana 37.1 s, bez kliknięcia 0
+   czas: <10s 0, 10-30s 0, 30s-2min 1, 2-10min 0, >10min 0
+   doszło do: 25% strony: 100%, 50% strony: 100%, 75% strony: 100%, 90% strony: 0%
+   kliknięcia:
+        1  a:fluxlab →/
+        1  div:Dane firmy Paweł Iwanek (FluxLab) ul. Żo | Dane firmy
+   martwe (nie link/przycisk):
+        1  div:Dane firmy Paweł Iwanek (FluxLab) ul. Żo | Dane firmy
+   sekcje (średnio s na ekranie, ile odsłon):
+       34.6 s     1  Dane firmy
+       34.4 s     1  Najczęstsze pytania
+        2.3 s     1  #generator Zobacz swoją automatyzację, teraz
+        1.5 s     1  #kontakt Napisz, czego potrzebujesz
+
+Strona główna (16 odsłon, najwięcej danych): 11 bez kliknięcia, 38% dochodzi do 25% strony, 6% do 75%, 1 klik 'Zapytaj o ofertę', 0 w formularz; 4 martwe kliknięcia w html/main/section (puste tło).
+/kontakt: martwe kliknięcie w blok 'Dane firmy' (to tekst, nie link), 1 odsłona.
+
+KANDYDAT: /automatyzacja-leadow-crm (5 odsłon, 5 bez kliknięcia, nikt nie dochodzi do 50% strony, cała uwaga 38 s na pierwszym ekranie 'Na którym etapie gubią się Twoje zapytania?'). CTA lub formularz niżej niż pierwszy ekran nie jest widziany: przesunąć CTA bez dopisywania tekstu. Próba mała (n=5), traktować jako hipotezę.

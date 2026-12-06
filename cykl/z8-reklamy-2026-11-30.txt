@@ -1,0 +1,23 @@
+Z8 30.11 16:50: reklamy, 7 dni (23-30.11), licznik po odsiewie jak w pomiar-kanalow.py (bez par, serii, salw, /grupa-ksef). Koszt: brak danych.
+Kolumny: kampania, sesje, aktywny_10s, przewiniecie_50, form_start, lead_*, sesje z 2+ stronami, strony wejścia.
+## ads
+('fb-ads / automatyzacje', 51, 11, 3, 6, 0, 1, [('/tansze-automatyzacje', 51)])
+('google-ads / 24472439947', 47, 18, 18, 1, 0, 0, [('/ksef-integracja-erp', 47)])
+('google-ads / e-doreczenia', 30, 5, 2, 6, 0, 0, [('/e-doreczenia-integracja', 30)])
+('google-ads / n8n-procesy', 11, 6, 4, 0, 0, 1, [('/wdrozenie-n8n-cena', 10), ('/automatyzacja-procesow-biznesowych', 1)])
+('google-ads / fluxcrm', 10, 5, 2, 1, 1, 1, [('/wlasny-crm', 10)])
+('fb-ads / strony-www', 7, 3, 2, 0, 0, 1, [('/strony-www', 7)])
+('google-ads / strony-www', 6, 1, 1, 0, 0, 0, [('/strony-www', 6)])
+('google-ads / 24471841621', 5, 5, 5, 0, 0, 0, [('/ksef-integracja-erp', 5)])
+('google-ads / 24456876167', 2, 1, 1, 0, 0, 0, [('/ksef-integracja-erp', 1), ('/wdrozenie-n8n-cena', 1)])
+('google-ads / 24533980454', 2, 1, 2, 0, 0, 0, [('/ksef-integracja-erp', 2)])
+('google-ads / ksef', 1, 0, 0, 0, 0, 0, [('/ksef-integracja-erp', 1)])
+RAZEM sesje,a10,p50,form_start,lead,2str: [177, 58, 43, 14, 1, 4]
+('fb / 120249855259330178', 2, 1, 0, 2, 0, 0, [('/strony-www', 2)])
+('fb / 120249855256500178', 1, 1, 1, 1, 0, 1, [('/crm-dla-posrednikow-kredytowych', 1)])
+('fb / 120249839736710178', 1, 1, 1, 1, 0, 0, [('/ksef-integracja', 1)])
+
+Kampanie z ≥ 15 sesjami i 0 form_start: brak (spełnia najbliżej fb-ads / automatyzacje: 51 sesji, 6 form_start, 0 zapytań; google-ads / 24472439947: 47 sesji, 1 form_start).
+Kampanie z ≥ 10 sesjami i 0 form_start: google-ads / n8n-procesy (11 sesji, 6 aktywnych, 0 form_start, wejście /wdrozenie-n8n-cena).
+Zapytania (lead_*): 1 (google-ads / fluxcrm, 10 sesji). fluxcrm w fb-ads: 0 sesji w oknie.
+Uwaga: google-ads / 24472439947 ma 47 sesji i najwyższe zaangażowanie (18 przewinęło połowę strony), ale 1 form_start na /ksef-integracja-erp: czytają, nie zaczynają formularza.

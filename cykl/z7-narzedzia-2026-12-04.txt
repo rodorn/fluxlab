@@ -1,0 +1,18 @@
+Z7, narzędzia 7 dni do 2026-12-04 (raport_ruchu.pobierz, bez botów). wejścia = sesje z google/bing/ddg/chatgpt/facebook
+sciezka | sesje | wejścia z wyszukiwarki/AI/fb | odsłon | uruchomienia | wyniki
+/narzedzia | 21 | 13 | 24 | 0 | 0
+/kalkulator-podatkowy | 7 | 5 | 9 | 0 | 0
+/sprawdz-kontrahenta | 5 | 4 | 6 | 0 | 0
+/narzedzia/kalkulator-zus | 4 | 4 | 4 | 2 | 0
+/sprawdz-auto | 3 | 3 | 3 | 0 | 0
+/czarne-listy | 3 | 3 | 4 | 0 | 0
+/sprawdzenie-nip | 4 | 3 | 4 | 2 | 0
+/audyt-poczty | 3 | 3 | 3 | 0 | 0
+/monitoring-dostepnosci | 3 | 3 | 5 | 0 | 0
+/ocena-leada-ai | 2 | 1 | 2 | 0 | 0
+/kalkulator-wyceny | 1 | 1 | 1 | 1 | 0
+/numer-ksef | 1 | 1 | 1 | 0 | 0
+/audyt-strony | 5 | 0 | 5 | 1 | 2
+/widocznosc-w-ai | 3 | 0 | 3 | 0 | 0
+
+KANDYDAT: /kalkulator-podatkowy, 5 wejść z google/facebook/chatgpt (7 dni), 7 sesji, 9 odsłon, 0 uruchomień. Drugi: /sprawdz-kontrahenta (4 wejścia, 0 uruchomień). Hub /narzedzia (13 wejść, 0 uruchomień) pomijamy, to lista. Do Z16: przykład wyniku pod polem i wartość domyślna.

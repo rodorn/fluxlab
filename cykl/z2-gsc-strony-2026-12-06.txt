@@ -1,0 +1,17 @@
+# Z2, GSC fluxlab.pl, 7 dni 28.11-4.12 (odczyt UI 6.12 ok. 09:00, profil 9228)
+Strony wg kliknięć/wyświetleń (sortowanie po wyświetleniach nie wyszło w UI, lista 10 z 118):
+1. /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen 10/521 (było 9/516)
+2. /strefa-wiedzy/biala-lista-vat-nowe-api 17/272 (17/267)
+3. /strefa-wiedzy/numer-ksef-w-przelewie 1/115 (1/101)
+4. /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef 1/92, brak zapytań (anonimowe)
+5. /strefa-wiedzy/gutschrift-ksef 1/66 (zapytania: gutschrift 22 wyśw., gutschrift co to 11; wyłączone z ruszania)
+6. /strefa-wiedzy/blad-w-fakturze-ksef 1/46
+7. /strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef 1/37
+8. /narzedzia/kalkulator-zus: kalkulator mały zus plus 2027 44 wyśw., 0 klik.
+9. / 12/39, /kontakt 2/26, faktura-dla-kontrahenta-zagranicznego-ksef 1/17
+Zapytania ogółem: fluxlab 12 klik./20; jak sprawdzić czy mam adres do e doręczeń 1/9; porównanie kosztów automatyzacji vs zatrudniania 0/27; numer ksef w przelewie 0/21; crm dla pośrednika kredytowego 0/17.
+Ograniczenie: zapytania per strona odczytano tylko dla 3 stron (tail uciął resztę), więc kandydaci poniżej wynikają z liczb stron, nie z zapytań.
+KANDYDACI (nowi, poza K1/K2 z 5.12):
+K3 /strefa-wiedzy/blad-w-fakturze-ksef: 46 wyśw., 1 klik.; sprawdzić, czy pierwszy akapit odpowiada wprost „jak poprawić błąd w fakturze KSeF”.
+K4 /strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef: 37 wyśw., 1 klik.; akapit ma zaczynać od tego, czym jest oznaczenie FP.
+Dodatkowo: zapytanie „porównanie kosztów automatyzacji vs zatrudniania” 27 wyśw. bez klików, pasuje do /narzedzia/etat-b2b-outsourcing (sprawdzić title).

@@ -1,0 +1,10 @@
+# Z13 pomiar wieczorny 2026-11-04 19:43, od 14:00 (po odsiewie)
+ludzie od 14:00: 21 w tym same otwarcia maili: 0
+wizyty na stronie: [('(bez odsyłacza)', 10), ('www.google.com', 6), ('hajsmetrics', 3), ('t.co', 1), ('x', 1)]
+/strefa-wiedzy/numeracja-faktur-ksef-2027 0 []
+/strefa-wiedzy/proforma-ksef 0 []
+/e-doreczenia-integracja 2 [('14:47', 'www.google.com'), ('15:39', 'www.google.com')]
+lead: []
+form_start: 1
+zdarzenia (bez otwarć maila): [(('uruchomiono_kalkulator_podatkowy', '/kalkulator-podatkowy'), 3), (('koszyk_dodaj', '/produkty'), 3), (('form_start', '/audyt-strony'), 1), (('audyt_uruchomiony', '/audyt-strony'), 1), (('audyt_wynik_dobry', '/audyt-strony'), 1), (('audyt_rozwin_szybkosc', '/audyt-strony'), 1), (('audyt_rozwin_mobile', '/audyt-strony'), 1), (('audyt_rozwin_seo', '/audyt-strony'), 1), (('audyt_rozwin_kursor', '/audyt-strony'), 1), (('audyt_rozwin_cert', '/audyt-strony'), 1)]
+strony wejścia: [('/', 11), ('/kalkulator-podatkowy', 4), ('/produkty', 2), ('/dziekuje', 1), ('/jak-zbudowana', 1), ('/e-doreczenia-integracja', 1), ('/landing-z-platnoscia', 1)]

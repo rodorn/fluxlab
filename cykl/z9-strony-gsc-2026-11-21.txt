@@ -1,0 +1,8 @@
+Z9 21.11.2026 14:50, GSC 28 dni (oś wykresu od 23.10.2026, dane sprzed 3,5 h), filtr strony page=!; przy kiedy-odliczyc i limit-10 pozostałe zapytania ukryte przez Google
+strona	kliknięcia	wyświetlenia	śr. pozycja	3 pierwsze zapytania
+biala-lista-vat-nowe-api	klik 10	wyśw 217	poz 4,5	biała lista vat api (9 wyśw.); wykaz podatników vat api (3 wyśw.); api mf (2 wyśw.)
+numer-ksef-w-przelewie	klik 3	wyśw 213	poz 7,1	numer ksef w przelewie od kiedy (4 wyśw.); numer ksef w tytule przelewu (2 wyśw.); numer ksef w przelewach (1 wyśw.)
+limit-10-tys-poza-ksef	klik 0	wyśw 0	poz 0	
+kiedy-odliczyc-vat-z-faktury-ksef	klik 7	wyśw 625	poz 4,2	nabywca (1 wyśw.); jesteś pewien? (1 wyśw.)
+czy-firma-ma-adres-do-e-doreczen	klik 3	wyśw 279	poz 6,8	ae:pl-45928-68514-chara-16 (6 wyśw.); jak sprawdzić czy mam adres do e doręczeń (6 wyśw.); jak sprawdzic adres do edoreczen (4 wyśw.)
+faktury-z-ksef-po-zmianie-biura	klik 0	wyśw 2	poz 1	

@@ -1,0 +1,9 @@
+Z3 zwroty Zoho 3-4.11.2026 (IMAP readonly, 5.11 10:55)
+nr  data (CET)        adresat                     temat oryginału                                         przyczyna
+224 03.11 05:58       info@emerytwusa.com         Re: Strona Greenpoint Senior Services na telefonie (1.11)  421 Host not reachable (Zoho)
+240 04.11 00:05       fluxlab-test@example.com    Zaproszenie: TEST automatu usun - pt. 20 lis 2026       DNS: brak MX example.com (Gmail DSN)
+241 04.11 00:06       fluxlab-test@example.com    jw. (test automatu kalendarza)                          jw.
+242 04.11 00:08       fluxlab-test@example.com    jw.                                                     jw.
+243 04.11 00:09       fluxlab-test@example.com    jw.                                                     jw.
+252 04.11 13:27       office@wozniakgutters.com   Re: Strona Wozniak Gutters na telefonie (3.11)          4.4.1 Host not reachable (Zoho)
+Wniosek: 2 prawdziwe zwroty z b2b-firmy (fluxlab-marketing/b2b, oba adresy w kontaktowani.txt) do wykluczenia; 4 to testy automatu zaproszeń na example.com, nie psują reputacji adresów firm, ale testy powinny iść na adres bez wysyłki.

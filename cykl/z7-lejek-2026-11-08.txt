@@ -1,0 +1,11 @@
+Z7 lejek 14 dni (25.10-8.11), po odsiewie botów, automatyki, salw i skanerów. Sesje z form_start, lead_* lub /dziekuje.
+data | strona wejścia | źródło | kampania | zdarzenie formularza (strona)
+03.11 09:19 | / | google | - | lead_landing (/e-doreczenia-integracja), /dziekuje
+04.11 14:54 | / | x | - | form_start + audyt_uruchomiony, wynik dobry (/audyt-strony)
+04.11 20:51 | /kalkulator-podatkowy | google | - | form_start (/wdrozenie-n8n-cena), bez wysyłki
+05.11 01:28 | / | brak | - | 9x koszyk_dodaj, form_start + koszyk_platnosc (/koszyk), form_start + skan (/sprawdzenie-nip), bez wysyłki
+05.11 17:32 | /sprawdzenie-nip | bing | - | form_start + uruchomiono_skan (/sprawdzenie-nip)
+05.11 23:00 | / | brak | - | lead_landing (/), /dziekuje
+06.11 12:31 | / | google | - | form_start + skan (/sprawdzenie-nip), kalkulator, form_start + zapis_email (/strefa-wiedzy/jak-liczyc-zdrowotna-jdg)
+06.11 22:17 | / | brak | - | form_start + skan (/widocznosc-w-ai, wynik zielony), form_start + skan (/audyt-poczty)
+Wniosek: oba wysłane zapytania przyszły z formularza lead_landing (raz Google przez stronę główną do /e-doreczenia-integracja, raz wejście bez odsyłacza na /), a form_start na narzędziach (skan NIP z Bing i Google) nie kończy się zapytaniem, więc zapytania daje Google i strona główna, nie ruch z narzędzi.

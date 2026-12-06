@@ -1,0 +1,13 @@
+Z9 30.11 16:50: chatgpt (utm), 7 dni (23-30.11), po odsiewie jak w Z8.
+## chatgpt
+('chatgpt / crm-firma', 27, 7, 1, 1, 1, 1, [('/wlasny-crm', 27)])
+('chatgpt / n8n-firma', 27, 4, 1, 0, 0, 0, [('/n8n', 27)])
+('chatgpt / ksef-test2', 17, 7, 3, 3, 0, 0, [('/ksef-integracja-erp', 17)])
+('chatgpt.com / ', 7, 6, 2, 0, 0, 1, [('/', 3), ('/sprawdz-auto', 2), ('/audyt-kurierski', 1)])
+('chatgpt / strony-www', 1, 0, 0, 0, 0, 0, [('/strony-www', 1)])
+RAZEM sesje,a10,p50,form_start,lead,2str: [79, 24, 7, 4, 1, 2]
+
+Płatne utm (ksef-test2, n8n-firma, crm-firma): 71 sesji, aktywny_10s 18 (25%), przewiniecie_50 5 (7%), druga strona 1, form_start 4, lead 1.
+Werdykt: OBIJAJĄ SIĘ. Trzy czwarte wychodzi przed 10 s. n8n-firma: 27 sesji, 4 aktywne, 1 przewinięcie, 0 form_start. crm-firma: 27 sesji, 1 form_start i 1 zapytanie (lead). ksef-test2: 17 sesji, 7 aktywnych, 3 form_start (najlepsza).
+Organiczne chatgpt.com (bez utm): 7 sesji, 6 aktywnych, 2 przewinięcia, wchodzą na stronę główną i narzędzia, czytają lepiej niż płatne.
+Linki CRM bez zmian (bramka 11.11).

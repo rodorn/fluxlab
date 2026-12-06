@@ -1,0 +1,13 @@
+Z6 lejek narzędzi, 7 dni do 31.10 13:50, sesje po odsiewie (boty, automatyka, salwy, pary, serie testowe, /grupa-ksef).
+
+| narzędzie | wejście | uruchomienie | wynik | klik_po_wyniku | /kontakt albo lead_* |
+|---|---|---|---|---|---|
+| /audyt-strony | 15 | 3 | 3 | 1 | 1 (/kontakt, bez lead_*) |
+| /numer-ksef | 2 | 2 | 2 (wynik liczony w przeglądarce od razu) | 0 | 0 |
+| skan (uruchomiono_skan, 6 stron) | 17 | 8 | 8 (wynik_* tylko w AiCheck: 2) | 0 | 0 |
+
+Uruchomienia według odsyłacza: audyt Google 1, bez 1, x 1; numer-ksef Google 2; skan bez 3, Bing 2, chatgpt.com 1, DuckDuckGo 1, x 1.
+Skan według strony: /analiza-lokalizacji 4, /sprawdz-kontrahenta 4, /czujka-rejestrowa 2, /sprawdzenie-nip 2, /widocznosc-w-ai 2, /wlasny-crm 1.
+lead_* w 7 dniach: 0. Formularz nie został wysłany ani razu.
+
+największy spadek: /audyt-strony, wejście -> uruchomienie (15 -> 3, 80% odpada przed wpisaniem adresu); drugi: skan i numer-ksef, wynik -> klik_po_wyniku (10 -> 0).

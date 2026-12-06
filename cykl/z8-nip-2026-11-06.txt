@@ -1,0 +1,11 @@
+Z8 6.11 14:55 | /sprawdzenie-nip, licznik 23.10-6.11, ludzie po odsiewie pomiar-kanalow
+Sesje 15: Bing 8 (wszystkie Edge Windows), DuckDuckGo 4, bez odsyłacza 2, Google 1. Komputer 11, telefon 4.
+Pierwsza sesja z ruchem 29.10; wcześniej 0, więc ruch z wyszukiwarek to ostatnie 8 dni.
+uruchomiono_skan 12 z 15 (80%), form_start 3, wysłany formularz 0, klik_po_wyniku 0.
+Czas na stronie: mediana 10 s (0-31 s); jedna sesja 7670 s z Firefox Android bez odsyłacza, wyjście na /cv (prawdopodobnie własna, nie liczyć).
+Następna strona: brak w 13 z 15, /strefa-wiedzy 1, /cv 1.
+Wniosek: narzędzie robi swoje (skan w ~80%), ale po wyniku ludzie wychodzą w kilka sekund. Tekst po wyniku (230 znaków) mówi o „pełnym raporcie" ogólnie; konkretny powód, by zostawić maila (konto z faktury vs wykaz, art. 15d PIT/CIT i 117ba VAT od 15 000 zł), jest schowany na końcu zdania.
+Propozycja do wdrożenia po embargu 9.11 (components/NipCheck.tsx, akapit przy verdict === "ZIELONY"):
+  było (230 zn.): „To szybki sprawdzian z jednego rejestru. Pełny raport dokłada odpis KRS (likwidacja, zaległości, wykreślenie), wiek domeny oraz najważniejsze: sprawdzenie, czy numer konta, na który masz zapłacić, rzeczywiście należy do tej firmy."
+  będzie (150 zn.): „Płacisz od 15 000 zł? Sprawdź też, czy konto z faktury jest w wykazie, bo przelew na inne odbiera koszt i VAT. Podaj maila, odeślemy to z odpisem KRS."
+Miara po wdrożeniu: form_start i wysłane formularze na /sprawdzenie-nip w 7 dni wobec 3/0 z tego okna.

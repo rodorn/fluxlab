@@ -1,0 +1,1 @@
+2026-11-01 18:47 | ludzie od 13:30: 2 (b2b 1: / 14:57 Chrome Windows; x 1: / 17:52 Safari iOS; bez odsyłacza 0); /audyt-strony od wdrożenia Z2 08:46: 0 wejść, 0 uruchomień, stosunek nieokreślony (0/0) wobec bazy 20% (3/15 w 7 dni); /sprawdzenie-nip od Z4 11:44: 0 uruchomień, 0 klik_po_wyniku | ostatni wiersz bazy 18:37 (licznik żywy, 18 otwarć maili i 1 klik_maila od 13:30)

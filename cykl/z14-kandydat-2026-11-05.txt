@@ -1,0 +1,13 @@
+# Z14 5.11.2026 22:50, kandydat na kamień 6.11
+kandydat: https://fluxlab.pl/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef
+Wejścia (z4 5.11, po odsiewie): 5 sesji / 14 dni, 2 / 7 dni, wszystkie google.com. GSC 31.10 (gsc-strony): 2 klik. / 103 wyśw. / poz. 3,5 (CTR 1,9% na pozycji 3-4, niski).
+Bez zmian: git log --since=3.days pusty, ostatni commit 3ee728c3 18.10; brak niezacommitowanych zmian; poza embargiem (z11).
+Odpadły: /sprawdzenie-nip 11/11 i /kalkulator-podatkowy 4/4 (commit 026d06c5 4.11, embargo), /numer-ksef 4/3 (niezacommitowana zmiana app/numer-ksef/page.tsx w drzewie), /strefa-wiedzy/gutschrift-ksef (a1adaac8 29.10, okno po dopiero zamknięte, 1→2), reszta 1-3 sesje.
+OBECNE (produkcja curl 5.11 22:50)
+  title (59): Kiedy odliczyć VAT z faktury KSeF? Data w numerze | Fluxlab
+  description: Liczy się dzień nadania numeru KSeF, nie data wystawienia. Ten dzień jest w samym numerze: wklej go w darmowe sprawdzenie i zobacz miesiąc odliczenia.
+  H1: Kiedy odliczyć VAT z faktury z KSeF
+PROPOZYCJA (bez wdrożenia)
+  title (59): Odliczenie VAT z faktury KSeF: w którym miesiącu? | Fluxlab
+  description (148): Prawo do odliczenia VAT z faktury KSeF powstaje w dniu nadania numeru KSeF, nie wystawienia. Wklej numer i zobacz miesiąc odliczenia, bez logowania.
+Uzasadnienie: pytanie zadawane jest jako „w którym miesiącu odliczyć”; title odpowiada na nie wprost, description zaczyna od terminu „prawo do odliczenia” i kończy wezwaniem bez logowania. Frazy strony do potwierdzenia filtrem page=!<url> po zalogowaniu GSC (wylogowany 5.11).

@@ -1,0 +1,69 @@
+Z5 pomiar /narzedzia, 2026-11-07 11:00 (licznik VPS, po odsiewie bez_botow, 14 dni)
+Kolumny: start sesji, telefon, źródło, następna ścieżka, zdarzenia uruchomiono_*, czas do ostatniego zdarzenia.
+
+
+# wejście na /narzedzia, google: 5 sesji (14 dni)
+  11-04 23:06 tel=1 zr=www.google.com dalej=/kalkulator-podatkowy zdarz=uruchomiono_kalkulator_podatkowy czas=453s
+  11-06 11:51 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-06 20:14 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-06 21:49 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-07 01:42 tel=1 zr=www.google.com dalej=/kalkulator-podatkowy zdarz=uruchomiono_kalkulator_podatkowy czas=70s
+  bez kliknięcia: 3 z 5
+  następna: {'(wyjście)': 3, '/kalkulator-podatkowy': 2}
+
+# wejście na /narzedzia, wszystkie: 10 sesji (14 dni)
+  10-24 17:38 tel=0 zr=www.facebook.com dalej=(wyjście) zdarz=- czas=0s
+  10-24 17:38 tel=0 zr=facebook dalej=(wyjście) zdarz=- czas=0s
+  11-04 23:06 tel=1 zr=www.google.com dalej=/kalkulator-podatkowy zdarz=uruchomiono_kalkulator_podatkowy czas=453s
+  11-06 11:51 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-06 20:14 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-06 21:49 tel=1 zr=www.google.com dalej=(wyjście) zdarz=- czas=0s
+  11-06 23:02 tel=0 zr=facebook dalej=(wyjście) zdarz=- czas=0s
+  11-07 01:42 tel=1 zr=www.google.com dalej=/kalkulator-podatkowy zdarz=uruchomiono_kalkulator_podatkowy czas=70s
+  11-07 09:20 tel=1 zr=instagram dalej=(wyjście) zdarz=- czas=0s
+  11-07 09:20 tel=1 zr=instagram dalej=(wyjście) zdarz=- czas=0s
+  bez kliknięcia: 8 z 10
+  następna: {'(wyjście)': 8, '/kalkulator-podatkowy': 2}
+
+# uruchomienia 7 dni
+   16 uruchomiono_kalkulator_podatkowy /kalkulator-podatkowy
+   10 uruchomiono_skan /sprawdzenie-nip
+    2 uruchomiono_numer_ksef /numer-ksef
+    2 uruchomiono_kalkulator_podatkowy /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026
+    1 uruchomiono_kalkulator_podatkowy /hajs
+    1 uruchomiono_kalkulator_podatkowy /strefa-wiedzy/jak-liczyc-zdrowotna-jdg
+    1 uruchomiono_kalkulator_podatkowy /strefa-wiedzy/ryczalt-czy-liniowy
+    1 uruchomiono_skan /widocznosc-w-ai
+    1 uruchomiono_skan /audyt-poczty
+
+WNIOSEK
+Z Google na /narzedzia weszło 5 sesji w 14 dni; 3 z 5 (60%) wyszły bez żadnego kliknięcia i bez uruchomienia, wszystkie 3 z telefonu w czasie 0 s.
+Dwie, które zostały, poszły do /kalkulator-podatkowy i go uruchomiły.
+Wszystkie źródła: 8 z 10 bez kliknięcia.
+Reguła z planu: co najmniej połowa wejść z Google bez kliknięcia => KAMIEŃ Z15 = KOLEJNOŚĆ KAFELKÓW.
+Dwa narzędzia z największą liczbą uruchomień w 7 dni: /kalkulator-podatkowy (16 na stronie, 21 łącznie z artykułami), /sprawdzenie-nip (10).
+Obecnie na /narzedzia: /kalkulator-podatkowy jest przedostatnim kaflem ostatniej grupy („Dla osób prywatnych”, lib/sekcje.ts:146), /sprawdzenie-nip pierwszym kaflem drugiej grupy („Firma i rejestry”, lib/sekcje.ts:113), na telefonie oba pod pierwszymi 12 kaflami „Strona i poczta”.
+
+BYŁO / BĘDZIE (Z6, 2026-11-07 12:45; wdrożenie w Z15, nie wcześniej niż 8.11 02:00)
+Wariant: KOLEJNOŚĆ KAFELKÓW. Zmiana tylko w app/narzedzia/page.tsx; lib/sekcje.ts (menu), lib/narzedzia.ts, metadata, teksty i WyborNarzedzia bez zmian. Zero nowych słów.
+
+BYŁO (app/narzedzia/page.tsx:251):
+            {GRUPY_NARZEDZI.map((grupa) => {
+              const wGrupie = narzedziaGrupy(grupa);
+Kolejność grup: Strona i poczta (12 kafli), Firma i rejestry (Sprawdzenie NIP 1.), KSeF i e-Doręczenia, Koszt automatyzacji, Dla osób prywatnych (Kalkulator podatkowy JDG 5. z 6).
+Na telefonie kalkulator podatkowy jest ostatnią grupą, ok. 30 kafli w dół.
+
+BĘDZIE:
+const NAJCZESCIEJ = ["/kalkulator-podatkowy", "/sprawdzenie-nip"];
+const pierwsze = (lista: Narzedzie[]) =>
+  [...lista].sort(
+    (a, b) =>
+      Number(NAJCZESCIEJ.includes(b.href)) - Number(NAJCZESCIEJ.includes(a.href)),
+  );
+const GRUPY_KOLEJNOSC = ["Dla osób prywatnych", "Firma i rejestry", ...GRUPY_NARZEDZI.filter((g) => g !== "Dla osób prywatnych" && g !== "Firma i rejestry")];
+            {GRUPY_KOLEJNOSC.map((grupa) => {
+              const wGrupie = pierwsze(narzedziaGrupy(grupa));
+Kolejność grup po zmianie: Dla osób prywatnych (Kalkulator podatkowy JDG 1. kafel), Firma i rejestry (Sprawdzenie NIP 1. kafel), Strona i poczta, KSeF i e-Doręczenia, Koszt automatyzacji.
+Długość tekstu na stronie: bez zmian (te same nagłówki, wstępy i kafle, inna kolejność).
+Sprawdzenie po wdrożeniu (Z15): curl produkcji, pierwsze h2 w #sekcje = „Dla osób prywatnych”, pierwszy kafel = /kalkulator-podatkowy, drugie h2 = „Firma i rejestry”; telefon-test w Z16.
+Ocena (13-15.11): udział wejść z Google na /narzedzia bez kliknięcia, było 3 z 5 (60%).

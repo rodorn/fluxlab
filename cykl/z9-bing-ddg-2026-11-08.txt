@@ -1,0 +1,12 @@
+Z9 8.11.2026 16:44, zapytanie: sprawdzenie nip kontrahenta
+
+DuckDuckGo (html.duckduckgo.com, curl lokalny; gpd-vps odrzuca połączenie od Z6):
+- strona 1: 10 wyników, fluxlab.pl brak
+- strony 2-3 (POST s=10, s=25): HTTP 202, blokada anty-bot, wyników brak
+- top 10: sprawdznip.podatki.gov.pl, wykazpodatnikowvat.mf.gov.pl, podatki-arch.mf.gov.pl/wyszukiwarki, wykazpodatnikowvat (2. adres), europa.eu VIES, ceidg (2x), biznes.gov.pl/0093, dane-firm.pl, podatki-arch biała lista
+
+Bing (chrome-google 9228, setlang=pl cc=PL, 3 strony, karta zamknięta):
+- 26 wyników, fluxlab.pl brak w pierwszych 26
+- poza gov.pl: dane-firm.pl (6), aleo.com (7), poradnikprzedsiebiorcy.pl (8, 18), jpk.info.pl (9, 23, 26), nip-inspektor.pl (10), mambiznes.pl (11), base.com (14), pewnafirma.pl (16), biznesoweabc.pl (20), magazynprzedsiebiorcy.pl (22)
+
+Wniosek: /sprawdzenie-nip nie pokazuje się w top 26 Binga ani top 10 DDG dla tej frazy; title i opis nieznane, bo brak wyniku. Wejścia z Binga/Google na /sprawdzenie-nip (z Z7) idą z innych zapytań.

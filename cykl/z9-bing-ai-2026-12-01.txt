@@ -1,0 +1,19 @@
+Bing Webmaster, AI Performance (Citation sources: Microsoft Copilots and Partners), odczyt 1.12.2026 16:50
+30 D (1-29.11): 106 cytowań; 3 M (od 7.10, dane do 29.11): 171 cytowań. Dziennie po 29.11: 0 (dane do 29.11).
+
+## 5 najczęściej cytowanych stron (30 D; adres, cytowania)
+1. https://fluxlab.pl/sprawdzenie-nip 30
+2. https://fluxlab.pl/strefa-wiedzy/proforma-ksef 15
+3. https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef 10
+4. https://fluxlab.pl/strefa-wiedzy/ryczalt-czy-liniowy 9
+5. https://www.fluxlab.pl/strefa-wiedzy/jak-zautomatyzowac-raportowanie-w-firmie 8
+(dalej: kalkulator-podatkowy 7, jak-liczyc-zdrowotna-jdg 6, kiedy-odliczyc-vat-z-faktury-ksef 6, faktura-zaliczkowa-ksef 4, numer-ksef 4, automatyzacja-raportowania 3, faktura-do-paragonu-ksef 1; razem 12 stron)
+
+## Zapytania (grounding queries)
+Bing udostępnia w próbce tylko 1 zapytanie, i to samo w 7 D, 30 D i 3 M:
+1. sprawdzenie nip firmy za darmo | intencja Utility | temat Company Directory & Business Listings | 6 cytowań, 11,32% udziału
+Pozostałe 4 pozycje: brak danych w AI Performance (próbka). Zastępczo zapytania z Search Performance Bing (cykl/z11-bing-zapytania-2026-11-26.txt), na które strona już odpowiada: czyj to nip (18 wyśw.), sprawdź nip (11), sprawdzenie czy nip jest czynny (3), ksef błąd 440 (3), wg jakiej daty odliczyć vat z faktury ksef (3).
+
+## Kandydat na krótką stronę (szkic 14.12 albo 21.12, bez CRM)
+Pytanie: „KSeF błąd 440: co znaczy i jak go naprawić” (Bing Search Performance: 3 wyświetlenia, poz. 9,67, 0 kliknięć). Odpowiedź dziś tylko jako jedno zdanie w opisie /strefa-wiedzy/numeracja-faktur-ksef-2027, bez własnej strony. Format: 3 krótkie akapity (co znaczy 440 = duplikat numeru, jak sprawdzić w /numer-ksef, jak nadać nowy numer), FAQ 3 pytania.
+Wniosek: Copilot cytuje głównie narzędzie NIP i artykuły o KSeF; nowa strona powinna wpisywać się w ten wzorzec (narzędzie plus krótka odpowiedź).

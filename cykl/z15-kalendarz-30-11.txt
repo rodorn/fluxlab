@@ -1,0 +1,9 @@
+# GSC fluxlab.pl, 28 dni (30.10-26.11.2026), zakładka Zapytania, stan 29.11.2026 02:50: zapytanie	kliknięcia	wyświetlenia	CTR	pozycja (522 wierszy)
+## zawiera: paragon
+faktura do paragonu jakie oznaczenie ksef	0	2	0%	28,0
+ksef faktury do paragonów	0	1	0%	22,0
+## zawiera: kasa fiskaln
+(brak)
+## zawiera: faktura do paragonu
+faktura do paragonu jakie oznaczenie ksef	0	2	0%	28,0
+## strona istniejąca: app/strefa-wiedzy/faktura-do-paragonu-ksef

@@ -1,0 +1,12 @@
+Z9, chatgpt jako kanał, 7 dni do 2026-12-02 20:50 (źródło: ruch.sqlite przez raport_ruchu.pobierz, bez botów)
+68 sesji z chatgpt (185 zdarzeń), 94 desktop / 91 telefon.
+
+top 5 adresów wejścia | sesje | uwagi
+/wlasny-crm | 31 | mediana wyjścia 1 s, 6 z 29 wyjść po >=10 s, form_start 2, lead_krotki 1
+/n8n | 29-30 | mediana wyjścia 1 s, tylko 2 z 25 wyjść po >=10 s, form_start 1, lead_krotki 1
+/ksef-integracja-erp | 4 | mediana 2 s
+/sprawdz-auto | 2 | mediana 180 s (zostają najdłużej)
+/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 2 | mediana 46 s
+
+Wniosek: 61 z 68 sesji ląduje na dwóch stronach ofertowych (/wlasny-crm, /n8n) i wychodzi w ok. 1 s; strony KSeF/wiedzy i sprawdz-auto zatrzymują dłużej, ale mają po 2-4 wejść.
+Kandydat: /n8n (30 sesji, 16 widoków formularza, 2 osoby zostały >=10 s). Pierwszy ekran nie odpowiada na pytanie z asystenta (cena/zakres wdrożenia n8n). Ruch jest prawdopodobnie podglądem linku albo szybkim sprawdzeniem; krótka odpowiedź z ceną na górze strony i skrócenie reszty do planu na 3.12.

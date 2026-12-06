@@ -1,0 +1,6 @@
+# Z6, sesje z chatgpt, 7 dni, odczyt 6.12 ok. 13:00 (przed: 54 sesje 5.12)
+Sesji: 30
+Wejścia: [('/wlasny-crm', 13), ('/n8n', 12), ('/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef', 2), ('/sprawdz-auto', 1), ('/ksef-integracja-erp', 1), ('/audyt-kurierski', 1)]
+Odsłon: 46 odsł./sesję: 1.53
+Zdarzenia: {'wyjscie_1s': 4, 'widok_formularza': 16, 'wyjscie_0s': 10, 'zgoda_tak': 2, 'przewiniecie_25': 18, 'aktywny_10s': 21, 'wyjscie_11s': 1, 'wyjscie_3s': 3, 'wyjscie_4s': 1, 'wyjscie_2s': 2, 'dotyk_pola': 3, 'form_start': 1, 'aktywny_30s': 13, 'wyjscie_30s': 5, 'wyjscie_27s': 1, 'h1_wariant_1': 1, 'przewiniecie_50': 11, 'wyjscie_7s': 1, 'wyjscie_29s': 1, 'przewiniecie_75': 8, 'uruchomiono_skan': 2, 'wyjscie_5s': 1, 'wyjscie_9s': 1, 'wyjscie_14s': 1, 'spiecie_cel_crm': 1, 'spiecie_zrodlo_api': 1, 'wyjscie_16s': 1, 'widok_narzedzia': 1}
+Wniosek: n<30 w oknach dobowych, tylko zapis liczb.

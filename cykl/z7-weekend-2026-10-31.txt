@@ -1,0 +1,15 @@
+Z7 weekend 24-25.10, ludzie po odsiewie bez_botow (boty, automatyka, salwy, pary YouTube/X), sesje z co najmniej 1 odsłoną.
+Moja liczba: 24.10 97, 25.10 79 (plan podał 84 i 60 z pomiar-kanalow.py z dodatkowym odsiewem serii testowych).
+
+24.10 odsyłacz: bez 78, instagram 5, facebook (wszystkie domeny) 9, google 3, linkedin 1, useme 1
+24.10 utm_campaign: seria-podatki 3, 156-make-n8n-zapier-najpierw-proces 2, ksef60 1, 142-agent-ai-oferty-budowlane 1, 149-ulga-na-ekspansje-projekt 1
+24.10 wejście: / 23, /ksef-2027 10, /kalkulator-podatkowy 6, /strony-www 4, /strefa-wiedzy/zapier-make-n8n-porownanie 4
+
+25.10 odsyłacz: bez 67, facebook (wszystkie domeny) 7, instagram 2, linkedin 1, google 1, chatgpt.com 1
+25.10 utm_campaign: ksef60 1, 160-kto-zatwierdza-koszty-ksef 1, seria-podatki 1, 171-wizytowka-jest-a-nie-widac 1
+25.10 wejście: / 31, /kalkulator-podatkowy 10, /czas-reakcji-na-leada 10, /audyt-strony 6, /ksef-2027 3
+
+Grupy po 10 (24.10 /ksef-2027, 25.10 /kalkulator-podatkowy i /czas-reakcji-na-leada): wszystkie bez odsyłacza i bez utm,
+Chrome Android, 1 odsłona, po 4 sesje w 2-8 min co ok. 2 h. Wzorzec automatu, nie efekt posta.
+
+Najlepszy post/kampania: seria-podatki 4 ludzi w 2 dni (< 10). Werdykt: bez zlecenia.

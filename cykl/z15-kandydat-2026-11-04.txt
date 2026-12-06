@@ -1,0 +1,21 @@
+# Z15 4.11.2026 20:45, kandydat meta dla stratega 5.11. Źródło: cykl/gsc-strony-2026-10-31.txt (GSC 23-29.10, najnowszy plik; GSC wylogowany od 4 dób).
+
+Kryteria ścisłe (poz. <= 8, >= 20 wyśw., <= 1 klik.): 8 stron, wszystkie odpadają:
+/numer-ksef 1/56/8,0 i /ksef-2027 1/37/5,8: embargo, cudza niezacommitowana zmiana
+/strefa-wiedzy/numeracja-faktur-ksef-2027 0/68/6,8 i /strefa-wiedzy/proforma-ksef 0/29/6,0: kamienie Z3 i Z7, embargo do 11.11
+/strefa-wiedzy/faktura-wewnetrzna-ksef 0/43/4,7: embargo do 7.11, zmieniona w 7 dniach
+/strefa-wiedzy/automatyzacja-vs-zatrudnienie 0/23/2,3: embargo do 5.11, zmieniona w 7 dniach
+/strefa-wiedzy/faktura-vat-rr-ksef 0/20/7,5: embargo do 6.11, zmieniona w 7 dniach
+/pobierz/checklista-forma-opodatkowania-2027.pdf 0/47/6,9: PDF
+
+Wolne po 5.11 z listy embarga: gutschrift-ksef 2/18/3,8 (2 klik., Google 7 dni 2 wejścia, CTR już 11%), kalkulator-podatkowy 1/17/28,0 (poz. za niska), sprawdz-kontrahenta 0/7/8,3 (za mało wyświetleń). kiedy-odliczyc-vat 2/103/3,5 (embargo do 6.11, 2 klik.).
+
+Kryteria poluzowane (poz. <= 10, >= 10 wyśw., <= 1 klik., niezmieniona od 7 dni, bez embarga, nie PDF): jedna strona.
+
+KANDYDAT: https://fluxlab.pl/strefa-wiedzy/zapier-vs-make
+GSC 23-29.10: 0 klik., 17 wyśw., poz. 6,2. Ostatnia zmiana pliku: abd17648, 24.10.2026.
+Produkcja 4.11 20:45:
+title: Zapier vs Make, co wybrać do automatyzacji w 2026 | Fluxlab
+description: Zapier cennik 2026: Free 100 tasków, Professional od ok. 19,99 USD, Team od 69 USD miesięcznie. Porównanie z Make i koszt przy 100 leadach dziennie.
+H1: Zapier vs Make, co wybrać do automatyzacji w 2026
+Uwaga dla stratega: fraz strony nie widać (GSC wylogowany); description celuje w „zapier cennik”, a title w „zapier vs make”; przed zmianą sprawdzić frazy filtrem page=!<adres> po zalogowaniu.

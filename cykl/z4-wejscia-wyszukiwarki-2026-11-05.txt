@@ -1,0 +1,29 @@
+Z4 wejścia z wyszukiwarek (google/bing/duckduckgo/chatgpt) bez /, po odsiewie pomiar-kanalow, 5.11.2026
+strona | sesje 14 dni | sesje 7 dni | źródła
+/sprawdzenie-nip | 11 | 11 | bing.com,duckduckgo.com
+/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 5 | 2 | google.com
+/kalkulator-podatkowy | 4 | 4 | bing.com,google.com
+/numer-ksef | 4 | 3 | google.com
+/strefa-wiedzy/gutschrift-ksef | 3 | 1 | google.com
+/strefa-wiedzy/jak-liczyc-zdrowotna-jdg | 3 | 0 | google.com
+/ksef-2027 | 2 | 1 | google.com
+/dobor-samochodu | 2 | 0 | chatgpt.com
+/strefa-wiedzy/kiedy-ai-ma-sens-a-kiedy-nie | 1 | 1 | google.com
+/ceny-energii-jutro | 1 | 1 | google.com
+/realizacje | 1 | 1 | google.com
+/strefa-wiedzy/faktura-wewnetrzna-ksef | 1 | 1 | google.com
+/produkty | 1 | 1 | google.com
+/e-doreczenia-integracja | 1 | 1 | chatgpt.com
+/strefa-wiedzy/e-doreczenia-adres-prywatny-i-firmowy | 1 | 1 | google.com
+/strefa-wiedzy/faktura-vat-rr-ksef | 1 | 1 | google.com
+/landing-z-platnoscia | 1 | 1 | google.com
+/narzedzia | 1 | 1 | google.com
+/audyt-kurierski | 1 | 0 | google.com
+/strefa-wiedzy/data-wystawienia-faktury-ksef | 1 | 0 | google.com
+/kontakt | 1 | 0 | google.com
+/audyt-chatbota | 1 | 0 | google.com
+/analiza-lokalizacji | 1 | 0 | chatgpt.com
+/sprawdz-kontrahenta | 1 | 0 | duckduckgo.com
+/sprawdz-auto | 1 | 0 | google.com
+/wdrozenie-n8n-cena | 1 | 0 | google.com
+RAZEM | 52 | 32 | stron 26

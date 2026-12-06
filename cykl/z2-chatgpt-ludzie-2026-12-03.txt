@@ -1,0 +1,10 @@
+Z2: czy chatgpt to ludzie, 7 dni (utm/źródło chatgpt), 2026-12-03
+Sesji: 70; z interakcją (aktywność 10 s+, przewinięcie, dotyk pól, formularz): 28; bez żadnej interakcji (odsłona i wyjście, podgląd/odbicie): 42
+form_start: 2 sesji
+Ludzie wg strony: [('/wlasny-crm', 14), ('/n8n', 10), ('/sprawdz-auto', 2), ('/ksef-integracja-erp', 1), ('/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef', 1)]
+Bez interakcji wg strony: [('/n8n', 20), ('/wlasny-crm', 18), ('/ksef-integracja-erp', 3), ('/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef', 1)]
+Ludzie wg urządzenia: [(('Safari', 'iOS'), 12), (('Chrome', 'Windows'), 5), (('Chrome', 'Android'), 4), (('Chrome', 'macOS'), 3), (('Safari', 'macOS'), 2), (('Chrome', 'Linux'), 1)]
+Bez interakcji wg urządzenia: [(('Safari', 'iOS'), 28), (('Chrome', 'Windows'), 5), (('Chrome', 'Android'), 4), (('Chrome', 'macOS'), 2), (('Chrome', 'Linux'), 1), (('Safari', 'macOS'), 1)]
+Mediana czasu, ludzie: 24.5 s; bez interakcji: 0.0 s
+Wniosek: z 28 sesji z interakcją na /n8n i /wlasny-crm 24.
+Zmieniać /n8n i /wlasny-crm: tak (próg 8 ludzi w 7 dni; jest 24).

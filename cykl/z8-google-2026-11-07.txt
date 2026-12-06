@@ -1,0 +1,23 @@
+Z8 | sesje ludzi z www.google.com, pierwsze wejście 6.11 06:15 do 7.11 06:15 (filtry raport_ruchu.py: boty, automatyka, salwy, skanery)
+
+godzina | urządzenie | strona wejścia | druga strona | odsłony | ostatni post FB/IG przed wejściem
+06.11 08:17:27 | tel Chrome/Android | / | - | 1 | FB karuzela 284 08:14, 3 min
+06.11 08:35:14 | pc Chrome/Linux | / | - | 1 | FB karuzela 284 08:14, 21 min
+06.11 11:13:33 | pc Chrome/Windows | / | /kalkulator-podatkowy | 3 | FB rolka 10:19, 54 min
+06.11 11:50:18 | tel Chrome/Android | / | /kontakt | 3 | FB rolka 11:23, 27 min
+06.11 11:51:45 | tel Chrome/Android | /narzedzia | - | 1 | FB rolka 11:23, 28 min
+06.11 11:52:02 | tel Chrome/Android | /kalkulator-podatkowy | - | 1 | FB rolka 11:23, 29 min
+06.11 12:09:00 | tel Chrome/Android | / | /automatyzacja-leadow-crm | 2 | FB rolka 11:23, 46 min
+06.11 12:28:24 | tel Safari/iOS | / | /kontakt | 7 | IG reels 12:28, 0 min
+06.11 12:31:57 | tel Safari/iOS | / | / | 20 | IG reels 12:28, 3 min
+06.11 16:18:18 | tel Safari/iOS | /kalkulator-podatkowy | - | 1 | FB post 282 16:18, 0 min
+06.11 17:15:18 | tel Chrome/Android | / | /strefa-wiedzy/kategoria/jdg-i-podatki | 4 | FB post 282 16:18, 57 min
+06.11 20:14:55 | tel Safari/iOS | /narzedzia | - | 1 | IG karuzela 20:08, 6 min
+06.11 21:49:41 | tel Safari/iOS | /narzedzia | - | 1 | IG karuzela 20:08, 101 min
+06.11 23:45:25 | pc Firefox/Windows | / | / | 5 | IG relacja 23:20, 25 min
+07.11 01:42:08 | tel Chrome/Android | /narzedzia | /kalkulator-podatkowy | 2 | IG relacja 23:20, 142 min
+
+Wejścia na /: 9 z 15; w 3 h po poście FB lub IG: 9 z 9. Pozostałe 6 to /narzedzia (4) i /kalkulator-podatkowy (2), czyli wyszukiwanie tematyczne.
+Zastrzeżenie: 6.11 fanpage i Instagram publikowały co 1-1,5 h (23 publikacje w dobie), więc okno 3 h obejmuje całą dobę i test godzinowy nie rozróżnia. Najmocniejszy pojedynczy sygnał: 08:17, 3 min po karuzeli FB 08:14. GSC wylogowany (Z1), więc zapytań brandowych nie da się potwierdzić.
+
+Wniosek: tak, wejścia na / to najpewniej marka po postach (9 z 9 w 3 h po poście, strona główna zamiast konkretnej odpowiedzi), a skok 2 → 15 to w 60% ruch brandowy z social, w 40% wyszukiwanie narzędzi; zlecanie fanpage'owi kolejnych tematów ma sens, rozstrzygnie to dopiero GSC (zapytania z „fluxlab”).

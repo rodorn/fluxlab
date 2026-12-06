@@ -1,0 +1,12 @@
+# Z2 6.11.2026 08:55, kandydat na kamień Z9
+kandydat: https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef
+Wejścia z wyszukiwarek po odsiewie (pomiar-kanalow, 14 dni / 7 dni): gutschrift-ksef 3/1 (google), jak-liczyc-zdrowotna-jdg 2/0 (google), faktura-vat-rr-ksef 1/1 (google).
+Bez zmian od 3 dni: ostatni commit a1adaac8 29.10, git log --since=3.days pusty, brak zmian w drzewie. Odpadły: zdrowotna-jdg (mniej wejść, 0 w 7 dni), faktura-vat-rr-ksef (1 wejście, embargo do 6.11, d0f34404 30.10).
+OBECNE (produkcja curl 6.11 08:50)
+  title (48): Gutschrift od klienta z Niemiec a KSeF | Fluxlab
+  description: Gutschrift bez umowy o samofakturowanie nie jest fakturą. Fakturę za usługę wystawiasz w KSeF, a korygujesz ją tylko wtedy, gdy zmieniła się cena.
+  H1: Gutschrift od klienta z Niemiec a KSeF
+PROPOZYCJA (wdrożenie w Z9, tylko metadata)
+  title (50): Czy Gutschrift z Niemiec trafia do KSeF? | Fluxlab
+  description (149): Czy Gutschrift trafia do KSeF? Bez umowy o samofakturowanie to nie faktura: fakturę za usługę wystawiasz w KSeF sam, korektę tylko przy zmianie ceny.
+Uzasadnienie: ludzie pytają „czy Gutschrift trafia do KSeF”; title i description zaczynają od tego pytania, odpowiedź (nie, bez umowy to nie faktura) stoi w pierwszym zdaniu description. Frazy do potwierdzenia filtrem page=!<url> po zalogowaniu GSC (wylogowany 6.11).

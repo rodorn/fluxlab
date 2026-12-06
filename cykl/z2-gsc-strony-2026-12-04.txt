@@ -1,0 +1,20 @@
+# Z2, GSC fluxlab.pl, 7 dni (25.11-1.12.2026), odczyt UI 4.12 ok. 08:55, profil 9228
+Razem: 39 klik., 2,7 tys. wyświetleń, CTR 1,4%, pozycja 14,1; 259 zapytań, 123 strony.
+10 stron wg wyświetleń (klik/wyśw.; CTR<2% oznaczone *):
+1. /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen 8/506 (1,6%*)
+2. /strefa-wiedzy/biala-lista-vat-nowe-api 11/260 (4,2%)
+3. /strefa-wiedzy/e-doreczenia-w-firmie 0/183 *
+4. /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef 1/145 *
+5. /numer-ksef 2/120 (1,7%*)
+6. /strefa-wiedzy (indeks, wyłączony z [T]) 0/103
+7. /automatyzacja-dla-biur-rachunkowych 0/73 *
+8. /strefa-wiedzy/gutschrift-ksef 1/70 * (zmieniona 3.12, czeka na pomiar)
+9. /narzedzia/kalkulator-zus 0/70 *
+10. /strefa-wiedzy/numeracja-faktur-ksef-2027 0/66 * (temat błędu 440, wg planu nie ruszać)
+Zapytania per strona (page=!url; kolumny pozycji GSC UI nie pokazuje w tym widoku, pozycja ogólna 14,1):
+- e-doreczenia-w-firmie: ile się czeka na skrzynkę e doręczenia 2; jak założyć / aktywować skrzynkę do e-doręczeń dla firmy 1+1; adres do e-doręczeń 1; e doręczenia kiedy uznaje się za doręczone 1; edoręczenia dla firm 1; przez edoreczenia 1.
+- kiedy-odliczyc-vat-z-faktury-ksef: brak danych zapytań (anonimowe).
+- automatyzacja-dla-biur-rachunkowych: ocr dla biur rachunkowych 12; ocr a ksef 7; ocr dla biura rachunkowego 7; skanowanie faktur dla biura rachunkowego 6; jaki program ocr dla biura rachunkowego 6; ksef ocr 5; skanowanie faktur do programu księgowego 5.
+KANDYDACI (pierwszy akapit nie odpowiada na zapytanie):
+K1 /strefa-wiedzy/e-doreczenia-w-firmie: zapytania o czas oczekiwania i kroki założenia skrzynki.
+K2 /automatyzacja-dla-biur-rachunkowych: zapytania „ocr dla biura rachunkowego / ocr a ksef".

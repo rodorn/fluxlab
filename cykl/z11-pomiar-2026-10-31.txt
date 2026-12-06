@@ -1,0 +1,1 @@
+Z11 31.10 12:30-18:50: ludzie 4 (z odsyłaczem 4: Google 1 / 15:56 Chrome macOS, Instagram 2 / 17:12 Safari iOS i 18:02 utm wrzutki-o na /landing-z-platnoscia, Bing 1 /sprawdzenie-nip 18:08 Edge Windows; bez odsyłacza 0); uruchomienia 1 (uruchomiono_skan /sprawdzenie-nip 18:08, sesja z Bing); lead_* 0; klik_po_wyniku 0; poza ludźmi: 30 otwarć maili b2b, klik_maila 0.
