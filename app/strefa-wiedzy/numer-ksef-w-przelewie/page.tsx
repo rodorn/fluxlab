@@ -38,18 +38,6 @@ const faq = [
     q: "Od kiedy trzeba podawać numer KSeF w przelewie?",
     a: "Art. 108g ustawy o VAT stosuje się do płatności dokonanych od 1 stycznia 2027. Liczy się dzień płatności, a nie dzień wystawienia faktury, więc obowiązek obejmie też faktury z 2026 opłacane w styczniu.",
   },
-  {
-    q: "Czy numer KSeF trzeba podać przy płatności w MPP?",
-    a: "Tak. Od 1 stycznia 2027 komunikat przelewu w mechanizmie podzielonej płatności zawiera numer KSeF faktury. Przy kilku fakturach zamiast okresu podajesz zbiorczy identyfikator.",
-  },
-  {
-    q: "Co wpisać, gdy jednym przelewem płacę kilka faktur?",
-    a: "Zbiorczy identyfikator płatności z KSeF. Nadaje się go co najmniej dwóm fakturom jednego sprzedawcy, a wygenerować może go wystawca albo odbiorca faktur.",
-  },
-  {
-    q: "Czy obowiązek dotyczy płatności dla osoby prywatnej?",
-    a: "Nie. Przepis obejmuje płatności czynnego podatnika VAT na rzecz innego czynnego podatnika VAT za faktury ustrukturyzowane albo wystawione offline i przesłane do KSeF.",
-  },
 ];
 
 const link = "text-accent hover:underline";
@@ -76,9 +64,8 @@ export default function NumerKsefWPrzelewieArticle() {
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Od nowego roku przelew za fakturę z KSeF niesie w tytule jej numer
-              KSeF albo zbiorczy identyfikator. Firma, która płaci z paczek
-              przelewów albo przepisuje dane z PDF ręcznie, musi to przygotować
-              przed pierwszą płatnością w styczniu.
+              KSeF albo zbiorczy identyfikator. Przygotuj to przed pierwszą
+              płatnością w styczniu.
             </p>
           </div>
         </section>
@@ -90,12 +77,10 @@ export default function NumerKsefWPrzelewieArticle() {
               <p className={akapit}>
                 Art. 108g ustawy o VAT stosuje się do płatności dokonanych od 1
                 stycznia 2027. Nabywca, który jest czynnym podatnikiem VAT i
-                płaci innemu czynnemu podatnikowi za fakturę ustrukturyzowaną
-                albo za fakturę wystawioną offline, podaje w tytule numer KSeF
-                tej faktury. Dotyczy to przelewu i każdego innego instrumentu
-                płatniczego, w którym da się wpisać tytuł. Przy poleceniu
-                zapłaty obowiązek ma wystawca faktury, a gdy za nabywcę płaci
-                ktoś inny, ten podmiot trzeci.
+                płaci innemu czynnemu podatnikowi za fakturę z KSeF (także
+                wystawioną offline), podaje w tytule jej numer KSeF. Dotyczy to
+                każdego instrumentu płatniczego z tytułem. Przy poleceniu
+                zapłaty obowiązek ma wystawca faktury.
               </p>
             </section>
 
@@ -106,8 +91,7 @@ export default function NumerKsefWPrzelewieArticle() {
                 jednego sprzedawcy wpisujesz zbiorczy identyfikator: numer
                 nadawany zestawowi co najmniej dwóch faktur. Generuje go
                 wystawca albo odbiorca w Aplikacji Podatnika KSeF lub w
-                programie księgowym połączonym z API KSeF, po podaniu listy
-                numerów. Ma 35 znaków, na przykład
+                programie księgowym z API KSeF. Ma 35 znaków, na przykład
                 9999999999-IZ202602-FFFFFFFFFFFF-FF.
               </p>
             </section>
@@ -115,10 +99,9 @@ export default function NumerKsefWPrzelewieArticle() {
             <section>
               <h2 className="mb-4 h2-sekcji">Podzielona płatność</h2>
               <p className={akapit}>
-                Obowiązek obejmuje także MPP. Od 1 stycznia 2027 komunikat
-                przelewu w podzielonej płatności zawiera numer KSeF faktury, a
-                przy płatności za kilka faktur zbiorczy identyfikator zastępuje
-                okres, który wpisuje się dziś.
+                Obowiązek obejmuje także MPP: komunikat przelewu zawiera
+                numer KSeF, a przy kilku fakturach zbiorczy identyfikator
+                zastępuje okres wpisywany dziś.
               </p>
             </section>
 
@@ -140,26 +123,22 @@ export default function NumerKsefWPrzelewieArticle() {
               <ol className="list-decimal pl-6 space-y-3 text-gray-600 dark:text-gray-400 leading-relaxed">
                 <li>
                   Pole numeru KSeF przy fakturze kosztowej w programie księgowym
-                  albo w CRM. Numer przychodzi razem z fakturą pobraną z KSeF,
-                  więc najpewniej zapisywać go automatycznie, a nie przepisywać.
+                  albo w CRM, zapisywane automatycznie z faktury pobranej z KSeF.
                 </li>
                 <li>
-                  Eksport paczek przelewów do banku z numerem KSeF albo
-                  zbiorczym identyfikatorem w tytule. Sprawdź na próbnej paczce,
-                  czy program i bank przenoszą numer w całości.
+                  Eksport paczek przelewów z numerem KSeF w tytule. Sprawdź
+                  na próbnej paczce, czy bank przenosi numer w całości.
                 </li>
                 <li>
-                  Kontrola przed wysyłką. Literówka w numerze przepisanym z PDF
-                  to przelew z błędnym tytułem. Numer sprawdzisz w kilka sekund{" "}
+                  Kontrola przed wysyłką. Numer sprawdzisz w kilka sekund{" "}
                   <Link href="/numer-ksef" className={link}>
                     naszym narzędziem do numeru KSeF
                   </Link>
                   : NIP sprzedawcy, datę i sumę kontrolną.
                 </li>
                 <li>
-                  Kto robi przelewy ręcznie. Jeśli płatności zleca ktoś
-                  przepisujący dane z faktur, to miejsce do zautomatyzowania w
-                  pierwszej kolejności. Możemy{" "}
+                  Przelewy robione ręcznie. To miejsce do zautomatyzowania
+                  w pierwszej kolejności. Możemy{" "}
                   <Link href="/ksef-integracja" className={link}>
                     spiąć KSeF z Twoim systemem
                   </Link>{" "}
@@ -168,7 +147,7 @@ export default function NumerKsefWPrzelewieArticle() {
                 </li>
               </ol>
               <p className={`${akapit} mt-4`}>
-                Pozostałe zmiany na koniec przepisów przejściowych zbiera{" "}
+                Pozostałe zmiany zbiera{" "}
                 <Link href="/ksef-2027" className={link}>
                   lista kontrolna KSeF na 1 stycznia 2027
                 </Link>
