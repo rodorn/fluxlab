@@ -201,6 +201,7 @@ export const MENU: PozycjaMenu[] = [
           l("/ocena-leada-ai", "29 zł/mies."),
           l("/dane-firmy-z-nip", "19 zł/mies."),
           l("/zamowienia-publiczne-bzp", "49 zł/mies."),
+          l("/czujka-rejestrowa", "od 99 zł/mies."),
         ],
       },
       {
