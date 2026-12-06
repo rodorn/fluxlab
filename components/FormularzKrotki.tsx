@@ -334,7 +334,7 @@ export default function FormularzKrotki({
         </p>
       )}
       <p className="mt-2 text-center text-sm font-medium text-gray-800 dark:text-gray-200">
-        {telefon ? "Oddzwonimy dziś." : "Oddzwonimy w ciągu 2 godzin, w godz. 11–24."}
+        {telefon ? "Numer służy tylko do tej rozmowy." : "Oddzwonimy w ciągu 2 godzin, w godz. 11–24."}
       </p>
       <p className="mt-1 text-center text-xs text-gray-600 dark:text-gray-400">
         Bez newslettera.{" "}
