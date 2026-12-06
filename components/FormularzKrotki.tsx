@@ -291,7 +291,7 @@ export default function FormularzKrotki({
               maxLength={500}
               placeholder={
                 reklama
-                  ? `${opisPlaceholder.replace(/\s*\*$/, "")} (opcjonalnie)`
+                  ? `${opisPlaceholder.replace(/\s*\*$/, "").replace(/ Jedno zdanie$/, "")} (opcjonalnie)`
                   : opisPlaceholder
               }
               className={pole}
