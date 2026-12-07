@@ -14119,3 +14119,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** `sesja napisz FL_meta` doręczone 10:43; log gsc_seria 10:43-10:51, przyjętych próśb 0 z 5 (2 strony już w Google, mapa-procesow i ksef-integracja-erp bez potwierdzenia).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 ponowić w Z17 (upo-w-ksef, mapa-procesow, ksef-integracja-erp); odpowiedź FL_meta z godziną posta; pomiar utm_campaign=upo-ksef po 24 h; następne Z18 od 22:40.
+
+## 2026-12-07 13:10
+**Kanał:** 2/3 (asystenci AI i wyszukiwarka, strony pod zapytania z GSC), zadania Z6, Z7, Z8 planu.
+**Co zrobione:** /kalkulator-podatkowy ma frazę „mały ZUS Plus 2027” w meta description i pierwszym akapicie (krócej niż było); /strefa-wiedzy/automatyzacja-vs-zatrudnienie ma tytuł i opis pod „porównanie kosztów automatyzacji vs zatrudniania”.
+**Ruch:** ostatnia doba 1485 odsłon, 612 osób (raport_ruchu); w odsiewie 24 h 100 ludzi, 7 dni 553; źródła 24 h: bez odsyłacza 61, b2b 14, google-ads 9, www.google.com 9, m.facebook.com 5.
+**Dowód:** commity ef57766e, 4dc552d6, 9633e770; produkcja zawiera nowe meta i tytuł. Lokalny build nadal nie działa (Turbopack, node_modules), sprawdzenie przez Vercel i curl; spojnosc.mjs bez uwag do tych stron.
+**Dla Pawła:** nic.
+**Zostało otwarte:** IndexNow dla obu stron w Z10 po Z9; GSC dla Z8 (upo w ksef, Resend, Zoho) nie sprawdzone; Z9 od 14:40.
