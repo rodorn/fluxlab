@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/make-vs-n8n-crm.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, Make czy n8n do automatyzacji CRM",
@@ -154,6 +155,7 @@ export default function MakeVsN8nCrm() {
       <Header />
       <main>
         <Breadcrumbs href="/make-vs-n8n-crm" items={[{ label: "Make czy n8n do CRM" }]} />
+        <ZdjecieArtykulu slug="make-vs-n8n-crm" />
 
         {/* Hero, kompaktowy */}
         <section className="pt-24 pb-12 bg-gradient-to-b from-accent/10 to-transparent border-b border-gray-100 dark:border-gray-800">
