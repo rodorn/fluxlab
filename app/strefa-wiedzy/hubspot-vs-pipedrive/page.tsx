@@ -94,8 +94,12 @@ export default function HubspotVsPipedriveArticle() {
             <p className={p}>
               HubSpot jest tańszy na starcie i droższy przy rozwoju. Wyższe
               plany oraz płatne pakiety kontaktów marketingowych potrafią
-              kosztować więcej niż roczna licencja Pipedrive dla zespołu.
-              Pipedrive liczy tylko użytkowników.
+              kosztować więcej niż roczna licencja Pipedrive.
+              Jednoosobowo:{" "}
+              <Link href="/strefa-wiedzy/crm-dla-jednoosobowej-firmy" className="text-accent hover:underline">
+                CRM dla jednoosobowej firmy
+              </Link>
+              .
             </p>
 
             <h2 className={h2}>Funkcje i marketing</h2>

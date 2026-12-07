@@ -95,8 +95,14 @@ export default function SamofakturowanieKsefArticle() {
                   .
                 </li>
                 <li>
-                  Uprawnienie do samofakturowania nadane nabywcy przez
-                  sprzedawcę w KSeF.
+                  Uprawnienie nadane nabywcy przez sprzedawcę, u rolnika:{" "}
+                  <Link
+                    href="/strefa-wiedzy/faktura-vat-rr-ksef"
+                    className="text-accent hover:underline"
+                  >
+                    faktura VAT RR
+                  </Link>
+                  .
                 </li>
                 <li>W pliku FA(3) oznaczenie samofakturowania, pole P_17 = 1.</li>
               </ul>

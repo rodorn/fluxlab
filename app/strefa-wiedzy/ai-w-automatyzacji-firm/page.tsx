@@ -107,8 +107,11 @@ export default function AiWAutomatyzacjiFirmPage() {
               Gdzie AI nie powinno decydować samo
             </h2>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              Tam, gdzie błąd dużo kosztuje. Sprawdzony model: AI robi pierwszą
-              analizę, system przekazuje wynik dalej, człowiek zatwierdza
+              Tam, gdzie błąd dużo kosztuje.{" "}
+              <Link href="/strefa-wiedzy/kiedy-ai-ma-sens-a-kiedy-nie" className="text-accent hover:underline">
+                Kiedy AI ma sens
+              </Link>
+              : AI robi pierwszą analizę, system przekazuje wynik dalej, człowiek zatwierdza
               decyzje o wyższym ryzyku.
             </p>
 
