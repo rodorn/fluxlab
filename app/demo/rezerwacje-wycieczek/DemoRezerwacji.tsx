@@ -945,7 +945,7 @@ export default function DemoRezerwacji() {
                                       aria-pressed={wyb}
                                       aria-label={`${dzien} ${MIESIACE_DOP[m.m]}, ${wx.nazwa}, ${PLN(x.cena)} od osoby, ${SEZONY[x.sezon].nazwa}${pelny ? ", brak miejsc" : ""}`}
                                       onClick={() => wybierz(x.id)}
-                                      className={`relative flex items-center justify-center rounded-md border-l-[3px] bg-white px-0.5 py-0.5 text-[9px] font-extrabold tabular-nums leading-none shadow-sm transition hover:-translate-y-px sm:justify-between sm:px-1 sm:text-[11px] dark:bg-gray-900 ${wx.kolor.ramka} ${
+                                      className={`relative flex items-center justify-center rounded-md border-l-[3px] bg-white px-0.5 py-[3px] text-[10px] font-extrabold tabular-nums leading-none shadow-sm transition hover:-translate-y-px sm:justify-between sm:px-1 sm:text-[11px] dark:bg-gray-900 ${wx.kolor.ramka} ${
                                         pelny
                                           ? "text-gray-400 line-through"
                                           : SEZONY[x.sezon].cena
@@ -1062,7 +1062,7 @@ export default function DemoRezerwacji() {
                       <p className="text-sm font-semibold text-gray-900 dark:text-white">
                         Warianty cen tego terminu
                       </p>
-                      <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-3">
+                      <div className="mt-2 grid grid-cols-3 gap-1.5 sm:gap-2">
                         {[
                           ["Dorosły, pokój 2-os.", t.cena, "cena bazowa"],
                           [
@@ -1078,12 +1078,12 @@ export default function DemoRezerwacji() {
                         ].map(([n, c, o]) => (
                           <div
                             key={n as string}
-                            className="rounded-xl border border-gray-200/80 bg-white/70 px-3 py-2 dark:border-gray-700/70 dark:bg-gray-900/60"
+                            className="rounded-xl border border-gray-200/80 bg-white/70 px-2 py-2 sm:px-3 dark:border-gray-700/70 dark:bg-gray-900/60"
                           >
-                            <p className="text-[11px] text-gray-600 dark:text-gray-400">
+                            <p className="text-[10px] leading-tight text-gray-600 sm:text-[11px] dark:text-gray-400">
                               {n}
                             </p>
-                            <p className="text-lg font-extrabold tabular-nums text-gray-900 dark:text-white">
+                            <p className="mt-1 text-sm font-extrabold tabular-nums text-gray-900 sm:text-lg dark:text-white">
                               {PLN(c as number)}
                             </p>
                             <p className="text-[10px] text-gray-500 dark:text-gray-400">
