@@ -14135,3 +14135,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 209444ac, value="fluxlab.pl" w HTML https://fluxlab.pl/start/audyt, zrzut telefonu. Lokalny build nadal pada (node_modules), spojnosc.mjs bez nowych błędów (tylko stare ostrzeżenia skali), build przez Vercel.
 **Dla Pawła:**
 **Zostało otwarte:** Z19 od 00:40, Z20 od 04:40; efekt Z9 mierzyć w Z20.
+
+## 2026-12-07 16:47
+**Kanał:** 3 (narzędzia/KSeF), plan Z10 (kontrola po Z6, Z7, Z9).
+**Co zrobione:** sprawdzone na telefonie i zgłoszone do IndexNow strony zmienione w Z6, Z7, Z9; zrzuty bez błędów układu.
+**Ruch:** raport_ruchu.py uruchomiony na starcie, w tym cyklu nie czytany szerzej; odniesienie z poprzedniego wpisu: 7 dni 2596 sesji, 0 wysłanych zapytań.
+**Dowód:** /kalkulator-podatkowy, /strefa-wiedzy/automatyzacja-vs-zatrudnienie, /start/audyt: 390 px, 0 błędów konsoli; IndexNow: wspólny punkt 403, Yandex 200, Naver 200 (2 z 3 punktów).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z19 od 00:40, Z20 od 04:40; wspólny IndexNow nadal 403 (Bing przez URL Submission).
