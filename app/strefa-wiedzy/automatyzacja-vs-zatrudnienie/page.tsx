@@ -11,11 +11,11 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Automatyzacja vs zatrudnienie: porównanie kosztów, etat 7240 zł",
+  title: "Automatyzacja vs zatrudnienie: porównanie kosztów",
   description:
     "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł miesięcznie, automat od 900 zł netto.",
   openGraph: {
-    title: "Automatyzacja vs zatrudnienie: porównanie kosztów, etat 7240 zł",
+    title: "Automatyzacja vs zatrudnienie: porównanie kosztów",
     description:
       "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł miesięcznie, automat od 900 zł netto.",
     locale: "pl_PL",
