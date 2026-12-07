@@ -67,9 +67,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-amber-500",
       ramka: "border-l-amber-500",
-      tekst: "text-gray-900 dark:text-white",
+      tekst: "text-blue-700 dark:text-blue-300",
       ring: "ring-indigo-500",
-      gradient: "from-slate-700 to-slate-900",
+      gradient: "from-blue-500 to-blue-700",
     },
     terminy: [
       tm("lizbona", "2027-05-08", 3490, "niski", 12),
@@ -100,9 +100,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-emerald-500",
       ramka: "border-l-emerald-500",
-      tekst: "text-gray-900 dark:text-white",
+      tekst: "text-blue-700 dark:text-blue-300",
       ring: "ring-indigo-500",
-      gradient: "from-slate-700 to-slate-900",
+      gradient: "from-blue-500 to-blue-700",
     },
     terminy: [
       tm("zakopane", "2027-05-06", 990, "niski", 24),
@@ -130,9 +130,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-rose-500",
       ramka: "border-l-rose-500",
-      tekst: "text-gray-900 dark:text-white",
+      tekst: "text-blue-700 dark:text-blue-300",
       ring: "ring-indigo-500",
-      gradient: "from-slate-700 to-slate-900",
+      gradient: "from-blue-500 to-blue-700",
     },
     terminy: [
       tm("rzym", "2027-05-04", 2490, "niski", 3),
@@ -157,9 +157,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-sky-500",
       ramka: "border-l-sky-500",
-      tekst: "text-gray-900 dark:text-white",
+      tekst: "text-blue-700 dark:text-blue-300",
       ring: "ring-indigo-500",
-      gradient: "from-slate-700 to-slate-900",
+      gradient: "from-blue-500 to-blue-700",
     },
     terminy: [
       tm("chorwacja", "2027-05-29", 3290, "niski", 18, {
