@@ -14055,3 +14055,41 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 45be7194, produkcja 200 ze zmianą, IndexNow 1 adres (Naver 200); lh-pomiar: / 97 LCP 2.5 s, /wlasny-crm 98 LCP 2.4 s, /sprawdzenie-nip 99 LCP 1.9 s.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 od 22:40, Z15 od 00:40, Z16 od 06:40. Plan chciał ok. -20%, wyszło -13%; build lokalny nadal nie działa (Vercel buduje), więc jakosc.mjs nie był uruchamiany.
+
+## 2026-12-06 22:43
+**Kanał:** KSeF/asystenci AI (kontrola zgłoszeń po zmianach z 6.12), zadanie Z14 planu.
+**Co zrobione:** Sprawdzono IndexNow i mapę po dobie zmian: nic do zgłoszenia, bo wszystkie zmienione adresy poszły wcześniej (Z8); sitemap.xml odpowiada 200, najnowszy lastmod 6.12 19:46.
+**Ruch:** ostatnia doba 793 odsłony, 365 osób (średnia 1015); tydzień 7072 odsłony, 2564 osoby. Źródła: b2b-email 329, b2b 102, google-ads 35, youtube 19, m.facebook.com 18. YouTube: 12 sesji w dobie, 62 w tygodniu. Lejek formularzy 7 dni: 5 rozpoczęło, 0 wysłało.
+**Dowód:** plan-ruchu.md, Z14 oznaczone [x]; brak commitu, bo brak zmian w kodzie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (pomiar poranka) nie wcześniej niż 7.12 06:40.
+
+## 2026-12-07 00:43
+**Kanał:** asystenci AI / KSeF (przygotowanie artykułu z kalendarza), zadanie Z15 planu.
+**Co zrobione:** Wpis kalendarza na 7.12 był duplikatem /strefa-wiedzy/numer-ksef-w-przelewie (115 wyśw., 1 klik w GSC), więc w briefie zapisano nowy kąt: UPO w KSeF, adres /strefa-wiedzy/upo-w-ksef (strony o UPO nie ma), 5 zdań konspektu.
+**Ruch:** ostatnia doba 814 odsłon, 380 osób (średnia 1015); tydzień 7091 odsłon, 2574 osoby. Źródła: b2b-email 341, b2b 107, google-ads 35, youtube 19, m.facebook.com 18. Lejek formularzy 7 dni: 5 rozpoczęło, 0 wysłało. Narzędzia: 0 uruchomień w dobie.
+**Dowód:** cykl/brief-artykul-2026-12-07.txt, Z15 oznaczone [x] w plan-ruchu.md; brak zmian w kodzie, więc bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (pomiar poranka, w poniedziałek 7.12 przypada „Artykuł z kalendarza”, brief w Z15) nie wcześniej niż 06:40; napisanie strony /strefa-wiedzy/upo-w-ksef według briefu.
+
+## 2026-12-07 02:43
+**Kanał:** brak (plan ruchu bez dostępnego zadania).
+**Co zrobione:** czekam na Z16 o 06:40 (7.12), jedyne otwarte zadanie w planie; zgodnie z planem nic poza pomiarem.
+**Ruch:** ostatnia doba 800 odsłon, 371 osób (średnia 1016,7); tydzień 7073 odsłony, 2571 osób. Źródła: b2b-email 337, b2b 107, google-ads 35, youtube 19, m.facebook.com 18. Lejek formularzy 7 dni: 5 rozpoczęło, 0 wysłało. Narzędzia: 0 uruchomień w dobie.
+**Dowód:** brak zmian w kodzie, bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 nie wcześniej niż 06:40; napisanie /strefa-wiedzy/upo-w-ksef według cykl/brief-artykul-2026-12-07.txt.
+
+## 2026-12-07 04:43
+**Kanał:** brak (plan ruchu bez dostępnego zadania).
+**Co zrobione:** czekam na Z16 o 06:40 (7.12), jedyne otwarte zadanie w planie; zgodnie z planem nic poza pomiarem.
+**Ruch:** ostatnia doba 796 odsłon, 371 osób (średnia 1015,4); tydzień 7075 odsłon, 2574 osoby. Źródła: b2b-email 332, b2b 107, google-ads 35, youtube 19, m.facebook.com 18. Lejek formularzy 7 dni: 5 rozpoczęło, 0 wysłało. Narzędzia: 0 uruchomień w dobie.
+**Dowód:** brak zmian w kodzie, bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 nie wcześniej niż 06:40; napisanie /strefa-wiedzy/upo-w-ksef według cykl/brief-artykul-2026-12-07.txt.
+
+## Strategia dobowa 2026-12-07
+**Wynik doby:** ludzie 24 h 79 (pary 46), 7 dni 563 (przed dobą 89 i 555); `raport_ruchu.py` 818 odsłon / 377 osób w 24 h, 7 099 / 2 580 w 7 dni (ponad 80% to piksele b2b-email, 329 sesji). Źródła 7 dni: google 57, facebook ok. 45, chatgpt 20, bing 4, LinkedIn 0, X 0, youtube 7. GSC 3 miesiące: 268 kliknięć, 13,7 tys. wyświetleń, CTR 2%, poz. 15,9; 7 dni: 49 klik., 2,96 tys. wyśw., poz. 13,4. Indeks 214 zindeksowanych / 442 nie (było 209 / 437). Lejek 7 dni: 5 form_start → 0 zapytań; narzędzia 0 uruchomień w dobie (7 w tygodniu). Resend: outreach 0 (6 wysyłek, adresy testowe), Zoho: 0 odpowiedzi na outreach.
+**Plan:** 20 zadań (Z1-Z20, 7.12 06:40 → 8.12 04:40, bez maili; outreach nadal zatrzymany decyzją 19.11). Godziny dostają: artykuł z kalendarza (UPO w KSeF), indeksowanie nowej puli GSC, trzy zapytania z GSC bez kliknięć (mały ZUS Plus 2027, koszt automatyzacji vs zatrudnienie, biała lista), droga do uruchomienia narzędzia z / i skrócenie formularza /ksef-integracja-erp, Facebook (temat UPO), porządki w 404/4xx i linkach wewnętrznych.
+**Trzy najważniejsze na dziś:** Z1 (artykuł /strefa-wiedzy/upo-w-ksef według briefu), Z5 (do 10 próśb o indeksowanie po 10:40, upo-w-ksef pierwsze), Z9 i Z11 (narzędzie z / i formularz: 62 widoki narzędzia, 20 widoków formularza, 7 uruchomień i 5 form_start w tygodniu).
+**Dla Pawła:** nic do zrobienia dziś. Do decyzji, bez pośpiechu (2 min): wznowienie outreachu zostaje wyłączone (56 maili = 1 osoba, 0 odpowiedzi; licznik b2b-email to piksele otwarć, nie ludzie); jeśli chcesz wznowić, napisz, inaczej plan dalej nie wysyła maili.
