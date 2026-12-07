@@ -69,7 +69,7 @@ export default function BladWFakturzeKsefArticle() {
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="mt-4 h1-artykulu">Błąd w fakturze w KSeF</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Błąd w fakturze z numerem KSeF poprawiasz korektą, bo edycja i
+              Błąd w fakturze z <Link href="/strefa-wiedzy/upo-w-ksef" className="text-accent hover:underline">UPO</Link> poprawiasz korektą, bo edycja i
               usunięcie są niemożliwe. Odrzucony plik wyślij od nowa.
             </p>
           </div>

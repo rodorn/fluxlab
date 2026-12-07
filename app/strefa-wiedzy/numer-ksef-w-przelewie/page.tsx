@@ -87,7 +87,7 @@ export default function NumerKsefWPrzelewieArticle() {
             <section>
               <h2 className="mb-4 h2-sekcji">Jedna faktura czy kilka</h2>
               <p className={akapit}>
-                Za jedną fakturę wpisujesz jej numer KSeF. Za kilka faktur
+                Za jedną fakturę wpisujesz numer KSeF z <Link href="/strefa-wiedzy/upo-w-ksef" className={link}>UPO</Link>. Za kilka faktur
                 jednego sprzedawcy wpisujesz zbiorczy identyfikator: numer
                 nadawany zestawowi co najmniej dwóch faktur. Generuje go
                 wystawca albo odbiorca w Aplikacji Podatnika KSeF lub w

@@ -75,8 +75,8 @@ export default function KiedyOdliczycVatKsefArticle() {
               Kiedy odliczyć VAT z faktury z KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Najwcześniej w rozliczeniu za miesiąc, w którym KSeF nadał
-              fakturze numer.{" "}
+              Najwcześniej w rozliczeniu za miesiąc, w którym KSeF
+              nadał numer (<Link href="/strefa-wiedzy/upo-w-ksef" className="text-accent hover:underline">UPO</Link>).{" "}
               <Link
                 href="/strefa-wiedzy/data-wystawienia-faktury-ksef"
                 className="text-accent hover:underline"
