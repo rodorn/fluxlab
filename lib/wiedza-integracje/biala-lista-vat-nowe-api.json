@@ -20,8 +20,8 @@
       ],
       "linki": [
         {
-          "tekst": "Sprawdź NIP na białej liście: status VAT w 10 s",
-          "href": "/sprawdzenie-nip?utm_source=fluxlab&utm_medium=artykul&utm_content=biala-lista-vat-nowe-api"
+          "tekst": "Sprawdź NIP i konto firmy na białej liście",
+          "href": "/sprawdz-kontrahenta?utm_source=fluxlab&utm_medium=artykul&utm_content=biala-lista-vat-nowe-api"
         }
       ]
     },

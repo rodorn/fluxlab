@@ -14159,3 +14159,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit a3e11822; zrzuty 390 px z utm i bez, 0 błędów konsoli; produkcja serwuje nowy placeholder. Lokalny build nadal pada (node_modules), sprawdzone przez Vercela.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z12-Z18 odblokowane czasowo, Z19 od 00:40, Z20 od 04:40; efekt Z11 mierzyć w Z20. IndexNow: brak zmienionych adresów do zgłoszenia.
+
+<!-- WYSLANO 2026-12-07 21:50 -->
+
+## 2026-12-07 22:50
+**Kanał:** 2 (widoczność w asystentach AI), plan Z12.
+**Co zrobione:** 8 adresów ze zmian Z1, Z3, Z6, Z7, Z9, Z11 zgłoszonych w Bing URL Submission; odczytane cytowania Copilota z AI Performance.
+**Ruch:** ostatnia doba: 2094 odsłony, 739 osób; 7 dni: 7662 odsłony, 2670 osób. YouTube: 15 sesji w dobie, 77 w 7 dni (wejścia na /strefa-wiedzy/automatyzacja-obslugi-klienta i ksef-2027-w-malej-firmie). Bing AI: 109 cytowań w 7 dni (30.11-5.12), 11 stron.
+**Dowód:** „Success: 8 URLs submitted Succesfully" (22:43); top cytowane: faktura-vat-rr-ksef 20, limit-10-tys-poza-ksef 12, biala-lista-vat-nowe-api 12 (zaw-fa-ksef też 12). Prawie wszystko to artykuły KSeF; cytowanie nie przekłada się na wejścia (Bing nie rozbudowywać).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13-Z18 do sprawdzenia w planie, Z19 od 00:40, Z20 od 04:40.
