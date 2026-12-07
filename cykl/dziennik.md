@@ -14127,3 +14127,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commity ef57766e, 4dc552d6, 9633e770; produkcja zawiera nowe meta i tytuł. Lokalny build nadal nie działa (Turbopack, node_modules), sprawdzenie przez Vercel i curl; spojnosc.mjs bez uwag do tych stron.
 **Dla Pawła:** nic.
 **Zostało otwarte:** IndexNow dla obu stron w Z10 po Z9; GSC dla Z8 (upo w ksef, Resend, Zoho) nie sprawdzone; Z9 od 14:40.
+
+## 2026-12-07 14:43
+**Kanał:** 3 (narzędzia, droga do pierwszego uruchomienia), plan Z9.
+**Co zrobione:** w polu audytu na /start/audyt wpisana przykładowa domena fluxlab.pl, zaznaczana po kliknięciu, więc pierwszy wynik to jedno kliknięcie. Na samej / pola audytu nie ma (to wariant „strony”).
+**Ruch:** 7 dni: 2596 sesji, 6 rozpoczęło formularz, 0 wysłało zapytanie (raport_ruchu.py, pełny raport nieczytany dalej w tym cyklu).
+**Dowód:** commit 209444ac, value="fluxlab.pl" w HTML https://fluxlab.pl/start/audyt, zrzut telefonu. Lokalny build nadal pada (node_modules), spojnosc.mjs bez nowych błędów (tylko stare ostrzeżenia skali), build przez Vercel.
+**Dla Pawła:**
+**Zostało otwarte:** Z19 od 00:40, Z20 od 04:40; efekt Z9 mierzyć w Z20.
