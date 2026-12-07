@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/podszywanie-pod-salony-samochodowe.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, badanie zabezpieczeń poczty firmowej",
@@ -62,6 +63,7 @@ export default function Page() {
             { label: "Podszywanie pod salony" },
           ]}
         />
+        <ZdjecieArtykulu slug="podszywanie-pod-salony-samochodowe" />
 
         <span className="section-label mt-6 block">Strefa wiedzy</span>
         <h1 className="h1-artykulu mt-4">

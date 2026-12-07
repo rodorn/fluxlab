@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/samofakturowanie-ksef.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, KSeF i automatyzacja dla firm",
@@ -60,6 +61,7 @@ export default function SamofakturowanieKsefArticle() {
             { label: "Samofakturowanie w KSeF" },
           ]}
         />
+        <ZdjecieArtykulu slug="samofakturowanie-ksef" />
         <section className="pt-24 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>

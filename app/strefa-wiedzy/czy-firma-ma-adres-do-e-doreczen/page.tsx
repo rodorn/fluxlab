@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HasloSlownika from "@/components/HasloSlownika";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/czy-firma-ma-adres-do-e-doreczen.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, KSeF i automatyzacja dla firm",
@@ -74,6 +75,7 @@ export default function CzyFirmaMaAdresArticle() {
             { label: "Czy firma ma adres do e-Doręczeń" },
           ]}
         />
+        <ZdjecieArtykulu slug="czy-firma-ma-adres-do-e-doreczen" />
         <section className="pt-24 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>

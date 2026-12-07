@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import FaqSekcja from "@/components/FaqSekcja";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import RevealOnScroll from "@/components/RevealOnScroll";
@@ -130,8 +131,9 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
             </div>
           </div>
         </section>
+        <ZdjecieArtykulu slug={p.slug} szeroko />
 
-        <div className="mx-auto max-w-5xl px-6 pb-20 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-12 lg:px-8">
+        <div className="mx-auto mt-10 max-w-5xl px-6 pb-20 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-12 lg:px-8">
           <nav aria-label="Spis treści" className="mb-8 lg:mb-0 print:hidden">
             <div className="lg:sticky lg:top-24">
               <p className="section-label mb-3">Spis treści</p>

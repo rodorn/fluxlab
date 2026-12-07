@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/panel-do-sesji-ai.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, panel do zarządzania sesjami AI",
@@ -68,6 +69,7 @@ export default function PanelDoSesjiAiArticle() {
             },
           ]}
         />
+        <ZdjecieArtykulu slug="panel-do-sesji-ai" />
 
         <span className="section-label mt-6 block">Strefa wiedzy</span>
         <h1 className="h1-artykulu mt-4 mb-4">

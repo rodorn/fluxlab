@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import { dataZmiany } from "@/lib/data-zmiany";
@@ -47,16 +48,14 @@ export function metadaneArtykuluWideo(d: ArtykulWideoDane): Metadata {
       description: d.opis,
       locale: "pl_PL",
       type: "article",
-      ...(d.youtubeId && {
-        images: [
-          {
-            url: `https://i.ytimg.com/vi/${d.youtubeId}/hqdefault.jpg`,
-            width: 480,
-            height: 360,
-            alt: d.h1,
-          },
-        ],
-      }),
+      images: [
+        {
+          url: `/og/${d.slug}.jpg`,
+          width: 1200,
+          height: 630,
+          alt: d.h1,
+        },
+      ],
     },
     alternates: { canonical: adres(d) },
   };
@@ -98,6 +97,7 @@ export default function ArtykulWideo({
             { label: d.tytulKrotki },
           ]}
         />
+        <ZdjecieArtykulu slug={d.slug} />
 
         <section className="pt-16 pb-8">
           <div className="container-wide max-w-3xl mx-auto text-center">

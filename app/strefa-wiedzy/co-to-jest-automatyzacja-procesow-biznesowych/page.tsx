@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/co-to-jest-automatyzacja-procesow-biznesowych.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, Automatyzacja leadów, CRM i raportowania dla firm B2B",
@@ -65,6 +66,7 @@ export default function AutomatyzacjaProcesowArticle() {
             { label: "Co to jest automatyzacja procesów biznesowych?" },
           ]}
         />
+        <ZdjecieArtykulu slug="co-to-jest-automatyzacja-procesow-biznesowych" />
 
         <article className="max-w-3xl mx-auto px-6 lg:px-8 pt-16 pb-8">
           <div className="text-center">

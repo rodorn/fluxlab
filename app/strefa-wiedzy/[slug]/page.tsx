@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: "pl_PL",
       type: "article",
       publishedTime: p.opublikowano,
+      images: [{ url: `/og/${p.slug}.jpg`, width: 1200, height: 630, alt: p.tytul }],
     },
   };
 }

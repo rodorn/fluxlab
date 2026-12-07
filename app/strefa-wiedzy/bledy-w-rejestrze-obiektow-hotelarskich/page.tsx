@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/bledy-w-rejestrze-obiektow-hotelarskich.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, badanie rejestru obiektów hotelarskich",
@@ -66,6 +67,7 @@ export default function Page() {
             { label: "Błędy w rejestrze hoteli" },
           ]}
         />
+        <ZdjecieArtykulu slug="bledy-w-rejestrze-obiektow-hotelarskich" />
 
         <p className="section-label mt-6">Strefa wiedzy</p>
         <h1 className="mt-4 h1-artykulu">

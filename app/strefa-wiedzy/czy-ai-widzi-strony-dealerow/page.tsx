@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/czy-ai-widzi-strony-dealerow.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, badanie widoczności stron dla asystentów AI",
@@ -62,6 +63,7 @@ export default function Page() {
             { label: "Czy AI widzi strony dealerów" },
           ]}
         />
+        <ZdjecieArtykulu slug="czy-ai-widzi-strony-dealerow" />
 
         <p className="section-label mt-6">Strefa wiedzy</p>
         <h1 className="mt-4 h1-artykulu">

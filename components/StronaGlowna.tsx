@@ -244,6 +244,21 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
           <HeroNic />
         </section>
 
+        <figure className="relative z-10 mx-auto -mt-4 mb-10 w-full max-w-6xl px-6">
+          <picture>
+            <source type="image/avif" srcSet="/zdjecia/hero-480.avif 480w, /zdjecia/hero-960.avif 960w" sizes="(min-width: 1152px) 1104px, 100vw" />
+            <source type="image/webp" srcSet="/zdjecia/hero-480.webp 480w, /zdjecia/hero-960.webp 960w" sizes="(min-width: 1152px) 1104px, 100vw" />
+            <img
+              src="/zdjecia/hero-960.webp"
+              alt="Biurko z laptopem pokazującym przepływ zgłoszeń, widok na miasto o zmroku"
+              width={960}
+              height={640}
+              decoding="async"
+              className="aspect-[21/9] w-full rounded-3xl object-cover shadow-xl"
+            />
+          </picture>
+        </figure>
+
         <section
           aria-labelledby="oferta"
           className="container-wide relative pb-16"

@@ -1,0 +1,72 @@
+[
+ {
+  "nazwa": "procesy",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Photorealistic wide shot of a calm modern office desk at dusk, laptop showing abstract flow diagram, soft indigo and violet light, shallow depth of field, no people, no text",
+  "t": "2026-12-07T20:51:34",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "hero",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Wide cinematic view of a minimalist modern workspace at blue hour, large window with city lights, laptop with glowing abstract flow lines, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:11",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "poczta",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Sunlit desk with a laptop open on an abstract inbox view, a stack of paper envelopes and a mug, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:12",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "badania",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Bright analyst workspace, laptop with abstract bar and line charts, magnifying glass on paper reports, window light, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:12",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "ksef",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Orderly accountant's desk with stacked invoices, a calculator, laptop and a stamp, soft daylight, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:13",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "crm",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Close-up of a tidy desk with a tablet showing a colorful sales pipeline board with cards, coffee, morning window light, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:13",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "wideo",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Video production desk: camera on tripod, laptop with abstract timeline, headphones, moody indigo light, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:15",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "narzedzia",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Top-down view of a designer's desk with a laptop, calculator and notebook with neat charts, warm daylight, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:15",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "ai",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Dark elegant workspace, glowing abstract neural network of light points on a monitor, long exposure feel, cinematic, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:16",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "sprzedaz",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "A modern meeting table with a laptop showing a rising sales chart, notebook and pen, afternoon light, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T20:52:17",
+  "sesja": "FL_strona"
+ }
+]

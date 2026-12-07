@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og/hubspot-vs-pipedrive.jpg",
         width: 1200,
         height: 630,
         alt: "Fluxlab, Automatyzacja leadów, CRM i raportowania dla firm B2B",
@@ -69,6 +70,7 @@ export default function HubspotVsPipedriveArticle() {
             { label: "HubSpot vs Pipedrive, który CRM dla małej firmy" },
           ]}
         />
+        <ZdjecieArtykulu slug="hubspot-vs-pipedrive" />
 
         <section className="pt-16 pb-6">
           <div className="container-wide max-w-3xl mx-auto">
