@@ -14101,3 +14101,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit d1f78310, https://fluxlab.pl/strefa-wiedzy/upo-w-ksef 200, w sitemap.xml, IndexNow zgłoszony. Lokalny build niemożliwy (dowiązanie node_modules, znane), sprawdzono tsc, spojnosc.mjs (błędy tylko dawne) i produkcję.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z2 i dalsze według godzin planu; Z5 po 10:40 zgłasza upo-w-ksef do indeksowania w GSC.
+
+<!-- WYSLANO 2026-12-07 07:05 -->
+
+## 2026-12-07 08:55
+**Kanał:** 2 (widoczność w asystentach AI) i 3 (KSeF), zadania Z2 i Z3 planu.
+**Co zrobione:** sprawdzono upo-w-ksef na telefonie (czytelne, 0 błędów) i dodano po jednym linku do niej z numer-ksef-w-przelewie, kiedy-odliczyc-vat-z-faktury-ksef i blad-w-fakturze-ksef.
+**Ruch:** ostatnia doba 799 odsłon, 371 osób; b2b-email 325, b2b 102, google-ads 35, youtube 32, m.facebook.com 18 (odczyt z 06:43, bez nowego).
+**Dowód:** commit f1d88cbf, produkcja 3/3 zawiera link, IndexNow 3 adresy (2 z 3 punktów przyjęło). `wc -m` rośnie o markup linków (24868 do 25093), widoczny tekst praktycznie bez zmian.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 (temat dla fluxlab-meta) i dalej wg godzin planu; Z5 po 10:40.
