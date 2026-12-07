@@ -14169,3 +14169,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** „Success: 8 URLs submitted Succesfully" (22:43); top cytowane: faktura-vat-rr-ksef 20, limit-10-tys-poza-ksef 12, biala-lista-vat-nowe-api 12 (zaw-fa-ksef też 12). Prawie wszystko to artykuły KSeF; cytowanie nie przekłada się na wejścia (Bing nie rozbudowywać).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13-Z18 do sprawdzenia w planie, Z19 od 00:40, Z20 od 04:40.
+
+## 2026-12-07 23:00
+**Kanał:** 3 (narzędzia), plan Z13.
+**Co zrobione:** w artykule o białej liście VAT pierwszy link w pierwszej sekcji prowadzi teraz do narzędzia /sprawdz-kontrahenta (było /sprawdzenie-nip); długość tekstu bez wzrostu.
+**Ruch:** bez zmian względem wpisu 22:50.
+**Dowód:** commit 3b705030, produkcja serwuje link z utm; IndexNow uruchomione.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14-Z18, Z19 od 00:40, Z20 od 04:40; efekt Z13 mierzyć w Z20.
