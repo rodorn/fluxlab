@@ -384,6 +384,13 @@ export const categories: Category[] = [
         bezOkladki: true,
       },
       {
+        href: "/strefa-wiedzy/upo-w-ksef",
+        title: "UPO w KSeF",
+        description:
+          "Urzędowe poświadczenie odbioru to dowód przyjęcia faktury, nie jej numer.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/certyfikat-ksef",
         title: "Certyfikat KSeF",
         description:

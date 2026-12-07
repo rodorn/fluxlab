@@ -19,7 +19,7 @@ Zasady dla każdego wpisu:
 - [x] 23.11 | automatyzacja | Przerwa świąteczna bez zgubionych zapytań: autoodpowiedź, dyżur, przypomnienie po powrocie. Link: /automatyzacja-follow-up. => 23.11 https://fluxlab.pl/strefa-wiedzy/przerwa-swiateczna-w-firmie
   (zamiana z 21.12, strateg 22.11: bramka CRM 11.11 blokuje temat CRM; temat świąteczny opublikowany 4 tygodnie wcześniej zdąży do indeksu przed świętami)
 - [x] 30.11 | KSeF | Kasa fiskalna i KSeF od 1 stycznia 2027: faktura do paragonu po końcu przepisów przejściowych. Link: /ksef-2027. => 30.11 https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (kąt: oznaczenie FP)
-- [ ] 07.12 | KSeF | Numer KSeF w przelewie od 2027: kiedy trzeba go podać i jak program bankowy ma go wziąć sam. Link: /numer-ksef.
+- [x] 07.12 | KSeF | UPO w KSeF (kąt zmieniony, numer w przelewie był duplikatem). Link: /ksef-2027. => 7.12 https://fluxlab.pl/strefa-wiedzy/upo-w-ksef
   (duplikat strony /strefa-wiedzy/numer-ksef-w-przelewie, zmień kąt na: numer KSeF na przelewie, gdy faktury płaci księgowość albo bank firmowy: skąd wziąć numer z faktury i co wpisać przy płatności zbiorczej; albo weź następny temat bez strony)
 - [ ] 14.12 | podatki | Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć, czy się opłaca (nie dubluj ryczalt-czy-liniowy, tylko termin i decyzja). Link: /kalkulator-podatkowy.
   (częściowy duplikat stron /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026, /strefa-wiedzy/ryczalt-czy-liniowy i /strefa-wiedzy/skala-czy-liniowy-jdg, zmień kąt na: sam termin i procedura zmiany formy na 2027, bez porównania form, z linkiem do tych trzech stron)

@@ -1,0 +1,16 @@
+Brief na "Artykuł z kalendarza" poniedziałek 7.12.2026 (Z15, przygotowany 7.12 00:43)
+
+Dlaczego nie numer KSeF w przelewie: ta strona już istnieje (/strefa-wiedzy/numer-ksef-w-przelewie, GSC 28.11-4.12: 115 wyświetleń, 1 klik, zapytanie "numer ksef w przelewie" 21 wyświetleń) i wpis kalendarza byłby duplikatem. Tej strony nie ruszamy.
+
+KĄT (jeden): UPO w KSeF, czyli urzędowe poświadczenie odbioru: co to jest, czym różni się od numeru KSeF i gdzie je znaleźć po wysłaniu faktury.
+
+Adres: /strefa-wiedzy/upo-w-ksef (sprawdzone ls app/strefa-wiedzy 7.12: nie ma strony o UPO; wzmianki są tylko w faktury-kosztowe-z-ksef, faktury-z-ksef-po-zmianie-biura, zalacznik-do-faktury-ksef).
+
+Konspekt, 5 zdań:
+1. UPO to dokument z KSeF potwierdzający, że faktura została przyjęta i dostała numer KSeF, razem z datą i godziną przyjęcia.
+2. Numer KSeF identyfikuje fakturę, UPO jest dowodem jej przyjęcia, więc to dwie różne rzeczy i nie zastępują się nawzajem.
+3. Wystawca pobiera UPO z systemu po wysłaniu faktury, a gdy faktura zostanie odrzucona, UPO nie powstaje i trzeba poprawić błąd.
+4. UPO warto trzymać razem z fakturą w archiwum, bo przy sporze o termin wystawienia to ono pokazuje, kiedy KSeF fakturę przyjął.
+5. Na końcu odsyłacz do darmowego sprawdzenia gotowości do KSeF oraz do stron o numerze KSeF w przelewie i o błędzie w fakturze.
+
+Wymagania wykonawcy: krótka strona (akapity 2-3 zdania, FAQ do 4 pytań), liczba mnoga, bez długich myślników, bez klientów i referencji, treść zweryfikować z oficjalną dokumentacją KSeF (Ministerstwo Finansów) przed publikacją, nowy adres dodać do mapy i zgłosić IndexNow.

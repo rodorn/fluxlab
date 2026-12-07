@@ -21,6 +21,12 @@ export const SLOWNIK: Haslo[] = [
     link: { href: "/numer-ksef", tekst: "Sprawdź numer KSeF" },
   },
   {
+    haslo: "UPO",
+    slug: "upo",
+    opis: "Urzędowe poświadczenie odbioru z KSeF. Potwierdza, że faktura została przyjęta, i podaje jej numer KSeF oraz datę i godzinę przyjęcia.",
+    link: { href: "/strefa-wiedzy/upo-w-ksef", tekst: "UPO w KSeF" },
+  },
+  {
     haslo: "FA(3)",
     slug: "fa3",
     opis: "Obecna struktura logiczna e-faktury, czyli wzór pliku XML, który przyjmuje KSeF. Program do faktur musi ją obsługiwać, inaczej faktura zostanie odrzucona.",
