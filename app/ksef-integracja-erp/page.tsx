@@ -114,6 +114,7 @@ export default function KsefIntegracjaErp() {
           <FormularzKrotki
             samNumer
             zawsze
+            opisOpcjonalny
             formId="ksef_erp"
             naglowek="Wycena w godzinę, 0 zł"
             opisPlaceholder="Twój system do faktur *"

@@ -24,6 +24,7 @@ export default function FormularzKrotki({
   samNumer = false,
   telefon,
   terminy = false,
+  opisOpcjonalny = false,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -40,6 +41,8 @@ export default function FormularzKrotki({
   telefon?: { pytanie: string; opcje: string[] };
   /** Opcjonalny krok „Wolę wybrać godzinę rozmowy”: kalendarz Google Meet (poza trybem reklamy). */
   terminy?: boolean;
+  /** Opis potrzeby nieobowiązkowy także poza trybem reklamy. */
+  opisOpcjonalny?: boolean;
 }) {
   const [termin, setTermin] = useState("");
   const [pokazTerminy, setPokazTerminy] = useState(false);
@@ -134,7 +137,7 @@ export default function FormularzKrotki({
       setBladKontakt("Zaproszenie na Meet wyślemy mailem, wpisz adres e-mail.");
       return;
     }
-    if (!telefon && !tylkoNumer && !reklama && !meet && !polaOpis.value.trim()) {
+    if (!telefon && !tylkoNumer && !reklama && !opisOpcjonalny && !meet && !polaOpis.value.trim()) {
       polaOpis.setAttribute("aria-invalid", "true");
       polaOpis.focus();
       setBladOpis("Napisz jednym zdaniem, czego potrzebujesz.");
@@ -295,17 +298,17 @@ export default function FormularzKrotki({
         {!telefon && !tylkoNumer && (
           <>
             <label className="sr-only" htmlFor={`krotki-msg-${formId}`}>
-              {reklama
+              {reklama || opisOpcjonalny
                 ? opisEtykieta.replace("(wymagane)", "(opcjonalnie)")
                 : opisEtykieta}
             </label>
             <input
               id={`krotki-msg-${formId}`}
               name="message"
-              required={!reklama}
+              required={!reklama && !opisOpcjonalny}
               maxLength={500}
               placeholder={
-                reklama
+                reklama || opisOpcjonalny
                   ? `${opisPlaceholder.replace(/\s*\*$/, "").replace(/ Jedno zdanie$/, "")} (opcjonalnie)`
                   : opisPlaceholder
               }
