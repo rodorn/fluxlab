@@ -238,7 +238,7 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
           <p data-poza-reklama="" className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60">
             Landing od 790 zł, naprawa obecnej strony od 150 zł
           </p>
-          <FormularzKrotki formId="krotki_home" />
+          <FormularzKrotki formId="krotki_home" terminy />
             </>
           )}
           <HeroNic />

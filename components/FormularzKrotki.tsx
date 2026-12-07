@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { readUtm } from "@/lib/zrodlo";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import WyborTerminu from "@/components/WyborTerminu";
 
 const pole =
   "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-base text-gray-900 placeholder-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-400";
@@ -22,6 +23,7 @@ export default function FormularzKrotki({
   nip = false,
   samNumer = false,
   telefon,
+  terminy = false,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -36,7 +38,11 @@ export default function FormularzKrotki({
   samNumer?: boolean;
   /** Tryb „oddzwońcie”: jedno obowiązkowe pole Telefon, pod nim nieobowiązkowy wybór. */
   telefon?: { pytanie: string; opcje: string[] };
+  /** Opcjonalny krok „Wolę wybrać godzinę rozmowy”: kalendarz Google Meet (poza trybem reklamy). */
+  terminy?: boolean;
 }) {
+  const [termin, setTermin] = useState("");
+  const [pokazTerminy, setPokazTerminy] = useState(false);
   const [wybor, setWybor] = useState("");
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
@@ -121,7 +127,14 @@ export default function FormularzKrotki({
       setBladKontakt("Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
-    if (!telefon && !tylkoNumer && !reklama && !polaOpis.value.trim()) {
+    const meet = terminy && !reklama && !telefon && !!termin;
+    if (meet && !maEmail) {
+      polaKontakt.setAttribute("aria-invalid", "true");
+      polaKontakt.focus();
+      setBladKontakt("Zaproszenie na Meet wyślemy mailem, wpisz adres e-mail.");
+      return;
+    }
+    if (!telefon && !tylkoNumer && !reklama && !meet && !polaOpis.value.trim()) {
       polaOpis.setAttribute("aria-invalid", "true");
       polaOpis.focus();
       setBladOpis("Napisz jednym zdaniem, czego potrzebujesz.");
@@ -138,10 +151,12 @@ export default function FormularzKrotki({
         : tylkoNumer
           ? "Prośba o oddzwonienie: klient zostawił sam numer."
           : wartosc("message") ||
-            "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby.",
-      contactPref: maEmail ? "email" : "phone",
+            (meet
+              ? "Prośba o spotkanie w Google Meet."
+              : "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby."),
+      contactPref: meet ? "meet" : maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
-      termin: "",
+      termin: meet ? termin : "",
       website: wartosc("website"),
       krotki: true,
       skad: "",
@@ -329,6 +344,26 @@ export default function FormularzKrotki({
           </>
         )}
       </div>
+      {terminy && !reklama && !telefon && (
+        <div className="mt-2">
+          <button
+            type="button"
+            aria-expanded={pokazTerminy}
+            onClick={() => {
+              setPokazTerminy((v) => !v);
+              if (pokazTerminy) setTermin("");
+            }}
+            className="text-sm text-accent underline underline-offset-2"
+          >
+            {pokazTerminy ? "Bez terminu, odpiszemy sami" : "Wolę wybrać godzinę rozmowy w Google Meet"}
+          </button>
+          {pokazTerminy && (
+            <div className="mt-3">
+              <WyborTerminu onZmiana={setTermin} />
+            </div>
+          )}
+        </div>
+      )}
       {samNumer && (
         <button
           type="button"
@@ -343,7 +378,7 @@ export default function FormularzKrotki({
         disabled={wysylka}
         className="btn-primary btn-lg mt-3 w-full disabled:opacity-60"
       >
-        {wysylka ? "Wysyłanie..." : przycisk}
+        {wysylka ? "Wysyłanie..." : termin ? "Wyślij, umów rozmowę" : przycisk}
       </button>
       {blad && (
         <p

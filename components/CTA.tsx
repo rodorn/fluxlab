@@ -50,6 +50,7 @@ function CTAFormularz() {
         <LandingForm
           formId="kontakt"
           h1
+          terminy
           heading="Napisz, czego potrzebujesz"
           intro="Odpiszemy z ceną i terminem, w godzinę."
           poWstepie={<OddzwonTelefon formId="kontakt" />}
