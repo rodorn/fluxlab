@@ -68,5 +68,145 @@
   "prompt": "A modern meeting table with a laptop showing a rising sales chart, notebook and pen, afternoon light, no people, no text, no logos, photorealistic, soft indigo and violet accents, shallow depth of field",
   "t": "2026-12-07T20:52:17",
   "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "umowa",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Contract documents on a desk with a fountain pen ready to sign, laptop blurred behind, warm light, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:35",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "oferta",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Conference table with printed proposal booklet, tablet with a chart and two coffee cups, afternoon light, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:36",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "chatbot",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Smartphone and laptop on a desk showing abstract chat bubbles in indigo, soft light, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:36",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "arkusz",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Large monitor showing an abstract spreadsheet grid with highlighted cells, keyboard and mug, office, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:37",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "zespol",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Empty modern meeting room with a large screen showing an abstract video call grid, long table, daylight, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:37",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "followup",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Smartphone showing an abstract reminder notification beside an open planner and pen on a wooden desk, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:37",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "ksef-faktury",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Accountant desk with a tablet showing an abstract electronic invoice layout, stack of printed invoices, daylight, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:38",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "kod",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Developer workstation: dual monitors with abstract colorful code blocks, mechanical keyboard, night, indigo glow, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:38",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "podatki",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Desk with tax forms in folders, calculator, pen and a small plant, tidy and bright, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:38",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "urzedowe",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Stack of official-looking sealed envelopes and a laptop with an abstract secure mailbox, desk by window, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:39",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "mvp",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Whiteboard with abstract sticky notes and sketched app screens, laptop on table in front, bright startup room, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:39",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "integracje",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Close-up of a network patch panel with neatly routed colorful cables, shallow depth of field, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:39",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "ksef-klucz",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Close-up of a laptop with a glowing padlock icon and a small hardware security key lying beside it, dark moody desk, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:39",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "serwer",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Clean data center aisle with server racks lit by cool indigo LEDs, perspective view, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:39",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "raporty",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Wide monitor with an abstract analytics dashboard of KPIs and line charts, office at dusk, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:40",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "automatyzacja",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Abstract close-up of mechanical gears gently blended with glowing flow lines on a desk, macro, cinematic, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:40",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "terminy",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Wall calendar with several days circled in red pen next to a desk with laptop and clock, morning light, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:40",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "rodo",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Laptop with a glowing shield and padlock icon on screen, folder of documents, subtle dark desk, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:40",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "sklep",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Small e-commerce warehouse corner: cardboard parcels on shelf, packing tape, laptop with abstract product grid, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:41",
+  "sesja": "FL_strona"
+ },
+ {
+  "nazwa": "strona",
+  "zrodlo": "generowane (gpt-image-2)",
+  "prompt": "Web designer desk: laptop showing an abstract website wireframe, sketchbook with layout drawings, colored pens, no people, no text, no logos, no readable writing, photorealistic, soft indigo and violet accents, shallow depth of field",
+  "t": "2026-12-07T21:04:47",
+  "sesja": "FL_strona"
  }
 ]
