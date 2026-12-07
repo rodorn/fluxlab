@@ -12,11 +12,11 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 export const metadata: Metadata = {
   title: "Kalkulator JDG 2026: ryczałt, liniowy, skala i ZUS | Fluxlab",
   description:
-    "Porównaj ryczałt, podatek liniowy i skalę dla JDG w 2026. Uwzględnia ZUS, składkę zdrowotną, VAT, koszty prywatne i samochód. Bez rejestracji.",
+    "Mały ZUS Plus 2027: limit 120 000 zł przychodu. Porównaj ryczałt, liniowy i skalę dla JDG z ZUS, zdrowotną, VAT i samochodem. Bez rejestracji.",
   openGraph: {
     title: "Kalkulator JDG 2026: ryczałt, liniowy, skala i ZUS | Fluxlab",
     description:
-      "Porównaj ryczałt, podatek liniowy i skalę podatkową dla JDG w 2026. ZUS, zdrowotna, VAT, koszty prywatne i samochód.",
+      "Mały ZUS Plus 2027: limit 120 000 zł przychodu. Ryczałt, liniowy i skala dla JDG z ZUS, zdrowotną, VAT i samochodem.",
     locale: "pl_PL",
     type: "website",
     images: [
@@ -68,10 +68,9 @@ export default function KalkulatorPodatkowyPage() {
                 <p className="section-label mb-3">Narzędzie</p>
                 <h1 className="h1-strony">Kalkulator JDG 2026</h1>
                 <p className="mt-3 text-lg text-gray-600 dark:text-gray-400">
-                  W 2026 skala to 12% do 120 000 zł i 32% powyżej, liniowy 19%,
-                  ryczałt od 2 do 17%. Przy niskich kosztach zwykle wygrywa
-                  ryczałt, przy wysokich liniowy albo skala. Wpisz przychód i
-                  koszty, a policzymy wszystkie trzy.
+                  Mały ZUS Plus 2027 przysługuje przy przychodzie do 120 000 zł
+                  w poprzednim roku, przez 36 miesięcy w oknie 60. Wpisz
+                  przychód i koszty, a policzymy ryczałt, liniowy i skalę.
                 </p>
                 <ul className="mt-4 space-y-2">
                   {[
