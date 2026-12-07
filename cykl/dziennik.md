@@ -14151,3 +14151,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md:26.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z19 od 00:40, Z20 od 04:40.
+
+## 2026-12-07 20:43
+**Kanał:** 3 (narzędzia/KSeF), plan Z11.
+**Co zrobione:** formularz na /ksef-integracja-erp ma jedno pole obowiązkowe (telefon albo e-mail); opis systemu do faktur był wymagany poza trybem reklamy, teraz jest opcjonalny.
+**Ruch:** 7 dni: 2655 sesji, 5 rozpoczęło formularz, 0 wysłało zapytanie (raport_ruchu.py).
+**Dowód:** commit a3e11822; zrzuty 390 px z utm i bez, 0 błędów konsoli; produkcja serwuje nowy placeholder. Lokalny build nadal pada (node_modules), sprawdzone przez Vercela.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12-Z18 odblokowane czasowo, Z19 od 00:40, Z20 od 04:40; efekt Z11 mierzyć w Z20. IndexNow: brak zmienionych adresów do zgłoszenia.
