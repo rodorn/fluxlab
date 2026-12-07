@@ -18,7 +18,7 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
  */
 export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { zdarzenie?: string }) {
   const router = useRouter();
-  const [domena, setDomena] = useState("");
+  const [domena, setDomena] = useState("fluxlab.pl");
 
   function wyslij(e: React.FormEvent) {
     e.preventDefault();
@@ -40,6 +40,7 @@ export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { 
           inputMode="url"
           value={domena}
           onChange={(e) => setDomena(e.target.value)}
+          onFocus={(e) => e.currentTarget.select()}
           placeholder="twojafirma.pl"
           className="flex-1 rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 outline-none transition-colors focus:border-accent dark:border-white/15 dark:bg-white/[0.04] dark:text-white"
         />
