@@ -67,9 +67,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-amber-500",
       ramka: "border-l-amber-500",
-      tekst: "text-amber-700 dark:text-amber-300",
-      ring: "ring-amber-500",
-      gradient: "from-amber-400 via-orange-500 to-rose-500",
+      tekst: "text-gray-900 dark:text-white",
+      ring: "ring-indigo-500",
+      gradient: "from-slate-700 to-slate-900",
     },
     terminy: [
       tm("lizbona", "2027-05-08", 3490, "niski", 12),
@@ -100,9 +100,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-emerald-500",
       ramka: "border-l-emerald-500",
-      tekst: "text-emerald-700 dark:text-emerald-300",
-      ring: "ring-emerald-500",
-      gradient: "from-emerald-400 via-teal-500 to-cyan-600",
+      tekst: "text-gray-900 dark:text-white",
+      ring: "ring-indigo-500",
+      gradient: "from-slate-700 to-slate-900",
     },
     terminy: [
       tm("zakopane", "2027-05-06", 990, "niski", 24),
@@ -130,9 +130,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-rose-500",
       ramka: "border-l-rose-500",
-      tekst: "text-rose-700 dark:text-rose-300",
-      ring: "ring-rose-500",
-      gradient: "from-rose-400 via-fuchsia-500 to-indigo-500",
+      tekst: "text-gray-900 dark:text-white",
+      ring: "ring-indigo-500",
+      gradient: "from-slate-700 to-slate-900",
     },
     terminy: [
       tm("rzym", "2027-05-04", 2490, "niski", 3),
@@ -157,9 +157,9 @@ const WYCIECZKI: Wycieczka[] = [
     kolor: {
       kropka: "bg-sky-500",
       ramka: "border-l-sky-500",
-      tekst: "text-sky-700 dark:text-sky-300",
-      ring: "ring-sky-500",
-      gradient: "from-sky-400 via-blue-500 to-indigo-600",
+      tekst: "text-gray-900 dark:text-white",
+      ring: "ring-indigo-500",
+      gradient: "from-slate-700 to-slate-900",
     },
     terminy: [
       tm("chorwacja", "2027-05-29", 3290, "niski", 18, {
@@ -196,19 +196,19 @@ const SEZONY: Record<
   sredni: {
     nazwa: "sezon",
     komorka:
-      "border-sky-300/90 bg-sky-50/90 hover:bg-sky-100 dark:border-sky-700/70 dark:bg-sky-950/40 dark:hover:bg-sky-900/50",
-    cena: "text-sky-700 dark:text-sky-300",
-    plakietka: "bg-sky-100 text-sky-800 dark:bg-sky-900/60 dark:text-sky-200",
-    kropka: "bg-sky-500",
+      "border-gray-200 bg-white/90 hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-900/60 dark:hover:bg-gray-800",
+    cena: "text-gray-900 dark:text-gray-100",
+    plakietka: "bg-gray-100 text-gray-700 dark:bg-gray-800 dark:text-gray-200",
+    kropka: "bg-gray-400",
   },
   wysoki: {
     nazwa: "wysoki sezon",
     komorka:
-      "border-rose-300/90 bg-rose-50/90 hover:bg-rose-100 dark:border-rose-700/70 dark:bg-rose-950/40 dark:hover:bg-rose-900/50",
-    cena: "text-rose-700 dark:text-rose-300",
+      "border-amber-200 bg-amber-50/70 hover:bg-amber-100/70 dark:border-amber-800/60 dark:bg-amber-950/30 dark:hover:bg-amber-900/40",
+    cena: "text-amber-800 dark:text-amber-300",
     plakietka:
-      "bg-rose-100 text-rose-800 dark:bg-rose-900/60 dark:text-rose-200",
-    kropka: "bg-rose-500",
+      "bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200",
+    kropka: "bg-amber-500",
   },
 };
 
@@ -598,11 +598,11 @@ export default function DemoRezerwacji() {
     <div className="relative">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-10 -top-10 h-64 w-64 rounded-full bg-gradient-to-br from-amber-300/40 to-rose-400/30 blur-3xl dark:from-amber-500/10 dark:to-rose-500/10"
+        className="pointer-events-none absolute -left-10 -top-10 h-64 w-64 rounded-full bg-gradient-to-br from-indigo-200/40 to-violet-200/30 blur-3xl dark:from-indigo-500/10 dark:to-violet-500/10"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-10 top-1/3 h-72 w-72 rounded-full bg-gradient-to-br from-sky-300/40 to-indigo-400/30 blur-3xl dark:from-sky-500/10 dark:to-indigo-500/10"
+        className="pointer-events-none absolute -right-10 top-1/3 h-72 w-72 rounded-full bg-gradient-to-br from-indigo-200/30 to-slate-200/30 blur-3xl dark:from-indigo-500/10 dark:to-slate-500/10"
       />
       <div className="relative overflow-hidden rounded-3xl border border-white/70 bg-white/55 p-3 shadow-[0_20px_60px_-25px_rgba(15,23,42,0.35)] backdrop-blur-2xl sm:p-6 dark:border-white/10 dark:bg-gray-900/45">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -729,7 +729,7 @@ export default function DemoRezerwacji() {
                         {x.terminy.map((v) => (
                           <span
                             key={v.id}
-                            className={`flex-1 rounded-t-sm ${SEZONY[v.sezon].kropka} ${miejsca[v.id] === 0 ? "opacity-30" : "opacity-80"}`}
+                            className={`flex-1 rounded-t-sm bg-indigo-400 dark:bg-indigo-500 ${miejsca[v.id] === 0 ? "opacity-30" : "opacity-80"}`}
                             style={{
                               height: `${30 + ((v.cena - min) / Math.max(1, max - min)) * 70}%`,
                             }}
@@ -762,7 +762,7 @@ export default function DemoRezerwacji() {
                       krotka: "Wszystkie",
                       kolor: {
                         kropka:
-                          "bg-gradient-to-r from-amber-500 via-rose-500 to-sky-500",
+                          "bg-gray-400",
                       },
                     },
                     ...WYCIECZKI,
@@ -1049,7 +1049,7 @@ export default function DemoRezerwacji() {
                 </div>
                 <div className="mt-2 h-2 overflow-hidden rounded-full bg-gray-200/80 dark:bg-gray-800">
                   <div
-                    className={`h-full rounded-full bg-gradient-to-r transition-all duration-700 ${w.kolor.gradient}`}
+                    className="h-full rounded-full bg-indigo-500 transition-all duration-700"
                     style={{ width: `${procent}%` }}
                   />
                 </div>
@@ -1603,7 +1603,7 @@ export default function DemoRezerwacji() {
                     </div>
                     <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-800">
                       <div
-                        className={`h-full rounded-full bg-gradient-to-r transition-all duration-700 ${bw.kolor.gradient}`}
+                        className="h-full rounded-full bg-indigo-500 transition-all duration-700"
                         style={{ width: `${(zajete / bw.miejsca) * 100}%` }}
                       />
                     </div>
