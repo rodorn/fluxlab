@@ -11,7 +11,6 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CtaNadNarzedziem from "@/components/CtaNadNarzedziem";
-import CTA from "@/components/CTA";
 import LandingForm from "@/components/LandingForm";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PoleAudytu from "@/components/PoleAudytu";
@@ -307,10 +306,10 @@ export default function Narzedzia() {
               heading="Chcesz, żebyśmy zrobili to za Ciebie?"
               intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, w godzinę."
               submitLabel="Poproś o wycenę"
+              terminy
             />
           </div>
         </section>
-        <CTA naglowek="Nie ma tu Twojego problemu? Opisz go, wycenimy rozwiązanie" />
       </main>
       <Footer />
     </>
