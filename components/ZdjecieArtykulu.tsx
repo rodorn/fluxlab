@@ -1,3 +1,4 @@
+import { podpisyZdjec } from "@/lib/zdjecia-podpisy";
 import { zdjecieTekstu } from "@/lib/zdjecia-mapa";
 
 const ALT: Record<string, string> = {
@@ -30,6 +31,19 @@ const ALT: Record<string, string> = {
   rodo: "Laptop z tarczą i kłódką na ekranie oraz teczka dokumentów",
   raporty: "Szeroki monitor z panelem wskaźników i wykresami",
   automatyzacja: "Zbliżenie na koła zębate z płynącymi liniami światła",
+  "c-programista": "Programista piszący kod na monitorze komputera",
+  "c-programisci": "Dwoje programistów pochylonych nad kodem na laptopie",
+  "c-kod": "Linie kodu źródłowego na ekranie monitora",
+  "c-edytor": "Edytor kodu z ciemnym motywem na ekranie",
+  "c-serwery": "Przełącznik sieciowy i okablowanie w szafie serwerowej",
+  "c-kable": "Kable sieciowe wpięte do przełącznika",
+  "c-biurko": "Laptop na biurku obok stosów książek i dokumentów",
+  "c-laptop": "Otwarty laptop na drewnianym biurku",
+  "c-laptop2": "Laptop na schludnym biurku przy oknie",
+  "c-notatnik": "Notatnik, ołówek i laptop na jasnym biurku",
+  "c-open": "Biuro typu open space z zespołem przy komputerach",
+  "c-cowork": "Wspólna przestrzeń do pracy z biurkami i krzesłami",
+  "c-kartki": "Tablica z karteczkami z planem i przeszkodami projektu",
 };
 
 export default function ZdjecieArtykulu({ slug, szeroko }: { slug: string; szeroko?: boolean }) {
@@ -58,6 +72,12 @@ export default function ZdjecieArtykulu({ slug, szeroko }: { slug: string; szero
           className="aspect-[21/9] w-full rounded-2xl object-cover"
         />
       </picture>
+      {podpisyZdjec[f] && (
+        <figcaption
+          className="mt-2 text-xs text-white/50 [&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: podpisyZdjec[f] }}
+        />
+      )}
     </figure>
   );
 }
