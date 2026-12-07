@@ -14093,3 +14093,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Plan:** 20 zadań (Z1-Z20, 7.12 06:40 → 8.12 04:40, bez maili; outreach nadal zatrzymany decyzją 19.11). Godziny dostają: artykuł z kalendarza (UPO w KSeF), indeksowanie nowej puli GSC, trzy zapytania z GSC bez kliknięć (mały ZUS Plus 2027, koszt automatyzacji vs zatrudnienie, biała lista), droga do uruchomienia narzędzia z / i skrócenie formularza /ksef-integracja-erp, Facebook (temat UPO), porządki w 404/4xx i linkach wewnętrznych.
 **Trzy najważniejsze na dziś:** Z1 (artykuł /strefa-wiedzy/upo-w-ksef według briefu), Z5 (do 10 próśb o indeksowanie po 10:40, upo-w-ksef pierwsze), Z9 i Z11 (narzędzie z / i formularz: 62 widoki narzędzia, 20 widoków formularza, 7 uruchomień i 5 form_start w tygodniu).
 **Dla Pawła:** nic do zrobienia dziś. Do decyzji, bez pośpiechu (2 min): wznowienie outreachu zostaje wyłączone (56 maili = 1 osoba, 0 odpowiedzi; licznik b2b-email to piksele otwarć, nie ludzie); jeśli chcesz wznowić, napisz, inaczej plan dalej nie wysyła maili.
+
+## 2026-12-07 06:43
+**Kanał:** 2 (widoczność w asystentach AI) i 3 (KSeF), zadanie Z1 planu.
+**Co zrobione:** opublikowano artykuł /strefa-wiedzy/upo-w-ksef (kąt UPO, fakty sprawdzone w dokumentacji CIRFMF/ksef-docs), z hasłem UPO w słowniku, wpisem w kategoriach i sekcjach.
+**Ruch:** ostatnia doba 799 odsłon, 371 osób; źródła: b2b-email 325, b2b 102, google-ads 35, youtube 32, m.facebook.com 18. Uruchomień narzędzi 0.
+**Dowód:** commit d1f78310, https://fluxlab.pl/strefa-wiedzy/upo-w-ksef 200, w sitemap.xml, IndexNow zgłoszony. Lokalny build niemożliwy (dowiązanie node_modules, znane), sprawdzono tsc, spojnosc.mjs (błędy tylko dawne) i produkcję.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z2 i dalsze według godzin planu; Z5 po 10:40 zgłasza upo-w-ksef do indeksowania w GSC.
