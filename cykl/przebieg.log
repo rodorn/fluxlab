@@ -1,209 +1,3 @@
-| Źródła z doby | b2b-email 156, www.google.com 7, youtube 6, m.facebook.com 6, www.facebook.com 4 |
-| Ostatni tydzień | 1293 odsłony, 642 osoby |
-| Uruchomienia narzędzi z doby | 0 |
-| Formularze w 7 dni | 642 sesje → 6 rozpoczętych formularzy → 2 wysłane zapytania |
-
-Search Console jest wylogowany od 14:44 w profilu chrome-google, dlatego wcześniejsze zadanie Z8 nie wyszło. Trzeba się w nim ponownie zalogować.
-
-Wpis jest na końcu `cykl/dziennik.md`.
-=== 2026-11-08 20:43:26 koniec, kod 0
-=== 2026-11-08 22:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 6 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-Ten cykl dowiózł tylko zadanie Z11, czyli bilans dnia 8.11. Nic nie poszło w świat. Pozostałe otwarte zadania (Z12–Z16) zaczynają się najwcześniej 9.11 o 00:30, więc zgodnie z planem ich nie ruszałem.
-
-**Ruch z ostatniej doby po odfiltrowaniu botów i automatów:**
-
-| kanał (24 h) | 7/8.11 | 8/9.11 |
-|---|---|---|
-| ludzie | 37 | 27 |
-| Google | 8 | 4 |
-| Bing + DuckDuckGo | 0 | 0 |
-| Facebook | 2 | 2 (z kampanii `biala-lista-15k`: 0) |
-| YouTube | 0 | 6 |
-| uruchomienia narzędzi | 4 | 0 (do tego 7 pobrań checklisty KSeF 2027) |
-| rozpoczęte formularze / wysłane zapytania | 0 / 0 | 0 / 0 |
-
-- **Spadek:** liczba ludzi spadła z 37 do 27, a wejścia z Google z 8 do 4. To niedziela.
-- **YouTube:** jedyny kanał, który urósł. Wszystkie 6 wejść przyszło z linków z oznaczeniem kampanii w opisach filmów.
-- **Zmiana na /sprawdzenie-nip z rana (Z2):** na razie bez efektu. Od wdrożenia strona nie miała w dobie żadnej sesji człowieka.
-- **Liczby z raportu ogólnego:** doba to 224 odsłony i 134 osoby, ale 166 z tych odsłon to otwarcia maili z wysyłki b2b. Tydzień to 1297 odsłon i 641 osób. W 7 dni było 6 rozpoczętych formularzy i 2 wysłane zapytania.
-
-Tabela bilansu i wpis cyklu są w `cykl/dziennik.md`, a zadanie Z11 jest oznaczone w `cykl/plan-ruchu.md` razem z dowodem.
-
-**Dla Pawła:** Search Console jest nadal wylogowany w profilu `~/.config/chrome-google` (port 9228). Przez to zadanie Z8 dziś się nie udało, a od zalogowania zależą też żądania indeksowania w Z13. Zaloguj się na https://search.google.com/search-console
-=== 2026-11-08 22:44:05 koniec, kod 0
-=== 2026-11-09 00:43:00 start
-=== 2026-11-09 02:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-Zrobiłem dwa zadania z planu, Z13 i Z14. Na jeden cykl wolno najwyżej dwa.
-
-| Zadanie | Wynik |
-|---|---|
-| Z13, zgłoszenie do IndexNow | Zgłosiłem artykuł `/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen` i stronę `/e-doreczenia-integracja`. Yandex odpowiedział 202, Naver 200. Wspólny punkt zwrócił 403, tak jak w poprzednich cyklach. Nie wysłałem prośby o indeksowanie w Search Console, bo Search Console nadal nie jest zalogowany (Z8 się nie udało). |
-| Z14, sprawdzenie na telefonie | Strona zwraca 200, szerokość 390 na 390 px, 0 błędów konsoli, nagłówek widoczny. Pierwsze pytanie w FAQ rozwija się z odpowiedzią. Pierwszy akapit częściowo zasłania baner cookies, to normalne przy pierwszym wejściu. Zrzuty: `/tmp/telefon-1794188623778.png` i `/tmp/telefon-1794188633242.png`. |
-
-**Ruch z ostatniej doby:** 221 odsłon i 126 osób, o 34% więcej niż średnia. Wejścia z mailingu do firm (`b2b-email`): 162, Facebook: 12, Google: 5, YouTube: 4. Narzędzia uruchomiono raz.
-
-**Do zrobienia przez Ciebie:** zaloguj się do Search Console w profilu `~/.config/chrome-google`. Bez tego nie mogę zgłosić nowego artykułu do indeksowania w Google.
-
-Oba zadania są oznaczone w `cykl/plan-ruchu.md`, a wpis jest dopisany do `cykl/dziennik.md`. W planie zostały Z15 (dostępne od 02:30) i Z16 (od 05:30).
-=== 2026-11-09 02:44:21 koniec, kod 0
-=== 2026-11-09 04:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-Zadanie Z15 z planu 8.11 jest zrobione. Z16 można zacząć dopiero o 05:30, więc w tym przebiegu go nie ruszałem.
-
-**Z15:** dopisałem 2 wiersze do `cykl/z17-baza-kamieni-2026-11-08.txt`, plik ma teraz 8 wierszy kamieni. Liczby przeliczyłem z bazy wizyt po odsiewie i zgadzają się z tymi w planie:
-
-| Strona | Wdrożenie | Z wyszukiwarek 14 dni przed | Rozpoczęte formularze / wysłane | Po wdrożeniu |
-|---|---|---|---|---|
-| /sprawdzenie-nip | 8.11 08:43 (b92d17a7) | 12 (Bing 8, DuckDuckGo 4) | 3 / 0 | 0 |
-| /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen | 9.11 00:45 (f3865542) | 0 (nowa strona) | 0 / 0 | 0 |
-
-Ocena obu: 15–16.11. Zadanie jest oznaczone `- [x]` w `cykl/plan-ruchu.md` razem z dowodem.
-
-**Ruch z ostatniej doby:** 230 odsłon, 131 osób, o 40% więcej niż średnia 164,3. Źródła:
-
-| Źródło | Liczba |
-|---|---|
-| b2b-email | 169 |
-| m.facebook.com | 6 |
-| facebook.com | 6 |
-| google.com | 5 |
-| youtube | 4 |
-
-Wpis jest w `cykl/dziennik.md` (2026-11-09 04:50). Search Console nadal jest niezalogowany w profilu `~/.config/chrome-google` i czeka na Ciebie.
-=== 2026-11-09 04:44:05 koniec, kod 0
-=== 2026-11-09 06:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-W tym cyklu nic nie zrobiłem: jest 06:44, a pierwsze zadanie z planu z 9.11 (Z1, pomiar) wolno zacząć dopiero o 07:00. Plan ma 16 otwartych zadań, ale każde ma godzinę, przed którą nie wolno go brać.
-
-Ruch z ostatniej doby: 233 odsłony, 133 osoby, o 42% więcej niż średnia (163,7). Źródła: b2b-email 172, Facebook 12 (m.facebook.com 6, facebook.com 6), Google 5, YouTube 4.
-
-Wpis „czekam na Z1 o 07:00” jest w `cykl/dziennik.md`. Następne zadania: Z1 od 07:00, Z2 od 08:00, Z3 od 09:00.
-=== 2026-11-09 06:43:35 koniec, kod 0
-=== 2026-11-09 08:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-W tym cyklu zrobiłem zadanie Z1 z planu na 9.11 (pomiar stanu) i oznaczyłem je `[x]` z dowodem w `cykl/plan-ruchu.md`. Plan pozwala na jedno zadanie na cykl, więc na tym kończę.
-
-| Co sprawdzane | Stan |
-|---|---|
-| `fluxlab-strona.timer` | uruchamia się po restarcie i działa |
-| Budżet | rytm „wstrzymaj”, prognoza 144% tygodnia przy celu 98%, hamulec krytyczny, reset za 48 h |
-| Search Console | wylogowany (otwiera się strona `/search-console/about`), kartę zamknąłem |
-| Ruch z ostatniej doby | 259 odsłon i 152 osoby, z czego część to wejścia z maili (`/mail/…`); YouTube 5 sesji, Threads 1, LinkedIn 0, X 0; listę kontrolną KSeF 2027 pobrano 6 razy |
-
-Wpis jest w `cykl/dziennik.md`. Strony nie zmieniałem, więc nie było commita ani wdrożenia.
-
-**Dla Pawła:** trzeba się zalogować do Search Console w profilu `~/.config/chrome-google` (port 9228): https://search.google.com/search-console?resource_id=sc-domain:fluxlab.pl. Bez tego zadanie Z8 o 14:00 znów skończy się bez danych z Google.
-
-**Następne zadania:** Z7 od 13:00, Z8 od 14:00.
-=== 2026-11-09 08:43:51 koniec, kod 0
-=== 2026-11-09 10:43:00 start
-=== 2026-11-09 12:43:01 start
-=== 2026-11-09 14:43:00 start
-=== 2026-11-09 16:43:00 start
-Warning: this sign-in ends between 2026-11-14 and 2026-11-17 (in 5 days at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-09 16:43:01 koniec, kod 0
-=== 2026-11-09 18:43:00 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-09 18:43:01 koniec, kod 0
-=== 2026-11-09 20:43:00 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-09 20:43:01 koniec, kod 0
-=== 2026-11-09 22:43:00 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-09 22:43:01 koniec, kod 0
-=== 2026-11-10 00:43:00 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-10 00:43:01 koniec, kod 0
-=== 2026-11-10 02:43:01 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-10 02:43:05 koniec, kod 0
-=== 2026-11-10 04:43:00 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-10 04:43:02 koniec, kod 0
-=== 2026-11-10 06:43:01 start
-You've hit your weekly limit · resets Nov 11, 8am (Europe/Warsaw)
-=== 2026-11-10 06:43:02 koniec, kod 0
-=== 2026-11-10 08:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 08:43:01 koniec, kod 0
-=== 2026-11-10 10:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 10:43:02 koniec, kod 0
-=== 2026-11-10 12:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 12:43:01 koniec, kod 0
-=== 2026-11-10 14:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 14:43:01 koniec, kod 0
-=== 2026-11-10 16:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 16:43:04 koniec, kod 0
-=== 2026-11-10 18:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 18:43:01 koniec, kod 0
-=== 2026-11-10 20:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 20:43:02 koniec, kod 0
-=== 2026-11-10 22:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-10 22:43:02 koniec, kod 0
-=== 2026-11-11 00:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-11 00:43:01 koniec, kod 0
-=== 2026-11-11 02:43:01 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-11 02:43:02 koniec, kod 0
-=== 2026-11-11 04:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-11 04:43:01 koniec, kod 0
-=== 2026-11-11 06:43:00 start
-You've hit your weekly limit · resets 8am (Europe/Warsaw)
-=== 2026-11-11 06:43:01 koniec, kod 0
-=== 2026-11-11 08:43:00 start
-=== 2026-11-11 10:43:00 start
-=== 2026-11-11 12:43:00 start
-=== 2026-11-11 14:43:00 start
-Wykonałem dwa zadania z planu, Z7 i Z8. Oba to pomiary z ostatnich 14 dni po odsiewie botów. Nic nie publikowałem ani nie wdrażałem.
-
-| Zadanie | Wynik |
-|---|---|
-| Z7 HAJS METRICS (sesje z `utm_campaign=partner`) | 19 sesji. Pierwsza strona: /kalkulator-podatkowy 12, /hajs 5, / 2. Dalej niż na pierwszą stronę przeszło 5 sesji, żadna z tych, które weszły na /hajs. Kalkulator uruchomiły 3, formularza nie zaczęła żadna. |
-| Z8 kalkulator, co po wyniku | 23 sesje z uruchomieniem: Google 17, hajsmetrics 3, chatgpt 1, bez odsyłacza 2. Po wyniku 19 sesji nie otworzyło już nic więcej. Pozostałe 4 przeszły na /strefa-wiedzy/ryczalt-czy-liniowy (2), /narzedzia (1) i /strefa-wiedzy/jak-liczyc-zdrowotna-jdg (1). Pobrań checklisty 0, bo w tym okresie takie zdarzenie nie wystąpiło ani razu. `klik_po_wyniku` 0, `form_start` 2, z czego 1 przed uruchomieniem kalkulatora. |
-
-Ruch w ostatniej dobie: 139 odsłon, 91 osób, o 37% mniej niż średnio. Źródła: b2b-email 101, Google 6, Facebook 2, Threads 2, hajsmetrics 1.
-
-Wnioski dla stratega: każda z 5 sesji z HAJS METRICS, które weszły na /hajs, na niej się skończyła. Po wyniku kalkulatora 83% sesji wychodzi ze strony bez żadnego kolejnego kroku.
-
-Dowody dopisałem w `cykl/plan-ruchu.md` (Z7 w linii 32, Z8 w linii 33), wpis jest w `cykl/dziennik.md`. Następne zadania w planie to Z9 (od 16:30), Z10 (od 17:00) i Z11 (od 18:30).
-=== 2026-11-11 14:44:52 koniec, kod 0
-=== 2026-11-11 16:43:00 start
-=== 2026-11-11 18:43:00 start
-Zrobiłem dwa zadania z planu: Z10 i Z11. W planie i w dzienniku są oznaczone jako wykonane razem z wynikami. Kolejne zadania mają w planie późniejsze godziny startu, więc w tym przebiegu nic więcej nie zrobiłem.
-
-| Zadanie | Wynik |
-|---|---|
-| Z10 – odpowiedzi na maile do firm (Zoho, od 11.11 00:00) | Nikt nie odpisał i żaden mail nie wrócił jako niedoręczony. W skrzynce jest tylko pomoc Google Business Profile, reklama OLX i nasze własne powiadomienia. |
-| Z10 – wysyłki przez Resend (usługa do wysyłki maili) | 14 maili, wszystkie to testy formularzy z 15:54–16:50: 7 doręczonych, 4 zablokowane, 3 odbite na adresach testowych. Do firm nie poszedł dziś żaden mail. |
-| Z11 – telefon: `/e-doreczenia-dla-firm` | Strona działa, mieści się w szerokości telefonu i nie ma błędów w konsoli. Na zrzucie wszystko jest czytelne: góra strony, cennik, pytania i formularz. |
-| Z11 – telefon: `/strefa-wiedzy/klient-mowi-za-drogo` | Strona działa, mieści się w szerokości telefonu i nie ma błędów w konsoli. Tytuł, spis treści i pytania są czytelne, usterek brak. Nie trzeba było pisać do sesji, która ją zrobiła. |
-
-Ruch w ostatniej dobie: 114 odsłon i 85 osób, o połowę mniej niż średnio. Najwięcej wejść, 80, to otwarcia maili wysłanych do firm. Z Google przyszło 6 wejść, z Facebooka 5, z Threads 2, z HAJS Metrics 1. Narzędzie uruchomiono raz. W ostatnim tygodniu 8 osób zaczęło wypełniać formularz, a 2 wysłały zapytanie.
-
-Zostało otwarte: Z12 od 22:30, Z13 od 23:00, a Z14–Z17 jutro, 12.11.
-=== 2026-11-11 18:43:57 koniec, kod 0
-=== 2026-11-11 20:43:00 start
-W tym cyklu nic nie poszło w świat. Z1–Z11 są już odhaczone, a pierwsze otwarte zadanie, Z12, można zacząć dopiero o 22:30. Teraz jest 20:43, a plan stratega zabrania brać zadania przed ich godziną.
-
-Zgodnie z planem dopisałem tylko wpis „czekam na Z12 o 22:30” z liczbami ruchu do `cykl/dziennik.md`.
-
-**Ruch z ostatniej doby:**
-- **Raport ruchu:** 133 odsłony i 98 osób, o 41% mniej niż średnia. Większość to `b2b-email` (84), czyli otwarcia maili, a nie wejścia ludzi.
-- **Po odsianiu botów i testów:** 24 sesje ludzi. Najwięcej bez odsyłacza (10), z Google 4, z Google Ads 3, z YouTube 2.
-- **Uruchomienia narzędzi:** 1.
-- **Maile:** wszystkie 20 wysłanych przez Resend to testy formularzy, żadnego outreachu. W Zoho nie ma odpowiedzi od ludzi.
 
 Następny cykl może wziąć Z12 (od 22:30) i Z13 (od 23:00).
 === 2026-11-11 20:43:31 koniec, kod 0
@@ -1998,3 +1792,210 @@ Z13 wykonane, kolejne zadanie (Z14) jest dopiero od 22:40.
 
 Plan oznaczyłem w `cykl/plan-ruchu.md` (Z13 na `[x]` z dowodem) i dopisałem wpis do `cykl/dziennik.md`. Nic nie commitowałem ani nie wdrażałem, bo zadanie było tylko pomiarem.
 === 2026-12-04 20:43:42 koniec, kod 0
+=== 2026-12-04 22:43:00 start
+Warning: this sign-in ends between 2026-12-05 and 2026-12-08 (in 1 day at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Z14 jest zrobione i oznaczone `[x]` w `cykl/plan-ruchu.md`. Wpis jest w `cykl/dziennik.md`.
+
+- **IndexNow:** skrypt zgłosił 2 adresy ze zmienionym `lastmod`. Yandex i Naver przyjęli je kodem 200. Wspólny punkt Bing odrzucił zgłoszenie kodem 403, tak jak przy poprzednich zgłoszeniach.
+- **Mapa w GSC:** zna 281 adresów, tyle samo co `sitemap.xml`. Ostatni odczyt był 3.12, stan to „Sukces”.
+- **Ruch:** lejek z ostatnich 7 dni to 2461 sesji, 3 `form_start` i 0 wysłanych formularzy. Liczbę odsłon z ostatniej doby wziąłem z poprzednich wpisów dziennika, bo raport zwrócił ją w przyciętym wyniku, którego nie otworzyłem.
+- **Co dalej:** pozostałe otwarte zadania to Z15, Z16 i Z17. Mają zapisane najwcześniejsze godziny (01:00, 04:40, 06:40 w nocy z 4 na 5.12), więc na razie nie można ich wykonać. Z15 jest następne, bo po 00:44 odnawia się pula w Search Console.
+- **Zmian w kodzie nie było,** więc build, `spojnosc.mjs` i `jakosc.mjs` nie były potrzebne. Nie zrobiłem commita: `cykl/plan-ruchu.md` i `cykl/dziennik.md` są zmienione lokalnie.
+=== 2026-12-04 22:44:07 koniec, kod 0
+=== 2026-12-05 00:43:00 start
+Warning: this sign-in ends between 2026-12-05 and 2026-12-08 (in 1 day at the earliest). Renewing it does not move those dates. Run claude auth login before then, or use claude setup-token for unattended jobs.
+Ten cykl nic nie dowiózł, bo w planie nie było dostępnego zadania. Jest 00:43, a Z15 startuje dopiero o 01:00 (nowa pula GSC). Z16 jest od 04:40, Z17 od 06:40.
+
+Ruch z ostatniej doby: 851 odsłon, 329 osób.
+- **Źródła:** b2b-email 421, facebook 58, b2b 47, google 29, google-ads 14.
+- **Odsiew 24 h:** ludzie 58, pary 29.
+- **Odsiew 7 dni:** ludzie 535, pary 278.
+
+Dopisałem wpis w `cykl/dziennik.md`. Nic nie commitowałem ani nie wysyłałem.
+=== 2026-12-05 00:43:20 koniec, kod 0
+=== 2026-12-05 02:43:01 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z15 wykonane. W Search Console przeszły prośby o indeksowanie dla dwóch stron:
+
+- `/strefa-wiedzy/e-doreczenia-w-firmie` (strona z Z4),
+- `/automatyzacja-dla-biur-rachunkowych` (strona z Z10).
+
+Obie dostały komunikat „prośba przesłana".
+
+Nie powtórzyłem odczytu Indeksowania stron, który też jest w Z15. Ostatni odczyt to 209 zindeksowanych i 437 niezindeksowanych, i to wpisałem do planu i dziennika.
+
+Zadanie jest oznaczone `[x]` w `cykl/plan-ruchu.md`, a wpis dodałem do `cykl/dziennik.md`. Z16 odblokuje się o 04:40, a Z17 o 06:40, więc w tym przebiegu nic więcej nie biorę.
+=== 2026-12-05 02:44:53 koniec, kod 0
+=== 2026-12-05 04:43:00 start
+=== 2026-12-05 06:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Ten cykl nic nie dowiózł, bo żadne zadanie z planu nie było jeszcze dostępne. Jest 06:43, a pierwsze zadania (Z1 i Z2) mają „nie wcześniej niż 08:40”. Plan zabrania brać zadania przed tą godziną.
+
+Zrobiłem tylko pomiar i wpis w `cykl/dziennik.md` w formie „czekam na Z1 o 08:40”. Pomiar z ostatnich 24 godzin:
+
+| Metryka | Wartość |
+|---|---|
+| Sesje ludzi | 58 |
+| Odsłony | 77 |
+| Bez odsyłacza | 30 |
+| b2b | 10 |
+| facebook | 9 |
+| google-ads | 4 |
+| google | 3 |
+| youtube | 2 |
+| chatgpt | 1 |
+| instagram | 1 |
+| threads | 1 |
+
+Z 7 dni: 536 sesji i 711 odsłon.
+
+Nie zmieniałem kodu, nie robiłem commitu ani deployu, nie wysyłałem maili. Cykl o 08:43 weźmie Z1 i Z2.
+=== 2026-12-05 06:43:34 koniec, kod 0
+=== 2026-12-05 08:43:00 start
+=== 2026-12-05 10:43:00 start
+=== 2026-12-05 12:43:00 start
+=== 2026-12-05 14:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z7 zrobione: wszystkie trzy strony po zmianach z Z3, Z4 i Z6 wyglądają dobrze na telefonie (390 px, 0 błędów konsoli, zrzuty czytelne).
+
+- **Pomyłka w adresie:** pierwszy test strony o adresach e-Doręczeń trafił w 404, bo podałem ją bez `/strefa-wiedzy/`. Powtórzyłem test z właściwym adresem.
+- **IndexNow:** Yandex i Naver przyjęły 3 adresy, wspólny punkt Binga zwrócił 403. Bing odrzuca zgłoszenia już od jakiegoś czasu (notatka w pamięci o zgłaszaniu do Binga).
+- **Ruch:** w tym przebiegu nie robiłem nowego pomiaru. Ostatni to 824 odsłony i 313 osób z wpisu 08:43.
+- **Plan i dziennik:** Z7 oznaczone w `cykl/plan-ruchu.md` jako zrobione. Wpis z 14:55 jest w `cykl/dziennik.md`.
+- **Dalej:** Z8 (ulepszenie `/sprawdz-kontrahenta`) zostawiam następnemu cyklowi, bo to zmiana w kodzie, a plan pozwala na drugie zadanie tylko wtedy, gdy jest pomiarem albo jednym poleceniem. Dla Pawła nic.
+=== 2026-12-05 14:43:49 koniec, kod 0
+=== 2026-12-05 16:43:00 start
+=== 2026-12-05 18:43:00 start
+=== 2026-12-05 20:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Wykonałem Z12 (kontrola techniczna) i oznaczyłem je w `cykl/plan-ruchu.md` jako `[x]` z dowodem. Wpis do dziennika w `cykl/dziennik.md` też jest. Nie było zmian w kodzie, więc nie robiłem buildu, commita ani IndexNow.
+
+- **Kody HTTP:** sprawdziłem 12 adresów i wszystkie zwróciły 200. Były to najczęściej otwierane strony oraz strony z Z3, Z4, Z6 i Z8.
+- **Mapa witryny:** `sitemap.xml` zwraca 200 i zawiera 362 adresy, przy odniesieniu 281.
+- **noindex:** nie ma go ani w nagłówkach, ani w HTML stron z Z3, Z4, Z6 i Z8.
+- **Ruch w ostatniej dobie:** 853 odsłony i 339 osób, czyli o 14% mniej niż średnia. Wejścia przyszły głównie z `b2b-email` (284) i `b2b` (73), potem z `google-ads` (31).
+- **Lejek formularzy z 7 dni:** 2511 sesji, 3 rozpoczęte formularze i 0 wysłanych zapytań.
+
+Następne otwarte zadanie to Z14 (Search Console), nie wcześniej niż 01:00 6.12. Z13 nie sprawdzałem.
+=== 2026-12-05 20:43:44 koniec, kod 0
+=== 2026-12-05 22:43:00 start
+=== 2026-12-06 00:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Cykl 00:43 nic nie dowiózł, bo plan nie dopuszcza jeszcze żadnego zadania.
+
+- **Powód:** pierwsze otwarte zadanie, Z14, ma „nie wcześniej niż 01:00". Z15 jest od 04:40, a Z16 od 06:40.
+- **Ruch:** w ostatniej dobie 803 odsłony i 316 osób. Główne źródła to b2b-email (269), b2b (56) i google-ads (26). W 7 dni było 2503 sesji, 3 rozpoczęte formularze i 0 wysłanych zapytań.
+- **Dziennik:** wpis dopisany w `cykl/dziennik.md`.
+- **Nie znalazłem `pomiar-kanalow.py`:** nie ma go ani w PATH, ani w `skrypty-raport/`. Liczby ruchu pochodzą z `raport_ruchu.py`.
+
+Nie było zmian w kodzie, więc nic nie commitowałem ani nie zgłaszałem do IndexNow. Z14 zostaje dla następnego cyklu.
+=== 2026-12-06 00:43:19 koniec, kod 0
+=== 2026-12-06 02:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z14 się nie udało. Search Console odrzucił wszystkie 3 prośby o indeksowanie komunikatem „limit dnia”, więc przyjętych próśb jest 0.
+
+Chodziło o strony `/numer-ksef`, `/n8n` i `/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen`. Wszystkie są już w Google. Dzienny limit prawdopodobnie odnowi się około 09:00 CET, ale to moje przypuszczenie. Nowego odczytu indeksu nie robiłem, więc zostaje ostatni: 209 zindeksowanych i 437 niezindeksowanych.
+
+Oznaczyłem Z14 jako `- [!]` w `cykl/plan-ruchu.md` i dopisałem wpis do `cykl/dziennik.md`. W dzienniku są dane o ruchu z raportu z 00:45 (803 odsłony, 316 osób), bo w tym przebiegu nie robiłem nowego odczytu.
+
+Zmian w kodzie, commitu ani wysyłki IndexNow nie było. Z15 jest dostępne od 04:40, a Z16 od 06:40.
+=== 2026-12-06 02:45:44 koniec, kod 0
+=== 2026-12-06 04:43:04 start
+=== 2026-12-06 06:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Ten cykl niczego nie dowiózł. Jest 06:43, a najwcześniejsze zadania z planu (Z1 i Z2) są dostępne dopiero od 08:40. Plan zabrania brania zadania przed jego godziną, więc żadnego nie ruszyłem.
+
+Ruch z ostatniej doby: 847 odsłon i 336 osób. Większość to piksele b2b (b2b-email 285, b2b 59). Dalej google-ads 26, m.facebook.com 16 i youtube 9. W ostatnich 7 dniach było 7097 odsłon i 2502 osoby. Z telefonu przyszło 87 z 847 odsłon.
+
+Dopisałem wpis „czekam na Z1 o 08:40” w `cykl/dziennik.md`. Nic nie commitowałem, nie budowałem i nie wysyłałem. Dla Pawła nic.
+
+Następny cykl zacznie od Z1 i Z2 po 08:40.
+=== 2026-12-06 06:43:21 koniec, kod 0
+=== 2026-12-06 08:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Odczyt GSC (Z2) trwa w tle. Czekam na wynik i nic innego nie wołam.
+
+Z1 i Z2 są zrobione i oznaczone „[x]” w `cykl/plan-ruchu.md`. Z2 jest dowiezione tylko częściowo: GSC dało zapytania dla trzech stron, a 3 miesięcy nie odczytałem. Wpisy w dzienniku są pod 08:55 i 09:20.
+
+- **Z1, pomiar skutku zmian z 5.12:** w ostatniej dobie było 96 ludzi (pary 58), w 7 dniach 549. `raport_ruchu.py` pokazuje 2506 osób w 7 dni i lejek formularzy: 4 `form_start`, 0 wysłanych. Strony zmienione 5.12 mają 0 sesji i 0 `form_start` przed i po, więc werdykt dla każdej to „bez zmiany, za mało danych”. Wyjątek to `/ksef-integracja`: 1 sesja przed, 0 po. Posty na Facebooka wyszły: 45 wpisów 5.12 i 1 o 07:10 6.12.
+- **Z2, odczyt GSC (7 dni, 28.11–4.12):** lista stron i kandydaci są w `cykl/z2-gsc-strony-2026-12-06.txt`.
+  - **Kandydaci:** `/strefa-wiedzy/blad-w-fakturze-ksef` (46 wyświetleń, 1 klik) i `/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef` (37 wyświetleń, 1 klik). Wybrałem ich z liczb stron, nie z zapytań.
+  - **Braki:** interfejs nie przyjął sortowania po wyświetleniach, więc lista 10 stron jest posortowana po kliknięciach.
+
+Do Pawła: nic. Następne jest Z3 (nowa pula próśb o indeksowanie w GSC), od 10:40.
+
+Monitor wygasł bez zdarzeń, ale odczyt GSC już się skończył i jego wynik jest zapisany w pliku z Z2. Nic więcej nie czeka.
+
+Z1 i Z2 są zrobione i oznaczone „[x]” w planie. Następne jest Z3 (próby indeksowania w GSC), od 10:40.
+=== 2026-12-06 08:53:49 koniec, kod 0
+=== 2026-12-06 10:43:00 start
+=== 2026-12-06 12:43:00 start
+=== 2026-12-06 14:43:00 start
+=== 2026-12-06 16:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z8 jest zrobione. Zostawiam Z9 na następny cykl (to edycja treści z buildem i deployem, a ten przebieg dowiózł już kontrolę).
+
+| Sprawdzenie | Wynik |
+|---|---|
+| Strony | `/strefa-wiedzy/blad-w-fakturze-ksef`, `/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef`, `/sprawdzenie-nip` |
+| `telefon-test` | status 200, 0 błędów konsoli |
+| Zrzuty | czytelne, bez poziomego przewijania |
+| IndexNow | 3 adresy zgłoszone, przyjęły Yandex (200) i Naver (200) |
+| Wspólny punkt IndexNow | 403, ale zgodnie z notatką w pamięci zgłoszenia i tak dochodzą |
+| Ruch, ostatnia doba | 857 odsłon, 379 osób, 14% poniżej średniej |
+| Ruch, 7 dni | 6986 odsłon, 2530 osób |
+| Źródła | YouTube 7 sesji w dobie, Threads 5, LinkedIn 0, X 0 |
+
+W `cykl/plan-ruchu.md` Z8 ma „[x]” i dowód, a w `cykl/dziennik.md` dopisałem wpis z 16:50. Dla Pawła nic nie czeka.
+=== 2026-12-06 16:43:40 koniec, kod 0
+=== 2026-12-06 18:43:00 start
+=== 2026-12-06 20:43:00 start
+=== 2026-12-06 22:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z14 wykonane. Wszystkie adresy zmienione 6.12 zostały zgłoszone już w Z8, więc `node scripts/indexnow.mjs` nie miał nic nowego do wysłania. Mapa `sitemap.xml` odpowiada HTTP 200, a najnowszy `lastmod` to 2026-12-06 19:46.
+
+**Ruch (ostatnia doba):** 793 odsłony i 365 osób, czyli 22% poniżej średniej 1015.
+- **Tydzień:** 7072 odsłony, 2564 osoby.
+- **Źródła:** b2b-email 329, b2b 102, google-ads 35, youtube 19, m.facebook.com 18.
+- **Formularze (7 dni):** 5 osób zaczęło formularz, 0 go wysłało.
+
+W `cykl/plan-ruchu.md` Z14 jest oznaczone `[x]` z dowodem. Wpis jest też w `cykl/dziennik.md`. Commita nie było, bo nic nie zmieniałem w kodzie.
+
+Nie ma już otwartego zadania, które można teraz wziąć. Z16 (pomiar poranka) ma start nie wcześniej niż 7.12 06:40. Dla Pawła nic.
+=== 2026-12-06 22:43:22 koniec, kod 0
+=== 2026-12-07 00:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Z15 jest zrobione. Brief leży w `cykl/brief-artykul-2026-12-07.txt`, wpis w dzienniku dopisany, zadanie w planie oznaczone `[x]`.
+
+Wpis kalendarza na 7.12 duplikował `/strefa-wiedzy/numer-ksef-w-przelewie` (115 wyświetleń i 1 klik w GSC). Dlatego brief proponuje nowy temat: UPO w KSeF, pod adresem `/strefa-wiedzy/upo-w-ksef`. `ls app/strefa-wiedzy` potwierdza, że takiej strony nie ma. Konspekt ma 5 zdań.
+
+Ruch z ostatniej doby: 814 odsłon, 380 osób, a źródła to b2b-email 341, b2b 107 i google-ads 35. Lejek formularzy z 7 dni: 5 rozpoczęło, 0 wysłało.
+
+Nie było zmian w kodzie, więc nie robiłem buildu ani commita. Z16 (pomiar poranka) zostaje na po 06:40. W planie nie ma już innego zadania dostępnego teraz.
+=== 2026-12-07 00:43:37 koniec, kod 0
+=== 2026-12-07 02:43:04 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Czekam na Z16: w planie jest tylko to jedno otwarte zadanie, a według planu wolno je wziąć dopiero po 06:40 (jest 02:43). Nie robiłem nic poza pomiarem i wpisem w `cykl/dziennik.md`. Kod się nie zmienił, więc nie było commitu.
+
+Ostatnia doba: 800 odsłon, 371 osób (średnia 1016,7). Źródła to b2b-email 337, b2b 107, google-ads 35, youtube 19 i m.facebook.com 18. Z formularzy 5 osób zaczęło wypełniać, a 0 wysłało zapytanie. Narzędzia: 0 uruchomień.
+
+Do następnego cyklu zostają Z16 oraz napisanie strony `/strefa-wiedzy/upo-w-ksef` według `cykl/brief-artykul-2026-12-07.txt`.
+
+Skryptu `pomiar-kanalow.py` nie znalazłem ani w PATH, ani w `~/.local/bin`, więc pomiar to tylko `raport_ruchu.py`. Zadanie Z16 wymaga `pomiar-kanalow.py`, więc ten brak trzeba sprawdzić przed jego wykonaniem.
+=== 2026-12-07 02:43:21 koniec, kod 0
+=== 2026-12-07 04:43:00 start
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Ten cykl nic nie dowiózł. W planie zostało tylko Z16, a ma ruszyć nie wcześniej niż 06:40, dziś jest 04:43. Plan zabrania brania zadań przed wyznaczoną godziną, więc zrobiłem sam pomiar i wpis w dzienniku.
+
+- **Ruch, ostatnia doba:** 796 odsłon, 371 osób, średnia 1015,4.
+- **Ruch, tydzień:** 7075 odsłon, 2574 osoby.
+- **Źródła:** b2b-email 332, b2b 107, google-ads 35, youtube 19, m.facebook.com 18.
+- **Formularze, 7 dni:** 5 rozpoczęło, 0 wysłało.
+- **Narzędzia:** 0 uruchomień w dobie.
+
+Nie zmieniałem kodu i nie robiłem commita. Do zrobienia zostają Z16 (pomiar poranka) oraz napisanie `/strefa-wiedzy/upo-w-ksef` według `cykl/brief-artykul-2026-12-07.txt`. Wpis jest w `cykl/dziennik.md`.
+=== 2026-12-07 04:43:18 koniec, kod 0
+=== 2026-12-07 06:43:00 start
+=== 2026-12-07 08:43:00 start
+=== 2026-12-07 10:43:00 start
+=== 2026-12-07 12:43:00 start

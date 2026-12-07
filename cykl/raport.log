@@ -1,51 +1,3 @@
-Raport opisuje cztery wpisy cyklu (08:01, 08:58, 10:08 i 10:43) w siedmiu osobnych sekcjach zmian:
-
-1. Dwa maile `audyt-wynik` do firm, które same uruchomiły audyt. Wysłane o 09:05, Resend potwierdził `delivered` dla obu.
-2. Opis artykułu o raportowaniu z frazą „automatyzacja raportowania” (commit `caac2b9`).
-3. Kolejka indeksowania pięciu stron na 21.10 o 01:05 i potwierdzenie serii nocnej.
-4. Mapa zapytań z Google i pierwszy pełny odczyt Bing (bez zmian w kodzie).
-5. Filtr salw automatu w raporcie ruchu (commit `fdaa464`).
-6. Nowa data zmiany artykułu w mapie witryny (commit `7bff862`).
-7. IndexNow zgłasza tylko adresy zmienione od ostatniego zgłoszenia (commit `55e5fd8`, sprawdzone na produkcji przez `/api/wersja`).
-
-Reszta maila:
-- **Czego nie udało się zrobić:** brak danych GSC po 17.10, `llms.txt` bez możliwości pomiaru pobrań, kategorie bez daty zmiany w mapie, zadania wieczorne i nocne oraz dwie decyzje Pawła z maila z 06:42.
-- **Ruch:** pełny wynik z raportu, podział na przeglądarki i zastrzeżenie o danych sprzed 21.09. Uruchomienia narzędzi spadły z 4 (06:54) do 3.
-- **Lista audytowa:** bez zmian. Techniczny ma 24 z 29 zamkniętych, Treści 22 zamknięte i jeden wiersz zbiorczy otwarty, SEO ma 1 zrobioną, 4 częściowe i 2 do zrobienia. Następna jest pozycja 13 z audytu technicznego.
-- **Wniosek:** jedno zdanie na końcu.
-
-Bez załącznika, bo w tym okresie nie było zmiany wizualnej.
-
-Przed wysyłką usunąłem z tekstu trzy zdania, których dziennik nie potwierdzał. Wcześniej miałem tam wymyślony powód godziny serii GSC, domysł o szumie w zgłoszeniach i opis treści maili `audyt-wynik`.
-=== 2026-10-20 11:05:39 koniec, kod 0
-=== 2026-10-20 16:01:22 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z Zoho z tematem „FluxLab strona, 16:05, opisy /sprawdzenie-nip i llms.txt pod zapytania o NIP”. Serwer SMTP przyjął wiadomość, ale nie sprawdzałem skrzynki Gmail, czy dotarła. Na końcu dziennika dopisałem `<!-- WYSLANO 2026-10-20 16:02 -->`.
-
-W okresie od 11:05 były trzy wpisy dziennika:
-- **Opis `/sprawdzenie-nip`:** meta description odpowiada teraz wprost na zapytania z Bing „co to za nip” i „czy jest płatnikiem vat”. Nowa treść jest na produkcji.
-- **`llms.txt`:** dopisana odpowiedź na te same pytania. `/api/wersja` zwraca `fd5d7e2`.
-- **Z12:** pomiar dnia wykonany przed 18:30. Wynik: 0 odpowiedzi i 0 leadów od 06:30, a oba maile audyt-wynik mają status delivered.
-
-W mailu jest też ruch z `raport_ruchu.py` wraz z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09. Uruchomień narzędzi jest 4, o 1 więcej niż w raportach z 10:43 i 12:43. Stan listy audytowej bez zmian, a jako następną pozycję wskazałem 13 z audytu technicznego. Sekcja o tym, czego nie udało się zrobić, jest obowiązkowa i jest w mailu.
-
-Nie dołączyłem zrzutu ekranu, bo w tym okresie nie było zmiany wizualnej.
-
-Zdanie „dwie pierwsze pozycje to w większości otwarcia maili przez skanery poczty” w sekcji o przeglądarkach to moje przypuszczenie, nie wynik z danych.
-
-Przed wysyłką przejrzałem tylko wygenerowany `report.txt` pod kątem długich myślników, a treść oceniłem przy pisaniu. Pełnego czytania gotowego HTML nie robiłem.
-=== 2026-10-20 16:03:01 koniec, kod 0
-=== 2026-10-20 16:27:37 start raportu
-Raport poszedł z pawel@fluxlab.pl na iwanekpawel55@gmail.com. Temat to „FluxLab strona, 16:30, llms.txt z gotowymi odpowiedziami o formie opodatkowania JDG”. Zoho potwierdziło wysyłkę. Nie sprawdzałem, czy mail dotarł do skrzynki.
-
-- **Zakres:** od ostatniego raportu przybył jeden wpis w dzienniku (16:20). To llms.txt z gotowymi odpowiedziami pod dwa najczęściej cytowane przez Copilota artykuły: formę opodatkowania JDG i ryczałt czy liniowy. Mail opisuje tę zmianę z dowodem. Na produkcji llms.txt zawiera oba nowe punkty (curl).
-- **Sekcje maila:** lista rzeczy, które się nie udały (m.in. Z16 bez danych GSC za 18.10 i dalej, brak pomiaru pobrań llms.txt), pełny raport ruchu z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 16:00, stan listy audytowej oraz jedno zdanie wniosku. Liczba uruchomień narzędzi bez zmiany (4).
-- **Zrzut ekranu:** nie dołączyłem, bo w tym okresie nie było zmiany wizualnej.
-- **Stan audytów:** nie otwierałem plików AUDYT_*.md. Liczby w sekcji o liście audytowej przepisałem z poprzedniego raportu, bo w commitach z ostatnich 5 godzin nie ma zmian w tych plikach.
-- **Dziennik:** dopisałem `<!-- WYSLANO 2026-10-20 16:28 -->` na końcu pliku.
-=== 2026-10-20 16:28:40 koniec, kod 0
-=== 2026-10-20 19:03:00 start raportu
-Raport poszedł na iwanekpawel55@gmail.com o 19:06 z tematem „FluxLab strona, 19:05, llms.txt z odpowiedziami o KSeF w JPK i e-Doręczeniach”. Wysyłka zwróciła potwierdzenie z Zoho. Skrzynki odbiorczej nie sprawdzałem. Na końcu dziennika jest już linia `<!-- WYSLANO 2026-10-20 19:06 -->`.
-
 Mail obejmuje trzy wpisy z dziennika (16:43, 17:47, 18:47), więc nie był pusty:
 - **Zmiana 1:** `llms.txt` dostał gotowe odpowiedzi dla `/strefa-wiedzy/oznaczenia-jpk-ksef` i `/strefa-wiedzy/e-doreczenia-adres-prywatny-i-firmowy`. Commit `6d8b632`, a o 19:03 `curl` potwierdził, że produkcja ma obie linie.
 - **Zmiana 2:** po restarcie komputera o 16:24 odtworzyłem timer `fl-gsc-21` na 21.10 o 01:05. `list-timers` o 19:03 potwierdza, że jest zaplanowany.
@@ -1498,3 +1450,51 @@ W raporcie są:
 
 Jedno zdanie wniosku jest w raporcie: doba bez zmian na stronie, najbliższy realny wynik to pomiar `/n8n` i `/wlasny-crm` po zebraniu kilkudziesięciu sesji.
 === 2026-12-04 07:06:24 koniec, kod 0
+=== 2026-12-05 07:03:00 start raportu
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Raport dobowy jest dodany na podstronę panelu, bez maila: https://panel.fluxlab.pl/raporty?id=2026-12-05-6121d80b
+
+Zrzut kalkulatora dołączyłem jako zwykły załącznik, nie jako obraz w treści. Wiersz z obrazem cid pominąłem, bo nie mogłem sprawdzić, czy panel go wyświetli. Treści raportu po wysłaniu nie otwierałem.
+
+- **Zmiany:** w okresie od 4.12 07:07 wdrożono 4 zmiany:
+  - lead i opis artykułu o e-Doręczeniach,
+  - przycisk „Diagnoza 0 zł” na /automatyzacja-leadow-crm,
+  - lead strony dla biur rachunkowych,
+  - rząd „Wypróbuj” z kwotami 6000, 15000 i 30000 zł w kalkulatorze podatkowym.
+- **Ruch:** ostatnia doba to 846 odsłon i 326 osób. Ludzi było 58 sesji w 24 h. Uruchomień narzędzi było 1 na dobę, a próg to 30.
+- **Brak porównania uruchomień:** nowy rząd w kalkulatorze działa dopiero od 5.12 04:43, więc nie ma jeszcze porównania. Wcześniej kalkulator miał 0 uruchomień.
+- **Lista audytowa:** żadna pozycja się nie zamknęła, pliki audytów nie zmieniły się od poprzedniego raportu. Dalej bierzemy pozycję 9 z audytu technicznego (176 KB JS na każdej stronie).
+- **Czego nie udało się zrobić:** sekcja w raporcie wymienia efekty zmian (za wcześnie na ocenę), lokalny build, kod 403 z IndexNow i brak /ksef-integracja-erp w mapie witryny.
+
+Do dziennika dopisałem na końcu linię `<!-- WYSLANO 2026-12-05 07:15 -->`.
+=== 2026-12-05 07:04:36 koniec, kod 0
+=== 2026-12-06 07:03:00 start raportu
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Raport dobowy z 6.12 jest na panelu: https://panel.fluxlab.pl/raporty?id=2026-12-06-8dc59c86. Poszedł bez maila. Zrzut kalkulatora ZUS na telefonie dołączyłem jako załącznik, a nie jako cid w treści, bo cid działa tylko w mailu. Do dziennika dopisałem znacznik `<!-- WYSLANO 2026-12-06 07:10 -->`.
+
+- **Zawartość:** osiem zmian w osobnych sekcjach, sekcja „Czego nie udało się zrobić”, pełny wynik raportu ruchu z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 16:00, stan listy audytowej i jedno zdanie wniosku.
+- **Zmiany 6 i 7:** to baner cookies oraz 63 poradniki i 9 narzędzi z commitów z 18:03 do 18:51. W dzienniku ich nie ma, więc opisałem je z commitów i z kodu odpowiedzi (200) kilku adresów na produkcji. Nie mają zrzutów na telefonie, co zaznaczyłem w raporcie.
+- **Lista audytowa:** trzy pliki AUDYT_*.md pochodzą z 21.09 i nie mają statusów, więc nie podałem liczby zamkniętych i pozostałych pozycji. Napisałem to wprost.
+- **Uruchomienia narzędzi:** 3 w dobie, tyle samo co w dzienniku z 00:45. Wzrostu ani spadku nie podałem, bo nie mam porównywalnego wcześniejszego odczytu.
+- **Nie udało się:**
+  - Z14, czyli prośby o indeksowanie w Search Console, trzy razy trafiły na limit dnia.
+  - Wspólny punkt IndexNow Binga nadal zwraca 403.
+  - Lokalny build nie działa, więc wszystko budował dopiero Vercel.
+=== 2026-12-06 07:04:39 koniec, kod 0
+=== 2026-12-07 07:03:00 start raportu
+Warning: this sign-in can end at any time from now until 2026-12-08. Renewing it does not move that date. Run claude auth login now, or use claude setup-token for unattended jobs.
+Raport dobowy jest na panelu: https://panel.fluxlab.pl/raporty?id=2026-12-07-5a361f0a. Poszedł przez `raport dodaj`, bez maila. Dopisałem też `<!-- WYSLANO 2026-12-07 07:05 -->` na końcu dziennika.
+
+Nie przeczytałem treści po zbudowaniu raportu ani nie sprawdziłem ortografii w gotowym HTML. Przejrzałem tylko dane wejściowe i poprawiłem cztery zdania, które były niedokładne.
+
+Treść raportu:
+- **Zmiany:** artykuł o UPO w KSeF (`/strefa-wiedzy/upo-w-ksef`), poprawki pierwszych akapitów dwóch artykułów KSeF, link w `/sprawdzenie-nip`, linki wewnętrzne, post na Facebooku, zgłoszenie w Bing, skrócenie `numer-ksef-w-przelewie` i zmiany na stronie głównej z 6.12. Dla każdej jest opis, dowód i efekt.
+- **Czego nie udało się zrobić:** limit próśb o indeksowanie w GSC, lokalny build (nie działa, buduje Vercel) i lejek formularzy (5 rozpoczętych, 0 wysłanych).
+- **Ruch:** pełny wynik z `raport_ruchu.py`, podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00.
+- **Zrzut:** jako załącznik jest zrzut strony głównej na telefonie, bo zmiana w hero była najważniejszą zmianą wizualną. Dołączyłem go przez `--zalacznik`, nie jako cid.
+
+Braki, o których trzeba wiedzieć:
+- **Zmiany strony głównej, menu i cennika:** opisałem je z komunikatów commitów. Pliki sprawdziłem tylko dla hero.
+- **Lista audytowa:** liczby podałem przybliżone. Audyty z 21.09 nie mają licznika, więc zliczyłem oznaczenia „ZROBIONE” w tekście (25, 24 i 3 w trzech plikach). Dokładny stan to plan ruchu z 7.12: Z1 zamknięte, 19 zadań otwartych.
+- **Uruchomienia narzędzi:** 0 w dobie wobec 7 w tygodniu. Nie mam daty ostatniego uruchomienia, więc nie podałem „od kiedy”.
+=== 2026-12-07 07:05:08 koniec, kod 0
