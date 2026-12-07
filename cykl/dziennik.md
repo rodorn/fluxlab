@@ -14111,3 +14111,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit f1d88cbf, produkcja 3/3 zawiera link, IndexNow 3 adresy (2 z 3 punktów przyjęło). `wc -m` rośnie o markup linków (24868 do 25093), widoczny tekst praktycznie bez zmian.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z4 (temat dla fluxlab-meta) i dalej wg godzin planu; Z5 po 10:40.
+
+## 2026-12-07 10:55
+**Kanał:** 1/3 (dystrybucja przez Facebook) i indeksowanie, zadania Z4 i Z5 planu.
+**Co zrobione:** temat „UPO w KSeF: skąd wiedzieć, że faktura dotarła” z linkiem utm_campaign=upo-ksef zlecony FL_meta (doręczono 10:43). Z5 nie dowiozło: GSC nadal zgłasza „limit dnia” dla upo-w-ksef.
+**Ruch:** ostatnia doba 799 odsłon, 371 osób; b2b-email 325, b2b 102, google-ads 35, youtube 32, m.facebook.com 18 (odczyt z 06:43, bez nowego).
+**Dowód:** `sesja napisz FL_meta` doręczone 10:43; log gsc_seria 10:43-10:51, przyjętych próśb 0 z 5 (2 strony już w Google, mapa-procesow i ksef-integracja-erp bez potwierdzenia).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 ponowić w Z17 (upo-w-ksef, mapa-procesow, ksef-integracja-erp); odpowiedź FL_meta z godziną posta; pomiar utm_campaign=upo-ksef po 24 h; następne Z18 od 22:40.
