@@ -86,6 +86,7 @@ export default function KatalogProduktow() {
   // ogole uzylo filtra, a nie ile razy przelaczyli. Przedzial ceny ma wlasne
   // zdarzenie, bo to osobne pytanie: czy ludzie wybieraja po rodzaju pracy,
   // czy po tym, ile moga wydac.
+  const filtrAktywny = filar !== null || grupa !== null || pasmo !== null || tylkoDarmowe;
   const zgloszone = useRef(false);
   const zgloszonaCena = useRef(false);
 
@@ -256,15 +257,25 @@ export default function KatalogProduktow() {
       <div className="mt-12 space-y-16">
         {CATEGORY_ORDER.filter((f) => pasuje.some((p) => p.category === f)).map(
           (f) => (
-            <div key={f}>
-              <div className="max-w-3xl mx-auto text-center">
+            <details
+              key={`${f}-${filtrAktywny}`}
+              open={filtrAktywny}
+              className="group"
+            >
+              <summary className="max-w-3xl mx-auto cursor-pointer list-none text-center [&::-webkit-details-marker]:hidden">
                 <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">
                   {CATEGORY_LABEL[f]}
                 </h2>
                 <p className="mt-3 text-gray-600 dark:text-gray-300">
                   {CATEGORY_INTRO[f]}
                 </p>
-              </div>
+                <span className="mt-3 inline-flex text-sm font-semibold text-accent group-open:hidden">
+                  Pokaż pozycje ({pasuje.filter((p) => p.category === f).length})
+                </span>
+                <span className="mt-3 hidden text-sm font-semibold text-accent group-open:inline-flex">
+                  Zwiń
+                </span>
+              </summary>
               {GROUP_ORDER.filter((g) =>
                 pasuje.some((p) => p.category === f && p.grupa === g),
               ).map((g) => (
@@ -286,7 +297,7 @@ export default function KatalogProduktow() {
                   </div>
                 </section>
               ))}
-            </div>
+            </details>
           ),
         )}
       </div>
