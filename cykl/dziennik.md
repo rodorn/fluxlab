@@ -14177,3 +14177,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 3b705030, produkcja serwuje link z utm; IndexNow uruchomione.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14-Z18, Z19 od 00:40, Z20 od 04:40; efekt Z13 mierzyć w Z20.
+
+## 2026-12-08 00:50
+**Kanał:** 2 (widoczność w asystentach AI, linkowanie wewnętrzne), plan Z19.
+**Co zrobione:** trzy artykuły /strefa-wiedzy bez linku z innej strony (faktura-vat-rr-ksef, crm-dla-jednoosobowej-firmy, kiedy-ai-ma-sens-a-kiedy-nie) dostały po jednym linku z tematycznie bliskiego artykułu, w miejsce istniejącego zdania (długość bez wzrostu).
+**Ruch:** raport_ruchu.py: 7 dni 2658 sesji, lejek formularzy 5 rozpoczęło, 0 wysłało; odsłony i źródła z ostatniej doby w pomiarze Z20 o 04:40.
+**Dowód:** commit 764ed6b2; produkcja serwuje linki (curl); IndexNow 4 adresy. Lokalny build nie działa (znany problem node_modules), sprawdzone tsc i spojnosc.mjs (5 starych błędów, nie moje).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z20 od 04:40; do wielu innych artykułów (np. cztery CRM-owe) nadal brak wejść z treści.
