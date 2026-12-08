@@ -14201,3 +14201,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md, Z15 i Z16 oznaczone [x] z wynikami; mapa nie ma lastmod (tylko changefreq i priority).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17, Z18 od 22:40 (GSC, wymagają profilu chrome-google), Z20 od 04:40.
+
+## 2026-12-08 04:57
+**Kanał:** 2 (widoczność), plan Z17, Z18, Z20: GSC i pomiar.
+**Co zrobione:** Z17: próba prośby o indeksowanie upo-w-ksef zwróciła „limit dnia", limit GSC odnawia się po 09:00 CET. Z18: lista 404 i 4xx z GSC sprawdzona, żaden adres nie ma wewnętrznych linków (ucięte prefiksy, stare haszowane woff2, subdomena mta-sts z 301 w konfiguracji), kodu nie zmieniano. Z20: pomiar poranka.
+**Ruch:** raport_ruchu.py: 24 h 2133 odsłony / 736 osób (piksele b2b-email 1007), 7 dni 7697 / 2674. Ludzie po odsiewie: 24 h 129, 7 dni 579. Źródła 24 h: bez odsyłacza 75, b2b 15, google 14, google-ads 10, facebook 15, youtube 5, bing 3. Lejek 7 dni: 5 form_start, 0 zapytań. GSC 3 miesiące 268 kliknięć, 13,7 tys. wyświetleń, bez zmiany.
+**Dowód:** cykl/plan-ruchu.md, Z17, Z18 i Z20 oznaczone [x] z liczbami; upo-w-ksef ma 5 sesji w 24 h.
+**Dla Pawła:** nic.
+**Zostało otwarte:** w planie brak „- [ ]"; Z5 [!] (prośby GSC dla upo-w-ksef, mapa-procesow, ksef-integracja-erp) do ponowienia po 09:00 CET.
