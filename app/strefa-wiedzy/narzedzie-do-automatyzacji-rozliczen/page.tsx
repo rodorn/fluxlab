@@ -14,8 +14,9 @@ const OPIS =
 const TYTUL = "Narzędzie do automatyzacji rozliczeń: jak wybrać | Fluxlab";
 
 export const metadata: Metadata = {
-  title: TYTUL,
-  description: OPIS,
+  title: "Narzędzie do automatyzacji rozliczeń: jak wybrać | Fluxlab",
+  description:
+    "Jakie narzędzie do automatyzacji rozliczeń? Do kilkudziesięciu dokumentów miesięcznie wystarcza Make albo Zapier, powyżej własny skrypt na API. Jak wybrać.",
   openGraph: {
     title: TYTUL,
     description: OPIS,
