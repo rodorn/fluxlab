@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -76,7 +75,6 @@ export default function ZapierMake() {
       <Header />
       <main>
         <Breadcrumbs href="/zapier-make" items={[{ label: "Zapier vs Make" }]} />
-        <ZdjecieArtykulu slug="zapier-make" />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">

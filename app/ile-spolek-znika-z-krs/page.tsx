@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -60,7 +59,6 @@ export default async function Page() {
       <Header />
       <main className="mx-auto max-w-3xl px-4 pb-20 pt-28 md:pt-32">
         <Breadcrumbs href="/ile-spolek-znika-z-krs" items={[{ label: "Ile spółek znika z KRS" }]} />
-        <ZdjecieArtykulu slug="ile-spolek-znika-z-krs" />
 
         <p className="section-label mt-6 mb-3">Badanie</p>
         <h1 className="h1-strony">

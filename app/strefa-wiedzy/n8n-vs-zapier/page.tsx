@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -67,7 +66,6 @@ export default function N8nVsZapierArticle() {
             { label: "n8n vs Zapier" },
           ]}
         />
-        <ZdjecieArtykulu slug="n8n-vs-zapier" />
 
         <section className="pt-24 pb-10">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">

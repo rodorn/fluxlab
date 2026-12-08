@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import { dataZmiany } from "@/lib/data-zmiany";
@@ -97,7 +96,6 @@ export default function ArtykulWideo({
             { label: d.tytulKrotki },
           ]}
         />
-        <ZdjecieArtykulu slug={d.slug} />
 
         <section className="pt-16 pb-8">
           <div className="container-wide max-w-3xl mx-auto text-center">

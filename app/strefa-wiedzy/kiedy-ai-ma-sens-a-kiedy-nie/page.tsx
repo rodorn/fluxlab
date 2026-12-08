@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -43,7 +42,6 @@ export default function KiedyAiMaSensPage() {
             { label: "Kiedy AI ma sens, a kiedy nie" },
           ]}
         />
-        <ZdjecieArtykulu slug="kiedy-ai-ma-sens-a-kiedy-nie" />
         <section className="pt-24 pb-10">
           <div className="container-wide">
             <div className="max-w-3xl mx-auto text-center">

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -67,7 +66,6 @@ export default function JakUporzadkowacProcesSprzedazyArticle() {
             { label: "Jak uporządkować proces sprzedaży w CRM" },
           ]}
         />
-        <ZdjecieArtykulu slug="jak-uporzadkowac-proces-sprzedazy-w-crm" />
         {/* Kompaktowy nagłówek */}
         <section className="pt-24 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">

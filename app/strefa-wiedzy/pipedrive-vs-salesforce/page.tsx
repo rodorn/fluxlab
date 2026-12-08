@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -78,7 +77,6 @@ export default function PipedriveVsSalesforceArticle() {
             { label: "Pipedrive vs Salesforce, porównanie CRM dla MŚP 2026" },
           ]}
         />
-        <ZdjecieArtykulu slug="pipedrive-vs-salesforce" />
 
         <section className="pt-24 pb-6">
           <div className="container-wide max-w-3xl mx-auto text-center">

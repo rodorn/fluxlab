@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -43,7 +42,6 @@ export default function BledyRaportowanieArticle() {
             { label: "Najczęstsze błędy w raportowaniu sprzedaży" },
           ]}
         />
-        <ZdjecieArtykulu slug="najczestsze-bledy-w-raportowaniu-sprzedazy" />
 
         {/* Kompaktowy nagłówek */}
         <section className="pt-24 pb-10">

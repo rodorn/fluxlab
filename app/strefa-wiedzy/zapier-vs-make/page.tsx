@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -68,7 +67,6 @@ export default function ZapierVsMakeArticle() {
             { label: "Zapier vs Make" },
           ]}
         />
-        <ZdjecieArtykulu slug="zapier-vs-make" />
         <section className="bg-gray-50 dark:bg-gray-900/50 pt-16 pb-6">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
             <span className="section-label">Strefa wiedzy</span>

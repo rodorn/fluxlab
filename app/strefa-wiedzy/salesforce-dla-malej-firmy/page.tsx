@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -56,7 +55,6 @@ export default function SalesforceDlaMalejFirmyArticle() {
             { label: "Salesforce dla małej firmy, czy warto" },
           ]}
         />
-        <ZdjecieArtykulu slug="salesforce-dla-malej-firmy" />
 
         <section className="pt-16 pb-6">
           <div className="container-wide max-w-3xl mx-auto text-center">

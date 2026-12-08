@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -68,7 +67,6 @@ export default function MaileSpamArticle() {
             },
           ]}
         />
-        <ZdjecieArtykulu slug="maile-trafiaja-do-spamu" />
 
         <span className="section-label mt-6 block">Strefa wiedzy</span>
         <h1 className="h1-artykulu mt-4 mb-4">

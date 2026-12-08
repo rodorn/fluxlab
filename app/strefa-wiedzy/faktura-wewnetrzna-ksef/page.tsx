@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -64,7 +63,6 @@ export default function FakturaWewnetrznaKsefArticle() {
             { label: "Faktura wewnętrzna a KSeF" },
           ]}
         />
-        <ZdjecieArtykulu slug="faktura-wewnetrzna-ksef" />
         <section className="pt-24 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>

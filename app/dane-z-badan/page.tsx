@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -60,7 +59,6 @@ export default function DaneZBadan() {
       <Header />
       <main className="mx-auto max-w-3xl px-4 pb-20 pt-28 md:pt-32">
         <Breadcrumbs href="/dane-z-badan" items={[{ label: "Dane z badań" }]} />
-        <ZdjecieArtykulu slug="dane-z-badan" />
 
         <p className="section-label mt-6">Badanie</p>
         <h1 className="h1-strony mt-3">

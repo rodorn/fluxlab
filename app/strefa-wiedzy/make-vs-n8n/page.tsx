@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -67,7 +66,6 @@ export default function MakeVsN8nArticle() {
             { label: "Make vs n8n" },
           ]}
         />
-        <ZdjecieArtykulu slug="make-vs-n8n" />
 
         {/* Kompaktowy nagłówek */}
         <section className="pt-16 pb-6">

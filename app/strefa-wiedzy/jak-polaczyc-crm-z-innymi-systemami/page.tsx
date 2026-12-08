@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HasloSlownika from "@/components/HasloSlownika";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -45,7 +44,6 @@ export default function CrmIntegracjaArticle() {
             { label: "Jak połączyć CRM z innymi systemami" },
           ]}
         />
-        <ZdjecieArtykulu slug="jak-polaczyc-crm-z-innymi-systemami" />
         {/* Kompaktowy nagłówek */}
         <section className="pt-24 pb-10">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">

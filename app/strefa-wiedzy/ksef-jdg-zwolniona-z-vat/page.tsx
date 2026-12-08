@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HasloSlownika from "@/components/HasloSlownika";
-import ZdjecieArtykulu from "@/components/ZdjecieArtykulu";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -73,7 +72,6 @@ export default function KsefJdgZwolnionaZVatArticle() {
             { label: "KSeF w JDG zwolnionej z VAT" },
           ]}
         />
-        <ZdjecieArtykulu slug="ksef-jdg-zwolniona-z-vat" />
         <section className="pt-24 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>
