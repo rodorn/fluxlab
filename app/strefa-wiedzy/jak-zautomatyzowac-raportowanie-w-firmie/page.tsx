@@ -103,7 +103,14 @@ export default function AutomatyzacjaRaportowaniaArticle() {
                       >
                         integracje API
                       </Link>
-                      .
+                      . Jak dobrać{" "}
+                      <Link
+                        href="/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen"
+                        className="text-accent hover:underline"
+                      >
+                        narzędzie do rozliczeń
+                      </Link>
+                      , opisujemy osobno.
                     </p>
 
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">

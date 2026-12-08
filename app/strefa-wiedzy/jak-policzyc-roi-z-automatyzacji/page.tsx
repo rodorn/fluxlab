@@ -144,7 +144,15 @@ export default function RoiAutomatyzacjiArticle() {
               >
                 automatyzacji leadów
               </Link>{" "}
-              70% mniej pracy daje 17 136 zł rocznie.
+              70% mniej pracy daje 17 136 zł rocznie. Przy rozliczeniach pomoże
+              wybór{" "}
+              <Link
+                href="/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen"
+                className="text-accent hover:underline"
+              >
+                narzędzia do automatyzacji rozliczeń
+              </Link>
+              .
             </p>
             <p className="text-gray-600 dark:text-gray-400 mb-4">
               Wdrożenie 6500 zł plus utrzymanie 200 zł miesięcznie to 8900 zł w

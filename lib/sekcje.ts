@@ -336,6 +336,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/jak-liczyc-zdrowotna-jdg", "Składka zdrowotna w JDG"),
           s("/strefa-wiedzy/jak-polaczyc-crm-z-innymi-systemami", "Łączenie CRM z systemami"),
           s("/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji", "ROI z automatyzacji"),
+          s("/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen", "Narzędzie do automatyzacji rozliczeń"),
           s("/strefa-wiedzy/jak-uporzadkowac-proces-sprzedazy-w-crm", "Proces sprzedaży w CRM"),
           s("/strefa-wiedzy/jak-zautomatyzowac-raportowanie-w-firmie", "Automatyzacja raportowania w firmie"),
           s("/strefa-wiedzy/kiedy-ai-ma-sens-a-kiedy-nie", "Kiedy AI ma sens"),

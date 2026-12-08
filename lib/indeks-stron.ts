@@ -908,6 +908,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Jak połączyć CRM z formularzami, ERP, mailami i raportowaniem bez chaosu. Praktyczny model wdrożenia i najczęstsze błędy."
   },
   {
+    "url": "/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen",
+    "tytul": "Narzędzie do automatyzacji rozliczeń: jak wybrać",
+    "opis": "Jakie narzędzie do automatyzacji rozliczeń? Do kilkudziesięciu dokumentów miesięcznie wystarcza Make albo Zapier, powyżej własny skrypt na API."
+  },
+  {
     "url": "/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji",
     "tytul": "Jak policzyć ROI z automatyzacji",
     "opis": "Zobacz, jak policzyć ROI z automatyzacji procesów biznesowych. Oszczędność czasu, koszt pracy, błędy, opóźnienia i wpływ na sprzedaż, bez marketingowej mgły."

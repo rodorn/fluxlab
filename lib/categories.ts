@@ -37,6 +37,12 @@ export const categories: Category[] = [
           "Praktyczny przewodnik, czym jest, gdzie daje efekt i od czego zacząć.",
       },
       {
+        href: "/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen",
+        title: "Narzędzie do automatyzacji rozliczeń",
+        description: "Excel, Make, Zapier czy własny skrypt: jak wybrać poziom do skali rozliczeń.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji",
         title: "Jak policzyć ROI z automatyzacji",
         description:
