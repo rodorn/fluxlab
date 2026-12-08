@@ -73,9 +73,12 @@ export default function FakturaVatRrKsefArticle() {
               Faktura VAT RR w KSeF: kiedy trzeba
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Fakturę VAT RR za skup od rolnika ryczałtowego wystawia nabywca. Od
-              1 kwietnia 2026 może to zrobić w KSeF, ale co do zasady nie musi.
-              O tym, czy faktura trafia do systemu, rozstrzyga rolnik.
+              Nie, faktura VAT RR w KSeF jest dobrowolna: obowiązek pojawia się
+              dopiero, gdy rolnik wskaże Cię w systemie. Sprawdź, czy{" "}
+              <Link href="/ksef-2027" className="text-accent hover:underline">
+                Twoja firma jest gotowa na KSeF
+              </Link>
+              .
             </p>
           </div>
         </section>
