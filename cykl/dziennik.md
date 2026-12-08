@@ -14209,3 +14209,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md, Z17, Z18 i Z20 oznaczone [x] z liczbami; upo-w-ksef ma 5 sesji w 24 h.
 **Dla Pawła:** nic.
 **Zostało otwarte:** w planie brak „- [ ]"; Z5 [!] (prośby GSC dla upo-w-ksef, mapa-procesow, ksef-integracja-erp) do ponowienia po 09:00 CET.
+
+<!-- WYSLANO 2026-12-08 05:44 -->
+
+## Strategia dobowa 2026-12-08
+**Wynik doby:** ludzie po odsiewie 24 h 129 (wcześniej 79), 7 dni 579; raport_ruchu 2 109 odsłon / 730 osób (1 008 to piksele b2b-email, nie ludzie). Google 14 + Bing 3, Facebook 15, YouTube 5, google-ads 10. GSC 3 miesiące: 268 kliknięć, 13,7 tys. wyświetleń, bez zmiany; indeks 214 / 442 nie. Lejek 7 dni: 2 671 sesji → 5 form_start → 0 zapytań; narzędzia 2 uruchomienia. Jeden lead: 7.12 22:31 „Nowa diagnoza: Tworzenie stron". Outreach wstrzymany (19.11), Zoho 0 odpowiedzi.
+**Trzy najważniejsze zadania na dziś:** Z1 lead z 7.12 (potwierdzenie do klienta było `suppressed`), Z3 prośby GSC po resecie limitu 09:00 (upo-w-ksef, mapa-procesow, ksef-integracja-erp + nowe), Z4 trzy zapytania GSC bez kliknięć (odpowiedź w pierwszym akapicie).
+**Plan:** cykl/plan-ruchu.md, 20 zadań od 08:40 do 04:40. LinkedIn, X, Threads bez godzin; chatgpt spadek 20 → 6 sesji do wyjaśnienia (Z18).
+**Dla Pawła:** (1) oddzwonić do leadu „Tworzenie stron" z 7.12 22:31, numer w powiadomieniu ZADZWOŃ 667767474, 2 min; potwierdzenie mailowe do klienta trafiło na listę suppression Resend. (2) Brak innych: konta, płatności i decyzje bez zmian.
