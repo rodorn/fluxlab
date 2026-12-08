@@ -215,8 +215,8 @@ export default function Footer() {
               Jak zbudowana jest ta strona
             </Link>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
-            <a href="https://ustawygospodarcze.pl" target="_blank" rel="noopener" className="hover:text-accent transition-colors">
-              Ustawy Gospodarcze: kalkulatory podatków i ZUS, zmiany w prawie dla firm
+            <a href="https://ustawygospodarcze.pl" target="_blank" rel="noopener nofollow" className="hover:text-accent transition-colors">
+              ustawygospodarcze.pl
             </a>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
             <PrzelacznikDzwieku />
