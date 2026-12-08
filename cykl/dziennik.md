@@ -14269,3 +14269,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen (200, w mapie witryny), commity fde0740b, cbf68dba; IndexNow 2 z 3 punktów przyjęło. Lokalny build nie działa (znane), więc bez jakosc.mjs; tsc i spojnosc bez uwag do tych plików.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z7 (prośba GSC o indeksowanie nowej strony, Bing URL Submission), telefon-test 390 px nowej strony, potem Z8.
+
+## 2026-12-08 18:43
+**Kanał:** widoczność w asystentach AI i Google (wykonanie Z7 planu).
+**Co zrobione:** nowa strona z Z6 zgłoszona do indeksowania w Google (Search Console) i w Bing (URL Submission).
+**Ruch:** odczyt z wpisu 16:43 (doba 1728 odsłon, 606 osób; b2b-email 768, b2b 128, google 111, facebook 62, panel 54); raportu nie przeliczałem ponownie.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen (curl 200); GSC „prośba przesłana" 18:44; Bing „URLs submitted today 1", quota left 99; cykl/z7-indeksowanie-2026-12-08.log.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z8 (formularz na /, telefon-test z --przewin), Z9, Z10, Z11.
