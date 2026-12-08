@@ -54,14 +54,19 @@ function znajdzFormularze(): Wpis[] {
     if (form.closest("[data-bez-zgody]")) return;
     const p = czytajPola(form);
     if (!p.maMail && !p.maTel) return;
-    let kontener = form.querySelector<HTMLElement>(":scope [data-zgody-kontener]");
+    let kontener = form.querySelector<HTMLElement>("[data-zgody-kontener]") ?? (form.nextElementSibling?.hasAttribute("data-zgody-kontener") ? (form.nextElementSibling as HTMLElement) : null);
     if (!kontener) {
       kontener = document.createElement("div");
       kontener.setAttribute("data-zgody-kontener", "");
       const przyciski = Array.from(form.querySelectorAll<HTMLElement>('button[type="submit"], button:not([type])'));
-      const przycisk = przyciski[przyciski.length - 1];
-      if (przycisk && przycisk.parentElement && form.contains(przycisk.parentElement)) {
-        przycisk.parentElement.insertBefore(kontener, przycisk);
+      let wezel: HTMLElement | null = przyciski[przyciski.length - 1] ?? null;
+      while (wezel && wezel.parentElement !== form) wezel = wezel.parentElement;
+      const stylForm = getComputedStyle(form);
+      const wRzedzie = stylForm.display.includes("flex") && stylForm.flexDirection.startsWith("row");
+      if (wRzedzie) {
+        form.insertAdjacentElement("afterend", kontener);
+      } else if (wezel) {
+        form.insertBefore(kontener, wezel);
       } else {
         form.appendChild(kontener);
       }
