@@ -14217,3 +14217,21 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z1 lead z 7.12 (potwierdzenie do klienta było `suppressed`), Z3 prośby GSC po resecie limitu 09:00 (upo-w-ksef, mapa-procesow, ksef-integracja-erp + nowe), Z4 trzy zapytania GSC bez kliknięć (odpowiedź w pierwszym akapicie).
 **Plan:** cykl/plan-ruchu.md, 20 zadań od 08:40 do 04:40. LinkedIn, X, Threads bez godzin; chatgpt spadek 20 → 6 sesji do wyjaśnienia (Z18).
 **Dla Pawła:** (1) oddzwonić do leadu „Tworzenie stron" z 7.12 22:31, numer w powiadomieniu ZADZWOŃ 667767474, 2 min; potwierdzenie mailowe do klienta trafiło na listę suppression Resend. (2) Brak innych: konta, płatności i decyzje bez zmian.
+
+## 2026-12-08 06:43
+**Kanał:** brak (plan dobowy zamknięty do 08:40).
+**Co zrobione:** nic poza pomiarem: czekam na Z1 o 08:40, wszystkie otwarte zadania planu (Z1 do Z20) mają godzinę „nie wcześniej niż" później niż 06:43.
+**Ruch:** `cykl/pomiar-kanalow.py` 24 h: ludzie 129, pary 45, serie testowe 8; 7 dni: ludzie 579. Źródła 24 h: bez odsyłacza 75, b2b 15, Google 14, google-ads 10, Facebook 15 (m., www., l., facebook), YouTube 5, Bing 3.
+**Dowód:** brak zmian w repo.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z1 od 08:40.
+
+<!-- WYSLANO 2026-12-08 07:04 -->
+
+## 2026-12-08 08:43
+**Kanał:** brak nowego (wykonanie Z1 i Z2 planu, pomiar).
+**Co zrobione:** Z1: lead 7.12 22:31 to telefon bez maila, więc `suppressed` w Resend dotyczył tylko adresu testowego kontakt+test@fluxlab.pl, nic do odblokowania; Z2: tabela wejść z Facebooka za 7 dni, temat do Z12 to wizytówka Google i Ads.
+**Ruch:** poprzedni pomiar 24 h: ludzie 129, Google 14, google-ads 10, Facebook 15, bez odsyłacza 75. Facebook 7 dni: 114 sesji, 37 stron wejścia (/narzedzia 15, wizytowka-google-i-google-ads 7, koszt-recznej-obslugi-leadow 6).
+**Dowód:** cykl/plan-ruchu.md (Z1, Z2 oznaczone), Resend lista maili, `czas_odpowiedzi.py`.
+**Dla Pawła:** oddzwonić na 667767474 (lead „Tworzenie stron WWW i poprawki w obecnych", 7.12 22:31, bez odpowiedzi, brak maila klienta).
+**Zostało otwarte:** Z3 i Z4 od 10:40.
