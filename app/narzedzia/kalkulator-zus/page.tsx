@@ -58,7 +58,7 @@ export default function KalkulatorZusPage() {
             <p className="section-label mb-3">Narzędzie</p>
             <h1 className="h1-strony">Kalkulator ZUS 2026 i 2027</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Ile zapłacisz ZUS w tym i przyszłym roku: składki społeczne, zdrowotna według formy opodatkowania, miesięcznie i rocznie.
+              Kalkulator liczy ZUS na 2026 i 2027, także Mały ZUS Plus, oraz zdrowotną według formy opodatkowania, miesięcznie i rocznie.
             </p>
           </div>
 

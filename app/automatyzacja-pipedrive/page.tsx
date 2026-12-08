@@ -67,7 +67,7 @@ export default function AutomatyzacjaPipedrive() {
                 Wykorzystaj Pipedrive w 100%
               </h1>
               <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl">
-                Większość firm używa Pipedrive jak notatnika. Automatyzacje
+                Pipedrive to CRM do leadów i etapów sprzedaży. Automatyzacje
                 robią z niego silnik sprzedaży.
               </p>
               <a href="#sekcje" className="btn-primary">

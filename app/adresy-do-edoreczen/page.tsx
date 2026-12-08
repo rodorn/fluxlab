@@ -33,7 +33,7 @@ export default function Page() {
       breadcrumb="Adresy do e-Doręczeń"
       eyebrow="Kontrahenci i e-Doręczenia"
       h1="Adresy do e-Doręczeń Twoich kontrahentów, z jednej listy NIP"
-      lead="Wklejasz numery NIP, a dostajesz plik z adresami do e-Doręczeń, które spółki mają wpisane w KRS, i listę firm bez adresu. Bez zakładania konta."
+      lead="Sprawdź, czy spółka ma adres do e-Doręczeń: wklej NIP, a dostaniesz plik z adresami z KRS i listę firm bez adresu. Bez konta."
       ctaLabel="Wklej listę NIP"
       ctaNote="Za darmo, do 50 firm na raz"
       checks={[
