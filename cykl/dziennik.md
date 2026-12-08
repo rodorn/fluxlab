@@ -14235,3 +14235,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md (Z1, Z2 oznaczone), Resend lista maili, `czas_odpowiedzi.py`.
 **Dla Pawła:** oddzwonić na 667767474 (lead „Tworzenie stron WWW i poprawki w obecnych", 7.12 22:31, bez odpowiedzi, brak maila klienta).
 **Zostało otwarte:** Z3 i Z4 od 10:40.
+
+## 2026-12-08 10:49
+**Kanał:** brak nowego (wykonanie Z3 planu, indeksowanie).
+**Co zrobione:** w Search Console przyjęto 4 prośby o indeksowanie: upo-w-ksef, mapa-procesow, etat-b2b-outsourcing, generator-promptu-chatbota; ksef-integracja-erp bez potwierdzenia po 3 min, limit dnia się nie pojawił.
+**Ruch:** bez nowego pomiaru od wpisu 08:43 (ludzie 129 w 24 h, Google 14, google-ads 10, Facebook 15).
+**Dowód:** cykl/z3-indeksowanie-2026-12-08.log.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z4 (trzy zapytania GSC bez kliknięć), ponowić ksef-integracja-erp w Z15.
+
+## 2026-12-08 12:55
+**Kanał:** widoczność w asystentach AI i Google (wykonanie Z4 planu).
+**Co zrobione:** pierwsze akapity trzech stron zamienione na bezpośrednią odpowiedź na zapytania z pozycją 8-9 i 0 kliknięć: kalkulator-zus, automatyzacja-pipedrive, adresy-do-edoreczen; długość nie rośnie.
+**Ruch:** doba 1728 odsłon, 606 osób (wzrost 72%); źródła: b2b-email 768, b2b 128, google 111, facebook 62, panel 54.
+**Dowód:** commit 67bd64c7, curl 200 z nowym tekstem na trzech adresach, IndexNow wysłany. Dane: ~/Projekty/domeny-strony/_gsc/2026-12-08-fluxlab.pl.txt. Pełny build lokalnie nie działa (znane), spojnosc zgłasza tylko wcześniejsze uwagi spoza tych plików.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** efekt sprawdzić za 14 dni w GSC; następne Z5.
