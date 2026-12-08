@@ -115,7 +115,7 @@ export default function FormularzPolecenia() {
         <label htmlFor="pol-kontakt" className={etykieta}>
           Telefon lub e-mail do tej osoby
         </label>
-        <input id="pol-kontakt" name="kontakt" required className={pole} />
+        <input id="pol-kontakt" name="kontakt" data-bez-zgody required className={pole} />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="pol-info" className={etykieta}>

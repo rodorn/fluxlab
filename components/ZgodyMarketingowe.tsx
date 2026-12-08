@@ -5,22 +5,55 @@ import { createPortal } from "react-dom";
 
 import { TRESC_ZGODY_EMAIL, TRESC_ZGODY_TELEFON } from "@/lib/zgoda-marketingowa";
 
-type Wpis = { form: HTMLFormElement; kontener: HTMLElement; tel: boolean };
+type Wpis = { form: HTMLFormElement; kontener: HTMLElement };
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const POMIN = ["/panel", "/formularz/", "/admin"];
 
-function szukajPola(form: HTMLFormElement, typ: "email" | "tel"): HTMLInputElement | null {
-  return form.querySelector<HTMLInputElement>(`input[type="${typ}"]:not([data-bez-zgody])`);
+const NIE = ":not([data-bez-zgody])";
+const SEL_MAIL = `input[type="email"]${NIE}, input[autocomplete="email"]${NIE}, input[name="email"]${NIE}`;
+const SEL_TEL = `input[type="tel"]${NIE}, input[autocomplete="tel"]${NIE}, input[name="phone"]${NIE}, input[name="telefon"]${NIE}`;
+const SEL_DUAL = `input[name="kontakt"]${NIE}`;
+
+type Pola = { email: string; numer: string; maMail: boolean; maTel: boolean };
+
+function pierwsze(form: HTMLFormElement, sel: string): HTMLInputElement[] {
+  return Array.from(form.querySelectorAll<HTMLInputElement>(sel)).filter((i) => i.type !== "hidden");
+}
+
+/** Pola kontaktowe formularza. Pole „kontakt” przyjmuje e-mail albo telefon, więc o rodzaju zgody decyduje jego treść. */
+function czytajPola(form: HTMLFormElement): Pola {
+  const maile = pierwsze(form, SEL_MAIL);
+  const tele = pierwsze(form, SEL_TEL).filter((i) => !maile.includes(i));
+  const duale = pierwsze(form, SEL_DUAL).filter((i) => !maile.includes(i) && !tele.includes(i));
+  let email = "";
+  let numer = "";
+  for (const i of maile) if (EMAIL.test(i.value.trim())) email = email || i.value.trim().toLowerCase();
+  for (const i of tele) numer = numer || i.value.trim();
+  let dualMail = false;
+  let dualTel = false;
+  for (const i of duale) {
+    const v = i.value.trim();
+    if (v.includes("@")) {
+      dualMail = true;
+      if (EMAIL.test(v)) email = email || v.toLowerCase();
+    } else if (/\d/.test(v)) {
+      dualTel = true;
+      numer = numer || v;
+    } else {
+      dualMail = true;
+      dualTel = true;
+    }
+  }
+  return { email, numer, maMail: maile.length > 0 || dualMail, maTel: tele.length > 0 || dualTel };
 }
 
 function znajdzFormularze(): Wpis[] {
   const wynik: Wpis[] = [];
   document.querySelectorAll<HTMLFormElement>("form").forEach((form) => {
     if (form.closest("[data-bez-zgody]")) return;
-    const ma = szukajPola(form, "email");
-    const tel = !!szukajPola(form, "tel");
-    if (!ma && !tel) return;
+    const p = czytajPola(form);
+    if (!p.maMail && !p.maTel) return;
     let kontener = form.querySelector<HTMLElement>(":scope [data-zgody-kontener]");
     if (!kontener) {
       kontener = document.createElement("div");
@@ -33,7 +66,7 @@ function znajdzFormularze(): Wpis[] {
         form.appendChild(kontener);
       }
     }
-    wynik.push({ form, kontener, tel });
+    wynik.push({ form, kontener });
   });
   return wynik;
 }
@@ -42,9 +75,13 @@ function okazjaFormularza(form: HTMLFormElement): string {
   return (form.getAttribute("data-okazja") || `formularz ${location.pathname}`).slice(0, 60);
 }
 
-function Zgody({ form, tel }: { form: HTMLFormElement; tel: boolean }) {
+function Zgody({ form }: { form: HTMLFormElement }) {
   const [mail, setMail] = useState(false);
   const [telefon, setTelefon] = useState(false);
+  const [widok, setWidok] = useState<{ maMail: boolean; maTel: boolean }>(() => {
+    const p = czytajPola(form);
+    return { maMail: p.maMail, maTel: p.maTel };
+  });
   const wyslane = useRef<{ email: string; telefon: string }>({ email: "", telefon: "" });
   const stan = useRef({ mail: false, telefon: false });
   const czasomierz = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -61,8 +98,10 @@ function Zgody({ form, tel }: { form: HTMLFormElement; tel: boolean }) {
       }).catch(() => {});
     }
     function synchronizuj() {
-      const email = (szukajPola(form, "email")?.value ?? "").trim().toLowerCase();
-      const numer = (szukajPola(form, "tel")?.value ?? "").trim();
+      const p = czytajPola(form);
+      setWidok((w) => (w.maMail === p.maMail && w.maTel === p.maTel ? w : { maMail: p.maMail, maTel: p.maTel }));
+      const email = p.email;
+      const numer = p.numer;
       const cyfry = numer.replace(/\D/g, "");
       const numerOk = cyfry.length === 9 || (cyfry.length === 11 && cyfry.startsWith("48"));
       const baza = {
@@ -71,7 +110,7 @@ function Zgody({ form, tel }: { form: HTMLFormElement; tel: boolean }) {
         zrodlo: location.href.split("#")[0].slice(0, 200),
       };
       const w = wyslane.current;
-      const chceMail = stan.current.mail && EMAIL.test(email);
+      const chceMail = stan.current.mail && p.maMail && EMAIL.test(email);
       if (w.email && (!chceMail || w.email !== email)) {
         wolaj({ kanal: "email", email: w.email, wycofaj: true });
         w.email = "";
@@ -80,7 +119,7 @@ function Zgody({ form, tel }: { form: HTMLFormElement; tel: boolean }) {
         wolaj({ ...baza, kanal: "email", email });
         w.email = email;
       }
-      const chceTel = stan.current.telefon && numerOk;
+      const chceTel = stan.current.telefon && p.maTel && numerOk;
       if (w.telefon && (!chceTel || w.telefon !== numer)) {
         wolaj({ kanal: "telefon", telefon: w.telefon, wycofaj: true });
         w.telefon = "";
@@ -116,11 +155,13 @@ function Zgody({ form, tel }: { form: HTMLFormElement; tel: boolean }) {
   const etykieta = "flex items-start gap-2 text-xs leading-snug text-gray-600 dark:text-gray-400";
   return (
     <div className="my-3 space-y-2" data-zgody>
+      {widok.maMail && (
       <label className={etykieta}>
         <input type="checkbox" checked={mail} onChange={(e) => setMail(e.target.checked)} className={pole} data-bez-zgody />
         <span>{TRESC_ZGODY_EMAIL}</span>
       </label>
-      {tel && (
+      )}
+      {widok.maTel && (
         <label className={etykieta}>
           <input type="checkbox" checked={telefon} onChange={(e) => setTelefon(e.target.checked)} className={pole} data-bez-zgody />
           <span>{TRESC_ZGODY_TELEFON}</span>
@@ -145,7 +186,7 @@ export default function ZgodyMarketingowe() {
       ramka = 0;
       const nowe = znajdzFormularze();
       setWpisy((stare) =>
-        stare.length === nowe.length && stare.every((s, i) => s.form === nowe[i].form && s.kontener === nowe[i].kontener && s.tel === nowe[i].tel)
+        stare.length === nowe.length && stare.every((s, i) => s.form === nowe[i].form && s.kontener === nowe[i].kontener)
           ? stare
           : nowe,
       );
@@ -163,7 +204,7 @@ export default function ZgodyMarketingowe() {
 
   return (
     <>
-      {wpisy.map((w, i) => createPortal(<Zgody form={w.form} tel={w.tel} />, w.kontener, `${i}`))}
+      {wpisy.map((w, i) => createPortal(<Zgody form={w.form} />, w.kontener, `${i}`))}
     </>
   );
 }
