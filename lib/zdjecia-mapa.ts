@@ -204,6 +204,8 @@ export const zdjecieStrony: Record<string, string> = {
   "faktury-pdf-do-excela": "ksef-faktury",
   "faktury-z-excela-do-ksef": "ksef",
   "faktury-z-maila-na-dysk": "poczta",
+  "faktury-z-maila": "poczta",
+  "zalaczniki-z-maila": "poczta",
   "import-radar": "kod",
   "integracja-crm-z-erp": "integracje",
   "integracje-api": "integracje",
