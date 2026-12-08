@@ -14251,3 +14251,21 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 67bd64c7, curl 200 z nowym tekstem na trzech adresach, IndexNow wysłany. Dane: ~/Projekty/domeny-strony/_gsc/2026-12-08-fluxlab.pl.txt. Pełny build lokalnie nie działa (znane), spojnosc zgłasza tylko wcześniejsze uwagi spoza tych plików.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** efekt sprawdzić za 14 dni w GSC; następne Z5.
+
+## 2026-12-08 14:50
+**Kanał:** widoczność w asystentach AI i Google (wykonanie Z5 planu).
+**Co zrobione:** wybrano trzy pytania z GSC (28 dni) z wyświetleniami >20: adres do e-Doręczeń (28, strona jest), narzędzie do automatyzacji rozliczeń (27, brak strony), numer KSeF w przelewie (26, strona jest); do Z6 idzie to bez strony.
+**Ruch:** doba 1464 odsłony, 538 osób; źródła: b2b-email 652, b2b 95, google 81, google-ads 60, panel 54. Lejek formularzy 7 dni: 2674 sesji, 5 rozpoczęć, 0 wysłań.
+**Dowód:** cykl/plan-ruchu.md, linia Z5; dane ~/Projekty/domeny-strony/_gsc/2026-12-08-fluxlab.pl.txt.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z6 (strona w /strefa-wiedzy o narzędziu do automatyzacji rozliczeń, pierwszy akapit z odpowiedzią), potem Z7 i dalej.
+
+<!-- WYSLANO 2026-12-08 15:14 -->
+
+## 2026-12-08 16:43
+**Kanał:** widoczność w asystentach AI i Google (wykonanie Z6 planu).
+**Co zrobione:** nowa krótka strona z odpowiedzią na zapytanie „jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego” (27 wyświetleń / 28 dni, brak strony): odpowiedź w pierwszym akapicie, 3 sekcje, 3 pytania FAQ, jeden link do kalkulatora kosztu ręcznej pracy, linki wewnętrzne z dwóch poradników.
+**Ruch:** doba 1728 odsłon, 606 osób (wzrost 72%); źródła: b2b-email 768, b2b 128, google 111, facebook 62, panel 54 (odczyt z poprzedniego wpisu 14:50, raport nie przeliczony ponownie).
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen (200, w mapie witryny), commity fde0740b, cbf68dba; IndexNow 2 z 3 punktów przyjęło. Lokalny build nie działa (znane), więc bez jakosc.mjs; tsc i spojnosc bez uwag do tych plików.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z7 (prośba GSC o indeksowanie nowej strony, Bing URL Submission), telefon-test 390 px nowej strony, potem Z8.
