@@ -15,6 +15,7 @@ import TytulKarty from "@/components/TytulKarty";
 import Dzwieki from "@/components/Dzwieki";
 import Mikrotypografia from "@/components/Mikrotypografia";
 import CiszaPrzyPrzewijaniu from "@/components/CiszaPrzyPrzewijaniu";
+import ZgodyMarketingowe from "@/components/ZgodyMarketingowe";
 import Opoznione, { PoPierwszymMalowaniu } from "@/components/Opoznione";
 import "./globals.css";
 import "./runda3.css";
@@ -278,6 +279,7 @@ export default function RootLayout({
         <Dzwieki />
         <Opoznione />
         <PoPierwszymMalowaniu />
+        <ZgodyMarketingowe />
       </body>
     </html>
   );
