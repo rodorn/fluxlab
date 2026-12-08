@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -157,7 +156,6 @@ export default function AutomatycznePrzypisywanieLeadow() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="automatyczne-przypisywanie-leadow" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

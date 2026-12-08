@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -59,7 +58,6 @@ export default async function Page() {
           godziny oraz okna z ceną poniżej zera. Dane operatora, odświeżane co
           pół godziny.
         </p>
-        <ZdjecieStrony slug="ceny-energii-jutro" />
 
         <div className="mt-8 -mb-5">
           <NazwaNarzedzia href="/ceny-energii-jutro" dane />

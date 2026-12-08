@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -53,7 +52,6 @@ export default async function Page() {
           Mediana ceny za metr kwadratowy w mieście, liczona z jawnych danych
           deweloperów. To ceny ofertowe, nie ceny transakcyjne.
         </p>
-        <ZdjecieStrony slug="ceny-mieszkan-deweloperzy" />
 
         <div className="mt-8 -mb-5">
           <NazwaNarzedzia href="/ceny-mieszkan-deweloperzy" dane />

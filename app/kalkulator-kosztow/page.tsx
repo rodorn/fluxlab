@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -77,7 +76,6 @@ export default function KalkulatorKosztowPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="kalkulator-kosztow" />
 
         <div className="container-wide pb-20">
           <Tabs

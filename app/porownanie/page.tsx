@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -176,7 +175,6 @@ export default function PorownaniePage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="porownanie" />
 
         <section className="container-wide pb-12" aria-labelledby="tabela">
           <h2 id="tabela" className="h2-sekcji mb-6 text-center">

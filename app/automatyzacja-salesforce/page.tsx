@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -96,7 +95,6 @@ export default function AutomatyzacjaSalesforce() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="automatyzacja-salesforce" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

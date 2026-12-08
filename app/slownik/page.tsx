@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -57,7 +56,6 @@ export default function SlownikPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="slownik" />
         <CTA naglowek="Sprawdź, które z tych pojęć dotyczą Twojej firmy" />
       </main>
 

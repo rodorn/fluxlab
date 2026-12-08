@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -192,7 +191,6 @@ export default function ProduktyPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="produkty" />
 
         <section
           className="container-wide pb-10"

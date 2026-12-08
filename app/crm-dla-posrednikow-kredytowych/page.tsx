@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -131,7 +130,6 @@ export default function CrmPosrednicyPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="crm-dla-posrednikow-kredytowych" />
 
         <section className="container-wide pb-16">
           <div className="max-w-4xl mx-auto grid gap-5 sm:grid-cols-2">

@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 
 import {
@@ -273,7 +272,6 @@ export default function Narzedzia() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="narzedzia" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide py-12 pb-20">
           <div className="max-w-5xl mx-auto">

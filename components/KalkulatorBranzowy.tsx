@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -51,7 +50,6 @@ export default function KalkulatorBranzowy({
           </div>
         </section>
 
-        <ZdjecieStrony slug={sciezka.slice(1)} />
 
         <section className="pb-8">
           <div className="container-wide max-w-3xl mx-auto">

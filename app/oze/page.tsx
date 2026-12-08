@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -64,7 +63,6 @@ export default function OzePage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="oze" />
 
         <section className="pb-8">
           <div className="container-wide max-w-3xl mx-auto">

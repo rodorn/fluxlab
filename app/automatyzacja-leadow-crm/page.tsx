@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -174,7 +173,6 @@ export default function AutomatyzacjaLeadowCRM() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="automatyzacja-leadow-crm" />
 
         {/* Wybor etapu stoi przed katalogiem, bo to jedyna rzecz na tej
             stronie, ktora daje odpowiedz od razu i nie wymaga wpisywania

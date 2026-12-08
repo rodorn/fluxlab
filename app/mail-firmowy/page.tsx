@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -78,7 +77,6 @@ export default function MailFirmowy() {
           Adres w stylu biuro@twoja-firma.pl wymaga domeny i skrzynki u dostawcy
           poczty. O tym, czy maile dochodzą, decydują trzy wpisy w DNS domeny.
         </p>
-        <ZdjecieStrony slug="mail-firmowy" />
 
         <div
           style={{

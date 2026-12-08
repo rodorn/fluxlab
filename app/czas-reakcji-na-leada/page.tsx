@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -144,7 +143,6 @@ export default function CzasReakcjiNaLeada() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="czas-reakcji-na-leada" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <section className="pt-12 max-w-3xl mx-auto">

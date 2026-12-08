@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -144,7 +143,6 @@ export default function Ksef2027Page() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="ksef-2027" />
       </main>
       <section id="kontakt" className="scroll-mt-16 py-4 lg:py-7">
         <div className="container-wide">

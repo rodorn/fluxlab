@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -162,7 +161,6 @@ export default function SprawdzenieNipPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="sprawdzenie-nip" />
       </main>
       <CTA naglowek="Sprawdź, czy weryfikacja kontrahentów może dziać się sama" />
 

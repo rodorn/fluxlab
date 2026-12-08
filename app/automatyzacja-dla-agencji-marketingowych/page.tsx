@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -132,7 +131,6 @@ export default function AutomatyzacjaDlaAgencjiMarketingowych() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="automatyzacja-dla-agencji-marketingowych" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

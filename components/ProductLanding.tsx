@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -274,7 +273,6 @@ export default function ProductLanding(p: ProductLandingProps) {
             )}
           </div>
 
-          <ZdjecieStrony slug={p.slug} />
           {narzedzieNajpierw && narzedzie}
 
           {p.start1zl && (

@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 
 import Header from "@/components/Header";
@@ -120,7 +119,6 @@ export default function ScrapingDanychPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="scraping-danych" />
 
         <section className="container-wide pb-16">
           <CzyDaSieSpiac biezacaStrona="/scraping-danych" />

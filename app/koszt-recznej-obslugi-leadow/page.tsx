@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -158,7 +157,6 @@ export default function KosztRecznejObslugiLeadow() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="koszt-recznej-obslugi-leadow" />
 
         <div className="container-wide py-16 space-y-16">
           <section id="kalkulator" className="scroll-mt-20">

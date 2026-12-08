@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
@@ -149,7 +148,6 @@ export default function NumerKsefPage() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="numer-ksef" />
       </main>
       <CTA
         naglowek="Sprawdź, czy numery KSeF do przelewów mogą przychodzić same na maila"

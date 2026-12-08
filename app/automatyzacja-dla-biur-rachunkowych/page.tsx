@@ -1,4 +1,3 @@
-import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import EDoreczeniaCheck from "@/components/EDoreczeniaCheck";
@@ -135,7 +134,6 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
           </div>
         </section>
 
-        <ZdjecieStrony slug="automatyzacja-dla-biur-rachunkowych" />
 
         <section
           id="enova365"
