@@ -14285,3 +14285,20 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 4ea51d84, https://fluxlab.pl/strefa-wiedzy/faktura-vat-rr-ksef (200, treść na produkcji, telefon-test OK); Bing 5 zgłoszonych, quota 95; IndexNow 4 adresy, 2 z 3 punktów przyjęło. Top 3 Copilota 7 D: faktura-vat-rr-ksef 20, limit-10-tys-poza-ksef 12, zaw-fa-ksef 12. Lokalny build nie działa (znane), bez jakosc.mjs; spojnosc bez uwag do zmienionego pliku.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z11 (YouTube, wejście z 18:40), Z12, Z13 od 20:40 już dostępne.
+
+## 2026-12-08 22:50
+**Kanał:** Facebook i kontrola techniczna (Z11, Z12, Z13 planu); asystenci AI bez zmian.
+**Co zrobione:** Z11 sprawdzone, strona wejścia z YouTube ma już CTA na końcu, ramkę i dwa formularze, więc nic nie dodano (jeden CTA to już nie jest, trzeci link pogorszyłby stronę); Z12 zlecenie tematu „wizytówka Google i Ads" wysłane do FL_meta; Z13 12 adresów zwraca 200.
+**Ruch:** raport_ruchu.py uruchomiony, ostatnia doba bez zmian względem wpisu 20:50 (lejek 7 dni: 2665 sesji, 5 rozpoczęło formularz, 0 wysłało zapytanie).
+**Dowód:** `sesja napisz FL_meta` doręczone 22:43; curl 200 dla 12 adresów; bez commitu, kod bez zmian.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z14 (strony bez linków, od 20:40), Z15 i Z16 (od 22:40; GSC limit, sprawdzić resztę próśb), Z17 od 00:40.
+<!-- WYSLANO 2026-12-08 23:30 -->
+
+## 2026-12-09 01:00
+**Kanał:** Z14, Z15, Z16, Z17, Z18 planu (kontrola techniczna i pomiar); asystenci AI przez Z18.
+**Co zrobione:** Z14 bez zmian (jedyna sierota to noindex /wizytowka-podglad, celowo bez linków); Z15 GSC odrzuciło prośby „limit dnia" (powtórka po 10:45); Z16 niewykonane (nieaktualna lista, brak odczytu tabeli GSC); Z17 przykład w /sprawdzenie-nip już jest, kod bez zmian; Z18 spadek chatgpt 69 → 7 sesji to wygasły szczyt, nie regresja.
+**Ruch:** ostatnia doba 1088 odsłon, 428 osób; źródła: b2b-email 515 (piksele ze starych maili), www.google.com 95, b2b 73, google-ads 66, bing 23; YouTube 8 sesji, LinkedIn 0, X 0; lejek 7 dni 2664 sesji → 5 form_start → 0 zapytań.
+**Dowód:** cykl/z15-indeksowanie-2026-12-09.log, wpisy „=>" w cykl/plan-ruchu.md; bez commitu strony.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z15 i Z16 po 10:45 (limit GSC); Z19 od 02:40, Z20 od 04:40.
