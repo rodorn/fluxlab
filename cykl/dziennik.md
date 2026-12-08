@@ -14185,3 +14185,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 764ed6b2; produkcja serwuje linki (curl); IndexNow 4 adresy. Lokalny build nie działa (znany problem node_modules), sprawdzone tsc i spojnosc.mjs (5 starych błędów, nie moje).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z20 od 04:40; do wielu innych artykułów (np. cztery CRM-owe) nadal brak wejść z treści.
+
+## 2026-12-08 02:55
+**Kanał:** 2 (widoczność w asystentach AI), plan Z14, pomiar.
+**Co zrobione:** pomiar skutku zmian z 5.12 dla wejść z chatgpt; bez poprawki strony, bo próg nie spełniony.
+**Ruch:** raport_ruchu.py: 7 dni 2658 sesji, lejek formularzy 5 rozpoczęło, 0 wysłało; z chatgpt 7 sesji w 7 dni (/wlasny-crm 4, /n8n 2, /audyt-kurierski 1), 5 z 7 aktywnych ponad 10 s, 2 doczytały do 75%, 2 uruchomiły skan, form_start 0; wyjście w 5 s najwyżej 2 z 7.
+**Dowód:** cykl/plan-ruchu.md, Z14 oznaczone [x] z liczbami; zmian w kodzie brak.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15-Z18 od 20:40/22:40 (terminy minęły, do wzięcia w następnym cyklu), Z20 od 04:40.
+
+## 2026-12-08 03:03
+**Kanał:** 2 (widoczność), plan Z15 i Z16, kontrola techniczna.
+**Co zrobione:** kontrola 200 dla 9 stron i mapy, lh-pomiar dla / i upo-w-ksef (CLS 0.004, LCP 2.5 s); IndexNow bez nowych adresów.
+**Ruch:** bez zmian względem wpisu 02:55.
+**Dowód:** cykl/plan-ruchu.md, Z15 i Z16 oznaczone [x] z wynikami; mapa nie ma lastmod (tylko changefreq i priority).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17, Z18 od 22:40 (GSC, wymagają profilu chrome-google), Z20 od 04:40.
