@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -96,6 +97,8 @@ export default function AudytGoogleAdsPage() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="audyt-google-ads" />
 
         <div className="container-wide pb-8 space-y-16 lg:space-y-20">
           {/* Jak działa */}

@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -29,6 +30,7 @@ export default function SpisStron() {
           <p className="mt-4 max-w-2xl text-lg text-gray-600 dark:text-gray-300">
             Wszystkie strony serwisu w jednym miejscu, pogrupowane tak jak w menu.
           </p>
+        <ZdjecieStrony slug="spis-stron" />
 
           <div className="mt-12 space-y-14">
             {SEKCJE.map((sekcja) => {

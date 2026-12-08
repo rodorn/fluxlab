@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -76,6 +77,8 @@ export default function N8nPage() {
             <FormularzKrotki formId="krotki_n8n" zawsze naglowek="Odpiszemy z ceną i terminem w godzinę" />
           </div>
         </section>
+
+        <ZdjecieStrony slug="n8n" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -177,6 +178,8 @@ export default function AutomatyzacjaFollowUp() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="automatyzacja-follow-up" />
 
         <div
           id="sekcje"

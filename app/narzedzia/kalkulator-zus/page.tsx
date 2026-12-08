@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -85,6 +86,8 @@ export default function KalkulatorZusPage() {
             </dl>
           </div>
         </section>
+
+        <ZdjecieStrony slug="narzedzia/kalkulator-zus" />
       </main>
       <CTA naglowek="Sprawdź, które rozliczenia w Twojej firmie mogą liczyć się same" />
 

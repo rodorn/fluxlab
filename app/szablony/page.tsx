@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -67,6 +68,8 @@ export default function Szablony() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="szablony" />
         <CTA naglowek="Sprawdź, czy szablon wystarczy, czy proces wymaga wdrożenia" />
       </main>
       <Footer />

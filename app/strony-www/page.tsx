@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -156,6 +157,8 @@ export default function StronyWww() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="strony-www" />
 
         <section className="container-wide pb-12">
           <div className="grid gap-5 md:grid-cols-[2fr_3fr]">

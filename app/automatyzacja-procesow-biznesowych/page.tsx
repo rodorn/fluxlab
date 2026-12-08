@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -101,6 +102,8 @@ export default function AutomatyzacjaProcesowBiznesowych() {
             <FormularzKrotki formId="krotki_procesy" />
           </div>
         </section>
+
+        <ZdjecieStrony slug="automatyzacja-procesow-biznesowych" />
 
         {/* Wybor branzy nad zakladkami, zeby byl widoczny od razu. */}
         <div

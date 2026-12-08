@@ -1,7 +1,7 @@
 import { podpisyZdjec } from "@/lib/zdjecia-podpisy";
 import { zdjecieTekstu } from "@/lib/zdjecia-mapa";
 
-const ALT: Record<string, string> = {
+export const ALT: Record<string, string> = {
   procesy: "Biurko o zmroku z laptopem pokazującym schemat przepływu procesów",
   crm: "Tablet z tablicą lejka sprzedaży na biurku przy oknie",
   narzedzia: "Biurko z laptopem, kalkulatorem i notatnikiem z wykresami",
@@ -44,6 +44,10 @@ const ALT: Record<string, string> = {
   "c-open": "Biuro typu open space z zespołem przy komputerach",
   "c-cowork": "Wspólna przestrzeń do pracy z biurkami i krzesłami",
   "c-kartki": "Tablica z karteczkami z planem i przeszkodami projektu",
+  energia: "Panele fotowoltaiczne na stalowej konstrukcji na trawniku",
+  auto: "Szklana wieża z samochodami oświetlonymi nocą w salonie",
+  paliwo: "Tablica dystrybutora na stacji paliw z ceną za kilogram",
+  dom: "Nowy budynek mieszkalny z dźwigiem na placu budowy",
 };
 
 export default function ZdjecieArtykulu({ slug, szeroko }: { slug: string; szeroko?: boolean }) {

@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import fs from "fs";
 import path from "path";
 import type { Metadata } from "next";
@@ -103,6 +104,7 @@ export default async function MaterialyPage() {
             <p className="mt-4 text-gray-600 dark:text-gray-400">
               Checklisty i poradniki PDF dla właścicieli JDG i małych firm. Bez zapisu, od razu do pobrania.
             </p>
+        <ZdjecieStrony slug="materialy" />
           </div>
           <ul className="mx-auto mt-12 grid max-w-5xl gap-4 sm:grid-cols-2">
             {lista.map((m) => {

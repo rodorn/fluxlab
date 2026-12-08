@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -62,6 +63,8 @@ export default function CaseStudy() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="case-study" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

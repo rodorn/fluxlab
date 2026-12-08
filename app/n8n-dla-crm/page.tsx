@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -146,6 +147,8 @@ export default function N8nDlaCrm() {
             </div>
           </div>
         </section>
+
+        <ZdjecieStrony slug="n8n-dla-crm" />
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs

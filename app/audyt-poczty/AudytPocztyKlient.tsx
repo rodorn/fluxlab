@@ -1,5 +1,6 @@
 "use client";
 
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import { useState } from "react";
 import RelatedProducts from "@/components/RelatedProducts";
 import Przyklady from "@/components/Przyklady";
@@ -128,6 +129,8 @@ export default function AudytPocztyKlient({
           </p>
         </div>
       </section>
+
+      <ZdjecieStrony slug="audyt-poczty" />
 
       <div className="container-wide max-w-3xl pb-16">
         {nazwa}

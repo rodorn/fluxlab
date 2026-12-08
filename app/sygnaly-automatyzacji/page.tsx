@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -55,6 +56,8 @@ export default function SygnalyPage() {
             </p>
           </div>
         </section>
+
+        <ZdjecieStrony slug="sygnaly-automatyzacji" />
         <section className="max-w-3xl mx-auto px-6 lg:px-8 pb-12" aria-label="Sygnały">
           <NazwaNarzedzia href="/sygnaly-automatyzacji" dane />
           <SygnalyAutomatyzacji />

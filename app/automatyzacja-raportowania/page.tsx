@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 
 import Header from "@/components/Header";
@@ -91,6 +92,8 @@ export default function AutomatyzacjaRaportowania() {
             <FormularzKrotki formId="krotki_raport" />
           </div>
         </section>
+
+        <ZdjecieStrony slug="automatyzacja-raportowania" />
 
         {/* Treść w zakładkach */}
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">

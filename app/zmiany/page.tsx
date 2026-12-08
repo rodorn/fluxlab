@@ -1,3 +1,4 @@
+import ZdjecieStrony from "@/components/ZdjecieStrony";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -61,6 +62,8 @@ export default function Zmiany() {
             ))}
           </ol>
         </section>
+
+        <ZdjecieStrony slug="zmiany" />
       </main>
       <Footer />
     </>
