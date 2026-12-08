@@ -14277,3 +14277,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen (curl 200); GSC „prośba przesłana" 18:44; Bing „URLs submitted today 1", quota left 99; cykl/z7-indeksowanie-2026-12-08.log.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z8 (formularz na /, telefon-test z --przewin), Z9, Z10, Z11.
+
+## 2026-12-08 20:50
+**Kanał:** widoczność w asystentach AI i Google (wykonanie Z8, Z9, Z10 planu).
+**Co zrobione:** formularz na / sprawdzony na telefonie (bez zmian, już 1 pole obowiązkowe); Bing AI Performance odczytany; artykuł nr 1 Copilota o fakturze VAT RR dostał w pierwszym ekranie bezpośrednią odpowiedź i link do /ksef-2027; 5 adresów zgłoszonych w Bing.
+**Ruch:** odczyt z wpisu 18:43 (doba 1728 odsłon, 606 osób; b2b-email 768, b2b 128, google 111, facebook 62, panel 54); raportu nie przeliczałem ponownie. Copilot 7 D: 95 cytowań.
+**Dowód:** commit 4ea51d84, https://fluxlab.pl/strefa-wiedzy/faktura-vat-rr-ksef (200, treść na produkcji, telefon-test OK); Bing 5 zgłoszonych, quota 95; IndexNow 4 adresy, 2 z 3 punktów przyjęło. Top 3 Copilota 7 D: faktura-vat-rr-ksef 20, limit-10-tys-poza-ksef 12, zaw-fa-ksef 12. Lokalny build nie działa (znane), bez jakosc.mjs; spojnosc bez uwag do zmienionego pliku.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z11 (YouTube, wejście z 18:40), Z12, Z13 od 20:40 już dostępne.
