@@ -107,8 +107,7 @@ export default function KsefIntegracjaErp() {
             ]}
           />
           <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-700 dark:text-gray-300">
-            Integracja KSeF od 1 900 zł netto. Termin liczymy od dostępu do API systemu i danych
-            testowych, które dostajemy w 1 dzień roboczy.
+            Od 1 900 zł netto. Termin liczymy od dostępu do API i danych testowych.
           </p>
           <span id="kontakt" className="block scroll-mt-16" />
           <FormularzKrotki
