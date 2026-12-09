@@ -14310,3 +14310,18 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 09dd69b1, live na https://fluxlab.pl/demo/rezerwacje-wycieczek, telefon-test bez błędów konsoli, IndexNow 121 adresów. Lokalny build niedostępny (node_modules), sprawdzone tsc i Vercel.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z20 od 04:40; Z15 i Z16 po 10:45; sprawdzić klik CTA na demo w kolejnej dobie.
+
+## 2026-12-09 04:50
+**Kanał:** pomiar kanałów (Z20 planu); bez nowej publikacji.
+**Co zrobione:** pomiar poranka 9.12 i ocena kanałów; LinkedIn i X (0 sesji w 7 dni) zostają poza planem, Threads i YouTube bez godzin.
+**Ruch:** 24 h po odsiewie: 82 ludzi, 96 odsłon; źródła: bez odsyłacza 38, google-ads 18, www.google.com 10, b2b 10, bing 3, facebook 4, youtube 1, instagram 1. 7 dni: 598 sesji, 827 odsłon (bez odsyłacza 341, b2b 85, google 56, google-ads 50, facebook 49, bing 9). Raport surowy: 1088 odsłon, ale 515 to piksele starych maili. GSC 7 dni: 51 kliknięć, ok. 3 tys. wyświetleń, CTR 1,7%, pozycja 13,7. Wyjścia do grupy KSeF 24 h: 0 (7 dni: 7). Lejek 7 dni: 2664 sesji, 5 form_start, 0 zapytań. Resend 24 h: 1 delivered; Zoho INBOX 5, żaden lead.
+**Przed/po (Z3, Z4, Z8, Z10):** Z3 4 prośby indeksowania przyjęte 8.12, efekt w GSC za 7 dni; Z4 trzy akapity zmienione 8.12 (kalkulator-zus, automatyzacja-pipedrive, adresy-do-edoreczen), kliknięcia za 14 dni; Z8 formularz bez zmian (1 pole obowiązkowe), form_start nadal 5 / 7 dni; Z10 faktura-vat-rr-ksef od 8.12 20:50, doba za krótka na wynik. Wniosek: żadnej z czterech zmian nie da się jeszcze ocenić, lejek formularzy to dalej główny wąski punkt (2664 → 5 → 0).
+**Dowód:** wpis „=>" przy Z20 w cykl/plan-ruchu.md, wyjście cykl/pomiar-kanalow.py; bez commitu strony.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z15 i Z16 po 10:45 (limit GSC); ocena Z3/Z4/Z10 po 7-14 dniach; klik CTA na demo rezerwacji w kolejnej dobie.
+
+## Strategia dobowa 2026-12-09
+**Wynik doby:** ludzie po odsiewie 24 h 82 (wcześniej 129), 7 dni 592; raport_ruchu 1 053 odsłony / 413 osób (ok. 510 to piksele b2b-email). 7 dni: bez odsyłacza 335, b2b 85, Google 56, google-ads 50, Facebook 49, Bing 9, YouTube 9. Lejek 7 dni: 2 664 sesji → 5 form_start → 0 zgłoszeń. GSC (odczyt 04:50): 51 kliknięć / 7 dni, CTR 1,7%, poz. 13,7. Resend: tylko powiadomienia, Zoho bez odpowiedzi na outreach.
+**Trzy najważniejsze zadania na dziś:** Z2+Z3 landing google-ads (50 sesji / 7 dni, 0 zgłoszeń, brak godzin dotąd), Z4 powtórka próśb GSC po limicie 10:45 (4 adresy z 8.12), Z5 tabela powodów niezaindeksowania 442 stron.
+**Plan:** cykl/plan-ruchu.md, 18 zadań od 08:40 do 04:40. Outreach nadal wstrzymany (19.11), LinkedIn, X, Threads, YouTube bez godzin; Facebook przez FL_meta (Z13).
+**Dla Pawła:** (1) jeśli jeszcze nie oddzwoniono do leadu „Tworzenie stron" z 7.12 22:31: 667767474, 2 min. (2) Brak innych: konta, płatności i decyzje bez zmian.
