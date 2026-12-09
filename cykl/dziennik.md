@@ -14382,3 +14382,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 042d34ab.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z7 i dalej wg godzin; powtórka Z4 dla faktura-vat-rr-ksef i kalkulator-zus po resecie limitu.
+
+## 2026-12-09 15:20
+**Kanał:** brak (plan ruchu, Z7 i Z8; częściowo widoczność w asystentach AI).
+**Co zrobione:** Z7: w GSC (28 dni) nie ma pytania ≥15 wyśw. bez strony (jedyne, „jak sprawdzić firmę przed przelewem" 16 wyśw., ma /sprawdz-kontrahenta); wybrane „ocr a ksef" (~88 wyśw. łącznie, poz. 50-65) i „gdzie zacząć automatyzację obsługi klienta" (20 wyśw., poz. 6,7). Z8: nowy artykuł /strefa-wiedzy/ocr-a-ksef (odpowiedź w 2 zdaniach na górze, 3 sekcje, 3 pytania FAQ, link z jednego artykułu, sitemap, kategoria), wdrożony.
+**Ruch:** raport_ruchu.py: 1108 odsłon / 412 osób w dobie, najwięcej b2b-email 389, www.google.com 92, google-ads 84, b2b 54, facebook 48; YouTube 14 sesji.
+**Dowód:** commit 8e7dbaf8, https://fluxlab.pl/strefa-wiedzy/ocr-a-ksef (200, 0 błędów konsoli na 390 px), cykl/z7-gsc-zapytania-2026-12-09.txt, IndexNow 2 adresy.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z9 (od 15:40: GSC prośba, Bing, IndexNow dla ocr-a-ksef), Z10 i dalej; Z15 dotyczy artykułu automatyzacja-obslugi-klienta (sprawdzić, czy odpowiedź jest na górze).
