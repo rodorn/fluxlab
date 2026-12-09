@@ -14414,3 +14414,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 5d1d414d, https://fluxlab.pl/strefa-wiedzy/limit-10-tys-poza-ksef (200, zdanie w curl), Bing quota 98, IndexNow 2 z 3 punktów. Lokalny build niedostępny (node_modules), spojnosc.mjs bez uwag do tej zmiany.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** cytowania limit-10-tys-poza-ksef sprawdzić 16.12; prośba GSC dla ocr-a-ksef po resecie limitu (10.12).
+
+## 2026-12-09 22:50
+**Kanał:** brak (plan ruchu, Z13 i Z14; Facebook przez FL_meta, kontrola techniczna).
+**Co zrobione:** Z13: do FL_meta poszedł temat na czwartek-piątek: /narzedzia (najwięcej sesji z Facebooka, 21 / 7 dni), kąt „trzy darmowe sprawdzenia przed końcem roku”, link z utm lista-trzech. Z14: wszystkie kontrolowane strony 200; dwa „404” z Z4 to błędne ścieżki w planie, prawdziwe adresy 200.
+**Ruch:** pomiar-kanalow.py: 91 ludzi / 24 h (124 odsłony): bez odsyłacza 39, google-ads 15, www.google.com 9, facebook łącznie ok. 13, b2b 9. 7 dni: 602 sesji.
+**Dowód:** `sesja napisz FL_meta` doręczone 22:43; curl 200 dla 19 adresów; plan-ruchu.md Z13, Z14 oznaczone.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z15 (od 21:40, krótka strona dla pytania 2 z Z7; w planie 12 wskazuje artykuł automatyzacja-obslugi-klienta), Z16 (22:40), potem Z17, Z18; post FL_meta sprawdzić w ciągu doby.
