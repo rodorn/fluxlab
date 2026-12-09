@@ -14390,3 +14390,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 8e7dbaf8, https://fluxlab.pl/strefa-wiedzy/ocr-a-ksef (200, 0 błędów konsoli na 390 px), cykl/z7-gsc-zapytania-2026-12-09.txt, IndexNow 2 adresy.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z9 (od 15:40: GSC prośba, Bing, IndexNow dla ocr-a-ksef), Z10 i dalej; Z15 dotyczy artykułu automatyzacja-obslugi-klienta (sprawdzić, czy odpowiedź jest na górze).
+
+## 2026-12-09 16:45
+**Kanał:** brak (plan ruchu, Z9; widoczność w asystentach AI).
+**Co zrobione:** Z9: /strefa-wiedzy/ocr-a-ksef zgłoszona w Bing URL Submission (sukces), IndexNow poszedł w Z8, curl 200. GSC odrzuciło prośbę: limit dnia (pula 10 wyczerpana w Z4).
+**Ruch:** bez nowego pomiaru, ostatni z 15:20 (412 osób / 24 h).
+**Dowód:** cykl/z9-gsc-2026-12-09.log, odpowiedź Bing „Success: URL submitted Succesfully”.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** prośba GSC dla ocr-a-ksef po resecie limitu (10.12); Z10 (od 16:40) na następny cykl.
