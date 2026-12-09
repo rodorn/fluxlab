@@ -14302,3 +14302,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z15-indeksowanie-2026-12-09.log, wpisy „=>" w cykl/plan-ruchu.md; bez commitu strony.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z15 i Z16 po 10:45 (limit GSC); Z19 od 02:40, Z20 od 04:40.
+
+## 2026-12-09 02:55
+**Kanał:** Z19 planu (konwersja z demo); asystenci AI/narzędzia bez zmian.
+**Co zrobione:** na /demo/rezerwacje-wycieczek (76 odsłon w dobie) nie było żadnego linku do /kontakt; dodany przycisk „Chcę to u siebie” pod nagłówkiem, tekst skrócony o 72 znaki.
+**Ruch:** ostatnia doba 1088 odsłon, 428 osób (raport z 01:00; b2b-email 515 to piksele starych maili, www.google.com 95, google-ads 66, bing 23).
+**Dowód:** commit 09dd69b1, live na https://fluxlab.pl/demo/rezerwacje-wycieczek, telefon-test bez błędów konsoli, IndexNow 121 adresów. Lokalny build niedostępny (node_modules), sprawdzone tsc i Vercel.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z20 od 04:40; Z15 i Z16 po 10:45; sprawdzić klik CTA na demo w kolejnej dobie.
