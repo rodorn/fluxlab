@@ -75,11 +75,14 @@ export default function Limit10TysPozaKsefArticle() {
               Limit 10 tys. zł poza KSeF: co po pierwszym przekroczeniu
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              W kwietniu 2026 masz faktury dla firm na 9 tys. zł brutto, a 28
-              kwietnia wystawiasz kolejną na 2 tys. zł. Ta faktura i wszystkie
-              następne idą już przez{" "}
+              Po przekroczeniu 10 tys. zł brutto w miesiącu ta faktura i
+              wszystkie następne idą przez{" "}
               <HasloSlownika slug="ksef">KSeF</HasloSlownika>
-              . Jeśli w maju sprzedasz za 3 tys. zł, papier nie wraca.
+              , papier nie wraca. Sprawdź, czy{" "}
+              <Link href="/ksef-2027" className="text-accent hover:underline">
+                Twoja firma jest gotowa na KSeF
+              </Link>
+              .
             </p>
           </div>
         </section>
