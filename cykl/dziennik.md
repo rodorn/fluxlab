@@ -14325,3 +14325,52 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z2+Z3 landing google-ads (50 sesji / 7 dni, 0 zgłoszeń, brak godzin dotąd), Z4 powtórka próśb GSC po limicie 10:45 (4 adresy z 8.12), Z5 tabela powodów niezaindeksowania 442 stron.
 **Plan:** cykl/plan-ruchu.md, 18 zadań od 08:40 do 04:40. Outreach nadal wstrzymany (19.11), LinkedIn, X, Threads, YouTube bez godzin; Facebook przez FL_meta (Z13).
 **Dla Pawła:** (1) jeśli jeszcze nie oddzwoniono do leadu „Tworzenie stron" z 7.12 22:31: 667767474, 2 min. (2) Brak innych: konta, płatności i decyzje bez zmian.
+
+## 2026-12-09 06:43
+**Kanał:** brak (plan ruchu).
+**Co zrobione:** nic nie dowieziono; czekam na Z1 o 08:40. Wszystkie otwarte zadania (Z1-Z18) mają „nie wcześniej niż" późniejsze niż 06:43, a plan zabrania brania zadań przed godziną.
+**Ruch:** bez nowego pomiaru; ostatni w dzienniku z 04:50 (82 ludzi / 24 h).
+**Dowód:** cykl/plan-ruchu.md bez zmian.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z1 od 08:40, potem kolejno Z2-Z18.
+<!-- WYSLANO 2026-12-09 07:04 -->
+
+## 2026-12-09 08:50
+**Kanał:** brak (plan ruchu, Z1 pomiar leadów).
+**Co zrobione:** Z1 wykonane: w ostatnich 24 h 0 nowych zgłoszeń z formularzy; jedyne otwarte to id 72 (telefon, „Tworzenie stron WWW i poprawki w obecnych", 7.12 23:31), `czas_odpowiedzi.py` pokazuje brak odpowiedzi, mediany brak. Resend z 24 h: 0 wysłanych potwierdzeń, 0 suppressed/bounced.
+**Ruch:** doba 949 odsłon, 376 osób; źródła: b2b-email 458 (piksele otwarć), www.google.com 79, b2b 73, google-ads 64, www.bing.com 23; YouTube 8 sesji (68 / 7 dni), LinkedIn 0, X 0, Threads 0 (12 / 7 dni). Lejek 7 dni: 2605 sesji, 5 form_start, 0 wysłanych.
+**Dowód:** cykl/plan-ruchu.md (Z1 => ...), brak commitu, bo zmiana tylko w dzienniku i planie.
+**Dla Pawła:** jeśli jeszcze nie oddzwoniono do leadu z 7.12 23:31: 667767474.
+**Zostało otwarte:** Z2 (landing google-ads) od jego godziny, potem Z3-Z18.
+
+## 2026-12-09 10:58
+**Kanał:** brak (plan ruchu, Z2 pomiar google-ads).
+**Co zrobione:** Z2: tabela 7 dni z reklam: 59 sesji, 0 form_start, 0 przejść do /kontakt. Najwięcej sesji ma /wlasny-crm (31: fluxcrm 25, crm-firma 4, ads 2; średnio 119 s), druga /ksef-integracja-erp (16, średnio 13-27 s, ludzie wychodzą od razu), n8n-procesy /wdrozenie-n8n-cena 4 (0 s). Do Z3 wybrana /wlasny-crm.
+**Ruch:** doba 76 ludzi / 86 odsłon (pomiar-kanalow.py): bez odsyłacza 33, google-ads 17, b2b 9, google.com 9, facebook 7, bing 3, instagram 1; 7 dni 576 ludzi.
+**Dowód:** cykl/plan-ruchu.md (Z2 => ...), brak commitu kodu.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z3 (CTA na /wlasny-crm w pierwszym ekranie), potem Z4-Z18 wg godzin.
+
+## 2026-12-09 11:12
+**Kanał:** brak (plan ruchu, Z3 landing reklam).
+**Co zrobione:** Z3: /wlasny-crm na telefonie (390 px, utm google-ads) ma formularz, telefon i H1 w pierwszym ekranie, 0 błędów konsoli. Przycisk w pierwszym ekranie już jest, więc zmiany w kodzie nie było; 0 form_start z reklam przy 119 s średnio na stronie wskazuje na treść oferty, nie na brak CTA.
+**Ruch:** bez nowego pomiaru, ostatni w dzienniku z 10:58 (76 ludzi / 24 h).
+**Dowód:** cykl/plan-ruchu.md (Z3 => ...), brak commitu.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z4 (GSC, log cykl/z4-indeksowanie-2026-12-09.log), Z5-Z18 wg godzin.
+
+## 2026-12-09 12:52
+**Kanał:** brak (plan ruchu, Z4 GSC).
+**Co zrobione:** Z4: 4 prośby o indeksowanie; 0 potwierdzonych, 2 bez potwierdzenia po 3 min (/strefa-wiedzy/automatyzacja-pipedrive, /strefa-wiedzy/adresy-do-edoreczen), 2 z „limit dnia" (/strefa-wiedzy/faktura-vat-rr-ksef, /narzedzia/kalkulator-zus). Limit 10/dobę wybrany wcześniej przez Z-zadania.
+**Ruch:** bez nowego pomiaru, ostatni w dzienniku z 10:58 (76 ludzi / 24 h).
+**Dowód:** cykl/z4-indeksowanie-2026-12-09.log, cykl/plan-ruchu.md (Z4 => ...).
+**Dla Pawła:** pusto.
+**Zostało otwarte:** powtórka dwóch adresów z limitem po resecie dobowym; Z5 (od 11:40, dostępne), Z6 po Z5.
+
+## 2026-12-09 13:25
+**Kanał:** brak (plan ruchu, Z5 GSC).
+**Co zrobione:** Z5: raport Indeksowanie stron z 4.12: nie zindeksowano 442, zindeksowano 214. Powody: kanoniczna alternatywa 111, przekierowanie 57, 404 14, noindex 3, robots.txt 1, błąd 4xx 4, zeskanowana-niezindeksowana 180, wykryta-niezindeksowana 72. Pięć adresów z wyświetleniami (zeskanowane, nieindeksowane): ai-w-automatyzacji-firm 129, zapier-make-n8n-porownanie 26, czym-jest-mvp 25, salesforce-dla-malej-firmy 17, czy-chatbot-sie-oplaca 1. Wykryte (72) mają 0 wyświetleń.
+**Ruch:** bez nowego pomiaru, ostatni z 10:58 (76 ludzi / 24 h).
+**Dowód:** cykl/z5-gsc-powody-2026-12-09.txt, cykl/z5-gsc-wyswietlenia-2026-12-09.txt, plan-ruchu (Z5 => ...).
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z6 (od 12:40, dostępne): linki do 3 z tych adresów; powtórka Z4 dla 2 adresów z limitem.

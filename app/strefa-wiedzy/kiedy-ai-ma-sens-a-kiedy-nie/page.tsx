@@ -92,7 +92,13 @@ export default function KiedyAiMaSensPage() {
               >
                 automatyzacji procesów biznesowych
               </Link>
-              , dopiero potem dokładamy warstwę{" "}
+              , dopiero potem dokładamy{" "}
+              <Link
+                href="/strefa-wiedzy/ai-w-automatyzacji-firm"
+                className="text-accent hover:underline"
+              >
+                warstwę
+              </Link>{" "}
               <Link
                 href="/automatyzacja-ai"
                 className="text-accent hover:underline"

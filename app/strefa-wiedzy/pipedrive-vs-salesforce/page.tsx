@@ -141,7 +141,14 @@ export default function PipedriveVsSalesforceArticle() {
             >
               zbudować dowolny proces
             </Link>{" "}
-            i model danych, od sprzedaży po serwis. Wdrożenie Enterprise to 3 do 6 miesięcy i
+            i model danych, od sprzedaży po serwis.{" "}
+            <Link
+              href="/strefa-wiedzy/salesforce-dla-malej-firmy"
+              className="text-accent hover:underline"
+            >
+              Wdrożenie Enterprise
+            </Link>{" "}
+            to 3 do 6 miesięcy i
             ktoś musi to potem utrzymać.
           </p>
           <p className={p}>

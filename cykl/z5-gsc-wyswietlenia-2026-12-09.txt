@@ -1,0 +1,12 @@
+/narzedzia/koszt-obslugi-zamowienia ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/agent-ai-a-chatbot-roznice ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/ai-w-automatyzacji-firm ['0', '129'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/chatbot-do-zbierania-leadow ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/chatbot-na-strone-czy-whatsapp ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/czy-chatbot-sie-oplaca ['0', '1'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/czym-jest-mvp ['0', '25'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota ['0', '0'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/zapier-make-n8n-porownanie ['0', '26'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026 ['0', '1'] 19 września 2026 do 7 grudnia 
+/strefa-wiedzy/salesforce-dla-malej-firmy ['0', '17'] 19 września 2026 do 7 grudnia 

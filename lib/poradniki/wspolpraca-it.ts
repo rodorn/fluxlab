@@ -141,7 +141,7 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
         href: "/strefa-wiedzy/jak-porownywac-oferty-it",
         tytul: "Jak porównywać oferty IT",
       },
-      { href: "/narzedzia/planer-mvp", tytul: "Planer MVP" },
+      { href: "/strefa-wiedzy/czym-jest-mvp", tytul: "Czym jest MVP i czym nie jest" },
     ],
     cta: {
       tytul: "Policz wycenę projektu",
