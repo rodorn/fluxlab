@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import DemoRezerwacji from "./DemoRezerwacji";
 
@@ -11,12 +12,12 @@ export const metadata: Metadata = {
 };
 
 const KROKI = [
-  "Klient widzi w kalendarzu wszystkie wycieczki biura. Przy każdym terminie stoi cena od osoby, a kolor pokazuje sezon, więc tańszy termin widać od razu. Pełne terminy są przekreślone.",
-  "Po wybraniu terminu klient ustala wariant: liczbę dorosłych i dzieci, pokój 1- lub 2-osobowy, dodatki. Cena i zaliczka liczą się na bieżąco, licznik miejsc spada po rezerwacji.",
+  "Klient widzi w kalendarzu wszystkie wycieczki biura. Przy terminie stoi cena od osoby, a kolor pokazuje sezon. Pełne terminy są przekreślone.",
+  "Po wybraniu terminu klient ustala wariant: liczbę dorosłych i dzieci, pokój 1- lub 2-osobowy, dodatki. Cena, zaliczka i licznik miejsc liczą się na bieżąco.",
   "Po rezerwacji klient dostaje mail z numerem, kwotą zaliczki i linkiem do przesłania dokumentów.",
-  "Biuro widzi, kto przesłał dokumenty, a kto nie, i wysyła przypomnienia przed terminem zaliczki.",
+  "Biuro widzi, kto przesłał dokumenty, i wysyła przypomnienia.",
   "Gdy wyjazd jest pełny, klient zapisuje się na listę rezerwową. Po rezygnacji pierwsza osoba z listy dostaje SMS z propozycją miejsca, a biuro jednym przyciskiem przenosi ją na listę uczestników.",
-  "Całość wpinamy w obecną stronę biura, bez przenoszenia jej na nową platformę.",
+  "Wpinamy to w obecną stronę biura.",
 ];
 
 export default function Page() {
@@ -29,15 +30,18 @@ export default function Page() {
             <p className="section-label mb-3">Wersja demonstracyjna</p>
             <h1 className="h1-strony">Rezerwacje wycieczek z cenami w kalendarzu</h1>
             <p className="mt-3 text-lg text-gray-600 dark:text-gray-400">
-              Wybierz wycieczkę i termin, porównaj ceny w kalendarzu, ustaw wariant i zobacz, co dostaje klient po rezerwacji.
+              Wybierz termin, ustaw wariant i zobacz, co dostaje klient.
             </p>
+            <Link href="/kontakt?temat=Rezerwacje%20wycieczek" className="btn-primary mt-4 inline-block">
+              Chcę to u siebie
+            </Link>
           </div>
         </section>
         <section className="pb-8">
           <div className="container-wide max-w-5xl mx-auto">
             <DemoRezerwacji />
             <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
-              Demo działa w przeglądarce i nigdzie nie wysyła wpisanych danych. Wycieczki, ceny i numery rezerwacji są przykładowe, to nie jest oferta żadnego biura.
+              Demo działa w przeglądarce i nigdzie nie wysyła wpisanych danych. Dane są przykładowe.
             </p>
           </div>
         </section>
