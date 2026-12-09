@@ -14398,3 +14398,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z9-gsc-2026-12-09.log, odpowiedź Bing „Success: URL submitted Succesfully”.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** prośba GSC dla ocr-a-ksef po resecie limitu (10.12); Z10 (od 16:40) na następny cykl.
+
+## 2026-12-09 19:00
+**Kanał:** brak (plan ruchu, Z10; magnes KSeF).
+**Co zrobione:** Z10: na /ksef-integracja-erp formularz i CTA stały już w pierwszym ekranie na 390 px, skrócono akapit pod H1 (14033 → 13962 znaków). Lokalny build nie działa (node_modules), kontrola na produkcji po deployu Vercela.
+**Ruch:** ruchy --mapa dla strony: 21 odsłon, mediana 6,2 s, 18 bez kliknięcia; bez nowego raportu dobowego od 15:20 (412 osób / 24 h).
+**Dowód:** commit 00e7581f, https://fluxlab.pl/ksef-integracja-erp (200, 0 błędów konsoli), IndexNow wysłany.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** kolejne zadanie z planu po Z10; prośba GSC dla ocr-a-ksef po resecie limitu (10.12).
