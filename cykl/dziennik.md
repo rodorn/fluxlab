@@ -14406,3 +14406,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 00e7581f, https://fluxlab.pl/ksef-integracja-erp (200, 0 błędów konsoli), IndexNow wysłany.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** kolejne zadanie z planu po Z10; prośba GSC dla ocr-a-ksef po resecie limitu (10.12).
+
+## 2026-12-09 21:00
+**Kanał:** brak (plan ruchu, Z11 i Z12; widoczność w asystentach AI).
+**Co zrobione:** Z11: odczyt Bing AI Performance, nr 2 cytowany przez Copilota to /strefa-wiedzy/limit-10-tys-poza-ksef (12 cytowań w 7 D). Z12: pierwszy ekran tej strony ma bezpośrednią odpowiedź (po przekroczeniu 10 tys. zł ta faktura i następne idą przez KSeF) i link do /ksef-2027; zgłoszone w Bing i IndexNow.
+**Ruch:** bez nowego raportu od 15:20 (412 osób / 24 h); Copilot 3 M: 302 cytowania.
+**Dowód:** commit 5d1d414d, https://fluxlab.pl/strefa-wiedzy/limit-10-tys-poza-ksef (200, zdanie w curl), Bing quota 98, IndexNow 2 z 3 punktów. Lokalny build niedostępny (node_modules), spojnosc.mjs bez uwag do tej zmiany.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** cytowania limit-10-tys-poza-ksef sprawdzić 16.12; prośba GSC dla ocr-a-ksef po resecie limitu (10.12).
