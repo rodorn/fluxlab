@@ -1,0 +1,120 @@
+[565.4375, 161, 2]
+[495.8125, 577, 1]
+['okresu od 10 listopada 2026 do 7 grudnia 2026']
+fluxlab|41|72|56,9%|2,0
+flux lab|7|8|87,5%|10,0
+wdrożenie n8n wrocław|3|4|75%|9,3
+jak sprawdzić czy mam adres do e doręczeń|1|32|3,1%|7,2
+fluxo lab|1|4|25%|1,0
+jak sprawdzić czy mam adres do e-doręczeń|1|2|50%|6,0
+oznaczenie di w jpk przykłady|1|1|100%|51,0
+kalkulator mały zus plus 2027|0|71|0%|8,3
+porównanie kosztów automatyzacji vs zatrudniania|0|67|0%|1,8
+asystent ai dla firmy|0|64|0%|29,6
+gutschrift|0|63|0%|9,3
+automatyzacja raportowania|0|61|0%|13,9
+automatyzacja crm|0|60|0%|38,0
+wdrożenie n8n|0|49|0%|32,3
+crm dla pośrednika kredytowego|0|46|0%|36,6
+ocr dla biur rachunkowych|0|40|0%|50,2
+numer ksef w przelewie|0|35|0%|31,5
+integracja crm|0|34|0%|69,5
+zaawansowana symulacja|0|34|0%|78,9
+usługi automatyzacji procesów biznesowych|0|29|0%|66,7
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?|0|28|0%|7,0
+gutschrift co to|0|27|0%|6,4
+asystent ai|0|27|0%|24,1
+automatyzacje, które przyspieszają obsługę klienta|0|27|0%|33,8
+automatyzacja procesów biznesowych firmy|0|27|0%|50,0
+system ticketowy dla e-commerce|0|26|0%|61,7
+automatyzacja procesów usługi biznesowe|0|25|0%|56,4
+crm dla firm leasingowych|0|24|0%|12,4
+ekstrakcja danych z faktur|0|23|0%|65,6
+ksef ocr|0|22|0%|56,1
+ocr a ksef|0|22|0%|63,3
+ocr dla biura rachunkowego|0|21|0%|50,0
+automatyczne rozliczenia b2b|0|20|0%|3,5
+biała lista vat api|0|20|0%|6,4
+chcę zautomatyzować obsługę klientów, gdzie zacząć|0|20|0%|6,7
+pipedrive co to|0|20|0%|9,2
+systemy bilingowe|0|19|0%|5,5
+faktura wewnętrzna a ksef|0|18|0%|7,9
+automatyzacja ai dla firm|0|18|0%|66,2
+raportowanie wyników sprzedaży|0|17|0%|7,0
+ae:pl-45928-68514-chara-16|0|17|0%|7,4
+automatyzacja crm ai|0|17|0%|41,8
+jak sprawdzić firmę przed przelewem|0|16|0%|13,7
+samofakturowanie na czym polega|0|15|0%|30,0
+ksef technologie dla firm|0|15|0%|50,9
+automatyzacja e-commerce|0|15|0%|53,5
+numer ksef faktury|0|15|0%|63,1
+sztuczna inteligencja w obsłudze klienta|0|15|0%|71,8
+crm w branży meblowej|0|13|0%|77,2
+faktury wewnętrzne a ksef|0|12|0%|6,8
+faktura rr|0|12|0%|16,8
+jak sprawdzić czy spółka ma adres do e doręczeń|0|11|0%|8,7
+jak zautomatyzować raportowanie w firmie|0|11|0%|16,7
+automatyzacja ai|0|11|0%|32,2
+crm na zamówienie|0|11|0%|70,2
+jaki program ocr dla biura rachunkowego|0|11|0%|83,6
+symulacja procesu|0|11|0%|87,2
+raportowanie produkcji|0|10|0%|7,1
+crm dla hurtowni|0|10|0%|17,7
+weryfikacja nip|0|10|0%|19,5
+wirtualny asystent ai|0|10|0%|21,0
+sprawdzenie nip|0|10|0%|28,0
+mvp aplikacji|0|10|0%|37,3
+automatyzacja procesów obsługi klienta|0|10|0%|49,8
+system wielokanałowej obsługi klienta|0|10|0%|65,5
+najlepsze firmy do automatyzacji raportowania finansowego?|0|9|0%|6,3
+które firmy pomogą zautomatyzować procesy księgowe?|0|9|0%|7,8
+n8n ile kosztuje|0|9|0%|9,1
+faktura vat rr|0|9|0%|32,9
+kalkulator 2026|0|9|0%|47,2
+automatyzacja obsługi połączeń|0|9|0%|53,0
+integracja erp z crm|0|9|0%|59,9
+token ksef 2027|0|9|0%|60,6
+system obsługi klienta online|0|9|0%|63,0
+skanowanie faktur do programu księgowego|0|9|0%|87,9
+pipedrive|0|8|0%|6,1
+lokalizacja biura|0|8|0%|6,9
+crm faktury|0|8|0%|7,3
+ksef błąd 440|0|8|0%|8,6
+n8n cennik|0|8|0%|11,5
+wykrywanie upustów|0|8|0%|15,0
+automatyzacja procesów biznesowych koszt|0|8|0%|21,0
+asystent na strone ai|0|8|0%|22,1
+baza adresów firm|0|8|0%|23,6
+faktura rr co to|0|8|0%|24,1
+analiza lokalizacji|0|8|0%|25,8
+sprawdzanie nip|0|8|0%|30,6
+skanowanie faktur dla biura rachunkowego|0|8|0%|75,4
+weryfikacja przedleasingowa|0|8|0%|86,8
+automatyczne przypisywanie wpłat|0|7|0%|3,3
+procesowanie leadów|0|7|0%|3,3
+wdrożenie salesforce|0|7|0%|7,9
+numer ksef w przelewie od kiedy|0|7|0%|18,6
+automatyzacja ofert|0|7|0%|20,0
+crm wypożyczalnia|0|7|0%|20,6
+crm wypożyczalnie|0|7|0%|20,6
+sprawdzenie nipu|0|7|0%|25,7
+automatyzacja obsługi klienta|0|7|0%|29,3
+asystent ai dla firm|0|7|0%|36,1
+roi z automatyzacji|0|7|0%|40,4
+data wystawienia faktury w ksef|0|7|0%|57,6
+integracja systemu ticketowego z e-commerce|0|7|0%|59,9
+program dla biura rachunkowego ocr|0|7|0%|73,4
+co to jest gutschrift|0|6|0%|5,7
+eksploracja swobodna|0|6|0%|6,8
+api wykazu podatników vat|0|6|0%|8,7
+jak sprawdzic adres do edoreczen|0|6|0%|9,5
+sprawdź czy urząd ma e doręczenia|0|6|0%|10,0
+czyj to nip|0|6|0%|13,0
+automatyzacja biura|0|6|0%|14,3
+pipedrive opinie|0|6|0%|17,5
+asystent ai na stronę|0|6|0%|17,8
+crm dla b2b|0|6|0%|18,2
+automatyzacja obsługi klienta b2b producenci|0|6|0%|23,7
+obiekcje klientów|0|6|0%|24,7
+narzędzia do obsługi klienta|0|6|0%|55,7
+integracja crm z erp|0|6|0%|63,8

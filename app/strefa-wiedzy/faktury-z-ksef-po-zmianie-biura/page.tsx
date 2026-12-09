@@ -118,8 +118,15 @@ export default function FakturyZKsefPoZmianieBiuraArticle() {
             <section>
               <h2 className="mb-4 h2-sekcji">Czego w KSeF nie ma</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Faktur sprzed wejścia firmy do KSeF, paragonów i deklaracji VAT.
-                Przy fakturach z KSeF datę przyjęcia widać w samym numerze, co
+                Faktur sprzed wejścia firmy do KSeF, paragonów i deklaracji VAT,
+                więc{" "}
+                <Link
+                  href="/strefa-wiedzy/ocr-a-ksef"
+                  className="text-accent hover:underline"
+                >
+                  OCR zostaje przy takich dokumentach
+                </Link>
+                . Przy fakturach z KSeF datę przyjęcia widać w samym numerze, co
                 sprawdzi nasz{" "}
                 <Link
                   href="/numer-ksef"

@@ -390,6 +390,13 @@ export const categories: Category[] = [
         bezOkladki: true,
       },
       {
+        href: "/strefa-wiedzy/ocr-a-ksef",
+        title: "OCR a KSeF",
+        description:
+          "Faktury z KSeF to gotowy plik XML, OCR zostaje przy dokumentach spoza systemu.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/upo-w-ksef",
         title: "UPO w KSeF",
         description:
