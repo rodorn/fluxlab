@@ -618,6 +618,13 @@ export const categories: Category[] = [
         bezOkladki: true,
       },
       {
+        href: "/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta",
+        title: "Od czego zacząć automatyzację obsługi klienta",
+        description:
+          "Zacznij od jednej powtarzalnej sprawy, zmierz efekt po dwóch tygodniach i dopiero wtedy bierz następną.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/automatyzacja-obslugi-klienta",
         title: "Automatyzacja obsługi klienta",
         description:

@@ -125,6 +125,12 @@
         "Po miesiącu sprawdź trzy rzeczy. Czy zapytania nie giną? Czy odpowiedzi idą w ustalonym czasie? Czy zespół korzysta z nowego miejsca? Nie potrzebujesz skomplikowanych raportów, wystarczy kilka minut z tabelą.",
         "Dzięki temu widzisz, czy zmiana rzeczywiście pomaga klientom, a nie tylko dodaje pracy. Jeśli któryś krok się nie przyjął, wróć do niego i popraw, zanim dołożysz kolejny. Warto też zapytać zespół, co w nowym sposobie pracy przeszkadza, bo właśnie takie uwagi pokazują, gdzie system trzeba uprościć.",
         "Podsumowanie: narysuj mapę kanałów, zbierz zapytania w jednym miejscu, dodaj potwierdzenie, przypisanie i przypomnienia, zadbaj o kontakt po ofercie. Sztuczna inteligencja niech przygotowuje szkice, a nie decyduje za Ciebie."
+      ],
+      "linki": [
+        {
+          "tekst": "Od czego zacząć automatyzację obsługi klienta",
+          "href": "/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta"
+        }
       ]
     }
   ],

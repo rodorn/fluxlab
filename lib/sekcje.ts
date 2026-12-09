@@ -276,6 +276,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/ksef-2027-w-malej-firmie", "Wideo: KSeF w małej firmie od 2027"),
           s("/strefa-wiedzy/e-doreczenia-w-firmie", "Wideo: e-Doręczenia w firmie: obowiązek i 14 dni"),
           s("/strefa-wiedzy/automatyzacja-obslugi-klienta", "Wideo: Automatyzacja obsługi klienta"),
+          s("/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta", "Od czego zacząć automatyzację obsługi klienta"),
           s("/strefa-wiedzy/otwarcie-maila-z-oferta", "Wideo: Otwarcie maila a przeczytanie oferty"),
           s("/strefa-wiedzy/crm-dla-posrednika-kredytowego-jedna-sprawa", "Wideo: CRM dla pośrednika kredytowego"),
           s("/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer", "Wideo: n8n na serwerze czy Zapier"),
