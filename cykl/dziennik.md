@@ -14422,3 +14422,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** `sesja napisz FL_meta` doręczone 22:43; curl 200 dla 19 adresów; plan-ruchu.md Z13, Z14 oznaczone.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z15 (od 21:40, krótka strona dla pytania 2 z Z7; w planie 12 wskazuje artykuł automatyzacja-obslugi-klienta), Z16 (22:40), potem Z17, Z18; post FL_meta sprawdzić w ciągu doby.
+
+## 2026-12-10 00:48
+**Kanał:** widoczność w asystentach AI (plan ruchu, Z15).
+**Co zrobione:** Nowa krótka strona dla pytania „gdzie zacząć automatyzację obsługi klienta” (GSC 20 wyśw., poz. 6,7): odpowiedź na górze, 3 sekcje, 3 pytania FAQ, link z poradnika wideo, kategoria i sekcje, sitemap.
+**Ruch:** raport_ruchu.py ostatnia doba: 91 ludzi / 24 h wg ostatniego pomiaru kanałów (bez odsyłacza, google-ads, www.google.com, facebook, b2b); YouTube 12 sesji.
+**Dowód:** commit a3758767, https://fluxlab.pl/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta (200), IndexNow wysłany. tsc czysty; lokalny build niedostępny (node_modules), buduje Vercel.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z16 (od 22:40, prośba GSC dla nowej strony i zmienionych dziś, limit 10/dobę).
