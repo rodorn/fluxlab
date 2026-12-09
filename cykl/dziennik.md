@@ -14374,3 +14374,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z5-gsc-powody-2026-12-09.txt, cykl/z5-gsc-wyswietlenia-2026-12-09.txt, plan-ruchu (Z5 => ...).
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z6 (od 12:40, dostępne): linki do 3 z tych adresów; powtórka Z4 dla 2 adresów z limitem.
+
+## 2026-12-09 13:50
+**Kanał:** brak (plan ruchu, Z6 linki wewnętrzne).
+**Co zrobione:** Z6: po jednym linku do czym-jest-mvp, salesforce-dla-malej-firmy i ai-w-automatyzacji-firm z powiązanych artykułów, bez zmiany długości tekstu; wdrożone, link sprawdzony na produkcji, IndexNow 2 adresy.
+**Ruch:** bez nowego pomiaru, ostatni z 10:58 (76 ludzi / 24 h).
+**Dowód:** commit 042d34ab.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z7 i dalej wg godzin; powtórka Z4 dla faktura-vat-rr-ksef i kalkulator-zus po resecie limitu.
