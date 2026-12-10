@@ -15,6 +15,14 @@ import { zyskZaNaprawe } from "./audyt-zysk";
 
 export type Waga = "krytyczne" | "wazne" | "drobne";
 
+/** Mnożnik cen napraw (Wojtek 10.12): pakiet wychodzi 150 zł w najlepszym i 450 zł w najgorszym wypadku. Jedna stała do cofnięcia (1 = stare ceny). */
+export const MNOZNIK_WYCENY = 0.17;
+export const PAKIET_MIN = 150;
+export const PAKIET_MAX = 450;
+
+const skaluj = (zl: number) =>
+  zl > 0 ? Math.max(5, Math.round((zl * MNOZNIK_WYCENY) / 5) * 5) : 0;
+
 export type Ustalenie = {
   klucz: string;
   obszar:
@@ -35,6 +43,7 @@ export type Ustalenie = {
   skutek: string;
   /** Ile kosztuje naprawa tej jednej rzeczy, w złotych. */
   koszt: number;
+  skalowane?: boolean;
   /** Czy właściciel zrobi to sam bez programisty. */
   samodzielnie: boolean;
   /** Czego potrzebuję, żeby to naprawić. */
@@ -69,7 +78,8 @@ export function zZnaleziska(z: Znalezisko): Ustalenie | null {
     tytul: k.tytul,
     fakt: z.szczegol,
     skutek: k.skutek,
-    koszt: k.koszt,
+    koszt: skaluj(k.koszt),
+    skalowane: true,
     samodzielnie: false,
     dostep: k.dostep,
     zysk: zyskZaNaprawe(z.klucz, k.obszar),
@@ -916,7 +926,13 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
   }
 
   const kolejnosc: Record<Waga, number> = { krytyczne: 0, wazne: 1, drobne: 2 };
-  for (const x of u) x.zysk ??= zyskZaNaprawe(x.klucz, x.obszar);
+  for (const x of u) {
+    x.zysk ??= zyskZaNaprawe(x.klucz, x.obszar);
+    if (!x.skalowane) {
+      x.koszt = skaluj(x.koszt);
+      x.skalowane = true;
+    }
+  }
   return u.sort(
     (a, b) => kolejnosc[a.waga] - kolejnosc[b.waga] || b.koszt - a.koszt,
   );
@@ -954,7 +970,10 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
         : platne.length >= 3
           ? 0.85
           : 1;
-  const pakiet = Math.max(150, Math.round((osobno * mnoznik) / 10) * 10);
+  const pakiet = Math.min(
+    PAKIET_MAX,
+    Math.max(PAKIET_MIN, Math.round((osobno * mnoznik) / 10) * 10),
+  );
   const pilne = platne
     .filter((x) => x.waga === "krytyczne")
     .reduce((s, x) => s + x.koszt, 0);
@@ -963,7 +982,9 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
     osobno,
     pakiet,
     rabat: osobno - pakiet,
-    pilne: pilne ? Math.max(150, Math.round((pilne * 0.9) / 10) * 10) : 0,
+    pilne: pilne
+      ? Math.min(pakiet, Math.max(PAKIET_MIN, Math.round((pilne * 0.9) / 10) * 10))
+      : 0,
     dniRobocze: Math.max(1, Math.ceil(platne.length / 3)),
   };
 }
