@@ -981,7 +981,7 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
   return {
     osobno,
     pakiet,
-    rabat: osobno - pakiet,
+    rabat: Math.max(0, osobno - pakiet),
     pilne: pilne
       ? Math.min(pakiet, Math.max(PAKIET_MIN, Math.round((pilne * 0.9) / 10) * 10))
       : 0,

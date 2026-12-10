@@ -775,6 +775,34 @@ export default function AudytCheck() {
                   </span>
                 )}
               </div>
+              {wynik.wycena.pakiet > 0 && (
+                <div className="mt-5 rounded-xl border border-accent/40 bg-accent/5 p-4 text-center sm:text-left">
+                  <p className="text-sm font-semibold text-gray-700 dark:text-gray-300">
+                    Naprawa wszystkiego:{" "}
+                    <span className="text-2xl font-extrabold text-gray-900 dark:text-white">
+                      {wynik.wycena.pakiet} zł
+                    </span>{" "}
+                    netto
+                  </p>
+                  <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
+                    Czas: około {wynik.wycena.dniRobocze}{" "}
+                    {wynik.wycena.dniRobocze === 1
+                      ? "dzień roboczy"
+                      : "dni roboczych"}{" "}
+                    od otrzymania dostępów
+                  </p>
+                  <a
+                    href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt`}
+                    onClick={() => {
+                      zglosZdarzenie("audyt_klik_zlecam");
+                      zglosZdarzenie("klik_po_wyniku");
+                    }}
+                    className="btn-primary mt-3"
+                  >
+                    Zleć naprawę
+                  </a>
+                </div>
+              )}
             </div>
           </div>
 
@@ -1366,18 +1394,15 @@ export default function AudytCheck() {
           {wynik.wycena.pakiet > 0 && (
             <div className="rounded-2xl border border-accent/40 bg-accent/5 p-6">
               <h3 className="text-lg font-bold text-gray-900 dark:text-white">
-                Ile kosztuje doprowadzenie tego do porządku
+                Z czego składa się wycena
               </h3>
-              <div className="mt-3 flex flex-wrap items-baseline gap-3">
-                <span className="text-4xl font-extrabold text-gray-900 dark:text-white">
-                  {wynik.wycena.pakiet} zł
-                </span>
-                {wynik.wycena.rabat > 0 && (
-                  <span className="text-sm text-gray-500 line-through dark:text-gray-400">
-                    {wynik.wycena.osobno} zł
-                  </span>
-                )}
-              </div>
+              {wynik.wycena.rabat > 0 && (
+                <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+                  Osobno każda poprawka:{" "}
+                  <span className="line-through">{wynik.wycena.osobno} zł</span>
+                  , za komplet: <strong>{wynik.wycena.pakiet} zł</strong>.
+                </p>
+              )}
               {wynik.wycena.rabat > 0 && (
                 <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
                   Za komplet jest taniej o {wynik.wycena.rabat} zł niż za każdą
@@ -1400,16 +1425,6 @@ export default function AudytCheck() {
                   poczekać, te rzeczy nie mogą.
                 </p>
               )}
-              <a
-                href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt`}
-                onClick={() => {
-                  zglosZdarzenie("audyt_klik_zlecam");
-                  zglosZdarzenie("klik_po_wyniku");
-                }}
-                className="btn-primary mt-5"
-              >
-                Zleć naprawę
-              </a>
             </div>
           )}
 
