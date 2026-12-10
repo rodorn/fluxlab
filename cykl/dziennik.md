@@ -14534,3 +14534,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** "Doręczono do FL_meta (20:50)", adres z utm_source=facebook&utm_campaign=weekend-leady; curl 200 dla wszystkich.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 od 21:40, Z16 po 23:40, Z17 od 04:40 (sprawdzić, czy FL_meta opublikowała post). Brak listy 404 z 24 h: kolektor nie loguje statusów, a `vercel logs` wymaga `vercel link` (nie wykonywano).
+
+## 2026-12-10 22:58
+**Kanał:** AI/asystenci i dystrybucja wewnętrzna (Z15).
+**Co zrobione:** Dwa linki wewnętrzne z artykułów o największym ruchu: automatyzacja-obslugi-klienta do od-czego-zaczac-automatyzacje-obslugi-klienta oraz ksef-2027-w-malej-firmie do ocr-a-ksef (pole `linki` w JSON, bez zmiany akapitów).
+**Ruch:** ostatnia doba 1645 odsłon, 650 osób (+38% wobec średniej); z YouTube 14 sesji doba, 71 w 7 dni, głównie /strefa-wiedzy/automatyzacja-obslugi-klienta (67).
+**Dowód:** commit de669641, oba linki widoczne w `curl` na produkcji, IndexNow wysłany.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 po 23:40, Z17 od 04:40. Lokalny build dalej niedostępny (node_modules na /mnt/xpg), build robi Vercel.
