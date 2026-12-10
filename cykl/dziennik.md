@@ -14461,3 +14461,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z2 (09:10, powtórka indeksowania GSC po resecie limitu), Z6 (12:40, wyjaśnienie 105 stron „alternatywna z kanonicznym”), Z9 (15:40, formularz /kontakt na 390 px, wąskie gardło lejka).
 **Plan:** 17 zadań (cykl/plan-ruchu.md), hamulec budżetu „wstrzymaj” uwzględniony: jedna zmiana na zadanie, bez subagentów.
 **Dla Pawła:** nic (Z12 może założyć kartę decyzji o wyłączeniu kampanii google-ads, jeśli po zmianach nadal 0 form_start).
+
+## 2026-12-10 06:45
+**Kanał:** brak (żadne zadanie z planu nie jest jeszcze wymagalne).
+**Co zrobione:** nic nie dowieziono: pierwsze otwarte zadanie Z1 ma „nie wcześniej niż 07:40", Z2 09:10, reszta później, a Z17 dotyczy poranka 11.12. Plan jest świeży (06:16), więc przestrzegam okien czasowych zamiast wykonywać zadania przed terminem.
+**Ruch:** ostatnia doba 1564 odsłony, 590 osób (średnia 1104,7); tydzień 8392 odsłony, 2908 osób; najczęściej: / (221), /kontakt (65), /strony-www (58), /ksef-integracja-erp (45), /strefa-wiedzy/automatyzacja-obslugi-klienta (28). Lejek 7 dni: 2908 sesji, 9 form_start, 2 zapytania.
+**Dowód:** raport_ruchu.py 06:44; bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 od 07:40, potem Z2 od 09:10 (po odliczeniu przyjętych próśb GSC od 10/dobę).
