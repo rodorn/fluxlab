@@ -14430,3 +14430,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit a3758767, https://fluxlab.pl/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta (200), IndexNow wysłany. tsc czysty; lokalny build niedostępny (node_modules), buduje Vercel.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z16 (od 22:40, prośba GSC dla nowej strony i zmienionych dziś, limit 10/dobę).
+
+## 2026-12-10 02:45
+**Kanał:** widoczność (indeksowanie).
+**Co zrobione:** Z16: prośba GSC o indeksowanie strony z Z15 odrzucona z „limit dnia" (limit 10/dobę z 9.12 wyczerpany, odnowi się ok. 09:00 CET); adres wysłany do Bing przez submiturl (licznik nieodczytany).
+**Ruch:** nie mierzony w tym przebiegu (godzina 02:43, Z18 o 04:40 robi pomiar poranka).
+**Dowód:** cykl/z16-indeksowanie-2026-12-10.log, cykl/plan-ruchu.md (Z16 oznaczone [!]).
+**Dla Pawła:** nic.
+**Zostało otwarte:** powtórzyć prośbę GSC dla /strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta po 09:00; Z17 (od 00:40) i Z18 (od 04:40).
+
+## 2026-12-10 02:51
+**Kanał:** widoczność / demo (pomiar).
+**Co zrobione:** Z17: pomiar CTA „Chcę to u siebie" na /demo/rezerwacje-wycieczek: 3 odsłony z zapisem ruchów w 2 dobach, 0 kliknięć CTA, 0 przejść do /kontakt; użytkownicy bawili się demem (checkboxy, karty wycieczek), mediana 62-84 s. Próg >40 odsłon nie osiągnięty, więc bez zmiany.
+**Ruch:** ostatnia doba 1548 odsłon, 582 osoby; źródła: b2b-email 679, facebook 98+56, google 69, google-ads 61; YouTube 12 sesji.
+**Dowód:** cykl/plan-ruchu.md (Z17 =>), wynik `ruchy --dni 2 --sciezka /demo/rezerwacje-wycieczek`.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 po 09:00 (limit GSC), Z18 od 04:40; do Z18 sprawdzić, czy demo ma więcej odsłon w danych serwerowych niż w zapisie ruchów.
