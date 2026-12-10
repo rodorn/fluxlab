@@ -1,0 +1,1005 @@
+## 7 dni | None
+fluxlab	13	25	52%	3,8
+flux lab	3	4	75%	1,0
+jak sprawdzić czy mam adres do e doręczeń	1	9	11,1%	7,4
+fluxo lab	1	2	50%	1,0
+kalkulator mały zus plus 2027	0	61	0%	8,0
+gutschrift	0	35	0%	6,9
+numer ksef w przelewie	0	32	0%	32,2
+porównanie kosztów automatyzacji vs zatrudniania	0	22	0%	2,0
+automatyzacje, które przyspieszają obsługę klienta	0	20	0%	28,4
+automatyzacja crm	0	20	0%	41,2
+automatyzacja ai	0	18	0%	32,9
+chcę zautomatyzować obsługę klientów, gdzie zacząć	0	17	0%	4,7
+crm dla pośrednika kredytowego	0	15	0%	45,8
+gutschrift co to	0	14	0%	6,3
+mvp aplikacji	0	13	0%	34,5
+token ksef 2027	0	13	0%	59,9
+usługi automatyzacji procesów biznesowych	0	13	0%	62,8
+asystent ai dla firmy	0	12	0%	21,3
+wdrożenie n8n	0	12	0%	25,1
+sztuczna inteligencja w obsłudze klienta	0	12	0%	70,4
+weryfikacja przedleasingowa	0	12	0%	84,8
+automatyzacja raportowania	0	11	0%	19,6
+roi z automatyzacji	0	9	0%	38,3
+integracja erp z crm	0	9	0%	59,8
+automatyzacja ai dla firm	0	8	0%	55,0
+integracja crm	0	8	0%	65,0
+jak zautomatyzować raportowanie w firmie	0	7	0%	4,9
+ksef błąd 440	0	7	0%	7,1
+crm dla firm leasingowych	0	7	0%	25,9
+automatyzacja obsługi klienta	0	7	0%	27,3
+automatyzacja procesów usługi biznesowe	0	7	0%	63,3
+crm w branży meblowej	0	7	0%	75,0
+zaawansowana symulacja	0	7	0%	84,9
+"automatyzacja podatków"	0	6	0%	5,7
+samofakturowanie na czym polega	0	6	0%	33,8
+system automatyzacji obsługi klienta	0	6	0%	38,8
+jak sprawdzić uczciwość firmy	0	6	0%	64,5
+automatyczne rozliczenia b2b	0	5	0%	4,4
+biała lista vat api	0	5	0%	5,8
+systemy bilingowe	0	5	0%	7,6
+jak sprawdzić czy spółka ma adres do e doręczeń	0	5	0%	10,2
+crm wypożyczalnie	0	5	0%	20,0
+faktura rr co to	0	5	0%	23,0
+sprawdzanie nip	0	5	0%	27,8
+automatyzacje ai dla firm	0	5	0%	29,4
+data wystawienia faktury w ksef	0	5	0%	55,8
+integracja systemu ticketowego z e-commerce	0	5	0%	59,0
+system wielokanałowej obsługi klienta	0	5	0%	67,4
+faktura rr	0	4	0%	6,3
+gutschrift co to znaczy	0	4	0%	8,3
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?	0	4	0%	9,0
+najlepsze firmy do automatyzacji raportowania finansowego?	0	4	0%	9,8
+1.01.2027	0	4	0%	10,0
+biała lista api	0	4	0%	10,3
+n8n ile kosztuje	0	4	0%	10,5
+agencja ai	0	4	0%	16,5
+sprawdzenie nip	0	4	0%	17,5
+kurierami	0	4	0%	18,0
+crm wypożyczalnia	0	4	0%	18,3
+automatyzacja procesów biznesowych firmy	0	4	0%	19,0
+crm wynajem	0	4	0%	26,0
+agencja automatyzacji ai	0	4	0%	26,8
+ai w firmie	0	4	0%	37,8
+sitebulb	0	4	0%	44,8
+automatyzacja procesów obsługi klienta	0	4	0%	46,8
+automatyzacja obsługi połączeń	0	4	0%	52,0
+ocr dla biur rachunkowych	0	4	0%	54,0
+system obsługi klienta online	0	4	0%	58,8
+system ticketowy dla e-commerce	0	4	0%	61,0
+wl api mf gov pl	0	3	0%	5,3
+automatyzacja biura	0	3	0%	6,0
+kody błędów ksef	0	3	0%	6,7
+program do sprzedaży internetowej	0	3	0%	6,7
+mf api	0	3	0%	7,3
+faktura wewnętrzna a ksef	0	3	0%	8,7
+błąd 440 ksef	0	3	0%	10,3
+bfk	0	3	0%	10,7
+n8n cennik	0	3	0%	10,7
+mvp co to znaczy	0	3	0%	11,0
+skrót mvp	0	3	0%	11,7
+zaw	0	3	0%	13,0
+integracja z kurierami	0	3	0%	14,3
+wirtualny asystent ai	0	3	0%	16,3
+spotkania z klientem online	0	3	0%	19,0
+numer ksef w przelewie od kiedy	0	3	0%	20,3
+analiza lokalizacji	0	3	0%	21,7
+asystent ai dla firm	0	3	0%	22,7
+automatyzacja ai b2b	0	3	0%	23,0
+landing page dla firmy	0	3	0%	24,7
+do kogo należy domena	0	3	0%	25,0
+baza adresów firm	0	3	0%	27,0
+automatyzacja e-commerce	0	3	0%	31,7
+automatyzacja crm ai	0	3	0%	32,0
+landing page	0	3	0%	33,0
+systemy analityczne dla firm leasingowych	0	3	0%	37,3
+rozwiązania ai dla firm	0	3	0%	39,7
+narzędzia do obsługi klienta	0	3	0%	51,3
+integracja crm z erp	0	3	0%	56,3
+automatyzacja obsługi sprzedaży ecommerce	0	3	0%	68,3
+crm na zamówienie	0	3	0%	68,3
+ile kosztuje ai	0	2	0%	1,0
+roi z sales force automation	0	2	0%	1,0
+faktury wewnętrzne a ksef	0	2	0%	4,0
+jpk fa co to	0	2	0%	4,5
+komu zlecić wdrożenie asystenta ai korzystającego z firmowej bazy pytań na stronie sklepu?	0	2	0%	4,5
+czy twój urząd ma e doręczenia	0	2	0%	5,5
+n8n vs make vs zapier	0	2	0%	6,0
+gutschift	0	2	0%	6,5
+jak sprawdzic adres do edoreczen	0	2	0%	6,5
+baza adresów elektronicznych	0	2	0%	7,0
+e-doręczenia dla firm	0	2	0%	7,0
+które firmy pomogą zautomatyzować procesy księgowe?	0	2	0%	7,5
+"ksef"	0	2	0%	8,0
+ae:pl-45928-68514-chara-16	0	2	0%	8,0
+api wykazu podatników vat	0	2	0%	8,0
+ksef biuro rachunkowe	0	2	0%	8,0
+e doreczenia dla firm	0	2	0%	9,0
+pipedrive co to	0	2	0%	9,0
+emporion	0	2	0%	9,5
+https://wykazpodatnikowvat.mf.gov.pl/	0	2	0%	9,5
+jak sprawdzić adres do e-doręczeń	0	2	0%	10,5
+status nip	0	2	0%	10,5
+wyszukiwarka e doręczenia	0	2	0%	10,5
+czyj to nip	0	2	0%	11,0
+cennik realizacji transmisji	0	2	0%	11,5
+e doręczenia dla firmy jednoosobowej	0	2	0%	11,5
+kto pomoże zautomatyzować fakturowanie i obsługę klienta	0	2	0%	15,5
+automatyzacja zasilania raportów	0	2	0%	16,0
+asystent na strone ai	0	2	0%	18,0
+weryfikacja nip	0	2	0%	18,5
+obiekcje klientów	0	2	0%	19,5
+skrot mvp	0	2	0%	20,5
+faktura vat rr	0	2	0%	21,0
+bae wyszukiwarka	0	2	0%	22,0
+sprawdz nip vat	0	2	0%	22,5
+raportowanie sprzedaży w firmie	0	2	0%	24,0
+jak sprawdzić gdzie jest wykupiona domena	0	2	0%	25,0
+ksef przelewy bankowe	0	2	0%	26,0
+ksef data wystawienia faktury	0	2	0%	27,0
+automatyzacja allegro	0	2	0%	35,5
+automatyzacja pracy biurowej z ai	0	2	0%	38,5
+sprawdzanie nipu	0	2	0%	44,0
+automatyzacja i ai	0	2	0%	44,5
+automatyzacja sklepu internetowego	0	2	0%	49,5
+sprawdzanie faktur	0	2	0%	51,0
+wdrożenia n8n	0	2	0%	54,0
+automatyzacja wysyłek	0	2	0%	54,5
+crm zintegrowany z erp	0	2	0%	59,5
+pipechamp	0	2	0%	61,0
+śledzenie konkurencji	0	2	0%	67,0
+ekstrakcja danych z faktur	0	2	0%	69,0
+ai dla firm	0	2	0%	71,5
+ai do obsługi klienta	0	2	0%	74,0
+analiza danych sprzedażowych leasing	0	2	0%	83,0
+skanowanie faktur do programu księgowego	0	2	0%	90,5
+aplikacja dla przedstawicieli leasingu	0	2	0%	99,0
+"e-doręczeń"	0	1	0%	1,0
+adres do edoręczeń	0	1	0%	1,0
+e-doręczenia	0	1	0%	1,0
+hubspot vs pipedrive	0	1	0%	1,0
+jak sprawdzić czy ktoś ma adres do e doręczeń	0	1	0%	1,0
+koszt wdrożenia ai	0	1	0%	1,0
+kto w polsce zbuduje własnego asystenta ai zamiast microsoft copilot?	0	1	0%	1,0
+która firma oferuje usługi rozwoju ai w przystępnej cenie	0	1	0%	1,0
+mfaktura	0	1	0%	1,0
+porównanie kosztów automatyzacji vs tradycyjnych narzędzi	0	1	0%	1,0
+system do masowej weryfikacji kontrahentów	0	1	0%	1,0
+fluxolab	0	1	0%	2,0
+jpk fa - co zawiera	0	1	0%	2,0
+kas api	0	1	0%	2,0
+ks-aow	0	1	0%	2,0
+sprawdź czy twoja instytucja korzysta ze doręczeń	0	1	0%	2,0
+"e-doręczenia"	0	1	0%	3,0
+gutschirft	0	1	0%	3,0
+likwidacja spółki cywilnej	0	1	0%	3,0
+oprogramowanie ai	0	1	0%	3,0
+pko bp	0	1	0%	3,0
+bae	0	1	0%	4,0
+make zapier n8n	0	1	0%	4,0
+zapier vs make vs n8n	0	1	0%	4,0
+aplikacja mvp	0	1	0%	5,0
+budowa mvp	0	1	0%	5,0
+co to jest gutschrift	0	1	0%	5,0
+finlandia	0	1	0%	5,0
+flux crm	0	1	0%	5,0
+flux labs	0	1	0%	5,0
+ile sie czeka na skrzynke e doręczenia	0	1	0%	5,0
+jaki jest limit	0	1	0%	5,0
+poprsze	0	1	0%	5,0
+"program" "erp"	0	1	0%	6,0
+allegro api	0	1	0%	6,0
+faktury rr	0	1	0%	6,0
+na jaki	0	1	0%	6,0
+tworzenie landing pages	0	1	0%	6,0
+agenci ai dla firm	0	1	0%	7,0
+gutschrifft	0	1	0%	7,0
+obiekcje klienta	0	1	0%	7,0
+przelew ksef	0	1	0%	7,0
+system reklamacyjny w sklepie internetowym	0	1	0%	7,0
+tworzenie landing page	0	1	0%	7,0
+ile kosztuje godzina konsultacji z ekspertem od analityki marketingowej?	0	1	0%	8,0
+jak sprawdzić czy spółka ma adres do e-doręczeń	0	1	0%	8,0
+jaki sklep b2b dla zagranicznych kontrahentów?	0	1	0%	8,0
+raportowanie marketingowe	0	1	0%	8,0
+sprawdz adres do e doręczeń	0	1	0%	8,0
+wersja mvp	0	1	0%	8,0
+wykaz podatników vat api	0	1	0%	8,0
+wykazpodatnikowvat.mf.gov.pl	0	1	0%	8,0
+ale to zapier	0	1	0%	9,0
+api biała lista	0	1	0%	9,0
+fluxable	0	1	0%	9,0
+jak sprawdzić adres e doręczeń firmy	0	1	0%	9,0
+jak sprawdzić czy ma się skrzynkę do e doręczeń	0	1	0%	9,0
+kalkulator 2026	0	1	0%	9,0
+otomotoolx	0	1	0%	9,0
+"systemy" "erp"	0	1	0%	10,0
+dokument rr	0	1	0%	10,0
+e doręczenia trwa ładowanie strony	0	1	0%	10,0
+e-doreczenia dla firm	0	1	0%	10,0
+gutshrift	0	1	0%	10,0
+jak sprawdzic adres edoreczen	0	1	0%	10,0
+kalkulator mały zus plus 2026	0	1	0%	10,0
+ksef faktura sprawdzenie	0	1	0%	10,0
+ksef sprawdzenie faktury	0	1	0%	10,0
+ksef wyszukiwarka	0	1	0%	10,0
+mvp co to jest	0	1	0%	10,0
+najlepsze agencje ai dla usług b2b w polsce	0	1	0%	10,0
+oddzwoń do klienta w 5 min	0	1	0%	10,0
+sprawdz ksef	0	1	0%	10,0
+adres do edoreczen	0	1	0%	11,0
+adres do edoręczeń wyszukiwarka	0	1	0%	11,0
+asystent telefoniczny dla firmy	0	1	0%	11,0
+automatyczne wywoływanie klientów	0	1	0%	11,0
+baza adresów do e doręczeń	0	1	0%	11,0
+czy domena jest wolna	0	1	0%	11,0
+fakturuje	0	1	0%	11,0
+jak sprawdzić czy firma ma adres do e doręczeń	0	1	0%	11,0
+jak ustalić adres do e doręczeń	0	1	0%	11,0
+jakie narzędzie wybrać do integracji z allegro, żeby automatycznie synchronizować oferty?	0	1	0%	11,0
+nowoczesny system do weryfikacji kontrahentów	0	1	0%	11,0
+pipedrive vs hubspot	0	1	0%	11,0
+program do wystawiania faktur zagranicznych	0	1	0%	11,0
+raportowanie produkcji	0	1	0%	11,0
+sprawdz fakturę w ksef	0	1	0%	11,0
+sprawdź czy urząd ma e doręczenia	0	1	0%	11,0
+wyszukiwarka edoreczen	0	1	0%	11,0
+wyszukiwarka edoręczeń	0	1	0%	11,0
+landing	0	1	0%	12,0
+automatyzacja procesów warszawa	0	1	0%	13,0
+faktury automatyczne online	0	1	0%	13,0
+ksef przelewy	0	1	0%	14,0
+crm do wycen	0	1	0%	15,0
+vat rr	0	1	0%	15,0
+inteligentne raportowanie w firmie	0	1	0%	16,0
+wolne domeny	0	1	0%	16,0
+e doręczenia wyszukiwarka podmiotów	0	1	0%	17,0
+jak sprawdzić e doręczenia firmy	0	1	0%	18,0
+ksef w tytule przelewu	0	1	0%	18,0
+mały zus plus kalkulator 2026	0	1	0%	18,0
+przelew zbiorczy ksef	0	1	0%	18,0
+kalkulator mały zus plus	0	1	0%	19,0
+n8n cena	0	1	0%	19,0
+numer ksef	0	1	0%	19,0
+wirtualny asystent telefoniczny ai	0	1	0%	19,0
+kalkulator zus plus	0	1	0%	20,0
+mały zus plus kalkulator	0	1	0%	21,0
+crm dla wynajmu	0	1	0%	22,0
+follow-up oferty	0	1	0%	22,0
+pipedrive free	0	1	0%	22,0
+biała lista mf	0	1	0%	23,0
+wyszukiwarka bae	0	1	0%	24,0
+sprawdzenie nipu	0	1	0%	25,0
+sprawdzenie nipu firmy	0	1	0%	25,0
+automatyzacja procesów ai	0	1	0%	26,0
+mvp aplikacje mobilne	0	1	0%	26,0
+сколько стоит b2b через инкубатор	0	1	0%	26,0
+automatyzacja raportów i analiz danych	0	1	0%	27,0
+wyszukiwarka ade	0	1	0%	27,0
+wyszukiwarka adresów e-doręczeń	0	1	0%	27,0
+wyszukiwarka ksef	0	1	0%	27,0
+numer ksef na przelewie	0	1	0%	28,0
+asystenci ai dla firm	0	1	0%	29,0
+automatyczne księgowanie faktur	0	1	0%	29,0
+baza adresów	0	1	0%	29,0
+e doręczenia adresy	0	1	0%	29,0
+jak automatycznie wprowadzać faktury	0	1	0%	30,0
+nr ksef na przelewie od kiedy	0	1	0%	30,0
+sprawdzenie nip vat	0	1	0%	31,0
+nip vat	0	1	0%	32,0
+faktura do paragonu dla osoby fizycznej a ksef	0	1	0%	33,0
+raport o firmie przed zapłatą	0	1	0%	33,0
+jak sprawdzić do kogo należy domena	0	1	0%	35,0
+jak sprawdzić sprzedawcę przed zapłatą	0	1	0%	35,0
+automatyzacja obsługi klienta b2b producenci	0	1	0%	40,0
+samofakturowanie	0	1	0%	40,0
+automatyzacja e commerce	0	1	0%	41,0
+numer ksef co to	0	1	0%	41,0
+n8n wdrożenie	0	1	0%	43,0
+elektroniczny dowód dostawy	0	1	0%	44,0
+automatyzacja scoringu leasingowego	0	1	0%	45,0
+jak automatycznie księgować faktury	0	1	0%	45,0
+czy można wystawiać faktury w niedzielę	0	1	0%	47,0
+program dla biura rachunkowego ocr	0	1	0%	47,0
+automatyczne wystawianie faktur	0	1	0%	48,0
+kalkulator mdg	0	1	0%	48,0
+ocr dla biura rachunkowego	0	1	0%	48,0
+oznaczenie bfk w jpk	0	1	0%	48,0
+ksef technologie dla firm	0	1	0%	50,0
+profesjonalna integracja e-commerce	0	1	0%	50,0
+system sprzedaży online na zam	0	1	0%	50,0
+kalkulator ryczałtu	0	1	0%	51,0
+strona gotowa następnego dnia	0	1	0%	51,0
+system do raportowania	0	1	0%	52,0
+automatyzacja księgowań listy	0	1	0%	54,0
+zapier co to	0	1	0%	54,0
+upo ksef	0	1	0%	55,0
+raportowanie sprzedaży	0	1	0%	56,0
+automatyzacja obsługi klienta e-commerce	0	1	0%	58,0
+narzędzie do obsługi klienta	0	1	0%	58,0
+wyszukiwarka wolnych domen	0	1	0%	59,0
+systemy ai dla firm	0	1	0%	60,0
+kalkulator zysku z faktury	0	1	0%	61,0
+wygasłe domeny	0	1	0%	64,0
+numer ksef faktury	0	1	0%	65,0
+automatyzacja sprzedaży internetowej	0	1	0%	67,0
+sprawdzenie po nip	0	1	0%	67,0
+automatyczna analityka e-commerce	0	1	0%	74,0
+polski ład kalkulator	0	1	0%	75,0
+roi analytics	0	1	0%	75,0
+program do odczytu faktur dla biura rachunkowego	0	1	0%	77,0
+integracja systemów erp i crm	0	1	0%	80,0
+jaki program ocr dla biura rachunkowego	0	1	0%	83,0
+oprogramowanie dla e-commerce	0	1	0%	84,0
+symulacja procesu	0	1	0%	85,0
+dwukierunkowa integracja z allegro	0	1	0%	87,0
+system do skrócenia czasu obsługi klientów	0	1	0%	88,0
+skanowanie faktur dla biura rachunkowego	0	1	0%	91,0
+właściciel domeny	0	1	0%	91,0
+dashboardy zarządcze dla banków i leasingów	0	1	0%	94,0
+program do obsługi zamówień	0	1	0%	95,0
+jak zmniejszyć liczbę błędów w fakturach	0	1	0%	96,0
+83.49	0	1	0%	99,0
+## 28 dni | None
+fluxlab	40	71	56,3%	2,0
+flux lab	7	9	77,8%	9,0
+wdrożenie n8n wrocław	3	4	75%	9,3
+jak sprawdzić czy mam adres do e doręczeń	1	32	3,1%	7,2
+fluxo lab	1	4	25%	1,0
+jak sprawdzić czy mam adres do e-doręczeń	1	2	50%	6,0
+oznaczenie di w jpk przykłady	1	1	100%	51,0
+kalkulator mały zus plus 2027	0	94	0%	8,4
+porównanie kosztów automatyzacji vs zatrudniania	0	71	0%	1,9
+gutschrift	0	70	0%	9,1
+automatyzacja raportowania	0	65	0%	14,5
+asystent ai dla firmy	0	64	0%	29,3
+automatyzacja crm	0	63	0%	38,3
+wdrożenie n8n	0	49	0%	32,0
+crm dla pośrednika kredytowego	0	48	0%	37,0
+ocr dla biur rachunkowych	0	41	0%	51,2
+numer ksef w przelewie	0	39	0%	31,6
+integracja crm	0	35	0%	68,9
+gutschrift co to	0	34	0%	6,5
+zaawansowana symulacja	0	34	0%	78,9
+usługi automatyzacji procesów biznesowych	0	31	0%	65,9
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego?	0	29	0%	7,0
+automatyzacje, które przyspieszają obsługę klienta	0	28	0%	33,6
+asystent ai	0	27	0%	24,1
+automatyzacja procesów biznesowych firmy	0	27	0%	47,4
+automatyzacja procesów usługi biznesowe	0	26	0%	56,7
+system ticketowy dla e-commerce	0	25	0%	61,6
+chcę zautomatyzować obsługę klientów, gdzie zacząć	0	24	0%	6,0
+crm dla firm leasingowych	0	24	0%	12,4
+ekstrakcja danych z faktur	0	23	0%	65,8
+automatyczne rozliczenia b2b	0	21	0%	3,5
+biała lista vat api	0	21	0%	6,4
+pipedrive co to	0	21	0%	9,3
+ocr dla biura rachunkowego	0	21	0%	49,9
+ksef ocr	0	21	0%	54,8
+ocr a ksef	0	21	0%	62,8
+systemy bilingowe	0	20	0%	5,5
+automatyzacja ai dla firm	0	20	0%	64,6
+automatyzacja crm ai	0	19	0%	40,6
+automatyzacja ai	0	18	0%	32,9
+raportowanie wyników sprzedaży	0	17	0%	7,0
+ae:pl-45928-68514-chara-16	0	17	0%	7,4
+faktura wewnętrzna a ksef	0	16	0%	7,9
+sztuczna inteligencja w obsłudze klienta	0	16	0%	72,0
+jak sprawdzić firmę przed przelewem	0	15	0%	14,3
+samofakturowanie na czym polega	0	15	0%	30,0
+ksef technologie dla firm	0	15	0%	50,9
+automatyzacja e-commerce	0	15	0%	53,5
+numer ksef faktury	0	14	0%	63,4
+mvp aplikacji	0	13	0%	34,5
+token ksef 2027	0	13	0%	59,9
+crm w branży meblowej	0	13	0%	77,2
+faktury wewnętrzne a ksef	0	12	0%	6,8
+jak sprawdzić czy spółka ma adres do e doręczeń	0	12	0%	8,8
+faktura rr	0	12	0%	16,8
+crm na zamówienie	0	12	0%	71,1
+weryfikacja przedleasingowa	0	12	0%	84,8
+ksef błąd 440	0	11	0%	7,8
+jak zautomatyzować raportowanie w firmie	0	11	0%	12,2
+sprawdzenie nip	0	11	0%	27,0
+automatyzacja procesów obsługi klienta	0	11	0%	49,1
+system wielokanałowej obsługi klienta	0	11	0%	65,5
+jaki program ocr dla biura rachunkowego	0	11	0%	83,6
+symulacja procesu	0	11	0%	87,2
+skanowanie faktur do programu księgowego	0	11	0%	88,4
+raportowanie produkcji	0	10	0%	7,1
+n8n ile kosztuje	0	10	0%	9,3
+crm dla hurtowni	0	10	0%	17,7
+weryfikacja nip	0	10	0%	20,5
+wirtualny asystent ai	0	10	0%	21,0
+automatyzacja obsługi połączeń	0	10	0%	51,3
+integracja erp z crm	0	10	0%	60,6
+system obsługi klienta online	0	10	0%	62,7
+które firmy pomogą zautomatyzować procesy księgowe?	0	9	0%	7,8
+asystent na strone ai	0	9	0%	21,2
+baza adresów firm	0	9	0%	23,3
+faktura rr co to	0	9	0%	24,4
+sprawdzanie nip	0	9	0%	30,0
+roi z automatyzacji	0	9	0%	38,3
+skanowanie faktur dla biura rachunkowego	0	9	0%	77,1
+pipedrive	0	8	0%	6,1
+"automatyzacja podatków"	0	8	0%	6,6
+najlepsze firmy do automatyzacji raportowania finansowego?	0	8	0%	6,6
+lokalizacja biura	0	8	0%	6,9
+crm faktury	0	8	0%	7,3
+n8n cennik	0	8	0%	11,5
+wykrywanie upustów	0	8	0%	15,0
+crm wypożyczalnia	0	8	0%	20,0
+automatyzacja procesów biznesowych koszt	0	8	0%	21,0
+sprawdzenie nipu	0	8	0%	25,6
+analiza lokalizacji	0	8	0%	25,8
+automatyzacja obsługi klienta	0	8	0%	29,6
+asystent ai dla firm	0	8	0%	34,5
+data wystawienia faktury w ksef	0	8	0%	58,4
+program dla biura rachunkowego ocr	0	8	0%	70,1
+automatyczne przypisywanie wpłat	0	7	0%	3,3
+procesowanie leadów	0	7	0%	3,3
+wdrożenie salesforce	0	7	0%	7,9
+automatyzacja biura	0	7	0%	13,0
+automatyzacja ofert	0	7	0%	20,0
+crm wypożyczalnie	0	7	0%	20,6
+faktura vat rr	0	7	0%	24,0
+kalkulator 2026	0	7	0%	50,1
+integracja systemu ticketowego z e-commerce	0	7	0%	59,9
+co to jest gutschrift	0	6	0%	5,7
+eksploracja swobodna	0	6	0%	6,8
+api wykazu podatników vat	0	6	0%	8,7
+jak sprawdzic adres do edoreczen	0	6	0%	9,5
+błąd 440 ksef	0	6	0%	10,0
+sprawdź czy urząd ma e doręczenia	0	6	0%	10,0
+czyj to nip	0	6	0%	13,0
+pipedrive opinie	0	6	0%	17,5
+asystent ai na stronę	0	6	0%	17,8
+numer ksef w przelewie od kiedy	0	6	0%	18,0
+crm dla b2b	0	6	0%	18,2
+automatyzacja obsługi klienta b2b producenci	0	6	0%	23,7
+obiekcje klientów	0	6	0%	24,7
+ksef data wystawienia faktury	0	6	0%	31,7
+automatyzacje ai dla firm	0	6	0%	33,7
+wl api mf gov pl	0	6	0%	34,3
+system automatyzacji obsługi klienta	0	6	0%	38,8
+sprawdzanie nipu	0	6	0%	40,8
+narzędzia do obsługi klienta	0	6	0%	55,7
+integracja crm z erp	0	6	0%	63,8
+jak sprawdzić uczciwość firmy	0	6	0%	64,5
+raportowanie zleceń serwisowych	0	6	0%	67,8
+oprogramowanie do zarządzania procesami biznesowymi	0	5	0%	4,0
+hubspot vs pipedrive	0	5	0%	4,8
+system do szybkiej weryfikacji kontrahentów	0	5	0%	5,0
+wykaz podatników vat api	0	5	0%	6,6
+automatyzacja procesów uzgadniania danych	0	5	0%	6,8
+otomotoolx	0	5	0%	7,8
+biała lista api	0	5	0%	9,6
+ksef biuro rachunkowe	0	5	0%	10,2
+program do wystawiania faktur zagranicznych	0	5	0%	12,2
+crm do wycen	0	5	0%	12,8
+automatyzacja zasilania raportów	0	5	0%	13,2
+zaw	0	5	0%	14,8
+jak sprawdzić wypłacalność klienta	0	5	0%	22,4
+crm wynajem	0	5	0%	24,4
+raportowanie sprzedaży w firmie	0	5	0%	24,4
+leasing crm	0	5	0%	25,8
+system raportowania w firmie	0	5	0%	38,8
+aplikacja dla przedstawicieli leasingu	0	5	0%	40,2
+raportowanie sprzedaży	0	5	0%	60,6
+ocr dla księgowości	0	5	0%	97,6
+program do faktur w euro	0	4	0%	2,3
+który crm najlepiej sprawdzi się w sprzedaży b2b z długim cyklem sprzedaży?	0	4	0%	3,0
+system do masowej weryfikacji kontrahentów	0	4	0%	3,5
+automatyzacja procesów firmy	0	4	0%	5,3
+api mf	0	4	0%	7,0
+mf api	0	4	0%	7,8
+kody błędów ksef	0	4	0%	8,0
+czy proforma trafia do ksef	0	4	0%	8,3
+gutschrift co to znaczy	0	4	0%	8,3
+jak sprawdzić czy mam adres e doręczeń	0	4	0%	9,8
+1.01.2027	0	4	0%	10,0
+ile kosztuje n8n	0	4	0%	10,8
+gutshrift	0	4	0%	11,0
+ile kosztuje integracja erp z crm	0	4	0%	13,8
+automatyzacja raportów i analiz danych	0	4	0%	15,3
+pipedrive vs hubspot vs monday	0	4	0%	15,3
+sprawdz nip vat	0	4	0%	15,5
+agencja ai	0	4	0%	16,5
+automatyzacja biznesowa bydgoszcz	0	4	0%	18,0
+kurierami	0	4	0%	18,0
+spotkania z klientem online	0	4	0%	21,3
+automatyzacja ai b2b	0	4	0%	22,5
+jak sprawdzić gdzie jest wykupiona domena	0	4	0%	24,3
+agencja automatyzacji ai	0	4	0%	26,8
+samofakturowanie	0	4	0%	34,8
+ai w firmie	0	4	0%	37,8
+kalkulator ryczałtu	0	4	0%	42,8
+sitebulb	0	4	0%	44,8
+automatyzacja sklepu internetowego	0	4	0%	50,3
+automatyzacja zleceń serwisowych	0	4	0%	57,8
+crm zintegrowany z erp	0	4	0%	66,3
+automatyczna analityka e-commerce	0	4	0%	85,5
+biuro rachunkowe z najlepszymi integracjami erp?	0	3	0%	2,7
+jak uruchomić e-doręczenia	0	3	0%	3,0
+jaki sklep b2b dla zagranicznych kontrahentów?	0	3	0%	3,3
+jaki system automatycznie wystawia faktury i nadaje paczki dla zamówień z wielu kanałów?	0	3	0%	4,0
+orkiestracja procesów it	0	3	0%	4,3
+jpk fa co to	0	3	0%	4,7
+komu zlecić wdrożenie asystenta ai korzystającego z firmowej bazy pytań na stronie sklepu?	0	3	0%	5,0
+faktury rr	0	3	0%	6,3
+czy twój urząd ma e doręczenia	0	3	0%	6,7
+program do sprzedaży internetowej	0	3	0%	6,7
+zapier cennik	0	3	0%	7,3
+ile kosztuje oprogramowanie do automatyzacji procesów	0	3	0%	7,7
+ile sie czeka na skrzynke e doręczenia	0	3	0%	8,7
+https://wykazpodatnikowvat.mf.gov.pl/	0	3	0%	9,7
+sprawdz ksef	0	3	0%	9,7
+asystent telefoniczny dla firmy	0	3	0%	10,0
+emporion	0	3	0%	10,0
+automatyczne wywoływanie klientów	0	3	0%	10,3
+kalkulator pit 2026	0	3	0%	10,3
+bfk	0	3	0%	10,7
+jak sprawdzić czy firma ma adres do e doręczeń	0	3	0%	10,7
+mvp co to znaczy	0	3	0%	11,0
+skrót mvp	0	3	0%	11,7
+wyszukiwarka e doręczenia	0	3	0%	12,7
+integracja z kurierami	0	3	0%	14,3
+n8n cena	0	3	0%	14,7
+raportowanie sprzedaży b2b	0	3	0%	15,7
+kto pomoże zautomatyzować fakturowanie i obsługę klienta	0	3	0%	17,0
+kalkulator mały zus plus 2026	0	3	0%	19,0
+kalkulator obciążeń podatkowych	0	3	0%	20,7
+wyszukiwarka bae	0	3	0%	20,7
+bae wyszukiwarka	0	3	0%	21,3
+automatyzacja biznesowa toruń	0	3	0%	23,3
+landing page dla firmy	0	3	0%	24,7
+do kogo należy domena	0	3	0%	25,0
+firma wdrażająca comarch ocr	0	3	0%	29,3
+landing page	0	3	0%	33,0
+kalkulator składek	0	3	0%	34,3
+automatyzacja allegro	0	3	0%	36,7
+systemy analityczne dla firm leasingowych	0	3	0%	37,3
+rozwiązania ai dla firm	0	3	0%	39,7
+sprawdzić nip	0	3	0%	43,3
+automatyzacja raportów	0	3	0%	51,3
+narzędzie do obsługi klienta	0	3	0%	57,3
+podatek liniowy kalkulator	0	3	0%	59,3
+automatyzacja obsługi sprzedaży ecommerce	0	3	0%	68,3
+weryfikacja faktury ksef	0	3	0%	71,7
+ai do obsługi klienta	0	3	0%	73,7
+program do odczytu faktur dla biura rachunkowego	0	3	0%	88,3
+frr ksef	0	2	0%	1,0
+ile kosztuje ai	0	2	0%	1,0
+ile kosztuje asystent ai	0	2	0%	1,0
+roi z sales force automation	0	2	0%	1,0
+procesy biznesowe workflow	0	2	0%	2,0
+które firmy są polecane do integracji danych finansowych z erp i crm	0	2	0%	2,5
+flux crm	0	2	0%	3,5
+"e-doręczenia"	0	2	0%	5,0
+czy ma e doręczenia	0	2	0%	5,0
+program do faktur zagranicznych	0	2	0%	5,0
+crm dla branzy leasingowej	0	2	0%	5,5
+jak sprawdzić czy ktoś ma adres do e doręczeń	0	2	0%	5,5
+ile kosztuje połączenie crm z erp	0	2	0%	6,0
+koszt konektora erp do crm	0	2	0%	6,0
+n8n vs make vs zapier	0	2	0%	6,0
+wyszukiwarka adresów edoręczeń	0	2	0%	6,0
+adres do e-doręczeń	0	2	0%	6,5
+gutschift	0	2	0%	6,5
+ile kosztuje integracje crm z erp	0	2	0%	6,5
+baza adresów elektronicznych	0	2	0%	7,0
+e-doręczenia dla firm	0	2	0%	7,0
+adres do edoreczen	0	2	0%	7,5
+jak sprawdzić adres do e-doręczeń firmy	0	2	0%	7,5
+kalkulator działalności gospodarczej polski ład	0	2	0%	7,5
+"ksef"	0	2	0%	8,0
+flix lab	0	2	0%	8,0
+jak sprawdzić czy przedsiębiorca ma adres do e doręczeń	0	2	0%	8,0
+kalkulator działalności gospodarczej polski ład 2022	0	2	0%	8,0
+gdzie sprawdzić czy spółka ma adres do e-doręczeń	0	2	0%	8,5
+podatkiwtf	0	2	0%	8,5
+e doreczenia dla firm	0	2	0%	9,0
+jak sprawdzić czy spółka ma adres do e-doręczeń	0	2	0%	9,0
+kody pkd a stawki ryczałtu 2027	0	2	0%	9,0
+ksef sprawdzenie faktury	0	2	0%	9,5
+sprawdz adres do e doręczeń	0	2	0%	9,5
+ile kosztuje automatyzacja procesu sprzedażowego	0	2	0%	10,0
+jak sprawdzić czy firma ma e doręczenia	0	2	0%	10,0
+jak sprawdzić czy przedsiębiorca ma e doręczenia	0	2	0%	10,0
+jak sprawdzić adres do e-doręczeń	0	2	0%	10,5
+status nip	0	2	0%	10,5
+ile kosztuje asystent telefoniczny ai?	0	2	0%	11,0
+jak sprawdzić czy spółka ma e doręczenia	0	2	0%	11,0
+ksef a faktury elektroniczne w gw-max	0	2	0%	11,0
+wyszukiwarka edoręczeń	0	2	0%	11,0
+cennik realizacji transmisji	0	2	0%	11,5
+e doręczenia dla firmy jednoosobowej	0	2	0%	11,5
+wyszukiwarka e-doręczeń	0	2	0%	13,0
+numer ksef w tytule przelewu	0	2	0%	13,5
+garaż blaszany kalkulator	0	2	0%	14,0
+e doręczenia sprawdz adres	0	2	0%	14,5
+hubspot opinie	0	2	0%	14,5
+sprawdzenie kontrahenta online	0	2	0%	14,5
+przelew ksef	0	2	0%	15,5
+czy n8n jest darmowy	0	2	0%	16,0
+kalkulator podatkowy 2027	0	2	0%	16,5
+monitoring konkurencji	0	2	0%	16,5
+kalkulator jdg 2026	0	2	0%	17,5
+ksef przelewy	0	2	0%	17,5
+kalkulator stawek ryczałtu 2026	0	2	0%	18,5
+baza adresów elektronicznych wyszukiwarka	0	2	0%	19,0
+crm wypożyczalnie sprzętu	0	2	0%	19,0
+numer ksef na przelewie	0	2	0%	19,0
+co oznacza symbol off	0	2	0%	19,5
+jak obliczyć podatek dochodowy od działalności gospodarczej kalkulator	0	2	0%	19,5
+skrot mvp	0	2	0%	20,5
+sprawdzenie statusu nip	0	2	0%	21,0
+garaż na wymiar kalkulator	0	2	0%	22,5
+automatyzacja ofertowania w firmie b2b	0	2	0%	23,0
+wycena integracji erp z crm	0	2	0%	23,0
+ksef przelewy bankowe	0	2	0%	26,0
+kalkulator składki zdrowotnej jdg	0	2	0%	27,0
+faktura do paragonu jakie oznaczenie ksef	0	2	0%	28,0
+agencja automatyzacji	0	2	0%	30,0
+bae	0	2	0%	34,5
+automatyzacja scoringu leasingowego	0	2	0%	37,5
+automatyzacja pracy biurowej z ai	0	2	0%	38,5
+automatyzacja i ai	0	2	0%	44,5
+kalkulator b2b 2023	0	2	0%	45,5
+numer ksef	0	2	0%	46,5
+pit kalkulator	0	2	0%	47,0
+n8n wdrożenie	0	2	0%	48,0
+właściciel domeny	0	2	0%	48,5
+sprawdzanie faktur	0	2	0%	51,0
+scrapowanie danych	0	2	0%	52,5
+pit 2023 kalkulator	0	2	0%	54,0
+wdrożenia n8n	0	2	0%	54,0
+automatyzacja wysyłek	0	2	0%	54,5
+kalkulator podatkowy 2026	0	2	0%	57,5
+automatyzacja obsługi klienta e-commerce	0	2	0%	58,5
+pipechamp	0	2	0%	61,0
+kalkulator pit	0	2	0%	61,5
+kalkulator podatków	0	2	0%	62,5
+oznaczenie di w jpk	0	2	0%	63,5
+usługa web scraping	0	2	0%	65,5
+śledzenie konkurencji	0	2	0%	67,0
+automatyzacja sprzedaży internetowej	0	2	0%	68,5
+ai dla firm	0	2	0%	71,5
+oznaczenie bfk w ksef	0	2	0%	72,0
+kalkulator pit 37	0	2	0%	72,5
+ekstrakcja danych ze stron	0	2	0%	78,5
+ocr dla firm	0	2	0%	81,5
+analiza danych sprzedażowych leasing	0	2	0%	83,0
+naprawa strony wordpress	0	2	0%	84,0
+oprogramowanie dla e-commerce	0	2	0%	86,5
+kalkulator skladek zus	0	2	0%	89,5
+program do obsługi zamówień	0	2	0%	95,0
+"e-doręczeń"	0	1	0%	1,0
+adres do edoręczeń	0	1	0%	1,0
+asystent ai na stronie	0	1	0%	1,0
+biała lista masowa masowe weryfikacje	0	1	0%	1,0
+e-doręczenia	0	1	0%	1,0
+gutschrift jak zaksięgować	0	1	0%	1,0
+koszt wdrożenia ai	0	1	0%	1,0
+kto w polsce zbuduje własnego asystenta ai zamiast microsoft copilot?	0	1	0%	1,0
+kto wdraża integrację crm z erp	0	1	0%	1,0
+która firma oferuje usługi rozwoju ai w przystępnej cenie	0	1	0%	1,0
+mfaktura	0	1	0%	1,0
+najlepszy crm dla firmy b2b w polsce	0	1	0%	1,0
+porównanie kosztów automatyzacji vs tradycyjnych narzędzi	0	1	0%	1,0
+rachunek bez vat	0	1	0%	1,0
+salesforce crm vs pipedrive	0	1	0%	1,0
+adres edoręczeń	0	1	0%	2,0
+firmy	0	1	0%	2,0
+fluxolab	0	1	0%	2,0
+jpk fa - co zawiera	0	1	0%	2,0
+kas api	0	1	0%	2,0
+ks-aow	0	1	0%	2,0
+sprawdź czy twoja instytucja korzysta ze doręczeń	0	1	0%	2,0
+tak	0	1	0%	2,0
+zapier	0	1	0%	2,0
+| 16 | szukam ai do biura rachunkowego, które działa z obecnym programem księgowym. co wybrać? |	0	1	0%	2,0
+chcę sprawdzić	0	1	0%	3,0
+faktura rr online	0	1	0%	3,0
+fluxforce ai	0	1	0%	3,0
+fluxlabs	0	1	0%	3,0
+gutschirft	0	1	0%	3,0
+gutschrift po polsku	0	1	0%	3,0
+inforlex asystent ai cena	0	1	0%	3,0
+jak sprawdzić ade	0	1	0%	3,0
+likwidacja spółki cywilnej	0	1	0%	3,0
+oprogramowanie ai	0	1	0%	3,0
+pko bp	0	1	0%	3,0
+porównanie crm: hubspot vs pipedrive vs monday dla agencji	0	1	0%	3,0
+rachunek bfk czy di	0	1	0%	3,0
+31.07.2026	0	1	0%	4,0
+automatyczne rozpoznawanie faktur	0	1	0%	4,0
+baza adresów edoręczeń	0	1	0%	4,0
+e doręczenia	0	1	0%	4,0
+fluxforce.ai	0	1	0%	4,0
+fundacji	0	1	0%	4,0
+identyfikator płatności	0	1	0%	4,0
+jak sprawdzic czy mam	0	1	0%	4,0
+make zapier n8n	0	1	0%	4,0
+rolnik ryczałtowy a ksef	0	1	0%	4,0
+skonsultuj się ze specjalistą.	0	1	0%	4,0
+walidator ksef	0	1	0%	4,0
+zapier vs make vs n8n	0	1	0%	4,0
+zaw zaw	0	1	0%	4,0
+aplikacja mvp	0	1	0%	5,0
+bae baza	0	1	0%	5,0
+budowa mvp	0	1	0%	5,0
+chatbot na dokumentach firmy	0	1	0%	5,0
+elastyczny crm	0	1	0%	5,0
+finlandia	0	1	0%	5,0
+firmę	0	1	0%	5,0
+flux labs	0	1	0%	5,0
+jaki jest limit	0	1	0%	5,0
+jakie rozwiązania do badań rynku pozwalają na łatwą integrację z systemami crm?	0	1	0%	5,0
+oprogramowanie do zarządzania zamówieniami b2b	0	1	0%	5,0
+poprsze	0	1	0%	5,0
+porownanie integratorow	0	1	0%	5,0
+"program" "erp"	0	1	0%	6,0
+6991819714	0	1	0%	6,0
+allegro api	0	1	0%	6,0
+faktura fp	0	1	0%	6,0
+faktura wewnętrzna bfk czy di	0	1	0%	6,0
+gdzie znajdę system który obsłuży faktury proforma i korekty	0	1	0%	6,0
+jak sprawdzić jaki mam adres do e doręczeń	0	1	0%	6,0
+kamsoft	0	1	0%	6,0
+kto wdraża integrację crm z erp w polsce	0	1	0%	6,0
+marża w crm	0	1	0%	6,0
+na jaki	0	1	0%	6,0
+tworzenie landing pages	0	1	0%	6,0
+zarządzanie bazą klientów	0	1	0%	6,0
+agenci ai dla firm	0	1	0%	7,0
+czy pro forma idzie do ksef	0	1	0%	7,0
+edoręczenia dla firm	0	1	0%	7,0
+flux b4	0	1	0%	7,0
+fluxlab.io	0	1	0%	7,0
+gutschrifft	0	1	0%	7,0
+gutschrift?	0	1	0%	7,0
+jak sprawdzic czy firma ma e doreczenia	0	1	0%	7,0
+kalkulator formy opodatkowania 2026	0	1	0%	7,0
+księgowość allegro one	0	1	0%	7,0
+obiekcje klienta	0	1	0%	7,0
+przez edoreczenia	0	1	0%	7,0
+sprawdź nip vat	0	1	0%	7,0
+system reklamacyjny w sklepie internetowym	0	1	0%	7,0
+tworzenie landing page	0	1	0%	7,0
+"useme"	0	1	0%	8,0
+("wdrożenie crm" or "wdrożenie hubspot" or "migracja salesforce" or "sales stack" or "skalowanie sprzedaży" or "automatyzacja sprzedaży") (firma or spółka or startup or "software house") (polska or poland or warszawa or kraków or wrocław) -site:linkedin.com -site:twitter.com	0	1	0%	8,0
+evaluate pivot lab on corporate-to-cash pivot for executives 2026	0	1	0%	8,0
+faktura w ksef	0	1	0%	8,0
+faktury vat rr	0	1	0%	8,0
+ile kosztuje godzina konsultacji z ekspertem od analityki marketingowej?	0	1	0%	8,0
+kalkulator ubezpieczenia zdrowotnego	0	1	0%	8,0
+krs	0	1	0%	8,0
+nip check	0	1	0%	8,0
+nip wyszukiwarka vat	0	1	0%	8,0
+raportowanie marketingowe	0	1	0%	8,0
+sprawdzanie nip vat	0	1	0%	8,0
+wersja mvp	0	1	0%	8,0
+wykazpodatnikowvat.mf.gov.pl	0	1	0%	8,0
+ale to zapier	0	1	0%	9,0
+api biała lista	0	1	0%	9,0
+automatyzacja przepływu danych	0	1	0%	9,0
+automatyzacja woocommerce	0	1	0%	9,0
+bazie adresów elektronicznych (bae)	0	1	0%	9,0
+bnp paribas	0	1	0%	9,0
+fluxable	0	1	0%	9,0
+hcemy wykorzystać webinary do generowania leadów b2b. jakie narzędzie do webinarów najlepiej integruje się z crm, żeby dane z rejestracji i udziału trafiały tam automatycznie?	0	1	0%	9,0
+jak sprawdzić adres e doręczeń firmy	0	1	0%	9,0
+jak sprawdzić czy firma ma adres do e-doręczeń	0	1	0%	9,0
+jak sprawdzić czy ma się skrzynkę do e doręczeń	0	1	0%	9,0
+jak sprawdzić czy mam aktywny adres do e-doręczeń	0	1	0%	9,0
+jak sprawdzić czy posiadam adres do e doręczeń	0	1	0%	9,0
+jesteś pewien?	0	1	0%	9,0
+kalkulator jdg 2027	0	1	0%	9,0
+obsługa procesów biznesowych	0	1	0%	9,0
+oprogramowanie do automatyzacji procesów biznesowych	0	1	0%	9,0
+wyszukiwarka nip mf	0	1	0%	9,0
+"systemy" "erp"	0	1	0%	10,0
+czyj nip	0	1	0%	10,0
+dokument rr	0	1	0%	10,0
+e doręczenia sprawdzenie adresu	0	1	0%	10,0
+e doręczenia trwa ładowanie strony	0	1	0%	10,0
+e-doreczenia dla firm	0	1	0%	10,0
+e-doręczenia jak sprawdzić adres	0	1	0%	10,0
+jak aktywować skrzynkę do e doręczeń dla firmy	0	1	0%	10,0
+jak sprawdzic adres edoreczen	0	1	0%	10,0
+jak sprawdzić fakturę w ksef	0	1	0%	10,0
+jak wystawić fakturę vat rr w ksef	0	1	0%	10,0
+jednoosobową działalność gospodarczą nowy ład kalkulator	0	1	0%	10,0
+ksef faktura sprawdzenie	0	1	0%	10,0
+ksef wyszukiwarka	0	1	0%	10,0
+mvp co to jest	0	1	0%	10,0
+najlepsze agencje ai dla usług b2b w polsce	0	1	0%	10,0
+narzędzie do automatyzacji procesów w firmie?	0	1	0%	10,0
+nie udało się sprawdzić, czy ten urząd ma adres do e-doręczeń. wybierz urząd jeszcze raz.	0	1	0%	10,0
+oddzwoń do klienta w 5 min	0	1	0%	10,0
+wyszukaj fakture ksef po numerze	0	1	0%	10,0
+adres do edoręczeń wyszukiwarka	0	1	0%	11,0
+adres e-doręczenia wyszukiwarka	0	1	0%	11,0
+adres e-doręczeń	0	1	0%	11,0
+baza adresów do e doręczeń	0	1	0%	11,0
+czy domena jest wolna	0	1	0%	11,0
+faktura fp co to	0	1	0%	11,0
+fakturp	0	1	0%	11,0
+fakturuje	0	1	0%	11,0
+gdzie sprawdzic adres do edoreczen	0	1	0%	11,0
+jak sprawdzić czy firma ma adres do edoręczeń	0	1	0%	11,0
+jak sprawdzić czy firma ma adres e doręczeń	0	1	0%	11,0
+jak sprawdzić czy ktoś ma e doręczenia	0	1	0%	11,0
+jak ustalić adres do e doręczeń	0	1	0%	11,0
+jak założyć skrzynkę do e-doręczeń dla firmy	0	1	0%	11,0
+jakie narzędzie wybrać do integracji z allegro, żeby automatycznie synchronizować oferty?	0	1	0%	11,0
+kontrola nip	0	1	0%	11,0
+ksef sprawdz fakturę	0	1	0%	11,0
+ksef zwolnienie z vat	0	1	0%	11,0
+nowoczesny system do weryfikacji kontrahentów	0	1	0%	11,0
+pipedrive vs hubspot	0	1	0%	11,0
+rachunek rr	0	1	0%	11,0
+sprawdz e doręczenia	0	1	0%	11,0
+sprawdz fakturę w ksef	0	1	0%	11,0
+sprawdź czy twój urząd ma e doręczenia	0	1	0%	11,0
+wyszukiwarka edoreczen	0	1	0%	11,0
+jak sprawdzić firmę przed wystawieniem faktury	0	1	0%	12,0
+landing	0	1	0%	12,0
+obsługa procesów w firmie	0	1	0%	12,0
+proforma w ksef	0	1	0%	12,0
+samofakturowanie co to	0	1	0%	12,0
+automatyzacja procesów warszawa	0	1	0%	13,0
+faktury automatyczne online	0	1	0%	13,0
+pc market	0	1	0%	13,0
+koszt integracji erp z crm	0	1	0%	14,0
+harmonogram spotkań z klientami	0	1	0%	15,0
+jdg vs sp z o.o. kalkulator	0	1	0%	15,0
+potrzebuję pomocy w rankowaniu na słowa solution-focused w niszy b2b. do kogo zadzwonić?	0	1	0%	15,0
+vat rr	0	1	0%	15,0
+inteligentne raportowanie w firmie	0	1	0%	16,0
+nip sprawdzenie	0	1	0%	16,0
+przelewy z nr ksef od kiedy	0	1	0%	16,0
+wolne domeny	0	1	0%	16,0
+adresy e-doręczeń wyszukiwarka	0	1	0%	17,0
+baza adresów elektronicznych (bae)	0	1	0%	17,0
+e doręczenia wyszukiwarka podmiotów	0	1	0%	17,0
+system do obsługi procesów biznesowych w biurach maklerskich	0	1	0%	17,0
+asystent ai w obsłudze klienta	0	1	0%	18,0
+cena integracji crm z erp	0	1	0%	18,0
+jak sprawdzić e doręczenia firmy	0	1	0%	18,0
+kalkulator formy opodatkowania 2027	0	1	0%	18,0
+ksef w tytule przelewu	0	1	0%	18,0
+mały zus plus kalkulator 2026	0	1	0%	18,0
+nr ksef na przelewie	0	1	0%	18,0
+przelew zbiorczy ksef	0	1	0%	18,0
+faktura vat rr ksef	0	1	0%	19,0
+kalkulator mały zus plus	0	1	0%	19,0
+kalkulator podatku dochodowego 2026	0	1	0%	19,0
+kalkulator składki zdrowotnej 2026	0	1	0%	19,0
+przelewy z numerem ksef	0	1	0%	19,0
+wirtualny asystent telefoniczny ai	0	1	0%	19,0
+automatyczne raportowanie procesów cip	0	1	0%	20,0
+czy integracja erp z crm się opłaca	0	1	0%	20,0
+integracje api dla firm	0	1	0%	20,0
+kalkulator zus plus	0	1	0%	20,0
+sprawdź kontrahenta	0	1	0%	20,0
+web scraping cena	0	1	0%	20,0
+automatyzacja raportów i przepływu informacji	0	1	0%	21,0
+automatyzacja zakupu paliwa	0	1	0%	21,0
+mały zus plus kalkulator	0	1	0%	21,0
+crm dla wynajmu	0	1	0%	22,0
+follow-up oferty	0	1	0%	22,0
+ksef faktury do paragonów	0	1	0%	22,0
+pipedrive free	0	1	0%	22,0
+biała lista mf	0	1	0%	23,0
+samofakturowanie w ksef	0	1	0%	23,0
+lista api	0	1	0%	24,0
+modernizacja procesów crm	0	1	0%	24,0
+nip sprawdź	0	1	0%	24,0
+sprawdzenie nipu firmy	0	1	0%	25,0
+automatyzacja procesów ai	0	1	0%	26,0
+mały zus plus 2026 kalkulator	0	1	0%	26,0
+mvp aplikacje mobilne	0	1	0%	26,0
+nip sprawdzic	0	1	0%	26,0
+planowanie rozmów z klientami	0	1	0%	26,0
+platforma do automatyzacji sprzedaży	0	1	0%	26,0
+сколько стоит b2b через инкубатор	0	1	0%	26,0
+e doręczenia kiedy uznaje się za doręczone	0	1	0%	27,0
+wyszukiwarka ade	0	1	0%	27,0
+wyszukiwarka adresów e-doręczeń	0	1	0%	27,0
+wyszukiwarka ksef	0	1	0%	27,0
+firma od integracji crm z erp	0	1	0%	28,0
+asystenci ai dla firm	0	1	0%	29,0
+automatyczne księgowanie faktur	0	1	0%	29,0
+automatyzacja procesów finansowych w firmie	0	1	0%	29,0
+baza adresów	0	1	0%	29,0
+crm dla branży wypożyczalni	0	1	0%	29,0
+e doręczenia adresy	0	1	0%	29,0
+automatyzacje ai	0	1	0%	30,0
+jak automatycznie wprowadzać faktury	0	1	0%	30,0
+nr ksef na przelewie od kiedy	0	1	0%	30,0
+kalkulator form opodatkowania 2026	0	1	0%	31,0
+sprawdzenie nip vat	0	1	0%	31,0
+nip vat	0	1	0%	32,0
+faktura do paragonu dla osoby fizycznej a ksef	0	1	0%	33,0
+nr ksef w tytule przelewu	0	1	0%	33,0
+raport o firmie przed zapłatą	0	1	0%	33,0
+vat aktywny sprawdzenie	0	1	0%	33,0
+automatyczne generowanie raportów firmowych	0	1	0%	35,0
+jak sprawdzić do kogo należy domena	0	1	0%	35,0
+jak sprawdzić sprzedawcę przed zapłatą	0	1	0%	35,0
+obciążeń podatkowych 2026	0	1	0%	35,0
+wyszukiwarka adresów do e doręczeń	0	1	0%	35,0
+faktura rr w ksef	0	1	0%	36,0
+integracja crm erp koszt	0	1	0%	37,0
+system dla biura rachunkowego	0	1	0%	37,0
+conference room pilot	0	1	0%	39,0
+automatyzacja e commerce	0	1	0%	41,0
+edoreczenia	0	1	0%	41,0
+jak sprawdzić firmę przed wpłatą zaliczki	0	1	0%	41,0
+numer ksef co to	0	1	0%	41,0
+automatyzacja procesów technologie dla firm	0	1	0%	42,0
+elektroniczny dowód dostawy	0	1	0%	44,0
+kalkulator podatku dochodowego 2022	0	1	0%	44,0
+oznaczenia ksef w jpk	0	1	0%	44,0
+jak automatycznie księgować faktury	0	1	0%	45,0
+ryczałt czy liniowy kalkulator	0	1	0%	46,0
+scraping	0	1	0%	46,0
+czy można wystawiać faktury w niedzielę	0	1	0%	47,0
+automatyczne wystawianie faktur	0	1	0%	48,0
+kalkulator mdg	0	1	0%	48,0
+kalkulator pit 11	0	1	0%	48,0
+oznaczenie bfk w jpk	0	1	0%	48,0
+podatek dochodowy kalkulator	0	1	0%	48,0
+profesjonalna integracja e-commerce	0	1	0%	50,0
+system sprzedaży online na zam	0	1	0%	50,0
+faktura zaliczkowa ksef	0	1	0%	51,0
+strona gotowa następnego dnia	0	1	0%	51,0
+system do raportowania	0	1	0%	52,0
+zus kalkulator odsetkowy	0	1	0%	52,0
+automatyzacja księgowań listy	0	1	0%	54,0
+automatyzacja raportowania finansowego	0	1	0%	54,0
+jak obliczyć podatek dochodowy kalkulator	0	1	0%	54,0
+zapier co to	0	1	0%	54,0
+kalkulator działalności gospodarczej	0	1	0%	55,0
+upo ksef	0	1	0%	55,0
+podatki wtf	0	1	0%	56,0
+audyt techniczny strony	0	1	0%	59,0
+wyszukiwarka wolnych domen	0	1	0%	59,0
+brak numeru rachunku bankowego na fakturze korekta ksef	0	1	0%	60,0
+systemy ai dla firm	0	1	0%	60,0
+kalkulator zysku z faktury	0	1	0%	61,0
+oprogramowanie do obsługi klienta	0	1	0%	61,0
+system obslugi klienta	0	1	0%	61,0
+wygasłe domeny	0	1	0%	64,0
+kalkulator skala podatkowa	0	1	0%	66,0
+dyalcom poczta	0	1	0%	67,0
+sprawdzenie po nip	0	1	0%	67,0
+kalibracja narzędzi ai	0	1	0%	68,0
+zus 2026	0	1	0%	69,0
+zus od dochodu kalkulator	0	1	0%	69,0
+crm dla dystrybucji	0	1	0%	71,0
+polski ład kalkulator	0	1	0%	75,0
+roi analytics	0	1	0%	75,0
+składki zus kalkulator	0	1	0%	75,0
+crm do erp	0	1	0%	76,0
+integracja systemów erp i crm	0	1	0%	80,0
+kalkulator składki zus	0	1	0%	81,0
+crm ze sztuczną inteligencją	0	1	0%	85,0
+kalkulator zus	0	1	0%	85,0
+dwukierunkowa integracja z allegro	0	1	0%	87,0
+crm z ai	0	1	0%	88,0
+system do skrócenia czasu obsługi klientów	0	1	0%	88,0
+nr ksef faktury	0	1	0%	91,0
+wirtualna asystentka cennik	0	1	0%	92,0
+dashboardy zarządcze dla banków i leasingów	0	1	0%	94,0
+web scraping usługi	0	1	0%	94,0
+co to jest faktura rr	0	1	0%	95,0
+program do obsługi wysyłek	0	1	0%	95,0
+jak zmniejszyć liczbę błędów w fakturach	0	1	0%	96,0
+automatyzacja sprzedaży e-commerce	0	1	0%	97,0
+co daje integracja erp z crm	0	1	0%	98,0
+pit 5 kalkulator	0	1	0%	98,0
+83.49	0	1	0%	99,0

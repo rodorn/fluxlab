@@ -133,9 +133,9 @@ export default function AutomatyzacjaCrmLeasing() {
                 CRM dla firm leasingowych, finansowych i brokerskich
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-                CRM dla firm leasingowych sam robi scoring BIK/KRD, wypełnia
-                wniosek do leasingodawcy i liczy prowizję. Raport pokazuje
-                każdy wniosek od leada do wypłaty, zgodnie z RODO.
+                CRM dla firm leasingowych prowadzi wniosek od leada do wypłaty
+                prowizji: sam robi scoring BIK/KRD i wypełnia wniosek do
+                leasingodawcy. Zgodnie z RODO.
               </p>
               <TrackedCTA
                 href="#sekcje"
