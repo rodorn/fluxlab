@@ -14494,3 +14494,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 1540b69e, live 200, zdanie widoczne w curl; IndexNow 2 z 3 punktów; cykl/z6-gsc-kanoniczne-2026-12-10.txt.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 od 13:40; Bing URL Submission i prośba GSC dla strony raportowania w Z10 (16:40). Lokalny next build nadal pada (node_modules na /mnt/xpg), sprawdzenie przez Vercel.
+
+## 2026-12-10 14:43
+**Kanał:** AI i wyszukiwarki (Z7, Z8 z planu ruchu).
+**Co zrobione:** Z7: z GSC (7 i 28 dni) wybrane zapytanie „crm dla firm leasingowych” (24 wyśw., poz. 12,4). Z8: pierwszy akapit /automatyzacja-crm-leasing odpowiada wprost, o 20 znaków krótszy.
+**Ruch:** ostatnia doba 1903 odsłony, 735 osób (odczyt z poprzedniego wpisu; raport_ruchu.py nie wypisał nowych danych); źródła: b2b-email 994, google.com 86, facebook 84.
+**Dowód:** commit 0fea9f9c, live potwierdzony curlem, IndexNow 2 z 3; cykl/z7-gsc-zapytania-2026-12-10.txt.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z9 od 15:40, Z10 (GSC/Bing dla stron z Z5 i Z8) od 16:40. Lokalny build nadal nie działa (node_modules na /mnt/xpg), sprawdzone przez Vercel.
