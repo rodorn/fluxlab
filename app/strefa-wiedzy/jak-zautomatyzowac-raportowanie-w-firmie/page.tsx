@@ -51,9 +51,9 @@ export default function AutomatyzacjaRaportowaniaArticle() {
               Jak zautomatyzować raportowanie w firmie
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Dane leżą w CRM, arkuszach i kampaniach, a ktoś co tydzień skleja
-              je ręcznie. Automatyzacja raportowania daje spójne liczby i raport
-              gotowy wtedy, kiedy jest potrzebny.
+              Ustal jedno źródło każdej liczby, połącz je w jednym miejscu i
+              ustaw wysyłkę raportu o stałej godzinie. Przykład:{" "}
+              <Link href="/automatyzacja-raportowania" className="text-accent hover:underline">automatyzacja raportowania</Link>.
             </p>
           </div>
         </section>
