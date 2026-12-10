@@ -14542,3 +14542,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit de669641, oba linki widoczne w `curl` na produkcji, IndexNow wysłany.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 po 23:40, Z17 od 04:40. Lokalny build dalej niedostępny (node_modules na /mnt/xpg), build robi Vercel.
+
+<!-- WYSLANO 2026-12-10 23:19 -->
+
+## 2026-12-11 00:50
+**Kanał:** pomiar i indeksowanie (Z16).
+**Co zrobione:** Z16: pula GSC 10 próśb na dobę jest wyczerpana (ostatnia próba „limit dnia”), więc 0 próśb, wpis „limit”; IndexNow nie miał nowych zmian.
+**Ruch:** bez nowego pomiaru, ostatni z poprzedniego wpisu (1645 odsłon, 650 osób doba).
+**Dowód:** cykl/z16-indeksowanie-2026-12-10.log.
+**Dla Pawła:** nic.
+**Zostało otwarte:** po 09:00 ponowić prośby GSC dla /strony-www, automatyzacja-obslugi-klienta, ksef-2027-w-malej-firmie, od-czego-zaczac-automatyzacje-obslugi-klienta. Z17 od 04:40.
