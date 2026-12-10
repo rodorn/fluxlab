@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import type { DaneRaportu } from "@/lib/audyt-mail";
 import { podpisZgodny } from "@/lib/audyt-podpis";
 import { wyslijDoKlienta, wyslijKopie, zapiszZgode } from "@/lib/audyt-wyslij";
+import { ladunekZgloszenia, wyslijZgloszenie } from "@/lib/zgloszenie-kolektor";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -16,6 +17,7 @@ export async function POST(request: Request) {
   let email = "";
   let zgoda = false;
   let pytanie = "";
+  let zrodlo: Record<string, string> = {};
   try {
     const body = await request.json();
     dokument = typeof body?.dokument === "string" ? body.dokument : "";
@@ -23,6 +25,10 @@ export async function POST(request: Request) {
     email = typeof body?.email === "string" ? body.email.trim().toLowerCase().slice(0, 320) : "";
     zgoda = body?.zgoda === true;
     pytanie = typeof body?.pytanie === "string" ? body.pytanie.replace(/\s+/g, " ").trim().slice(0, 1000) : "";
+    if (body?.zrodlo && typeof body.zrodlo === "object") {
+      for (const [k, v] of Object.entries(body.zrodlo as Record<string, unknown>))
+        if (typeof v === "string") zrodlo[k] = v.slice(0, 300);
+    }
   } catch {
     return NextResponse.json({ error: "Nieprawidłowe zapytanie." }, { status: 400 });
   }
@@ -81,6 +87,34 @@ export async function POST(request: Request) {
     zrodlo: request.headers.get("referer") ?? undefined,
     pytanie,
   });
+
+  // Zgłoszenie z atrybucją reklamy (utm, gclid) trafia do tej samej tabeli co
+  // formularze kontaktowe, skąd czyta je FluxCRM.
+  await wyslijZgloszenie(
+    ladunekZgloszenia({
+      email,
+      rodzaj_problemu: "audyt-strony",
+      skala: "audyt",
+      preferowany_kontakt: "email",
+      opis: [
+        `Audyt strony: ${dane.domena}`,
+        pytanie && `Pytanie: ${pytanie}`,
+        "Formularz na stronie: /audyt-strony",
+      ]
+        .filter(Boolean)
+        .join("\n"),
+      utm_source: zrodlo.utm_source,
+      utm_medium: zrodlo.utm_medium,
+      utm_campaign: zrodlo.utm_campaign,
+      utm_term: zrodlo.utm_term,
+      utm_content: zrodlo.utm_content,
+      landing_page: zrodlo.landing_page,
+      referrer: zrodlo.referrer,
+      gclid: zrodlo.gclid,
+      gbraid: zrodlo.gbraid,
+      wbraid: zrodlo.wbraid,
+    }),
+  );
 
   return NextResponse.json({ ok: true, zapisanoZgode: zapisano });
 }

@@ -44,7 +44,7 @@ function zgoda(): boolean {
 
 /** gclid/gbraid/wbraid: z adresu wejścia (window.__flKlik z app/layout.tsx),
  *  z bieżącego adresu, a po zgodzie także z ciasteczek Google (GCL.czas.id). */
-function identyfikatoryKlikniecia(): Record<string, string> {
+export function identyfikatoryKlikniecia(): Record<string, string> {
   const wynik: Record<string, string> = {};
   const wejscie =
     (window as { __flKlik?: Record<string, string> }).__flKlik ?? {};

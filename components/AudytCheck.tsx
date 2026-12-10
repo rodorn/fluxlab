@@ -8,6 +8,9 @@ import Przyklady from "@/components/Przyklady";
 import SkanAdresu from "@/components/SkanAdresu";
 import PorownanieZFluxlab from "@/components/PorownanieZFluxlab";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { event as gaEvent, konwersjaAds } from "@/lib/gtag";
+import { readUtm } from "@/lib/zrodlo";
+import { identyfikatoryKlikniecia } from "@/components/PomiarAds";
 import DalejPoWyniku from "@/components/DalejPoWyniku";
 import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 import PopravTo from "@/components/PopravTo";
@@ -595,6 +598,7 @@ export default function AudytCheck() {
           email,
           zgoda,
           pytanie: pytanie.trim(),
+          zrodlo: { ...readUtm(), ...identyfikatoryKlikniecia() },
         }),
       });
       const dane = await res.json().catch(() => null);
@@ -605,6 +609,8 @@ export default function AudytCheck() {
       }
       setMailStan("ok");
       zglosZdarzenie("audyt_raport_na_maila");
+      gaEvent("generate_lead", { oferta: "strona-www", location: location.pathname, lead_type: "audyt-strony" });
+      konwersjaAds("formularz");
       zglosZdarzenie("zapis_email");
       if (pytanie.trim()) zglosZdarzenie("odpowiedz_kwalifikujaca");
     } catch {
