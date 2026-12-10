@@ -33,12 +33,8 @@ export type Ustalenie = {
   fakt: string;
   /** Dlaczego to kosztuje. Bez straszenia, bez procentów wziętych z sufitu. */
   skutek: string;
-  /** Ile kosztuje naprawa tej jednej rzeczy, w złotych. 0 = w pakiecie grupy, uwaga bez kwoty albo osobny produkt. */
+  /** Ile kosztuje naprawa tej jednej rzeczy, w złotych. */
   koszt: number;
-  /** Pakiet, do którego wchodzi ta kontrola (jedna cena za grupę). */
-  grupa?: string;
-  /** Uwaga bez kwoty albo osobny produkt: nie liczy się do sumy. */
-  poza?: "uwaga" | "osobny";
   /** Czy właściciel zrobi to sam bez programisty. */
   samodzielnie: boolean;
   /** Czego potrzebuję, żeby to naprawić. */
@@ -62,109 +58,11 @@ function mb(b: number): string {
     : `${Math.round(b / 1024)} kB`;
 }
 
-
-const UWAGI_BEZ_KWOTY = new Set([
-  "brak_dnssec",
-  "brak_caa",
-  "brak_mta_sts",
-  "brak_dkim",
-  "brak_mx",
-  "domena_wygasa",
-]);
-
-const OSOBNY_PRODUKT = new Set([
-  "formularz_bez_crm",
-  "tylko_telefon_mail",
-  "osobna_wersja_mobilna",
-  "sztywne_szerokosci",
-  "brak_srcset",
-]);
-
-type GrupaCeny = { nazwa: string; baza: number; dodatek: number; maks: number };
-
-const GRUPY: Record<string, GrupaCeny> = {
-  szybkosc: { nazwa: "Szybkość ładowania i zdjęcia", baza: 150, dodatek: 40, maks: 400 },
-  google: { nazwa: "Opis dla Google i udostępniania", baza: 100, dodatek: 20, maks: 250 },
-  bezpieczenstwo: { nazwa: "Bezpieczeństwo i WordPress", baza: 100, dodatek: 20, maks: 250 },
-  dostepnosc: { nazwa: "Dostępność", baza: 100, dodatek: 20, maks: 250 },
-};
-
-const GRUPA_KLUCZA: Record<string, string> = {
-  obrazy_ciezkie: "szybkosc",
-  ciezkie_pliki: "szybkosc",
-  obrazy_stary_format: "szybkosc",
-  obrazy_bez_wymiarow: "szybkosc",
-  brak_lazy_dalszych: "szybkosc",
-  skrypty_blokujace: "szybkosc",
-  waga_js: "szybkosc",
-  zewnetrzne_skrypty: "szybkosc",
-  kompresja_zasobow: "szybkosc",
-  fonty_bez_display: "szybkosc",
-  brak_cache: "szybkosc",
-  wolny_serwer: "szybkosc",
-  wolno_na_komorce: "szybkosc",
-  brak_danych: "google",
-  brak_og: "google",
-  og_niepelne: "google",
-  og_obraz: "google",
-  brak_h1: "google",
-  h1_duplikat: "google",
-  dlugi_tytul: "google",
-  zly_opis: "google",
-  brak_canonical: "google",
-  dwie_wersje: "google",
-  brak_mapy: "google",
-  mapa_niewskazana: "google",
-  poza_mapa: "google",
-  robots_blokuje_mape: "google",
-  brak_nip: "google",
-  brak_favicony: "google",
-  obrazy_bez_alt: "google",
-  hreflang_bledy: "google",
-  jsonld_blad: "google",
-  malo_tresci: "google",
-  naglowki_bezpieczenstwa: "bezpieczenstwo",
-  brak_hsts: "bezpieczenstwo",
-  ciasteczka_bez_flag: "bezpieczenstwo",
-  wersja_widoczna: "bezpieczenstwo",
-  blank_bez_noopener: "bezpieczenstwo",
-  przestarzale_technologie: "bezpieczenstwo",
-  odsloniete_pliki: "bezpieczenstwo",
-  listowanie_katalogow: "bezpieczenstwo",
-  stary_wordpress: "bezpieczenstwo",
-  stare_jquery: "bezpieczenstwo",
-  wp_uzytkownicy: "bezpieczenstwo",
-  wp_xmlrpc: "bezpieczenstwo",
-  pola_bez_etykiety: "dostepnosc",
-  bez_nazwy: "dostepnosc",
-  linki_ogolne: "dostepnosc",
-  iframe_bez_title: "dostepnosc",
-  niski_kontrast: "dostepnosc",
-  kursor: "dostepnosc",
-  tabindex_dodatni: "dostepnosc",
-  duplikaty_id: "dostepnosc",
-};
-
-/** Zamienia koszty drobnych kontroli na pakiety po obszarze; domenowe uwagi i przebudowy zostają bez kwoty w sumie. */
-export function przypiszPakiet(x: Ustalenie): Ustalenie {
-  if (UWAGI_BEZ_KWOTY.has(x.klucz)) {
-    x.poza = "uwaga";
-    x.koszt = 0;
-  } else if (OSOBNY_PRODUKT.has(x.klucz)) {
-    x.poza = "osobny";
-    x.koszt = 0;
-  } else if (x.koszt > 0 && GRUPA_KLUCZA[x.klucz]) {
-    x.grupa = GRUPA_KLUCZA[x.klucz];
-    x.koszt = 0;
-  }
-  return x;
-}
-
 /** Znalezisko wspólnej kontroli jako ustalenie z opisem z katalogu. */
 export function zZnaleziska(z: Znalezisko): Ustalenie | null {
   const k = KATALOG[z.klucz];
   if (!k) return null;
-  return przypiszPakiet({
+  return {
     klucz: z.klucz,
     obszar: k.obszar,
     waga: k.waga,
@@ -175,7 +73,7 @@ export function zZnaleziska(z: Znalezisko): Ustalenie | null {
     samodzielnie: false,
     dostep: k.dostep,
     zysk: zyskZaNaprawe(z.klucz, k.obszar),
-  });
+  };
 }
 
 /** Wspólna kontrola, którą pomijamy, gdy to samo mówi już ustalenie z listy. */
@@ -1018,10 +916,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
   }
 
   const kolejnosc: Record<Waga, number> = { krytyczne: 0, wazne: 1, drobne: 2 };
-  for (const x of u) {
-    x.zysk ??= zyskZaNaprawe(x.klucz, x.obszar);
-    przypiszPakiet(x);
-  }
+  for (const x of u) x.zysk ??= zyskZaNaprawe(x.klucz, x.obszar);
   return u.sort(
     (a, b) => kolejnosc[a.waga] - kolejnosc[b.waga] || b.koszt - a.koszt,
   );
@@ -1046,41 +941,30 @@ export type Wycena = {
  * klienta tego, co faktycznie oszczędzam.
  */
 export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
-  const wGrupie = new Map<string, Ustalenie[]>();
-  for (const x of ustalenia) {
-    if (!x.grupa) continue;
-    wGrupie.set(x.grupa, [...(wGrupie.get(x.grupa) ?? []), x]);
-  }
-  const pozycje: { cena: number; waga: Waga }[] = [];
-  for (const [g, lista] of wGrupie) {
-    const c = GRUPY[g];
-    const cena = Math.min(c.maks, c.baza + (lista.length - 1) * c.dodatek);
-    pozycje.push({
-      cena,
-      waga: lista.some((x) => x.waga === "krytyczne") ? "krytyczne" : "drobne",
-    });
-  }
-  for (const x of ustalenia) {
-    if (x.koszt > 0) pozycje.push({ cena: x.koszt, waga: x.waga });
-  }
-  const osobno = pozycje.reduce((s, x) => s + x.cena, 0);
+  const platne = ustalenia.filter((x) => x.koszt > 0);
+  const osobno = platne.reduce((s, x) => s + x.koszt, 0);
   if (!osobno)
     return { osobno: 0, pakiet: 0, rabat: 0, pilne: 0, dniRobocze: 0 };
 
   const mnoznik =
-    pozycje.length >= 5 ? 0.75 : pozycje.length >= 3 ? 0.85 : 1;
+    platne.length >= 8
+      ? 0.65
+      : platne.length >= 5
+        ? 0.75
+        : platne.length >= 3
+          ? 0.85
+          : 1;
   const pakiet = Math.max(150, Math.round((osobno * mnoznik) / 10) * 10);
-  const pilne = pozycje
+  const pilne = platne
     .filter((x) => x.waga === "krytyczne")
-    .reduce((s, x) => s + x.cena, 0);
-  const liczba = ustalenia.filter((x) => x.koszt > 0 || x.grupa).length;
+    .reduce((s, x) => s + x.koszt, 0);
 
   return {
     osobno,
     pakiet,
-    rabat: Math.max(0, osobno - pakiet),
+    rabat: osobno - pakiet,
     pilne: pilne ? Math.max(150, Math.round((pilne * 0.9) / 10) * 10) : 0,
-    dniRobocze: Math.max(1, Math.ceil(liczba / 4)),
+    dniRobocze: Math.max(1, Math.ceil(platne.length / 3)),
   };
 }
 
