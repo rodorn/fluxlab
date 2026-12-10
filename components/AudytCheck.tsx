@@ -779,7 +779,7 @@ export default function AudytCheck() {
                 <div className="mt-5 rounded-xl border border-accent/40 bg-accent/5 p-4 text-center sm:text-left">
                   <p className="text-sm font-semibold text-gray-700 dark:text-gray-300">
                     Naprawa wszystkiego:{" "}
-                    <span className="text-2xl font-extrabold text-gray-900 dark:text-white">
+                    <span className="whitespace-nowrap text-2xl font-extrabold text-gray-900 dark:text-white">
                       {wynik.wycena.pakiet} zł
                     </span>{" "}
                     netto
