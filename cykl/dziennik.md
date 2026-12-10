@@ -14454,3 +14454,10 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** GSC 1-7.12: 48 kliknięć, 2970 wyświetleń, CTR 1,6%, pozycja 13,8 (fluxlab 14/25; „kalkulator mały zus plus 2027" 47 wyświetleń, „numer ksef w przelewie" 29, „gutschrift" 31); Resend 5 delivered; Zoho 9 przychodzących bez odpowiedzi na outreach; cykl/plan-ruchu.md (Z18 =>).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3/Z10/Z17 bez efektu do oceny (0 form_start z reklam od zmiany, demo 3 odsłony); LinkedIn i X 3 doby po 0 ludzi, rekomendacja dla strategii: mniej godzin; strona Indeksowanie w GSC czytana tylko częściowo (105 „alternatywna z kanonicznym"); Z16 po 09:00.
+<!-- WYSLANO 2026-12-10 05:14 -->
+
+## Strategia dobowa 2026-12-10
+**Wynik doby (pomiar-kanalow, 06:15):** 24 h 87 ludzi (wczoraj 82), 7 dni 602 (592). Źródła 24 h: bez odsyłacza 40, Facebook 14, google-ads 11, Google 9, b2b 9, Bing 3. Lejek 7 dni: ok. 2 900 sesji → 9 form_start → 2 zapytania. GSC 1-7.12: 48 kliknięć, 2 970 wyświetleń, CTR 1,6%, poz. 13,8. LinkedIn i X: 3. doba po 0 ludzi, bez godzin.
+**Trzy najważniejsze zadania na dziś:** Z2 (09:10, powtórka indeksowania GSC po resecie limitu), Z6 (12:40, wyjaśnienie 105 stron „alternatywna z kanonicznym”), Z9 (15:40, formularz /kontakt na 390 px, wąskie gardło lejka).
+**Plan:** 17 zadań (cykl/plan-ruchu.md), hamulec budżetu „wstrzymaj” uwzględniony: jedna zmiana na zadanie, bez subagentów.
+**Dla Pawła:** nic (Z12 może założyć kartę decyzji o wyłączeniu kampanii google-ads, jeśli po zmianach nadal 0 form_start).
