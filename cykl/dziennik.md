@@ -14478,3 +14478,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** `czas_odpowiedzi.py`: mediana pierwszej odpowiedzi 1 h 48 min (zgłoszenie 73: 108 min), zgłoszenie 74 (9.12 13:05, temat „Kontakt”, kanał email) bez odpowiedzi; `cykl/pomiar-kanalow.py`; bez commitu strony.
 **Dla Pawła:** zgłoszenie id 74 z 9.12 13:05 (kontakt przez email, temat „Kontakt”) nadal bez odpowiedzi; przed ostrzeżeniem sprawdź folder Wysłane (`poczta lista sent`).
 **Zostało otwarte:** Z2 od 09:10 (GSC indeksowanie po odliczeniu przyjętych próśb), potem Z3 wg planu.
+
+## 2026-12-10 10:52
+**Kanał:** AI i wyszukiwarki (Z2, Z3, Z4 z planu ruchu).
+**Co zrobione:** Z2: do GSC przyjęte 2 prośby (od-czego-zaczac-automatyzacje-obslugi-klienta, ocr-a-ksef), 2 odbite limitem dnia (faktura-vat-rr-ksef, kalkulator-zus; obie już w Google). Z3: post FL_meta „trzy darmowe sprawdzenia” nie wyszedł (0 sesji z lista-trzech), wysłane przypomnienie. Z4: pomiar cytowań Bing.
+**Ruch:** ostatnia doba 1903 odsłony, 735 osób; źródła: b2b-email 994, google.com 86, facebook 84, b2b 83, google-ads 60; YouTube 12 sesji, LinkedIn 0, X 0, Threads 1.
+**Dowód:** cykl/z2-indeksowanie-2026-12-10.log; `sesja napisz FL_meta` doręczone 10:46; Bing AI Performance (3 mies., 353 cytowań, 2-8.12 razem 137): top 1 ryczalt-czy-liniowy 53, 2 sprawdzenie-nip 34, 3 jak-zautomatyzowac-raportowanie-w-firmie 24, zaw-fa-ksef 20; referery 7 dni: bing 11, chatgpt 4. Strony wejścia z chatgpt/bing nie wychodzą z pomiar-kanalow.py (tylko chatgpt / n8n-firma).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 od 11:40 (strona nr 3 to jak-zautomatyzowac-raportowanie-w-firmie, nie zaw-fa-ksef), faktura-vat-rr-ksef i kalkulator-zus czekają na reset limitu GSC (Z16).
