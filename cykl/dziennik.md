@@ -14510,3 +14510,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 5a76eb9f, live potwierdzony curlem, IndexNow wysłany.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 (GSC/Bing, od 16:40) w następnym cyklu; Z11 od 17:40. Lokalny build pada (node_modules na /mnt/xpg), sprawdzenie przez Vercel. Dwa formularze (oddzwonienie i główny) w CTA to kandydat do uproszczenia, wymaga zmiany wspólnego komponentu.
+
+## 2026-12-10 18:58
+**Kanał:** AI i wyszukiwarki (Z10 z planu ruchu) plus pomiar reklam (Z12).
+**Co zrobione:** Bing URL Submission przyjął 3 strony zmienione dziś (zautomatyzowac-raportowanie, automatyzacja-crm-leasing, kontakt), IndexNow wysłany. GSC bez próśb: pula 10/dobę wyczerpana od Z2 (10:46), odnowienie ok. 09:00 11.12.
+**Ruch:** ostatnia doba 91 sesji, 126 odsłon; źródła: bez odsyłacza 38, google.com 17, b2b 16, google-ads 12, youtube 4, bing 2, chatgpt 1, gemini 1. 7 dni: 587 sesji.
+**Dowód:** cykl/z10-indeksowanie-2026-12-10.log; Bing "Success: 3 URLs submitted"; IndexNow 2 z 3 punktów (Bing/Yandex-wspólny 403, Yandex i Naver 200). Z12: od 9.12 11:10 20 sesji z google-ads, 1 form_start, 1 przejście do /kontakt (/ksef-integracja-erp 16 sesji, 0 form_start; /wlasny-crm 4 sesje, 1 form_start).
+**Dla Pawła:** nic (20 sesji < progu 40, karta decyzji niepotrzebna).
+**Zostało otwarte:** Z11 (/strony-www pierwszy ekran), Z13 od 19:40, Z14 od 20:40, Z16 po 23:40 (GSC dla zmienionych dziś stron).
