@@ -14518,3 +14518,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z10-indeksowanie-2026-12-10.log; Bing "Success: 3 URLs submitted"; IndexNow 2 z 3 punktów (Bing/Yandex-wspólny 403, Yandex i Naver 200). Z12: od 9.12 11:10 20 sesji z google-ads, 1 form_start, 1 przejście do /kontakt (/ksef-integracja-erp 16 sesji, 0 form_start; /wlasny-crm 4 sesje, 1 form_start).
 **Dla Pawła:** nic (20 sesji < progu 40, karta decyzji niepotrzebna).
 **Zostało otwarte:** Z11 (/strony-www pierwszy ekran), Z13 od 19:40, Z14 od 20:40, Z16 po 23:40 (GSC dla zmienionych dziś stron).
+
+## 2026-12-10 20:52
+**Kanał:** widoczność i konwersja (Z11 z planu ruchu, /strony-www).
+**Co zrobione:** Pierwszy ekran /strony-www na 390 px już zawiera CTA i formularz; skrócono hero (usunięty dubel "Odpisujemy w godzinę" przy "Oddzwaniamy w 2 godziny", krótszy akapit o terminach).
+**Ruch:** ostatnia doba 91 sesji, 126 odsłon (pomiar z 18:58); /strony-www 36 odsłon/7 dni, mediana 32 s, 22 z 36 bez kliknięcia, 25% dochodzi do 50% strony.
+**Dowód:** commit e654695e, zmiana widoczna na produkcji; 16248 → 16066 znaków; telefon-test 200, 0 błędów konsoli.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 od 19:40 i Z14 od 20:40 (otwarte w planie), Z16 po 23:40. Lokalny build dalej pada (node_modules na /mnt/xpg), spojnosc.mjs ma stare ostrzeżenia o wartościach spoza skali.
