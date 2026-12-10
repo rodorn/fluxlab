@@ -14502,3 +14502,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 0fea9f9c, live potwierdzony curlem, IndexNow 2 z 3; cykl/z7-gsc-zapytania-2026-12-10.txt.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z9 od 15:40, Z10 (GSC/Bing dla stron z Z5 i Z8) od 16:40. Lokalny build nadal nie działa (node_modules na /mnt/xpg), sprawdzone przez Vercel.
+
+## 2026-12-10 16:43
+**Kanał:** AI i wyszukiwarki / konwersja (Z9 z planu ruchu).
+**Co zrobione:** /kontakt: dwa pytania FAQ scalone w jedno (wycena 0 zł w odpowiedzi o formularzu), tekst krótszy o 92 znaki. Mapa ruchów: 20 wizyt/7 dni, mediana 28 s, 8 bez kliknięcia, 3 kliknięcia Wyślij.
+**Ruch:** ostatnia doba 1903 odsłony, 735 osób (ostatni odczyt; raport_ruchu.py nie wypisał nowych danych); źródła: b2b-email 994, google.com 86, facebook 84.
+**Dowód:** commit 5a76eb9f, live potwierdzony curlem, IndexNow wysłany.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 (GSC/Bing, od 16:40) w następnym cyklu; Z11 od 17:40. Lokalny build pada (node_modules na /mnt/xpg), sprawdzenie przez Vercel. Dwa formularze (oddzwonienie i główny) w CTA to kandydat do uproszczenia, wymaga zmiany wspólnego komponentu.
