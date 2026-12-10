@@ -14526,3 +14526,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit e654695e, zmiana widoczna na produkcji; 16248 → 16066 znaków; telefon-test 200, 0 błędów konsoli.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13 od 19:40 i Z14 od 20:40 (otwarte w planie), Z16 po 23:40. Lokalny build dalej pada (node_modules na /mnt/xpg), spojnosc.mjs ma stare ostrzeżenia o wartościach spoza skali.
+
+## 2026-12-10 20:56
+**Kanał:** FB/Meta (Z13) i kontrola techniczna (Z14).
+**Co zrobione:** Do FL_meta poszło zlecenie tematu na weekend: koszt ręcznej obsługi leadów (12 sesji z Facebooka w 7 dni, drugi adres po /narzedzia, nie dubluje rolek z 10.12). Kontrola techniczna: 22 adresy zwracają 200 (10+ najczęstszych, strony zmienione dziś, /sitemap.xml z poprawnym lastmod, /llms.txt).
+**Ruch:** ostatnia doba 91 sesji, 126 odsłon (pomiar z 18:58); Facebook 7 dni: /narzedzia 21 sesji, /koszt-recznej-obslugi-leadow 12, /wlasny-crm 7, /sprawdz-kontrahenta 7.
+**Dowód:** "Doręczono do FL_meta (20:50)", adres z utm_source=facebook&utm_campaign=weekend-leady; curl 200 dla wszystkich.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 21:40, Z16 po 23:40, Z17 od 04:40 (sprawdzić, czy FL_meta opublikowała post). Brak listy 404 z 24 h: kolektor nie loguje statusów, a `vercel logs` wymaga `vercel link` (nie wykonywano).
