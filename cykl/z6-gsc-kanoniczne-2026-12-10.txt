@@ -1,0 +1,9 @@
+Z6 10.12.2026. Grupa „Alternatywna strona z poprawnym tagiem kanonicznym” (105, wcześniej 117 w raporcie z 29.11).
+Lista przykładów z GSC nie została odczytana ponownie (raport Indeksowanie czytany tylko częściowo); typy oparte na odczycie z 29.11 (cykl/z1-indeksowanie-2026-11-29.txt) i sprawdzone dziś curl.
+
+typ adresu | szac. liczba | dziś
+stary host mta-sts.fluxlab.pl (n8n, automatyzacja-ai, ...) | większość grupy | 301 na fluxlab.pl (curl: /n8n, /automatyzacja-ai)
+adresy z parametrem utm_/forma= (np. /kontakt?forma=meet&utm_source=produkty) | pojedyncze | 200, canonical na /kontakt
+stare adresy z przekierowaniem (www, http) | w grupie „przekierowanie” (53) | 308 na https://fluxlab.pl
+
+Wyświetlenia: żaden z przykładów z 29.11 nie jest stroną z ruchem z Google (mta-sts to stary host, utm kanonizuje do /kontakt). Wniosek: grupa to norma, bez działania w kodzie.

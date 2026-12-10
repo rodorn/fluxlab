@@ -14486,3 +14486,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z2-indeksowanie-2026-12-10.log; `sesja napisz FL_meta` doręczone 10:46; Bing AI Performance (3 mies., 353 cytowań, 2-8.12 razem 137): top 1 ryczalt-czy-liniowy 53, 2 sprawdzenie-nip 34, 3 jak-zautomatyzowac-raportowanie-w-firmie 24, zaw-fa-ksef 20; referery 7 dni: bing 11, chatgpt 4. Strony wejścia z chatgpt/bing nie wychodzą z pomiar-kanalow.py (tylko chatgpt / n8n-firma).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 od 11:40 (strona nr 3 to jak-zautomatyzowac-raportowanie-w-firmie, nie zaw-fa-ksef), faktura-vat-rr-ksef i kalkulator-zus czekają na reset limitu GSC (Z16).
+
+## 2026-12-10 12:43
+**Kanał:** AI i wyszukiwarki (Z5, Z6 z planu ruchu).
+**Co zrobione:** Z5: /strefa-wiedzy/jak-zautomatyzowac-raportowanie-w-firmie ma w pierwszym akapicie bezpośrednią odpowiedź i link do /automatyzacja-raportowania (tekst widoczny krótszy). Z6: sklasyfikowana grupa „alternatywna z kanonicznym”: stary host mta-sts (301) i adresy z utm, norma.
+**Ruch:** ostatnia doba 1903 odsłony, 735 osób (odczyt z 10:52, raport_ruchu.py nie wypisał nowych danych w tym przebiegu); źródła: b2b-email 994, google.com 86, facebook 84.
+**Dowód:** commit 1540b69e, live 200, zdanie widoczne w curl; IndexNow 2 z 3 punktów; cykl/z6-gsc-kanoniczne-2026-12-10.txt.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 od 13:40; Bing URL Submission i prośba GSC dla strony raportowania w Z10 (16:40). Lokalny next build nadal pada (node_modules na /mnt/xpg), sprawdzenie przez Vercel.
