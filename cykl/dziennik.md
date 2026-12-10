@@ -14469,3 +14469,12 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** raport_ruchu.py 06:44; bez commitu.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 od 07:40, potem Z2 od 09:10 (po odliczeniu przyjętych próśb GSC od 10/dobę).
+<!-- WYSLANO 2026-12-10 07:04 -->
+
+## 2026-12-10 08:50
+**Kanał:** brak (zadanie pomiarowe Z1 z planu, ochrona leadów).
+**Co zrobione:** Z1 rozliczone: w ostatnich 24 h 2 zgłoszenia z formularza (9.12 12:59 i 13:05), od 13:05 żadnego nowego; Resend 24 h: 5 wysłanych, 5 delivered, 0 suppressed, 0 bounced.
+**Ruch:** ostatnia doba 1564 odsłony, 590 osób; lejek 7 dni: 2938 sesji, 9 form_start, 2 zapytania.
+**Dowód:** `czas_odpowiedzi.py`: mediana pierwszej odpowiedzi 1 h 48 min (zgłoszenie 73: 108 min), zgłoszenie 74 (9.12 13:05, temat „Kontakt”, kanał email) bez odpowiedzi; `cykl/pomiar-kanalow.py`; bez commitu strony.
+**Dla Pawła:** zgłoszenie id 74 z 9.12 13:05 (kontakt przez email, temat „Kontakt”) nadal bez odpowiedzi; przed ostrzeżeniem sprawdź folder Wysłane (`poczta lista sent`).
+**Zostało otwarte:** Z2 od 09:10 (GSC indeksowanie po odliczeniu przyjętych próśb), potem Z3 wg planu.
