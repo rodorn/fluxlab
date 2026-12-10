@@ -141,16 +141,13 @@ export default function StronyWww() {
                 </span>
               </a>
               <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed animate-fade-up-3">
-                Nowa strona od zera albo poprawki w istniejącej. Prosta strona
-                w 3 dni, firmowa w 5 dni, sklep w 7 dni.
+                Nowa strona albo poprawki w istniejącej. Prosta w 3 dni,
+                firmowa w 5, sklep w 7.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
                 <a href="#kontakt" className="btn-primary">
                   Napisz do nas
                 </a>
-                <span className="text-sm text-gray-600 dark:text-gray-400">
-                  Odpisujemy w godzinę, z ceną i terminem.
-                </span>
               </div>
               <FormularzKrotki formId="krotki_web" />
             </div>
