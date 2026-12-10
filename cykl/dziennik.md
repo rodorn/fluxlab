@@ -14446,3 +14446,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md (Z17 =>), wynik `ruchy --dni 2 --sciezka /demo/rezerwacje-wycieczek`.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 po 09:00 (limit GSC), Z18 od 04:40; do Z18 sprawdzić, czy demo ma więcej odsłon w danych serwerowych niż w zapisie ruchów.
+
+## 2026-12-10 04:55
+**Kanał:** pomiar (widoczność, wszystkie kanały).
+**Co zrobione:** Z18: pomiar poranka i ocena kanałów, bez zmian w kodzie.
+**Ruch:** raport_ruchu: 1548 odsłon, 581 osób (b2b-email 679, facebook 98+56, google 69, google-ads 59); po odsiewie pomiar-kanalow: 24 h 87 osób/122 odsłon, 7 dni 603 osoby/829 odsłon (bez odsyłacza 334, b2b 80, google-ads 61, google 51, facebook 60). Lejek 7 dni: 2900 sesji, 9 form_start, 2 zapytania. LinkedIn 0 i X 0 sesji w 7 dni, Threads 13, YouTube 65 sesji.
+**Dowód:** GSC 1-7.12: 48 kliknięć, 2970 wyświetleń, CTR 1,6%, pozycja 13,8 (fluxlab 14/25; „kalkulator mały zus plus 2027" 47 wyświetleń, „numer ksef w przelewie" 29, „gutschrift" 31); Resend 5 delivered; Zoho 9 przychodzących bez odpowiedzi na outreach; cykl/plan-ruchu.md (Z18 =>).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3/Z10/Z17 bez efektu do oceny (0 form_start z reklam od zmiany, demo 3 odsłony); LinkedIn i X 3 doby po 0 ludzi, rekomendacja dla strategii: mniej godzin; strona Indeksowanie w GSC czytana tylko częściowo (105 „alternatywna z kanonicznym"); Z16 po 09:00.
