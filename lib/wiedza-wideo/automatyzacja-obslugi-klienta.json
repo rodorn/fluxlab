@@ -42,6 +42,12 @@
         "dostępność",
         "dojazd",
         "procedura reklamacji"
+      ],
+      "linki": [
+        {
+          "tekst": "Od czego zacząć automatyzację obsługi klienta: wersja krótka",
+          "href": "/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta"
+        }
       ]
     },
     {

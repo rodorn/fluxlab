@@ -130,6 +130,12 @@
         "ustal, kto i jak często sprawdza faktury przychodzące,",
         "pobierz certyfikat KSeF na wypadek pracy offline,",
         "zdecyduj, czy wystawiasz w bezpłatnej aplikacji ministerstwa, czy w swoim programie."
+      ],
+      "linki": [
+        {
+          "tekst": "OCR a KSeF: kiedy skan faktury nadal się przydaje",
+          "href": "/strefa-wiedzy/ocr-a-ksef"
+        }
       ]
     }
   ],
