@@ -13,11 +13,11 @@ import { WYCENA_RAPORTOWANIE } from "@/lib/wycena";
 export const metadata: Metadata = {
   title: "Automatyzacja raportowania i danych w firmie | Fluxlab",
   description:
-    "Automatyzacja podatków i raportów: zestawienia sprzedaży i faktur przychodzą same o stałej porze. Jedno źródło od 790 zł.",
+    "Automatyzacja raportowania: zestawienia sprzedaży i faktur same o stałej porze. Jedno źródło od 790 zł.",
   openGraph: {
     title: "Automatyzacja raportowania i danych w firmie | Fluxlab",
     description:
-      "Automatyzacja podatków i raportów: zestawienia sprzedaży i faktur przychodzą same o stałej porze. Jedno źródło od 790 zł.",
+      "Automatyzacja raportowania: zestawienia sprzedaży i faktur same o stałej porze. Jedno źródło od 790 zł.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -118,7 +118,7 @@ export default function AutomatyzacjaRaportowania() {
                 content: (
                   <section className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-8">Co automatyzujemy</h2>
+                      <h2 className="h2-sekcji mb-8">Co obejmuje automatyzacja raportowania</h2>
                       <ul className="grid gap-4">
                         {useCases.map((item) => (
                           <li
@@ -201,7 +201,7 @@ export default function AutomatyzacjaRaportowania() {
             "@type": "Service",
             name: "Automatyzacja raportowania",
             description:
-              "Automatyzacja podatków i raportów: zestawienia sprzedaży i faktur przychodzą same o stałej porze. Jedno źródło od 790 zł.",
+              "Automatyzacja raportowania: zestawienia sprzedaży i faktur same o stałej porze. Jedno źródło od 790 zł.",
             provider: { "@id": "https://fluxlab.pl/#organization" },
             areaServed: { "@type": "Country", name: "Polska" },
             serviceType: "Automatyzacja procesów biznesowych",

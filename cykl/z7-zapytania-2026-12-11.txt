@@ -1,0 +1,5 @@
+Z7 GSC, 2026-12-11 (okres 7 dni: 3-9.12, 28 dni: 12.11-9.12). Filtr: >=20 wyśw., pozycja 8-30, bez kalkulator-zus, automatyzacja-pipedrive, adresy-do-edoreczen, faktura-vat-rr-ksef, gutschrift-ksef.
+1. automatyzacja raportowania | 28 dni: 64 wyśw., 0 klik., poz. 14,9 | strona /automatyzacja-raportowania
+2. asystent ai dla firmy | 28 dni: 65 wyśw., 0 klik., poz. 29,0 | strona /asystent-ai-na-stronie
+3. crm dla firm leasingowych | 28 dni: 23 wyśw., 0 klik., poz. 12,7 | strona /automatyzacja-crm-leasing
+(7 dni: tylko "automatyzacje, które przyspieszają obsługę klienta" 21 wyśw. poz. 28,5, brak strony o tej frazie; pominięte: gutschrift 76 wyśw. poz. 8,7 to gutschrift-ksef, pipedrive co to to automatyzacja-pipedrive)
