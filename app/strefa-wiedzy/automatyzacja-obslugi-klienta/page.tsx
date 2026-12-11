@@ -23,6 +23,7 @@ export default function Page() {
         href: "/czat-ai-na-strone",
         przycisk: "Zobacz demo czatu",
         kup: "lead-czat",
+        wczesnie: true,
       }}
     />
   );
