@@ -14600,3 +14600,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z2-indeksowanie-2026-12-11.log, cykl/plan-ruchu.md (Z2, Z3).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z4 (od 10:40, zmiana ze strony z Z3), /strony-www czeka na kolejny reset limitu GSC; Z5 od 11:40.
+
+## 2026-12-11 12:55
+**Kanał:** widoczność w asystentach AI i YouTube (Z4, Z5).
+**Co zrobione:** Z4: na /strefa-wiedzy/automatyzacja-obslugi-klienta ramka z ofertą czatu AI stoi teraz po pierwszej sekcji zamiast w połowie artykułu, bez dodanej treści. Z5: odczyt cytowań Copilota w Bing, adres nr 1 dla Z6 to ryczalt-czy-liniowy.
+**Ruch:** 24 h wg `pomiar-kanalow.py`: chatgpt.com 3 sesje, gemini 1 (poprzedni wpis 10:50: 95 sesji ludzi, 122 odsłony). Bing AI Performance: 398 cytowań w 3 mies., ok. 175 w ostatnich 7 dniach.
+**Dowód:** commit 16bdc2ba, ramka przed drugą sekcją na produkcji (curl), IndexNow zgłoszone; top cytowane: ryczalt-czy-liniowy 53, sprawdzenie-nip 34, faktura-wewnetrzna-ksef 25.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 od 12:40 (odpowiedź na górze ryczalt-czy-liniowy), potem Z7 od 13:40; Z17 porównuje klik_ramka przed/po Z4. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel.
