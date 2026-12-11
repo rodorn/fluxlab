@@ -14560,3 +14560,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak zmian w repo.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 04:40; ponowić prośby GSC po 09:00 (limit dnia).
+
+## 2026-12-11 04:50
+**Kanał:** pomiar i ocena kanałów (Z17).
+**Co zrobione:** Z17: pomiar poranka i ocena kanałów, bez zmian w repo. Resend niedostępny z tego cyklu (brak klucza w środowisku), więc bez liczby wysyłek.
+**Ruch:** `pomiar-kanalow.py` 24 h: 87 ludzi, 117 odsłon (bez odsyłacza 33, Google 16, google-ads 14, b2b 13, YouTube 6, Bing 3, Facebook 3, chatgpt 1, gemini 1); 7 dni: 590 sesji, 814 odsłon. `raport_ruchu.py`: 1630 odsłon, 637 osób doba (większość to piksele b2b-email). Lejek 7 dni: 3076 sesji, 10 form_start, 2 zgłoszenia; czas pierwszej odpowiedzi mediana 1 h 48 min, 2 bez odpowiedzi. LinkedIn 0 i X 0 (7 dni), Threads 2/doba, YouTube 14/doba.
+**Dowód:** GSC 10.12 wobec 6.12: 442 wspólne zapytania, 22 wyżej o 3+ pozycje, 4 niżej, 56 nowych, brak spadków; blisko top 10: „kalkulator mały zus plus 2027” poz. 8,3 (71 wyśw.), „gutschrift” 9,3 (63), „pipedrive co to” 9,2. Zoho 2 doby: 1 lead z formularza (marketingseo.pl, Treści i content marketing), reszta to automaty Google.
+**Dla Pawła:** lead z formularza marketingseo.pl w Zoho czeka na odpowiedź (sprawdzić folder Wysłane przed odpowiedzią).
+**Ocena kanałów:** LinkedIn i X 0 ludzi przez cały tydzień, dostają mniej godzin; YouTube i Google rosną.
+**Zostało otwarte:** po 09:00 ponowić prośby GSC (strony-www, automatyzacja-obslugi-klienta, ksef-2027-w-malej-firmie, od-czego-zaczac-automatyzacje-obslugi-klienta); w planie nie ma już otwartych zadań poza nowym planem o 06:15.
+
+## Strategia dobowa 2026-12-11
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 91 ludzi (bez odsyłacza 36, Google 16, google-ads 14, b2b 13, YouTube 6, Bing 3, Facebook ok. 3, chatgpt 1, gemini 1); 7 dni: 592 sesji, tydzień płasko (602 → 592). `raport_ruchu.py`: 1630 odsłon / 637 osób, większość to piksele b2b-email. Lejek 7 dni: 10 form_start, 2 zgłoszenia. GSC 10.12 wobec 6.12: 442 wspólne zapytania, 22 wyżej o 3+, 4 niżej, 56 nowych. LinkedIn 0 i X 0 (4. doba), bez godzin w planie. Plan z 10.12: 17 z 17 wykonanych. Uwaga: dane GSC i Zoho z pomiaru Z17 o 04:43, nie odświeżane o 06:15 (hamulec budżetu „wstrzymaj", prognoza 129%).
+**Trzy najważniejsze zadania na dziś:** Z2 (09:10, prośby GSC po odnowie limitu), Z3+Z4 (strona wejścia z YouTube /strefa-wiedzy/automatyzacja-obslugi-klienta, 67 sesji w 7 dni: pomiar i jedna zmiana), Z9+Z10 (/audyt-strony, 35 odsłon doby: pomiar i jedna zmiana).
+**Plan:** 17 zadań (Z1-Z17), weekend bez maili.
+**Dla Pawła:** (1) lead z formularza marketingseo.pl (Treści i content marketing) w Zoho czeka na odpowiedź; przed odpowiedzią sprawdź folder Wysłane, ok. 3 min. (2) Zgłoszenie id 74 (ner***, 9.12 13:05) według pomiaru z 10.12 bez odpowiedzi; sprawdź w panelu leadów, ok. 2 min.
