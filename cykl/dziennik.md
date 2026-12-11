@@ -14576,3 +14576,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z2 (09:10, prośby GSC po odnowie limitu), Z3+Z4 (strona wejścia z YouTube /strefa-wiedzy/automatyzacja-obslugi-klienta, 67 sesji w 7 dni: pomiar i jedna zmiana), Z9+Z10 (/audyt-strony, 35 odsłon doby: pomiar i jedna zmiana).
 **Plan:** 17 zadań (Z1-Z17), weekend bez maili.
 **Dla Pawła:** (1) lead z formularza marketingseo.pl (Treści i content marketing) w Zoho czeka na odpowiedź; przed odpowiedzią sprawdź folder Wysłane, ok. 3 min. (2) Zgłoszenie id 74 (ner***, 9.12 13:05) według pomiaru z 10.12 bez odpowiedzi; sprawdź w panelu leadów, ok. 2 min.
+
+## 2026-12-11 06:43
+**Kanał:** brak (cykl wykonawczy, żadne zadanie planu jeszcze nie odblokowane).
+**Co zrobione:** nic nie dowieziono: plan z 06:16 jest świeży, ale każde otwarte zadanie (Z1-Z17) ma „nie wcześniej niż" później niż 06:43 (najwcześniejsze Z1 o 07:40), więc wykonanie ich teraz złamałoby warunki planu (limit GSC, pomiary doby).
+**Ruch:** ostatnia doba 1672 odsłony, 649 osób; źródła: b2b-email 914, b2b 128, www.google.com 108, www.facebook.com 64, google-ads 48; YouTube 14 sesji (71 w 7 dni); LinkedIn 0, X 0.
+**Dowód:** brak zmian w kodzie, brak commita.
+**Dla Pawła:** bez zmian względem strategii dobowej 11.12 (lead marketingseo.pl w Zoho, zgłoszenie id 74).
+**Zostało otwarte:** Z1-Z17 wszystkie otwarte; następny cykl bierze Z1 (od 07:40).
