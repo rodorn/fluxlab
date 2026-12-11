@@ -14608,3 +14608,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 16bdc2ba, ramka przed drugą sekcją na produkcji (curl), IndexNow zgłoszone; top cytowane: ryczalt-czy-liniowy 53, sprawdzenie-nip 34, faktura-wewnetrzna-ksef 25.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z6 od 12:40 (odpowiedź na górze ryczalt-czy-liniowy), potem Z7 od 13:40; Z17 porównuje klik_ramka przed/po Z4. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel.
+
+## 2026-12-11 14:55
+**Kanał:** widoczność w asystentach AI (Z6).
+**Co zrobione:** na /strefa-wiedzy/ryczalt-czy-liniowy akapit pod H1 podaje teraz wprost, kiedy wygrywa ryczałt, a kiedy liniowy (tej samej długości co poprzedni, bez dodanej treści).
+**Ruch:** bez nowego odczytu w tym przebiegu, ostatnie liczby we wpisie 12:55 (95 sesji ludzi, 122 odsłony w 24 h).
+**Dowód:** commit 40e353bc, zdanie widoczne na produkcji (curl), IndexNow zgłoszone (Bing i Naver przyjęły).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 (GSC, zapytania do poprawy) od 13:40 dostępne, Z8 zależy od niego. Lokalny build nadal nie działa, kontrola przez Vercel.
