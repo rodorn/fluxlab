@@ -14592,3 +14592,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md (Z1 => ...), brak zmian w kodzie.
 **Dla Pawła:** (1) zgłoszenie id 74 (nerobadarina@gmail.com, „Kontakt", 9.12) wciąż bez odpowiedzi; w Wysłanych Zoho nic do tego adresu; sprawdź w panelu leadów, ok. 2 min. (2) Lead marketingseo.pl (Gemma) to spam, odpowiedź zbędna.
 **Zostało otwarte:** Z2 od 09:10, Z3 od 09:40, Z4-Z17 według godzin.
+
+## 2026-12-11 10:50
+**Kanał:** pomiar i indeksowanie (Z2, Z3).
+**Co zrobione:** Z2: 3 prośby GSC przyjęte (od-czego-zaczac-automatyzacje-obslugi-klienta, automatyzacja-obslugi-klienta, ksef-2027-w-malej-firmie), /strony-www odbita „limit dnia". Z3: lejek YouTube na /strefa-wiedzy/automatyzacja-obslugi-klienta, 7 dni: 68 sesji, 27 aktywnych 10 s (40%), 15 z widokiem formularza (22%), 0 form_start; propozycja zmiany dla Z4 w planie.
+**Ruch:** `pomiar-kanalow.py` 24 h: 95 sesji ludzi, 122 odsłony (bez odsyłacza 45, Google 16, google-ads 10, b2b 10, YouTube 4, Bing 3); 7 dni: 606 sesji.
+**Dowód:** cykl/z2-indeksowanie-2026-12-11.log, cykl/plan-ruchu.md (Z2, Z3).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 (od 10:40, zmiana ze strony z Z3), /strony-www czeka na kolejny reset limitu GSC; Z5 od 11:40.
