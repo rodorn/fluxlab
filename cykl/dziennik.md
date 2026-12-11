@@ -14616,3 +14616,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 40e353bc, zdanie widoczne na produkcji (curl), IndexNow zgłoszone (Bing i Naver przyjęły).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 (GSC, zapytania do poprawy) od 13:40 dostępne, Z8 zależy od niego. Lokalny build nadal nie działa, kontrola przez Vercel.
+
+<!-- WYSLANO 2026-12-11 15:33 -->
+
+## 2026-12-11 17:20
+**Kanał:** widoczność w asystentach AI i Google (Z7, Z8).
+**Co zrobione:** Z7: odczyt GSC 7 i 28 dni, 3 zapytania do poprawy (plik cykl/z7-zapytania-2026-12-11.txt). Z8: /automatyzacja-raportowania ma frazę w H2 i opisie meta, tekst krótszy o 33 znaki.
+**Ruch:** 24 h bez nowego odczytu (ostatnio 95 sesji ludzi, 122 odsłony). GSC 7 dni: zapytania marki (fluxlab 101 klik.), reszta 0 kliknięć.
+**Dowód:** commit 2fed519c, zmiana widoczna na produkcji (curl), IndexNow przyjęte. Zapytania: automatyzacja raportowania 64 wyśw. poz. 14,9; asystent ai dla firmy 65 wyśw. poz. 29,0; crm dla firm leasingowych 23 wyśw. poz. 12,7.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 21:40, Z16 od 23:40, Z17 od 04:40. Lokalny build nadal nie działa, kontrola przez Vercel.
