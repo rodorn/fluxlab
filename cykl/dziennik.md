@@ -14552,3 +14552,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z16-indeksowanie-2026-12-10.log.
 **Dla Pawła:** nic.
 **Zostało otwarte:** po 09:00 ponowić prośby GSC dla /strony-www, automatyzacja-obslugi-klienta, ksef-2027-w-malej-firmie, od-czego-zaczac-automatyzacje-obslugi-klienta. Z17 od 04:40.
+
+## 2026-12-11 02:43
+**Kanał:** pomiar (czekanie na Z17).
+**Co zrobione:** Nic nowego: jedyne otwarte zadanie planu to Z17 „nie wcześniej niż 04:40", a jest 02:43. Czekam na Z17 o 04:40, według planu nic poza wpisem.
+**Ruch:** `pomiar-kanalow.py` 24 h: 85 sesji ludzi, 114 odsłon (bez odsyłacza 31, Google 16, google-ads 14, b2b 13, YouTube 6, Bing 3, chatgpt 1, gemini 1, Facebook 3); 7 dni: 587 sesji. `raport_ruchu.py`: 1625 odsłon, 634 osoby doba, z czego większość to piksele b2b-email (914). LinkedIn 0, X 0.
+**Dowód:** brak zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 04:40; ponowić prośby GSC po 09:00 (limit dnia).
