@@ -74,9 +74,9 @@ export default function RyczaltCzyLiniowyArticle() {
               Ryczałt czy liniowy, co się bardziej opłaca w 2026
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Ryczałt liczy się od przychodu, liniowy 19% od dochodu. O wyniku
-              decydują stawka ryczałtu, koszty i składka zdrowotna, a różnica
-              sięga kilku tysięcy złotych rocznie.
+              Ryczałt zwykle wygrywa przy niskich kosztach i stawce 8,5-12%,
+              liniowy 19% przy stawce ryczałtu od 15% i kosztach powyżej
+              30-40% przychodu. Różnica sięga kilku tysięcy złotych rocznie.
             </p>
             <div className="mt-8">
               <Link href="#kalkulator" className="btn-primary">
