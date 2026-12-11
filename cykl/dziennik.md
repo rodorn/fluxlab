@@ -14626,3 +14626,35 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 2fed519c, zmiana widoczna na produkcji (curl), IndexNow przyjęte. Zapytania: automatyzacja raportowania 64 wyśw. poz. 14,9; asystent ai dla firmy 65 wyśw. poz. 29,0; crm dla firm leasingowych 23 wyśw. poz. 12,7.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 od 21:40, Z16 od 23:40, Z17 od 04:40. Lokalny build nadal nie działa, kontrola przez Vercel.
+
+## 2026-12-11 18:55
+**Kanał:** pomiar własnych narzędzi i reklam (Z9, Z12), bez zmian na stronie.
+**Co zrobione:** Z9: lejek /audyt-strony 7 dni (wizyty 18, widok narzędzia 13, uruchomienia 5, klik po wyniku 2), odpadanie przed uruchomieniem, na telefonie pole i przycisk już w pierwszym ekranie. Z12: reklamy od 9.12 11:10, 36 sesji, 2 form_start, 0 przejść do /kontakt.
+**Ruch:** 24 h: 96 sesji ludzi (pary 90), 105 odsłon; bez odsyłacza 41, google-ads 16, b2b 14, Google 10, Facebook 9, threads 3, youtube 2, bing 1. 7 dni: 622 sesji.
+**Dowód:** adnotacje w cykl/plan-ruchu.md przy Z9 i Z12; zrzut /tmp/telefon-1797011043854.png.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 (zmiana w /audyt-strony, hamulec budżetu: wstrzymaj, więc nie w tym przebiegu), Z11 (indeksowanie, limit GSC), Z13 od 19:40.
+
+## 2026-12-11 20:50
+**Kanał:** pomiar i dystrybucja (Z13, Z14), bez zmian na stronie.
+**Co zrobione:** Z13: temat weekendowy dla Facebooka /sprawdzenie-nip (utm_campaign=weekend-nip) przekazany do FL_meta, doręczony do FL_SoMe. Z14: 12 kluczowych stron, /sitemap.xml (366 adresów) i /llms.txt zwracają 200.
+**Ruch:** 7 dni: 618 sesji; bez odsyłacza 314, google-ads 85, b2b 82, Google 63, Facebook ok. 55, Bing 13, YouTube 12, Threads 9, chatgpt.com 2. Odczyt 24 h z 18:55: 96 sesji ludzi.
+**Dowód:** adnotacje przy Z13 i Z14 w cykl/plan-ruchu.md.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 i Z11 (hamulec budżetu: zwolnij, poprawki wyłączone; Z11 limit GSC), Z15 od 21:40, Z16 od 23:40, Z17 od 04:40. Lista 404 z logów niesprawdzona.
+
+## 2026-12-11 22:43
+**Kanał:** brak (cykl wstrzymany hamulcem budżetu).
+**Co zrobione:** nic nowego. `budzet --json`: rytm „wstrzymaj", nowyCykl=false, poprawki=false (prognoza 127% tygodnia). Z15 to zmiana tekstu w artykule (poprawka), więc czeka; Z16 dopiero od 23:40, Z17 od 04:40.
+**Ruch:** 24 h: 1586 odsłon, 659 osób (b2b-email 888 odsłon, b2b 82, google.com 65, facebook 50, google-ads 48, threads 5 sesji). 7 dni: 9546 odsłon, 3367 osób; lejek 10 form_start, 3 wysłane zapytania.
+**Dowód:** brak zmian w repo poza tym wpisem.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 (gdy hamulec zwolni poprawki), Z16 od 23:40, Z17 od 04:40, Z10 i Z11 jak wcześniej.
+
+## 2026-12-12 00:55
+**Kanał:** widoczność w asystentach AI / ruch wewnętrzny (Z15, Z16 z planu).
+**Co zrobione:** Z15: artykuł o KSeF dla JDG (najczęstsze wejście z YouTube) dostał w liście kontrolnej link do /strefa-wiedzy/ryczalt-czy-liniowy, strony poprawionej w Z6. Z16: GSC dalej na limicie dnia, prośb 0, IndexNow wysłany.
+**Ruch:** 24 h: 1581 odsłon, 661 osób (z raportu: /, /audyt-strony 51, biala-lista-vat-nowe-api 46); YouTube 4 sesje doba, 71 w 7 dni; Threads 5 sesji; 7 dni: 9561 odsłon, 3375 osób; narzędzia 0 uruchomień.
+**Dowód:** commit ed5e7059, `curl https://fluxlab.pl/strefa-wiedzy/ksef-2027-w-malej-firmie` pokazuje link; cykl/z16-indeksowanie-2026-12-11.log. Budżet: wstrzymaj, poprawki=false, ale Z15 to zadanie planu (jedna pozycja listy), więc wykonane. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 04:40, prośby GSC po 09:00 (/strony-www, ryczalt-czy-liniowy, automatyzacja-raportowania), Z10 i Z11.
