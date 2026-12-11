@@ -14584,3 +14584,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak zmian w kodzie, brak commita.
 **Dla Pawła:** bez zmian względem strategii dobowej 11.12 (lead marketingseo.pl w Zoho, zgłoszenie id 74).
 **Zostało otwarte:** Z1-Z17 wszystkie otwarte; następny cykl bierze Z1 (od 07:40).
+
+## 2026-12-11 08:43
+**Kanał:** brak (pomiar Z1, leady doby).
+**Co zrobione:** Z1 wykonane: 0 nowych zgłoszeń w ostatnich 24 h; z 7 dni: id 72 (telefon) i id 74 (nerobadarina@gmail.com, temat „Kontakt", 9.12 13:05) bez odpowiedzi, id 73 odpowiedź po 108 min, mediana 1 h 48 min. Lead „marketingseo.pl" (Gemma, 10.12 18:42, Zoho INBOX::607) to angielski spam sprzedażowy, nie klient. Resend (suppressed/bounced) niesprawdzony: brak klucza w .env lokalnie.
+**Ruch:** ostatnia doba 1660 odsłon, 643 osoby; źródła: b2b-email 903, b2b 115, www.google.com 105, www.facebook.com 69, google-ads 48; YouTube 16 sesji (73 w 7 dni), Threads 4 (16 w 7 dni), LinkedIn 0, X 0. Po odsiewie ludzie: 87 sesji w 24 h.
+**Dowód:** cykl/plan-ruchu.md (Z1 => ...), brak zmian w kodzie.
+**Dla Pawła:** (1) zgłoszenie id 74 (nerobadarina@gmail.com, „Kontakt", 9.12) wciąż bez odpowiedzi; w Wysłanych Zoho nic do tego adresu; sprawdź w panelu leadów, ok. 2 min. (2) Lead marketingseo.pl (Gemma) to spam, odpowiedź zbędna.
+**Zostało otwarte:** Z2 od 09:10, Z3 od 09:40, Z4-Z17 według godzin.
