@@ -14716,3 +14716,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 8b7e73b6, curl na produkcji pokazuje nowy akapit, IndexNow 2 z 3 punktów.
 **Dla Pawła:** nic. Uwaga techniczna: `node scripts/spojnosc.mjs` kończy się kodem 1 także bez zmian (stare uwagi: baner-cookies, generator-dokumentow, embed/opinie), a lokalny `next build` pada na dowiązaniu node_modules (Vercel zbudował poprawnie).
 **Zostało otwarte:** Z5 od 11:40 (YouTube przed/po), Z6 od 12:40.
+
+## 2026-12-12 15:00
+**Kanał:** brak (plan, Z5 i Z6: konwersja ruchu z YouTube).
+**Co zrobione:** Z5: po zmianie Z4 artykuł o automatyzacji obsługi klienta ma 15 sesji z YouTube, 33% aktywnych, 27% widoków formularza, 0 form_start i 0 kliknięć ramki (zdarzenie klik_ramka nie padło ani razu w całej bazie). Z6: skrócony tekst ramki oferty.
+**Ruch:** ostatnia doba wg `pomiar-kanalow.py` z 14:43: 78 ludzi, 90 odsłon; źródła: bez odsyłacza 28, b2b 19, google-ads 16, google 6, facebook 7, youtube 2.
+**Dowód:** commit 4185a8f0, curl na produkcji pokazuje nowy tekst, IndexNow 2 z 3.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 (Bing), Z8, Z9 od 15:40. Uwaga: `ruchy --sciezka` zwraca 0 wizyt (czyta tylko wizyty z zapisem ruchów), liczby brałem z tabeli wizyty na VPS.
