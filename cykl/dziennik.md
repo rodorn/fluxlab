@@ -14676,3 +14676,10 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** /tmp/pk.txt i /tmp/rr.txt z tego przebiegu, ~/Projekty/domeny-strony/_gsc/pozycje-fluxlab.pl.txt, Z17 oznaczone w cykl/plan-ruchu.md. Search Console przez CDP i Resend nie były odczytywane w tym cyklu (poza plikiem pozycji).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11 (prośby GSC po 09:00, limit dnia); crm dla b2b spadło z 18.2 na 39.3, do sprawdzenia przez strategię.
+
+## Strategia dobowa 2026-12-12
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 88 ludzi (bez odsyłacza 40, b2b 14, google-ads 14, Google 10, Facebook 8, Threads 3); 7 dni: 618 sesji (592 → 618, +4%). `raport_ruchu.py`: 1552 odsłony / 648 osób, większość to piksele b2b-email. Lejek 7 dni: 10 form_start, 3 zapytania, 0 uruchomień narzędzi w dobie. GSC 11.12 wobec 6.12: 33 wyżej o 3+, 17 niżej, 103 nowe; spadki „crm dla b2b" 18,2 → 39,3. Resend: 7 bounced i 4 suppressed na 100. LinkedIn 0 i X 0 (5. doba), bez godzin. Plan z 11.12: 16 z 17 (Z11 przez limit GSC). Search Console przez CDP i Zoho nie odczytane w tym przebiegu (hamulec budżetu „wstrzymaj", prognoza 126%): zaplanowane jako Z2, Z17.
+**Trzy najważniejsze zadania na dziś:** Z2 (09:10, odczyt GSC i prośby indeksowania, w tym zaległe Z11), Z3+Z4 (spadek „crm dla b2b" i jedna poprawa strony), Z5+Z6 (YouTube: przed/po zmiany z 11.12 na /strefa-wiedzy/automatyzacja-obslugi-klienta).
+**Plan:** 17 zadań (Z1-Z17), weekend bez maili.
+**Dla Pawła:** (1) Zgłoszenie id 74 (9.12 13:05, „Kontakt") od 3 dób bez odpowiedzi, id 72 (telefon) też; odpisz z panelu leadów, ok. 3 min. (2) Decyzja na https://biuro.fluxlab.pl/decyzje/ (nie pilna): czy wznowić outreach z raportem od pon. 14.12; 19.11 był „Stop" (56 maili = 1 osoba), przy 618 ludziach/tydzień i 3 zapytaniach lejek formularza jest wąskim gardłem, nie liczba maili; rekomendacja: nie wznawiać, ok. 2 min.
