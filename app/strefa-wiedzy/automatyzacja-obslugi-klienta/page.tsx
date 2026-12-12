@@ -19,7 +19,7 @@ export default function Page() {
       ramka={{
         tytul: "Zapytania klientów giną w skrzynce?",
         tekst:
-          "Czat AI na Twoją stronę odpowiada klientom o każdej porze i zbiera kontakt do leada. Włączysz go dziś, bez wdrożenia.",
+          "Czat AI odpowiada klientom o każdej porze i zbiera kontakt do leada. Włączysz go dziś.",
         href: "/czat-ai-na-strone",
         przycisk: "Zobacz demo czatu",
         kup: "lead-czat",
