@@ -67,7 +67,7 @@ export default function WidocznoscWAi() {
                 href="/asystent-ai-na-stronie"
                 className="text-accent hover:underline"
               >
-                asystent AI na stronę
+                asystent AI dla firmy na stronę
               </Link>
               .
             </>

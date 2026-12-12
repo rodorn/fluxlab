@@ -1,0 +1,5 @@
+Z8, GSC fluxlab.pl 12.12.2026 (28 dni; zapytanie | kliknięcia | wyświetlenia | pozycja | strona odpowiadająca)
+asystent ai dla firmy | 0 | 65 (7 dni: 14, poz. 20,9) | 28,4 | app/asystent-ai-na-stronie/page.tsx (strona: 251 wyśw., poz. 17,7)
+crm dla firm leasingowych | 0 | 23 | 12,7 | app/automatyzacja-crm-leasing/page.tsx
+pipedrive co to | 0 | 22 | 9,2 | brak strony z frazą; najbliższa: app/strefa-wiedzy/hubspot-vs-pipedrive (80 wyśw., poz. 8,8)
+Pominięte: kalkulator mały zus plus 2027 (kalkulator-zus, zmiana 8.12), automatyzacja raportowania (zmiana 11-12.12), asystent ai (25, poz. 24,0, ta sama strona co pierwsze).

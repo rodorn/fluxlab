@@ -30,7 +30,7 @@ export default function Page() {
       breadcrumb="Asystent AI na stronie"
       typ="usluga"
       h1="Asystent AI na stronie"
-      lead="Odpowiada klientom z Twojego cennika, regulaminu i oferty, także na pytania, których nie ma w FAQ. Wdrażamy go i sprawdzamy, co mówi."
+      lead="Asystent AI dla firmy odpowiada klientom z Twojego cennika i regulaminu, także na pytania spoza FAQ. Wdrażamy go i sprawdzamy, co mówi."
       ctaLabel="Zapytaj o asystenta"
       ctaNote="Odpisujemy w godzinę"
       checks={[
