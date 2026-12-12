@@ -14691,3 +14691,20 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak zmian w repo.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 od 07:40, Z2 od 09:10.
+<!-- WYSLANO 2026-12-12 07:46 -->
+
+## 2026-12-12 08:45
+**Kanał:** brak (plan, Z1 pomiar leadów).
+**Co zrobione:** Z1: sprawdzone zdarzenia lead_*, Resend i Zoho; żaden bounced/suppressed nie dotyczy klienta formularza.
+**Ruch:** `pomiar-kanalow.py` 24 h: 97 ludzi, 109 odsłon (bez odsyłacza 42, b2b 19, google-ads 14, www.google.com 9, Facebook 10, Threads 3, YouTube 2); 7 dni: 631 sesji, 843 odsłony. Wyjścia do grupy KSeF 24 h: 0.
+**Dowód:** Resend 7 dni: bounced 2 (wysylka.85081268-9@lolashapiro.com, prawdopodobnie bot; test-audyt-fl@fluxlab.pl), suppressed 3 (kontakt+test@fluxlab.pl). Zoho 24 h: 0 wiadomości z formularza. Zdarzenia 7 dni: form_start 11, lead_landing 2, lead_krotki 1. Brak zmian w repo poza planem.
+**Dla Pawła:** zgłoszenia id 74 (Kontakt, 9.12) i id 72 (telefon) bez odpowiedzi od 3 dób, odpisz z panelu leadów.
+**Zostało otwarte:** Z2 od 09:10.
+
+## 2026-12-12 10:55
+**Kanał:** brak (plan, Z2 indeksowanie GSC).
+**Co zrobione:** Z2: 3 prośby o indeksowanie przyjęte (/audyt-strony, automatyzacja-obslugi-klienta, ryczalt-czy-liniowy), potem limit dnia; ksef-2027-w-malej-firmie i /strony-www czekają na jutro.
+**Ruch:** `pomiar-kanalow.py` 24 h: 92 ludzi, 107 odsłon (bez odsyłacza 33, b2b 21, google-ads 19, www.google.com 9, Facebook 8, YouTube 2); 7 dni: 640 sesji, 852 odsłony. Wyjścia do grupy KSeF 24 h: 0, 7 dni: 3.
+**Dowód:** cykl/z2-indeksowanie-2026-12-12.log. GSC: zindeksowano 258, nie zindeksowano 434 (105 kanoniczne, 63 przekierowania), mapa witryny 366 wykrytych, ostatni odczyt 11.12; 28 dni: 169 kliknięć, 10,3 tys. wyświetleń, pozycja 13,8.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 (spadek „crm dla b2b"), Z4 od 10:40.
