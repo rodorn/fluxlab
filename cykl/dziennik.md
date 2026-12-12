@@ -14708,3 +14708,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z2-indeksowanie-2026-12-12.log. GSC: zindeksowano 258, nie zindeksowano 434 (105 kanoniczne, 63 przekierowania), mapa witryny 366 wykrytych, ostatni odczyt 11.12; 28 dni: 169 kliknięć, 10,3 tys. wyświetleń, pozycja 13,8.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 (spadek „crm dla b2b"), Z4 od 10:40.
+
+## 2026-12-12 12:55
+**Kanał:** brak (plan, Z3 i Z4: widoczność w Google).
+**Co zrobione:** Z3: „crm dla b2b" to szum (4 wyświetlenia/7 dni, poz. 83,3, vs 9/28 dni, poz. 39,3, 0 kliknięć). Z4: /automatyzacja-dla-biur-rachunkowych ma w pierwszym akapicie frazę „OCR dla biur rachunkowych" i odpowiedź, strona krótsza o 31 znaków.
+**Ruch:** GSC 7 dni: 48 kliknięć, 3,42 tys. wyświetleń, CTR 1,4%, poz. 14,4. Ostatnia doba wg `pomiar-kanalow.py` z 10:55: 92 ludzi, 107 odsłon.
+**Dowód:** commit 8b7e73b6, curl na produkcji pokazuje nowy akapit, IndexNow 2 z 3 punktów.
+**Dla Pawła:** nic. Uwaga techniczna: `node scripts/spojnosc.mjs` kończy się kodem 1 także bez zmian (stare uwagi: baner-cookies, generator-dokumentow, embed/opinie), a lokalny `next build` pada na dowiązaniu node_modules (Vercel zbudował poprawnie).
+**Zostało otwarte:** Z5 od 11:40 (YouTube przed/po), Z6 od 12:40.
