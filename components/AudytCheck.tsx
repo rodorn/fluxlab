@@ -667,7 +667,8 @@ export default function AudytCheck() {
       </form>
 
       <Przyklady
-        pozycje={[{ wartosc: "fluxlab.pl" }, { wartosc: "example.com" }]}
+        pozycje={[{ wartosc: "fluxlab.pl" }]}
+        wstep="Albo zobacz przykład:"
         onWybor={uruchom}
         zablokowane={stan === "ladowanie"}
       />
