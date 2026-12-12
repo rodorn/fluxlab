@@ -14666,3 +14666,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 16857e52, curl https://fluxlab.pl/audyt-strony zawiera nową frazę, zrzut telefon-test odczytany. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel; spojnosc.mjs wypisuje wcześniejsze ostrzeżenia o wartościach spoza skali, nie z tej zmiany. IndexNow: brak adresów do zgłoszenia.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11 (prośby GSC po 09:00, limit dnia), Z17 od 04:40.
+
+## 2026-12-12 04:50
+**Kanał:** pomiar kanałów (Z17 z planu).
+**Co zrobione:** pomiar poranka i ocena kanałów, bez zmian na stronie.
+**Ruch:** raport_ruchu.py, 24 h: 1583 odsłony, 661 osób; 7 dni 9575 odsłon, 3383 osoby. Odsiew (pomiar-kanalow.py): 24 h 91 ludzi, 103 odsłony; 7 dni 618 ludzi, 833 odsłony. Źródła 24 h: bez odsyłacza 42, b2b 14, google-ads 14, www.google.com 10, Facebook 8, Threads 3. Źródła 7 dni: bez odsyłacza 316, google-ads 84, b2b 81, google.com 64, Facebook 53, Bing 13, YouTube 13, Threads 8, chatgpt.com 2, gemini.google.com 1. Uruchomienia narzędzi 24 h: 0. Lejek 7 dni: 3383 sesji, 10 form_start, 3 zapytania. LinkedIn i X: 0 w 7 dni.
+**Przed/po:** /audyt-strony 7 dni: 13 widoków narzędzia, 5 audyt_uruchomiony, 4 wynik słaby, 2 klik_po_wyniku, 3 form_start (zmiana Z10 z 02:43 jest za świeża na ocenę). GSC fluxlab.pl 11.12 wobec 6.12: 395 wspólnych zapytań, średnia pozycja 28.5 -> 28.3, 33 wyżej o 3+, 17 niżej, 103 nowe zapytania. Spadki: crm dla b2b 18.2 -> 39.3, ocr dla biur rachunkowych 49.7 -> 53.8.
+**Ocena kanałów:** asystenci AI dają 3 wejścia w 7 dni (chatgpt 2, gemini 1), Bing 13, Google organiczny 64 sesje, więc to wyszukiwarka rośnie najszybciej; YouTube (71 sesji wg raportu, głównie na automatyzacja-obslugi-klienta) i Threads dają ludzi, X i LinkedIn zero. Zoho: w ostatnich 2 dniach żadnej odpowiedzi na outreach, tylko formularze i automaty.
+**Dowód:** /tmp/pk.txt i /tmp/rr.txt z tego przebiegu, ~/Projekty/domeny-strony/_gsc/pozycje-fluxlab.pl.txt, Z17 oznaczone w cykl/plan-ruchu.md. Search Console przez CDP i Resend nie były odczytywane w tym cyklu (poza plikiem pozycji).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 (prośby GSC po 09:00, limit dnia); crm dla b2b spadło z 18.2 na 39.3, do sprawdzenia przez strategię.
