@@ -125,8 +125,8 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
               Automatyzacja dla biur rachunkowych
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              OCR dla biura rachunkowego czyta skany, a faktury z KSeF wchodzą
-              do Optimy i enovy bez niego.
+              OCR dla biur rachunkowych czyta skany i oddaje dane do Optimy,
+              Symfonii i enovy. Faktury z KSeF wchodzą tam bez przepisywania.
             </p>
             <div>
               <Link href="/ksef-2027" className="btn-primary" > Lista kontrolna KSeF 2027 </Link>
@@ -147,8 +147,7 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
               <p>
                 Łączymy się z enova365 przez moduł API. Odczytujemy
                 kontrahentów, dokumenty i rozrachunki, a zapisujemy nowych
-                kontrahentów i dokumenty do zatwierdzenia. Nic nie trafia do
-                ksiąg bez decyzji księgowego.
+                kontrahentów i dokumenty do zatwierdzenia.
               </p>
               <p>
                 Nowy klient z CRM trafia do enova365 z NIP sprawdzonym w GUS i
