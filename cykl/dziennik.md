@@ -14748,3 +14748,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** komunikat sesja napisz „Doręczono do FL_SoMe (20:44)"; google-ads: 49 sesji, 4 form_start, 1 lead_landing, 1 lead_krotki, 1 przejście na /kontakt (strony: ksef-integracja-erp 22, audyt-strony 17, wlasny-crm 10).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11 (indeksowanie dnia, GSC), Z13, Z14, Z15 od 21:40, Z16 od 23:40, Z17 od 04:40. Sprawdzić, czy post weekend-nip w ogóle poszedł z linkiem (0 sesji). Budżet: hamulec „zwolnij”, poprawek nie robiono.
+
+## 2026-12-12 22:55
+**Kanał:** widoczność (indeksowanie).
+**Co zrobione:** Z11: 4 strony zmienione 12.12 (/automatyzacja-dla-biur-rachunkowych, /asystent-ai-na-stronie, /widocznosc-w-ai, /strefa-wiedzy/automatyzacja-obslugi-klienta) zgłoszone w Bing i przez IndexNow; w GSC prośby niewysłane, bo limit dnia był wyczerpany od 10:47.
+**Ruch:** nie mierzony w tym przebiegu (Z12 z 18:40: google-ads 13 sesji w dobie, 49 od 9.12 11:10, form_start 4).
+**Dowód:** cykl/z11-indeksowanie-2026-12-12.log; Bing „URLs submitted today 8”, „Quota left 92”; IndexNow Yandex 200, Naver 200.
+**Dla Pawła:** nic.
+**Zostało otwarte:** po 09:00 13.12 prośby GSC dla /automatyzacja-dla-biur-rachunkowych, /asystent-ai-na-stronie oraz niedokończonych z Z2 (/strefa-wiedzy/ksef-2027-w-malej-firmie, /strony-www); plan jest w całości wykonany, resztę dowozi strateg o 06:15.
