@@ -14724,3 +14724,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 4185a8f0, curl na produkcji pokazuje nowy tekst, IndexNow 2 z 3.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 (Bing), Z8, Z9 od 15:40. Uwaga: `ruchy --sciezka` zwraca 0 wizyt (czyta tylko wizyty z zapisem ruchów), liczby brałem z tabeli wizyty na VPS.
+
+## 2026-12-12 16:57
+**Kanał:** widoczność w asystentach AI (Z7: Bing AI Performance i zgłoszenie).
+**Co zrobione:** odczytano cytowania Bing/Copilot z 7 dni i zgłoszono w Bing URL Submission 4 strony zmienione 11-12.12 (kwota 100 do 96).
+**Ruch:** ostatnia doba wg `pomiar-kanalow.py` z 14:43 (nie odświeżane w tym przebiegu): 78 ludzi, 90 odsłon; bez odsyłacza 28, b2b 19, google-ads 16, facebook 7, google 6, youtube 2. Bing AI Performance 7 dni: 171 cytowań (6.12: 0, 7.12: 22, 8.12: 51, 9.12: 45, 10.12: 53), top 3: strefa-wiedzy/faktura-wewnetrzna-ksef 29, numer-ksef 19, strefa-wiedzy/zaw-fa-ksef 19.
+**Dowód:** zgłoszone adresy: strefa-wiedzy/automatyzacja-obslugi-klienta, automatyzacja-dla-biur-rachunkowych, automatyzacja-raportowania, strefa-wiedzy/ryczalt-czy-liniowy; lista widoczna w Bing URL Submission. Wniosek: cytowania skupiają się na artykułach KSeF (nowe w top 5: faktura-wewnetrzna-ksef, zaw-fa-ksef), nie na stronach z poprawek Z4/Z6/Z9.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 (GSC zapytania), Z9, Z10 od 15:40, Z11 od 17:40. Uwaga techniczna: w oknie „Submit URLs" Bing wpisywanie z klawiatury (Enter) zamyka okno; działa setter textarea + klik w przycisk po współrzędnych (viewport 1400x913).
