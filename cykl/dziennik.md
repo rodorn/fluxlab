@@ -14683,3 +14683,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z2 (09:10, odczyt GSC i prośby indeksowania, w tym zaległe Z11), Z3+Z4 (spadek „crm dla b2b" i jedna poprawa strony), Z5+Z6 (YouTube: przed/po zmiany z 11.12 na /strefa-wiedzy/automatyzacja-obslugi-klienta).
 **Plan:** 17 zadań (Z1-Z17), weekend bez maili.
 **Dla Pawła:** (1) Zgłoszenie id 74 (9.12 13:05, „Kontakt") od 3 dób bez odpowiedzi, id 72 (telefon) też; odpisz z panelu leadów, ok. 3 min. (2) Decyzja na https://biuro.fluxlab.pl/decyzje/ (nie pilna): czy wznowić outreach z raportem od pon. 14.12; 19.11 był „Stop" (56 maili = 1 osoba), przy 618 ludziach/tydzień i 3 zapytaniach lejek formularza jest wąskim gardłem, nie liczba maili; rekomendacja: nie wznawiać, ok. 2 min.
+
+## 2026-12-12 06:43
+**Kanał:** brak (plan).
+**Co zrobione:** nic, czekam na Z1 o 07:40; żadne zadanie z planu nie jest jeszcze dostępne (pierwsze „- [ ]" ma „nie wcześniej niż 07:40").
+**Ruch:** `pomiar-kanalow.py` 24 h: 86 ludzi, 98 odsłon (bez odsyłacza 39, b2b 14, google-ads 14, www.google.com 10, Facebook 8, Threads 3); 7 dni: 619 sesji, 834 odsłony. Wyjścia do grupy KSeF 24 h: 0, 7 dni: 3.
+**Dowód:** brak zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 od 07:40, Z2 od 09:10.
