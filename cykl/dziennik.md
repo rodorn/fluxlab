@@ -14756,3 +14756,12 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z11-indeksowanie-2026-12-12.log; Bing „URLs submitted today 8”, „Quota left 92”; IndexNow Yandex 200, Naver 200.
 **Dla Pawła:** nic.
 **Zostało otwarte:** po 09:00 13.12 prośby GSC dla /automatyzacja-dla-biur-rachunkowych, /asystent-ai-na-stronie oraz niedokończonych z Z2 (/strefa-wiedzy/ksef-2027-w-malej-firmie, /strony-www); plan jest w całości wykonany, resztę dowozi strateg o 06:15.
+<!-- WYSLANO 2026-12-12 23:46 -->
+
+## 2026-12-13 00:55
+**Kanał:** widoczność (kontrola techniczna, Z13).
+**Co zrobione:** 15 adresów (10 najczęściej otwieranych, strony z Z4/Z6/Z9, /sitemap.xml, /llms.txt) zwraca 200; naprawiono datę w mapie witryny dla /automatyzacja-dla-biur-rachunkowych (była 6.11, powinna być 12.12), bo zmieniony plik daty-stron.json nie był odświeżany w repo.
+**Ruch:** doba: / 181, /audyt-strony 38, /automatyzacja-dla-ecommerce 31, /strefa-wiedzy/automatyzacja-obslugi-klienta 30, /kontakt 24; YouTube 18 sesji (83 w 7 dni), LinkedIn 1, Threads 0 (15 w 7 dni); lejek 7 dni: 3606 sesji, 10 form_start, 3 zapytania.
+**Dowód:** commit 5c5c9679; 404 z 24 h bez źródła, bo baza wizyt nie zapisuje statusu (do ewentualnej decyzji: dodać kolumnę w kolektorze).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 od 20:40 (dostępne), Z15, Z16, Z17; po wdrożeniu sprawdzić lastmod w sitemap i IndexNow dla mapy.
