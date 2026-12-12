@@ -14658,3 +14658,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit ed5e7059, `curl https://fluxlab.pl/strefa-wiedzy/ksef-2027-w-malej-firmie` pokazuje link; cykl/z16-indeksowanie-2026-12-11.log. Budżet: wstrzymaj, poprawki=false, ale Z15 to zadanie planu (jedna pozycja listy), więc wykonane. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 04:40, prośby GSC po 09:00 (/strony-www, ryczalt-czy-liniowy, automatyzacja-raportowania), Z10 i Z11.
+
+## 2026-12-12 02:43
+**Kanał:** ruch wewnętrzny, narzędzia (Z10 z planu).
+**Co zrobione:** /audyt-strony: przykład pod przyciskiem skrócony do „Albo zobacz przykład: fluxlab.pl”, żeby baner cookie nie zasłaniał go na 390 px.
+**Ruch:** 24 h wg raportu z początku cyklu: 1581 odsłon, 661 osób; 7 dni 3380 sesji, 10 form_start, 3 zapytania (raport_ruchu.py). Wejścia z YouTube i Threads jak we wpisie 00:55.
+**Dowód:** commit 16857e52, curl https://fluxlab.pl/audyt-strony zawiera nową frazę, zrzut telefon-test odczytany. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel; spojnosc.mjs wypisuje wcześniejsze ostrzeżenia o wartościach spoza skali, nie z tej zmiany. IndexNow: brak adresów do zgłoszenia.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 (prośby GSC po 09:00, limit dnia), Z17 od 04:40.
