@@ -14732,3 +14732,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** zgłoszone adresy: strefa-wiedzy/automatyzacja-obslugi-klienta, automatyzacja-dla-biur-rachunkowych, automatyzacja-raportowania, strefa-wiedzy/ryczalt-czy-liniowy; lista widoczna w Bing URL Submission. Wniosek: cytowania skupiają się na artykułach KSeF (nowe w top 5: faktura-wewnetrzna-ksef, zaw-fa-ksef), nie na stronach z poprawek Z4/Z6/Z9.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 (GSC zapytania), Z9, Z10 od 15:40, Z11 od 17:40. Uwaga techniczna: w oknie „Submit URLs" Bing wpisywanie z klawiatury (Enter) zamyka okno; działa setter textarea + klik w przycisk po współrzędnych (viewport 1400x913).
+
+## 2026-12-12 19:10
+**Kanał:** widoczność w asystentach AI / GSC (Z8, Z9).
+**Co zrobione:** wybrano 3 zapytania do poprawy (cykl/z8-zapytania-2026-12-12.txt) i dopasowano /asystent-ai-na-stronie do „asystent ai dla firmy” (65 wyśw., poz. 28,4): fraza na początku leadu, krótszy tytuł (64→58 znaków), anchor z /widocznosc-w-ai.
+**Ruch:** nie odświeżano w tym przebiegu; ostatni odczyt z 14:43: 78 ludzi, 90 odsłon (b2b 19, google-ads 16, facebook 7, google 6, youtube 2). GSC 28 dni: 169 kliknięć, 10,3 tys. wyświetleń, poz. 13,8.
+**Dowód:** commity 39066a10 i następny na main; Vercel status success; IndexNow Yandex i Naver przyjęły /asystent-ai-na-stronie i /widocznosc-w-ai (wspólny punkt odrzucił, znane).
+**Dla Pawła:** nic.
+**Zostało otwarte:** treści na produkcji nie zweryfikowano curlem: Vercel Security Checkpoint zablokował adres IP po serii zapytań (sprawdzić jednym zapytaniem później). Lokalny build nadal pada (symlink node_modules), spojnosc.mjs zgłosiło tylko znane uwagi. Dalej Z10 (od 16:40), Z11, Z12.
