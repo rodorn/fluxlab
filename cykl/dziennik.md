@@ -14740,3 +14740,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commity 39066a10 i następny na main; Vercel status success; IndexNow Yandex i Naver przyjęły /asystent-ai-na-stronie i /widocznosc-w-ai (wspólny punkt odrzucił, znane).
 **Dla Pawła:** nic.
 **Zostało otwarte:** treści na produkcji nie zweryfikowano curlem: Vercel Security Checkpoint zablokował adres IP po serii zapytań (sprawdzić jednym zapytaniem później). Lokalny build nadal pada (symlink node_modules), spojnosc.mjs zgłosiło tylko znane uwagi. Dalej Z10 (od 16:40), Z11, Z12.
+
+## 2026-12-12 20:50
+**Kanał:** Facebook/Threads i reklamy (Z10, Z12 z planu).
+**Co zrobione:** temat na niedzielę /faktury-z-excela-do-ksef (utm_campaign=excel-ksef) wysłany do FL_meta, doręczony do FL_SoMe 20:44; pomiar google-ads od 9.12 11:10.
+**Ruch:** 24 h: 70 sesji, 83 odsłon (bez odsyłacza 30, b2b 16, google-ads 13, google 5, youtube 2, facebook 4). 7 dni: 603 sesji. Temat z 11.12 (weekend-nip, /sprawdzenie-nip): 0 sesji po 20 h. Facebook 7 dni: 55 sesji, wejścia głównie na /narzedzia.
+**Dowód:** komunikat sesja napisz „Doręczono do FL_SoMe (20:44)"; google-ads: 49 sesji, 4 form_start, 1 lead_landing, 1 lead_krotki, 1 przejście na /kontakt (strony: ksef-integracja-erp 22, audyt-strony 17, wlasny-crm 10).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 (indeksowanie dnia, GSC), Z13, Z14, Z15 od 21:40, Z16 od 23:40, Z17 od 04:40. Sprawdzić, czy post weekend-nip w ogóle poszedł z linkiem (0 sesji). Budżet: hamulec „zwolnij”, poprawek nie robiono.
