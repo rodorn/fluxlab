@@ -45,7 +45,9 @@ export default async function ZakupDziekujemy({
                 </p>
               )}
               <p className="text-gray-600 dark:text-gray-300">
-                {p === "omnibus-sklep" ||
+                {p === "crm-pakiet"
+                  ? "Wyślemy na adres e-mail podany przy płatności krótką listę dostępów, które są potrzebne. Gotowe jest w 5 dni roboczych od ich otrzymania. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                  : p === "omnibus-sklep" ||
                 p === "firma-raport" ||
                 p === "wcag-raport"
                   ? "Raport robi się sam. W ciągu kilku minut wyślemy go na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."

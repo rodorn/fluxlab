@@ -9,9 +9,11 @@ import { zl } from "@/lib/wycena";
 export default function KupOnline({
   id,
   className = "btn-primary",
+  etykieta,
 }: {
   id: string;
   className?: string;
+  etykieta?: string;
 }) {
   const o = OFERTA[id];
   const [kupuje, setKupuje] = useState(false);
@@ -48,7 +50,8 @@ export default function KupOnline({
       >
         {kupuje
           ? "Przechodzimy do płatności…"
-          : `Kup online za ${zl(o.netto)}${o.miesiecznie ? "/mies." : ""} netto`}
+          : (etykieta ??
+            `Kup online za ${zl(o.netto)}${o.miesiecznie ? "/mies." : ""} netto`)}
       </button>
       <span className="mt-2 block text-center text-xs leading-snug text-gray-600 dark:text-gray-400">
         {o.miesiecznie && (

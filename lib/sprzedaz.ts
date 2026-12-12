@@ -590,6 +590,13 @@ export const OFERTA: Record<string, Oferta> = {
     strona: "/strony-www",
     pole: ADRES,
   },
+  "crm-pakiet": {
+    nazwa: "Formularz, CRM i mail: gotowy pakiet",
+    netto: 1200,
+    miesiecznie: false,
+    strona: "/pakiet-formularz-crm-mail",
+    pole: "Adres strony i nazwa CRM",
+  },
 };
 
 const DLA_KOGO = "Dla kogo: dom czy firma";
@@ -840,6 +847,8 @@ export const zlGr = (kwota: number) =>
 
 /** Jedno zdanie: co klient dostaje zaraz po zapłacie (zgodne ze stroną /zakup/dziekujemy). */
 export function poZaplacie(id: string, o: Oferta): string {
+  if (id === "crm-pakiet")
+    return "Po płatności dostajesz mailem krótką listę dostępów, a gotowe jest w 5 dni roboczych od ich otrzymania.";
   if (o.dostep) return "Dostęp otwiera się od razu po płatności.";
   if (o.wgraj)
     return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem.";
