@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const PYTANIA_KONTAKT = [
   { q: "Co się dzieje po wysłaniu formularza?", a: "Od razu dostajesz potwierdzenie mailem. W ciągu godziny odpisujemy z pierwszym krokiem, ceną i czasem. Wycena kosztuje 0 zł i do niczego nie zobowiązuje." },
-  { q: "Czy możemy porozmawiać na żywo?", a: "Tak. W formularzu wybierz Google Meet i godzinę, zaproszenie z linkiem przyjdzie mailem. Możesz też wybrać telefon, wtedy dzwonimy w ciągu 2 godzin, w godz. 11–24." },
+  { q: "Czy możemy porozmawiać na żywo?", a: "Tak. W formularzu wybierz Google Meet i godzinę, zaproszenie z linkiem przyjdzie mailem. Możesz też wybrać telefon, wtedy dzwonimy w godz. 11–24." },
 ];
 
 export default function KontaktPage() {
