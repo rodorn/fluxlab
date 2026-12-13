@@ -29,6 +29,33 @@ export const metadata: Metadata = {
   },
 };
 
+const KORZYSCI = [
+  {
+    t: "Żadne zapytanie nie ginie",
+    o: "Każde zgłoszenie ze strony ląduje w lejku z danymi, treścią i źródłem. Nie szukasz go w skrzynce ani w spamie.",
+  },
+  {
+    t: "Odpowiadasz, zanim zrobi to konkurencja",
+    o: "Dostajesz powiadomienie z linkiem do karty, więc możesz oddzwonić albo odpisać, kiedy klient jeszcze czeka.",
+  },
+  {
+    t: "Klient wie, że wiadomość doszła",
+    o: "Dostaje potwierdzenie z Twojego adresu od razu po wysłaniu formularza, więc nie wysyła tego samego drugi raz do kogoś innego.",
+  },
+  {
+    t: "Koniec z przepisywaniem",
+    o: "Nikt nie kopiuje danych ze strony do CRM. Mniej pracy ręcznej i mniej literówek w numerach telefonu.",
+  },
+  {
+    t: "Wiesz, skąd przychodzą klienci",
+    o: "Źródło zapytania jest zapisane na karcie, więc widzisz, co faktycznie przynosi kontakty.",
+  },
+  {
+    t: "Zostaje u Ciebie",
+    o: "Bez abonamentu. Kod i dostępy masz Ty, a jedna strona instrukcji pokazuje, jak z tego korzystać.",
+  },
+];
+
 const ZAKRES = [
   "formularz na Twojej stronie (istniejący albo nowy) wysyła zapytania prosto do CRM,",
   "każde zapytanie to karta w lejku z danymi, treścią i źródłem,",
@@ -91,6 +118,23 @@ export default function Page() {
               <a href="#jak-dziala" className="btn-secondary">
                 Zobacz, jak to działa
               </a>
+            </div>
+          </section>
+
+          <section className="mt-14">
+            <h2 className="h2-sekcji mb-6">Co z tego masz</h2>
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {KORZYSCI.map((k) => (
+                <div
+                  key={k.t}
+                  className="rounded-2xl border border-gray-100 bg-white p-6 dark:border-gray-700 dark:bg-gray-800/60"
+                >
+                  <h3 className="mb-2 font-semibold text-gray-900 dark:text-white">
+                    {k.t}
+                  </h3>
+                  <p className="text-gray-700 dark:text-gray-200">{k.o}</p>
+                </div>
+              ))}
             </div>
           </section>
 
