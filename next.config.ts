@@ -221,6 +221,10 @@ const nextConfig: NextConfig = {
       // własne moduły z dysku, więc śledzenie importów ich nie znajdzie.
       ...LIGHTHOUSE_ZALEZNOSCI.map((d) => `./${d}/**`),
     ],
+    "/api/audyt-sklepu": [
+      "./node_modules/@sparticuz/chromium/bin/**",
+      ...LIGHTHOUSE_ZALEZNOSCI.map((d) => `./${d}/**`),
+    ],
   },
   experimental: {
     viewTransition: true,

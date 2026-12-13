@@ -51,12 +51,13 @@ async function pobierz(adres: string, czasMs = 10_000): Promise<Odp | null> {
       redirect: "follow",
       signal: ctl.signal,
     });
+    const ms = Date.now() - start;
     const html = (await r.text()).slice(0, 1_500_000);
     return {
       status: r.status,
       html,
       naglowki: r.headers,
-      ms: Date.now() - start,
+      ms,
       adres: r.url || adres,
     };
   } catch {
@@ -584,7 +585,7 @@ function ocenCache(
   }
 
   const cc = h.get("cache-control") ?? "";
-  if (/no-store|no-cache|max-age=0/i.test(cc) && !trafienie && !wp) {
+  if (/no-store|no-cache|max-age=0/i.test(cc) && !trafienie && !wp && !saas) {
     wynik.push(
       u(
         "sklep_nagl_cache",
@@ -920,7 +921,7 @@ export async function zbadajSklep(
   baza: string,
   domena: string,
 ): Promise<{ ustalenia: Ustalenie[]; sklep: WynikSklepu }> {
-  const home = await pobierz(baza);
+  const home = (await pobierz(baza, 12_000)) ?? (await pobierz(baza, 15_000));
   const pusty: WynikSklepu = {
     platforma: null,
     strony: [],
