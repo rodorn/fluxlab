@@ -6,6 +6,9 @@
 
 import { MNOZNIK_WYCENY, type Ustalenie, type Waga } from "./audyt-ocena";
 import { zmierzLighthouse, type WynikLighthouse } from "./audyt-lighthouse";
+import { pobierzPrzezZyte } from "./zyte";
+
+type Tryb = boolean | "zyte";
 
 const UA =
   "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 (compatible; FluxlabAudyt/1.0; +https://fluxlab.pl/audyt)";
@@ -48,9 +51,22 @@ const ZAPASOWE = {
 async function pobierz(
   adres: string,
   czasMs = 10_000,
-  zapas = false,
+  zapas: Tryb = false,
 ): Promise<Odp | null> {
   const start = Date.now();
+  if (zapas === "zyte") {
+    const z = await pobierzPrzezZyte(adres, Math.max(czasMs, 30_000));
+    if (!z) console.error("audyt sklepu, Zyte bez odpowiedzi:", adres);
+    return z
+      ? {
+          status: z.status,
+          html: z.tekst.slice(0, 1_500_000),
+          naglowki: z.naglowki,
+          ms: Date.now() - start,
+          adres: z.koncowy,
+        }
+      : null;
+  }
   const ctl = new AbortController();
   const stop = setTimeout(() => ctl.abort(), czasMs);
   try {
@@ -821,7 +837,7 @@ async function sprawdzKoszyk(
   platforma: Platforma | null,
   produktHtml: string | null,
   lista: { href: string; fragment: string }[],
-  zapas: boolean,
+  zapas: Tryb,
 ): Promise<{ wynik: WynikSklepu["koszyk"]; ustalenia: Ustalenie[] }> {
   const zLinku = lista.find(
     (l) =>
@@ -957,7 +973,7 @@ export async function zbadajSklep(
   domena: string,
 ): Promise<{ ustalenia: Ustalenie[]; sklep: WynikSklepu }> {
   let home = await pobierz(baza, 12_000);
-  let zapas = false;
+  let zapas: Tryb = false;
   for (const pauza of [0, 4_000]) {
     if (home && home.status < 400) break;
     if (pauza) await new Promise((r) => setTimeout(r, pauza));
@@ -972,6 +988,14 @@ export async function zbadajSklep(
     if (proba && proba.status < 400) {
       home = proba;
       zapas = true;
+    }
+  }
+  if (!home || home.status >= 400) {
+    const z = await pobierz(baza, 30_000, "zyte");
+    console.error("audyt sklepu, próba przez Zyte:", baza, z?.status ?? "brak odpowiedzi");
+    if (z && z.status < 400) {
+      home = z;
+      zapas = "zyte";
     }
   }
   const pusty: WynikSklepu = {
@@ -1002,7 +1026,7 @@ export async function zbadajSklep(
   const adresProd0 = wybierz(lista, wz.produkt, uzyte);
 
   const [drugi, katPierwsza] = await Promise.all([
-    pobierz(home.adres, 8_000, zapas),
+    zapas === "zyte" ? Promise.resolve(null) : pobierz(home.adres, 8_000, zapas),
     adresKat ? pobierz(adresKat, 10_000, zapas) : Promise.resolve(null),
   ]);
   let kat =
@@ -1073,7 +1097,7 @@ export async function zbadajSklep(
       rola: "glowna",
       adres: home.adres,
       status: home.status,
-      ttfbMs: home.ms,
+      ttfbMs: zapas === "zyte" ? null : home.ms,
       htmlKB: Math.round(home.html.length / 1024),
       lighthouse: null,
     },
@@ -1083,7 +1107,7 @@ export async function zbadajSklep(
             rola: "kategoria" as const,
             adres: kat.adres,
             status: kat.status,
-            ttfbMs: kat.ms,
+            ttfbMs: zapas === "zyte" ? null : kat.ms,
             htmlKB: Math.round(kat.html.length / 1024),
             lighthouse: null,
           },
@@ -1095,7 +1119,7 @@ export async function zbadajSklep(
             rola: "produkt" as const,
             adres: prod.adres,
             status: prod.status,
-            ttfbMs: prod.ms,
+            ttfbMs: zapas === "zyte" ? null : prod.ms,
             htmlKB: Math.round(prod.html.length / 1024),
             lighthouse: null,
           },
@@ -1121,7 +1145,7 @@ export async function zbadajSklep(
   );
 
   const ustalenia: Ustalenie[] = [
-    ...ocenCache(home, drugi, platforma),
+    ...(zapas === "zyte" ? [] : ocenCache(home, drugi, platforma)),
     ...ocenSchemat(prod, kat),
     ...obr,
     ...zaufanie.ustalenia,
