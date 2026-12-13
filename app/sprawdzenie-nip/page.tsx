@@ -74,19 +74,19 @@ export default function SprawdzenieNipPage() {
             { label: "Sprawdzenie NIP" },
           ]}
         />
-        <section className="container-wide pb-14 md:pb-20 pt-6">
+        <section className="container-wide pb-14 md:pb-20 pt-3 md:pt-6">
           <div className="max-w-3xl mx-auto text-center">
-            <p className="section-label mb-3">Narzędzie</p>
+            <p className="section-label mb-2 md:mb-3">Narzędzie</p>
             <h1 className="h1-strony">
               Sprawdzenie NIP VAT w wykazie MF
             </h1>
-            <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
+            <p className="mt-3 text-base md:mt-5 md:text-lg text-gray-600 dark:text-gray-300">
               Czy firma jest czynnym podatnikiem VAT? Wpisz NIP, wynik z
               białej listy MF w 10 s.
             </p>
           </div>
 
-          <div className="mt-10">
+          <div className="mt-5 md:mt-10">
             <NazwaNarzedzia href="/sprawdzenie-nip" />
             <NipCheck dalej />
           </div>
