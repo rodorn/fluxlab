@@ -183,7 +183,7 @@ export default function Footer() {
             >
               WhatsApp
             </a>
-            <span className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:basis-full sm:gap-x-2">
+            <span data-poza-reklama="" className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:basis-full sm:gap-x-2">
             {PROFILE.map(([nazwa, href], i) => (
               <span key={nazwa} className="contents">
                 {i > 0 && <span aria-hidden="true" className="hidden sm:inline">·</span>}
@@ -200,6 +200,7 @@ export default function Footer() {
             </span>
           </p>
           <StatusOnline />
+          <div data-poza-reklama="">
           <Kolofon />
           {/* Wynik z prawdziwego pomiaru (lib/lighthouse.json). Pokazujemy go tylko
               przy 100 we wszystkich kategoriach; link prowadzi do pełnego raportu z tego pomiaru. */}
@@ -232,6 +233,7 @@ export default function Footer() {
             <span aria-hidden="true" className="hidden sm:inline">·</span>
             <PrzelacznikDzwieku />
           </p>
+          </div>
         </div>
         {/* Znak wodny jako SVG: to grafika, nie tekst, więc nie podlega
             wymaganiom kontrastu tekstu. */}
