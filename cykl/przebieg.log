@@ -1,105 +1,3 @@
-
-- **Zero przez trzy doby:** instagram, facebook z oznaczeniem kampanii, threads, b2b, hajsmetrics i aplikacja Gmail. Facebook ogółem nie jest na zerze: z m.facebook.com i www.facebook.com przyszło po 1 sesji 11.11.
-- **Ruch z ostatniej doby:** 258 odsłon i 170 osób (z pikselem maili), o 24% więcej niż średnia.
-- **Formularze w 7 dni:** 853 sesje, 6 rozpoczętych formularzy, 1 wysłane zapytanie, które nadal nie ma odpowiedzi.
-
-Pełna tabela jest w `cykl/dziennik.md` we wpisie 02:45, a dowód przy Z15 w `cykl/plan-ruchu.md`.
-
-Do kliknięcia: Search Console dalej jest wylogowany, trzeba się zalogować na https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-=== 2026-11-13 02:43:59 koniec, kod 0
-=== 2026-11-13 04:43:00 start
-Z16 (pomiar kalkulatora podatkowego) jest zrobione. Z17 nie wolno zacząć przed 06:00, więc ten cykl kończę na Z16. Kod się nie zmienił, nic nie wdrażałem i nie było commita.
-
-**Wynik pomiaru** (od wdrożenia Z6, 12.11 10:50, do 13.11 04:43, po odsiewie botów):
-
-| Miara | Wartość |
-|---|---|
-| Sesje na /kalkulator-podatkowy | 1 (z chatgpt.com, jedna odsłona) |
-| Uruchomienia kalkulatora | 0 |
-| Kliknięcia linku pod wynikiem (`klik_po_wyniku`) | 0 |
-| Pobrania checklisty formy 2027 | 0 |
-
-Bez odsiewu baza daje ten sam obraz: jedna odsłona kalkulatora i zero zdarzeń. Jedyna sesja to było wejście i wyjście bez uruchomienia, więc działania zdarzenia `klik_po_wyniku` nie da się jeszcze ocenić. Z11 nie zostało wdrożone, bo blokuje je budżet, więc nie było czego mierzyć.
-
-**Ruch z ostatniej doby:** 254 odsłony, 168 osób. Źródła:
-- b2b-email: 154 (piksel otwarcia maili),
-- YouTube: 9,
-- Facebook: 7,
-- google-ads: 6,
-- Google: 3.
-
-Uruchomień narzędzi było 0.
-
-**Dla Ciebie:** Search Console jest nadal wylogowany: https://search.google.com/search-console (profil `~/.config/chrome-google`).
-
-Wynik jest dopisany przy Z16 w `cykl/plan-ruchu.md:40`, a wpis z 04:45 jest na końcu `cykl/dziennik.md`.
-=== 2026-11-13 04:43:59 koniec, kod 0
-=== 2026-11-13 06:43:00 start
-=== 2026-11-13 08:43:00 start
-Czekam na zakończenie skanu.
-
-Na razie: runda 1 dała 21 kandydatów (gabinety). Runda 2 (weterynarze, kosmetyka, optycy, przychodnie, ok. 1500 wpisów) działa w tle, ETA ok. 10:20. Czekam na powiadomienie.
-=== 2026-11-13 09:33:00 koniec, kod 0
-=== 2026-11-13 10:43:00 start
-Failed to authenticate. API Error: 403 Attention Required! | Cloudflare
-=== 2026-11-13 11:33:01 koniec, kod 0
-=== 2026-11-13 12:43:00 start
-Wysłałem pierwszą partię 12 maili do gabinetów i salonów, które mają usterki na stronie z WordPressem. 9 doszło, 3 wróciły. Zgodnie z regułą planu (2 lub więcej odbić na 12) kolejne partie są wstrzymane. W tym cyklu nic nie zmieniałem w kodzie strony, więc nie było commita ani wdrożenia.
-
-| Zadanie | Wynik |
-|---|---|
-| Z3, lista firm | Sprawdzone 1730 domen, 852 z nich to WordPress. Wyszło 36 firm z co najmniej dwoma usterkami i ogólnym adresem kontaktowym, cel 48 nieosiągnięty. Żadna nie jest na listach wykluczeń. |
-| Z4, partia 1 | 12 maili wysłanych bez błędu. Przed wysyłką sprawdziłem dwa maile próbne i zarzuty z maili. Na przykład irdent.pl ma certyfikat hostingu `*.home.pl` zamiast własnego, a aktualny WordPress to faktycznie 7.1.4. |
-| Z5, Z7, Z8 | Oznaczone `[!] odbicia`. info@dental-practice.pl nie istnieje, bo domena nie odbiera poczty. info@medicavision.pl i info@magnolianailbar.pl mają pełne skrzynki. Wszystkie trzy adresy są już na liście pomijanych. |
-
-- **Ruch z ostatniej doby:** 284 odsłony i 176 osób, o 37% więcej niż średnio. 177 z tych wejść to otwarcia maili, poza tym google-ads 14, YouTube 10, Google 8 i Threads 3. Narzędzi nikt nie uruchomił.
-- **Co zostało:** 24 gotowe maile czekają w `~/Projekty/mail-audyt/maile_wp/` i dla każdej z tych domen sprawdziłem, że ma serwer poczty. O wznowieniu wysyłki zdecyduje strateg. Z6 (zapytanie z formularza bez odpowiedzi) przechodzi na cykl 14:43, bo plan dopuszcza najwyżej dwa zadania na cykl.
-- **Poprzednie cykle:** te z 08:43 i 10:43 zbudowały listę i maile, ale nie zapisały wyników w planie ani w dzienniku. Ten z 10:43 przerwał błąd logowania do API (403 z Cloudflare).
-- **Do kliknięcia:** Search Console nadal jest wylogowany, trzeba się zalogować na https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-
-Wynik jest przy zadaniach w `cykl/plan-ruchu.md:28-33` i we wpisie z 12:43 na końcu `cykl/dziennik.md`.
-=== 2026-11-13 12:48:48 koniec, kod 0
-=== 2026-11-13 14:43:00 start
-Ten cykl zrobił zadanie Z6 z planu na 13.11. Pozostałe otwarte zadania można zacząć najwcześniej o 16:40 (Z9), więc na tym kończę.
-
-**Z6, zgłoszenie oznaczone jako „bez odpowiedzi”:** to prawdziwe zgłoszenie i jest już obsłużone. Przyszło 9.11 o 10:59 przez formularz na /kontakt od Keller Finanse, z prośbą o kontakt telefoniczny. Prowadzi je sesja FL_keller. Odpowiedzi poszły z pawel@fluxlab.pl 10.11 o 16:46 i 22:28 do hanna@, z kopią do katarzyna.kamyk@ i dawid@kellerfinanse.pl. Sprawdziłem to w Zoho, w folderze Wysłane. Raport ruchu pokazuje to zgłoszenie jako bez odpowiedzi, bo w formularzu wpisano adres z literówką („jamyk” zamiast „kamyk”). Ten błędny komunikat zniknie 16.11, kiedy zgłoszenie wypadnie z okna 7 dni. Nie pisałem do FL_leady, bo plan każe to robić tylko przy zgłoszeniu bez odpowiedzi.
-
-**Ruch w ostatniej dobie:** 249 odsłon, 157 osób.
-
-| Źródło | Wejścia |
-|---|---|
-| b2b-email (otwarcia maili) | 152 |
-| google-ads | 12 |
-| YouTube | 8 |
-| Google | 7 |
-| Threads | 3 |
-| X | 1 |
-
-Narzędzia nie zostały uruchomione ani razu, formularz zaczęto wypełniać raz.
-
-Z9 nie da się wykonać tak, jak jest napisane. Ma zamknąć kartę decyzji f755c6e1 z treścią „outreach wznowiony”. Jednak partie 2–4 (Z5, Z7, Z8) są wstrzymane, bo w partii 1 odbiły się 3 maile na 12 wysłanych.
-
-Wpis jest w `cykl/dziennik.md`, a Z6 ma w `cykl/plan-ruchu.md` status `[x]` z dowodem. Na stronie nic się nie zmieniło, więc nie było commita ani builda.
-=== 2026-11-13 14:44:15 koniec, kod 0
-=== 2026-11-13 16:43:01 start
-W tym cyklu zrobiłem jedno zadanie z planu, Z9. Pozostałe otwarte zadania mają godziny startu od 18:40, a budżet jest w rytmie „wstrzymaj”, więc kończę.
-
-| Element | Wynik |
-|---|---|
-| Karta decyzji f755c6e1 | Nie zamknąłem jej. Nie należy do tej sesji, a `decyzja zamknij` zwraca „Brak otwartej karty decyzji f755c6e1 tej sesji”. Plan w takim przypadku każe ją pominąć. Twoje TAK z 7.11 jest zapisane, a karta dalej wisi jako `to_do`. |
-| FL_marketing | Wiadomość czeka w jej skrzynce i dojdzie po jej turze. Treść: segment wordpress, 12 maili wysłanych 13.11 o 12:44, adresy w `wyslane_wp.json` i `pomijane.json`, żeby nie wysyłać do nich drugi raz. Partie 2-4 dalej wstrzymane po 3 odbiciach na 12. W pierwszej wiadomości podałem złą godzinę wysyłki (10:40), więc poszła druga z poprawką. |
-| Ruch, ostatnia doba | 234 odsłony, 151 osób. Źródła: b2b-email 147, google-ads 12, Google 6, YouTube 5, Threads 3. |
-| Plan i dziennik | Z9 oznaczone `[x]` z dowodem w `cykl/plan-ruchu.md`. Wpis z 16:45 dopisany do `cykl/dziennik.md`. |
-
-**Dla Ciebie:** karta f755c6e1 na https://biuro.fluxlab.pl/decyzje/ jest już wykonana (outreach ruszył 13.11, 12 maili), więc możesz ją zamknąć.
-
-Następne z planu: Z10 od 18:40 (doręczenia i odpowiedzi na 12 maili), Z11 i Z12 od 20:40.
-=== 2026-11-13 16:44:06 koniec, kod 0
-=== 2026-11-13 18:43:00 start
-Cykl 18:43 zamknięty: zrobiłem Z10, czyli pierwszy pomiar maili z segmentu wordpress (pierwsza partia, 12 maili). Nic nowego nie poszło w świat, kolejne partie dalej wstrzymane z powodu odbić.
-
-| Metryka | Wynik |
-|---|---|
 | Wysłane / doręczone / odbite | 12 / 9 / 3 |
 | Skargi | 0 |
 | Odpowiedzi i prośby o wypisanie (Zoho od 09:00) | 0 |
@@ -1999,3 +1897,105 @@ Nie było zmian w kodzie, więc nie robiłem buildu, commita ani IndexNow.
 === 2026-12-12 14:43:00 start
 === 2026-12-12 16:43:00 start
 === 2026-12-12 18:43:00 start
+=== 2026-12-12 20:43:00 start
+Wykonałem dwa zadania z planu, Z10 i Z12. Oba są oznaczone „- [x]" z dowodem w `cykl/plan-ruchu.md`, wpis w dzienniku jest, commit `e5a6ba2c` jest wypchnięty na main.
+
+- **Z10 (Facebook i Threads):** wysłałem do FL_meta temat na niedzielę 13.12, czyli /faktury-z-excela-do-ksef z `utm_campaign=excel-ksef`. Wiadomość doręczono do FL_SoMe o 20:44. Poprzedni temat z 11.12 (/sprawdzenie-nip, `weekend-nip`) dał 0 sesji po 20 h, więc poprosiłem FL_meta o sprawdzenie, czy post poszedł z tym linkiem. Z Facebooka w 7 dni przyszło 55 sesji, najczęściej na /narzedzia.
+- **Z12 (google-ads):** w ostatniej dobie było 13 sesji z reklam. Od 9.12 11:10 jest ich 49: ksef-integracja-erp 22, audyt-strony 17, wlasny-crm 10. W tym czasie były 4 `form_start`, 1 `lead_landing`, 1 `lead_krotki` i 1 przejście na /kontakt. Próg „0 form_start przy ponad 40 sesjach" nie zachodzi, więc żadnej zmiany dla Pawła nie wskazuję.
+- **Ruch z ostatniej doby:** 70 sesji i 83 odsłony. Bez odsyłacza 30, b2b 16, google-ads 13, google 5, youtube 2, facebook 4.
+- **Zostało otwarte:** Z11 (indeksowanie dnia w GSC), Z13, Z14, Z15 od 21:40, Z16 od 23:40 i Z17 od 04:40. Z11, Z13 i Z14 są już po swoich godzinach, ale nie wzięliśmy ich w tym przebiegu.
+- **Budżet:** hamulec „zwolnij", poprawek nie robiłem.
+- **Dla Pawła:** nic.
+=== 2026-12-12 20:44:41 koniec, kod 0
+=== 2026-12-12 22:43:00 start
+=== 2026-12-13 00:43:00 start
+=== 2026-12-13 02:43:01 start
+=== 2026-12-13 04:43:00 start
+=== 2026-12-13 06:43:00 start
+Ten cykl nic nie dowiózł. Plan z 13.12 jest świeży (06:17), ale każde z 16 zadań ma „nie wcześniej niż" od 07:40 w górę, a jest 06:43. Plan zabrania brać zadanie przed tą godziną.
+
+Zgodnie z planem dopisałem do `cykl/dziennik.md` wpis „czekam na Z1 o 07:40" z liczbami z `pomiar-kanalow.py`. W ostatniej dobie było 78 ludzi:
+
+| Źródło | Sesje |
+|---|---|
+| bez odsyłacza | 33 |
+| b2b | 16 |
+| google-ads | 13 |
+| fluxlab | 5 |
+| Google | 4 |
+| YouTube | 2 |
+
+W 7 dni jest 608 ludzi. Niczego nie commitowałem ani nie wysyłałem.
+=== 2026-12-13 06:43:23 koniec, kod 0
+=== 2026-12-13 08:43:00 start
+Zrobione Z1 i Z2 z planu na 13.12, oba były pomiarem. Nic nie wdrożyłem, więc nie było buildu, commita ani IndexNow.
+
+- **Z1 (leady i spam):** w ostatniej dobie nie wpadło żadne zgłoszenie z formularza fluxlab.pl. Resend wysłał 3 maile, wszystkie dostarczone, zero bounced, spam 0. W 7 dniach były 2 `lead_landing`, 1 `lead_krotki` i 7 `form_start`. Czasu odpowiedzi na zgłoszenia id 72 i 74 nie umiem ustalić: w folderach Wysłane z 5 dni nie ma na nie odpowiedzi. Zapisałem to w dzienniku jako zadanie dla Pawła.
+- **Z2 (lejek google-ads):** w 7 dniach było 92 sesji. Najwięcej weszło na `/ksef-integracja-erp` (38 sesji).
+  - Formularz widziało 27 sesji, pola dotknęła 1, a `form_start` było 0.
+  - Formularz stoi nad zgięciem, więc przeszkodą jest wymagane pole „Twój system do faktur” (`app/ksef-integracja-erp/page.tsx:117`).
+  - To zmiana do Z8: zrobić to pole opcjonalnym.
+  - Dla porównania `/wlasny-crm` ma 30 sesji, `/audyt-strony` 18; na obu było po 1 `form_start`.
+- **Ruch (24 h):** 73 sesje: bez odsyłacza 33, google-ads 14, b2b 14, fluxlab 5, Google 4, Facebook 2. W 7 dniach 611 sesji.
+
+Zadanie Z3 ma godzinę 09:10, więc zostaje na następny cykl. W `cykl/plan-ruchu.md` odhaczyłem Z1 i Z2 z dowodami, a wpis dopisałem w `cykl/dziennik.md`.
+=== 2026-12-13 08:44:42 koniec, kod 0
+=== 2026-12-13 10:43:00 start
+Z3 z planu jest zrobione: 2 z 3 próśb indeksowania GSC zostały przyjęte. Wpis jest w `cykl/dziennik.md`, a Z3 odhaczone w `cykl/plan-ruchu.md`.
+
+| Adres | Wynik |
+|---|---|
+| `/pakiet-formularz-crm-mail` | prośba przyjęta |
+| `/strefa-wiedzy/ksef-2027-w-malej-firmie` | prośba przyjęta |
+| `/demo/kampania-doniczka` | dwie próby (10:47 i 10:52), brak potwierdzenia po 3 minutach |
+
+`/demo/kampania-doniczka` nadal nie jest w Google. Ponowię prośbę przy Z11.
+
+**Odczyty z tego cyklu:**
+- **Ruch:** doba to 1198 odsłon i 551 osób, ale większość to piksele b2b-email. Przez `pomiar-kanalow.py` wychodzi 73 sesje w 24 h (bez odsyłacza 35, b2b 14, google-ads 12) i 619 w 7 dni.
+- **Skuteczność w GSC (od 19.09):** 316 kliknięć, 17,1 tys. wyświetleń, CTR 1,8%, pozycja 15,6. Filtr 7 dni przez adres nie zadziałał (GSC ignoruje `start_date` i `num_of_days`), więc nie mam liczb tygodniowych.
+- **Indeks:** 258 stron zindeksowanych, 434 nie.
+- **Mapa witryny:** 366 wykrytych adresów, ostatni odczyt 12.12.
+- **IndexNow:** nie było zmian do zgłoszenia.
+
+Z4 (zapytania do poprawy) zostawiam następnemu cyklowi. Wymaga odczytu 7 i 28 dni, a to trzeba zrobić przez selektor dat w GSC. Przy rytmie „zwolnij" nie chciałem tego zaczynać w tym przebiegu.
+
+Do zrobienia przez Pawła: nic.
+=== 2026-12-13 10:54:00 koniec, kod 0
+=== 2026-12-13 12:43:00 start
+=== 2026-12-13 14:43:00 start
+W tym przebiegu zrobiłem Z6 i Z7. Oba to pomiary, więc nie było commitu, wdrożenia ani IndexNow. Oba zadania są odhaczone w `cykl/plan-ruchu.md`, a wpis jest w `cykl/dziennik.md`. Zmiany w tych plikach nie są scommitowane.
+
+**Ruch z ostatniej doby** (`raport_ruchu.py`): 1193 odsłony i 543 osoby. Tych 71 sesji ludzi z `pomiar-kanalow.py` rozkłada się tak:
+
+| Źródło | Sesje (24 h) |
+|---|---|
+| bez odsyłacza | 36 |
+| google-ads | 12 |
+| b2b | 11 |
+| Google | 3 |
+| Facebook | 2 |
+
+**Z6, YouTube i Threads:**
+- **YouTube:** 10 sesji w dobie i 80 w 7 dni. Prawie wszystko wchodzi na `/strefa-wiedzy/automatyzacja-obslugi-klienta` (84 odsłony), więc kanał dostaje godziny 14.12.
+- **Mapa ruchów:** dla tej strony `ruchy --mapa` zwróciło 0 wizyt z zapisem, więc o kliknięciach w CTA nic nie wiadomo.
+- **Threads:** 12 sesji w 7 dni, w dobie 0. Najwięcej wejść na `/formularz-leadow` (6) i `/sprawdzenie-nip` (5).
+
+**Z7, narzędzia w 7 dni:**
+
+| Strona | Odsłony | Uruchomienia |
+|---|---|---|
+| `/sprawdzenie-nip` | 11 | 1 |
+| `/kalkulator-podatkowy` | 6 | 1 |
+| `/audyt-strony` | 48 | 7 (5 sesji) |
+| `/formularz-leadow` | 5 | 0 |
+
+Narzędzie z największą liczbą widoków bez uruchomień to `/sprawdzenie-nip`: 7 widoków narzędzia, 1 uruchomienie. Na `telefon-test` widać przyczynę: baner cookies „Akceptuj / Odrzuć” leży na polu NIP i przycisku „Sprawdź firmę” na pierwszym ekranie. Zrzut: `/tmp/telefon-1797169429922.png`.
+
+Nie sprawdzałem, czy ten sam baner zasłania formularze na innych narzędziach.
+
+W następnym cyklu Z8 to zmiana tylko tego banera, np. przypięcie do dołu ekranu, z `telefon-test` przed i po.
+=== 2026-12-13 14:44:10 koniec, kod 0
+=== 2026-12-13 16:43:00 start
+=== 2026-12-13 18:43:00 start
+=== 2026-12-13 20:43:00 start

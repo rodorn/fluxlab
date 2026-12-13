@@ -1,39 +1,3 @@
-
-W raporcie są dwie zmiany z okresu 06:16 do 06:45:
-- **Bing:** zgłoszono 17 adresów z mapy witryny. Licznik zgłoszeń wzrósł z 83 do 100, a pula na dziś jest wyczerpana.
-- **Plan dobowy 25.10:** strateg ułożył 23 zadania i 2 kamienie.
-
-Na stronie nie zmieniono nic, więc nie dołączyłem zrzutu ekranu. W raporcie są też sekcje o tym, czego się nie udało zrobić, o ruchu i o stanie audytów. Ruch to 145 odsłon i 109 osób w dobie, a uruchomień narzędzi 0. Audyty bez zmian, następna w kolejce jest pozycja 14 z audytu technicznego.
-
-Przeczytałem treść przed dodaniem i nie ma w niej długich myślników. Na końcu dziennika dopisałem `<!-- WYSLANO 2026-10-25 07:04 -->`.
-=== 2026-10-25 07:04:23 koniec, kod 0
-=== 2026-10-25 15:14:21 start raportu
-=== 2026-10-25 23:14:31 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z tematem „FluxLab strona, 23:25, jeden nagłówek strony głównej”. Dołączyłem zrzut strony głównej z 23:20 jako załącznik cid. Serwer SMTP potwierdził wysyłkę, ale w skrzynce odbiorcy maila nie sprawdzałem.
-
-W mailu są cztery sekcje zmian, każda osobno:
-- **Nagłówek strony głównej:** jeden dla wszystkich wejść, podtytuły bez CRM (commit 3d22e61).
-- **Pasek postępu wirtualnego handlowca:** liczy się do końca audytu strony (752a8de).
-- **Subdomena mta-sts:** przekierowanie 301 na fluxlab.pl, plik polityki zostaje (b240a19).
-- **Pomiary z dziennika:** bilans planu dobowego, Z12, Z14, Z20 i Z22.
-
-Poza tym mail ma sekcję „Czego NIE udało się zrobić”, pełny wynik ruchu z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 16:00, osobną sekcję o uruchomieniach narzędzi (z 2 do 6 w dobie), stan listy audytowej i jedno zdanie wniosku.
-
-Jedna rzecz poszła inaczej niż w poprzednim raporcie. Tam były liczby audytu technicznego: 29 pozycji i 14 zamkniętych. W pliku `AUDYT_TECHNICZNY.md` jest 15 pozycji, 10 zamkniętych i 5 otwartych, a pozycja 1 (wideo) jest zamknięta od 21.09. Poprawkę opisałem w mailu, a następną pozycją do wzięcia jest numer 9 (176 KB JS na każdej stronie).
-
-Pierwsza próba wysyłki padła na `KeyError: 'to'`, bo podałem skryptowi zły plik. Nic wtedy nie wyszło, a poprawny payload poszedł raz. W dzienniku dopisałem `<!-- WYSLANO 2026-10-25 23:17 -->`. Ta godzina jest wcześniejsza niż „23:25” w temacie i treści maila, bo jej nie sprawdziłem przed wpisem.
-=== 2026-10-25 23:17:24 koniec, kod 0
-=== 2026-10-26 07:03:01 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z pawel@fluxlab.pl o 07:04. Temat to „FluxLab strona, 07:03, artykuł o certyfikacie KSeF”, a w załączniku jest zrzut nowego artykułu z telefonu (cid). Po wysyłce dopisałem do `cykl/dziennik.md` znacznik `<!-- WYSLANO 2026-10-26 07:04 -->`.
-
-W mailu jest pięć sekcji ze zmianami (cztery zmiany plus sekcja „Czego NIE udało się zrobić”), a po nich ruch, uruchomienia narzędzi i stan audytów. Nie otworzyłem maila w skrzynce, więc nie widziałem, jak wygląda po stronie odbiorcy.
-
-- **Zmiany:**
-  - artykuł o certyfikacie KSeF,
-  - nowy tytuł i opis artykułu o kosztach etatu i automatyzacji,
-  - odsiew nagrań rolek w pomiarze audytów strony,
-  - seria indeksowania 9 adresów w Search Console.
-- **Czego nie udało się zrobić:** prośba o indeksowanie nowego artykułu ma termin po 09:00. Odsiew rolek działa w `pomiar-kanalow.py`, ale nie w raporcie ruchu, bo FL_rolki jeszcze nie odpowiedziała. Efektu żadnej zmiany nie da się jeszcze zmierzyć. Od 23:17 do 06:30 plan był zamknięty, więc cykl robił tylko pomiar.
 - **Ruch:** doba 205 odsłon i 89 osób, tydzień 916 i 521, 30 dni 1924 i 1152. Mail ma pełny wynik z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 godz. 16:00. Uruchomienia narzędzi bez zmian: 6 na dobę, tyle co w poprzednim raporcie.
 - **Audyty:** liczby z poprzedniego raportu powtórzyłem bez zmian. Pliki `AUDYT_*.md` nie mają checkboxów ani commitów w tym okresie, więc nie przeliczałem ich od nowa. Następna jest pozycja 9 z audytu technicznego (176 KB JavaScriptu na każdej stronie).
 
@@ -1498,3 +1462,39 @@ Raport dobowy dodałem na podstronę panelu: https://panel.fluxlab.pl/raporty?id
 
 Liczby listy audytowej przepisałem z poprzedniego raportu. Nie liczyłem ich na nowo z plików `AUDYT_*.md`, bo ich format nie ma znaczników `[x]`.
 === 2026-12-12 07:46:34 koniec, kod 0
+=== 2026-12-12 23:45:05 start raportu
+Raport dobowy z 12.12 jest na panelu: https://panel.fluxlab.pl/raporty?id=2026-12-12-a173129d
+
+Do dziennika dopisałem znacznik `<!-- WYSLANO 2026-12-12 23:46 -->`. Przed dodaniem przeczytałem tekst i poprawiłem w nim dwa zdania.
+
+- **Zakres:** osiem wpisów dziennika (08:45 do 22:55) i sześć commitów. Cztery to zmiany tekstów (Z4, Z6 i dwa commity Z9). Trzy to nowe strony wdrożone wieczorem (demo rezerwacji, demo kampanii, pakiet za 1 200 zł). Te trzy nie mają wpisów w dzienniku, więc opisałem je z historii repozytorium. Całość dałem w raporcie jako czwartą zmianę.
+- **Zrzut ekranu:** strona `/pakiet-formularz-crm-mail` na telefonie 390 px, zero błędów w konsoli. Wstawiłem go do HTML jako obraz wbudowany w treść, a nie jako załącznik cid, bo panel nie obsługuje cid.
+- **Nie udało się:**
+  - Prośby GSC o zaindeksowanie czterech stron: limit dnia był wyczerpany od 10:47, ponowię je po 09:00 13.12.
+  - Sprawdzenie treści zmiany Z9 curlem: Vercel zablokował adres IP po serii zapytań.
+  - Post „weekend-nip” dał 0 sesji i nie wiadomo, czy wyszedł z linkiem.
+  - Lokalny build nadal pada.
+- **Ruch:** doba 1225 odsłon i 540 osób (o 334 odsłony i 113 osób mniej niż w poprzednim raporcie). Tydzień 9972 odsłony i 3604 osoby. Uruchomień narzędzi 0, bez zmiany wobec poprzedniego raportu. Pełny podział przeglądarek i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00 są w raporcie.
+- **Lista audytowa:** w tym okresie nie zamknięto żadnej pozycji. Techniczny ma 24 z 29 zamkniętych, treści 22 zamknięte i jedną zbiorczą otwartą, SEO bez zmian. Bierzemy dalej pozycję 13 z audytu technicznego (strony z jednym linkiem przychodzącym).
+=== 2026-12-12 23:47:01 koniec, kod 0
+=== 2026-12-13 15:45:33 start raportu
+Raport dobowy jest dodany: https://panel.fluxlab.pl/raporty?id=2026-12-13-c37fab64. Nie wysyłałem go mailem, zgodnie z zasadą. W dzienniku dopisałem znacznik `<!-- WYSLANO 2026-12-13 15:55 -->`.
+
+- **Zmiany w kodzie:** trzy.
+  - Naprawiłem datę w mapie witryny dla `/automatyzacja-dla-biur-rachunkowych`. Produkcyjna mapa pokazuje już 2026-12-12, sprawdziłem curlem.
+  - Dodałem link do tej strony w artykule o KSeF 2027.
+  - Dopisałem w artykule HubSpot vs Pipedrive odpowiedź na „pipedrive co to”.
+- **Pomiary bez zmian w kodzie:** w raporcie jest też lejek google-ads, indeksowanie, kanały i narzędzia.
+- **Czego nie udało się zrobić:** jest osobna sekcja. Najważniejsze punkty to wyczerpany limit próśb GSC, `/demo/kampania-doniczka` bez potwierdzenia indeksowania, brak statusu 404 w bazie wizyt i zgłoszenia id 72 i 74 nadal bez odpowiedzi.
+- **Ruch (doba):** 1180 odsłon i 547 osób, a w tygodniu 3724 osoby. W 7 dni 12 osób rozpoczęło formularz i 3 wysłały zapytanie. Narzędzia: 1 uruchomienie w dobie, próg to 30. Raport ma też podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00.
+- **Lista audytowa:**
+
+  | Audyt | Zrobione | Zostało |
+  |---|---|---|
+  | techniczny | 10 z 15 | 5 |
+  | treści | 22 z 23 | 1 |
+  | SEO | 1 z 7 (plus 4 częściowo) | 2 |
+
+  Następna jest zmiana Z8: baner cookies na `/sprawdzenie-nip` zasłania pole NIP, a pole „system do faktur” na `/ksef-integracja-erp` ma stać się opcjonalne. Potem pozycja 13 z audytu technicznego, czyli strony z jednym linkiem przychodzącym.
+- **Zrzut ekranu:** nie dołączyłem, bo w tym okresie nie było zmiany wizualnej.
+=== 2026-12-13 15:47:24 koniec, kod 0

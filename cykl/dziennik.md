@@ -14846,3 +14846,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md (Z9, Z10 odhaczone), Bing „Today at 18:44” dla 10 adresów, `sesja napisz FL_meta` doręczone 18:44. Bez zmian w kodzie, bez commitu.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11 (prośby GSC dla zmienionych dziś stron), Z12, Z13 dostępne; Z14 po 20:40, Z15 po 22:40, Z16 po 23:40.
+
+## 2026-12-13 20:55
+**Kanał:** widoczność w asystentach AI i wyszukiwarce (indeksowanie), kontrola techniczna.
+**Co zrobione:** Z11: prośby indeksowania w GSC dla 3 stron zmienionych dziś, 3 z 3 przyjęte; Z13: kontrola kodów 200 dla kluczowych stron, mapy i llms.txt, 404 z doby wskazane ze źródłem.
+**Ruch:** doba 1216 odsłon, 539 osób; źródła: b2b-email 637, google-ads 57, b2b 47, zleca 30, facebook 22; YouTube 14 sesji/doba (85/7 dni), Threads 0/doba (10/7 dni), LinkedIn 0/doba, X 0.
+**Dowód:** cykl/z11-indeksowanie-2026-12-13.log (hubspot-vs-pipedrive, sprawdzenie-nip, pakiet-formularz-crm-mail), IndexNow bez nowych zmian, wpisy Z11 i Z13 w planie. Bez zmian w kodzie. Uwaga: Z12 w planie podaje błędne ścieżki /kalkulator-zus i /faktura-vat-rr-ksef (404); właściwe to /narzedzia/kalkulator-zus i /strefa-wiedzy/faktura-vat-rr-ksef.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 (odczyt GSC przed/po, z poprawionymi ścieżkami), Z14 po 20:40, Z15 po 22:40, Z16 po 23:40.
