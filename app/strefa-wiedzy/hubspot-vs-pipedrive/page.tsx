@@ -78,9 +78,9 @@ export default function HubspotVsPipedriveArticle() {
               HubSpot vs Pipedrive, który CRM dla małej firmy
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              HubSpot to platforma marketingowa, w której CRM jest jedną z
-              części. Pipedrive to czysty pipeline sprzedażowy. O wyborze
-              decyduje sposób, w jaki firma pozyskuje klientów.
+              Pipedrive to CRM do pilnowania pipeline'u sprzedaży. HubSpot to
+              platforma marketingowa z CRM w środku. O wyborze decyduje to,
+              jak firma pozyskuje klientów.
             </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function HubspotVsPipedriveArticle() {
               ActiveCampaign albo Mailchimpem.
             </p>
 
-            <h2 className={h2}>Dla kogo który</h2>
+            <h2 className={h2}>Pipedrive, co to i dla kogo</h2>
             <ul className={ul}>
               <li>
                 <strong className="text-gray-900 dark:text-white">HubSpot</strong>, gdy sprzedaż napędzają treści, SEO i webinary, a marketing automation ma być w CRM.
