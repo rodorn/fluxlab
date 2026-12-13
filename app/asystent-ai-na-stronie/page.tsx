@@ -32,7 +32,7 @@ export default function Page() {
       h1="Asystent AI na stronie"
       lead="Asystent AI dla firmy odpowiada klientom z Twojego cennika i regulaminu, także na pytania spoza FAQ. Wdrażamy go i sprawdzamy, co mówi."
       ctaLabel="Zapytaj o asystenta"
-      ctaNote="Odpisujemy w godzinę"
+      ctaNote="Odpisujemy codziennie w godz. 11–24"
       checks={[
         {
           title: "Co to jest",
@@ -109,7 +109,7 @@ export default function Page() {
       formHeading="Zapytaj o asystenta AI"
       formIntro="Podaj adres strony i napisz, o co najczęściej pytają klienci."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny. Ustalenia prowadzimy mailowo."
+      microCopy="Odpisujemy codziennie w godz. 11–24. Ustalenia prowadzimy mailowo."
       serviceName="Asystent AI na stronie"
       serviceDesc="Wdrożenie asystenta AI odpowiadającego z cennika, regulaminu i oferty firmy jako przepływ w n8n. Od 790 zł, opieka 190 zł miesięcznie."
       serviceType="Wdrożenie asystenta AI"

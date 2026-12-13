@@ -5,9 +5,9 @@ import ListaKsef2027 from "@/components/ListaKsef2027";
 import { PODATNICY } from "@/lib/terminy-ksef";
 
 export const metadata: Metadata = {
-  title: "Integracja z KSeF od 1 900 zł netto, wycena w godzinę | Fluxlab",
+  title: "Integracja z KSeF od 1 900 zł netto, bezpłatna wycena | Fluxlab",
   description:
-    "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Rozpoznanie 0 zł, wycena w godzinę, wdrożenie w kilka tygodni.",
+    "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Rozpoznanie i wycena 0 zł, wdrożenie w kilka tygodni.",
   alternates: { canonical: "/ksef-integracja" },
   openGraph: {
     title:
@@ -50,7 +50,7 @@ export default function KsefIntegracja() {
       }}
       lead="KSeF jest obowiązkowy, ale faktur nie trzeba przeklejać ręcznie. Spinamy z nim system, którego już używasz: wystawiasz faktury i odbierasz je w jednym miejscu, a numer KSeF i UPO zapisują się przy dokumencie."
       ctaLabel="Sprawdź, co cię obowiązuje"
-      ctaZamow="Wycena w godzinę, 0 zł"
+      ctaZamow="Bezpłatna wycena, odpisujemy w godz. 11–24"
       ctaNote="Dwa kliknięcia, bez wpisywania czegokolwiek"
       powiazane={[
         {
@@ -166,7 +166,7 @@ export default function KsefIntegracja() {
         },
         {
           q: "Ile kosztuje integracja z KSeF?",
-          a: "Rozpoznanie jest bezpłatne, odpowiedź z wyceną wysyłamy w godzinę. Wdrożenie kosztuje od 1 900 zł netto. Gdy wystarczy gotowe narzędzie, faktury kosztowe na maila kosztują 29 zł, a wystawianie faktur z Excela 49 zł netto miesięcznie.",
+          a: "Rozpoznanie jest bezpłatne, odpowiedź z wyceną wysyłamy codziennie w godz. 11–24. Wdrożenie kosztuje od 1 900 zł netto. Gdy wystarczy gotowe narzędzie, faktury kosztowe na maila kosztują 29 zł, a wystawianie faktur z Excela 49 zł netto miesięcznie.",
           linki: [
             { fraza: "faktury kosztowe na maila", href: "/faktury-kosztowe-z-ksef-na-mail" },
             { fraza: "wystawianie faktur z Excela", href: "/faktury-z-excela-do-ksef" },

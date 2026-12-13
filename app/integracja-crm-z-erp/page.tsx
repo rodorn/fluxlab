@@ -42,7 +42,7 @@ export default function IntegracjaCrmZErp() {
         </>
       }
       ctaLabel="Opisz swoje dwa systemy"
-      ctaNote="Odpisujemy w godzinę"
+      ctaNote="Odpisujemy codziennie w godz. 11–24"
       powiazane={[
         {
           przed: "Połączenie CRM z ERP to zwykle pierwszy krok szerszej",
