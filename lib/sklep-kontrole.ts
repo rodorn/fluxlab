@@ -235,7 +235,8 @@ function wybierz(
 
 const ZNACZNIK_PRODUKTU =
   /"@type"\s*:\s*"Product"|og:type["']?\s+content=["']product|schema\.org\/Product|add-to-cart|dodaj do koszyka|name=["']add["']|name=["']id_product["']|product-form/i;
-const MARKA = /\/(marka|marki|brand|brands|producent|producenci|manufacturer)\//i;
+const MARKA =
+  /\/(marka|marki|brand|brands|producent|producenci|manufacturer)\//i;
 
 function sciezka(href: string): string {
   try {
@@ -300,7 +301,9 @@ function kandydaciKategorii(
       !/\.html?$/i.test(s) &&
       !/<img/i.test(l.fragment) &&
       s.replace(/^\/|\/$/g, "").split("/").length <= 2 &&
-      !/\/(strona|page|info|cms|content|pomoc|faq|dostawa|platnosci|o-firmie|sitemap|mapa)/i.test(s)
+      !/\/(strona|page|info|cms|content|pomoc|faq|dostawa|platnosci|o-firmie|sitemap|mapa)/i.test(
+        s,
+      )
     );
   });
   return [
@@ -461,7 +464,9 @@ async function ocenObrazy(
   );
   const jpgDuze = ciezkie.filter(
     (o) =>
-      /\.jpe?g(\?|$)/i.test(o.adres) && !nowy(o.typ) && (o.bajty ?? 0) > 400_000,
+      /\.jpe?g(\?|$)/i.test(o.adres) &&
+      !nowy(o.typ) &&
+      (o.bajty ?? 0) > 400_000,
   );
   const nowoczesne = proba.filter(
     (o, i) => /\.(webp|avif)(\?|$)/i.test(o.adres) || nowy(wymiary[i].typ),
@@ -953,10 +958,19 @@ export async function zbadajSklep(
 ): Promise<{ ustalenia: Ustalenie[]; sklep: WynikSklepu }> {
   let home = await pobierz(baza, 12_000);
   let zapas = false;
-  if (!home || home.status >= 400) {
-    const drugaProba = await pobierz(baza, 15_000, true);
-    if (drugaProba && drugaProba.status < 400) {
-      home = drugaProba;
+  for (const pauza of [0, 4_000]) {
+    if (home && home.status < 400) break;
+    if (pauza) await new Promise((r) => setTimeout(r, pauza));
+    const proba = await pobierz(baza, 15_000, true);
+    console.error(
+      "audyt sklepu, próba zapasowa:",
+      baza,
+      proba?.status ?? "brak odpowiedzi",
+      "poprzednio:",
+      home?.status ?? "brak odpowiedzi",
+    );
+    if (proba && proba.status < 400) {
+      home = proba;
       zapas = true;
     }
   }
@@ -968,7 +982,11 @@ export async function zbadajSklep(
     dostawy: [],
   };
   if (!home || home.status >= 400) {
-    console.error("audyt sklepu, strona główna:", baza, home?.status ?? "brak odpowiedzi");
+    console.error(
+      "audyt sklepu, strona główna:",
+      baza,
+      home?.status ?? "brak odpowiedzi",
+    );
     return { ustalenia: [], sklep: pusty };
   }
 
@@ -987,15 +1005,26 @@ export async function zbadajSklep(
     pobierz(home.adres, 8_000, zapas),
     adresKat ? pobierz(adresKat, 10_000, zapas) : Promise.resolve(null),
   ]);
-  let kat = katPierwsza && kandydaciProduktu(katPierwsza.html, linki(katPierwsza.html, katPierwsza.adres), uzyte).length >= 4
-    ? katPierwsza
-    : null;
+  let kat =
+    katPierwsza &&
+    kandydaciProduktu(
+      katPierwsza.html,
+      linki(katPierwsza.html, katPierwsza.adres),
+      uzyte,
+    ).length >= 4
+      ? katPierwsza
+      : null;
   if (!kat) {
     const produktyGlownej = new Set(kandydaciProduktu(home.html, lista, uzyte));
-    for (const adres of kandydaciKategorii(lista, produktyGlownej, uzyte).slice(0, 3)) {
+    for (const adres of kandydaciKategorii(lista, produktyGlownej, uzyte).slice(
+      0,
+      3,
+    )) {
       const o = await pobierz(adres, 8_000, zapas);
       if (!o || o.status >= 400) continue;
-      if (kandydaciProduktu(o.html, linki(o.html, o.adres), uzyte).length >= 4) {
+      if (
+        kandydaciProduktu(o.html, linki(o.html, o.adres), uzyte).length >= 4
+      ) {
         kat = o;
         uzyte.add(o.adres);
         break;
@@ -1020,10 +1049,15 @@ export async function zbadajSklep(
   if (!prod || prod.status >= 400 || !ZNACZNIK_PRODUKTU.test(prod.html)) {
     prod = null;
     const zrodla = [
-      ...(kat ? [kandydaciProduktu(kat.html, linki(kat.html, kat.adres), uzyte)] : []),
+      ...(kat
+        ? [kandydaciProduktu(kat.html, linki(kat.html, kat.adres), uzyte)]
+        : []),
       kandydaciProduktu(home.html, lista, uzyte),
     ];
-    const proby = [...new Set(zrodla.flatMap((z) => z.slice(0, 2)))].slice(0, 3);
+    const proby = [...new Set(zrodla.flatMap((z) => z.slice(0, 2)))].slice(
+      0,
+      3,
+    );
     for (const adres of proby) {
       const o = await pobierz(adres, 8_000, zapas);
       if (o && o.status < 400 && ZNACZNIK_PRODUKTU.test(o.html)) {
