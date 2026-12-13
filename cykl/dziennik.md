@@ -14765,3 +14765,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 5c5c9679; 404 z 24 h bez źródła, bo baza wizyt nie zapisuje statusu (do ewentualnej decyzji: dodać kolumnę w kolektorze).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z14 od 20:40 (dostępne), Z15, Z16, Z17; po wdrożeniu sprawdzić lastmod w sitemap i IndexNow dla mapy.
+
+## 2026-12-13 02:50
+**Kanał:** widoczność w asystentach AI i ruch wewnętrzny (Z14), pomiar (Z15).
+**Co zrobione:** dodano link do /automatyzacja-dla-biur-rachunkowych w liście linków artykułu /strefa-wiedzy/ksef-2027-w-malej-firmie; Z15 zmierzone, wniosku brak.
+**Ruch:** doba: / 189, /audyt-strony 38, /automatyzacja-dla-ecommerce 31, /strefa-wiedzy/automatyzacja-obslugi-klienta 30, /kontakt 24; b2b-email 653, b2b 84, google-ads 58, google 47, facebook 40; YouTube 18 sesji doby (83 w 7 dni), LinkedIn 1, Threads 0 (15 w 7 dni); lejek 7 dni: 3602 sesji, 10 form_start, 3 zapytania.
+**Dowód:** commit d32f459f, curl na produkcji pokazuje link, IndexNow 2 z 3. /audyt-strony: przed 17 widoków narzędzia / 5 uruchomień / 2 klik_po_wyniku / 3 form_start, po zmianie 5 / 0 / 0 / 0, za mało danych.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (GSC, od 23:40) i Z17 (pomiar poranka, od 04:40). Lokalny build nie działa (Turbopack, symlink node_modules), więc jakosc.mjs nie była uruchomiona; spojnosc.mjs kończy się kodem 1 z 352 rozjazdami sprzed zmiany.
