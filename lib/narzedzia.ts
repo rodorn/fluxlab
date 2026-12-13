@@ -172,6 +172,14 @@ export const businessTools: Narzedzie[] = [
     ikona: "lupa",
   },
   {
+    title: "Darmowy audyt sklepu",
+    description:
+      "Platforma, cache, szybkość kategorii i produktu na telefonie, koszyk, płatności i regulamin, z ceną naprawy.",
+    href: "/audyt-sklepu",
+    ikona: "lupa",
+    badge: "Nowość",
+  },
+  {
     title: "Czarne listy spamowe",
     pytanie: "Czy maile firmy nie lądują w spamie?",
     description:

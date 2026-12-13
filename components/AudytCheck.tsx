@@ -158,6 +158,7 @@ type Wynik = {
     dniRobocze: number;
   };
   dostepy: string[];
+  sklep?: DaneSklepu | null;
   opis: {
     werdykt: string;
     streszczenie: string;
@@ -231,9 +232,11 @@ const NAZWA_OBSZARU: Record<string, string> = {
   poczta: "Poczta firmowa",
   bezpieczenstwo: "Bezpieczeństwo",
   prawo: "Prawo i zaufanie klientów",
+  sklep: "Sklep internetowy",
 };
 
 const KOLEJNOSC_OBSZAROW = [
+  "sklep",
   "zapytania",
   "dostepnosc",
   "szybkosc",
@@ -460,7 +463,97 @@ function WynikiLighthouse({
   );
 }
 
-export default function AudytCheck() {
+type DaneSklepu = {
+  platforma: { nazwa: string; wersja: string | null } | null;
+  strony: {
+    rola: "glowna" | "kategoria" | "produkt";
+    adres: string;
+    status: number | null;
+    ttfbMs: number | null;
+    htmlKB: number | null;
+    lighthouse: { wydajnosc: number | null; lcpMs: number | null } | null;
+  }[];
+  koszyk: { adres: string | null; status: number | null; ok: boolean | null };
+  platnosci: string[];
+  dostawy: string[];
+};
+
+const ROLA_STRONY = { glowna: "Strona główna", kategoria: "Kategoria", produkt: "Karta produktu" } as const;
+
+function PanelSklepu({ s }: { s: DaneSklepu }) {
+  const sciezka = (a: string) => {
+    try {
+      const u = new URL(a);
+      return (u.pathname + u.search).slice(0, 60) || "/";
+    } catch {
+      return a;
+    }
+  };
+  return (
+    <div className="mt-6 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900/60">
+      <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Sklep w liczbach</h3>
+      <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+        Platforma:{" "}
+        <strong>
+          {s.platforma ? `${s.platforma.nazwa}${s.platforma.wersja ? ` ${s.platforma.wersja}` : ""}` : "nie rozpoznana"}
+        </strong>
+      </p>
+      <div className="mt-4 overflow-x-auto">
+        <table className="w-full text-left text-sm">
+          <thead className="text-xs uppercase text-gray-500 dark:text-gray-400">
+            <tr>
+              <th className="py-1 pr-3">Strona</th>
+              <th className="py-1 pr-3">Telefon (Lighthouse)</th>
+              <th className="py-1 pr-3">Serwer</th>
+            </tr>
+          </thead>
+          <tbody>
+            {s.strony.map((x) => {
+              const lh = x.lighthouse?.wydajnosc ?? null;
+              return (
+                <tr key={x.rola} className="border-t border-gray-100 dark:border-gray-800">
+                  <td className="py-2 pr-3">
+                    <span className="font-medium text-gray-900 dark:text-white">{ROLA_STRONY[x.rola]}</span>
+                    <span className="block break-all text-xs text-gray-500 dark:text-gray-400">{sciezka(x.adres)}</span>
+                  </td>
+                  <td className="py-2 pr-3">
+                    {lh === null ? (
+                      <span className="text-gray-500">brak pomiaru</span>
+                    ) : (
+                      <span className={lh >= 90 ? "font-semibold text-green-700 dark:text-green-400" : lh >= 50 ? "font-semibold text-amber-700 dark:text-amber-400" : "font-semibold text-red-700 dark:text-red-400"}>
+                        {lh}/100
+                      </span>
+                    )}
+                  </td>
+                  <td className="py-2 pr-3 whitespace-nowrap text-gray-700 dark:text-gray-300">
+                    {x.ttfbMs !== null ? `${x.ttfbMs} ms` : "brak"}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <ul className="mt-4 space-y-1 text-sm text-gray-700 dark:text-gray-300">
+        <li>
+          Koszyk:{" "}
+          <strong>
+            {s.koszyk.ok === null ? "nie udało się otworzyć" : s.koszyk.ok ? "otwiera się bez błędów" : `błąd (status ${s.koszyk.status})`}
+          </strong>
+        </li>
+        <li>
+          Płatności widoczne przed koszykiem: <strong>{s.platnosci.length ? s.platnosci.join(", ") : "nie widać"}</strong>
+        </li>
+        <li>
+          Dostawa widoczna przed koszykiem: <strong>{s.dostawy.length ? s.dostawy.join(", ") : "nie widać"}</strong>
+        </li>
+      </ul>
+    </div>
+  );
+}
+
+export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) {
+  const klucz = sklep ? `${KLUCZ_WYNIKU}_sklep` : KLUCZ_WYNIKU;
   const [domena, setDomena] = useState("");
   const [stan, setStan] = useState<"idle" | "ladowanie" | "gotowe" | "blad">(
     "idle",
@@ -500,7 +593,7 @@ export default function AudytCheck() {
     wystartowano.current = true;
     // „Zobacz wynik” z powitania otwiera zapisany wynik od razu, bez badania.
     try {
-      const raw = localStorage.getItem(KLUCZ_WYNIKU);
+      const raw = localStorage.getItem(klucz);
       const d = raw ? (JSON.parse(raw) as { kiedy: string; dane: Wynik }) : null;
       const bez = (x: string) => x.toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
       if (
@@ -545,7 +638,7 @@ export default function AudytCheck() {
       setEtap(Math.max(0, Math.min(i, ETAPY.length - 1)));
     }, 200);
     try {
-      const res = await fetch("/api/audyt-www", {
+      const res = await fetch(sklep ? "/api/audyt-sklepu" : "/api/audyt-www", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ domena: cel }),
@@ -569,7 +662,7 @@ export default function AudytCheck() {
           }),
         );
         localStorage.setItem(
-          KLUCZ_WYNIKU,
+          klucz,
           JSON.stringify({ kiedy: new Date().toISOString(), dane }),
         );
       } catch {}
@@ -609,7 +702,7 @@ export default function AudytCheck() {
       }
       setMailStan("ok");
       zglosZdarzenie("audyt_raport_na_maila");
-      gaEvent("generate_lead", { oferta: "strona-www", location: location.pathname, lead_type: "audyt-strony" });
+      gaEvent("generate_lead", { oferta: "strona-www", location: location.pathname, lead_type: sklep ? "audyt-sklepu" : "audyt-strony" });
       konwersjaAds("formularz");
       zglosZdarzenie("zapis_email");
       if (pytanie.trim()) zglosZdarzenie("odpowiedz_kwalifikujaca");
@@ -653,7 +746,7 @@ export default function AudytCheck() {
           required
           value={domena}
           onChange={(e) => setDomena(e.target.value)}
-          placeholder="twojafirma.pl"
+          placeholder={sklep ? "twojsklep.pl" : "twojafirma.pl"}
           aria-label="Adres strony do zbadania"
           className="flex-1 rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
         />
@@ -693,6 +786,11 @@ export default function AudytCheck() {
               </li>
             ))}
           </ol>
+          {sklep && (
+            <p className="mt-4 text-sm font-medium text-gray-700 dark:text-gray-300">
+              Potem szukamy kategorii i karty produktu, mierzymy je na telefonie i sprawdzamy koszyk. Całość trwa do trzech minut.
+            </p>
+          )}
           <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
             Pełne badanie trwa zwykle od trzydziestu sekund do minuty, bo ważymy
             każdy plik osobno, zamiast wierzyć deklaracjom serwera.{" "}
@@ -793,7 +891,7 @@ export default function AudytCheck() {
                     od otrzymania dostępów
                   </p>
                   <a
-                    href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt`}
+                    href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=${sklep ? "audyt-sklepu" : "audyt-strony"}&utm_campaign=po-wyniku#kontakt`}
                     onClick={() => {
                       zglosZdarzenie("audyt_klik_zlecam");
                       zglosZdarzenie("klik_po_wyniku");
@@ -806,6 +904,8 @@ export default function AudytCheck() {
               )}
             </div>
           </div>
+
+          {wynik.sklep && <PanelSklepu s={wynik.sklep} />}
 
           <PopravTo
             domena={wynik.domena}
@@ -1493,7 +1593,7 @@ export default function AudytCheck() {
             <p className="text-sm text-gray-700 dark:text-gray-300">
               Chcesz, żebyśmy spojrzeli na coś jeszcze?{" "}
               <a
-                href="/kontakt?utm_source=audyt-strony&utm_campaign=po-wyniku#kontakt"
+                href={`/kontakt?utm_source=${sklep ? "audyt-sklepu" : "audyt-strony"}&utm_campaign=po-wyniku#kontakt`}
                 onClick={() => zglosZdarzenie("klik_po_wyniku")}
                 className="font-semibold text-accent underline"
               >

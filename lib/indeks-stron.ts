@@ -643,6 +643,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Wpisz adres, a zmierzymy szybkość, certyfikat, widoczność w wyszukiwarce, dostęp dla asystentów AI i zabezpieczenia poczty. Bez rejestracji i bez e-maila."
   },
   {
+    "url": "/audyt-sklepu",
+    "tytul": "Darmowy audyt sklepu internetowego, raport w 3 minuty",
+    "opis": "Wpisz adres sklepu: rozpoznamy platformę, zmierzymy stronę główną, kategorię i produkt na telefonie, sprawdzimy cache, obrazy, schema produktu, koszyk, regulamin i płatności. Za darmo, z ceną naprawy."
+  },
+  {
     "url": "/streszczenie-umowy",
     "tytul": "Streszczenie umowy i ryzyk z PDF, 29 zł",
     "opis": "Wgraj umowę w PDF, a dostaniesz kluczowe zapisy, terminy, kary, ryzyka i punkty do negocjacji. Wynik po kilku minutach, 29 zł netto."

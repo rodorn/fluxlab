@@ -185,6 +185,22 @@ export const PRODUCTS: Product[] = [
   },
   {
     category: "www",
+    name: "Darmowy audyt sklepu",
+    tagline: "Gdzie sklep gubi klientów, w 3 minuty",
+    desc: "Wpisujesz adres sklepu, a automat rozpoznaje platformę, sprawdza cache i kompresję, mierzy na telefonie stronę główną, kategorię i produkt, czyta dane produktu dla Google, waży obrazy i sprawdza koszyk, płatności, dostawy i regulamin. Przy każdej poprawce cena naprawy.",
+    price: "0 zł",
+    href: "/audyt-sklepu",
+    grupa: "diagnostyka",
+    cta: "Zbadaj sklep za darmo",
+    narzedzie: true,
+    bullets: [
+      "szybkość karty produktu na telefonie",
+      "koszyk, BLIK, Przelewy24, PayU, dostawy",
+      "cena naprawy od razu w raporcie",
+    ],
+  },
+  {
+    category: "www",
     name: "Landing z płatnością",
     tagline: "Szybkie wdrożenie pod jedną kampanię",
     desc: "Jedna strona sprzedażowa z formularzem i bramką płatniczą, gotowa pod BLIK i przelewy. Zgłoszenie zapisuje się zanim klient przejdzie do płatności, więc nie tracisz danych osób, które zrezygnują w trakcie.",

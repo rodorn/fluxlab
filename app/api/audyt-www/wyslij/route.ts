@@ -93,13 +93,13 @@ export async function POST(request: Request) {
   await wyslijZgloszenie(
     ladunekZgloszenia({
       email,
-      rodzaj_problemu: "audyt-strony",
+      rodzaj_problemu: dane.rodzaj === "sklep" ? "audyt-sklepu" : "audyt-strony",
       skala: "audyt",
       preferowany_kontakt: "email",
       opis: [
-        `Audyt strony: ${dane.domena}`,
+        `${dane.rodzaj === "sklep" ? "Audyt sklepu" : "Audyt strony"}: ${dane.domena}`,
         pytanie && `Pytanie: ${pytanie}`,
-        "Formularz na stronie: /audyt-strony",
+        `Formularz na stronie: ${dane.rodzaj === "sklep" ? "/audyt-sklepu" : "/audyt-strony"}`,
       ]
         .filter(Boolean)
         .join("\n"),

@@ -123,6 +123,7 @@ export const SEKCJE: Sekcja[] = [
         nazwa: "Strona i poczta",
         strony: [
           s("/audyt-strony", "Darmowy audyt techniczny"),
+          s("/audyt-sklepu", "Darmowy audyt sklepu"),
           s("/czarne-listy", "Czarne listy spamowe"),
           s("/spf-dkim-dmarc", "SPF, DKIM i DMARC z instrukcją"),
           s("/polityka-hasel", "Polityka haseł dla firmy"),

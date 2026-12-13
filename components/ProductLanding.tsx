@@ -138,7 +138,7 @@ function cenaOd(pricing: Tier[]): string | null {
 }
 
 /** Strony z własnym blokiem WebApplication w page.tsx. */
-const WLASNA_WEBAPP = new Set(["audyt-strony", "analiza-lokalizacji", "wdrozenie-n8n-cena"]);
+const WLASNA_WEBAPP = new Set(["audyt-strony", "audyt-sklepu", "analiza-lokalizacji", "wdrozenie-n8n-cena"]);
 
 // Końcówka H1 szeryfową kursywą: część po ostatnim przecinku (do 4 słów),
 // a bez niej dwa ostatnie słowa (w krótkim nagłówku jedno).

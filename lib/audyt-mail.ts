@@ -24,6 +24,7 @@ export type DaneRaportu = {
   wycena: Wycena;
   dostepy: string[];
   opis: RaportAI | null;
+  rodzaj?: "sklep";
 };
 
 const BAZA = "https://fluxlab.pl";
@@ -50,6 +51,7 @@ const NAZWA_OBSZARU: Record<string, string> = {
   poczta: "Poczta firmowa",
   bezpieczenstwo: "Bezpieczeństwo",
   prawo: "Prawo i zaufanie klientów",
+  sklep: "Sklep internetowy",
 };
 
 function esc(t: string): string {

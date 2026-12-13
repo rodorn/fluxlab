@@ -59,6 +59,7 @@ export const MENU: PozycjaMenu[] = [
         tytul: "Sprawdź swoją stronę",
         linki: [
           l("/audyt-strony"),
+          l("/audyt-sklepu"),
           l("/widocznosc-w-google"),
           l("/widocznosc-w-ai"),
           l("/mapa-strony"),
@@ -323,6 +324,7 @@ export const OPIS_MENU: Record<string, string> = {
   "/naprawa-https": "Koniec z ostrzeżeniem w przeglądarce",
   "/kody-qr": "Kody QR, które liczą skany",
   "/audyt-strony": "Wynik w minutę, lista poprawek z ceną",
+  "/audyt-sklepu": "Kategoria, produkt, koszyk i płatności",
   "/widocznosc-w-google": "Czy Google w ogóle Cię widzi",
   "/profil-firmy-google": "Wizytówka w Mapach, 349 zł/mies.",
   "/benchmarking-konkurencji": "Co zmienia konkurencja, od 39 zł/mies.",

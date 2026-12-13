@@ -34,7 +34,8 @@ export type Ustalenie = {
     | "poczta"
     | "bezpieczenstwo"
     | "prawo"
-    | "zapytania";
+    | "zapytania"
+    | "sklep";
   waga: Waga;
   tytul: string;
   /** Co dokładnie zmierzono. Zawsze z liczbą albo cytatem, nigdy ogólnik. */
