@@ -65,9 +65,16 @@ export async function POST(request: Request) {
   ]);
   const sklep = sklepowe?.sklep ?? null;
   const zostalo = () => 280_000 - (Date.now() - start);
-  const szybkosc = sklep && pomiar.osiagalna ? await zmierzSzybkoscSklepu(sklep, zostalo) : [];
   if (sklep?.strony[0]) sklep.strony[0].lighthouse = pomiar.lighthouse;
-  const ustalenia = [...ocenStrone(pomiar), ...(pomiar.osiagalna ? [...(sklepowe?.ustalenia ?? []), ...szybkosc] : [])];
+  const szybkosc = sklep && pomiar.osiagalna ? await zmierzSzybkoscSklepu(sklep, zostalo) : [];
+  const ogolne = ocenStrone(pomiar);
+  const maWebp = ogolne.some((x) => x.klucz === "obrazy_stary_format");
+  const ustalenia = [
+    ...ogolne,
+    ...(pomiar.osiagalna
+      ? [...(sklepowe?.ustalenia ?? []).filter((x) => !(maWebp && x.klucz === "sklep_brak_webp")), ...szybkosc]
+      : []),
+  ];
   const waga = { krytyczne: 0, wazne: 1, drobne: 2 } as const;
   ustalenia.sort((a, b) => waga[a.waga] - waga[b.waga] || b.koszt - a.koszt);
   const wycena = wycenNaprawe(ustalenia);
@@ -145,7 +152,7 @@ export async function POST(request: Request) {
       poczta: pomiar.poczta,
       mobile: pomiar.mobile,
       kursor: pomiar.kursor,
-      lighthouse: pomiar.lighthouse,
+      lighthouse: sklep?.strony[0]?.lighthouse ?? pomiar.lighthouse,
       technologie: pomiar.technologie,
       zapytania: pomiar.zapytania,
       zasoby: {

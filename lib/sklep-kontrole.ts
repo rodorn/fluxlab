@@ -74,7 +74,10 @@ async function dlugosc(
   try {
     const r = await fetch(adres, {
       method: "HEAD",
-      headers: { "user-agent": UA },
+      headers: {
+        "user-agent": UA,
+        accept: "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+      },
       signal: ctl.signal,
     });
     const n = Number(r.headers.get("content-length"));
@@ -169,7 +172,7 @@ function linki(
 }
 
 const NIE_TA_STRONA =
-  /\/(koszyk|cart|basket|checkout|zamowienie|moje-konto|my-account|login|logowanie|rejestracja|kontakt|contact|regulamin|polityka|blog|aktualnosci|o-nas|wishlist|porownanie)([/?.-]|$)|\.(jpg|jpeg|png|webp|pdf|zip)(\?|$)/i;
+  /\/(koszyk|cart|basket|checkout|zamowienie|moje-konto|my-account|login|logowanie|rejestracja|kontakt|contact|regulamin|polityka|blog|aktualnosci|o-nas|wishlist|porownanie)([/?.-]|$)|gift-?cards?|karta-podarunkowa|bon-podarunkow|voucher|\.(jpg|jpeg|png|webp|pdf|zip)(\?|$)/i;
 
 const WZORCE: Record<string, { kategoria: RegExp; produkt: RegExp }> = {
   woocommerce: {
@@ -212,6 +215,82 @@ function wybierz(
       return l.href;
   }
   return null;
+}
+
+const ZNACZNIK_PRODUKTU =
+  /"@type"\s*:\s*"Product"|og:type["']?\s+content=["']product|schema\.org\/Product|add-to-cart|dodaj do koszyka|name=["']add["']|name=["']id_product["']|product-form/i;
+const MARKA = /\/(marka|marki|brand|brands|producent|producenci|manufacturer)\//i;
+
+function sciezka(href: string): string {
+  try {
+    return decodeURIComponent(new URL(href).pathname);
+  } catch {
+    return new URL(href).pathname;
+  }
+}
+
+/** Linki, które wyglądają na kartę produktu: długi adres z myślnikami albo
+ *  .html, z obrazkiem w kafelku i powtórzone (obraz, nazwa, przycisk). */
+function kandydaciProduktu(
+  html: string,
+  lista: { href: string; fragment: string }[],
+  pomin: Set<string>,
+): string[] {
+  const ile = new Map<string, number>();
+  for (const l of lista) ile.set(l.href, 0);
+  for (const m of html.matchAll(/href=["']([^"'#]+)["']/gi)) {
+    const h = m[1].replace(/&amp;/g, "&");
+    for (const k of ile.keys())
+      if (k.endsWith(h) && h.length > 8) ile.set(k, (ile.get(k) ?? 0) + 1);
+  }
+  return lista
+    .filter((l) => {
+      const u = new URL(l.href);
+      const s = sciezka(l.href);
+      const ost = s.replace(/\/$/, "").split("/").pop() ?? "";
+      return (
+        !pomin.has(l.href) &&
+        s !== "/" &&
+        !NIE_TA_STRONA.test(s) &&
+        !MARKA.test(s) &&
+        !/add|id_product|add-to-cart/i.test(u.search) &&
+        (/\.html?$/i.test(ost) || (ost.match(/-/g) ?? []).length >= 3)
+      );
+    })
+    .map((l) => ({
+      href: l.href,
+      p: (/<img/i.test(l.fragment) ? 3 : 0) + Math.min(ile.get(l.href) ?? 0, 5),
+    }))
+    .sort((a, b) => b.p - a.p)
+    .map((x) => x.href);
+}
+
+/** Linki z menu, które mogą być kategorią: krótki adres bez obrazka,
+ *  bez parametrów i nie produkt. Marki na końcu. */
+function kandydaciKategorii(
+  lista: { href: string; fragment: string }[],
+  produkty: Set<string>,
+  pomin: Set<string>,
+): string[] {
+  const k = lista.filter((l) => {
+    const u = new URL(l.href);
+    const s = sciezka(l.href);
+    return (
+      !pomin.has(l.href) &&
+      !produkty.has(l.href) &&
+      s !== "/" &&
+      !u.search &&
+      !NIE_TA_STRONA.test(s) &&
+      !/\.html?$/i.test(s) &&
+      !/<img/i.test(l.fragment) &&
+      s.replace(/^\/|\/$/g, "").split("/").length <= 2 &&
+      !/\/(strona|page|info|cms|content|pomoc|faq|dostawa|platnosci|o-firmie|sitemap|mapa)/i.test(s)
+    );
+  });
+  return [
+    ...k.filter((l) => !MARKA.test(sciezka(l.href))),
+    ...k.filter((l) => MARKA.test(sciezka(l.href))),
+  ].map((l) => l.href);
 }
 
 /** Obiekty JSON-LD ze strony, z rozwiniętym @graph. */
@@ -260,6 +339,14 @@ const PLATNOSCI: [string, RegExp][] = [
   ["Apple Pay / Google Pay", /apple\s?pay|google\s?pay/i],
   ["płatność przy odbiorze", /za pobraniem|przy odbiorze/i],
 ];
+const KOD_PLATNOSCI: Record<string, RegExp> = {
+  BLIK: /blik[^"'\s]*\.(svg|png|webp|jpe?g)|alt=["'][^"']*\bblik\b/i,
+  Przelewy24: /przelewy24/i,
+  PayU: /payu\.com|payu-|ps_payu|payu_|\/payu\//i,
+  Tpay: /tpay\.com|\/tpay\//i,
+  Paynow: /paynow/i,
+  PayPo: /paypo/i,
+};
 const DOSTAWY: [string, RegExp][] = [
   ["InPost", /inpost|paczkomat/i],
   ["DPD", /\bdpd\b/i],
@@ -351,14 +438,17 @@ async function ocenObrazy(
   const ciezkie = proba
     .map((o, i) => ({ ...o, ...wymiary[i] }))
     .filter((o) => o.bajty !== null);
+  const nowy = (typ: string) => /webp|avif/i.test(typ);
   const png = ciezkie.filter(
-    (o) => /\.png(\?|$)/i.test(o.adres) && (o.bajty ?? 0) > 150_000,
+    (o) =>
+      /\.png(\?|$)/i.test(o.adres) && !nowy(o.typ) && (o.bajty ?? 0) > 150_000,
   );
   const jpgDuze = ciezkie.filter(
-    (o) => /\.jpe?g(\?|$)/i.test(o.adres) && (o.bajty ?? 0) > 400_000,
+    (o) =>
+      /\.jpe?g(\?|$)/i.test(o.adres) && !nowy(o.typ) && (o.bajty ?? 0) > 400_000,
   );
-  const nowoczesne = proba.filter((o) =>
-    /\.(webp|avif)(\?|$)/i.test(o.adres),
+  const nowoczesne = proba.filter(
+    (o, i) => /\.(webp|avif)(\?|$)/i.test(o.adres) || nowy(wymiary[i].typ),
   ).length;
   const wynik: Ustalenie[] = [];
 
@@ -471,6 +561,24 @@ function ocenCache(
         300,
         SERWER,
         "Szybsze otwieranie stron i większa odporność na wzrost ruchu.",
+      ),
+    );
+  }
+
+  const saas = ["shopify", "shoper", "idosell", "skyshop"].includes(
+    platforma?.id ?? "",
+  );
+  if (!wp && !saas && !trafienie && czas1 > 450 && (czas2 ?? 9_999) > 450) {
+    wynik.push(
+      u(
+        "sklep_brak_cache",
+        "wazne",
+        "Sklep generuje każdą stronę od nowa, bez cache",
+        `Dwa kolejne zapytania o stronę główną: ${czas1} ms i ${czas2 ?? "brak"} ms, w nagłówkach nie ma trafienia w cache.${platforma?.id === "prestashop" ? " PrestaShop sam nie zapisuje gotowych stron, robi to dopiero moduł cache (na serwerach LiteSpeed moduł LiteSpeed Cache)." : ""}`,
+        "Każde wejście klienta liczy stronę w PHP i bazie danych. Sklep jest przez to wolny na każdej podstronie, a przy większym ruchu, np. w kampanii, zwalnia jeszcze bardziej.",
+        400,
+        SERWER,
+        "Odpowiedź serwera kilka razy szybsza na stronie głównej, kategoriach i produktach.",
       ),
     );
   }
@@ -630,8 +738,11 @@ function ocenZaufanie(
       ),
     );
   }
-  const platnosci = PLATNOSCI.filter(([, re]) =>
-    re.test(tekst + " " + znaczniki),
+  const kod = strony.map((s) => s.html).join(" ");
+  const platnosci = PLATNOSCI.filter(
+    ([n, re]) =>
+      re.test(tekst + " " + znaczniki) ||
+      (KOD_PLATNOSCI[n]?.test(kod) ?? false),
   ).map(([n]) => n);
   const dostawy = DOSTAWY.filter(([, re]) =>
     re.test(tekst + " " + znaczniki),
@@ -690,8 +801,10 @@ async function sprawdzKoszyk(
   produktHtml: string | null,
   lista: { href: string; fragment: string }[],
 ): Promise<{ wynik: WynikSklepu["koszyk"]; ustalenia: Ustalenie[] }> {
-  const zLinku = lista.find((l) =>
-    /(koszyk|cart|basket)/i.test(new URL(l.href).pathname),
+  const zLinku = lista.find(
+    (l) =>
+      /(koszyk|cart|basket)/i.test(new URL(l.href).pathname) &&
+      !/add|id_product|token/i.test(new URL(l.href).search),
   )?.href;
   const kandydaci = [
     ...(zLinku ? [zLinku] : []),
@@ -828,10 +941,25 @@ export async function zbadajSklep(
   if (adresKat) uzyte.add(adresKat);
   const adresProd0 = wybierz(lista, wz.produkt, uzyte);
 
-  const [drugi, kat] = await Promise.all([
+  const [drugi, katPierwsza] = await Promise.all([
     pobierz(home.adres, 8_000),
     adresKat ? pobierz(adresKat) : Promise.resolve(null),
   ]);
+  let kat = katPierwsza && kandydaciProduktu(katPierwsza.html, linki(katPierwsza.html, katPierwsza.adres), uzyte).length >= 4
+    ? katPierwsza
+    : null;
+  if (!kat) {
+    const produktyGlownej = new Set(kandydaciProduktu(home.html, lista, uzyte));
+    for (const adres of kandydaciKategorii(lista, produktyGlownej, uzyte).slice(0, 3)) {
+      const o = await pobierz(adres, 8_000);
+      if (!o || o.status >= 400) continue;
+      if (kandydaciProduktu(o.html, linki(o.html, o.adres), uzyte).length >= 4) {
+        kat = o;
+        uzyte.add(o.adres);
+        break;
+      }
+    }
+  }
   let adresProd = adresProd0;
   if (!adresProd && kat) {
     const lk = linki(kat.html, kat.adres);
@@ -846,7 +974,22 @@ export async function zbadajSklep(
       )?.href ??
       null;
   }
-  const prod = adresProd ? await pobierz(adresProd) : null;
+  let prod = adresProd ? await pobierz(adresProd) : null;
+  if (!prod || prod.status >= 400 || !ZNACZNIK_PRODUKTU.test(prod.html)) {
+    prod = null;
+    const zrodla = [
+      ...(kat ? [kandydaciProduktu(kat.html, linki(kat.html, kat.adres), uzyte)] : []),
+      kandydaciProduktu(home.html, lista, uzyte),
+    ];
+    const proby = [...new Set(zrodla.flatMap((z) => z.slice(0, 2)))].slice(0, 3);
+    for (const adres of proby) {
+      const o = await pobierz(adres, 8_000);
+      if (o && o.status < 400 && ZNACZNIK_PRODUKTU.test(o.html)) {
+        prod = o;
+        break;
+      }
+    }
+  }
 
   const ocenione: Odp[] = [home, kat, prod].filter((x): x is Odp => !!x);
   const strony: StronaSklepu[] = [
@@ -942,9 +1085,9 @@ export async function zmierzSzybkoscSklepu(
   sklep: WynikSklepu,
   zostaloMs: () => number,
 ): Promise<Ustalenie[]> {
-  for (const rola of ["produkt", "kategoria"] as const) {
+  for (const rola of ["produkt", "kategoria", "glowna"] as const) {
     const s = sklep.strony.find((x) => x.rola === rola);
-    if (!s || zostaloMs() < 65_000) continue;
+    if (!s || s.lighthouse || zostaloMs() < 65_000) continue;
     s.lighthouse = await zmierzLighthouse(s.adres).catch(() => null);
   }
   return ocenSzybkoscStron(sklep.strony);
