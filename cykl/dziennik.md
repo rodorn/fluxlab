@@ -14788,3 +14788,35 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Trzy najważniejsze zadania na dziś:** Z3 (09:10, odczyt GSC i prośby indeksowania zaległych adresów), Z4+Z5 (zapytania na pozycji 8-30 i poprawa jednej strony), Z2+Z8 (lejek google-ads: gdzie znika 89 sesji tygodniowo, jedna zmiana).
 **Plan:** 16 zadań (Z1-Z16, 07:40-23:40), niedziela bez maili; artykuł z kalendarza (14.12) wstawi strateg do planu na poniedziałek.
 **Dla Pawła:** (1) Zgłoszenia id 72 (telefon) i id 74 (9.12, „Kontakt") nadal bez odpowiedzi; odpisz z panelu leadów, ok. 3 min. (2) Karta na https://biuro.fluxlab.pl/decyzje/ (nie pilna): czy wznowić outreach z raportem od 14.12; rekomendacja: nie wznawiać, lejek formularza (10 form_start na 609 ludzi) jest wąskim gardłem, ok. 2 min.
+
+## 2026-12-13 06:43
+**Kanał:** brak (plan).
+**Co zrobione:** nic, czekam na Z1 o 07:40. Wszystkie zadania planu z 13.12 mają „nie wcześniej niż" po 06:43.
+**Ruch:** `pomiar-kanalow.py` 24 h: 78 ludzi (bez odsyłacza 33, b2b 16, google-ads 13, fluxlab 5, Google 4, YouTube 2); 7 dni: 608 ludzi.
+**Dowód:** cykl/plan-ruchu.md, bez zmian.
+**Dla Pawła:** pusto.
+**Zostało otwarte:** Z1-Z16.
+
+## 2026-12-13 08:43
+**Kanał:** brak (pomiar, Z1 i Z2 planu).
+**Co zrobione:** pomiar leadów i lejka google-ads; wskazany element do Z8: wymagane pole „system do faktur” w formularzu na /ksef-integracja-erp.
+**Ruch:** 24 h: 73 sesje (bez odsyłacza 33, google-ads 14, b2b 14, fluxlab 5, Google 4, Facebook 2); 7 dni: 611.
+**Dowód:** cykl/plan-ruchu.md (Z1, Z2 odhaczone). google-ads 7 dni 92 sesje: /ksef-integracja-erp 38 sesji, widok formularza 27, dotyk pola 1, form_start 0; /wlasny-crm 30/29/5/1; /audyt-strony 18/17/7/1. Leady: 0 zgłoszeń z formularza w Zoho z 24 h, Resend 3 delivered, 0 bounced, spam 0.
+**Dla Pawła:** zgłoszenia id 72 i 74 nadal bez widocznej odpowiedzi w Wysłanych; odpowiedź z panelu leadów.
+**Zostało otwarte:** Z3-Z16; Z8 ma robić pole „system do faktur” jako opcjonalne.
+
+## 2026-12-13 10:55
+**Kanał:** brak (plan, Z3: widoczność w Google, indeksowanie).
+**Co zrobione:** Z3: prośby indeksowania GSC przyjęte dla /pakiet-formularz-crm-mail i /strefa-wiedzy/ksef-2027-w-malej-firmie; /demo/kampania-doniczka dwa razy bez potwierdzenia po 3 min (adres nadal „nie znajduje się w Google"), zostaje na później.
+**Ruch:** `raport_ruchu.py` doba: 1198 odsłon, 551 osób (większość to piksele b2b-email 635, b2b 79, google-ads 58, Google 32); `pomiar-kanalow.py` 24 h: 73 sesje (bez odsyłacza 35, b2b 14, google-ads 12); 7 dni: 619. GSC od 19.09: 316 kliknięć, 17,1 tys. wyświetleń, CTR 1,8%, poz. 15,6; indeks: 258 zindeksowanych, 434 nie; mapa: 366 wykrytych, odczyt 12.12. Zapytania spoza „fluxlab": „wdrożenie n8n wrocław" 3 kl., „faktura wewnętrzna a ksef" 37 wyśw., „jak sprawdzić czy mam adres do e doręczeń" 32 wyśw.
+**Dowód:** cykl/plan-ruchu.md (Z3 odhaczone), log w tym wpisie. IndexNow: brak zmian do zgłoszenia.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4-Z12 wg godzin; ponowić prośbę dla /demo/kampania-doniczka przy Z11; filtr 7 dni w GSC przez adres nie działa (start_date/num_of_days ignorowane), odczyt 7 dni wymaga kliknięcia w selektor dat.
+
+## 2026-12-13 12:55
+**Kanał:** brak (plan, Z4 i Z5: widoczność w Google).
+**Co zrobione:** Z4: odczyt GSC 28 dni dla trzech zapytań na poz. 8-30; Z5: artykuł HubSpot vs Pipedrive odpowiada teraz na „pipedrive co to” w leadzie i H2 (znaków 8128 → 8126).
+**Ruch:** nie odczytany w tym przebiegu (ostatni odczyt w wpisie 10:55: doba 1198 odsłon, 551 osób, 24 h pomiar 73 sesje).
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/hubspot-vs-pipedrive (200, nowy H2 na produkcji), commit fbc042e9, IndexNow 1 adres. Tabela Z4: automatyzacja raportowania 109 wyśw./poz. 16,2 (strona zmieniona 11.12, pominięta); asystent ai dla firmy 71/28,7 (strona zmieniona 12.12, pominięta); pipedrive co to 23/9,1 (wybrana); crm dla firm leasingowych 50/9,0, ale strona już na poz. 4,0.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6-Z16 wg godzin; „automatyzacja raportowania” i „asystent ai dla firmy” sprawdzić po 7 dniach od zmian z 11.12 i 12.12.
