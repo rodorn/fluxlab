@@ -17,7 +17,7 @@ export default function StopkaCta() {
           Napisz, czego potrzebujesz
         </p>
         <p className="mx-auto mt-4 max-w-md text-white/85">
-          Odpiszemy z ceną i terminem, w godzinę.
+          Odpiszemy z ceną i terminem, codziennie w godz. 11–24.
         </p>
         <Link
           href="/kontakt"
