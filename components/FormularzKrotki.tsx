@@ -228,7 +228,15 @@ export default function FormularzKrotki({
         {naglowek}
       </p>
       <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-        Wolisz zadzwonić sam?{" "}
+        Najszybciej przez formularz albo{" "}
+        <a
+          href="https://wa.me/48665466565"
+          data-cta="whatsapp_formularz"
+          className="font-semibold text-accent underline underline-offset-2"
+        >
+          WhatsApp
+        </a>
+        . Telefon{" "}
         <a
           href="tel:+48665466565"
           data-cta="telefon_formularz"
@@ -236,6 +244,7 @@ export default function FormularzKrotki({
         >
           665 466 565
         </a>
+        , gdy nie odbieramy, oddzwonimy.
       </p>
       <div
         aria-hidden="true"

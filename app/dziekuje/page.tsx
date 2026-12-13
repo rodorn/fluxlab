@@ -82,15 +82,7 @@ export default function Dziekuje() {
               </p>
 
               <p className="mb-6 text-center text-base text-gray-800 dark:text-gray-200">
-                Wolisz od razu? Zadzwoń:{" "}
-                <a
-                  href="tel:+48665466565"
-                  data-cta="telefon_dziekuje"
-                  className="font-semibold text-accent underline underline-offset-2"
-                >
-                  665 466 565
-                </a>{" "}
-                albo{" "}
+                Najszybciej{" "}
                 <a
                   href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20wys%C5%82a%C5%82em%20zg%C5%82oszenie%20na%20fluxlab.pl."
                   data-cta="whatsapp_dziekuje"
@@ -98,7 +90,15 @@ export default function Dziekuje() {
                 >
                   napisz na WhatsApp
                 </a>
-                .
+                . Telefon{" "}
+                <a
+                  href="tel:+48665466565"
+                  data-cta="telefon_dziekuje"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
+                  665 466 565
+                </a>
+                , gdy nie odbieramy, oddzwonimy.
               </p>
 
               <div className="bg-accent/5 dark:bg-accent/10 border border-accent/20 rounded-xl p-5 mb-8">

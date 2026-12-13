@@ -287,8 +287,11 @@ export default function ProductLanding(p: ProductLandingProps) {
                   data-cta="telefon_start_1zl"
                   className="btn-secondary w-full max-w-xl"
                 >
-                  Zadzwoń teraz: 665 466 565
+                  Telefon 665 466 565
                 </a>
+                <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
+                  Gdy nie odbieramy, oddzwonimy. Najszybciej przez formularz wyżej.
+                </p>
               </div>
             )}
             {p.linkPodFormularzem && (
