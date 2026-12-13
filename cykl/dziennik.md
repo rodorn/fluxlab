@@ -14820,3 +14820,29 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/hubspot-vs-pipedrive (200, nowy H2 na produkcji), commit fbc042e9, IndexNow 1 adres. Tabela Z4: automatyzacja raportowania 109 wyśw./poz. 16,2 (strona zmieniona 11.12, pominięta); asystent ai dla firmy 71/28,7 (strona zmieniona 12.12, pominięta); pipedrive co to 23/9,1 (wybrana); crm dla firm leasingowych 50/9,0, ale strona już na poz. 4,0.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z6-Z16 wg godzin; „automatyzacja raportowania” i „asystent ai dla firmy” sprawdzić po 7 dniach od zmian z 11.12 i 12.12.
+
+## 2026-12-13 14:55
+**Kanał:** brak (plan, Z6 i Z7: pomiary YouTube/Threads i narzędzi).
+**Co zrobione:** Z6: YouTube 10 sesji doby / 80 w 7 dni, Threads 12 / 7 dni; Z7: wskazana przeszkoda w /sprawdzenie-nip, baner cookies zasłania pole NIP i przycisk na telefonie (7 widoków, 1 uruchomienie).
+**Ruch:** doba 1193 odsłony, 543 osoby (raport_ruchu); pomiar-kanalow 24 h: 71 sesji ludzi, bez odsyłacza 36, google-ads 12, b2b 11, Google 3, Facebook 2.
+**Dowód:** cykl/plan-ruchu.md (Z6, Z7 odhaczone), zrzut /tmp/telefon-1797169429922.png. Bez zmian w kodzie, więc bez commitu i IndexNow.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8: zmiana tylko dla banera cookies na /sprawdzenie-nip (nie zasłaniać pola NIP, np. baner przypięty do dołu ekranu), telefon-test przed i po; Z9-Z16 wg godzin.
+
+<!-- WYSLANO 2026-12-13 15:55 -->
+
+## 2026-12-13 17:00
+**Kanał:** brak (plan, Z8: przeszkoda w narzędziu KSeF/NIP).
+**Co zrobione:** Z8: na /sprawdzenie-nip w telefonie nagłówek niżej zajmuje mniej miejsca, więc pole NIP jest widoczne nad banerem cookies (przycisk „Sprawdź firmę” nadal przy samym banerze).
+**Ruch:** doba 1193 odsłony, 543 osoby (raport_ruchu, odczyt z poprzedniego wpisu; bez nowego pomiaru w tym przebiegu poza lejkiem 7 dni: 3746 sesji, 12 form_start, 3 zapytania).
+**Dowód:** commit a98a2328, zrzuty przed/po w /tmp/telefon-1797176616688.png i /tmp/telefon-1797176790585.png, IndexNow 1 adres. Lokalny build nie działa (node_modules), spojnosc.mjs bez błędów w zmienionym pliku, build zrobił Vercel (strona odpowiada ze zmianą).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z9 (Bing AI Performance, wymaga sesji w przeglądarce), Z10-Z16 wg godzin.
+
+## 2026-12-13 18:50
+**Kanał:** widoczność w asystentach AI (Bing/Copilot) i Facebook (przez FL_meta).
+**Co zrobione:** Z9: odczyt cytowań Copilota i zgłoszenie 10 zmienionych adresów w Bing URL Submission; Z10: zlecenie FL_meta postu na poniedziałek o /numer-ksef.
+**Ruch:** doba 1186 odsłon, 540 osób; źródła: b2b-email 633, b2b 57, google-ads 57, zleca 30; YouTube 10 sesji/doba (86/7 dni), Threads 10/7 dni, LinkedIn 1/7 dni, X 0. Facebook 4/doba, 53/7 dni. Bing AI: 192 cytowania w 7 dni (5-11.12), 472 od 7.10.
+**Dowód:** cykl/plan-ruchu.md (Z9, Z10 odhaczone), Bing „Today at 18:44” dla 10 adresów, `sesja napisz FL_meta` doręczone 18:44. Bez zmian w kodzie, bez commitu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 (prośby GSC dla zmienionych dziś stron), Z12, Z13 dostępne; Z14 po 20:40, Z15 po 22:40, Z16 po 23:40.
