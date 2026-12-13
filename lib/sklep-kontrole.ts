@@ -37,14 +37,18 @@ type Odp = {
   adres: string;
 };
 
-async function pobierz(adres: string, czasMs = 10_000): Promise<Odp | null> {
+async function pobierz(
+  adres: string,
+  czasMs = 10_000,
+  ua = UA,
+): Promise<Odp | null> {
   const start = Date.now();
   const ctl = new AbortController();
   const stop = setTimeout(() => ctl.abort(), czasMs);
   try {
     const r = await fetch(adres, {
       headers: {
-        "user-agent": UA,
+        "user-agent": ua,
         accept: "text/html,application/xhtml+xml",
         "accept-language": "pl-PL,pl;q=0.9",
       },
@@ -899,6 +903,20 @@ function ocenSzybkoscStron(strony: StronaSklepu[]): Ustalenie[] {
           `Szybsze otwieranie ${nazwa} i więcej klientów, którzy dochodzą do zakupu.`,
         ),
       );
+    } else if (lh === null && (s.lighthouse?.lcpMs ?? 0) > 4000) {
+      const lcp = (s.lighthouse!.lcpMs! / 1000).toFixed(1);
+      wynik.push(
+        u(
+          `sklep_wolna_${s.rola}`,
+          s.lighthouse!.lcpMs! > 6000 ? "krytyczne" : "wazne",
+          `Wolna strona ${nazwa} na telefonie: główna treść po ${lcp} s`,
+          `Lighthouse na telefonie dla ${s.adres}: największy element strony pojawia się po ${lcp} s (Google uznaje za dobre do 2,5 s).`,
+          "To strona, na której klient decyduje o zakupie. Wolne ładowanie na telefonie to utracone zamówienia i słabsza pozycja w Google.",
+          s.rola === "produkt" ? 450 : 350,
+          SERWER,
+          `Szybsze otwieranie ${nazwa} i więcej klientów, którzy dochodzą do zakupu.`,
+        ),
+      );
     } else if (s.ttfbMs !== null && s.ttfbMs > 1500) {
       wynik.push(
         u(
@@ -921,7 +939,14 @@ export async function zbadajSklep(
   baza: string,
   domena: string,
 ): Promise<{ ustalenia: Ustalenie[]; sklep: WynikSklepu }> {
-  const home = (await pobierz(baza, 12_000)) ?? (await pobierz(baza, 15_000));
+  let home = await pobierz(baza, 12_000);
+  if (!home || home.status >= 400)
+    home =
+      (await pobierz(
+        baza,
+        15_000,
+        "Mozilla/5.0 (compatible; FluxlabAudyt/1.0; +https://fluxlab.pl/audyt)",
+      )) ?? home;
   const pusty: WynikSklepu = {
     platforma: null,
     strony: [],

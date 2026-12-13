@@ -517,7 +517,11 @@ function PanelSklepu({ s }: { s: DaneSklepu }) {
                     <span className="block break-all text-xs text-gray-500 dark:text-gray-400">{sciezka(x.adres)}</span>
                   </td>
                   <td className="py-2 pr-3">
-                    {lh === null ? (
+                    {lh === null && x.lighthouse?.lcpMs ? (
+                      <span className={x.lighthouse.lcpMs <= 2500 ? "font-semibold text-green-700 dark:text-green-400" : x.lighthouse.lcpMs <= 4000 ? "font-semibold text-amber-700 dark:text-amber-400" : "font-semibold text-red-700 dark:text-red-400"}>
+                        treść po {(x.lighthouse.lcpMs / 1000).toFixed(1).replace(".", ",")} s
+                      </span>
+                    ) : lh === null ? (
                       <span className="text-gray-500">brak pomiaru</span>
                     ) : (
                       <span className={lh >= 90 ? "font-semibold text-green-700 dark:text-green-400" : lh >= 50 ? "font-semibold text-amber-700 dark:text-amber-400" : "font-semibold text-red-700 dark:text-red-400"}>
