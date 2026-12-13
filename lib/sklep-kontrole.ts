@@ -37,21 +37,31 @@ type Odp = {
   adres: string;
 };
 
+/** Nagłówki jak w zwykłym audycie strony. Część zapór (np. Cloudflare) odrzuca
+ *  zapytanie z adresu serwera, gdy przedstawia się jako iPhone. */
+const ZAPASOWE = {
+  "user-agent":
+    "Mozilla/5.0 (compatible; FluxlabAudyt/1.0; +https://fluxlab.pl/audyt)",
+  "accept-encoding": "gzip, deflate, br",
+};
+
 async function pobierz(
   adres: string,
   czasMs = 10_000,
-  ua = UA,
+  zapas = false,
 ): Promise<Odp | null> {
   const start = Date.now();
   const ctl = new AbortController();
   const stop = setTimeout(() => ctl.abort(), czasMs);
   try {
     const r = await fetch(adres, {
-      headers: {
-        "user-agent": ua,
-        accept: "text/html,application/xhtml+xml",
-        "accept-language": "pl-PL,pl;q=0.9",
-      },
+      headers: zapas
+        ? ZAPASOWE
+        : {
+            "user-agent": UA,
+            accept: "text/html,application/xhtml+xml",
+            "accept-language": "pl-PL,pl;q=0.9",
+          },
       redirect: "follow",
       signal: ctl.signal,
     });
@@ -806,6 +816,7 @@ async function sprawdzKoszyk(
   platforma: Platforma | null,
   produktHtml: string | null,
   lista: { href: string; fragment: string }[],
+  zapas: boolean,
 ): Promise<{ wynik: WynikSklepu["koszyk"]; ustalenia: Ustalenie[] }> {
   const zLinku = lista.find(
     (l) =>
@@ -820,7 +831,7 @@ async function sprawdzKoszyk(
   ];
   let ostatni: { adres: string; status: number; html: string } | null = null;
   for (const adres of [...new Set(kandydaci)].slice(0, 3)) {
-    const o = await pobierz(adres, 8_000);
+    const o = await pobierz(adres, 8_000, zapas);
     if (!o) continue;
     ostatni = { adres: o.adres, status: o.status, html: o.html };
     if (o.status < 400 && !BLAD_W_HTML.test(o.html.slice(0, 400_000))) break;
@@ -941,13 +952,14 @@ export async function zbadajSklep(
   domena: string,
 ): Promise<{ ustalenia: Ustalenie[]; sklep: WynikSklepu }> {
   let home = await pobierz(baza, 12_000);
-  if (!home || home.status >= 400)
-    home =
-      (await pobierz(
-        baza,
-        15_000,
-        "Mozilla/5.0 (compatible; FluxlabAudyt/1.0; +https://fluxlab.pl/audyt)",
-      )) ?? home;
+  let zapas = false;
+  if (!home || home.status >= 400) {
+    const drugaProba = await pobierz(baza, 15_000, true);
+    if (drugaProba && drugaProba.status < 400) {
+      home = drugaProba;
+      zapas = true;
+    }
+  }
   const pusty: WynikSklepu = {
     platforma: null,
     strony: [],
@@ -972,8 +984,8 @@ export async function zbadajSklep(
   const adresProd0 = wybierz(lista, wz.produkt, uzyte);
 
   const [drugi, katPierwsza] = await Promise.all([
-    pobierz(home.adres, 8_000),
-    adresKat ? pobierz(adresKat) : Promise.resolve(null),
+    pobierz(home.adres, 8_000, zapas),
+    adresKat ? pobierz(adresKat, 10_000, zapas) : Promise.resolve(null),
   ]);
   let kat = katPierwsza && kandydaciProduktu(katPierwsza.html, linki(katPierwsza.html, katPierwsza.adres), uzyte).length >= 4
     ? katPierwsza
@@ -981,7 +993,7 @@ export async function zbadajSklep(
   if (!kat) {
     const produktyGlownej = new Set(kandydaciProduktu(home.html, lista, uzyte));
     for (const adres of kandydaciKategorii(lista, produktyGlownej, uzyte).slice(0, 3)) {
-      const o = await pobierz(adres, 8_000);
+      const o = await pobierz(adres, 8_000, zapas);
       if (!o || o.status >= 400) continue;
       if (kandydaciProduktu(o.html, linki(o.html, o.adres), uzyte).length >= 4) {
         kat = o;
@@ -1004,7 +1016,7 @@ export async function zbadajSklep(
       )?.href ??
       null;
   }
-  let prod = adresProd ? await pobierz(adresProd) : null;
+  let prod = adresProd ? await pobierz(adresProd, 10_000, zapas) : null;
   if (!prod || prod.status >= 400 || !ZNACZNIK_PRODUKTU.test(prod.html)) {
     prod = null;
     const zrodla = [
@@ -1013,7 +1025,7 @@ export async function zbadajSklep(
     ];
     const proby = [...new Set(zrodla.flatMap((z) => z.slice(0, 2)))].slice(0, 3);
     for (const adres of proby) {
-      const o = await pobierz(adres, 8_000);
+      const o = await pobierz(adres, 8_000, zapas);
       if (o && o.status < 400 && ZNACZNIK_PRODUKTU.test(o.html)) {
         prod = o;
         break;
@@ -1063,6 +1075,7 @@ export async function zbadajSklep(
     platforma,
     prod?.html ?? null,
     lista,
+    zapas,
   );
   const obr = await ocenObrazy(
     ocenione.map((s, i) => ({
