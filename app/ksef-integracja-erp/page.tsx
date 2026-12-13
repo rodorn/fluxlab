@@ -97,7 +97,7 @@ export default function KsefIntegracjaErp() {
       <TrybReklamy />
       <HeaderReklamy />
       <main>
-        <section id="wycena" className="container-wide scroll-mt-16 pt-4 pb-10 text-center">
+        <section id="wycena" className="container-wide scroll-mt-16 pt-20 pb-10 text-center">
           <H1Wariant
             className="h1-strony mx-auto max-w-3xl"
             warianty={[
