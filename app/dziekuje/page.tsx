@@ -35,13 +35,19 @@ export default function Dziekuje() {
                 Mamy Twoje zgłoszenie
               </h1>
 
-              <ol className="flex items-start justify-between gap-2 mb-8 max-w-md mx-auto" aria-label="Co dalej">
+              <ol
+                className="flex items-start justify-between gap-2 mb-8 max-w-md mx-auto"
+                aria-label="Co dalej"
+              >
                 {[
                   "Dostaliśmy zgłoszenie",
                   "Odpisujemy w godzinę",
                   "Rozmowa albo Meet",
                 ].map((krok, i) => (
-                  <li key={krok} className="relative flex-1 flex flex-col items-center text-center">
+                  <li
+                    key={krok}
+                    className="relative flex-1 flex flex-col items-center text-center"
+                  >
                     {i > 0 && (
                       <span
                         aria-hidden="true"
@@ -65,14 +71,19 @@ export default function Dziekuje() {
               </ol>
 
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-6 text-center">
-                Odezwiemy się z odpowiedzią w godzinę. Jeśli widzimy potencjał na
-                automatyzację, odpiszemy z konkretnym zakresem i wyceną. Jeśli
-                nie, napiszemy wprost, dlaczego nie warto tego automatyzować na
-                tym etapie.
+                Odezwiemy się z odpowiedzią w godzinę. Jeśli widzimy potencjał
+                na automatyzację, odpiszemy z konkretnym zakresem i wyceną.
+                Jeśli nie, napiszemy wprost, dlaczego nie warto tego
+                automatyzować na tym etapie.
+              </p>
+
+              <p className="mb-2 text-center text-sm text-gray-600 dark:text-gray-400">
+                Odpisuje Paweł Iwanek, codziennie w godz. 11–24. Zgłoszenie po
+                24:00 dostaje odpowiedź do 12:00.
               </p>
 
               <p className="mb-6 text-center text-base text-gray-800 dark:text-gray-200">
-                Wolisz porozmawiać od razu? Zadzwoń:{" "}
+                Wolisz od razu? Zadzwoń:{" "}
                 <a
                   href="tel:+48665466565"
                   data-cta="telefon_dziekuje"
@@ -80,7 +91,15 @@ export default function Dziekuje() {
                 >
                   665 466 565
                 </a>{" "}
-                (11–24).
+                albo{" "}
+                <a
+                  href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20wys%C5%82a%C5%82em%20zg%C5%82oszenie%20na%20fluxlab.pl."
+                  data-cta="whatsapp_dziekuje"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
+                  napisz na WhatsApp
+                </a>
+                .
               </p>
 
               <div className="bg-accent/5 dark:bg-accent/10 border border-accent/20 rounded-xl p-5 mb-8">
@@ -88,10 +107,10 @@ export default function Dziekuje() {
                   <strong className="text-gray-900 dark:text-white">
                     Tymczasem:
                   </strong>{" "}
-                  jeśli chcesz przyspieszyć diagnozę, odpisz na mail z potwierdzeniem
-                  trzema rzeczami: skąd dziś wpadają leady, gdzie trafiają i co
-                  zespół robi z nimi ręcznie. To zwykle wystarczy, żeby pokazać,
-                  od którego kroku zacząć.
+                  jeśli chcesz przyspieszyć diagnozę, odpisz na mail z
+                  potwierdzeniem trzema rzeczami: skąd dziś wpadają leady, gdzie
+                  trafiają i co zespół robi z nimi ręcznie. To zwykle wystarczy,
+                  żeby pokazać, od którego kroku zacząć.
                 </p>
               </div>
 
@@ -138,7 +157,8 @@ export default function Dziekuje() {
               </div>
 
               <p className="mt-8 text-xs text-gray-600 dark:text-gray-400 text-center">
-                Brak maila od nas do końca dnia? Sprawdź spam albo napisz wprost na{" "}
+                Brak maila od nas do końca dnia? Sprawdź spam albo napisz wprost
+                na{" "}
                 <a
                   href="mailto:pawel@fluxlab.pl"
                   className="text-accent hover:underline"
