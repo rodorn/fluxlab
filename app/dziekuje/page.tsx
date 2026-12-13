@@ -8,7 +8,7 @@ import Konfetti from "@/components/Konfetti";
 export const metadata: Metadata = {
   title: "Dziękujemy, zgłoszenie odebrane | Fluxlab",
   description:
-    "Twoje zgłoszenie do diagnozy procesu trafiło do nas. Odpowiedź w godzinę.",
+    "Twoje zgłoszenie do diagnozy procesu trafiło do nas. Odpowiadamy codziennie w godz. 11–24.",
   robots: {
     index: false,
     follow: false,
@@ -41,7 +41,7 @@ export default function Dziekuje() {
               >
                 {[
                   "Dostaliśmy zgłoszenie",
-                  "Odpisujemy w godzinę",
+                  "Odpowiedź w godz. 11–24",
                   "Rozmowa albo Meet",
                 ].map((krok, i) => (
                   <li
@@ -71,15 +71,14 @@ export default function Dziekuje() {
               </ol>
 
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-6 text-center">
-                Odezwiemy się z odpowiedzią w godzinę. Jeśli widzimy potencjał
+                Odpowiadamy codziennie w godz. 11–24. Jeśli widzimy potencjał
                 na automatyzację, odpiszemy z konkretnym zakresem i wyceną.
                 Jeśli nie, napiszemy wprost, dlaczego nie warto tego
                 automatyzować na tym etapie.
               </p>
 
               <p className="mb-2 text-center text-sm text-gray-600 dark:text-gray-400">
-                Odpisuje Paweł Iwanek, codziennie w godz. 11–24. Zgłoszenie po
-                24:00 dostaje odpowiedź do 12:00.
+                Odpisuje Paweł Iwanek.
               </p>
 
               <p className="mb-6 text-center text-base text-gray-800 dark:text-gray-200">
