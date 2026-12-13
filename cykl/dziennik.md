@@ -14854,3 +14854,19 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z11-indeksowanie-2026-12-13.log (hubspot-vs-pipedrive, sprawdzenie-nip, pakiet-formularz-crm-mail), IndexNow bez nowych zmian, wpisy Z11 i Z13 w planie. Bez zmian w kodzie. Uwaga: Z12 w planie podaje błędne ścieżki /kalkulator-zus i /faktura-vat-rr-ksef (404); właściwe to /narzedzia/kalkulator-zus i /strefa-wiedzy/faktura-vat-rr-ksef.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z12 (odczyt GSC przed/po, z poprawionymi ścieżkami), Z14 po 20:40, Z15 po 22:40, Z16 po 23:40.
+
+## 2026-12-13 22:50
+**Kanał:** widoczność w wyszukiwarce, pomiar (odczyt GSC).
+**Co zrobione:** Z12: tabela przed/po dla 4 stron z 8.12 z GSC (5-11.12 vs 28.11-4.12, dane GSC sięgają 11.12).
+**Ruch:** doba 1238 odsłon, 547 osób; tydzień 10397 odsłon, 3761 osób; YouTube 16 sesji/doba (87/7 dni), LinkedIn 0, X 0, Threads 0 (10/7 dni).
+**Dowód:** kliknięcia/wyświetlenia: /narzedzia/kalkulator-zus 2/218 vs 0/109, /strefa-wiedzy/faktura-vat-rr-ksef 2/82 vs 0/73, /adresy-do-edoreczen 0/4 vs 0/1, /automatyzacja-pipedrive 0/0 vs 0/1. Wpis Z12 w planie. Bez zmian w kodzie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z14 (link wewnętrzny), Z15 (ocena kanałów, po 22:40), Z16 (po 23:40).
+
+## 2026-12-13 23:05
+**Kanał:** widoczność w asystentach AI i wyszukiwarce (link wewnętrzny), pomiar kanałów.
+**Co zrobione:** Z14: /strefa-wiedzy/blad-w-fakturze-ksef linkuje teraz /sprawdzenie-nip (zamiana zdania); Z15: ocena kanałów dnia.
+**Ruch:** po odsiewie ludzi doba 84 sesje, tydzień 610: bez odsyłacza 43/289, google-ads 14/94, b2b 8/82, Google 5/66, Facebook ok. 5/54, YouTube 2/16, Bing 0/12, Threads 0/4, ChatGPT 0/2, Gemini 0/1. Surowo: 1238 odsłon doby.
+**Dowód:** commit 8e33922f, link na produkcji (curl), IndexNow 2 z 3 punktów; Z14 i Z15 odhaczone w planie. Lokalny build nie działa (Turbopack), spojnosc bez nowych rozjazdów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (po 23:40: prośby GSC, IndexNow).
