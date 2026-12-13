@@ -126,7 +126,7 @@ const KROKI_KONTAKTU = {
   ],
   phone: [
     ["Zostawiasz numer", "Dwa zdania i numer telefonu."],
-    ["Oddzwaniamy w 2 godziny", "W rozmowie dostajesz cenę i termin."],
+    ["Oddzwaniamy w godz. 11–24", "W rozmowie dostajesz cenę i termin."],
     KROKI[2],
   ],
   email: [

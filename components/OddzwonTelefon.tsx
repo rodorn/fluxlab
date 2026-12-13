@@ -139,7 +139,7 @@ export default function OddzwonTelefon({ formId }: { formId: string }) {
         </a>
       </div>
       <p className="mt-1.5 text-center text-sm text-gray-700 dark:text-gray-300">
-        Oddzwaniamy w 2 godziny, 11–24.{" "}
+        Oddzwaniamy w godz. 11–24.{" "}
         <Link
           href="/polityka-prywatnosci"
           className="underline hover:text-accent"

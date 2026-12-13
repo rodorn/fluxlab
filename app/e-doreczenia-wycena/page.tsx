@@ -114,7 +114,7 @@ export default function EDoreczeniaWycena() {
           />
           <div className="mx-auto mt-3 flex max-w-xl items-center justify-center gap-3 text-sm text-gray-700 dark:text-gray-300">
             <p className="text-left">
-              Oddzwaniamy w ciągu 2 godzin.{" "}
+              Odpisujemy codziennie w godz. 11–24.{" "}
               <a
                 href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20chc%C4%99%20wycen%C4%99%20integracji%20z%20e-Dor%C4%99czeniami."
                 target="_blank"

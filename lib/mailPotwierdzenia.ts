@@ -1,12 +1,7 @@
 const AKCENT = "#4f46e5";
 
-// Konkretny termin odpowiedzi, liczony w czasie warszawskim: w godzinach
-// 11–24 w ciągu godziny, w nocy i rano do 12:00 tego samego dnia.
-export function terminOdpowiedzi(teraz: Date = new Date()): string {
-  const godzina = Number(
-    new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Warsaw", hour: "2-digit", hourCycle: "h23" }).format(teraz),
-  );
-  return godzina >= 11 ? "w ciągu godziny" : "dziś do 12:00";
+export function terminOdpowiedzi(): string {
+  return "w godz. 11–24";
 }
 
 export function esc(s: string): string {
@@ -21,8 +16,8 @@ export function esc(s: string): string {
 export function akapityPotwierdzenia(polecenie: boolean, krotki = false): string[] {
   if (krotki)
     return [
-      "dzięki za zgłoszenie. Oddzwonimy w ciągu 2 godzin, w godz. 11–24.",
-      "Jeśli wolisz zadzwonić sam: 665 466 565.",
+      "dzięki za zgłoszenie. Odezwiemy się codziennie w godz. 11–24.",
+      "Najszybciej przez WhatsApp: 665 466 565. Pod tym numerem możesz też zadzwonić, a gdy nie odbieramy, oddzwonimy.",
     ];
   return polecenie
     ? [
@@ -43,7 +38,7 @@ export function zdanieKontaktu(
   return pref === "meet" && termin
     ? `Prosisz o spotkanie na Google Meet ${termin}. Zaproszenie z linkiem do rozmowy przyjdzie z adresu pawel@fluxlab.pl, zwykle w kilka minut. Potwierdź je proszę w kalendarzu. Jeśli ta godzina okaże się zajęta, zaproponujemy najbliższą wolną.`
     : pref === "phone" && telefon
-      ? `Prosisz o telefon pod numer ${telefon}. Zadzwonimy w ciągu 2 godzin, w godz. 11–24.`
+      ? `Prosisz o telefon pod numer ${telefon}. Zadzwonimy w godz. 11–24.`
       : "Pracujemy i ustalamy wszystko mailowo, więc możesz po prostu odpisać na tę wiadomość.";
 }
 
