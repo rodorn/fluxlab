@@ -14773,3 +14773,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit d32f459f, curl na produkcji pokazuje link, IndexNow 2 z 3. /audyt-strony: przed 17 widoków narzędzia / 5 uruchomień / 2 klik_po_wyniku / 3 form_start, po zmianie 5 / 0 / 0 / 0, za mało danych.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (GSC, od 23:40) i Z17 (pomiar poranka, od 04:40). Lokalny build nie działa (Turbopack, symlink node_modules), więc jakosc.mjs nie była uruchomiona; spojnosc.mjs kończy się kodem 1 z 352 rozjazdami sprzed zmiany.
+
+## 2026-12-13 04:50
+**Kanał:** pomiar kanałów (Z17), indeksowanie (Z16).
+**Co zrobione:** Z17 zmierzone (bez GSC i Resend). Z16 nie do wykonania przed 09:00: limit próśb GSC wyczerpany, IndexNow nie ma nowych adresów.
+**Ruch:** doba 1272 odsłony, 539 osób (b2b-email 654, b2b 84, google-ads 58, google 47, facebook 40, YouTube 18 sesji); odsiew ludzi: 75 sesji w 24 h, 606 w 7 dni (bez odsyłacza 284, google-ads 89, b2b 88, google 65, youtube 14, threads 7, chatgpt 2). Lejek 7 dni: 10 form_start, 3 zapytania. Narzędzia: 0 uruchomień w dobie.
+**Dowód:** plan-ruchu.md (Z16 [!], Z17 [x]); Zoho bez odpowiedzi na outreach.
+**Dla Pawła:** nic.
+**Zostało otwarte:** po 09:00 prośby GSC dla /pakiet-formularz-crm-mail, /demo/kampania-doniczka, /strefa-wiedzy/ksef-2027-w-malej-firmie; odczyt GSC Skuteczność 7 dni i przed/po Z4/Z6/Z9; plan ma już tylko zadania zamknięte, następny cykl: kanały wg rotacji.
