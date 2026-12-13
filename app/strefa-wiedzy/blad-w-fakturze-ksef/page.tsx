@@ -87,7 +87,7 @@ export default function BladWFakturzeKsefArticle() {
                 </li>
                 <li>
                   Zły NIP nabywcy: korekta do zera na błędny NIP i nowa faktura
-                  na właściwy. Błędna zostaje widoczna dla firmy o tamtym NIP.
+                  na właściwy. <Link href="/sprawdzenie-nip" className="text-accent hover:underline">Sprawdź NIP</Link> przed wystawieniem, bo błędna zostaje widoczna dla firmy o tamtym NIP.
                 </li>
                 <li>
                   <Link
