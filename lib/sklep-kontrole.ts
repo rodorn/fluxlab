@@ -64,7 +64,8 @@ async function pobierz(
       ms,
       adres: r.url || adres,
     };
-  } catch {
+  } catch (e) {
+    console.error("audyt sklepu, pobranie:", adres, String(e));
     return null;
   } finally {
     clearTimeout(stop);
@@ -954,7 +955,10 @@ export async function zbadajSklep(
     platnosci: [],
     dostawy: [],
   };
-  if (!home || home.status >= 400) return { ustalenia: [], sklep: pusty };
+  if (!home || home.status >= 400) {
+    console.error("audyt sklepu, strona główna:", baza, home?.status ?? "brak odpowiedzi");
+    return { ustalenia: [], sklep: pusty };
+  }
 
   const platforma = rozpoznajPlatforme(home.html, home.naglowki);
   const lista = linki(home.html, home.adres);

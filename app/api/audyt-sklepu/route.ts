@@ -61,7 +61,10 @@ export async function POST(request: Request) {
 
   const [pomiar, sklepowe] = await Promise.all([
     zmierz(domena),
-    zbadajSklep(`https://${domena}/`, domena).catch(() => null),
+    zbadajSklep(`https://${domena}/`, domena).catch((e) => {
+      console.error("audyt sklepu:", domena, e);
+      return null;
+    }),
   ]);
   const sklep = sklepowe?.sklep ?? null;
   const zostalo = () => 280_000 - (Date.now() - start);
