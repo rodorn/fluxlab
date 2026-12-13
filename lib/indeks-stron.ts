@@ -30,7 +30,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/kontakt",
     "tytul": "Kontakt",
-    "opis": "Napisz, z czym potrzebujesz pomocy, strony WWW, automatyzacja, dane. Bezpłatna diagnoza, odpowiedź w godzinę."
+    "opis": "Napisz, z czym potrzebujesz pomocy, strony WWW, automatyzacja, dane. Bezpłatna diagnoza, odpowiedź w godz. 11–24."
   },
   {
     "url": "/automatyzacja-procesow-biznesowych",

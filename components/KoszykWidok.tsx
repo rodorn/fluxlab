@@ -112,7 +112,7 @@ export default function KoszykWidok() {
         {wyslane.length === 1
           ? "wybranej pozycji"
           : `${wyslane.length} wybranych pozycji`}{" "}
-        wyślemy na {email}. Cenę i termin potwierdzamy w godzinę.
+        wyślemy na {email}. Cenę i termin potwierdzamy mailem w godz. 11–24.
       </p>
     </div>
   );

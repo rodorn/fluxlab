@@ -56,7 +56,7 @@ const pricing = [
     features: [
       "status VAT i numer konta w wykazie",
       "werdykt zielony, żółty albo czerwony",
-      "odpowiedź na maila w godzinę",
+      "odpowiedź na maila w godz. 11–24",
     ],
     featured: false,
   },
@@ -224,7 +224,7 @@ export default function SprawdzKontrahentaPage() {
               heading="Zamów sprawdzenie kontrahenta"
               intro="Podaj NIP firmy, numer konta i adres strony. Napisz, czy chcesz szybki check czy pełny raport. Oba są darmowe."
               submitLabel="Wyślij firmę do sprawdzenia"
-              microCopy="Odpowiedź w godzinę. Bez opłat."
+              microCopy="Odpowiedź w godz. 11–24. Bez opłat."
             />
           </div>
         </section>

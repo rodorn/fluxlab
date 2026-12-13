@@ -140,7 +140,7 @@ export default function Article() {
         </div>
         <CTA
           naglowek="Zautomatyzujemy pierwszą sprawę w Twojej obsłudze"
-          opis="Rozpoznanie 0 zł, odpowiedź w godzinę. Wskażemy, od której sprawy zacząć i ile czasu zaoszczędzisz."
+          opis="Rozpoznanie 0 zł, odpowiedź w godz. 11–24. Wskażemy, od której sprawy zacząć i ile czasu zaoszczędzisz."
           etykieta="Napisz do nas"
           href="/kontakt"
         />

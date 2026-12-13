@@ -82,7 +82,7 @@ export default function Page() {
       formHeading="Zapytaj o więcej wizytówek"
       formIntro="Masz kilka lokalizacji? Napisz, odpiszemy z propozycją."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Pilnowanie wizytówki Google"
       serviceDesc="Codzienna kontrola wizytówki firmy w Google z alertem o zmianie nazwy, adresu, godzin, kategorii lub statusu, za 29 zł netto miesięcznie."
       serviceType="Monitoring"

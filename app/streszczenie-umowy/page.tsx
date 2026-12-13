@@ -77,7 +77,7 @@ export default function Page() {
       formHeading="Masz dużo umów do przejrzenia?"
       formIntro="Napisz, ile umów miesięcznie czytasz i jakiego rodzaju. Odpiszemy, jak to zautomatyzować."
       submitLabel="Napisz w sprawie większej liczby"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Streszczenie umowy i ryzyk z pliku PDF"
       serviceDesc="Automatyczna analiza umowy w PDF: kluczowe zapisy, terminy, kary, ryzyka i punkty do negocjacji. 29 zł netto, wynik po kilku minutach."
       serviceType="Analiza umów"

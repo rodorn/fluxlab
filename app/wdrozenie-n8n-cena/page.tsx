@@ -120,7 +120,7 @@ export default function WdrozenieN8nCena() {
         formHeading="Opisz proces, odeślemy widełki"
         formIntro="Napisz, co dziś robisz ręcznie i co ma się stać na końcu. Odeślemy widełki."
         submitLabel="Sprawdź koszt wdrożenia"
-        microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny. Bez rozmowy telefonicznej, jeśli nie chcesz."
+        microCopy="Odpisujemy codziennie w godz. 11–24. Bez rozmowy telefonicznej, jeśli nie chcesz."
         serviceName="Wdrożenie n8n"
         serviceDesc="Postawienie n8n na własnym serwerze i zbudowanie przepływów automatyzujących obsługę leadów, synchronizację danych i raportowanie."
         serviceType="Automatyzacja procesów biznesowych"

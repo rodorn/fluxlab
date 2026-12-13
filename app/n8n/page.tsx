@@ -73,7 +73,7 @@ export default function N8nPage() {
             <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
               Łączymy systemy i API: workflow od 790 zł netto, diagnoza gratis.
             </p>
-            <FormularzKrotki formId="krotki_n8n" zawsze naglowek="Odpiszemy z ceną i terminem w godzinę" />
+            <FormularzKrotki formId="krotki_n8n" zawsze naglowek="Odpiszemy z ceną i terminem" />
           </div>
         </section>
 

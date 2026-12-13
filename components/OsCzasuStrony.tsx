@@ -13,7 +13,7 @@ function zaDniRobocze(od: Date, dni: number): Date {
 }
 
 const ETAPY = [
-  { dni: 0, co: "Odpisujemy z ceną i zakresem, w godzinę" },
+  { dni: 0, co: "Odpisujemy z ceną i zakresem, w godz. 11–24" },
   { dni: 2, co: "Widzisz projekt pierwszych podstron" },
   { dni: 5, co: "Strona firmowa działa pod Twoim adresem" },
 ];

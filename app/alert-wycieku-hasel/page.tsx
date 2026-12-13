@@ -78,7 +78,7 @@ export default function Page() {
       formHeading="Zapytaj o pilnowanie wielu adresów"
       formIntro="Masz zespół albo kilka domen? Napisz, odpiszemy z propozycją."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Alert wycieku haseł"
       serviceDesc="Codzienne sprawdzanie adresu e-mail klienta w publicznych bazach wycieków z mailem przy nowym wycieku, za 19 zł netto miesięcznie."
       serviceType="Monitoring wycieków danych"

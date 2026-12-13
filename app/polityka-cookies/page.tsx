@@ -84,7 +84,7 @@ export default function Page() {
       formHeading="Zapytaj o baner zgód i audyt prywatności"
       formIntro="Potrzebujesz wdrożenia banera zgód albo przeglądu zgodności całej strony? Napisz, a odpiszemy z wyceną."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Polityka cookies ze skanu strony"
       serviceDesc="Skan strony, lista wykrytych narzędzi i polityka cookies w PDF z podstawą prawną za 49 zł netto."
       serviceType="Dokument polityki cookies"

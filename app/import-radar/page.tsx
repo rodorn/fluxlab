@@ -313,7 +313,7 @@ export default function ImportRadarPage() {
               heading="Zamów analizę opłacalności importu"
               intro="Wklej link do oferty albo podaj budżet i typ auta."
               submitLabel="Wyślij auto do analizy"
-              microCopy="Odpowiedź w godzinę. Bez opłat."
+              microCopy="Odpowiedź w godz. 11–24. Bez opłat."
             />
           </section>
         </div>

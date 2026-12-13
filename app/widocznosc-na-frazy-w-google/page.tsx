@@ -82,7 +82,7 @@ export default function Page() {
       formHeading="Zapytaj o więcej fraz lub domen"
       formIntro="Potrzebujesz więcej niż 20 fraz albo kilku domen? Napisz, odpiszemy z propozycją."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Widoczność na frazy w Google"
       serviceDesc="Cotygodniowy pomiar pozycji strony w Google dla do 20 fraz z porównaniem do poprzedniego tygodnia i listą konkurentów, za 39 zł netto miesięcznie."
       serviceType="Monitoring"

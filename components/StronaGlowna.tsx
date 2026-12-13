@@ -90,7 +90,7 @@ const OFERTA = [
 
 const KROKI = [
   ["Piszesz, czego potrzebujesz", "Dwa zdania w formularzu albo mail."],
-  ["Dostajesz cenę i termin", "Na spotkaniu albo w mailu, w godzinę."],
+  ["Dostajesz cenę i termin", "Na spotkaniu albo w mailu, w godz. 11–24."],
   [
     "Strona albo CRM działa po 2\u2060–\u20603\u00a0tygodniach",
     "Płacisz za efekt, nie za godziny.",
@@ -131,14 +131,14 @@ const KROKI_KONTAKTU = {
   ],
   email: [
     ["Piszesz, czego potrzebujesz", "Dwa zdania w formularzu."],
-    ["Dostajesz cenę i termin", "W mailu, w godzinę."],
+    ["Dostajesz cenę i termin", "W mailu, w godz. 11–24."],
     KROKI[2],
   ],
 };
 
 const ZASADA = [
   ["Cena z góry", "Znasz kwotę przed startem, bez rozliczania godzin."],
-  ["Termin w ofercie", "Cenę i termin dostajesz w godzinę."],
+  ["Termin w ofercie", "Cenę i termin dostajesz mailem."],
   [
     "Odbierasz działające",
     "Strona albo CRM działa po 2\u2060–\u20603\u00a0tygodniach.",
@@ -226,7 +226,7 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
               href="#kontakt"
               className="btn-primary btn-lg w-full sm:w-auto sm:min-w-60"
             >
-              Wycena w godzinę, 0 zł
+              Bezpłatna wycena, 0 zł
             </a>
             <a
               href="/strony-www"
@@ -529,7 +529,7 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
               <LandingForm
                 formId="home"
                 heading="Napisz, czego potrzebujesz"
-                intro="Odpiszemy z ceną i terminem, w godzinę."
+                intro="Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
                 submitLabel="Wyślij i sprawdź cenę"
                 terminy
               />

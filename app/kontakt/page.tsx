@@ -9,12 +9,12 @@ import FaqSekcja from "@/components/FaqSekcja";
 export const metadata: Metadata = {
   title: "Kontakt | Fluxlab",
   description:
-    "Napisz, z czym potrzebujesz pomocy, strony WWW, automatyzacja, dane. Bezpłatna diagnoza, odpowiedź w godzinę.",
+    "Napisz, z czym potrzebujesz pomocy, strony WWW, automatyzacja, dane. Bezpłatna diagnoza, odpowiedź w godz. 11–24.",
   alternates: { canonical: "/kontakt" },
   openGraph: {
     title: "Kontakt | Fluxlab",
     description:
-      "Napisz, z czym potrzebujesz pomocy. Bezpłatna diagnoza, odpowiedź w godzinę.",
+      "Napisz, z czym potrzebujesz pomocy. Bezpłatna diagnoza, odpowiedź w godz. 11–24.",
     locale: "pl_PL",
     type: "website",
     images: ["/og?t=Kontakt%20%7C%20Fluxlab"],

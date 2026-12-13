@@ -149,7 +149,7 @@ export default function Ksef2027Page() {
           <LandingForm
             formId="ksef_2027_wycena"
             heading="Chcesz, żebyśmy zrobili to za Ciebie?"
-            intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, w godzinę."
+            intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
             submitLabel="Poproś o wycenę"
           />
         </div>

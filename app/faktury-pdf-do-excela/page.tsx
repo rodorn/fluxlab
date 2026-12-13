@@ -82,7 +82,7 @@ export default function Page() {
       formHeading="Masz setki faktur w miesiącu?"
       formIntro="Napisz, ile faktur przychodzi do Ciebie i w jakim programie je księgujesz. Odpiszemy, jak to podłączyć."
       submitLabel="Napisz w sprawie większej liczby faktur"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Faktury PDF do Excela"
       serviceDesc="Wgrywasz faktury w PDF i dostajesz arkusz Excel z numerem, datami, NIP-ami i kwotami. Do 100 faktur w miesiącu, 49 zł netto miesięcznie."
       serviceType="Automatyzacja księgowości"

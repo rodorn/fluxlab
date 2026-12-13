@@ -95,7 +95,7 @@ export default function Page() {
       formHeading="Masz pytanie o kody QR"
       formIntro="Napisz, na co potrzebujesz kodu, odpowiemy z podpowiedzią, jak go ustawić."
       submitLabel="Wyślij pytanie"
-      microCopy="Odpowiadamy w godzinę."
+      microCopy="Odpowiadamy codziennie w godz. 11–24."
       serviceName="Kody QR z licznikiem skanów"
       serviceDesc="Bezpłatne kody QR z licznikiem skanów: obraz do druku i comiesięczny raport skanów na e-mail."
       serviceType="Generator kodów QR"

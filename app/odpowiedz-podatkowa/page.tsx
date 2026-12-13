@@ -77,7 +77,7 @@ export default function Page() {
       formHeading="Masz więcej pytań podatkowych?"
       formIntro="Napisz, jakie sprawy podatkowe wracają w Twojej firmie. Odpiszemy, jak to uporządkować."
       submitLabel="Napisz w sprawie większej liczby pytań"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Wstępna odpowiedź podatkowa"
       serviceDesc="Wstępna odpowiedź na pytanie podatkowe z podstawą, krokami i ryzykami. 29 zł netto, wynik po kilku minutach."
       serviceType="Informacja podatkowa"

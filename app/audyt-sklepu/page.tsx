@@ -141,7 +141,7 @@ export default function Page() {
         formHeading="Raport pokazał coś, czego nie chcesz ruszać sam"
         formIntro="Wklej adres sklepu i napisz, która pozycja z raportu cię niepokoi. Odpiszemy z ceną i terminem."
         submitLabel="Napisz w sprawie naprawy"
-        microCopy="Odpisujemy w godzinę. Ustalenia prowadzimy mailowo."
+        microCopy="Odpisujemy codziennie w godz. 11–24. Ustalenia prowadzimy mailowo."
         serviceName="Darmowy audyt sklepu internetowego"
         serviceDesc="Bezpłatne badanie sklepu internetowego: rozpoznanie platformy, cache i kompresja, szybkość strony głównej, kategorii i produktu na telefonie, dane produktu dla Google, obrazy, koszyk, płatności, dostawy i regulamin, z listą poprawek i wyceną naprawy."
         serviceType="Audyt sklepu internetowego"

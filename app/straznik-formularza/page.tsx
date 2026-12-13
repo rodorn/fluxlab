@@ -79,7 +79,7 @@ export default function Page() {
       formHeading="Zapytaj o pilnowanie wielu formularzy"
       formIntro="Masz kilka formularzy albo formularz z captchą? Napisz, odpiszemy z propozycją."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Strażnik formularza kontaktowego"
       serviceDesc="Codzienne zgłoszenie testowe przez formularz kontaktowy klienta z alertem mailowym, gdy formularz przestaje przyjmować zgłoszenia, za 19 zł netto miesięcznie."
       serviceType="Monitoring formularza"

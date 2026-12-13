@@ -141,7 +141,7 @@ export default function OcrAKsefArticle() {
         </div>
         <CTA
           naglowek="Sprawdź, ile faktur w Twojej firmie nadal wymaga OCR"
-          opis="Przeliczamy, które dokumenty pójdą przez KSeF, a które wymagają odczytu. Rozpoznanie 0 zł, odpowiedź w godzinę, wdrożenie od 1 900 zł."
+          opis="Przeliczamy, które dokumenty pójdą przez KSeF, a które wymagają odczytu. Rozpoznanie 0 zł, odpowiedź w godz. 11–24, wdrożenie od 1 900 zł."
           etykieta="Sprawdź za 0 zł"
           href="/ksef-integracja"
         />

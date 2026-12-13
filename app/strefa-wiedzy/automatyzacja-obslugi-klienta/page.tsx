@@ -12,7 +12,7 @@ export default function Page() {
       formularz={{
         formId: "obsluga",
         naglowek:
-          "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną w godzinę",
+          "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną",
         opis: "Co chcesz zautomatyzować? Jedno zdanie *",
         przycisk: "Wyślij, bezpłatna wycena",
       }}

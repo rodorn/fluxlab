@@ -271,7 +271,7 @@ export default function AudytGoogleAdsPage() {
               heading="Zamów mini-audyt Google Ads"
               intro="Napisz, jaki masz miesięczny budżet i od kiedy działają kampanie. Potem ustalimy dostęp albo eksport raportu."
               submitLabel="Zamawiam mini-audyt za 69 zł"
-              microCopy="Odpowiedź w godzinę. Zwrot całej kwoty przy odzysku poniżej 500 zł/mies."
+              microCopy="Odpowiedź w godz. 11–24. Zwrot całej kwoty przy odzysku poniżej 500 zł/mies."
             />
           </section>
         </div>

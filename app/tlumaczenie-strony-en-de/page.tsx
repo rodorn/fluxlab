@@ -82,7 +82,7 @@ export default function Page() {
       formHeading="Potrzebujesz więcej podstron albo wersji na stronie?"
       formIntro="Napisz, jak duża jest Twoja strona i na jakim jest silniku. Odpiszemy, jak dodać wersje językowe."
       submitLabel="Napisz w sprawie większej strony"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Tłumaczenie strony na angielski i niemiecki"
       serviceDesc="Teksty strony przetłumaczone na angielski i niemiecki: arkusz Excel i pliki do wklejenia. Do 6 podstron, 199 zł netto."
       serviceType="Tłumaczenie"

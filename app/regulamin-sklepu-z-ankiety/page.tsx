@@ -82,7 +82,7 @@ export default function Page() {
       formHeading="Potrzebujesz dokumentów dla większego sklepu?"
       formIntro="Napisz, co sprzedajesz i gdzie. Odpiszemy, jak przygotować dokumenty z udziałem prawnika."
       submitLabel="Napisz w sprawie większego sklepu"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Regulamin sklepu i polityka prywatności z ankiety"
       serviceDesc="Regulamin sklepu internetowego i polityka prywatności przygotowane z ankiety 15 pytań, gotowe do wklejenia na stronę. 99 zł netto."
       serviceType="Dokumenty"

@@ -77,7 +77,7 @@ export default function Page() {
       formHeading="Zapytaj o skan kilku stron"
       formIntro="Masz więcej niż jedną stronę albo potrzebujesz aktualizacji wtyczek w cenie? Napisz, a odpiszemy z wyceną."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Skan wtyczek WordPressa"
       serviceDesc="Miesięczny raport o nieaktualnych i porzuconych wtyczkach strony na WordPressie za 29 zł netto miesięcznie."
       serviceType="Przegląd wtyczek WordPressa"

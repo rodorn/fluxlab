@@ -149,7 +149,7 @@ export default function AutomatycznePrzypisywanieLeadow() {
                 </TrackedCTA>
               </div>
               <p className="mt-6 text-sm text-gray-500 dark:text-gray-500">
-                Bezpłatna diagnoza, odpowiedź w godzinę · wstępna mapa pierwszego kroku ·
+                Bezpłatna diagnoza, odpowiedź w godz. 11–24 · wstępna mapa pierwszego kroku ·
                 szacowany ROI
               </p>
             </div>

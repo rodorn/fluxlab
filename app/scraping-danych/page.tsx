@@ -276,7 +276,7 @@ export default function ScrapingDanychPage() {
                     <LandingForm
                       formId="diagnosis_scraping"
                       heading="Bezpłatna diagnoza scrapingu"
-                      intro="Opisz, jakich danych potrzebujesz i skąd. Wrócimy w godzinę z odpowiedzią, czy da się je zebrać."
+                      intro="Opisz, jakich danych potrzebujesz i skąd. Wrócimy z odpowiedzią, czy da się je zebrać."
                       submitLabel="Zamawiam diagnozę"
                     />
                   </section>

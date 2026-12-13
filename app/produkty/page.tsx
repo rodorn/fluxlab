@@ -146,7 +146,7 @@ const PYTANIA_PRODUKTY = [
   },
   {
     q: "Jak zamówić kilka usług naraz?",
-    a: "Dodaj je do koszyka i wyślij jedno zapytanie. Cenę i termin potwierdzamy w godzinę.",
+    a: "Dodaj je do koszyka i wyślij jedno zapytanie. Cenę i termin potwierdzamy mailem w godz. 11–24.",
   },
   {
     q: "Ile trwa realizacja?",

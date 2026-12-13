@@ -77,7 +77,7 @@ export default function Page() {
       formHeading="Zapytaj o pilnowanie wielu domen"
       formIntro="Masz więcej niż jedną domenę albo potrzebujesz alertu w Teams lub Slacku? Napisz, a odpiszemy z wyceną."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Pilnowanie rekordów DNS"
       serviceDesc="Codzienne sprawdzanie rekordów DNS domeny i mail o każdej zmianie za 9 zł netto miesięcznie."
       serviceType="Monitoring rekordów DNS"

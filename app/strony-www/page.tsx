@@ -288,7 +288,7 @@ export default function StronyWww() {
           <LandingForm
             formId="diagnosis_web"
             heading="Napisz, jakiej strony potrzebujesz"
-            intro="Odpiszemy z ceną i terminem, w godzinę."
+            intro="Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
             submitLabel="Wyślij i sprawdź cenę"
           />
         </section>

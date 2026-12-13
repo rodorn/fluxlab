@@ -86,7 +86,7 @@ export default function Page() {
       formHeading="Chcesz, żebyśmy poprawili baner?"
       formIntro="Napisz, jakiego narzędzia zgód używasz, a odpiszemy z wyceną poprawek."
       submitLabel="Wyślij zapytanie"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Kontrola banera cookies i Consent Mode v2"
       serviceDesc="Jednorazowy raport, czy tagi śledzące czekają na zgodę i czy Consent Mode v2 jest ustawiony poprawnie, za 19 zł netto."
       serviceType="Audyt banera cookies"

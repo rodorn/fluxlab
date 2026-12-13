@@ -78,7 +78,7 @@ export default function Page() {
       formHeading="Negocjujesz wiele umów naraz?"
       formIntro="Napisz, ile umów miesięcznie czytasz i jakiego rodzaju. Odpiszemy, jak to zautomatyzować."
       submitLabel="Napisz w sprawie większej liczby"
-      microCopy="Odpisujemy w godzinę, oddzwaniamy w 2 godziny."
+      microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Streszczenie umowy i ryzyk z pliku PDF"
       serviceDesc="Automatyczne porównanie dwóch wersji umowy w PDF: lista zmian merytorycznych z oceną skutków. 19 zł netto, wynik po kilku minutach."
       serviceType="Porównanie umów"
