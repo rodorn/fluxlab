@@ -14870,3 +14870,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 8e33922f, link na produkcji (curl), IndexNow 2 z 3 punktów; Z14 i Z15 odhaczone w planie. Lokalny build nie działa (Turbopack), spojnosc bez nowych rozjazdów.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (po 23:40: prośby GSC, IndexNow).
+
+## 2026-12-14 00:46
+**Kanał:** widoczność w wyszukiwarce i asystentach AI (indeksowanie zmian dnia).
+**Co zrobione:** Z16: prośba GSC przyjęta dla /kontakt, kolejna (/strefa-wiedzy/blad-w-fakturze-ksef) odbita limitem dnia; IndexNow zgłosił 80 adresów (2 z 3 punktów). Limit GSC nie resetuje się o północy czasu polskiego, więc „nowa doba" po 23:40 nie dawała puli; reset wypada rano.
+**Ruch:** `pomiar-kanalow.py` 24 h: 88 ludzi, 103 odsłony (bez odsyłacza 46, google-ads 14, b2b 8); 7 dni: 613 ludzi. Wyjścia do grupy KSeF 24 h: 0. Surowo `raport_ruchu.py`: ok. 1240 odsłon doby, w większości piksele b2b.
+**Dowód:** cykl/z16-indeksowanie-2026-12-14.log, IndexNow w terminalu cyklu; Z16 odhaczone w planie. Bez zmian w kodzie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** plan zamknięty (brak „- [ ]"). Do ponowienia po porannym resecie limitu GSC: /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www.
