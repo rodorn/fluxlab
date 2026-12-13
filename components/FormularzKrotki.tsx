@@ -26,6 +26,7 @@ export default function FormularzKrotki({
   terminy = false,
   opisOpcjonalny = false,
   opcjeOpisu,
+  kanal = false,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -46,11 +47,14 @@ export default function FormularzKrotki({
   opisOpcjonalny?: boolean;
   /** Przyciski z gotowymi odpowiedziami nad polem opisu (np. rodzaj systemu). */
   opcjeOpisu?: string[];
+  /** Wybór „Jak wolisz dostać odpowiedź?”: e-mail z ceną albo telefon. */
+  kanal?: boolean;
 }) {
   const [termin, setTermin] = useState("");
   const [pokazTerminy, setPokazTerminy] = useState(false);
   const [wybor, setWybor] = useState("");
   const [opcja, setOpcja] = useState("");
+  const [odpowiedz, setOdpowiedz] = useState("E-mail z ceną (najszybciej)");
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
@@ -157,11 +161,16 @@ export default function FormularzKrotki({
         ? `Prośba o oddzwonienie: klient zostawił sam numer.${wybor ? ` ${telefon.pytanie}: ${wybor}.` : ""}`
         : tylkoNumer
           ? "Prośba o oddzwonienie: klient zostawił sam numer."
-          : [opcja, wartosc("message")].filter(Boolean).join(": ") ||
-            (meet
-              ? "Prośba o spotkanie w Google Meet."
-              : "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby."),
-      contactPref: meet ? "meet" : maEmail ? "email" : "phone",
+          : [
+              kanal ? `Odpowiedź: ${odpowiedz}.` : "",
+              [opcja, wartosc("message")].filter(Boolean).join(": ") ||
+                (meet
+                  ? "Prośba o spotkanie w Google Meet."
+                  : "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby."),
+            ]
+              .filter(Boolean)
+              .join(" "),
+      contactPref: meet ? "meet" : kanal ? (odpowiedz === "Telefon" ? "phone" : "email") : maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       termin: meet ? termin : "",
       website: wartosc("website"),
@@ -299,6 +308,30 @@ export default function FormularzKrotki({
             </div>
           </fieldset>
         )}
+        {kanal && !telefon && (
+          <fieldset className="mt-0.5">
+            <legend className="text-sm text-gray-700 dark:text-gray-300">
+              Jak wolisz dostać odpowiedź?
+            </legend>
+            <div className="mt-1.5 flex flex-wrap gap-2">
+              {["E-mail z ceną (najszybciej)", "Telefon"].map((o) => (
+                <button
+                  key={o}
+                  type="button"
+                  aria-pressed={odpowiedz === o}
+                  onClick={() => setOdpowiedz(o)}
+                  className={`min-h-10 rounded-full border px-3.5 text-sm transition-colors ${
+                    odpowiedz === o
+                      ? "border-accent bg-accent/10 font-semibold text-accent"
+                      : "border-gray-300 text-gray-800 dark:border-gray-600 dark:text-gray-200"
+                  }`}
+                >
+                  {o}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        )}
         {!telefon && !tylkoNumer && opcjeOpisu && (
           <div role="group" aria-label={opisEtykieta.replace(/\s*\((wymagane|opcjonalnie)\)/, "")} className="flex flex-wrap gap-2">
             {opcjeOpisu.map((o) => (
@@ -417,7 +450,7 @@ export default function FormularzKrotki({
       <p className="mt-2 text-center text-sm font-medium text-gray-800 dark:text-gray-200">
         {telefon && telefon.opcje.length > 0
           ? "Numer służy tylko do tej rozmowy."
-          : "Oddzwonimy w ciągu 2 godzin, w godz. 11–24."}
+          : "Odpowiadamy codziennie w godz. 11–24."}
       </p>
       <p className="mt-1 text-center text-xs text-gray-600 dark:text-gray-400">
         Bez newslettera.{" "}

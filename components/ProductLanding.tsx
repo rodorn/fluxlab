@@ -36,7 +36,7 @@ export interface Tier {
 
 export interface ProductLandingProps {
   /** Krótki formularz w hero widoczny dla każdego, nie tylko dla wejść z reklamy. */
-  krotkiZawsze?: { naglowek: string; opis: string; przycisk: string };
+  krotkiZawsze?: { naglowek: string; opis: string; przycisk: string; kanal?: boolean };
   /** Formularz „oddzwońcie”: jedno pole Telefon i nieobowiązkowy wybór. */
   krotkiTelefon?: { naglowek: string; przycisk: string; pytanie: string; opcje: string[] };
   /** H1 tylko dla ruchu z reklam (organiczny dostaje `h1`). */
@@ -274,6 +274,8 @@ export default function ProductLanding(p: ProductLandingProps) {
                       naglowek: p.krotkiZawsze.naglowek,
                       opisPlaceholder: p.krotkiZawsze.opis,
                       przycisk: p.krotkiZawsze.przycisk,
+                      kanal: p.krotkiZawsze.kanal,
+                      opisOpcjonalny: p.krotkiZawsze.kanal,
                     }
                   : {})}
             />

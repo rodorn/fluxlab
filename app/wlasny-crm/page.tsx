@@ -40,15 +40,10 @@ export default function WlasnyCrm() {
       }
       cena="Wdrożenie 1 zł, abonament od 499 zł miesięcznie, ceny netto"
       krotkiZawsze={{
-        naglowek: "Zostaw numer, oddzwonimy w 2 godziny",
-        opis: "",
-        przycisk: "Oddzwońcie do mnie",
-      }}
-      krotkiTelefon={{
-        naglowek: "Zostaw numer, oddzwonimy w 2 godziny",
-        przycisk: "Oddzwońcie do mnie",
-        pytanie: "",
-        opcje: [],
+        naglowek: "Zostaw kontakt, odpiszemy z ceną",
+        opis: "Czego potrzebujesz?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
       }}
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
