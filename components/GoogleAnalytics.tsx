@@ -38,6 +38,12 @@ export default function GoogleAnalytics() {
     const teraz = () => ustawGotowe(true);
     if ((window as { __gtagTeraz?: number }).__gtagTeraz) teraz();
     window.addEventListener("gtag-teraz", teraz);
+    // Pierwsze dotknięcie pola formularza ładuje tag od razu, żeby szybka
+    // wysyłka nie zgubiła konwersji.
+    const wPolu = (e: Event) => {
+      if ((e.target as Element | null)?.closest?.("form")) teraz();
+    };
+    document.addEventListener("focusin", wPolu);
     zdarzenia.forEach((z) =>
       window.addEventListener(z, start, { once: true, passive: true }),
     );
@@ -47,6 +53,7 @@ export default function GoogleAnalytics() {
       zdarzenia.forEach((z) => window.removeEventListener(z, start));
       window.removeEventListener("scroll", poCiszy);
       window.removeEventListener("gtag-teraz", teraz);
+      document.removeEventListener("focusin", wPolu);
     };
   }, []);
 

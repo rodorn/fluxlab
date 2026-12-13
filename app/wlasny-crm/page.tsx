@@ -29,8 +29,10 @@ export default function WlasnyCrm() {
       typ="usluga"
       tool={
         <>
-          <KalkulatorLeadow />
-          <KonfiguratorCrm />
+          <div data-poza-reklama="">
+            <KalkulatorLeadow />
+            <KonfiguratorCrm />
+          </div>
           <div className="mt-16">
             <PodgladCrm />
           </div>
@@ -38,20 +40,22 @@ export default function WlasnyCrm() {
       }
       cena="Wdrożenie 1 zł, abonament od 499 zł miesięcznie, ceny netto"
       krotkiZawsze={{
-        naglowek: "Zostaw numer, oddzwonimy w godzinach pracy",
+        naglowek: "Zostaw numer, oddzwonimy w 2 godziny",
         opis: "",
         przycisk: "Oddzwońcie do mnie",
       }}
       krotkiTelefon={{
-        naglowek: "Zostaw numer, oddzwonimy w godzinach pracy",
+        naglowek: "Zostaw numer, oddzwonimy w 2 godziny",
         przycisk: "Oddzwońcie do mnie",
-        pytanie: "Ile osób obsługuje zapytania",
-        opcje: ["1", "2–5", "6–20", "20+"],
+        pytanie: "",
+        opcje: [],
       }}
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
       h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
       start1zl
+      linkPodFormularzem={{ href: "#podglad-crm", tekst: "Zobacz panel FluxCRM na żywo ↓" }}
+      punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
       lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
       podLeadem={
         <>

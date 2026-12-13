@@ -36,8 +36,9 @@ export default function Page() {
       cena=""
       eyebrow="Darmowy audyt techniczny"
       h1="Zobacz, co jest nie tak z Twoją stroną, zanim komukolwiek zapłacisz"
-      lead="Wpisz adres, a w minutę dostaniesz listę poprawek z ceną naprawy, za darmo."
+      lead="Wpisz adres, a w minutę dostaniesz listę poprawek z ceną naprawy. Raport 0 zł, naprawa od 150 zł."
       bezPrzyciskowHero
+      bezKrotkiego
       ctaLabel="Zrób darmowy audyt"
       ctaNote="Diagnoza nic nie kosztuje"
       powiazane={[

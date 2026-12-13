@@ -191,7 +191,7 @@ export default function PodgladCrm() {
   const dragLead = drag ? leady.find((l) => l.id === drag.id) : null;
 
   return (
-    <section className="max-w-5xl mx-auto" aria-labelledby="podglad-crm-h">
+    <section id="podglad-crm" className="max-w-5xl mx-auto scroll-mt-20" aria-labelledby="podglad-crm-h">
       <div className="text-center mb-6">
         <h2 id="podglad-crm-h" className="h2-sekcji mb-2">Tak wygląda panel FluxCRM</h2>
         <p className="text-gray-600 dark:text-gray-400">

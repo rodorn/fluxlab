@@ -25,6 +25,7 @@ export default function FormularzKrotki({
   telefon,
   terminy = false,
   opisOpcjonalny = false,
+  opcjeOpisu,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -43,10 +44,13 @@ export default function FormularzKrotki({
   terminy?: boolean;
   /** Opis potrzeby nieobowiązkowy także poza trybem reklamy. */
   opisOpcjonalny?: boolean;
+  /** Przyciski z gotowymi odpowiedziami nad polem opisu (np. rodzaj systemu). */
+  opcjeOpisu?: string[];
 }) {
   const [termin, setTermin] = useState("");
   const [pokazTerminy, setPokazTerminy] = useState(false);
   const [wybor, setWybor] = useState("");
+  const [opcja, setOpcja] = useState("");
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
@@ -153,7 +157,7 @@ export default function FormularzKrotki({
         ? `Prośba o oddzwonienie: klient zostawił sam numer.${wybor ? ` ${telefon.pytanie}: ${wybor}.` : ""}`
         : tylkoNumer
           ? "Prośba o oddzwonienie: klient zostawił sam numer."
-          : wartosc("message") ||
+          : [opcja, wartosc("message")].filter(Boolean).join(": ") ||
             (meet
               ? "Prośba o spotkanie w Google Meet."
               : "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby."),
@@ -270,7 +274,7 @@ export default function FormularzKrotki({
             {bladKontakt}
           </p>
         )}
-        {telefon && (
+        {telefon && telefon.opcje.length > 0 && (
           <fieldset className="mt-0.5">
             <legend className="text-sm text-gray-700 dark:text-gray-300">
               {telefon.pytanie}{" "}
@@ -294,6 +298,25 @@ export default function FormularzKrotki({
               ))}
             </div>
           </fieldset>
+        )}
+        {!telefon && !tylkoNumer && opcjeOpisu && (
+          <div role="group" aria-label={opisEtykieta.replace(/\s*\((wymagane|opcjonalnie)\)/, "")} className="flex flex-wrap gap-2">
+            {opcjeOpisu.map((o) => (
+              <button
+                key={o}
+                type="button"
+                aria-pressed={opcja === o}
+                onClick={() => setOpcja((w) => (w === o ? "" : o))}
+                className={`min-h-10 rounded-full border px-3.5 text-sm transition-colors ${
+                  opcja === o
+                    ? "border-accent bg-accent/10 font-semibold text-accent"
+                    : "border-gray-300 text-gray-800 dark:border-gray-600 dark:text-gray-200"
+                }`}
+              >
+                {o}
+              </button>
+            ))}
+          </div>
         )}
         {!telefon && !tylkoNumer && (
           <>
@@ -392,7 +415,7 @@ export default function FormularzKrotki({
         </p>
       )}
       <p className="mt-2 text-center text-sm font-medium text-gray-800 dark:text-gray-200">
-        {telefon
+        {telefon && telefon.opcje.length > 0
           ? "Numer służy tylko do tej rozmowy."
           : "Oddzwonimy w ciągu 2 godzin, w godz. 11–24."}
       </p>

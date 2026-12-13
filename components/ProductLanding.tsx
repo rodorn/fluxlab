@@ -61,6 +61,12 @@ export interface ProductLandingProps {
   lead: string;
   /** Krótki odnośnik pod opisem w nagłówku, widoczny bez rozwijania sekcji. */
   podLeadem?: ReactNode;
+  /** Krótkie punkty pod leadem, widoczne także dla wejść z reklamy. */
+  punktyHero?: string[];
+  /** Bez krótkiego formularza w hero: wejście z reklamy zaczyna od narzędzia. */
+  bezKrotkiego?: boolean;
+  /** Link tekstowy pod krótkim formularzem (np. do podglądu produktu). */
+  linkPodFormularzem?: { href: string; tekst: string };
   ctaLabel: string;
   ctaNote?: string;
   ctaZamow?: string;
@@ -195,6 +201,16 @@ export default function ProductLanding(p: ProductLandingProps) {
             <p {...(p.cenyReklama ? { "data-poza-reklama": "" } : {})} className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
               {p.lead}
             </p>
+            {p.punktyHero && (
+              <ul className="mx-auto mt-3 flex max-w-xl flex-wrap justify-center gap-x-4 gap-y-1 text-sm font-semibold text-gray-800 dark:text-gray-200">
+                {p.punktyHero.map((x) => (
+                  <li key={x} className="flex items-center gap-1.5">
+                    <span aria-hidden className="text-accent">✓</span>
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            )}
             {p.podLeadem && (
               <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">{p.podLeadem}</p>
             )}
@@ -242,6 +258,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                 </a>
               </div>
             )}
+            {!p.bezKrotkiego && (
             <FormularzKrotki
               formId={`krotki_${p.formId}`}
               {...(p.krotkiTelefon
@@ -260,6 +277,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                     }
                   : {})}
             />
+            )}
             {p.krotkiTelefon && (
               <div data-tylko-reklama="" className="mt-3">
                 <a
@@ -270,6 +288,13 @@ export default function ProductLanding(p: ProductLandingProps) {
                   Zadzwoń teraz: 665 466 565
                 </a>
               </div>
+            )}
+            {p.linkPodFormularzem && (
+              <p className="mt-3 text-sm">
+                <a href={p.linkPodFormularzem.href} className="font-semibold text-accent underline underline-offset-2">
+                  {p.linkPodFormularzem.tekst}
+                </a>
+              </p>
             )}
           </div>
 

@@ -122,7 +122,7 @@ export default function RootLayout({
       <head>
         <style>
           {
-            "html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}@media (max-width:767px){html[data-reklama] body .cookie-consent:not([hidden]){top:0;bottom:auto;z-index:60;border-width:0 0 1px}html[data-reklama] body[data-zgoda]{padding-bottom:0}html[data-reklama] body[data-zgoda] .pasek-akcji{bottom:0}}"
+            "html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}"
           }
         </style>
         <script

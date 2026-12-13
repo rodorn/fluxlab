@@ -101,13 +101,14 @@ export default function KsefIntegracjaErp() {
           <H1Wariant
             className="h1-strony mx-auto max-w-3xl"
             warianty={[
-              "Integracja z KSeF w 5 dni roboczych",
+              "Integracja z KSeF od 1 900 zł netto, w 5 dni",
               "Integracja KSeF od 1 900 zł netto, w 5 dni roboczych",
-              "Podłączymy Twój system do KSeF w 5 dni roboczych",
+              "Podłączymy Twój system do KSeF od 1 900 zł netto, w 5 dni",
             ]}
           />
           <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-700 dark:text-gray-300">
-            Od 1 900 zł netto. Termin liczymy od dostępu do API i danych testowych.
+            Dla firm od 50 faktur miesięcznie. API KSeF 2.0, schemat FA(3),
+            tokeny i certyfikaty bierzemy na siebie.
           </p>
           <span id="kontakt" className="block scroll-mt-16" />
           <FormularzKrotki
@@ -116,13 +117,30 @@ export default function KsefIntegracjaErp() {
             opisOpcjonalny
             formId="ksef_erp"
             naglowek="Wycena w godzinę, 0 zł"
-            opisPlaceholder="Twój system do faktur *"
-            opisEtykieta="Nazwa systemu, w którym wystawiasz faktury (wymagane)"
+            opcjeOpisu={["ERP", "Sklep", "CRM", "Arkusz"]}
+            opisPlaceholder="Nazwa systemu"
+            opisEtykieta="Nazwa systemu, w którym wystawiasz faktury (opcjonalnie)"
             przycisk="Odbierz wycenę w godzinę"
           />
-          <div className="mx-auto mt-3 flex max-w-xl items-center justify-center gap-3 text-sm text-gray-700 dark:text-gray-300">
-            <p className="text-left">
-              Oddzwaniamy w ciągu 2 godzin.{" "}
+          <p className="mx-auto mt-3 max-w-xl text-sm font-semibold text-gray-900 dark:text-white">
+            Integracja nie ruszy mimo dostępów: zwracamy pieniądze.
+          </p>
+          <p className="mx-auto mt-2 max-w-xl text-sm text-gray-700 dark:text-gray-300">
+            2 listopada 2026 wystawiliśmy tym mechanizmem 3 faktury w KSeF,
+            wszystkie z numerem KSeF i UPO. Kod klienta API jest publiczny:{" "}
+            <a
+              href="https://github.com/rodorn/fluxlab-ksef-integracja"
+              target="_blank"
+              rel="noopener"
+              className="font-semibold text-accent underline"
+            >
+              GitHub
+            </a>
+            .
+          </p>
+          <div className="mx-auto mt-2 flex max-w-xl items-center justify-center gap-3 text-sm text-gray-700 dark:text-gray-300">
+            <p>
+              Wolisz pisać?{" "}
               <a
                 href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20chc%C4%99%20wycen%C4%99%20integracji%20systemu%20z%20KSeF."
                 target="_blank"

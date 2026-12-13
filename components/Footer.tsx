@@ -114,10 +114,21 @@ export default function Footer() {
 
   return (
     <>
-    <StopkaCta />
+    <div data-poza-reklama="">
+      <StopkaCta />
+    </div>
     <footer className="border-t border-gray-100 dark:border-gray-800 py-10">
       <div className="container-wide">
-        <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+        <p data-tylko-reklama="" className="text-center text-sm text-gray-700 dark:text-gray-300">
+          <Link href="/polityka-prywatnosci" prefetch={false} className="underline hover:text-accent">
+            Polityka prywatności
+          </Link>
+          {" · "}
+          <Link href="/regulamin" prefetch={false} className="underline hover:text-accent">
+            Regulamin
+          </Link>
+        </p>
+        <div data-poza-reklama="" className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
           <Pogrupowana s={uslugi} wyroznione={USLUGI_W_STOPCE} />
           <Pogrupowana s={narzedzia} wyroznione={NARZEDZIA_W_STOPCE} />
           <Kolumna s={wiedza}>
@@ -226,6 +237,7 @@ export default function Footer() {
             wymaganiom kontrastu tekstu. */}
         <svg
           aria-hidden="true"
+          data-poza-reklama=""
           viewBox="0 0 1000 230"
           className="mx-auto mt-12 block w-full max-w-5xl select-none fill-gray-100 dark:fill-white/[0.04]"
         >
