@@ -300,7 +300,7 @@ export const MENU: PozycjaMenu[] = [
     ],
     kafel: {
       tytul: "Napisz do nas",
-      opis: "Odpisujemy z ceną i terminem, w godzinę.",
+      opis: "Odpisujemy z ceną i terminem, w godz. 11–24.",
       href: "/kontakt",
       cta: "Kontakt",
     },
@@ -397,5 +397,5 @@ export const OPIS_MENU: Record<string, string> = {
   "/pilotaz": "Pilotaż CRM na start",
   "/jak-zbudowana": "Technologia tej strony",
   "/zmiany": "Co zmieniliśmy ostatnio",
-  "/kontakt": "Odpisujemy w godzinę",
+  "/kontakt": "Odpisujemy w godz. 11–24",
 };
