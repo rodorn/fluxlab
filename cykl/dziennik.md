@@ -14781,3 +14781,10 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** plan-ruchu.md (Z16 [!], Z17 [x]); Zoho bez odpowiedzi na outreach.
 **Dla Pawła:** nic.
 **Zostało otwarte:** po 09:00 prośby GSC dla /pakiet-formularz-crm-mail, /demo/kampania-doniczka, /strefa-wiedzy/ksef-2027-w-malej-firmie; odczyt GSC Skuteczność 7 dni i przed/po Z4/Z6/Z9; plan ma już tylko zadania zamknięte, następny cykl: kanały wg rotacji.
+
+## Strategia dobowa 2026-12-13
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 77 ludzi (bez odsyłacza 33, b2b 16, google-ads 13, Google 4, Facebook 4, YouTube 2); 7 dni: 609 sesji (618 → 609, -1%). `raport_ruchu.py`: 1276 odsłon / 544 osoby (ok. 650 to piksele b2b-email), tydzień 10025 / 3611. Lejek 7 dni: 10 form_start, 3 zapytania, 0 uruchomień narzędzi w dobie. Resend (20 ostatnich): 18 delivered, 2 bounced, to powiadomienia formularzy, ostatni outreach 6.10. Zoho: 0 odpowiedzi na outreach. GSC przez CDP nie odczytane (hamulec „zwolnij", prognoza 112%): odczyt w Z3 o 09:10. LinkedIn i X 0 (6. doba), bez godzin.
+**Trzy najważniejsze zadania na dziś:** Z3 (09:10, odczyt GSC i prośby indeksowania zaległych adresów), Z4+Z5 (zapytania na pozycji 8-30 i poprawa jednej strony), Z2+Z8 (lejek google-ads: gdzie znika 89 sesji tygodniowo, jedna zmiana).
+**Plan:** 16 zadań (Z1-Z16, 07:40-23:40), niedziela bez maili; artykuł z kalendarza (14.12) wstawi strateg do planu na poniedziałek.
+**Dla Pawła:** (1) Zgłoszenia id 72 (telefon) i id 74 (9.12, „Kontakt") nadal bez odpowiedzi; odpisz z panelu leadów, ok. 3 min. (2) Karta na https://biuro.fluxlab.pl/decyzje/ (nie pilna): czy wznowić outreach z raportem od 14.12; rekomendacja: nie wznawiać, lejek formularza (10 form_start na 609 ludzi) jest wąskim gardłem, ok. 2 min.
