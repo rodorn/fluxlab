@@ -518,6 +518,13 @@ export const categories: Category[] = [
           "Porównanie skali, liniowego i ryczałtu, kryteria wyboru, progi, pułapki.",
       },
       {
+        href: "/strefa-wiedzy/zmiana-formy-opodatkowania-2027",
+        title: "Zmiana formy opodatkowania na 2027",
+        description:
+          "Termin 20 lutego (w 2027 sobota), wniosek w CEIDG i jak policzyć, czy się opłaca.",
+        bezOkladki: true,
+      },
+      {
         href: "/strefa-wiedzy/ryczalt-czy-liniowy",
         title: "Ryczałt czy liniowy, co się bardziej opłaca",
         description:

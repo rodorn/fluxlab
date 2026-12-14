@@ -21,7 +21,7 @@ Zasady dla każdego wpisu:
 - [x] 30.11 | KSeF | Kasa fiskalna i KSeF od 1 stycznia 2027: faktura do paragonu po końcu przepisów przejściowych. Link: /ksef-2027. => 30.11 https://fluxlab.pl/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef (kąt: oznaczenie FP)
 - [x] 07.12 | KSeF | UPO w KSeF (kąt zmieniony, numer w przelewie był duplikatem). Link: /ksef-2027. => 7.12 https://fluxlab.pl/strefa-wiedzy/upo-w-ksef
   (duplikat strony /strefa-wiedzy/numer-ksef-w-przelewie, zmień kąt na: numer KSeF na przelewie, gdy faktury płaci księgowość albo bank firmowy: skąd wziąć numer z faktury i co wpisać przy płatności zbiorczej; albo weź następny temat bez strony)
-- [ ] 14.12 | podatki | Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć, czy się opłaca (nie dubluj ryczalt-czy-liniowy, tylko termin i decyzja). Link: /kalkulator-podatkowy.
+- [x] 14.12 | podatki | Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć, czy się opłaca (nie dubluj ryczalt-czy-liniowy, tylko termin i decyzja). Link: /kalkulator-podatkowy. => 14.12 https://fluxlab.pl/strefa-wiedzy/zmiana-formy-opodatkowania-2027
   (częściowy duplikat stron /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026, /strefa-wiedzy/ryczalt-czy-liniowy i /strefa-wiedzy/skala-czy-liniowy-jdg, zmień kąt na: sam termin i procedura zmiany formy na 2027, bez porównania form, z linkiem do tych trzech stron)
 - [ ] 21.12 | CRM | Zamknięcie roku w CRM: porządek w lejku i dane do raportu rocznego w jeden dzień. Link: /automatyzacja-raportowania.
   (bramka CRM 11.11: jeśli 21.12 nadal obowiązuje, pomiń i weź następny temat)

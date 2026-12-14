@@ -60,7 +60,8 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
     <>
       <Header />
       <main className="pt-16 prose-justify">
-        <Breadcrumbs href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026"
+        <Breadcrumbs
+          href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026"
           items={[
             { label: "Strefa wiedzy", href: "/strefa-wiedzy" },
             { label: "Jaka forma opodatkowania JDG w 2026?" },
@@ -157,6 +158,13 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                       >
                         ryczałt czy liniowy
                       </Link>
+                      . Termin zmiany na 2027:{" "}
+                      <Link
+                        href="/strefa-wiedzy/zmiana-formy-opodatkowania-2027"
+                        className="text-accent hover:underline"
+                      >
+                        do kiedy i jak złożyć oświadczenie
+                      </Link>
                       .
                     </p>
                   </div>
@@ -166,9 +174,7 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                 label: "Jak wybrać formę",
                 content: (
                   <div className="py-6 lg:py-8 max-w-3xl mx-auto">
-                    <h2 className="mb-6 h2-sekcji">
-                      Jak wybrać formę
-                    </h2>
+                    <h2 className="mb-6 h2-sekcji">Jak wybrać formę</h2>
                     <ol className="list-decimal pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
                       <li>
                         Koszty powyżej 30% przychodu? Ryczałt raczej odpada.
@@ -186,10 +192,9 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                       </li>
                     </ol>
                     <p className="text-gray-600 dark:text-gray-400 mb-4">
-                      Nie patrz tylko na stawkę. Ryczałt liczy się od
-                      przychodu, liniowy od dochodu. Przy 40% kosztów liniowy
-                      to ok. 11,4% przychodu, mniej niż 12% ryczałtu. Więcej o
-                      składce:{" "}
+                      Nie patrz tylko na stawkę. Ryczałt liczy się od przychodu,
+                      liniowy od dochodu. Przy 40% kosztów liniowy to ok. 11,4%
+                      przychodu, mniej niż 12% ryczałtu. Więcej o składce:{" "}
                       <Link
                         href="/strefa-wiedzy/jak-liczyc-zdrowotna-jdg"
                         className="text-accent hover:underline"
@@ -206,10 +211,7 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         Porównaj trzy formy razem ze składką zdrowotną.
                       </p>
-                      <Link
-                        href="#kalkulator"
-                        className="btn-primary"
-                      >
+                      <Link href="#kalkulator" className="btn-primary">
                         Sprawdź w kalkulatorze JDG 2026
                       </Link>
                     </div>
@@ -220,9 +222,7 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                 label: "FAQ",
                 content: (
                   <div className="py-6 lg:py-8 max-w-3xl mx-auto">
-                    <h2 className="mb-6 h2-sekcji">
-                      FAQ
-                    </h2>
+                    <h2 className="mb-6 h2-sekcji">FAQ</h2>
                     <div className="space-y-4">
                       {faqItems.map((item, index) => (
                         <details

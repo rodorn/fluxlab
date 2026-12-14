@@ -1236,5 +1236,10 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "url": "/strefa-wiedzy/spotkanie-z-klientem-przygotowanie",
     "tytul": "Jak przygotować się do spotkania z klientem",
     "opis": "Jak przygotować się do spotkania z klientem: 5 kroków przed, 6 zasad w trakcie i 2 rzeczy po spotkaniu oraz 8 błędów, które kosztują sprawę."
+  },
+  {
+    "url": "/strefa-wiedzy/zmiana-formy-opodatkowania-2027",
+    "tytul": "Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć",
+    "opis": "Formę opodatkowania na 2027 zmienisz oświadczeniem do 20 lutego, a ten dzień wypada w sobotę. Jak złożyć wniosek w CEIDG i jak policzyć, czy się opłaca."
   }
 ];

@@ -359,6 +359,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/salesforce-dla-malej-firmy", "Salesforce dla małej firmy"),
           s("/strefa-wiedzy/skala-czy-liniowy-jdg", "Skala czy liniowy w JDG"),
           s("/strefa-wiedzy/vat-w-jdg-kiedy-warto", "VAT w JDG"),
+          s("/strefa-wiedzy/zmiana-formy-opodatkowania-2027", "Zmiana formy opodatkowania na 2027"),
           s("/strefa-wiedzy/zapier-make-n8n-porownanie", "Zapier, Make i n8n"),
           s("/strefa-wiedzy/zapier-vs-make", "Zapier vs Make"),
           s("/ile-spolek-znika-z-krs", "Spółki znikające z KRS"),
