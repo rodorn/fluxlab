@@ -13,11 +13,11 @@ const OPIS =
 export const metadata: Metadata = {
   title: "Błąd 440 w KSeF (duplikat faktury): co zrobić | Fluxlab",
   description:
-    "KSeF odrzuca fakturę błędem 440, gdy ten numer już wysłano. Nadaj nowy numer i wyślij ponownie, a do wzoru numeru dopisz rok, np. 1/01/2027.",
+    "Błąd 440 w KSeF oznacza duplikat: ten numer faktury już wysłano. Nadaj nowy numer, dopisz rok do wzoru (np. 1/01/2027) i wyślij ponownie.",
   openGraph: {
     title: "Błąd 440 w KSeF (duplikat faktury): co zrobić",
     description:
-      "KSeF odrzuca fakturę błędem 440, gdy ten numer już wysłano. Nadaj nowy numer i wyślij ponownie, a do wzoru numeru dopisz rok, np. 1/01/2027.",
+      "Błąd 440 w KSeF oznacza duplikat: ten numer faktury już wysłano. Nadaj nowy numer, dopisz rok do wzoru (np. 1/01/2027) i wyślij ponownie.",
     locale: "pl_PL",
     type: "article",
     images: [
