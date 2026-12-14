@@ -14937,3 +14937,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commity d3d07412, 84b7bfe5, 2e34f853, wszystkie zmiany widoczne w HTML produkcji (curl). GSC: ksef-2027-w-malej-firmie odrzucone („Przekroczono limit”), pula 10 wyczerpana. Lokalny build nadal niemożliwy (node_modules), `spojnosc.mjs` bez nowych uwag.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 od 13:40, Z8 od 14:40 i dalej; ponowić prośbę GSC dla ksef-2027-w-malej-firmie po odnowieniu puli.
+
+## 2026-12-14 14:55
+**Kanał:** 3/2 (pomiar i ocena stron wejścia, bez zmian na stronie).
+**Co zrobione:** Z7 odczyt zachowania wchodzących z YouTube; Z8 sprawdzenie linku z białej listy VAT do narzędzia. Żadnej zmiany w kodzie, nic nie wdrożono.
+**Ruch:** ostatnia doba 1868 odsłon; skąd: b2b-email 1065, google 204, google-ads 102, facebook 38, b2b 37; YouTube 20 sesji doba, 88 w 7 dni; LinkedIn 0, X 0. Tydzień: 10390 odsłon, 3781 osób; formularze: 11 rozpoczęło, 3 wysłało.
+**Dowód:** cykl/plan-ruchu.md, Z7 i Z8 odhaczone z liczbami. YouTube: 88 sesji, 1,01 strony na sesję, 1 sesja przeszła dalej, przewinięcie 50% u 2 sesji, aktywność 10 s u 39. Biała lista: link do /sprawdz-kontrahenta już jest w treści, daje 3 sesje na tydzień.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z9-Z16 według godzin. Do planu 15.12: link dalej wysoko w artykule automatyzacja-obslugi-klienta (98% YouTube wychodzi na pierwszej stronie) i przeniesienie linku do /sprawdz-kontrahenta wyżej w artykule o białej liście.
