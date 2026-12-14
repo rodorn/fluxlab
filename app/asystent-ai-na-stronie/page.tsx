@@ -30,7 +30,7 @@ export default function Page() {
       breadcrumb="Asystent AI na stronie"
       typ="usluga"
       h1="Asystent AI na stronie"
-      lead="Asystent AI dla firmy odpowiada klientom z Twojego cennika i regulaminu, także na pytania spoza FAQ. Wdrażamy go i sprawdzamy, co mówi."
+      lead="Asystent AI dla firmy odpowiada z Twojego cennika i regulaminu, także spoza FAQ. Wdrożenie od 790 zł, opieka 190 zł miesięcznie."
       ctaLabel="Zapytaj o asystenta"
       ctaNote="Odpisujemy codziennie w godz. 11–24"
       checks={[
