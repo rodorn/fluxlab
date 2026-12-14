@@ -14961,3 +14961,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** kalkulator-zus 225 wyśw./2 klik./poz. 10,1 vs ok. 176/0/16,3; „kalkulator mały zus plus 2027" 79 wyśw. poz. 8,5; faktura-vat-rr-ksef 78/3/7,9 vs ok. 267/1/10,5; adresy-do-edoreczen 4 vs 1; automatyzacja-pipedrive 0 vs 1. Log: cykl/z11-indeksowanie-2026-12-14.log. Uwaga: poprzednie 7 dni wyliczone jako 14 dni minus 7.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11 ponowić po odnowie limitu (ok. 00:44 15.12, Z16); Z13 od 19:40, Z14 od 20:40, Z15 od 22:40, Z16 od 23:40.
+
+## 2026-12-14 20:50
+**Kanał:** KSeF/podatki, kontrola techniczna i linkowanie wewnętrzne (Z13, Z14 planu).
+**Co zrobione:** kontrola 200 dla kluczowych stron i 40 najczęstszych ścieżek doby (0 błędów), linki do artykułu o zmianie formy opodatkowania 2027 z kalkulatora, artykułu o Małym ZUS Plus i z llms.txt.
+**Ruch:** ostatnia doba 1974 odsłony, 820 osób; top: biala-lista-vat-nowe-api (283), / (143), /audyt-strony (66); YouTube 12 sesji, LinkedIn 1, Threads 2, X 0.
+**Dowód:** commit 69a0c5f3, grep na produkcji, IndexNow.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 (od 22:40), Z16 (od 23:40). Lokalny build nadal niemożliwy.

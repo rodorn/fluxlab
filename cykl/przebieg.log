@@ -1,30 +1,3 @@
-**Ruch z ostatniej doby:** 242 odsłony, 156 osób, o 13% więcej niż średnia (214). Najwięcej przyszło z kampanii mailowej `b2b-email` (155 odsłon). Dalej `google-ads` 12, Google 6, Facebook 5, Threads 4. YouTube dał 3 sesje, X jedną. Narzędzia uruchomiono raz.
-
-Oba zadania są oznaczone w `cykl/plan-ruchu.md:36-37`, a wpis jest na końcu `cykl/dziennik.md`. Bilans dnia (Z13) wolno zacząć dopiero od 22:40, więc zostaje na następny cykl.
-=== 2026-11-13 20:43:49 koniec, kod 0
-=== 2026-11-13 22:43:00 start
-Z13 (bilans dnia 13.11) zrobione: zadanie oznaczone `[x]` w `cykl/plan-ruchu.md` z liczbami jako dowodem, tabela bilansu dopisana na końcu `cykl/dziennik.md`. To zadanie pomiarowe, więc nic nowego nie poszło w świat.
-
-| Kanał (po odsiewie, 24 h) | 12/13.11 | 13/14.11 |
-|---|---|---|
-| Ludzie | 57 | 43 |
-| Google (wyszukiwanie) | 3 | 4 |
-| google-ads: sesje / odsłony na sesję / rozpoczęte formularze | 7 / 1,0 / 0 | 10 / 1,6 / 2 |
-| Wejścia z mailingu do stron na WordPressie | brak danych | 0 |
-| chatgpt.com / perplexity | 2 / 1 | 1 / 0 |
-| Uruchomienia narzędzi | 2 | 2 |
-| Wysłane zapytania | 0 | 0 |
-
-- **Google Ads:** pierwszy raz wejście z kampanii objęło kilka stron. Ta osoba przeszła ze /strony-www do /audyt-strony, otworzyła czat, uruchomiła audyt i zaczęła wypełniać dwa formularze, ale zapytania nie wysłała.
-- **Mailing do stron na WordPressie:** z 12 maili 9 doszło, 3 się odbiły, nikt nie odpisał i nikt nie wszedł na stronę. Dlatego partie 2-4 (Z5, Z7, Z8) zostały wstrzymane.
-- **Z11:** oznaczone `[!]`, nie zrobione, bo budżet tokenów był w trybie „zwolnij”.
-
-Search Console jest wylogowany czternastą dobę. Trzeba zalogować się na https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-
-Następne zadanie to Z14, nie wcześniej niż 14.11 o 00:40, więc w tym cyklu nic więcej nie biorę.
-=== 2026-11-13 22:44:13 koniec, kod 0
-=== 2026-11-14 00:43:00 start
-Wykonałem Z14 z planu na 13/14.11, czyli nocny pomiar pierwszej partii maili do firm na WordPressie. Nikt nie odpisał, nikt się nie wypisał i nikt nie wszedł na stronę z tych maili.
 
 | Pomiar | Wynik |
 |---|---|
@@ -1999,3 +1972,30 @@ Wpis w `cykl/dziennik.md` jest dopisany, a Z11 i Z13 odhaczone w `cykl/plan-ruch
 === 2026-12-14 12:43:00 start
 === 2026-12-14 14:43:00 start
 === 2026-12-14 16:43:00 start
+Cykl zamknął dwa zadania z planu, Z9 i Z10. Zmian w kodzie nie było, więc build i IndexNow pominąłem. Commit `f13bc04b` jest wypchnięty na `origin/main`.
+
+- **Z9 (Bing):** w URL Submission zgłosiłem 9 adresów zmienionych dziś: `zmiana-formy-opodatkowania-2027`, `jaka-forma-opodatkowania-jdg-2026`, `allegro-api-synchronizacja-ze-sklepem`, `numer-ksef`, `proforma-ksef`, `asystent-ai-na-stronie`, `faktura-wewnetrzna-ksef`, `numeracja-faktur-ksef-2027` i `kalkulator-podatkowy`. Lista „Submitted URLs" pokazuje je z godziną 16:44. AI Performance za 3 miesiące to 477 cytowań. Przełączenie widoku na 7 dni nie zadziałało, więc liczby za ostatni tydzień nie mam. Najczęściej cytowane są `ryczalt-czy-liniowy` (53) i `numer-ksef` (41).
+- **Z10 (Facebook):** wysłałem temat na wtorek: artykuł o zmianie formy opodatkowania na 2027, z kątem terminu i wniosku (22 lutego). FL_meta jest uśpiona, więc wiadomość odebrała FL_SoMe, a doręczenie potwierdzone o 16:44. Odpowiedzi jeszcze nie ma. Wpis 355 z 11.11 był o kalkulatorze, więc nie dubluje tematu. Facebook dał 55 sesji w 7 dni.
+
+Plan i `cykl/dziennik.md` zaktualizowane. Dla Pawła nic. Następne jest Z11 od 17:40 (prośby GSC dla zmienionych stron).
+=== 2026-12-14 16:45:04 koniec, kod 0
+=== 2026-12-14 18:43:00 start
+Wykonałem Z12. Z11 się nie udało, a Z13 (kontrola techniczna) jest dopiero od 19:40, więc go nie brałem.
+
+- **Z11, indeksowanie w GSC:** Search Console odrzucił już pierwszą prośbę (18:44) z komunikatem „limit dnia", a drugą też. Pozostałych pięciu adresów nie próbowałem. Limit odnawia się około 00:44 15.12, więc ponowienie przejmuje Z16. IndexNow nie miał nic do zgłoszenia. Oznaczone jako „- [!]".
+- **Z12, przed/po stron z 8.12:** wyliczyłem to jako 7 dni kontra poprzednie 7 dni. Poprzednie 7 dni to odczyt z 14 dni minus odczyt z 7 dni, a pozycja jest ważona wyświetleniami, więc to przybliżenie. Oznaczone jako „- [x]".
+
+| Strona | 7 dni: wyświetlenia / kliknięcia / pozycja | Poprzednie 7 dni (ok.) |
+|---|---|---|
+| `/narzedzia/kalkulator-zus` | 225 / 2 / 10,1 | 176 / 0 / 16,3 |
+| `/strefa-wiedzy/faktura-vat-rr-ksef` | 78 / 3 / 7,9 | 267 / 1 / 10,5 |
+| `/adresy-do-edoreczen` | 4 wyświetlenia | 1 wyświetlenie |
+| `/automatyzacja-pipedrive` | 0 wyświetleń | 1 wyświetlenie |
+
+- **kalkulator-zus:** więcej wyświetleń i wyraźnie lepsza pozycja. Fraza „kalkulator mały zus plus 2027" ma 79 wyświetleń na pozycji 8,5.
+- **faktura-vat-rr-ksef:** wyświetlenia spadły, ale pozycja i liczba kliknięć są lepsze.
+- **Cała domena, 7 dni:** 52 kliknięcia, 3,72 tys. wyświetleń, CTR 1,4%, pozycja 14,8.
+
+Wpis w `cykl/dziennik.md` dodany, `cykl/plan-ruchu.md` zaktualizowany, commit `7668a26c` wypchnięty na `origin/main`. Niczego od Pawła to nie wymaga.
+=== 2026-12-14 18:47:40 koniec, kod 0
+=== 2026-12-14 20:43:00 start
