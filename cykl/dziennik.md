@@ -14894,3 +14894,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak zmian w kodzie.
 **Dla Pawła:** nic.
 **Zostało otwarte:** ponowić prośby GSC dla /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www po resecie limitu.
+
+## Strategia dobowa 2026-12-14
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 91 ludzi (bez odsyłacza 50, google-ads 14, b2b 9, Google 5, Facebook 7, YouTube 2); 7 dni: 621 (609 → 621, +2%). `raport_ruchu.py`: 1235 odsłon / 543 osoby (ok. 640 to piksele b2b-email), tydzień 10442 / 3766. Lejek 7 dni: 13 form_start, 3 zapytania; uruchomienia narzędzi 2 w dobie. GSC 7 dni: 52 kliknięcia (15 marka), 3,72 tys. wyświetleń, CTR 1,4%, poz. 14,8. Resend: bez outreachu od 6.10; Zoho: 0 odpowiedzi. LinkedIn 1, X 0 (7. doba), bez godzin. Zadania z 13.12: 16 z 16 wykonane.
+
+**Trzy najważniejsze zadania na dziś:** Z1 artykuł z kalendarza (zmiana formy opodatkowania na 2027, 07:40); Z2/Z5/Z6 poprawki stron z pozycją 6-10 i zerem kliknięć (allegro-api, asystent-ai-na-stronie, opisy meta numeracja-faktur-ksef-2027 i faktura-wewnetrzna-ksef); Z8 link z najlepszej strony GSC (biala-lista-vat-nowe-api, 12 klik.) do narzędzia /sprawdzenie-nip.
+
+**Plan:** 16 zadań, `cykl/plan-ruchu.md`, od 07:40 do 23:40, hamulec „zwolnij" (jedna zmiana na zadanie).
+
+**Dla Pawła:** nic nowego. Outreach mailowy pozostaje wstrzymany od 19.11; wznowienie tylko na jego decyzję.
