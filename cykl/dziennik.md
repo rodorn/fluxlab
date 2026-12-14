@@ -14929,3 +14929,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 651d91fa, strona na produkcji potwierdzona curlem, IndexNow ręcznie 2 z 3 punktów. Lokalny build nie działa (znany problem node_modules), spojnosc.mjs bez nowych uwag (sklepy.ts:886 „potrzebuję" było wcześniej), jakosc.mjs wymaga buildu.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 i dalej wg planu; gsc-domeny zawisło przy odczycie zapytań strony.
+
+## 2026-12-14 13:05
+**Kanał:** 2, widoczność w wyszukiwarce i asystentach (plan Z3, Z4, Z5, Z6).
+**Co zrobione:** prośby indeksowania GSC przyjęte dla 3 adresów (zmiana-formy-opodatkowania-2027, allegro-api-synchronizacja-ze-sklepem, blad-w-fakturze-ksef), Bing URL Submission 2 adresy; link „Numer KSeF w przelewie” z /numer-ksef i z FAQ proforma-ksef; pierwszy akapit /asystent-ai-na-stronie z frazą „asystent AI dla firmy” i ceną; nowe opisy meta dla numeracja-faktur-ksef-2027 i faktura-wewnetrzna-ksef.
+**Ruch:** `raport_ruchu.py`: 7 dni 3809 sesji, 13 form_start, 3 zapytania; osobnej liczby doby brak w odczycie. Indeks GSC: 278 zindeksowanych, 456 nie; mapa 366 wykrytych, odczyt 13.12.
+**Dowód:** commity d3d07412, 84b7bfe5, 2e34f853, wszystkie zmiany widoczne w HTML produkcji (curl). GSC: ksef-2027-w-malej-firmie odrzucone („Przekroczono limit”), pula 10 wyczerpana. Lokalny build nadal niemożliwy (node_modules), `spojnosc.mjs` bez nowych uwag.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 od 13:40, Z8 od 14:40 i dalej; ponowić prośbę GSC dla ksef-2027-w-malej-firmie po odnowieniu puli.
