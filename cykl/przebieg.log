@@ -1,22 +1,3 @@
-| Wysłane / doręczone / odbite | 12 / 9 / 3 |
-| Skargi | 0 |
-| Odpowiedzi i prośby o wypisanie (Zoho od 09:00) | 0 |
-| Wejścia na stronę z tych maili | 0, także w surowych danych przed odfiltrowaniem botów |
-
-- Trzy odbite adresy (dental-practice.pl, medicavision.pl, magnolianailbar.pl) były już na liście pomijanych.
-- Jedno uruchomienie audytu o 17:03 (macOS, bez źródła i kampanii) nie da się powiązać z mailami.
-- Ruch z ostatniej doby: 246 odsłon, 159 osób. Źródła: b2b-email 155 (to otwarcia maili, nie ludzie), google-ads 12, google.com 6, facebook 5, threads 4. Narzędzia uruchomiono 0 razy, formularz zaczęto wypełniać 2 razy.
-
-Z10 jest oznaczone w `cykl/plan-ruchu.md`, wpis dopisany w `cykl/dziennik.md`. Na stronie nic się nie zmieniło, więc nie było commita. Z11 i Z12 można zacząć dopiero od 20:40, dlatego ich nie ruszałem.
-=== 2026-11-13 18:44:32 koniec, kod 0
-=== 2026-11-13 20:43:00 start
-Cykl z 13.11, godz. 20:47: z dwóch zadań jedno wykonane, drugie wstrzymane przez budżet. Ten przebieg nie zmienił strony.
-
-| Zadanie | Stan | Dowód |
-|---|---|---|
-| Z11: czwarte pytanie FAQ na /kalkulator-podatkowy | `[!] budżet` | Rytm budżetu to „zwolnij” (prognoza 118% tygodnia, hamulec alarm), czyli gorszy niż „utrzymaj”. Plan każe wtedy wstrzymać to zadanie. |
-| Z12: zgłoszenie dzisiejszych zmian innych sesji | `[x]` | Zgłosiłem dwa adresy: /wlasny-crm i /strefa-wiedzy/faktura-vat-rr-ksef, oba odpowiadają 200 na produkcji. Yandex i Naver przyjęły je (200), wspólny punkt IndexNow jak zwykle odrzucił (403). |
-
 **Ruch z ostatniej doby:** 242 odsłony, 156 osób, o 13% więcej niż średnia (214). Najwięcej przyszło z kampanii mailowej `b2b-email` (155 odsłon). Dalej `google-ads` 12, Google 6, Facebook 5, Threads 4. YouTube dał 3 sesje, X jedną. Narzędzia uruchomiono raz.
 
 Oba zadania są oznaczone w `cykl/plan-ruchu.md:36-37`, a wpis jest na końcu `cykl/dziennik.md`. Bilans dnia (Z13) wolno zacząć dopiero od 22:40, więc zostaje na następny cykl.
@@ -1999,3 +1980,22 @@ W następnym cyklu Z8 to zmiana tylko tego banera, np. przypięcie do dołu ekra
 === 2026-12-13 16:43:00 start
 === 2026-12-13 18:43:00 start
 === 2026-12-13 20:43:00 start
+Ten przebieg dowiózł Z11 i Z13. Z12, Z14, Z15 i Z16 zostają otwarte. Commit `0568a917` jest wypchnięty na `origin/main`.
+
+- **Z11, indeksowanie:** prośby w GSC przyjęto dla 3 stron zmienionych dziś: `/strefa-wiedzy/hubspot-vs-pipedrive`, `/sprawdzenie-nip` i `/pakiet-formularz-crm-mail`. IndexNow nie miał nic do zgłoszenia. Bing URL Submission zrobiono już w Z9. Log jest w `cykl/z11-indeksowanie-2026-12-13.log`.
+- **Z13, kontrola techniczna:** kluczowe strony, `/sitemap.xml` i `/llms.txt` zwracają 200. W planie Z12 dwie ścieżki są błędne: `/kalkulator-zus` i `/faktura-vat-rr-ksef` dają 404. Właściwe adresy to `/narzedzia/kalkulator-zus` i `/strefa-wiedzy/faktura-vat-rr-ksef`, oba z 200.
+- **404 z doby:** tylko `/hc/sitemap_index.xml`, `/hc/sitemap.xml` i `/ru/sitemap_index.xml`, po jednym wejściu. To boty zgadujące mapy witryny, więc nie ma czego naprawiać. Tabela wizyt nie ma kolumny statusu, więc sprawdziłem ścieżki spoza mapy przez `curl`.
+- **Ruch z ostatniej doby:** 1216 odsłon, 539 osób. Źródła: b2b-email 637, google-ads 57, b2b 47, zleca 30, Facebook 22. Z YouTube było 14 sesji, z Threads, LinkedIn i X po 0.
+
+Wpis w `cykl/dziennik.md` jest dopisany, a Z11 i Z13 odhaczone w `cykl/plan-ruchu.md`. Dla Pawła nic.
+=== 2026-12-13 20:47:23 koniec, kod 0
+=== 2026-12-13 22:43:00 start
+=== 2026-12-14 00:43:00 start
+=== 2026-12-14 02:43:00 start
+=== 2026-12-14 04:43:00 start
+=== 2026-12-14 06:43:00 start
+=== 2026-12-14 08:43:00 start
+=== 2026-12-14 10:43:00 start
+=== 2026-12-14 12:43:00 start
+=== 2026-12-14 14:43:00 start
+=== 2026-12-14 16:43:00 start

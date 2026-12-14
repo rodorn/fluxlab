@@ -14945,3 +14945,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md, Z7 i Z8 odhaczone z liczbami. YouTube: 88 sesji, 1,01 strony na sesję, 1 sesja przeszła dalej, przewinięcie 50% u 2 sesji, aktywność 10 s u 39. Biała lista: link do /sprawdz-kontrahenta już jest w treści, daje 3 sesje na tydzień.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z9-Z16 według godzin. Do planu 15.12: link dalej wysoko w artykule automatyzacja-obslugi-klienta (98% YouTube wychodzi na pierwszej stronie) i przeniesienie linku do /sprawdz-kontrahenta wyżej w artykule o białej liście.
+
+## 2026-12-14 16:45
+**Kanał:** 2/3 (Bing i AI, Facebook jako dystrybucja artykułu podatkowego).
+**Co zrobione:** Z9 zgłoszenie 9 zmienionych dziś adresów w Bing URL Submission i odczyt cytowań AI; Z10 temat na wtorek wysłany do obszaru Facebooka (FL_meta śpi, odebrał FL_SoMe).
+**Ruch:** raport doby z 14:55 bez zmian co do rzędu wielkości: 1868 odsłon, b2b-email 1065, google 204, google-ads 102, facebook 38; Facebook 55 sesji w 7 dni.
+**Dowód:** Bing „Submitted today 16:44" (9 adresów), AI Performance 3 M: 477 cytowań, top ryczalt-czy-liniowy 53 i numer-ksef 41. Doręczenie do FL_SoMe 16:44. Zmian w kodzie brak.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11 od 17:40 (GSC dla zmienionych), Z12-Z16 według godzin.

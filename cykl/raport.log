@@ -1,23 +1,3 @@
-- **Ruch:** doba 205 odsłon i 89 osób, tydzień 916 i 521, 30 dni 1924 i 1152. Mail ma pełny wynik z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 godz. 16:00. Uruchomienia narzędzi bez zmian: 6 na dobę, tyle co w poprzednim raporcie.
-- **Audyty:** liczby z poprzedniego raportu powtórzyłem bez zmian. Pliki `AUDYT_*.md` nie mają checkboxów ani commitów w tym okresie, więc nie przeliczałem ich od nowa. Następna jest pozycja 9 z audytu technicznego (176 KB JavaScriptu na każdej stronie).
-
-Dziennik ma już wpis z 07:10 (commit `226090d`), czyli z godziny po wysłaniu. Wszedł do maila jako treść zmian z 06:46–06:48 i w liczbie 9 wpisów, a następny raport uzna go za zaraportowany, bo leży przed znacznikiem.
-=== 2026-10-26 07:05:02 koniec, kod 0
-=== 2026-10-26 15:15:11 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z tematem „FluxLab strona, 15:15, llms.txt z artykułem o certyfikacie KSeF”. W dzienniku dopisałem `<!-- WYSLANO 2026-10-26 15:16 -->`.
-
-Wysłałem go, zanim zrobiłem pełne czytanie końcowe. Po wygenerowaniu poprawiłem tylko dwie literówki i dwa niezręczne zdania. Poszedł bez załącznika, bo w okresie 07:04–15:15 nie było zmiany wizualnej.
-
-Mail obejmuje 8 wpisów dziennika i jedną zmianę w kodzie, plik `public/llms.txt` (commit af38d6a). Zawiera:
-- **Sekcje zmian:** 10 osobnych, z dowodami. Reszta to pomiary i analiza (Search Console, indeksowanie, Bing/Copilot, linki, baner cookies, szkic artykułu na 2.11).
-- **Czego nie udało się zrobić:** m.in. tokeny „stan 4.10” w `/ksef-2027` zostały nietknięte, bo `app/ksef-2027/page.tsx` ma niezatwierdzoną zmianę innej sesji. Licznik nadal nie rozpoznaje aplikacji social, a trzy posty o certyfikacie dały 0 czytelników.
-- **Ruch:** pełny wynik raportu ruchu, podział na przeglądarki i zastrzeżenie o danych sprzed 21.09 godz. 16:00. Uruchomienia narzędzi spadły z 6 do 4 od ok. 10:55.
-- **Stan audytów:** techniczny 10 z 15 zamkniętych, treści 15 zamkniętych i 1 zbiorcza otwarta, SEO 1 zamknięta, 4 częściowe, 2 otwarte. Następna w kolejce jest pozycja 9 z audytu technicznego (176 KB JS na każdej stronie).
-
-Obok raportu zostały niezatwierdzone zmiany w repozytorium, których nie ruszałem. Dziennik z nową linią `WYSLANO` też nie jest zacommitowany.
-=== 2026-10-26 15:17:04 koniec, kod 0
-=== 2026-10-26 23:15:19 start raportu
-Raport poszedł na iwanekpawel55@gmail.com przez Zoho (`msgid <179305299862.531728.5936381695092820188@fluxlab.pl>`). Skrypt nie zgłosił błędu, ale nie sprawdzałem, czy mail dotarł do skrzynki. Marker `<!-- WYSLANO 2026-10-26 23:16 -->` jest dopisany na końcu `cykl/dziennik.md`.
 
 - **Temat:** „FluxLab strona, 23:20, krótki link /grupa-ksef liczy wejścia do grupy KSeF”. Godzina w temacie jest przybliżona, bo mail wyszedł o 23:16.
 - **Okres:** od 15:16 do 23:15, 8 wpisów cyklu w dzienniku.
@@ -1498,3 +1478,23 @@ Raport dobowy jest dodany: https://panel.fluxlab.pl/raporty?id=2026-12-13-c37fab
   Następna jest zmiana Z8: baner cookies na `/sprawdzenie-nip` zasłania pole NIP, a pole „system do faktur” na `/ksef-integracja-erp` ma stać się opcjonalne. Potem pozycja 13 z audytu technicznego, czyli strony z jednym linkiem przychodzącym.
 - **Zrzut ekranu:** nie dołączyłem, bo w tym okresie nie było zmiany wizualnej.
 === 2026-12-13 15:47:24 koniec, kod 0
+=== 2026-12-14 07:58:39 start raportu
+Raport dobowy jest dodany na podstronie panelu: https://panel.fluxlab.pl/raporty?id=2026-12-14-b438549e (obszar FL_strona). Czytałem go przed dodaniem, ale nie przeglądałem go po wrzuceniu na stronę. Na końcu dziennika jest znacznik `<!-- WYSLANO 2026-12-14 08:00 -->`.
+
+Raport obejmuje okres od 13.12 15:55 do 14.12 08:00. Ma siedem zmian opisanych osobno:
+- nowa strona `/audyt-sklepu`;
+- strony lądowania z reklam;
+- pole NIP nad banerem cookies;
+- formularz i sekcja korzyści w pakiecie CRM;
+- usunięcie obietnic czasu odpowiedzi z całej strony;
+- link do `/sprawdzenie-nip` z artykułu o błędzie w fakturze KSeF;
+- kalkulatory podatkowe po wecie ustawy.
+
+Są też sekcje o pomiarach bez zmian w kodzie, o tym, czego się nie udało zrobić, o ruchu i o stanie listy audytowej, a na końcu jedno zdanie wniosku. Zrzut `/audyt-sklepu` na telefonie jest wklejony w treść jako obraz base64.
+
+- **Zrzut zamiast cid:** `raport dodaj` bez maila nie obsługuje załączników cid, więc zrzut jest wklejony w treść.
+- **Audyt sklepu:** w raporcie zaznaczyłem, że nie uruchamiałem pełnego audytu na prawdziwym sklepie po ostatnim commicie. Strona odpowiada 200 i nie ma błędów konsoli, ale samego pomiaru nie sprawdziłem.
+- **Obietnice czasu odpowiedzi:** nie przeszukiwałem ponownie całej strony pod kątem starego sformułowania, więc pojedyncze miejsca mogły zostać.
+- **Lista audytowa:** w tej dobie nie zamknięto żadnej pozycji, więc liczby są takie same jak w poprzednim raporcie. Jako następną biorę pozycję 13 z audytu technicznego (strony z jednym linkiem przychodzącym). Liczb nie przeliczałem od nowa na plikach `AUDYT_*.md`, tylko przepisałem je z poprzedniego raportu.
+- **Ruch:** w dobie było 1353 odsłony i 590 osób, w tym ok. 640 odsłon to piksele maili b2b-email. Uruchomienia narzędzi: 2 na dobę, tyle samo co w poprzednim odczycie. Zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00 i podział na przeglądarki są w raporcie.
+=== 2026-12-14 08:00:29 koniec, kod 0
