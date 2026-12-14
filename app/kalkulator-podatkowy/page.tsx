@@ -297,10 +297,10 @@ export default function KalkulatorPodatkowyPage() {
                                 "Kiedy ryczałt wygrywa, kiedy przegrywa i jak to policzyć.",
                             },
                             {
-                              href: "/strefa-wiedzy/maly-zus-plus-kiedy-sie-oplaca",
-                              title: "Mały ZUS Plus, kiedy się opłaca",
+                              href: "/strefa-wiedzy/zmiana-formy-opodatkowania-2027",
+                              title: "Zmiana formy opodatkowania na 2027",
                               description:
-                                "Warunki, limity i realne oszczędności.",
+                                "Termin, wniosek i kto może zmienić formę.",
                             },
                           ].map((article) => (
                             <Link

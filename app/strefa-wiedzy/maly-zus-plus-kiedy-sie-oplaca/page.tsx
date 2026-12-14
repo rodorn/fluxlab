@@ -263,10 +263,10 @@ export default function MalyZusPlusArticle() {
                           </li>
                           <li>
                             <Link
-                              href="/strefa-wiedzy/jak-liczyc-zdrowotna-jdg"
+                              href="/strefa-wiedzy/zmiana-formy-opodatkowania-2027"
                               className="text-accent hover:underline"
                             >
-                              Jak liczyć składkę zdrowotną w JDG
+                              Zmiana formy opodatkowania na 2027
                             </Link>
                           </li>
                         </ul>
