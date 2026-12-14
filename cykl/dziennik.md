@@ -14912,3 +14912,12 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 (artykuł z kalendarza) od 07:40, dalej Z2..Z16.
+<!-- WYSLANO 2026-12-14 08:00 -->
+
+## 2026-12-14 08:43
+**Kanał:** 2 (widoczność w asystentach AI, artykuł z kalendarza, plan Z1).
+**Co zrobione:** opublikowany artykuł o zmianie formy opodatkowania na 2027 (termin 20 lutego wypada w sobotę, więc wg art. 12 § 5 Ordynacji do 22.02; wniosek w CEIDG; jak policzyć), z linkiem do kalkulatora i słownika, w kategorii JDG i podatki, link z jaka-forma-opodatkowania-jdg-2026. Terminy i procedura ze strony gov.pl (MRiT, zmiana formy opodatkowania przez Biznes.gov.pl).
+**Ruch:** ostatnia doba 1401 odsłon, 619 osób; tydzień 10520 odsłon, 3790 osób. Źródła: b2b-email 777, b2b 62, google-ads 54, www.google.com 35, facebook 30; YouTube 20 sesji (86 w 7 dni), Threads 0 (10 w 7 dni), LinkedIn 0, X 0.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/zmiana-formy-opodatkowania-2027 (200), commit 75852de1, IndexNow 2 z 3 punktów.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z2 i następne według planu. Lokalny build nadal nie działa (symlink node_modules), więc `next build` i `jakosc.mjs` nie przeszły lokalnie; `spojnosc.mjs` dla nowej strony bez uwag, wdrożenie Vercela zakończone 200. Pisownię nowej strony warto sprawdzić przy następnym buildzie na Vercelu. Brak własnego og:image dla artykułu.
