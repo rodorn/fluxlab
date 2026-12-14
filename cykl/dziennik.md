@@ -14921,3 +14921,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** https://fluxlab.pl/strefa-wiedzy/zmiana-formy-opodatkowania-2027 (200), commit 75852de1, IndexNow 2 z 3 punktów.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z2 i następne według planu. Lokalny build nadal nie działa (symlink node_modules), więc `next build` i `jakosc.mjs` nie przeszły lokalnie; `spojnosc.mjs` dla nowej strony bez uwag, wdrożenie Vercela zakończone 200. Pisownię nowej strony warto sprawdzić przy następnym buildzie na Vercelu. Brak własnego og:image dla artykułu.
+
+## 2026-12-14 10:43
+**Kanał:** 2, widoczność w asystentach i wyszukiwarce (plan Z2).
+**Co zrobione:** pierwszy akapit /strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem zamieniony na bezpośrednią odpowiedź (REST API Allegro, OAuth, oferty, ceny i stany, zamówienia), 265 → 228 znaków.
+**Ruch:** raport_ruchu.py wypisany (ostatnie 7 dni: 3809 sesji, 13 form_start, 3 zapytania); brak osobnej liczby doby w odczycie, źródła jak w planie dobowym.
+**Dowód:** commit 651d91fa, strona na produkcji potwierdzona curlem, IndexNow ręcznie 2 z 3 punktów. Lokalny build nie działa (znany problem node_modules), spojnosc.mjs bez nowych uwag (sklepy.ts:886 „potrzebuję" było wcześniej), jakosc.mjs wymaga buildu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 i dalej wg planu; gsc-domeny zawisło przy odczycie zapytań strony.
