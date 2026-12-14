@@ -14878,3 +14878,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/z16-indeksowanie-2026-12-14.log, IndexNow w terminalu cyklu; Z16 odhaczone w planie. Bez zmian w kodzie.
 **Dla Pawła:** nic.
 **Zostało otwarte:** plan zamknięty (brak „- [ ]"). Do ponowienia po porannym resecie limitu GSC: /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www.
+
+## 2026-12-14 02:43
+**Kanał:** brak (plan zamknięty).
+**Co zrobione:** nic, w cykl/plan-ruchu.md nie ma już żadnego „- [ ]" (Z1 do Z16 odhaczone); nowy plan strateg dostarczy o 06:15.
+**Ruch:** `pomiar-kanalow.py` 24 h: 90 ludzi, 104 odsłony (bez odsyłacza 50, google-ads 14, b2b 8, www.google.com 5, fluxlab 4, facebook 2); 7 dni: 616 ludzi. Wyjścia do grupy KSeF 24 h: 0, 7 dni: 3.
+**Dowód:** brak zmian w kodzie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** po resecie limitu GSC ponowić prośby dla /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www.
