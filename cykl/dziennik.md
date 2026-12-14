@@ -14904,3 +14904,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Plan:** 16 zadań, `cykl/plan-ruchu.md`, od 07:40 do 23:40, hamulec „zwolnij" (jedna zmiana na zadanie).
 
 **Dla Pawła:** nic nowego. Outreach mailowy pozostaje wstrzymany od 19.11; wznowienie tylko na jego decyzję.
+
+## 2026-12-14 06:43
+**Kanał:** brak (plan dobowy jeszcze nie otwarty).
+**Co zrobione:** nic nie dowieziono, bo pierwsze zadanie planu (Z1) ma „nie wcześniej niż 07:40", a plan zabrania brać zadania przed tą godziną. Czekam na Z1 o 07:40.
+**Ruch:** wg strategii dobowej 14.12: 24 h 91 ludzi, 7 dni 621.
+**Dowód:** brak.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 (artykuł z kalendarza) od 07:40, dalej Z2..Z16.
