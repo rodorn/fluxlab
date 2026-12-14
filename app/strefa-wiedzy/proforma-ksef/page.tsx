@@ -51,7 +51,8 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   },
   {
     q: "Czy na proformie trzeba podać numer KSeF?",
-    a: "Nie, bo proforma go nie ma. Numer KSeF dostaje dopiero faktura wystawiona po zapłacie albo po wykonaniu usługi.",
+    a: "Nie, bo proforma go nie ma. Dostaje go dopiero faktura, a numer KSeF w przelewie obowiązuje od 2027.",
+    linki: [{ fraza: "numer KSeF w przelewie", href: "/strefa-wiedzy/numer-ksef-w-przelewie" }],
   },
 ];
 

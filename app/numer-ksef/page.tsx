@@ -116,8 +116,14 @@ export default function NumerKsefPage() {
               Co jeszcze trzeba domknąć przed 1 stycznia 2027
             </h2>
             <p className="mt-3 text-gray-600 dark:text-gray-300">
-              Numer w przelewie to jeden z siedmiu punktów, które kończą się
-              razem z przepisami przejściowymi KSeF.
+              <Link
+                href="/strefa-wiedzy/numer-ksef-w-przelewie"
+                className="text-accent hover:underline"
+              >
+                Numer KSeF w przelewie
+              </Link>{" "}
+              to jeden z siedmiu punktów, które kończą się z przepisami
+              przejściowymi.
             </p>
             <p className="mt-4">
               <Link
