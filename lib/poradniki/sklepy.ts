@@ -6,7 +6,7 @@ export const poradnikiSklepy: Poradnik[] = [
     tytul: "Allegro API: synchronizacja ofert ze sklepem krok po kroku",
     akcent: "synchronizacja",
     opis: "Jak połączyć sklep z Allegro przez REST API: dostęp OAuth, mapowanie kategorii, limity zapytań, import zamówień bez duplikatów i kontrola rozjazdów.",
-    lead: "Synchronizacja sklepu z Allegro przez API sprowadza się do czterech strumieni danych: oferty, ceny i stany, zamówienia oraz statusy wysyłki. Każdy ma inną częstotliwość i inne ryzyko błędu, więc najpierw ustal kierunek przepływu, a dopiero potem wybieraj narzędzie.",
+    lead: "REST API Allegro pozwala sklepowi przez OAuth tworzyć i zmieniać oferty, aktualizować ceny i stany oraz pobierać zamówienia. Dzięki temu nie edytujesz niczego ręcznie w dwóch miejscach. Najpierw ustal, w którą stronę płyną dane.",
     klaster: "sklepy",
     ilustracja: "sklep",
     opublikowano: "2026-12-05",
