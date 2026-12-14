@@ -14969,3 +14969,27 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** commit 69a0c5f3, grep na produkcji, IndexNow.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 (od 22:40), Z16 (od 23:40). Lokalny build nadal niemożliwy.
+
+## 2026-12-14 22:50
+**Kanał:** pomiar kanałów dnia (Z15 planu).
+**Co zrobione:** ocena kanałów z `pomiar-kanalow.py` i `raport_ruchu.py`, podstawa planu na 15.12. Zmian na stronie nie było.
+**Ruch:** ostatnia doba 2023 odsłony, 816 osób (+36% wobec średniej); 7 dni 10326 odsłon, 3754 osoby. Po odsiewie ludzi: 160 sesji/24 h, 639/7 dni.
+
+| Kanał | doba (sesje) | 7 dni (sesje) | Uwaga |
+|---|---|---|---|
+| bez odsyłacza | 66 | 275 | największy, w tym nierozpoznane |
+| google-ads | 22 | 106 | kampanie fluxcrm 33, 24472439947 33, 24529024263 31 |
+| b2b (mail) | 3 | 72 | 72 z kampanii b2b-firmy, doba słaba |
+| Google organiczny | 51 | 104 | GSC 7 dni: 52 klik., 3,72 tys. wyśw., poz. 14,8 |
+| Facebook (www+m+facebook) | 9 | 47 | temat na wtorek wysłany w Z10 |
+| YouTube | 4 | 15 (raport: 82 w 7 dni przed odsiewem) | wejście głównie automatyzacja-obslugi-klienta |
+| Bing | 3 | 12 | |
+| AI (chatgpt.com) | 1 | 3 (+ gemini 1) | |
+| Threads | 1 | 5 | |
+| LinkedIn | 2 | 3 | |
+| X | 0 | 0 | |
+
+**Zmiany dnia:** Z1 artykuł o formie opodatkowania 2027 (07:40), Z2 allegro-api, Z4 linki do numer-ksef-w-przelewie, Z5 asystent-ai, Z6 opisy meta, Z8 biała lista VAT → /sprawdzenie-nip: wszystkie wdrożone 8-15 h temu, Google po zmianie reaguje po dniach, więc ocena wpływu jest za wcześnie. Z11 (prośby GSC) wstrzymane limitem, ponowić po 00:44.
+**Dowód:** cykl/plan-ruchu.md (Z15 [x]), wyjścia pomiaru z 22:43.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (od 23:40), ponowienie Z11 po odnowie limitu GSC. Do oceny 15.12: pozycje stron z Z1, Z2, Z5, Z6 w GSC.
