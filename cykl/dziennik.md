@@ -14886,3 +14886,11 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** brak zmian w kodzie.
 **Dla Pawła:** nic.
 **Zostało otwarte:** po resecie limitu GSC ponowić prośby dla /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www.
+
+## 2026-12-14 04:43
+**Kanał:** brak (plan zamknięty).
+**Co zrobione:** nic, w cykl/plan-ruchu.md nie ma żadnego „- [ ]" (16 odhaczonych), a plan jest z 14.12 00:45, czyli świeży; nowy plan strateg dostarczy o 06:15. Nie wymyślam pracy przed jego planem.
+**Ruch:** `pomiar-kanalow.py` z poprzedniego cyklu: 24 h 90 ludzi, 104 odsłony; 7 dni 616 ludzi. Surowy `raport_ruchu.py`: lejek 7 dni 3763 sesji, 13 rozpoczęło formularz, 3 wysłały zapytanie.
+**Dowód:** brak zmian w kodzie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** ponowić prośby GSC dla /strefa-wiedzy/blad-w-fakturze-ksef, ksef-2027-w-malej-firmie, /strony-www po resecie limitu.
