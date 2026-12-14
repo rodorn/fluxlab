@@ -190,7 +190,7 @@ export default function PorownanieForm() {
               onChange={(e) => setSkala2027(e.target.value as WariantSkali)}
             >
               <option value="obowiazujace">Obecne przepisy</option>
-              <option value="druk3293">Uchwalona zmiana (druk nr 3293)</option>
+              <option value="druk3293">Zawetowana zmiana (druk nr 3293, symulacja)</option>
             </select>
           </label>
         )}

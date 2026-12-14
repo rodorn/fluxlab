@@ -1180,7 +1180,9 @@ function ResultCard({
 
       {/* Rows */}
       <div className="px-5 py-3 space-y-2">
-        {rows.map((r) => (
+        {rows.map((r0) => {
+          const r = r0.tip?.startsWith("DEBUG") ? { ...r0, tip: undefined } : r0;
+          return (
           <div
             key={r.label}
             className={`relative group/row flex justify-between items-baseline text-sm ${r.tip ? "cursor-help" : ""} ${r.bold ? "font-semibold" : ""} ${r.dimmed ? "text-gray-600 dark:text-gray-400 text-xs" : ""} ${
@@ -1223,7 +1225,7 @@ function ResultCard({
               </div>
             )}
           </div>
-        ))}
+        );})}
       </div>
     </div>
   );

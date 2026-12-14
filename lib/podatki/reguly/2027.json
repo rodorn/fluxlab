@@ -272,7 +272,7 @@
   "stawka3": 0.32,
   "danina": 0.05,
   "limitRyczaltuEUR": 250000,
-  "status": "czeka na podpis Prezydenta (termin ok. 27.11.2026)",
+  "status": "Prezydent ją zawetował, więc nie obowiązuje; poniżej symulacja, jak wyglądałyby obliczenia, gdyby weszła w życie",
   "zrodlo": "https://api.sejm.gov.pl/sejm/term10/processes/3293"
  }
 }

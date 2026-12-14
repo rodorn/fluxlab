@@ -262,7 +262,7 @@ export default function KalkulatorPit() {
         {druk && (
           <div className="rounded-lg border border-amber-300/70 dark:border-amber-700/60 bg-amber-50/60 dark:bg-amber-950/30 p-4 text-sm">
             <p className="text-gray-800 dark:text-gray-200">
-              Sejm uchwalił zmianę skali na {rok} r. (druk nr 3293),{" "}
+              Sejm uchwalił zmianę skali na {rok} r. (druk nr 3293), ale{" "}
               {druk.status}.
             </p>
             <div className="mt-3">
@@ -270,7 +270,7 @@ export default function KalkulatorPit() {
                 etykieta="Liczyć według"
                 opcje={[
                   { v: "obowiazujace", nazwa: "Obecnych przepisów" },
-                  { v: "druk3293", nazwa: "Uchwalonej zmiany" },
+                  { v: "druk3293", nazwa: "Zawetowanej zmiany (symulacja)" },
                 ]}
                 wartosc={skala}
                 zmien={setSkala}

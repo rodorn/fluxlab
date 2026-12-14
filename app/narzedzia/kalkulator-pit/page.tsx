@@ -42,7 +42,7 @@ const faq = [
   },
   {
     q: "Co zmienia uchwalona ustawa z druku nr 3293?",
-    a: "Na 2027 rok podnosi próg skali ze 120 000 zł do 130 000 zł i dodaje trzeci próg: 24% od 130 000 zł do 150 000 zł oraz 32% powyżej. Zanim zacznie obowiązywać, musi ją podpisać Prezydent. W kalkulatorze możesz przełączyć, według których przepisów liczyć 2027 rok.",
+    a: "Na 2027 rok podnosi próg skali ze 120 000 zł do 130 000 zł i dodaje trzeci próg: 24% od 130 000 zł do 150 000 zł oraz 32% powyżej. Prezydent ją jednak zawetował, więc obowiązuje dotychczasowa skala. W kalkulatorze możesz porównać, jak wyglądałyby obliczenia według zawetowanej zmiany.",
   },
 ];
 

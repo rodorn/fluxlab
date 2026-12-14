@@ -38,7 +38,7 @@ const faq = [
   },
   {
     q: "Dlaczego w 2027 roku wynik jest inny przy tych samych liczbach?",
-    a: "Rosną minimalne i przeciętne wynagrodzenie, od których liczy się ZUS i zdrowotna na ryczałcie. Jeśli wybierzesz uchwaloną zmianę z druku nr 3293, zmienia się też skala podatkowa.",
+    a: "Rosną minimalne i przeciętne wynagrodzenie, od których liczy się ZUS i zdrowotna na ryczałcie. Zmiana z druku nr 3293 (skala podatkowa) została zawetowana, ale możesz ją przeliczyć jako symulację.",
   },
 ];
 
