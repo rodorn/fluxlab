@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { ViewTransition } from "react";
-import { Fraunces, Instrument_Sans } from "next/font/google";
+import { JetBrains_Mono, Instrument_Sans } from "next/font/google";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import PomiarFormularzy from "@/components/PomiarFormularzy";
 import PomiarAds from "@/components/PomiarAds";
@@ -31,17 +31,13 @@ const instrumentSans = Instrument_Sans({
   fallback: ["Instrument Sans Zastepczy", "system-ui", "sans-serif"],
 });
 
-// Drugi krój tylko na wyróżnione słowa w nagłówkach, kursywą. Tu swap:
-// zastępcza kursywa (DejaVu Serif na Linuksie) psuje ogonki ą i ę.
-// Bez preload: 154 kB pliku zmiennego opóźniało na słabym łączu LCP podtytułu.
-const fraunces = Fraunces({
+// Drugi krój (mono) tylko na wyróżnione słowa w nagłówkach, numery sekcji i podpisy.
+const mono = JetBrains_Mono({
   variable: "--font-serif",
   subsets: ["latin", "latin-ext"],
-  style: "italic",
-  axes: ["opsz"],
+  weight: ["500"],
   display: "swap",
-  preload: false,
-  fallback: ["Times New Roman", "Liberation Serif", "Georgia", "serif"],
+  fallback: ["ui-monospace", "Menlo", "Consolas", "monospace"],
 });
 
 export const viewport: Viewport = {
@@ -252,9 +248,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body
-        className={`${instrumentSans.variable} ${fraunces.variable} font-sans`}
-      >
+      <body className={`${instrumentSans.variable} ${mono.variable} font-sans`}>
         <PrzejdzDoTresci />
         <div
           hidden

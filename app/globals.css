@@ -1239,10 +1239,10 @@ p {
 
 /* Drugi krój: wyróżnione słowa w nagłówkach. */
 .slowo-szeryf {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
+  font-family: var(--font-serif), ui-monospace, monospace;
+  font-style: normal;
   font-weight: 500;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.04em;
   padding-right: 0.04em;
   color: rgb(var(--accent));
 }
@@ -1327,8 +1327,8 @@ blockquote {
 }
 .prose-justify article.max-w-3xl > h2:first-of-type + p::first-letter {
   float: left;
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
+  font-family: var(--font-serif), ui-monospace, monospace;
+  font-style: normal;
   font-size: 4.1em;
   line-height: 0.8;
   padding: 0.06em 0.1em 0 0;
@@ -1701,26 +1701,11 @@ main figure > figcaption:not(:has(p))::before {
   animation: hero-nic-rysuj 0.9s cubic-bezier(0.65, 0, 0.35, 1) 1.5s forwards;
 }
 .hero-nic__podpis {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
+  font-family: var(--font-serif), ui-monospace, monospace;
+  font-style: normal;
   font-size: 0.9375rem;
   white-space: nowrap;
   color: rgb(var(--gray-500));
-}
-/* Strona główna: hero ma podzbiór Fraunces z preloadem, a pełny krój dociąga
-   się dopiero po załadowaniu strony (klasa .fraunces na html). */
-@font-face {
-  font-family: "Fraunces Hero";
-  font-style: italic;
-  font-weight: 400 500;
-  font-display: block;
-  src: url("/fonts/fraunces-hero.woff2") format("woff2");
-}
-html:not(.fraunces) [data-szeryf-pozniej] {
-  --font-serif: "Times New Roman", "Liberation Serif";
-}
-[data-szeryf-hero] :is(.slowo-szeryf, .hero-nic__podpis) {
-  font-family: "Fraunces Hero", var(--font-serif), Georgia, serif;
 }
 @media (max-width: 639px) {
   .hero-nic__linia { stroke-width: 5; }
@@ -1847,10 +1832,10 @@ form[data-obszyta] .btn-primary::after {
 }
 
 .numer-sekcji {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
+  font-family: var(--font-serif), ui-monospace, monospace;
+  font-style: normal;
   font-weight: 500;
-  font-size: 1.375rem;
+  font-size: 1.1rem;
   letter-spacing: 0;
   text-transform: none;
   margin-right: 0.3em;

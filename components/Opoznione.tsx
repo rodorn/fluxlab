@@ -68,8 +68,6 @@ export function PoPierwszymMalowaniu() {
 
   useEffect(() => {
     const start = () => {
-      // Pełny Fraunces na stronie głównej (globals.css, [data-szeryf-pozniej]).
-      document.documentElement.classList.add("fraunces");
       ustawGotowe(true);
     };
     const odpal = () => {

@@ -21,7 +21,6 @@ import PisanyTekst from "@/components/PisanyTekst";
 import { nazwaFilaru } from "@/lib/filary";
 import NapisBoczny from "@/components/NapisBoczny";
 import { Ikona, type NazwaIlustracji } from "@/components/Ilustracje";
-import { preload } from "react-dom";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import SwiatloFraktal from "@/components/SwiatloFraktal";
 import PoleAudytu from "@/components/PoleAudytu";
@@ -240,24 +239,13 @@ export default function StronaGlowna({
 }: {
   wariant?: WariantHaka;
 }) {
-  preload("/fonts/fraunces-hero.woff2", {
-    as: "font",
-    type: "font/woff2",
-    crossOrigin: "anonymous",
-  });
   return (
     <>
       <Header />
-      <main
-        data-szeryf-pozniej
-        className="relative flex flex-col text-gray-900 dark:text-white pt-16"
-      >
+      <main className="relative flex flex-col text-gray-900 dark:text-white pt-16">
         <TloHero />
         <Nic />
-        <section
-          data-szeryf-hero
-          className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-6 pt-16 pb-16 text-center lg:pt-20"
-        >
+        <section className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-6 pt-16 pb-16 text-center lg:pt-20">
           <WitajPonownie />
           <EtykietaNocna />
           <Link
