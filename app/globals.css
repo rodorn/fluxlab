@@ -1315,10 +1315,12 @@ blockquote {
 
 /* 8: słowo kluczowe w H1 z gradientem marki */
 .slowo-szeryf {
-  background-image: linear-gradient(100deg, rgb(var(--accent)) 10%, rgb(var(--accent-hover)) 90%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgb(var(--accent));
+  text-decoration-thickness: 0.07em;
+  text-underline-offset: 0.14em;
+  text-decoration-skip-ink: none;
 }
 
 /* 10 i 11: węższa kolumna artykułu i inicjał pierwszego akapitu */
@@ -1664,8 +1666,7 @@ main figure > figcaption:not(:has(p))::before {
 }
 
 .slowo-szeryf.kursywa-jasna {
-  background-image: none;
-  -webkit-text-fill-color: rgb(255 255 255 / 0.8);
+  color: rgb(255 255 255 / 0.8);
 }
 
 /* Nić: rysunek drogi zapytania w hero i linia przez stronę główną */
