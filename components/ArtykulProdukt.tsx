@@ -1,0 +1,87 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import { ARTYKUL_PRODUKT } from "@/lib/artykul-produkt";
+import { OFERTA } from "@/lib/sprzedaz";
+import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zl } from "@/lib/wycena";
+
+function produktArtykulu(sciezka: string) {
+  const m = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka);
+  const o = m ? OFERTA[ARTYKUL_PRODUKT[m[1]] ?? ""] : undefined;
+  return o ? { id: ARTYKUL_PRODUKT[m![1]], o } : null;
+}
+
+const cena = (netto: number, miesiecznie: boolean) =>
+  `${zl(netto)} netto${miesiecznie ? " mies." : ""}`;
+
+/** gora: jedna linia z linkiem do produktu pod okruszkami, przed nagłówkiem.
+ *  pasek: pływający przycisk z ceną, pojawia się po przewinięciu połowy artykułu. */
+export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" }) {
+  const sciezka = usePathname();
+  const p = produktArtykulu(sciezka);
+  const [widoczny, setWidoczny] = useState(false);
+  const [ukryty, setUkryty] = useState(false);
+
+  useEffect(() => {
+    if (wariant !== "pasek") return;
+    const f = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      setWidoczny(max > 0 && window.scrollY / max > 0.5);
+    };
+    f();
+    window.addEventListener("scroll", f, { passive: true });
+    return () => window.removeEventListener("scroll", f);
+  }, [wariant]);
+
+  if (!p) return null;
+  const { id, o } = p;
+
+  if (wariant === "gora") {
+    return (
+      <p className="container-wide max-w-3xl mx-auto px-4 pt-3 text-center text-sm text-gray-600 dark:text-gray-400">
+        Zrobimy to za Ciebie:{" "}
+        <Link
+          href={o.strona}
+          onClick={() => zglosZdarzenie(`art_gora_${id}`.slice(0, 40))}
+          className="font-semibold text-accent underline underline-offset-2"
+        >
+          {o.nazwa}, {cena(o.netto, o.miesiecznie)}
+        </Link>
+      </p>
+    );
+  }
+
+  if (!widoczny || ukryty) return null;
+  return (
+    <div
+      role="complementary"
+      aria-label="Powiązany produkt"
+      className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl border border-accent/30 bg-white p-3 shadow-lg dark:bg-gray-800 sm:inset-x-auto sm:right-4"
+    >
+      <p className="min-w-0 flex-1 text-sm font-semibold text-gray-900 dark:text-white">
+        <span className="block truncate">{o.nazwa}</span>
+        <span className="font-normal text-gray-600 dark:text-gray-300">
+          {cena(o.netto, o.miesiecznie)}
+        </span>
+      </p>
+      <Link
+        href={o.strona}
+        onClick={() => zglosZdarzenie(`art_kup_${id}`.slice(0, 40))}
+        className="btn-primary shrink-0 text-center"
+      >
+        Kup od ręki
+      </Link>
+      <button
+        type="button"
+        aria-label="Zamknij"
+        onClick={() => setUkryty(true)}
+        className="shrink-0 px-1 text-xl leading-none text-gray-500 dark:text-gray-400"
+      >
+        ×
+      </button>
+    </div>
+  );
+}
