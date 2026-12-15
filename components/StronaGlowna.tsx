@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import TloHero from "@/components/TloHero";
 import HeroNic from "@/components/HeroNic";
+import LiczbyFluxlab from "@/components/LiczbyFluxlab";
 import Nic from "@/components/Nic";
 import LandingForm from "@/components/LandingForm";
 import TrackedCTA from "@/components/TrackedCTA";
@@ -370,6 +371,10 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
             </ul>
           </nav>
         </section>
+
+        <div className="relative z-10 py-12">
+          <LiczbyFluxlab />
+        </div>
 
         <section
           data-nic-jasne

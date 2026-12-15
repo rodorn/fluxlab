@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
 import KatalogProduktow from "@/components/KatalogProduktow";
+import LiczbyFluxlab from "@/components/LiczbyFluxlab";
 import ZaZlotowke from "@/components/ZaZlotowke";
 import WycenaAI from "@/components/WycenaAI";
 import Abonamenty from "@/components/Abonamenty";
@@ -283,6 +284,8 @@ export default function ProduktyPage() {
             , co chcesz zrobić.
           </p>
         </section>
+
+        <LiczbyFluxlab />
 
         <section className="container-wide pb-12" aria-labelledby="najczesciej">
           <h2 id="najczesciej" className="h2-sekcji mb-6 text-center">

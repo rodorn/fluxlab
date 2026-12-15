@@ -4,6 +4,7 @@ import { odmien } from "@/lib/odmiana";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
+import KartaWyniku from "@/components/KartaWyniku";
 import Przyklady from "@/components/Przyklady";
 import SkanAdresu from "@/components/SkanAdresu";
 import PorownanieZFluxlab from "@/components/PorownanieZFluxlab";
@@ -291,6 +292,18 @@ function kolorOceny(p: number): string {
   if (p >= 75) return "text-emerald-700 dark:text-emerald-400";
   if (p >= 45) return "text-amber-700 dark:text-amber-400";
   return "text-red-700 dark:text-red-400";
+}
+
+/** Punkty per kategoria tym samym wzorem co wynik ogólny (każde ustalenie zabiera część reszty). */
+function punktyKategorii(ustalenia: Ustalenie[]) {
+  const mnoznik = new Map<string, number>();
+  for (const u of ustalenia) {
+    const m = u.waga === "krytyczne" ? 0.8 : u.waga === "wazne" ? 0.94 : 0.985;
+    mnoznik.set(u.obszar, (mnoznik.get(u.obszar) ?? 1) * m);
+  }
+  return [...mnoznik.entries()]
+    .map(([obszar, m]) => ({ nazwa: NAZWA_OBSZARU[obszar] ?? obszar, punkty: Math.round(100 * m) }))
+    .sort((a, b) => a.punkty - b.punkty);
 }
 
 /** Tarcza z oceną. Obrys wypełnia się do wyniku, a liczba stoi w środku. */
@@ -828,9 +841,16 @@ export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) 
               </button>
             </p>
           )}
+          {sklep && wynik.punkty !== null && (
+            <KartaWyniku
+              punkty={wynik.punkty}
+              podpis={`Wynik audytu sklepu ${wynik.domena}`}
+              kategorie={punktyKategorii(wynik.ustalenia)}
+            />
+          )}
           {/* Nagłówek wyniku */}
           <div className="flex flex-col items-center gap-6 rounded-2xl border border-gray-200 bg-gray-50/60 p-6 dark:border-gray-800 dark:bg-gray-900/40 sm:flex-row sm:items-start">
-            {wynik.punkty !== null && <Ocena punkty={wynik.punkty} />}
+            {wynik.punkty !== null && !sklep && <Ocena punkty={wynik.punkty} />}
             <div className="min-w-0 flex-1 text-center sm:text-left">
               <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
                 {wynik.domena}
@@ -1116,9 +1136,14 @@ export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) 
                             <div className="mt-2 grid gap-2 text-sm leading-relaxed sm:grid-cols-2">
                               <p className="text-gray-600 dark:text-gray-400">
                                 <span className="block text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
-                                  Bez poprawki
+                                  {sklep ? "Dlaczego to kosztuje" : "Bez poprawki"}
                                 </span>
-                                {u.skutek}
+                                {u.skutek ||
+                                  (u.waga === "krytyczne"
+                                    ? "To miejsce, w którym sklep traci klientów lub sprzedaż."
+                                    : u.waga === "wazne"
+                                      ? "To obniża konwersję lub widoczność sklepu."
+                                      : "To drobiazg, który razem z innymi obniża jakość sklepu.")}
                               </p>
                               {u.zysk && (
                                 <p className="text-gray-700 dark:text-gray-300">
