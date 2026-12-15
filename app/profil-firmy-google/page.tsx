@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import KontrolaWizytowki from "@/components/KontrolaWizytowki";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
@@ -29,9 +30,12 @@ export default function Page() {
       slug="profil-firmy-google"
       breadcrumb="Opieka nad wizytówką Google"
       eyebrow="Profil Firmy w Google"
+      typ="usluga"
+      narzedzieWyzej
+      tool={<KontrolaWizytowki />}
       h1="Prowadzimy Twoją wizytówkę w Google, żeby klienci z Map dzwonili do Ciebie"
       lead="Klient szuka usługi w okolicy, widzi trzy firmy na mapie i dzwoni do tej, która ma zdjęcia, świeże posty i odpowiedzi na opinie. Dbamy o to co tydzień, a Ty widzisz, ile telefonów i wejść przyszło z Map."
-      ctaLabel="Zamów opiekę"
+      ctaLabel="Sprawdź wizytówkę za darmo"
       ctaNote="349 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {

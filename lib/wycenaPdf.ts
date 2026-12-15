@@ -22,6 +22,8 @@ export type Wycena = {
   suma: number;
   termin?: string;
   uwaga?: string;
+  /** Adres strony z gotową konfiguracją i płatnością online. */
+  kup?: string;
 };
 
 export function kodujWycene(k: KonfiguracjaWyceny): string {
@@ -100,6 +102,7 @@ export function dekodujWycene(d: string | undefined): Wycena | null {
       sumaEtykieta: "Pierwszy rok (wdrożenie plus 12 miesięcy abonamentu, rezygnacja w dowolnym dniu)",
       sumaOd: false,
       suma: 1 + 12 * miesiecznie,
+      kup: `/wlasny-crm?osoby=${n}${ids.length ? `&moduly=${ids.join(",")}` : ""}#kup-${w.id}`,
     };
   }
   return null;

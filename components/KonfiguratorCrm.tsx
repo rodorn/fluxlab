@@ -56,6 +56,13 @@ export default function KonfiguratorCrm() {
     const zHasha = () => {
       const w = window.location.hash.match(/^#kup-(pilotaz|integracje)$/)?.[1];
       if (!w) return;
+      const q = new URLSearchParams(window.location.search);
+      const n = Number(q.get("osoby"));
+      if (Number.isInteger(n) && n >= 1 && n <= 30) setOsoby(n);
+      const m = (q.get("moduly") ?? "")
+        .split(",")
+        .filter((id) => MODULY_CRM.some((x) => x.id === id));
+      if (m.length) setModuly(m);
       setWariant(w as WariantCrm);
       document.getElementById("kup")?.scrollIntoView({ behavior: "smooth" });
     };
@@ -303,7 +310,9 @@ export default function KonfiguratorCrm() {
               disabled={kupuje}
               className="btn-primary disabled:opacity-60"
             >
-              {kupuje ? "Przechodzimy do płatności…" : "Kup online"}
+              {kupuje
+                ? "Przechodzimy do płatności…"
+                : `Kup online: ${zl(miesiecznie)}\u00a0zł/mies. netto`}
             </button>
             <button type="button" onClick={wyslij} className="btn-secondary">
               Wyślij tę konfigurację

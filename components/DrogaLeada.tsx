@@ -3,6 +3,9 @@
 import Link from "next/link";
 import { useState } from "react";
 
+import KupOnline from "@/components/KupOnline";
+import { OFERTA } from "@/lib/sprzedaz";
+import { zl } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 /**
@@ -37,6 +40,8 @@ type Etap = {
   robie: string;
   href: string;
   hrefLabel: string;
+  /** Gotowy produkt z ceną na ten etap, jeśli taki jest. */
+  kup?: { id: string; opis: string };
   /** Darmowe narzedzie, ktore dotyka tego etapu, jesli takie jest. */
   narzedzie?: { href: string; label: string };
 };
@@ -81,6 +86,7 @@ const ETAPY: Etap[] = [
       "Reguła przypisania działa na warunkach, które i tak masz w głowie: region, branża, wartość, kolejka. Brak właściciela przestaje być możliwym stanem.",
     href: "/automatyczne-przypisywanie-leadow",
     hrefLabel: "Automatyczne przypisywanie zgłoszeń",
+    kup: { id: "lead-ocena", opis: "Gotowy start: ocena każdego zapytania przez AI, żeby od razu było wiadomo, które jest pilne." },
   },
   {
     klucz: "reakcja",
@@ -93,6 +99,7 @@ const ETAPY: Etap[] = [
       "Potwierdzenie idzie do pytającego od razu, a do handlowca trafia zadanie z terminem. Czas reakcji zaczyna być mierzony, więc da się o nim rozmawiać.",
     href: "/czas-reakcji-na-leada",
     hrefLabel: "Czas reakcji na zapytanie",
+    kup: { id: "lead-odpowiedz", opis: "Gotowy start: odpowiedź do pytającego w minutę po wpłynięciu zapytania." },
   },
   {
     klucz: "followup",
@@ -105,6 +112,7 @@ const ETAPY: Etap[] = [
       "Brak aktywności przez ustalony czas sam tworzy zadanie albo wiadomość. Zapytanie nie może po cichu wypaść z procesu, musi zostać zamknięte świadomie.",
     href: "/automatyzacja-follow-up",
     hrefLabel: "Follow-up, który pilnuje się sam",
+    kup: { id: "crm-pakiet", opis: "Gotowy start: formularz, CRM i mail w 5 dni. Pełne sekwencje follow-up wyceniamy osobno, od 1 800 zł." },
   },
   {
     klucz: "raport",
@@ -314,6 +322,17 @@ export default function DrogaLeada() {
               <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
                 {skala.koszt}
               </p>
+            </div>
+          )}
+
+          {etap.kup && OFERTA[etap.kup.id] && (
+            <div className="mt-5 rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
+              <p className="text-sm text-gray-700 dark:text-gray-300">{etap.kup.opis}</p>
+              <p className="mt-1 text-sm font-semibold text-gray-900 dark:text-white">
+                {OFERTA[etap.kup.id].nazwa}: {zl(OFERTA[etap.kup.id].netto)} netto
+                {OFERTA[etap.kup.id].miesiecznie ? "/mies." : ""}
+              </p>
+              <KupOnline id={etap.kup.id} className="btn-primary mt-3 inline-block" />
             </div>
           )}
 

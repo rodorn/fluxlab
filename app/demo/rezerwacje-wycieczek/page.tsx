@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
+import KupOnline from "@/components/KupOnline";
 import DemoRezerwacji from "./DemoRezerwacji";
 
 export const metadata: Metadata = {
@@ -43,6 +44,15 @@ export default function Page() {
             <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
               Demo działa w przeglądarce i nigdzie nie wysyła wpisanych danych. Dane są przykładowe.
             </p>
+          </div>
+        </section>
+        <section className="pb-8">
+          <div className="container-wide max-w-3xl mx-auto rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold">Uruchom rezerwacje online dla swojej firmy</h2>
+            <p className="mt-2 text-gray-600 dark:text-gray-400">
+              39 zł/mies. netto, 14 dni próby. Terminy, ceny i zaliczki ustawiasz pod swoją ofertę.
+            </p>
+            <KupOnline id="lead-rezerwacje" className="btn-primary mt-4 inline-block" etykieta="Uruchom rezerwacje: 39 zł/mies. netto" />
           </div>
         </section>
         <section className="py-8 pb-16">

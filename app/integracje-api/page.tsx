@@ -8,15 +8,16 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
+import RamkaOferty from "@/components/RamkaOferty";
 import ZakresWyceny from "@/components/ZakresWyceny";
 import { WYCENA_INTEGRACJE } from "@/lib/wycena";
 
 export const metadata: Metadata = {
-  title: "Integracje API i łączenie systemów w firmie | Fluxlab",
+  title: "Integracje API i łączenie systemów od 299 zł | Fluxlab",
   description:
     "Spinamy CRM, ERP, sklep i hurtownie tak, żeby dane przechodziły same. Spięcie dwóch systemów od 299 zł, zakres wyliczysz na stronie.",
   openGraph: {
-    title: "Integracje API i łączenie systemów w firmie | Fluxlab",
+    title: "Integracje API i łączenie systemów od 299 zł | Fluxlab",
     description:
       "Spinamy CRM, ERP, sklep i hurtownie tak, żeby dane przechodziły same. Spięcie dwóch systemów od 299 zł, zakres wyliczysz na stronie.",
     locale: "pl_PL",
@@ -96,6 +97,15 @@ export default function IntegracjeApi() {
               <a href="#sekcje" className="btn-primary">
                 Policz zakres wyceny
               </a>
+            </div>
+            <div className="text-left">
+              <RamkaOferty
+                tytul="Wpięcie formularza w CRM: 299 zł netto"
+                tekst="Formularz, kalkulator, przycisk zapytania albo czat z Twojej strony zapisuje zgłoszenia w Twoim CRM. Płacisz raz, bez abonamentu."
+                kup="wpiecie-formularza-crm"
+                href="#diagnoza"
+                przycisk="Opisz inny zakres"
+              />
             </div>
             <FormularzKrotki formId="krotki_api" />
           </div>

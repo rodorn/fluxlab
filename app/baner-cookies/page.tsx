@@ -27,6 +27,12 @@ export default function Page() {
       tool={<GeneratorBaneru />}
       h1="Baner cookies z Consent Mode v2, który nie spowalnia strony"
       lead="Skrypt poniżej 6 KB zamiast kilkudziesięciu. Google Analytics, Google Ads i piksele czekają na zgodę, przyciski „Akceptuję” i „Odrzucam” wyglądają tak samo, a cena nie zależy od liczby odsłon. Wygląd ustawiasz poniżej i od razu widzisz efekt."
+      podLeadem={
+        <>
+          Na fluxlab.pl, na takim samym banerze, w 30 dni do 15.12.2026 wybór
+          zgody zapisano 302 razy: 59% to „Akceptuję”, 41% to „Odrzucam”.
+        </>
+      }
       ctaLabel="Ustaw swój baner"
       ctaNote="29 zł netto miesięcznie, 14 dni za darmo"
       checks={[

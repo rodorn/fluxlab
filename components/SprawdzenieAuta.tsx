@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import KupOnline from "@/components/KupOnline";
 
 type Odp = { ok: boolean; error?: string; vin?: string; region?: string; uwagi?: string[]; marka?: string; producent?: string; fabryka?: string; rok?: string };
 
@@ -87,6 +88,9 @@ export function PodgladAuta() {
             </p>
           ))}
           <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">Pełny raport z wycofaniami marki, linkiem do Historii pojazdu i listą kontrolną dostaniesz mailem.</p>
+          <div className="mt-4 max-w-sm">
+            <KupOnline id="sprawdzenie-auta" className="btn-primary w-full text-center" etykieta="Kup pełny raport: 19 zł netto" />
+          </div>
         </div>
       )}
     </div>

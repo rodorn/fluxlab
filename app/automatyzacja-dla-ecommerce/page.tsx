@@ -5,7 +5,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import Tabs from "@/components/Tabs";
+import KupOnline from "@/components/KupOnline";
+import { OFERTA } from "@/lib/sprzedaz";
+import { zl } from "@/lib/wycena";
 
 export const metadata: Metadata = {
   title: "Automatyzacja dla e-commerce, Shopify i Allegro | Fluxlab",
@@ -121,18 +123,29 @@ export default function AutomatyzacjaDlaEcommerce() {
                   systemy tak, żeby zamówienie przeszło całą drogę bez
                   ręcznego przepisywania danych.
             </p>
-            <div>
-              <a href="#sekcje" className="btn-primary">Bezpłatna diagnoza</a>
+            <div id="oferta" className="grid gap-4 sm:grid-cols-2 text-left scroll-mt-20">
+              {["omnibus-sklep", "ceny-skan"].map((id) => (
+                <div key={id} className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5">
+                  <p className="font-semibold text-gray-900 dark:text-white">{OFERTA[id].nazwa}</p>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                    {zl(OFERTA[id].netto)} netto, jednorazowo. Wpisujesz adres sklepu, resztę robimy my.
+                  </p>
+                  <KupOnline id={id} className="btn-primary mt-3 inline-block" />
+                </div>
+              ))}
             </div>
+            <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
+              Integracje sklepu z magazynem, fakturami i kurierem wyceniamy po diagnozie, która jest bezpłatna.{" "}
+              <a href="#sekcje" className="text-accent hover:underline">Zobacz zakres</a>
+            </p>
           </div>
         </section>
 
 
         {/* Treść w zakładkach */}
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
-          <Tabs
-            ariaLabel="Sekcje strony automatyzacji dla e-commerce"
-            tabs={[
+          <div className="divide-y divide-gray-100 dark:divide-gray-800">
+            {[
               {
                 label: "Co automatyzujemy",
                 content: (
@@ -371,8 +384,12 @@ export default function AutomatyzacjaDlaEcommerce() {
                   </div>
                 ),
               },
-            ]}
-          />
+            ].map((t) => (
+              <section key={t.label} aria-label={t.label}>
+                {t.content}
+              </section>
+            ))}
+          </div>
         </div>
       </main>
 

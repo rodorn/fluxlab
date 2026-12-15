@@ -6,6 +6,7 @@ import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
 import KalkulatorLeadow from "@/components/KalkulatorLeadow";
+import KupOnline from "@/components/KupOnline";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 
 export const metadata: Metadata = {
@@ -162,6 +163,11 @@ export default function KosztRecznejObslugiLeadow() {
           <section id="kalkulator" className="scroll-mt-20">
             <NazwaNarzedzia href="/koszt-recznej-obslugi-leadow" />
             <KalkulatorLeadow />
+            <div className="max-w-3xl mx-auto mt-8 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 sm:p-6">
+              <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Wdróż ocenę leadów przez AI</h2>
+              <p className="mt-2">29 zł/mies. netto. Każde zapytanie dostaje ocenę, a pilne trafiają na górę listy.</p>
+              <KupOnline id="lead-ocena" className="btn-primary mt-4 inline-block" etykieta="Wdróż ocenę leadów: 29 zł/mies. netto" />
+            </div>
             <div className="max-w-3xl mx-auto mt-10 text-gray-600 dark:text-gray-400 leading-relaxed">
               <h2 className="h2-sekcji mb-4">
                 Jak kalkulator liczy koszt

@@ -15,7 +15,16 @@
 import Link from "next/link";
 import { useState } from "react";
 import { businessTools } from "@/lib/narzedzia";
+import KupOnline from "@/components/KupOnline";
+import { OFERTA } from "@/lib/sprzedaz";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+
+/** Najtańsza pozycja o stałej cenie z OFERTA dla danej strony (kafelek ma wtedy przycisk Kup). */
+const KUP_NA_STRONIE = new Map<string, string>();
+for (const [id, o] of Object.entries(OFERTA)) {
+  const obecny = KUP_NA_STRONIE.get(o.strona);
+  if (!obecny || o.netto < OFERTA[obecny].netto) KUP_NA_STRONIE.set(o.strona, id);
+}
 
 type Wskazanie = {
   href: string;
@@ -474,6 +483,14 @@ export default function WyborNarzedzia() {
                 <p className="mt-1.5 text-xs leading-relaxed text-gray-600 dark:text-gray-400">
                   {w.powod}
                 </p>
+                {KUP_NA_STRONIE.has(w.href) && (
+                  <div className="mt-3">
+                    <KupOnline
+                      id={KUP_NA_STRONIE.get(w.href)!}
+                      className="btn-primary w-full text-center text-sm"
+                    />
+                  </div>
+                )}
               </li>
             ))}
           </ul>

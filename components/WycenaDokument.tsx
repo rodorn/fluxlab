@@ -36,9 +36,16 @@ export default function WycenaDokument({ w, data }: { w: Wycena; data: string })
         <a href="/strony-www" className="text-sm text-stone-600 underline">
           Wróć do strony
         </a>
-        <button type="button" onClick={() => window.print()} className="btn-primary">
-          Zapisz jako PDF
-        </button>
+        <div className="flex items-center gap-3">
+          {w.kup && (
+            <a href={w.kup} className="btn-primary">
+              Zamów i zapłać online
+            </a>
+          )}
+          <button type="button" onClick={() => window.print()} className={w.kup ? "btn-secondary" : "btn-primary"}>
+            Zapisz jako PDF
+          </button>
+        </div>
       </div>
 
       <main className="wycena-kartka mx-auto mb-10 flex flex-col bg-white shadow-lg print:mb-0 print:shadow-none">
@@ -123,6 +130,16 @@ export default function WycenaDokument({ w, data }: { w: Wycena; data: string })
           <div className="nie-lam mt-8 border-t border-stone-300 pt-4">
             <p className="text-xs font-semibold uppercase tracking-widest text-stone-500">Termin realizacji</p>
             <p className="mt-1 text-sm">{w.termin}</p>
+          </div>
+        )}
+
+        {w.kup && (
+          <div className="nie-lam mt-8 border-t border-stone-300 pt-4">
+            <p className="text-xs font-semibold uppercase tracking-widest text-stone-500">Płatność online</p>
+            <p className="mt-1 text-sm">
+              Tę konfigurację opłacisz kartą albo BLIK-iem na stronie:{" "}
+              <a href={w.kup} className="underline">fluxlab.pl{w.kup.split("#")[0]}</a>
+            </p>
           </div>
         )}
 

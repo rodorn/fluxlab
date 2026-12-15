@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import KupOnline from "@/components/KupOnline";
 
 type Odp = { ok: boolean; error?: string; nazwa?: string; statusVat?: string; krs?: string | null; adres?: string; rachunki?: number };
 
@@ -66,6 +67,9 @@ export function PodgladRaportu() {
             {d.adres && <div>Adres: {d.adres}</div>}
             <div>Rachunków w wykazie: {d.rachunki}</div>
           </dl>
+          <div className="mt-4 max-w-sm">
+            <KupOnline id="raport-kontrahenta" className="btn-primary w-full text-center" etykieta="Kup pełny raport PDF: 19 zł netto" />
+          </div>
         </div>
       )}
     </div>
