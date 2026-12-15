@@ -90,6 +90,7 @@ export interface ProductLandingProps {
   poCenniku?: ReactNode;
   /** Narzędzie tuż pod pierwszym ekranem także na stronie usługi. */
   narzedzieWyzej?: boolean;
+  bezNazwyNarzedzia?: boolean;
   formHeading: string;
   formIntro: string;
   submitLabel: string;
@@ -216,7 +217,9 @@ export default function ProductLanding(p: ProductLandingProps) {
       id="narzedzie"
       className={`scroll-mt-24 [&>*]:!mx-0 [&>*]:!max-w-none ${obok ? "min-w-0" : "mt-6 md:mt-12"}`}
     >
-      <NazwaNarzedzia href={`/${p.slug}`} dane={typ === "narzedzie" && !WLASNA_WEBAPP.has(p.slug)} />
+      {!p.bezNazwyNarzedzia && (
+        <NazwaNarzedzia href={`/${p.slug}`} dane={typ === "narzedzie" && !WLASNA_WEBAPP.has(p.slug)} />
+      )}
       {p.tool}
     </div>
   );

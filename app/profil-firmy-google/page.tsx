@@ -32,6 +32,7 @@ export default function Page() {
       eyebrow="Profil Firmy w Google"
       typ="usluga"
       narzedzieWyzej
+      bezNazwyNarzedzia
       tool={<KontrolaWizytowki />}
       h1="Prowadzimy Twoją wizytówkę w Google, żeby klienci z Map dzwonili do Ciebie"
       lead="Klient szuka usługi w okolicy, widzi trzy firmy na mapie i dzwoni do tej, która ma zdjęcia, świeże posty i odpowiedzi na opinie. Dbamy o to co tydzień, a Ty widzisz, ile telefonów i wejść przyszło z Map."
