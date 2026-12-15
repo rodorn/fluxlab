@@ -1315,12 +1315,8 @@ blockquote {
 
 /* 8: słowo kluczowe w H1 z gradientem marki */
 .slowo-szeryf {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: rgb(var(--accent));
-  text-decoration-thickness: 0.07em;
-  text-underline-offset: 0.14em;
-  text-decoration-skip-ink: none;
+  color: rgb(var(--accent));
+  text-decoration: none;
 }
 
 /* 10 i 11: węższa kolumna artykułu i inicjał pierwszego akapitu */
