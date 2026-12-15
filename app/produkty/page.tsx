@@ -54,7 +54,7 @@ const ZASADY = [
   ],
   [
     "Płatność online, faktura VAT",
-    "Usługi ze stałą ceną kupujesz w sklepie i płacisz przed startem pracy, faktura VAT przychodzi mailem. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
+    "Usługi ze stałą ceną kupujesz w sklepie i płacisz przed startem pracy, faktura VAT trafia do KSeF i przychodzi mailem. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
   ],
   [
     "Bez ukrytych kosztów",
@@ -179,7 +179,7 @@ const PYTANIA_PRODUKTY = [
   },
   {
     q: "Jak wygląda płatność?",
-    a: "Usługi ze stałą ceną płacisz online przed startem pracy (karta albo przelew), faktura VAT przychodzi mailem. Usługi miesięczne rozliczamy na początku miesiąca. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
+    a: "Usługi ze stałą ceną płacisz online przed startem pracy (karta albo przelew), faktura VAT trafia do KSeF i przychodzi mailem. Usługi miesięczne rozliczamy na początku miesiąca. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
   },
   {
     q: "Czy mogę zrezygnować z CRM?",

@@ -80,7 +80,7 @@ const FAQ = [
   },
   {
     q: "Czy cena to wszystko?",
-    a: "Tak: 1 200 zł netto, czyli 1 476 zł z VAT 23%, płacone z góry. Faktura VAT przychodzi w 1 dzień roboczy na dane podane przy płatności. Nie ma abonamentu, a kod i dostępy zostają u Ciebie.",
+    a: "Tak: 1 200 zł netto, czyli 1 476 zł z VAT 23%, płacone z góry. Faktura VAT trafia do KSeF i przychodzi mailem w 1 dzień roboczy, na dane podane przy płatności. Nie ma abonamentu, a kod i dostępy zostają u Ciebie.",
   },
   {
     q: "Co jeśli po odbiorze coś nie działa tak, jak opisano?",

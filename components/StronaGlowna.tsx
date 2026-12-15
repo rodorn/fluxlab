@@ -127,7 +127,7 @@ const KROKI_KONTAKTU = {
   meet: [
     ["Wysyłasz opis", "Dwa zdania w formularzu."],
     ["Dostajesz cenę mailem", "Codziennie w godz. 11–24."],
-    ["Płacisz online", "Faktura VAT przychodzi mailem."],
+    ["Płacisz online", "Faktura VAT trafia do KSeF i przychodzi mailem."],
   ],
   phone: [
     ["Zostawiasz numer", "Dwa zdania i numer telefonu."],
