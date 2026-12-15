@@ -4,7 +4,7 @@ export default function NaglowekSklada({
   wyroznione = [],
 }: {
   tekst: string;
-  /** Słowa przygaszone (ten sam krój, mniejszy kontrast), bez koloru i kresek. */
+  /** Słowa w kolorze akcentu (ten sam krój i waga), bez kresek i gradientu. */
   wyroznione?: string[];
 }) {
   const slowa = tekst.split(" ");
@@ -13,7 +13,7 @@ export default function NaglowekSklada({
       {slowa.map((s, i) => (
         <span key={i}>
           <span
-            className={`h1-sklada${wyroznione.includes(s) ? " text-gray-500 dark:text-white/50" : ""}`}
+            className={`h1-sklada${wyroznione.includes(s) ? " text-accent" : ""}`}
             style={{ animationDelay: `${Math.round((i * 400) / Math.max(slowa.length - 1, 1))}ms` }}
           >
             {s}
