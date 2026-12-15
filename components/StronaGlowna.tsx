@@ -91,7 +91,7 @@ const OFERTA = [
 
 const KROKI = [
   ["Piszesz, czego potrzebujesz", "Dwa zdania w formularzu albo mail."],
-  ["Dostajesz cenę i termin", "Na spotkaniu albo w mailu, w godz. 11–24."],
+  ["Dostajesz cenę i termin", "W mailu, codziennie w godz. 11–24."],
   [
     "Strona albo CRM działa po 2\u2060–\u20603\u00a0tygodniach",
     "Płacisz za efekt, nie za godziny.",
@@ -116,14 +116,19 @@ const SEGMENTY = [
     "Zespół z ERP",
     "CRM i ERP z tymi samymi danymi, bez eksportów do Excela.",
   ],
+  [
+    "/pakiet-formularz-crm-mail",
+    "Formularz bez obsługi zgłoszeń",
+    "Formularz wpięty w CRM i mail dla klienta, 1 200 zł, w 5 dni.",
+  ],
 ] as const;
 
 // Kroki pod formularzem opowiadają drogę dla formy kontaktu wybranej w pierwszym kroku.
 const KROKI_KONTAKTU = {
   meet: [
-    ["Wybierasz termin", "Dwa zdania i godzina z kalendarza."],
-    ["Rozmawiamy 30 minut na Meet", "Na spotkaniu dostajesz cenę i termin."],
-    KROKI[2],
+    ["Wysyłasz opis", "Dwa zdania w formularzu."],
+    ["Dostajesz cenę mailem", "Codziennie w godz. 11–24."],
+    ["Płacisz online", "Faktura VAT przychodzi mailem."],
   ],
   phone: [
     ["Zostawiasz numer", "Dwa zdania i numer telefonu."],
@@ -136,6 +141,54 @@ const KROKI_KONTAKTU = {
     KROKI[2],
   ],
 };
+
+const KARTY_START = [
+  ["/audyt-strony", "Darmowy audyt strony", "0 zł", "Wpisz adres, wynik w minutę."],
+  ["/raport-kontrahenta", "Raport o kontrahencie", "19 zł", "Wykaz VAT, KRS i MSiG w jednym PDF."],
+  ["/pakiet-formularz-crm-mail", "Formularz, CRM i mail", "1 200 zł", "Gotowe w 5 dni, płatność online."],
+] as const;
+
+const KARTY_ZAKUP = [
+  ["/strony-www", "Strona firmowa", "2 900 zł", "Do 5 podstron, gotowa w 3 dni."],
+  ["/pakiet-formularz-crm-mail", "Formularz, CRM i mail", "1 200 zł", "Zapytania trafiają do CRM, gotowe w 5 dni."],
+  ["/raport-kontrahenta", "Raport o kontrahencie", "19 zł", "Sprawdzasz firmę przed umową."],
+] as const;
+
+function KartyCen({
+  karty,
+  lokalizacja,
+}: {
+  karty: readonly (readonly [string, string, string, string])[];
+  lokalizacja: string;
+}) {
+  return (
+    <ul className="mx-auto grid w-full max-w-4xl gap-3 sm:grid-cols-3">
+      {karty.map(([href, nazwa, cena, opis]) => (
+        <li key={href}>
+          <TrackedCTA
+            href={href}
+            location={lokalizacja}
+            label={nazwa}
+            className="flex h-full flex-col rounded-2xl border border-gray-200 bg-white/70 p-5 text-left transition-colors hover:border-accent dark:border-white/10 dark:bg-white/5"
+          >
+            <span className="text-sm font-semibold text-gray-900 dark:text-white">
+              {nazwa}
+            </span>
+            <span className="mt-1 flex-1 text-sm text-gray-600 dark:text-white/65">
+              {opis}
+            </span>
+            <span className="mt-4 flex items-center justify-between">
+              <span className="text-lg font-bold text-accent">{cena}</span>
+              <span className="text-sm font-semibold text-accent">
+                {cena === "0 zł" ? "Sprawdź →" : "Kup online →"}
+              </span>
+            </span>
+          </TrackedCTA>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 const ZASADA = [
   ["Cena z góry", "Znasz kwotę przed startem, bez rozliczania godzin."],
@@ -173,6 +226,13 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
         >
           <WitajPonownie />
           <EtykietaNocna />
+          <Link
+            href="/produkty"
+            data-poza-reklama=""
+            className="mb-6 inline-block text-sm font-semibold text-accent hover:underline"
+          >
+            Stałe ceny, płatność online, faktura VAT →
+          </Link>
           <ZdarzenieRaz nazwa={`hak_${wariant}`} />
           {wariant === "audyt" ? (
             <>
@@ -190,6 +250,12 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
                   Nowa w 3 dni za 2 900 zł
                 </Link>
               </p>
+              <Link
+                href="/strony-www"
+                className="btn-primary btn-lg mt-5 w-full sm:w-auto sm:min-w-60"
+              >
+                Zamów stronę, 2 900 zł
+              </Link>
             </>
           ) : wariant === "telefon" ? (
             <>
@@ -239,10 +305,14 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
           <p data-poza-reklama="" className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60">
             Landing od 790 zł, naprawa obecnej strony od 150 zł
           </p>
-          <FormularzKrotki formId="krotki_home" terminy />
+          <FormularzKrotki formId="krotki_home" />
             </>
           )}
           <HeroNic />
+        </section>
+
+        <section aria-label="Kup od ręki" className="container-wide relative pb-12">
+          <KartyCen karty={KARTY_START} lokalizacja="hero_karty" />
         </section>
 
         <section
@@ -352,7 +422,7 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
             >
               Najczęściej pracujemy z
             </p>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {SEGMENTY.map(([href, tytul, opis]) => (
                 <li key={href}>
                   <Link
@@ -459,6 +529,22 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
                 </div>
               </div>
             </RevealOnScroll>
+            <div className="mx-auto mt-10 flex max-w-2xl flex-col items-center gap-3 rounded-2xl border border-gray-200 bg-white/70 p-5 text-center sm:flex-row sm:justify-between sm:text-left dark:border-white/10 dark:bg-white/5">
+              <p className="text-sm text-gray-700 dark:text-white/75">
+                <span className="font-semibold text-gray-900 dark:text-white">
+                  Chcesz podobną? 2 900 zł, 3 dni.
+                </span>{" "}
+                Strona firmowa do 5 podstron, cena z góry.
+              </p>
+              <TrackedCTA
+                href="/strony-www"
+                location="realizacja_kup"
+                label="Zamów stronę"
+                className="btn-primary shrink-0"
+              >
+                Zamów stronę →
+              </TrackedCTA>
+            </div>
             <dl className="mx-auto mt-16 grid max-w-4xl grid-cols-1 gap-10 text-center sm:grid-cols-3">
               {WYNIKI.map(([liczba, opis], i) => (
                 <RevealOnScroll key={liczba} delay={(i + 1) as 1 | 2 | 3}>
@@ -521,6 +607,24 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
             <RevealOnScroll delay={1}>
               <ScenaLeada />
             </RevealOnScroll>
+            <RevealOnScroll delay={1}>
+              <div className="mx-auto mt-8 flex max-w-2xl flex-col items-center gap-3 rounded-2xl border border-gray-200 bg-white/70 p-5 text-center sm:flex-row sm:justify-between sm:text-left dark:border-white/10 dark:bg-white/5">
+                <p className="text-sm text-gray-700 dark:text-white/75">
+                  <span className="font-semibold text-gray-900 dark:text-white">
+                    Wdróż to u siebie: pakiet 1 200 zł, 5 dni.
+                  </span>{" "}
+                  Formularz wpięty w CRM i mail dla klienta.
+                </p>
+                <TrackedCTA
+                  href="/pakiet-formularz-crm-mail"
+                  location="crm_demo_kup"
+                  label="Kup pakiet"
+                  className="btn-primary shrink-0"
+                >
+                  Kup pakiet →
+                </TrackedCTA>
+              </div>
+            </RevealOnScroll>
           </div>
         </section>
 
@@ -531,30 +635,18 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
           <div className="container-wide">
             <span data-nic aria-hidden="true" className="wezel-nici" />
             <RevealOnScroll>
+              <div className="mb-10">
+                <h2 className="mb-4 text-center text-2xl font-bold tracking-tight">
+                  Wiesz, czego potrzebujesz? Kup od razu
+                </h2>
+                <KartyCen karty={KARTY_ZAKUP} lokalizacja="kontakt_sklep" />
+              </div>
               <LandingForm
                 formId="home"
                 heading="Napisz, czego potrzebujesz"
                 intro="Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
                 submitLabel="Wyślij i sprawdź cenę"
-                terminy
               />
-              <div className="mx-auto mt-5 flex max-w-2xl flex-col items-center gap-3 rounded-2xl border border-gray-200 bg-white/70 p-5 text-center sm:flex-row sm:justify-between sm:text-left dark:border-white/10 dark:bg-white/5">
-                <p className="text-sm text-gray-700 dark:text-white/75">
-                  <span className="font-semibold text-gray-900 dark:text-white">
-                    Wiesz, czego potrzebujesz?
-                  </span>{" "}
-                  Usługi ze stałą ceną kupisz od razu w sklepie, płatność
-                  online.
-                </p>
-                <TrackedCTA
-                  href="/produkty"
-                  location="kontakt_sklep"
-                  label="Kup online"
-                  className="btn-primary shrink-0"
-                >
-                  Kup online →
-                </TrackedCTA>
-              </div>
             </RevealOnScroll>
             <KrokiSticky
               kroki={KROKI_KONTAKTU.meet}

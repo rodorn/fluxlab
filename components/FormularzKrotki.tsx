@@ -4,8 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { readUtm } from "@/lib/zrodlo";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
-import WyborTerminu from "@/components/WyborTerminu";
+import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
 
 const pole =
   "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-base text-gray-900 placeholder-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 aria-[invalid=true]:border-red-600 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-400";
@@ -23,10 +22,10 @@ export default function FormularzKrotki({
   nip = false,
   samNumer = false,
   telefon,
-  terminy = false,
   opisOpcjonalny = false,
   opcjeOpisu,
   kanal = false,
+  bezTelefonu = false,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -41,17 +40,15 @@ export default function FormularzKrotki({
   samNumer?: boolean;
   /** Tryb „oddzwońcie”: jedno obowiązkowe pole Telefon, pod nim nieobowiązkowy wybór. */
   telefon?: { pytanie: string; opcje: string[] };
-  /** Opcjonalny krok „Wolę wybrać godzinę rozmowy”: kalendarz Google Meet (poza trybem reklamy). */
-  terminy?: boolean;
   /** Opis potrzeby nieobowiązkowy także poza trybem reklamy. */
   opisOpcjonalny?: boolean;
   /** Przyciski z gotowymi odpowiedziami nad polem opisu (np. rodzaj systemu). */
   opcjeOpisu?: string[];
   /** Wybór „Jak wolisz dostać odpowiedź?”: e-mail z ceną albo telefon. */
   kanal?: boolean;
+  /** Bez numeru telefonu w opisie i bez wyboru odpowiedzi telefonem. */
+  bezTelefonu?: boolean;
 }) {
-  const [termin, setTermin] = useState("");
-  const [pokazTerminy, setPokazTerminy] = useState(false);
   const [wybor, setWybor] = useState("");
   const [opcja, setOpcja] = useState("");
   const [odpowiedz, setOdpowiedz] = useState("E-mail z ceną (najszybciej)");
@@ -128,7 +125,7 @@ export default function FormularzKrotki({
       setBladKontakt(
         telefon
           ? "Wpisz numer telefonu, na który oddzwonimy."
-          : "Wpisz telefon albo e-mail, na który odpiszemy.",
+          : "Wpisz adres e-mail, na który odpiszemy.",
       );
       return;
     }
@@ -138,14 +135,7 @@ export default function FormularzKrotki({
       setBladKontakt("Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
-    const meet = terminy && !reklama && !telefon && !!termin;
-    if (meet && !maEmail) {
-      polaKontakt.setAttribute("aria-invalid", "true");
-      polaKontakt.focus();
-      setBladKontakt("Zaproszenie na Meet wyślemy mailem, wpisz adres e-mail.");
-      return;
-    }
-    if (!telefon && !tylkoNumer && !reklama && !opisOpcjonalny && !meet && !polaOpis.value.trim()) {
+    if (!telefon && !tylkoNumer && !reklama && !opisOpcjonalny && !opcja && !polaOpis.value.trim()) {
       polaOpis.setAttribute("aria-invalid", "true");
       polaOpis.focus();
       setBladOpis("Napisz jednym zdaniem, czego potrzebujesz.");
@@ -164,15 +154,12 @@ export default function FormularzKrotki({
           : [
               kanal ? `Odpowiedź: ${odpowiedz}.` : "",
               [opcja, wartosc("message")].filter(Boolean).join(": ") ||
-                (meet
-                  ? "Prośba o spotkanie w Google Meet."
-                  : "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby."),
+                "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby.",
             ]
               .filter(Boolean)
               .join(" "),
-      contactPref: meet ? "meet" : kanal ? (odpowiedz === "Telefon" ? "phone" : "email") : maEmail ? "email" : "phone",
+      contactPref: kanal ? (odpowiedz === "Telefon" ? "phone" : "email") : maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
-      termin: meet ? termin : "",
       website: wartosc("website"),
       krotki: true,
       skad: "",
@@ -189,7 +176,7 @@ export default function FormularzKrotki({
       });
       if (res.ok) {
         wyslano.current = true;
-        if (!dane.website) zglosZdarzenie("lead_krotki");
+        if (!dane.website) zglosFormularz("krotki");
         router.push(
           `/dziekuje?${new URLSearchParams({ type: dane.problemType, scale: dane.problemScale })}`,
         );
@@ -236,6 +223,8 @@ export default function FormularzKrotki({
         >
           WhatsApp
         </a>
+        {bezTelefonu ? "." : (
+          <>
         . Telefon{" "}
         <a
           href="tel:+48665466565"
@@ -245,6 +234,8 @@ export default function FormularzKrotki({
           665 466 565
         </a>
         , gdy nie odbieramy, oddzwonimy.
+          </>
+        )}
       </p>
       <div
         aria-hidden="true"
@@ -272,7 +263,7 @@ export default function FormularzKrotki({
       </div>
       <div className="mt-3 grid gap-2.5">
         <label className="sr-only" htmlFor={`krotki-kontakt-${formId}`}>
-          Telefon albo e-mail (wymagane)
+          {telefon ? "Telefon (wymagane)" : "E-mail (wymagane)"}
         </label>
         <input
           id={`krotki-kontakt-${formId}`}
@@ -281,7 +272,7 @@ export default function FormularzKrotki({
           inputMode={telefon ? "tel" : "email"}
           required
           autoComplete={telefon ? "tel" : "email"}
-          placeholder={telefon ? "Telefon *" : "Telefon albo e-mail *"}
+          placeholder={telefon ? "Telefon *" : "E-mail *"}
           className={pole}
         />
         {bladKontakt && (
@@ -290,6 +281,11 @@ export default function FormularzKrotki({
             className="-mt-1 text-sm text-red-700 dark:text-red-400"
           >
             {bladKontakt}
+          </p>
+        )}
+        {!telefon && !bezTelefonu && (
+          <p className="-mt-1 text-xs text-gray-600 dark:text-gray-400">
+            Telefon nieobowiązkowy, wystarczy e-mail. Nie dzwonimy bez Twojej zgody.
           </p>
         )}
         {telefon && telefon.opcje.length > 0 && (
@@ -323,7 +319,7 @@ export default function FormularzKrotki({
               Jak wolisz dostać odpowiedź?
             </legend>
             <div className="mt-1.5 flex flex-wrap gap-2">
-              {["E-mail z ceną (najszybciej)", "Telefon"].map((o) => (
+              {["E-mail z ceną (najszybciej)", "Telefon"].filter((o) => !bezTelefonu || o !== "Telefon").map((o) => (
                 <button
                   key={o}
                   type="button"
@@ -363,17 +359,17 @@ export default function FormularzKrotki({
         {!telefon && !tylkoNumer && (
           <>
             <label className="sr-only" htmlFor={`krotki-msg-${formId}`}>
-              {reklama || opisOpcjonalny
+              {reklama || opisOpcjonalny || opcja
                 ? opisEtykieta.replace("(wymagane)", "(opcjonalnie)")
                 : opisEtykieta}
             </label>
             <input
               id={`krotki-msg-${formId}`}
               name="message"
-              required={!reklama && !opisOpcjonalny}
+              required={!reklama && !opisOpcjonalny && !opcja}
               maxLength={500}
               placeholder={
-                reklama || opisOpcjonalny
+                reklama || opisOpcjonalny || opcja
                   ? `${opisPlaceholder.replace(/\s*\*$/, "").replace(/ Jedno zdanie$/, "")} (opcjonalnie)`
                   : opisPlaceholder
               }
@@ -412,26 +408,6 @@ export default function FormularzKrotki({
           </>
         )}
       </div>
-      {terminy && !reklama && !telefon && (
-        <div className="mt-2">
-          <button
-            type="button"
-            aria-expanded={pokazTerminy}
-            onClick={() => {
-              setPokazTerminy((v) => !v);
-              if (pokazTerminy) setTermin("");
-            }}
-            className="text-sm text-accent underline underline-offset-2"
-          >
-            {pokazTerminy ? "Bez terminu, odpiszemy sami" : "Wolę wybrać godzinę rozmowy w Google Meet"}
-          </button>
-          {pokazTerminy && (
-            <div className="mt-3">
-              <WyborTerminu onZmiana={setTermin} />
-            </div>
-          )}
-        </div>
-      )}
       {samNumer && (
         <button
           type="button"
@@ -446,7 +422,7 @@ export default function FormularzKrotki({
         disabled={wysylka}
         className="btn-primary btn-lg mt-3 w-full disabled:opacity-60"
       >
-        {wysylka ? "Wysyłanie..." : termin ? "Wyślij, umów rozmowę" : przycisk}
+        {wysylka ? "Wysyłanie..." : przycisk}
       </button>
       {blad && (
         <p

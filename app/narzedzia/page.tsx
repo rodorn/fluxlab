@@ -15,13 +15,23 @@ import LandingForm from "@/components/LandingForm";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PoleAudytu from "@/components/PoleAudytu";
 
-const NAJCZESCIEJ = ["/kalkulator-podatkowy", "/sprawdzenie-nip"];
+// Kolejnosc wg startow narzedzi z 30 dni (ruch.sqlite, zdarzenie narzedzie_start):
+// audyt strony 16, kalkulator ZUS 10, NIP i numer KSeF po 5, kontrahent 4, PIT 4.
+const NAJCZESCIEJ = [
+  "/audyt-strony",
+  "/narzedzia/kalkulator-zus",
+  "/sprawdzenie-nip",
+  "/numer-ksef",
+  "/sprawdz-kontrahenta",
+  "/narzedzia/kalkulator-pit",
+  "/kalkulator-podatkowy",
+];
+const ranga = (href: string) => {
+  const i = NAJCZESCIEJ.indexOf(href);
+  return i < 0 ? NAJCZESCIEJ.length : i;
+};
 const pierwsze = (lista: Narzedzie[]) =>
-  [...lista].sort(
-    (a, b) =>
-      Number(NAJCZESCIEJ.includes(b.href)) -
-      Number(NAJCZESCIEJ.includes(a.href)),
-  );
+  [...lista].sort((a, b) => ranga(a.href) - ranga(b.href));
 const GRUPY_KOLEJNOSC = [
   "Dla osób prywatnych",
   "Firma i rejestry",
@@ -307,8 +317,7 @@ export default function Narzedzia() {
               heading="Chcesz, żebyśmy zrobili to za Ciebie?"
               intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
               submitLabel="Poproś o wycenę"
-              terminy
-            />
+                />
           </div>
         </section>
       </main>

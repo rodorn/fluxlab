@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { readUtm } from "@/lib/zrodlo";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zglosFormularz } from "@/lib/zdarzenie";
 
 /** Pierwszy ekran na telefonie: jedno pole na numer, „Oddzwońcie do mnie”
  *  i WhatsApp. Na komputerze ukryte, tam hero ma pełny formularz. */
@@ -49,7 +49,7 @@ export default function OddzwonTelefon({ formId }: { formId: string }) {
         body: JSON.stringify(dane),
       });
       if (res.ok) {
-        if (!dane.website) zglosZdarzenie("lead_oddzwon");
+        if (!dane.website) zglosFormularz("oddzwon");
         router.push(
           `/dziekuje?${new URLSearchParams({ type: dane.problemType, scale: dane.problemScale })}`,
         );

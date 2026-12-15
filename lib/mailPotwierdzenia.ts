@@ -16,8 +16,8 @@ export function esc(s: string): string {
 export function akapityPotwierdzenia(polecenie: boolean, krotki = false): string[] {
   if (krotki)
     return [
-      "dzięki za zgłoszenie. Odezwiemy się codziennie w godz. 11–24.",
-      "Najszybciej przez WhatsApp: 665 466 565. Pod tym numerem możesz też zadzwonić, a gdy nie odbieramy, oddzwonimy.",
+      "dzięki za zgłoszenie. Odezwiemy się mailem z ceną i terminem, codziennie w godz. 11–24.",
+      "Jeśli wolisz zapłacić od razu, usługi ze stałą ceną i płatnością online są na https://fluxlab.pl/produkty. Najszybciej odpisz na tę wiadomość albo napisz na WhatsApp: 665 466 565.",
     ];
   return polecenie
     ? [

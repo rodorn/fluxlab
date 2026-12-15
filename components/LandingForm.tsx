@@ -3,9 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { event as gaEvent } from "@/lib/gtag";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
 import { readUtm, PUSTE_UTM, type UtmFields } from "@/lib/zrodlo";
-import WyborTerminu from "@/components/WyborTerminu";
 
 const inputClass =
   "w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 px-3.5 py-2.5 text-base text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition-colors aria-[invalid=true]:border-red-600";
@@ -47,8 +46,6 @@ interface Props {
   opis?: { podpowiedzi: string[]; placeholder: string };
   /** Treść pod wstępem, przed formularzem (pole oddzwonienia na telefonie). */
   poWstepie?: React.ReactNode;
-  /** Opcjonalny krok „Wolę wybrać godzinę rozmowy” z kalendarzem Google Meet. */
-  terminy?: boolean;
 }
 
 /** Jeden krok, dwa pola obowiązkowe: telefon albo e-mail i czego klient
@@ -63,10 +60,7 @@ export default function LandingForm({
   pole,
   opis,
   poWstepie,
-  terminy = false,
 }: Props) {
-  const [termin, setTermin] = useState("");
-  const [pokazTerminy, setPokazTerminy] = useState(false);
   const Naglowek = h1 ? "h1" : "h2";
   const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
@@ -144,12 +138,7 @@ export default function LandingForm({
       zle(polaKontakt, "Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
-    const meet = terminy && !!termin;
-    if (meet && !maEmail) {
-      zle(polaKontakt, "Zaproszenie na Meet wyślemy mailem, wpisz adres e-mail.");
-      return;
-    }
-    if (!message && !meet) {
+    if (!message) {
       zle(polaOpis, "Napisz jednym zdaniem, czego potrzebujesz.");
       return;
     }
@@ -165,10 +154,9 @@ export default function LandingForm({
         ? (form.elements.namedItem("skala") as HTMLInputElement).value.trim() ||
           "nie-wiemy"
         : "nie-wiemy",
-      message: message || "Prośba o spotkanie w Google Meet.",
-      contactPref: meet ? "meet" : maEmail ? "email" : "phone",
+      message,
+      contactPref: maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
-      termin: meet ? termin : "",
       website:
         (form.elements.namedItem("website") as HTMLInputElement | null)
           ?.value ?? "",
@@ -187,7 +175,7 @@ export default function LandingForm({
         // Takie wejście nie może trafić do konwersji.
         // generate_lead i konwersję Ads wysyła components/PomiarAds.tsx.
         const bot = data.website.trim().length > 0;
-        if (!bot) zglosZdarzenie("lead_landing");
+        if (!bot) zglosFormularz("landing");
         if (szkicTimer.current) clearTimeout(szkicTimer.current);
         try {
           localStorage.removeItem(SZKIC_KLUCZ);
@@ -231,7 +219,16 @@ export default function LandingForm({
   return (
     <div className="mx-auto max-w-2xl">
       <div className="mb-8 text-center">
-        <Naglowek className={`${h1 ? "h1-strony" : "h2-sekcji"} mb-4`}>
+        <Naglowek
+          className={`${h1 ? "h1-strony" : "h2-sekcji"} mb-4`}
+          onClick={() =>
+            (
+              formRef.current?.elements.namedItem(
+                "kontakt",
+              ) as HTMLInputElement | null
+            )?.focus()
+          }
+        >
           {heading}
         </Naglowek>
         <p className="text-gray-600 dark:text-gray-400 text-base lg:text-lg leading-relaxed">
@@ -345,33 +342,12 @@ export default function LandingForm({
           </div>
         )}
 
-        {terminy && (
-          <div>
-            <button
-              type="button"
-              aria-expanded={pokazTerminy}
-              onClick={() => {
-                setPokazTerminy((v) => !v);
-                if (pokazTerminy) setTermin("");
-              }}
-              className="text-sm text-accent underline underline-offset-2"
-            >
-              {pokazTerminy ? "Bez terminu, odpiszemy sami" : "Wolę wybrać godzinę rozmowy w Google Meet"}
-            </button>
-            {pokazTerminy && (
-              <div className="mt-3">
-                <WyborTerminu onZmiana={setTermin} />
-              </div>
-            )}
-          </div>
-        )}
-
         <button
           type="submit"
           disabled={loading}
           className="btn-primary w-full disabled:opacity-60"
         >
-          {loading ? "Wysyłanie..." : termin ? "Wyślij, umów rozmowę" : submitLabel}
+          {loading ? "Wysyłanie..." : submitLabel}
         </button>
 
         {errorMsg && (

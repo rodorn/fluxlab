@@ -50,9 +50,8 @@ function CTAFormularz() {
         <LandingForm
           formId="kontakt"
           h1
-          terminy
           heading="Napisz, czego potrzebujesz"
-          intro="Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
+          intro="Odpiszemy mailem z ceną i terminem, codziennie w godz. 11–24, bez rozmowy."
           poWstepie={<OddzwonTelefon formId="kontakt" />}
         />
         <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-gray-600 dark:text-gray-400">

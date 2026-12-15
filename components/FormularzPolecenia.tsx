@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zglosFormularz } from "@/lib/zdarzenie";
 import { readUtm } from "@/lib/zrodlo";
 
 const pole =
@@ -50,7 +50,7 @@ export default function FormularzPolecenia() {
         throw new Error(p?.error ?? "");
       }
       if (!v("website")) {
-        zglosZdarzenie("lead_polecenie");
+        zglosFormularz("polecenie");
       }
       setStan("wyslane");
     } catch (err) {

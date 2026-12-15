@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { readUtm } from "@/lib/zrodlo";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zglosFormularz } from "@/lib/zdarzenie";
 
 const pole =
   "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-base text-gray-900 placeholder-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-400";
@@ -44,7 +44,7 @@ export default function FormularzNaprawaStrony() {
         }),
       });
       if (res.ok) {
-        if (!w("website")) zglosZdarzenie("lead_naprawa_strony");
+        if (!w("website")) zglosFormularz("naprawa_strony");
         router.push(
           `/dziekuje?${new URLSearchParams({ type: "naprawa-strony", scale: "audyt" })}`,
         );

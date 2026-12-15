@@ -4,6 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import Konfetti from "@/components/Konfetti";
+import DziekujeKup from "@/components/DziekujeKup";
+import { Suspense } from "react";
 
 export const metadata: Metadata = {
   title: "Dziękujemy, zgłoszenie odebrane | Fluxlab",
@@ -42,7 +44,7 @@ export default function Dziekuje() {
                 {[
                   "Dostaliśmy zgłoszenie",
                   "Odpowiedź w godz. 11–24",
-                  "Rozmowa albo Meet",
+                  "Cena i termin mailem",
                 ].map((krok, i) => (
                   <li
                     key={krok}
@@ -112,6 +114,10 @@ export default function Dziekuje() {
                   żeby pokazać, od którego kroku zacząć.
                 </p>
               </div>
+
+              <Suspense fallback={null}>
+                <DziekujeKup />
+              </Suspense>
 
               <div className="space-y-3">
                 <p className="text-sm font-medium text-gray-700 dark:text-gray-300 mb-3">
