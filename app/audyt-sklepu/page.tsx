@@ -32,7 +32,8 @@ export default function Page() {
     <>
       <ProductLanding
         slug="audyt-sklepu"
-        tool={<AudytCheck sklep />}
+        tool={<AudytCheck sklep bezPola />}
+        bezNazwyNarzedzia
         breadcrumb="Audyt sklepu"
         cena=""
         eyebrow="Darmowy audyt sklepu internetowego"

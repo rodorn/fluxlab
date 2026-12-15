@@ -569,7 +569,7 @@ function PanelSklepu({ s }: { s: DaneSklepu }) {
   );
 }
 
-export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) {
+export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?: boolean; bezPola?: boolean } = {}) {
   const klucz = sklep ? `${KLUCZ_WYNIKU}_sklep` : KLUCZ_WYNIKU;
   const [domena, setDomena] = useState("");
   const [stan, setStan] = useState<"idle" | "ladowanie" | "gotowe" | "blad">(
@@ -749,6 +749,8 @@ export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) 
   const sekcjeOpisu = new Map(
     wynik?.opis?.sekcje.map((s) => [s.obszar, s]) ?? [],
   );
+
+  if (bezPola && stan === "idle") return null;
 
   return (
     <div className="rounded-2xl border border-gray-200/80 bg-white/70 p-6 dark:border-gray-800/80 dark:bg-gray-900/50 md:p-8">
