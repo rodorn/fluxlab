@@ -4,18 +4,25 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PomiarZakupu from "@/components/PomiarZakupu";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
+import { kwotaBruttoSesji } from "@/lib/stripe";
 
 export const metadata: Metadata = {
   title: "Dziękujemy, płatność przyjęta | Fluxlab",
-  description: "Płatność za FluxCRM przyjęta. Fakturę VAT i dostęp wyślemy w ciągu 1 dnia roboczego.",
+  description:
+    "Płatność za FluxCRM przyjęta. Fakturę VAT i dostęp wyślemy w ciągu 1 dnia roboczego.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/crm/dziekujemy" },
 };
 
-export default function CrmDziekujemy() {
+export default async function CrmDziekujemy({
+  searchParams,
+}: {
+  searchParams: Promise<{ sesja?: string }>;
+}) {
+  const kwota = await kwotaBruttoSesji((await searchParams).sesja);
   return (
     <>
-      <PomiarZakupu wartosc={1} produkt="crm" />
+      {kwota !== null && <PomiarZakupu wartosc={kwota} produkt="crm" />}
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">
@@ -26,9 +33,13 @@ export default function CrmDziekujemy() {
               </div>
               <h1 className="h1-strony mb-4">Dziękujemy, płatność przyjęta</h1>
               <p className="text-gray-600 dark:text-gray-300">
-                Fakturę VAT i dostęp do CRM wyślemy w ciągu 1 dnia roboczego na adres e-mail podany przy płatności.
+                Fakturę VAT i dostęp do CRM wyślemy w ciągu 1 dnia roboczego na
+                adres e-mail podany przy płatności.
               </p>
-              <Link href="/wlasny-crm" className="btn-secondary mt-8 inline-block">
+              <Link
+                href="/wlasny-crm"
+                className="btn-secondary mt-8 inline-block"
+              >
                 Wróć do strony CRM
               </Link>
             </div>

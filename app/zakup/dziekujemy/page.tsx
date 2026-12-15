@@ -7,6 +7,7 @@ import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import CzyscOplacone from "@/components/CzyscOplacone";
 import KupOnline from "@/components/KupOnline";
 import { OFERTA } from "@/lib/sprzedaz";
+import { kwotaBruttoSesji } from "@/lib/stripe";
 
 export const metadata: Metadata = {
   title: "Zamówienie opłacone | Fluxlab",
@@ -33,13 +34,19 @@ const STRONA_WWW = [
 export default async function ZakupDziekujemy({
   searchParams,
 }: {
-  searchParams: Promise<{ p?: string }>;
+  searchParams: Promise<{ p?: string; sesja?: string }>;
 }) {
-  const p = (await searchParams).p ?? "";
+  const sp = await searchParams;
+  const p = sp.p ?? "";
+  const kwota = await kwotaBruttoSesji(sp.sesja);
   const o = OFERTA[p];
   return (
     <>
-      <PomiarZakupu wartosc={Math.round((o?.netto ?? 0) * 123) / 100} produkt={p} nazwa={o?.nazwa} />
+      <PomiarZakupu
+        wartosc={kwota ?? Math.round((o?.netto ?? 0) * 123) / 100}
+        produkt={p}
+        nazwa={o?.nazwa}
+      />
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">
@@ -63,18 +70,18 @@ export default async function ZakupDziekujemy({
                 {p === "crm-pakiet"
                   ? "Wyślemy na adres e-mail podany przy płatności krótką listę dostępów, które są potrzebne. Gotowe jest w 5 dni roboczych od ich otrzymania. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
                   : p === "omnibus-sklep" ||
-                p === "firma-raport" ||
-                p === "wcag-raport"
-                  ? "Raport robi się sam. W ciągu kilku minut wyślemy go na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                  : p === "sprzedaz-stripe-dzien" ||
-                      p === "posty-z-artykulow" ||
-                      p === "transkrypcja-nagran" ||
-                      p === "protokol-spotkania" ||
-                      p === "formularz-zgloszenia"
-                    ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                    : p.startsWith("lead-")
-                      ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                      : "W ciągu 1 dnia roboczego napiszemy na adres e-mail podany przy płatności: z pytaniami i listą rzeczy potrzebnych do startu (adres strony, dostępy, pliki, jeśli są potrzebne). Odpowiedz na tę wiadomość, a ruszamy z pracą. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."}
+                      p === "firma-raport" ||
+                      p === "wcag-raport"
+                    ? "Raport robi się sam. W ciągu kilku minut wyślemy go na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                    : p === "sprzedaz-stripe-dzien" ||
+                        p === "posty-z-artykulow" ||
+                        p === "transkrypcja-nagran" ||
+                        p === "protokol-spotkania" ||
+                        p === "formularz-zgloszenia"
+                      ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                      : p.startsWith("lead-")
+                        ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                        : "W ciągu 1 dnia roboczego napiszemy na adres e-mail podany przy płatności: z pytaniami i listą rzeczy potrzebnych do startu (adres strony, dostępy, pliki, jeśli są potrzebne). Odpowiedz na tę wiadomość, a ruszamy z pracą. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."}
               </p>
               {o?.miesiecznie && (
                 <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
@@ -99,8 +106,8 @@ export default async function ZakupDziekujemy({
                     </li>
                     <li>
                       Rezygnujesz w dowolnym momencie jednym mailem na
-                      pawel@fluxlab.pl, przed końcem okresu próbnego bez
-                      żadnej opłaty.
+                      pawel@fluxlab.pl, przed końcem okresu próbnego bez żadnej
+                      opłaty.
                     </li>
                   </ol>
                 </div>
