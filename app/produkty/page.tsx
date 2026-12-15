@@ -100,6 +100,10 @@ const GWARANCJA = [
   [
     "Założenia na piśmie",
     "W ofercie wypisujemy, od czego zależy wynik, np. dostęp do API Twojego systemu. Jeśli założenie się nie sprawdzi, mówimy o tym, zanim pójdziemy dalej.",
+  [
+    "Pierwszy zakup 29 zł",
+    "Newsletter z bloga albo landing z formularzem w 10 minut: 29 zł netto miesięcznie, 14 dni za darmo.",
+  ],
   ],
   [
     "Płacisz po odbiorze",
