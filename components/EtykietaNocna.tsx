@@ -33,10 +33,10 @@ export default function EtykietaNocna() {
   if (!tekst) return null;
   return (
     <div className="pointer-events-none absolute inset-x-0 top-3 flex justify-center lg:top-5">
-      <p className="hero-pigulka pointer-events-auto inline-flex animate-fade-up rounded-full border border-accent/40 bg-accent/5 px-4 py-1.5 text-sm font-medium text-accent">
-        {tekst}{" "}
-        <a href="/produkty" className="underline underline-offset-2">
-          Zobacz cennik
+      <p className="hero-pigulka pointer-events-auto inline-flex gap-1.5 animate-fade-up rounded-full border border-accent/40 bg-accent/5 px-4 py-1.5 text-sm font-medium text-accent">
+        {tekst}
+        <a href="#kontakt" className="font-semibold underline underline-offset-2">
+          Pracujmy razem →
         </a>
       </p>
     </div>
