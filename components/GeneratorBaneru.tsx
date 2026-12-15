@@ -154,7 +154,7 @@ export default function GeneratorBaneru() {
           </div>
           <div>
             <label className={ETYKIETA} htmlFor="bc-email">E-mail w sprawach danych</label>
-            <input id="bc-email" type="email" className={POLE} value={email} maxLength={120} onChange={(e) => setEmail(e.target.value)} placeholder="kontakt@twojastrona.pl" />
+            <input id="bc-email" type="email" autoComplete="email" inputMode="email" className={POLE} value={email} maxLength={120} onChange={(e) => setEmail(e.target.value)} placeholder="kontakt@twojastrona.pl" />
           </div>
           <div>
             <label className={ETYKIETA} htmlFor="bc-strona">Adres strony</label>

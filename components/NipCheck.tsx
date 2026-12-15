@@ -4,6 +4,7 @@ import { useState } from "react";
 import Przyklady from "@/components/Przyklady";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import SzkieletWyniku from "@/components/SzkieletWyniku";
+import KupOnline from "@/components/KupOnline";
 
 interface Wynik {
   status: string;
@@ -272,15 +273,23 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
           )}
 
           {dalej && (
-            <p className="mt-4 text-sm">
-              <a
-                href="/kontakt?utm_source=narzedzie&utm_campaign=sprawdzenie-nip"
-                onClick={() => zglosZdarzenie("klik_po_wyniku")}
-                className="font-semibold text-accent underline underline-offset-2"
-              >
-                Sprawdzaj kontrahentów automatycznie przy każdej fakturze
-              </a>
-            </p>
+            <div className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 dark:bg-accent/10">
+              <p className="text-sm font-semibold text-gray-900 dark:text-white">
+                Chcesz więcej niż jedno sprawdzenie?
+              </p>
+              <div className="mt-3 grid gap-4 sm:grid-cols-2">
+                <KupOnline
+                  id="monitoring-kontrahentow"
+                  className="btn-primary w-full text-center text-sm"
+                  etykieta="Pilnuj tego kontrahenta: 29 zł/mies. netto"
+                />
+                <KupOnline
+                  id="raport-kontrahenta"
+                  className="btn-secondary w-full text-center text-sm"
+                  etykieta="Pełny raport PDF: 19 zł netto"
+                />
+              </div>
+            </div>
           )}
 
           <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
@@ -292,8 +301,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
 
             {leadStan === "ok" ? (
               <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                Mamy zgłoszenie. Odpiszemy na {email} z pełnym raportem w
-                godzinę.
+                Mamy zgłoszenie. Odpiszemy na {email} z pełnym raportem.
               </p>
             ) : (
               <form data-kontaktowy onSubmit={zamowRaport} className="mt-4">
@@ -306,7 +314,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <input
                     id="nipcheck-email"
-                    type="email"
+                    type="email" autoComplete="email" inputMode="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}

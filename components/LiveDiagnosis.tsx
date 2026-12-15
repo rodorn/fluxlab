@@ -426,7 +426,7 @@ export default function LiveDiagnosis() {
                     <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                       <input
                         id="diagnoza-email"
-                        type="email"
+                        type="email" autoComplete="email" inputMode="email"
                         required
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}

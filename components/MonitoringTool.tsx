@@ -108,7 +108,7 @@ export function PilnowanieCertyfikatu() {
           <div className="mt-2 flex flex-col gap-3 sm:flex-row">
             <input
               id="pc-email"
-              type="email"
+              type="email" autoComplete="email" inputMode="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}

@@ -71,7 +71,7 @@ export default function LandingAnkieta({ sesja, wstepne, nazwaZamowienia, emailK
         <input className={pole} maxLength={30} inputMode="tel" value={telefon} onChange={(e) => setTelefon(e.target.value)} />
       </label>
       <label className={et}>E-mail, na który wysyłamy zgłoszenia
-        <input className={pole} type="email" required maxLength={120} value={email} onChange={(e) => setEmail(e.target.value)} />
+        <input className={pole} type="email" autoComplete="email" inputMode="email" required maxLength={120} value={email} onChange={(e) => setEmail(e.target.value)} />
       </label>
       <label className={et}>Kolor przycisku
         <select className={pole} value={kolor} onChange={(e) => setKolor(e.target.value)}>

@@ -217,7 +217,7 @@ export default function AudytPocztyKlient({
                   ) : (
                     <form onSubmit={zamowRaport} className="flex flex-wrap gap-2">
                       <input
-                        type="email"
+                        type="email" autoComplete="email" inputMode="email"
                         required
                         value={leadEmail}
                         onChange={(e) => setLeadEmail(e.target.value)}

@@ -296,7 +296,7 @@ export default function AiCheck() {
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <input
                     id="ai-email"
-                    type="email"
+                    type="email" autoComplete="email" inputMode="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}

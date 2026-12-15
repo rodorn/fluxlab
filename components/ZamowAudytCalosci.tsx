@@ -113,7 +113,7 @@ export default function ZamowAudytCalosci({
                 className={pole}
               />
               <input
-                type="email"
+                type="email" autoComplete="email" inputMode="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}

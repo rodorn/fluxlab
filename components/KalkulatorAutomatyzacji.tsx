@@ -319,7 +319,7 @@ export default function KalkulatorAutomatyzacji() {
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <input
                     id="kalk-email"
-                    type="email"
+                    type="email" autoComplete="email" inputMode="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
