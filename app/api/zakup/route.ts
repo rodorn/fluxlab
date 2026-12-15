@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { stripe } from "@/lib/stripe";
 import { OFERTA, poZaplacie } from "@/lib/sprzedaz";
-import { opcjeCheckout } from "@/lib/stripe-opcje";
+import { LIMIT_BEZ_KARTY, opcjeCheckout } from "@/lib/stripe-opcje";
 
 const limit = utworzLimit();
 
@@ -78,12 +78,16 @@ export async function POST(req: Request) {
     p.set(`custom_fields[${i}][label][type]`, "custom");
     p.set(`custom_fields[${i}][label][custom]`, pole2);
   }
+  const abonamentNetto = oferty
+    .filter((o) => o.miesiecznie)
+    .reduce((s, o) => s + o.netto, 0);
   opcjeCheckout(
     p,
     miesiecznie,
     koszyk
       ? "Po płatności odezwiemy się w sprawie każdej pozycji z zamówienia."
       : poZaplacie(id, oferty[0]),
+    miesiecznie && abonamentNetto <= LIMIT_BEZ_KARTY,
   );
   const test = dane.test === true;
   const meta: Record<string, string> = {

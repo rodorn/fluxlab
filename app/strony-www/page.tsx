@@ -9,6 +9,7 @@ import FormularzKrotki from "@/components/FormularzKrotki";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
 import OsCzasuStrony from "@/components/OsCzasuStrony";
 import KonfiguratorStrony from "@/components/KonfiguratorStrony";
+import ZestawStrona from "@/components/ZestawStrona";
 import GeneratorHasla from "@/components/GeneratorHasla";
 import PoleAudytu from "@/components/PoleAudytu";
 import WyscigStron from "@/components/WyscigStron";
@@ -177,6 +178,8 @@ export default function StronyWww() {
         </section>
 
         <KonfiguratorStrony />
+
+        <ZestawStrona />
 
         <section id="audyt" className="scroll-mt-20 container-wide">
           <div className="mx-auto max-w-5xl py-10 text-center lg:py-12">

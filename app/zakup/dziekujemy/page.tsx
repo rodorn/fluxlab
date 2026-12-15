@@ -140,6 +140,21 @@ export default async function ZakupDziekujemy({
                   <KupOnline id="opieka-300" />
                 </div>
               )}
+              <div className="mt-6 rounded-xl border border-gray-100 bg-gray-50 p-5 text-left dark:border-gray-700 dark:bg-gray-900">
+                <p className="font-semibold text-gray-900 dark:text-white">
+                  Poleć znajomemu: 10% rabatu na pierwszy zakup
+                </p>
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
+                  Znajoma firma wpisuje kod POLECAM10 przy płatności i płaci o
+                  10% mniej.
+                </p>
+                <a
+                  href={`mailto:?subject=${encodeURIComponent("Polecam FluxLab")}&body=${encodeURIComponent("Korzystam z FluxLab i polecam. Przy płatności na https://fluxlab.pl wpisz kod POLECAM10, a zapłacisz o 10% mniej.")}`}
+                  className="btn-secondary mt-3 inline-block"
+                >
+                  Wyślij polecenie mailem
+                </a>
+              </div>
               <p className="mt-8 text-sm text-gray-600 dark:text-gray-300">
                 Pytania odsyłaj wprost na{" "}
                 <a

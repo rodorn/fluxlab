@@ -569,6 +569,13 @@ export const OFERTA: Record<string, Oferta> = {
     strona: "/odpowiedz-podatkowa",
     wgraj: "pytanie",
   },
+  "strona-3-dni": {
+    nazwa: "Strona w 3 dni, do 5 podstron",
+    netto: 2900,
+    miesiecznie: false,
+    strona: "/strony-www",
+    pole: "Nazwa firmy i adres obecnej strony (jeśli jest)",
+  },
   "opieka-300": {
     nazwa: "Opieka nad stroną: 2 poprawki na kwartał, monitoring",
     netto: 300,
@@ -887,7 +894,7 @@ export function poZaplacie(id: string, o: Oferta): string {
     return "Po płatności dostajesz mailem listę dostępów, a 5 dni roboczych liczymy od ich otrzymania. Gdy integracja mimo dostępów nie ruszy, zwracamy pieniądze.";
   if (o.dostep) return "Dostęp otwiera się od razu po płatności.";
   if (o.wgraj)
-    return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem.";
+    return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem, najpóźniej w 1 dzień roboczy.";
   if (["omnibus-sklep", "firma-raport", "wcag-raport"].includes(id))
     return "Raport robi się sam i w kilka minut przychodzi na Twój adres e-mail.";
   if (
@@ -906,6 +913,7 @@ export function poZaplacie(id: string, o: Oferta): string {
 
 const PRZYCISK: Record<string, string> = {
   "wlamanie-diagnoza": "Zamów diagnozę",
+  "strona-3-dni": "Zamów stronę",
   "pogotowie-diagnoza": "Zamów diagnozę",
   "chatbot-audyt": "Zamów audyt chatbota",
   "marze-audyt": "Zamów audyt marż",

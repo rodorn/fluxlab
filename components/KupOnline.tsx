@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { przedzialOdWejscia, zglosZdarzenie } from "@/lib/zdarzenie";
 import { OFERTA, brutto, etykietaKup, poZaplacie, zlGr } from "@/lib/sprzedaz";
 import ZaufanieZakupu from "@/components/ZaufanieZakupu";
-import { DNI_PROBY } from "@/lib/stripe-opcje";
+import { DNI_PROBY, LIMIT_BEZ_KARTY } from "@/lib/stripe-opcje";
 import { zl } from "@/lib/wycena";
 
 export default function KupOnline({
@@ -155,7 +155,10 @@ export default function KupOnline({
       <span className="mt-2 block text-center text-xs leading-snug text-gray-600 dark:text-gray-400">
         {o.miesiecznie && (
           <b className="block text-gray-900 dark:text-white">
-            {DNI_PROBY} dni za darmo, płacisz dopiero po okresie próbnym
+            {DNI_PROBY} dni za darmo,{" "}
+            {o.netto <= LIMIT_BEZ_KARTY
+              ? "bez podawania karty"
+              : "płacisz dopiero po okresie próbnym"}
           </b>
         )}
         <b className="text-gray-900 dark:text-white">
@@ -163,12 +166,23 @@ export default function KupOnline({
         </b>{" "}
         ({zl(o.netto)} netto){o.miesiecznie ? " miesięcznie" : ""}.{" "}
         {o.miesiecznie
-          ? "Płatność przez Stripe: karta, także Apple Pay."
+          ? o.netto <= LIMIT_BEZ_KARTY
+            ? "Po okresie próbnym płacisz kartą przez Stripe, także Apple Pay."
+            : "Płatność przez Stripe: karta, także Apple Pay."
           : "Płatność przez Stripe: BLIK, karta, Apple Pay."}{" "}
         {id === "wlamanie-diagnoza"
           ? "Dostępów nie podajesz przy płatności, przysyłasz je po ustaleniu zakresu. "
           : ""}
         {poZaplacie(id, o)}
+        {o.wgraj
+          ? " Pliki usuwamy po 30 dniach i nie uczymy na nich modeli."
+          : ""}{" "}
+        <a
+          href="/regulamin"
+          className="underline underline-offset-2 hover:text-accent"
+        >
+          Zasady zakupu i odstąpienia od umowy
+        </a>
         <ZaufanieZakupu id={id} />
       </span>
       {blad && (
