@@ -34,11 +34,10 @@ const CO_CHCESZ = [
   ["Połączyć formularz z CRM i mailem", "/pakiet-formularz-crm-mail"],
   ["Zamówić stronę firmową", "/strony-www"],
   ["Podłączyć KSeF", "/ksef-integracja"],
-]
-  .flatMap(([cel, href]) => {
-    const produkt = PRODUCTS_ALL.find((p) => p.href === href);
-    return produkt ? [{ cel, produkt }] : [];
-  });
+].flatMap(([cel, href]) => {
+  const produkt = PRODUCTS_ALL.find((p) => p.href === href);
+  return produkt ? [{ cel, produkt }] : [];
+});
 
 const NA_POCZATEK = [
   "/raport-kontrahenta",
@@ -227,7 +226,6 @@ export default function ProduktyPage() {
           </div>
         </section>
 
-
         <section className="container-wide pb-10" aria-labelledby="co-chcesz">
           <h2 id="co-chcesz" className="h2-sekcji mb-6 text-center">
             Co chcesz zrobić?
@@ -326,19 +324,23 @@ export default function ProduktyPage() {
 
         <section className="container-wide pb-10" aria-labelledby="budzet-2026">
           <div className="mx-auto max-w-4xl rounded-2xl bg-gray-50 p-6 dark:bg-white/5 md:p-8">
-            <p className="section-label mb-2">Do końca roku</p>
+            <p className="section-label mb-2">Do 31 grudnia</p>
             <h2
               id="budzet-2026"
               className="text-xl font-bold text-gray-900 dark:text-white md:text-2xl"
             >
-              Zostaje budżet na 2026?
+              Zapłać w grudniu i obniż podatek za 2026
             </h2>
             <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              Od 1 stycznia 2027 przez KSeF muszą przechodzić także faktury z
-              kas i drobna sprzedaż do 10 tys. zł miesięcznie. Integrację z KSeF
-              (od 1 900 zł netto) albo pierwszy proces (od 900 zł) zamawiasz w
-              grudniu i płacisz przed startem pracy, więc koszt zostaje w
-              budżecie 2026. Start ustalamy razem, także na styczeń.
+              Wydatek na firmę zamówiony i opłacony do 31 grudnia zaliczysz do
+              kosztów 2026, więc zmniejszy dochód, od którego płacisz podatek
+              (dotyczy skali podatkowej i podatku liniowego, ryczałt kosztów nie
+              odlicza). Od 1 stycznia 2027 przez KSeF muszą przechodzić także
+              faktury z kas i drobna sprzedaż do 10 tys. zł miesięcznie, więc
+              integracja z KSeF (od 1 900 zł netto) to wydatek, który i tak Cię
+              czeka. Pierwszy proces do zautomatyzowania zamówisz od 900 zł.
+              Płacisz przed startem pracy, start ustalamy razem, także na
+              styczeń.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/ksef-integracja" className="btn-primary inline-flex">
