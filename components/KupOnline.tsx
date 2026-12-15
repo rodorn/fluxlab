@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
-import { OFERTA, brutto, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import { useEffect, useState } from "react";
+import { przedzialOdWejscia, zglosZdarzenie } from "@/lib/zdarzenie";
+import { OFERTA, brutto, etykietaKup, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import ZaufanieZakupu from "@/components/ZaufanieZakupu";
 import { DNI_PROBY } from "@/lib/stripe-opcje";
 import { zl } from "@/lib/wycena";
 
@@ -18,19 +19,63 @@ export default function KupOnline({
   const o = OFERTA[id];
   const [kupuje, setKupuje] = useState(false);
   const [blad, setBlad] = useState("");
+  const [email, setEmail] = useState("");
+  const [przerwana, setPrzerwana] = useState("");
+
+  useEffect(() => {
+    const wroc = (e: PageTransitionEvent) => {
+      if (e.persisted) setKupuje(false);
+    };
+    window.addEventListener("pageshow", wroc);
+    try {
+      setEmail(sessionStorage.getItem("fl-email") ?? "");
+      if (new URLSearchParams(location.search).get("platnosc") === "przerwana") {
+        const z = JSON.parse(sessionStorage.getItem("fl-platnosc") ?? "null");
+        if (z?.id === id && z.url && Date.now() - z.t < 23 * 3600 * 1000)
+          setPrzerwana(z.url);
+      }
+    } catch {}
+    return () => window.removeEventListener("pageshow", wroc);
+  }, [id]);
 
   async function kup() {
+    const adres = email.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(adres)) {
+      setBlad("Podaj adres e-mail, na który wyślemy potwierdzenie i fakturę.");
+      return;
+    }
     zglosZdarzenie(`kup_${id}`);
+    zglosZdarzenie(`kup_czas_${przedzialOdWejscia()}`);
     setKupuje(true);
     setBlad("");
     try {
+      const q = new URLSearchParams(location.search);
+      let ref = "";
+      try {
+        const h = new URL(document.referrer).hostname;
+        if (h && h !== location.hostname) ref = h;
+      } catch {}
+      sessionStorage.setItem("fl-email", adres);
       const r = await fetch("/api/zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ id }),
+        body: JSON.stringify({
+          id,
+          email: adres,
+          kanal: q.get("utm_source") || ref,
+          kampania: q.get("utm_campaign") || "",
+          wejscie: location.pathname,
+        }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
+      try {
+        sessionStorage.setItem(
+          "fl-platnosc",
+          JSON.stringify({ id, url: d.url, t: Date.now() }),
+        );
+      } catch {}
+      zglosZdarzenie(`checkout_wejscie_${id}`.slice(0, 40));
       window.location.href = d.url;
     } catch (e) {
       setBlad(
@@ -42,6 +87,32 @@ export default function KupOnline({
 
   return (
     <span className="flex flex-col">
+      {przerwana && (
+        <span
+          role="status"
+          className="mb-3 block rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-gray-900 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-white"
+        >
+          Płatność przerwana. Zamówienie czeka na Ciebie do 24 godzin.
+          <a
+            href={przerwana}
+            className="mt-2 block font-semibold underline underline-offset-2"
+          >
+            Wróć do płatności
+          </a>
+        </span>
+      )}
+      <label className="mb-2 block text-left text-xs text-gray-600 dark:text-gray-400">
+        Adres e-mail do potwierdzenia i faktury
+        <input
+          type="email"
+          inputMode="email"
+          autoComplete="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          placeholder="twoj@email.pl"
+          className="mt-1 block w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
+        />
+      </label>
       <button
         type="button"
         onClick={kup}
@@ -50,8 +121,7 @@ export default function KupOnline({
       >
         {kupuje
           ? "Przechodzimy do płatności…"
-          : (etykieta ??
-            `Kup online za ${zl(o.netto)}${o.miesiecznie ? "/mies." : ""} netto`)}
+          : (etykieta ?? etykietaKup(id, o))}
       </button>
       <span className="mt-2 block text-center text-xs leading-snug text-gray-600 dark:text-gray-400">
         {o.miesiecznie && (
@@ -59,8 +129,18 @@ export default function KupOnline({
             {DNI_PROBY} dni za darmo, płacisz dopiero po okresie próbnym
           </b>
         )}
-        {zl(o.netto)} netto = {zlGr(brutto(o.netto))} z VAT 23%
-        {o.miesiecznie ? " miesięcznie" : ""}. {poZaplacie(id, o)}
+        <b className="text-gray-900 dark:text-white">
+          {zlGr(brutto(o.netto))} z VAT 23%
+        </b>{" "}
+        ({zl(o.netto)} netto){o.miesiecznie ? " miesięcznie" : ""}.{" "}
+        {o.miesiecznie
+          ? "Płatność przez Stripe: karta, także Apple Pay."
+          : "Płatność przez Stripe: BLIK, karta, Apple Pay."}{" "}
+        {id === "wlamanie-diagnoza"
+          ? "Dostępów nie podajesz przy płatności, przysyłasz je po ustaleniu zakresu. "
+          : ""}
+        {poZaplacie(id, o)}
+        <ZaufanieZakupu id={id} />
       </span>
       {blad && (
         <span

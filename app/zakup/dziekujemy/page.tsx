@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import PomiarZakupu from "@/components/PomiarZakupu";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import CzyscOplacone from "@/components/CzyscOplacone";
+import KupOnline from "@/components/KupOnline";
 import { OFERTA } from "@/lib/sprzedaz";
 
 export const metadata: Metadata = {
@@ -14,6 +15,20 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
   alternates: { canonical: "/zakup/dziekujemy" },
 };
+
+const ABONAMENT_AUTO = [
+  "sprzedaz-stripe-dzien",
+  "posty-z-artykulow",
+  "transkrypcja-nagran",
+  "protokol-spotkania",
+  "formularz-zgloszenia",
+];
+const STRONA_WWW = [
+  "wizytowka-strona",
+  "landing-kampania",
+  "landing-platnosc",
+  "landing-kolejna",
+];
 
 export default async function ZakupDziekujemy({
   searchParams,
@@ -59,13 +74,64 @@ export default async function ZakupDziekujemy({
                     ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
                     : p.startsWith("lead-")
                       ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                      : "Fakturę VAT wyślemy w ciągu 1 dnia roboczego na adres e-mail podany przy płatności. W tym samym czasie odezwiemy się, żeby zacząć pracę."}
+                      : "W ciągu 1 dnia roboczego napiszemy na adres e-mail podany przy płatności: z pytaniami i listą rzeczy potrzebnych do startu (adres strony, dostępy, pliki, jeśli są potrzebne). Odpowiedz na tę wiadomość, a ruszamy z pracą. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."}
               </p>
               {o?.miesiecznie && (
                 <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
                   Masz 14 dni za darmo. Pierwsza opłata abonamentowa dopiero po
                   okresie próbnym, rezygnujesz jednym mailem.
                 </p>
+              )}
+              {o?.miesiecznie && (
+                <div className="mt-6 rounded-xl border border-gray-100 bg-gray-50 p-5 text-left dark:border-gray-700 dark:bg-gray-900">
+                  <p className="font-semibold text-gray-900 dark:text-white">
+                    Co zrobić w pierwszych 15 minutach
+                  </p>
+                  <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-gray-600 dark:text-gray-300">
+                    <li>
+                      Sprawdź skrzynkę e-mail podaną przy płatności, także
+                      folder ze spamem: tam przychodzi potwierdzenie.
+                    </li>
+                    <li>
+                      {ABONAMENT_AUTO.includes(p) || p.startsWith("lead-")
+                        ? "Otwórz wiadomość startową i wykonaj opisany w niej krok, zwykle zajmuje kilka minut."
+                        : "Odpowiedz na naszą wiadomość z listą rzeczy do startu (adres strony, dostępy), a ruszamy z pracą."}
+                    </li>
+                    <li>
+                      Rezygnujesz w dowolnym momencie jednym mailem na
+                      pawel@fluxlab.pl, przed końcem okresu próbnego bez
+                      żadnej opłaty.
+                    </li>
+                  </ol>
+                </div>
+              )}
+              {p === "wlamanie-diagnoza" && (
+                <div className="mt-6 rounded-xl border border-gray-100 bg-gray-50 p-5 text-left dark:border-gray-700 dark:bg-gray-900">
+                  <p className="font-semibold text-gray-900 dark:text-white">
+                    Następny krok: czyszczenie strony od 299 zł
+                  </p>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
+                    Gdy diagnoza potwierdzi infekcję, usuwamy backdoory i
+                    zabezpieczamy stronę.
+                  </p>
+                  <Link
+                    href="/strona-po-wlamaniu"
+                    className="btn-primary mt-3 inline-block"
+                  >
+                    Zobacz czyszczenie od 299 zł
+                  </Link>
+                </div>
+              )}
+              {STRONA_WWW.includes(p) && (
+                <div className="mt-6 rounded-xl border border-gray-100 bg-gray-50 p-5 text-left dark:border-gray-700 dark:bg-gray-900">
+                  <p className="font-semibold text-gray-900 dark:text-white">
+                    Dołóż opiekę nad stroną
+                  </p>
+                  <p className="mt-1 mb-3 text-sm text-gray-600 dark:text-gray-300">
+                    {OFERTA["opieka-300"].nazwa}. Pierwsze 14 dni za darmo.
+                  </p>
+                  <KupOnline id="opieka-300" />
+                </div>
               )}
               <Link
                 href={o?.strona ?? "/"}

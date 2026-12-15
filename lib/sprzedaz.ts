@@ -840,6 +840,14 @@ OFERTA["porownanie-seo"] = {
   pole: "Twoja domena i do 3 domen konkurentów, oddzielone spacją",
 };
 
+OFERTA["wpiecie-formularza-crm"] = {
+  nazwa: "Wpięcie formularza ze strony w Twój CRM",
+  netto: 299,
+  miesiecznie: false,
+  strona: "/integracje-api",
+  pole: "Adres strony z formularzem i nazwa Twojego CRM",
+};
+
 export const brutto = (netto: number) => Math.round(netto * 123) / 100;
 
 export const zlGr = (kwota: number) =>
@@ -867,3 +875,45 @@ export function poZaplacie(id: string, o: Oferta): string {
     return "Usługa uruchamia się sama, w kilka minut dostajesz mail startowy.";
   return "Dostajesz potwierdzenie mailem, a w 1 dzień roboczy odzywamy się, żeby zacząć pracę.";
 }
+
+const PRZYCISK: Record<string, string> = {
+  "wlamanie-diagnoza": "Zamów diagnozę",
+  "pogotowie-diagnoza": "Zamów diagnozę",
+  "chatbot-audyt": "Zamów audyt chatbota",
+  "marze-audyt": "Zamów audyt marż",
+  "asystent-audyt": "Zamów audyt asystenta AI",
+  "firma-raport": "Zamów raport o firmie",
+  "wcag-raport": "Zamów raport dostępności",
+  "omnibus-sklep": "Zamów raport Omnibus",
+  "umowa-streszczenie": "Zamów streszczenie umowy",
+  "umowa-porownanie": "Zamów porównanie umów",
+  "tax-ai": "Zamów odpowiedź podatkową",
+  "tlumaczenie-strony": "Zamów tłumaczenie strony",
+  "cookies-skan": "Zamów politykę cookies",
+  "regulamin-ankieta": "Zamów regulamin sklepu",
+  "crm-pakiet": "Zamów pakiet CRM",
+  "spf-dkim-dmarc": "Zamów instrukcję poczty",
+  "polityka-hasel": "Zamów politykę haseł",
+};
+
+/** Domyślny napis przycisku zakupu: efekt zamiast „Kup online”. */
+export function etykietaKup(id: string, o: Oferta): string {
+  const cena = `${zl(o.netto)}${o.miesiecznie ? "/mies." : ""} netto`;
+  if (o.miesiecznie) return `Zacznij 14 dni za darmo, potem ${cena}`;
+  return `${PRZYCISK[id] ?? "Zamów online"} za ${cena}`;
+}
+
+/** Jedna powiązana pozycja pokazywana w koszyku obok wybranej. */
+export const POWIAZANE: Record<string, string> = {
+  "lead-czat": "asystent-audyt",
+  "wlamanie-diagnoza": "kopia-wp",
+  "wp-wtyczki": "kopia-wp",
+  "kopia-wp": "wp-wtyczki",
+  "marze-audyt": "marze-rachunek",
+  "dns-pilnowanie": "spf-dkim-dmarc",
+  "domeny-pilnowanie": "dns-pilnowanie",
+  "cookies-skan": "baner-cookies",
+  "baner-cookies": "cookies-skan",
+  "lead-formularz": "lead-odpowiedz",
+  "lead-odpowiedz": "lead-opinia",
+};

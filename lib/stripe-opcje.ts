@@ -18,6 +18,6 @@ export function opcjeCheckout(
     "custom_text[after_submit][message]",
     `${zaCoPlaci} Fakturę VAT wystawimy na dane podane w tym formularzu.`,
   );
-  p.set("expires_at", String(Math.floor(Date.now() / 1000) + 3600));
+  p.set("expires_at", String(Math.floor(Date.now() / 1000) + 24 * 3600 - 300));
   p.set("after_expiration[recovery][enabled]", "true");
 }

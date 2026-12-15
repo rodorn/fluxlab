@@ -34,17 +34,19 @@ export async function POST(req: Request) {
   const p = new URLSearchParams({
     mode: miesiecznie ? "subscription" : "payment",
     locale: "pl",
-    billing_address_collection: "required",
+    billing_address_collection: "auto",
     "tax_id_collection[enabled]": "true",
-    "phone_number_collection[enabled]": "true",
     success_url:
       !koszyk && oferty[0].dostep
         ? `https://fluxlab.pl${oferty[0].dostep}?sesja={CHECKOUT_SESSION_ID}`
         : !koszyk && oferty[0].wgraj
           ? `https://fluxlab.pl/wgraj-umowe?p=${id}&sesja={CHECKOUT_SESSION_ID}`
           : `https://fluxlab.pl/zakup/dziekujemy?p=${id}&sesja={CHECKOUT_SESSION_ID}`,
-    cancel_url: `https://fluxlab.pl${koszyk ? "/koszyk" : oferty[0].strona}`,
+    cancel_url: `https://fluxlab.pl${koszyk ? "/koszyk" : `${oferty[0].strona}?platnosc=przerwana`}`,
   });
+  const email = typeof dane.email === "string" ? dane.email.trim() : "";
+  if (/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/.test(email))
+    p.set("customer_email", email);
   oferty.forEach((o, i) => {
     const l = `line_items[${i}]`;
     p.set(`${l}[quantity]`, "1");
@@ -83,10 +85,21 @@ export async function POST(req: Request) {
       ? "Po płatności odezwiemy się w sprawie każdej pozycji z zamówienia."
       : poZaplacie(id, oferty[0]),
   );
+  const test = dane.test === true;
   const meta: Record<string, string> = {
     produkt: ids.join(","),
-    zrodlo: koszyk ? "koszyk" : "strona",
+    zrodlo: test ? "test" : koszyk ? "koszyk" : "strona",
   };
+  if (test) meta.test = "1";
+  const krotki = (v: unknown) =>
+    typeof v === "string" ? v.replace(/[\r\n]+/g, " ").trim().slice(0, 120) : "";
+  const pochodzenie: Record<string, unknown> = {
+    kanal: dane.kanal,
+    kampania: dane.kampania,
+    wejscie: dane.wejscie,
+  };
+  for (const [k, v] of Object.entries(pochodzenie))
+    if (krotki(v)) meta[k] = krotki(v);
   if (koszyk) meta.regulamin = new Date().toISOString();
   const cel = miesiecznie ? "subscription_data" : "payment_intent_data";
   for (const [k, v] of Object.entries(meta)) {

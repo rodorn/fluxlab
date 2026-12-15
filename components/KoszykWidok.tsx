@@ -3,8 +3,8 @@
 import Link from "next/link";
 import SkadWiesz from "@/components/SkadWiesz";
 import { useState } from "react";
-import { usun, useKoszyk, type PozycjaKoszyka } from "@/lib/koszyk";
-import { OFERTA, brutto, zlGr } from "@/lib/sprzedaz";
+import { dodaj, usun, useKoszyk, type PozycjaKoszyka } from "@/lib/koszyk";
+import { OFERTA, POWIAZANE, brutto, zlGr } from "@/lib/sprzedaz";
 import { zl } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -30,6 +30,11 @@ export default function KoszykWidok() {
   const platna = (p: PozycjaKoszyka) => !!p.oferta && !!OFERTA[p.oferta];
   const platne = koszyk.filter(platna);
   const reszta = koszyk.filter((p) => !platna(p));
+  const wKoszyku = new Set(platne.map((p) => p.oferta));
+  const powiazanyId = platne
+    .map((p) => POWIAZANE[p.oferta!])
+    .find((k) => k && OFERTA[k] && !wKoszyku.has(k));
+  const powiazany = powiazanyId ? OFERTA[powiazanyId] : undefined;
   const suma = (mies: boolean) =>
     platne.reduce(
       (s, p) =>
@@ -193,6 +198,36 @@ export default function KoszykWidok() {
               </section>
             );
           })}
+          {powiazany && powiazanyId && (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-gray-200 p-4 dark:border-gray-700">
+              <div className="text-sm">
+                <p className="font-semibold text-gray-900 dark:text-white">
+                  Pasuje do zestawu: {powiazany.nazwa}
+                </p>
+                <p className="text-gray-600 dark:text-gray-400">
+                  {zl(powiazany.netto)}
+                  {powiazany.miesiecznie ? "/mies." : ""} netto
+                </p>
+              </div>
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={() => {
+                  zglosZdarzenie(`koszyk_powiazany_${powiazanyId}`.slice(0, 40));
+                  dodaj({
+                    id: `powiazany:${powiazanyId}`,
+                    nazwa: powiazany.nazwa,
+                    cena: `${zl(powiazany.netto)}${powiazany.miesiecznie ? "/mies." : ""} netto`,
+                    href: powiazany.strona,
+                    rodzaj: powiazany.miesiecznie ? "abonament" : "usluga",
+                    oferta: powiazanyId,
+                  });
+                }}
+              >
+                Dodaj do koszyka
+              </button>
+            </div>
+          )}
           <p className="text-sm text-gray-600 dark:text-gray-400">
             {reszta.length > 0 &&
               "Przy pozycjach do wyceny podajemy najniższe pakiety netto z cennika, ostateczną kwotę po przejrzeniu zestawu. "}
