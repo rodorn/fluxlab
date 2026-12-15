@@ -33,7 +33,7 @@ export function konwersjaAds(rodzaj: keyof typeof ADS_ETYKIETY): void {
 
 /** Etykieta konwersji „zakup” z konta Google Ads. Pusta, dopóki w koncie nie
  *  powstanie akcja konwersji: z pustą etykietą nic nie jest wysyłane. */
-const ETYKIETA_ZAKUP_ADS: string = "";
+const ETYKIETA_ZAKUP_ADS: string = "RWfuCNi2-cwdEOnDk4NF";
 
 export function konwersjaZakupuAds(wartosc: number, idTransakcji: string): void {
   if (!ADS_ID || !ETYKIETA_ZAKUP_ADS) return;
