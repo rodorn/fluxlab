@@ -14,6 +14,9 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import FaqOtwieracz from "@/components/FaqOtwieracz";
 import KupOnline from "@/components/KupOnline";
 import DlaZakupow from "@/components/DlaZakupow";
+import KtoICzego from "@/components/KtoICzego";
+import { OFERTA, brutto, etykietaKup, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import { zl } from "@/lib/wycena";
 
 export interface Tier {
   name: string;
@@ -36,7 +39,7 @@ export interface Tier {
 
 export interface ProductLandingProps {
   /** Krótki formularz w hero widoczny dla każdego, nie tylko dla wejść z reklamy. */
-  krotkiZawsze?: { naglowek: string; opis: string; przycisk: string; kanal?: boolean };
+  krotkiZawsze?: { naglowek: string; opis: string; przycisk: string; kanal?: boolean; bezTelefonu?: boolean };
   /** Formularz „oddzwońcie”: jedno pole Telefon i nieobowiązkowy wybór. */
   krotkiTelefon?: { naglowek: string; przycisk: string; pytanie: string; opcje: string[] };
   /** H1 tylko dla ruchu z reklam (organiczny dostaje `h1`). */
@@ -61,6 +64,8 @@ export interface ProductLandingProps {
   lead: string;
   /** Krótki odnośnik pod opisem w nagłówku, widoczny bez rozwijania sekcji. */
   podLeadem?: ReactNode;
+  /** Telefon: pierwszy ekran bez długiego leada i odnośników pod nim (tytuł, cena, przycisk). */
+  krotkiPierwszyEkranTel?: boolean;
   /** Krótkie punkty pod leadem, widoczne także dla wejść z reklamy. */
   punktyHero?: string[];
   /** Bez krótkiego formularza w hero: wejście z reklamy zaczyna od narzędzia. */
@@ -83,6 +88,8 @@ export interface ProductLandingProps {
   poFormularzu?: ReactNode;
   /** Linijka pod kartami cennika, na przykład odnośnik do pełnego cennika produktu. */
   poCenniku?: ReactNode;
+  /** Narzędzie tuż pod pierwszym ekranem także na stronie usługi. */
+  narzedzieWyzej?: boolean;
   formHeading: string;
   formIntro: string;
   submitLabel: string;
@@ -168,8 +175,42 @@ function zSzeryfem(h1: string) {
 export default function ProductLanding(p: ProductLandingProps) {
   const typ = p.typ ?? (p.tool ? "narzedzie" : "usluga");
   const etykietaTypu = typ === "narzedzie" ? "Narzędzie" : "Usługa";
-  const narzedzieNajpierw = Boolean(p.tool) && typ === "narzedzie";
+  const narzedzieNajpierw = Boolean(p.tool) && (typ === "narzedzie" || Boolean(p.narzedzieWyzej));
   const obok = p.pricing.length === 1 && Boolean(p.tool) && !narzedzieNajpierw;
+  // Strona z płatnością online: Kup w nagłówku, w pierwszym ekranie, po FAQ i na końcu.
+  const poziomyKup = p.pricing.filter((t) => t.kup && OFERTA[t.kup]);
+  const kupId = poziomyKup[0]?.kup;
+  const kupNetto = poziomyKup.length ? Math.min(...poziomyKup.map((t) => OFERTA[t.kup!].netto)) : 0;
+  const kupWiele = poziomyKup.length > 1;
+  const kupEtykieta = kupId
+    ? kupWiele
+      ? `Kup od ${zl(kupNetto)} netto`
+      : etykietaKup(kupId, OFERTA[kupId])
+    : "";
+  // `wprost`: przycisk płatności z polem e-mail (tylko jedna oferta); inaczej
+  // przycisk przewija do cennika, gdzie klient wybiera i płaci.
+  const przyciskKup = (klasa = "btn-primary", wprost = false) =>
+    kupId &&
+    (wprost && !kupWiele ? (
+      <KupOnline id={kupId} className={klasa} />
+    ) : (
+      <a href="#cennik" className={klasa}>
+        {kupEtykieta}
+      </a>
+    ));
+  const faq = kupId
+    ? [
+        ...p.faq,
+        {
+          q: "Czy dostanę fakturę?",
+          a: "Tak. W formularzu płatności podajesz dane do faktury, a fakturę VAT wystawiamy na te dane.",
+        },
+        {
+          q: "Ile to trwa i co dostaję po płatności?",
+          a: poZaplacie(kupId, OFERTA[kupId]),
+        },
+      ].filter((f, i, t) => t.findIndex((x) => x.q === f.q) === i)
+    : p.faq;
   const narzedzie = p.tool && (
     <div
       id="narzedzie"
@@ -181,7 +222,7 @@ export default function ProductLanding(p: ProductLandingProps) {
   );
   return (
     <>
-      <Header />
+      <Header kup={kupId ? `Kup od ${zl(kupNetto)}` : undefined} />
       <main>
         <Breadcrumbs items={[{ label: p.breadcrumb }]} href={`/${p.slug}`} />
 
@@ -198,7 +239,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                 zSzeryfem(p.h1)
               )}
             </h1>
-            <p {...(p.cenyReklama ? { "data-poza-reklama": "" } : {})} className="mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug">
+            <p {...(p.cenyReklama ? { "data-poza-reklama": "" } : {})} className={`mt-5 text-lg text-gray-600 dark:text-gray-300 [html[data-reklama]_&]:mt-3 [html[data-reklama]_&]:text-base [html[data-reklama]_&]:leading-snug${p.krotkiPierwszyEkranTel ? " max-md:hidden" : ""}`}>
               {p.lead}
             </p>
             {p.punktyHero && (
@@ -212,7 +253,7 @@ export default function ProductLanding(p: ProductLandingProps) {
               </ul>
             )}
             {p.podLeadem && (
-              <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">{p.podLeadem}</p>
+              <p data-poza-reklama="" className={`mt-3 text-sm text-gray-600 dark:text-gray-300${p.krotkiPierwszyEkranTel ? " max-md:hidden" : ""}`}>{p.podLeadem}</p>
             )}
             {(p.cena ?? cenaOd(p.pricing)) && (
               <p
@@ -226,9 +267,18 @@ export default function ProductLanding(p: ProductLandingProps) {
                 stronie usługi zamówienie, a narzędzie stoi pod cennikiem. */}
             {!p.bezPrzyciskowHero && (
             <div data-poza-reklama="" className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-              <a href={narzedzieNajpierw ? "#narzedzie" : "#zamow"} className="btn-primary">
-                {narzedzieNajpierw ? p.ctaLabel : p.ctaZamow ?? "Napisz do nas"}
-              </a>
+              {kupId && !narzedzieNajpierw ? (
+                <div className="max-w-sm">{przyciskKup("btn-primary w-full text-center")}</div>
+              ) : (
+                <a href={narzedzieNajpierw ? "#narzedzie" : "#zamow"} className="btn-primary">
+                  {narzedzieNajpierw ? p.ctaLabel : p.ctaZamow ?? "Napisz do nas"}
+                </a>
+              )}
+              {kupId && !narzedzieNajpierw && !p.tool && (
+                <a href="#zamow" className="text-sm font-semibold text-accent hover:underline">
+                  {p.ctaZamow ?? "Napisz do nas"} ↓
+                </a>
+              )}
               {p.tool && (
                 <a
                   href={narzedzieNajpierw ? "#zamow" : "#narzedzie"}
@@ -258,7 +308,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                 </a>
               </div>
             )}
-            {!p.bezKrotkiego && (
+            {!p.bezKrotkiego && !(kupId && !p.krotkiZawsze && !p.krotkiTelefon) && (
             <FormularzKrotki
               formId={`krotki_${p.formId}`}
               {...(p.krotkiTelefon
@@ -275,9 +325,11 @@ export default function ProductLanding(p: ProductLandingProps) {
                       opisPlaceholder: p.krotkiZawsze.opis,
                       przycisk: p.krotkiZawsze.przycisk,
                       kanal: p.krotkiZawsze.kanal,
+                      bezTelefonu: p.krotkiZawsze.bezTelefonu,
                       opisOpcjonalny: p.krotkiZawsze.kanal,
                     }
                   : {})}
+              opcjeOpisu={p.opisFormularza?.podpowiedzi}
             />
             )}
             {p.krotkiTelefon && (
@@ -311,7 +363,30 @@ export default function ProductLanding(p: ProductLandingProps) {
             </div>
           )}
 
-          <div id="cennik" className="mt-16 scroll-mt-20">
+          {kupId && poziomyKup[0].features.length > 0 && (
+            <section aria-labelledby="co-zyskujesz" className="mx-auto mt-16 max-w-4xl">
+              <h2 id="co-zyskujesz" className="h2-sekcji text-center">
+                Co zyskujesz
+              </h2>
+              <div className="mt-6 grid gap-4 md:grid-cols-3">
+                {poziomyKup[0].features.slice(0, 3).map((f) => (
+                  <div
+                    key={f}
+                    className="rounded-2xl border border-gray-200/80 bg-white/60 p-5 text-sm leading-snug text-gray-800 dark:border-gray-800/80 dark:bg-gray-900/40 dark:text-gray-200"
+                  >
+                    <span aria-hidden className="mb-2 block text-accent">✓</span>
+                    {f}
+                  </div>
+                ))}
+              </div>
+              <p className="mt-5 text-center text-sm text-gray-700 dark:text-gray-300">
+                <b className="text-2xl text-gray-900 dark:text-white">{zl(kupNetto)}</b>{" "}
+                netto, {zlGr(brutto(kupNetto))} z VAT 23%. {poZaplacie(kupId, OFERTA[kupId])}
+              </p>
+            </section>
+          )}
+
+          <div id="cennik" {...(kupId ? { "data-pasek": kupEtykieta } : {})} className="mt-16 scroll-mt-20">
             <h2 className="h2-sekcji text-center">{p.pricing.length === 1 ? "Cena" : "Cennik"}</h2>
             <div
               className={`mt-8 grid gap-6 ${obok ? "lg:grid-cols-[24rem_minmax(0,1fr)] lg:items-start" : p.pricing.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-2"} ${p.pricing.length === 3 ? "lg:grid-cols-3" : ""}`}
@@ -391,8 +466,11 @@ export default function ProductLanding(p: ProductLandingProps) {
                   {t.kup ? (
                     <div className="mt-6 flex flex-col gap-2">
                       <KupOnline id={t.kup} className="btn-primary w-full text-center" />
-                      <a href={t.href ?? "#zamow"} className="btn-secondary w-full text-center">
-                        Najpierw zapytaj
+                      <a
+                        href={`mailto:pawel@fluxlab.pl?subject=${encodeURIComponent(`Pytanie o ${OFERTA[t.kup].nazwa}`)}`}
+                        className="btn-secondary w-full text-center"
+                      >
+                        Najpierw zapytaj mailem
                       </a>
                     </div>
                   ) : (
@@ -458,12 +536,13 @@ export default function ProductLanding(p: ProductLandingProps) {
           )}
           </details>
 
-          <DlaZakupow className="mt-16" harmonogram={p.harmonogram} />
+          <DlaZakupow className="mt-16" harmonogram={p.harmonogram} kup={kupId} />
+          <KtoICzego className="mt-6" />
 
           <div className="mt-16 mx-auto max-w-3xl">
             <h2 className="h2-sekcji text-center">Pytania i odpowiedzi</h2>
             <div className="mt-6 space-y-4">
-              {p.faq.map((item) => (
+              {faq.map((item) => (
                 <details
                   key={item.q}
                   id={kotwica(item.q)}
@@ -479,6 +558,9 @@ export default function ProductLanding(p: ProductLandingProps) {
               ))}
             </div>
             <FaqOtwieracz />
+            {kupId && (
+              <div className="mx-auto mt-8 max-w-sm">{przyciskKup("btn-primary w-full text-center")}</div>
+            )}
           </div>
 
           <RelatedProducts slug={p.slug} />
@@ -495,6 +577,13 @@ export default function ProductLanding(p: ProductLandingProps) {
             />
             {p.poFormularzu && <div className="mt-8">{p.poFormularzu}</div>}
           </div>
+
+          {kupId && (
+            <section aria-label="Kup online" className="mx-auto mt-16 max-w-md text-center">
+              <h2 className="h2-sekcji">Gotowe na zakup?</h2>
+              <div className="mt-6">{przyciskKup("btn-primary btn-lg w-full text-center", true)}</div>
+            </section>
+          )}
         </section>
       </main>
 
@@ -521,7 +610,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            mainEntity: p.faq.map((f) => ({
+            mainEntity: faq.map((f) => ({
               "@type": "Question",
               name: f.q,
               url: `https://fluxlab.pl/${p.slug}#${kotwica(f.q)}`,
@@ -531,7 +620,7 @@ export default function ProductLanding(p: ProductLandingProps) {
         }}
       />
 
-      <Footer />
+      <Footer bezCta={Boolean(kupId)} />
     </>
   );
 }

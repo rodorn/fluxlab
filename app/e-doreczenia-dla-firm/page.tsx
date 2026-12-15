@@ -122,9 +122,9 @@ export default function EDoreczeniaDlaFirm() {
       ]}
       formId="e-doreczenia-firmy"
       formHeading="Bezpłatna diagnoza"
-      formIntro="Napisz, jakiego systemu używa Twoja firma, i podaj telefon. Oddzwonimy i ustalimy, czy konektor ma sens."
+      formIntro="Napisz, jakiego systemu używa Twoja firma, i podaj kontakt. Odpiszemy i ustalimy, czy konektor ma sens."
       submitLabel="Umów bezpłatną diagnozę"
-      microCopy="Oddzwonimy w dni robocze. Bez zobowiązań."
+      microCopy="Odpiszemy codziennie w godz. 11–24. Bez zobowiązań."
       poleFormularza={{
         etykieta: "Ile pism miesięcznie",
         placeholder: "np. 2000, w przybliżeniu",

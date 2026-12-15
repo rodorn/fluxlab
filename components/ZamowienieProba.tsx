@@ -263,14 +263,6 @@ export default function ZamowienieProba({
         </p>
       )}
       <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
-        Wolisz zadzwonić sam?{" "}
-        <a
-          href="tel:+48665466565"
-          className="font-semibold text-accent underline underline-offset-2"
-        >
-          665 466 565
-        </a>
-        .{" "}
         <Link href="/regulamin" className="underline hover:text-accent">
           Regulamin
         </Link>

@@ -40,10 +40,25 @@ export default function TabelaCennika() {
 
   return (
     <div>
-      <p className="mb-2 text-right text-xs text-gray-500 dark:text-gray-400 md:hidden" aria-hidden="true">
-        Przesuń tabelę w bok →
-      </p>
-      <div tabIndex={0} role="region" aria-label="Porównanie pakietów" className="overflow-x-auto overscroll-x-contain border-y border-gray-300 dark:border-gray-600 [-webkit-overflow-scrolling:touch]">
+      <ul className="grid gap-4 md:hidden">
+        {RODZAJE.map((r, i) => (
+          <li key={r.id} className="rounded-xl border border-gray-300 p-4 dark:border-gray-600">
+            <p className="text-base font-semibold text-gray-900 dark:text-white">{r.nazwa}</p>
+            <dl className="mt-3 grid gap-3">
+              {wiersze.map((w) => (
+                <div key={w.nazwa}>
+                  <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gray-500 dark:text-gray-400">{w.nazwa}</dt>
+                  <dd className={w.duze ? "text-2xl font-semibold tracking-tight text-accent" : "text-sm leading-relaxed text-gray-700 dark:text-gray-300"}>
+                    {w.wartosc(i)}
+                    {w.przyklad && <span className="mt-1 block text-xs text-gray-500 dark:text-gray-400">{w.przyklad(i)}</span>}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ul>
+      <div tabIndex={0} role="region" aria-label="Porównanie pakietów" className="max-md:hidden overflow-x-auto overscroll-x-contain border-y border-gray-300 dark:border-gray-600 [-webkit-overflow-scrolling:touch]">
         <table className="w-full min-w-[48rem] border-collapse text-sm text-gray-900 dark:text-gray-100 [font-variant-numeric:tabular-nums]">
           <caption className="sr-only">
             Porównanie pakietów stron WWW: cena netto, liczba podstron, czas realizacji, zakres i płatność.

@@ -147,7 +147,13 @@ export default function KupOnline({
           role="alert"
           className="mt-2 text-sm text-red-600 dark:text-red-400"
         >
-          {blad}
+          {blad}{" "}
+          <a
+            href={`mailto:pawel@fluxlab.pl?subject=${encodeURIComponent(`Zamówienie: ${o.nazwa}`)}&body=${encodeURIComponent(`Dzień dobry, chcę zamówić: ${o.nazwa}. Płatność online nie zadziałała, proszę o link do zakupu.`)}`}
+            className="font-semibold underline underline-offset-2"
+          >
+            Napisz do nas: {o.nazwa}
+          </a>
         </span>
       )}
     </span>

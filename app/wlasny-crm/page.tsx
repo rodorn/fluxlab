@@ -27,11 +27,12 @@ export default function WlasnyCrm() {
     <ProductLanding
       slug="wlasny-crm"
       typ="usluga"
+      narzedzieWyzej
       tool={
         <>
+          <KonfiguratorCrm />
           <div data-poza-reklama="">
             <KalkulatorLeadow />
-            <KonfiguratorCrm />
           </div>
           <div className="mt-16">
             <PodgladCrm />
@@ -44,11 +45,13 @@ export default function WlasnyCrm() {
         opis: "Czego potrzebujesz?",
         przycisk: "Wyślij, odpiszemy z ceną",
         kanal: true,
+        bezTelefonu: true,
       }}
       breadcrumb="Własny CRM"
       eyebrow="FluxCRM"
       h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
       start1zl
+      krotkiPierwszyEkranTel
       linkPodFormularzem={{ href: "#podglad-crm", tekst: "Zobacz panel FluxCRM na żywo ↓" }}
       punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
       lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
@@ -61,9 +64,17 @@ export default function WlasnyCrm() {
           >
             Umów 30 minut demo FluxCRM
           </Link>
+          {" "}
+          Potrzebujesz tylko formularza wpiętego w CRM?{" "}
+          <Link
+            href="/pakiet-formularz-crm-mail"
+            className="font-semibold text-accent hover:underline"
+          >
+            Pakiet za 1 200 zł, 5 dni
+          </Link>
         </>
       }
-      ctaLabel="Policz, ile kosztują cię gubione leady"
+      ctaLabel="Policz abonament dla swojego zespołu"
       checks={[
         {
           title: "Żaden lead nie ginie",

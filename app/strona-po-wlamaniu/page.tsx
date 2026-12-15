@@ -97,6 +97,10 @@ export default function Page() {
       formHeading="Zgłoś zhakowaną stronę"
       formIntro="Podaj adres strony, hosting i napisz, co się dzieje."
       submitLabel="Zgłoś włamanie"
+      opisFormularza={{
+        podpowiedzi: ["Zhakowana strona", "Spam w wynikach Google", "Wirus lub przekierowania", "Ostrzeżenie w przeglądarce", "Nie wiem, co się dzieje"],
+        placeholder: "Jedno zdanie, np. „po włamaniu w Google wyskakują obce linki”",
+      }}
       microCopy="Dostępy przysyłasz po ustaleniu zakresu."
       serviceName="Czyszczenie strony po włamaniu"
       serviceDesc="Usuwanie infekcji z WordPressa i WooCommerce: porównanie plików z oryginałami, skan bazy, raport wejścia i zabezpieczenie. Diagnoza 49 zł, czyszczenie od 299 zł."

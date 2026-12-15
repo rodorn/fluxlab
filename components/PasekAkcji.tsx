@@ -48,6 +48,7 @@ export default function PasekAkcji() {
       (document.documentElement.hasAttribute("data-reklama")
         ? document.querySelector<HTMLElement>('form[id^="krotki-"]')
         : null) ??
+      document.querySelector<HTMLElement>("#cennik[data-pasek]") ??
       document.querySelector<HTMLElement>("#kontakt, #zamow, #diagnoza") ??
       document
         .querySelector("form input[name=website]")

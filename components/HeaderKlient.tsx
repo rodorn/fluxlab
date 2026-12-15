@@ -8,6 +8,7 @@ import Wyszukiwarka from "./Wyszukiwarka";
 import MenuDesktop from "./MenuDesktop";
 import LicznikKoszyka from "./LicznikKoszyka";
 import type { LinkMenu, PozycjaMenu } from "@/lib/menu";
+import { useSciezka } from "@/lib/use-sciezka";
 
 /** Na telefonie w kategorii pokazujemy tylko 5 linków, po kolei z każdej
  *  kolumny, bo pełna lista przytłaczała. Resztę daje „Zobacz wszystko”.
@@ -100,10 +101,14 @@ function Strzalka({ otwarte }: { otwarte: boolean }) {
 export default function HeaderKlient({
   menu,
   opisy,
+  kup,
 }: {
   menu: PozycjaMenu[];
   opisy: Record<string, string>;
+  /** Strona produktu z płatnością online: przycisk „Kup” zamiast telefonu i wyceny. */
+  kup?: string;
 }) {
+  const bezTelefonu = useSciezka() === "/wlasny-crm";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [mobGrupa, setMobGrupa] = useState<string | null>(null);
@@ -231,6 +236,7 @@ export default function HeaderKlient({
           </button>
           <ThemeToggle />
           <LicznikKoszyka />
+          {!kup && !bezTelefonu && (
           <a
             href="tel:+48665466565"
             aria-label="Zadzwoń: 665 466 565"
@@ -239,6 +245,7 @@ export default function HeaderKlient({
             {IKONA_TELEFONU}
             <span className="hidden min-[1600px]:inline">665 466 565</span>
           </a>
+          )}
           <a
             href="https://wa.me/48665466565"
             target="_blank"
@@ -248,13 +255,24 @@ export default function HeaderKlient({
           >
             {IKONA_WHATSAPP}
           </a>
-          <Link href="/kontakt" className="btn-primary">
-            Bezpłatna wycena
-          </Link>
+          {kup ? (
+            <a href="#cennik" className="btn-primary whitespace-nowrap">
+              {kup}
+            </a>
+          ) : (
+            <Link href="/kontakt" className="btn-primary">
+              Bezpłatna wycena
+            </Link>
+          )}
         </div>
 
         {/* Mobile */}
         <div className="xl:hidden flex items-center gap-1">
+          {kup ? (
+            <a href="#cennik" className="btn-primary whitespace-nowrap px-3 py-1.5 text-sm">
+              Kup
+            </a>
+          ) : bezTelefonu ? null : (
           <a
             href="tel:+48665466565"
             aria-label="Zadzwoń: 665 466 565"
@@ -262,6 +280,7 @@ export default function HeaderKlient({
           >
             {IKONA_TELEFONU}
           </a>
+          )}
           <a
             href="https://wa.me/48665466565"
             target="_blank"

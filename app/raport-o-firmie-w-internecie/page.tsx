@@ -30,7 +30,7 @@ export default function Page() {
       breadcrumb="Raport o firmie w internecie"
       eyebrow="Kontrola techniczna"
       typ="usluga"
-      h1="Raport PDF o stronie i poczcie firmy: co działa, co poprawić"
+      h1="Co w internecie działa dla Twojej firmy, a co poprawić? Raport PDF o stronie i poczcie"
       lead="Płacisz kartą, wpisujesz adres strony firmy i w kilka minut dostajesz mailem raport w PDF. Sprawdzamy domenę, certyfikat, widoczność w wyszukiwarce, dostęp dla robotów AI oraz zabezpieczenie poczty."
       ctaLabel="Zamów raport"
       ctaNote="29 zł netto, jednorazowo, bez umowy"

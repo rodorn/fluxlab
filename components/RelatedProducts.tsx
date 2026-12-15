@@ -17,10 +17,15 @@ export default function RelatedProducts({ slug }: { slug: string }) {
     (x) => x.category === current.category && x.href !== current.href,
   );
   if (tejSamejKategorii.length > 0) {
-    const wKategorii = PRODUCTS.filter(
-      (x) => x.category === current.category,
-    ).findIndex((x) => x.href === current.href);
-    related.push(tejSamejKategorii[wKategorii % tejSamejKategorii.length]);
+    // Do trzech produktów z tej samej kategorii (kolejne po bieżącym), dopiero
+    // reszta z obrotu po liście: kupujący widzi pokrewne rozwiązania, nie
+    // przypadkowe usługi z innej półki cenowej.
+    const wKategorii = PRODUCTS.filter((x) => x.category === current.category);
+    const start = wKategorii.findIndex((x) => x.href === current.href);
+    for (let i = 1; i < wKategorii.length && related.length < 3; i++) {
+      const k = wKategorii[(start + i) % wKategorii.length];
+      if (k.href !== current.href && !related.some((r) => r.href === k.href)) related.push(k);
+    }
   }
 
   for (let i = 1; related.length < 3 && i <= PRODUCTS.length; i++) {

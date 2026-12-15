@@ -1,3 +1,7 @@
+import { OFERTA, brutto, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import { DNI_PROBY } from "@/lib/stripe-opcje";
+import { zl } from "@/lib/wycena";
+
 const PUNKTY = [
   [
     "Płatność",
@@ -17,7 +21,36 @@ const PUNKTY = [
   ],
 ];
 
-export default function DlaZakupow({ className = "", harmonogram }: { className?: string; harmonogram?: string }) {
+/** Punkty dla strony z płatnością online: kwota, faktura i to, co dzieje się po zapłacie. */
+function punktyKup(id: string) {
+  const o = OFERTA[id];
+  const proba = o.miesiecznie
+    ? ` Pierwsze ${DNI_PROBY} dni za darmo, rezygnujesz jednym mailem.`
+    : "";
+  return PUNKTY.map(([t, tekst]) => {
+    if (t === "Płatność")
+      return [
+        t,
+        `${zl(o.netto)}${o.miesiecznie ? " miesięcznie" : ""} netto, czyli ${zlGr(brutto(o.netto))} z VAT 23%. Płacisz online przez Stripe, a fakturę VAT wystawiamy na dane podane w formularzu płatności.${proba}`,
+      ];
+    if (t === "Umowa i zakres")
+      return [t, "Zakres to dokładnie to, co jest w cenniku wyżej. Cena się nie zmienia, nie rozliczamy godzin."];
+    if (t === "Harmonogram i odbiór")
+      return [t, `${poZaplacie(id, o)}`];
+    return [t, tekst];
+  });
+}
+
+export default function DlaZakupow({
+  className = "",
+  harmonogram,
+  kup,
+}: {
+  className?: string;
+  harmonogram?: string;
+  kup?: string;
+}) {
+  const punkty = kup && OFERTA[kup] ? punktyKup(kup) : PUNKTY;
   return (
     <section aria-labelledby="dla-zakupow" className={className}>
       <div className="rounded-2xl bg-gray-50 p-6 dark:bg-white/5">
@@ -25,7 +58,7 @@ export default function DlaZakupow({ className = "", harmonogram }: { className?
           Dla księgowości i działu zakupów
         </h2>
         <dl className="mt-4 grid gap-4 sm:grid-cols-2">
-          {PUNKTY.map(([t, o0]) => {
+          {punkty.map(([t, o0]) => {
             const o = t === "Harmonogram i odbiór" && harmonogram ? harmonogram : o0;
             return (
             <div key={t}>

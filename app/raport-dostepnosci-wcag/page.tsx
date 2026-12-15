@@ -30,7 +30,7 @@ export default function Page() {
       breadcrumb="Raport dostępności WCAG"
       eyebrow="Dostępność strony"
       typ="usluga"
-      h1="Raport dostępności strony według WCAG: lista błędów do poprawy"
+      h1="Czy Twoja strona spełnia wymogi WCAG? Raport z listą błędów do poprawy"
       lead="Płacisz kartą, wpisujesz adres strony i w kilka minut dostajesz mailem raport. Otwieramy stronę w przeglądarce i sprawdzamy ją narzędziem axe pod kątem WCAG 2.2 AA, czyli standardu, do którego odwołuje się europejska ustawa o dostępności."
       ctaLabel="Zamów raport"
       ctaNote="49 zł netto, jednorazowo, bez umowy"
