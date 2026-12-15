@@ -760,6 +760,10 @@ export default function AudytCheck({ sklep = false }: { sklep?: boolean } = {}) 
         <input
           type="text"
           inputMode="url"
+          autoCapitalize="none"
+          autoComplete="url"
+          autoCorrect="off"
+          spellCheck={false}
           required
           value={domena}
           onChange={(e) => setDomena(e.target.value)}

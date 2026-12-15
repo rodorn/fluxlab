@@ -24,7 +24,7 @@ const SYSTEMY = [
 const KROKI = [
   {
     t: "Rozpoznanie, 0 zł, odpowiedź w godz. 11–24",
-    d: "Opisujesz, w czym fakturujesz. W godzinę odpisujemy, czy system da się spiąć, czym i za ile. Gdy wystarczy gotowy program, mówimy to wprost.",
+    d: "Opisujesz, w czym fakturujesz. Odpisujemy, czy system da się spiąć, czym i za ile. Gdy wystarczy gotowy program, mówimy to wprost.",
   },
   {
     t: "Wdrożenie, do 5 dni roboczych",

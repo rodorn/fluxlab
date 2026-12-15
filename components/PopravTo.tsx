@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 
+import KupOnline from "@/components/KupOnline";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 type Pozycja = { waga: string; tytul: string };
@@ -29,6 +30,8 @@ export default function PopravTo({
 
   if (!pozycje.length) return null;
 
+  const krytyczne = pozycje.filter((u) => u.waga === "krytyczne").length;
+
   const glowne = pozycje
     .slice()
     .sort((a, b) => KOLEJNOSC.indexOf(a.waga) - KOLEJNOSC.indexOf(b.waga))
@@ -46,16 +49,37 @@ export default function PopravTo({
       <h3 className="text-lg font-bold text-gray-900 dark:text-white">
         Popraw to za mnie
       </h3>
-      <p className="mx-auto mt-2 max-w-md text-sm text-gray-700 dark:text-gray-300">
-        Wyślij wynik, odpiszemy z ceną poprawek, w godz. 11–24.
-      </p>
-      <a
-        href={hrefProsba}
-        onClick={() => zglosZdarzenie("klik_po_wyniku")}
-        className="btn-primary mt-4"
-      >
-        Wyślij wynik do wyceny
-      </a>
+      {krytyczne > 0 ? (
+        <>
+          <p className="mx-auto mt-2 max-w-md text-sm text-gray-700 dark:text-gray-300">
+            Poprawimy to, co w raporcie jest krytyczne. Płacisz online, po
+            płatności odpisujemy, jakich dostępów potrzebujemy.
+          </p>
+          <div className="mx-auto mt-4 flex max-w-sm justify-center">
+            <KupOnline
+              id="naprawa-krytyczna"
+              etykieta="Napraw krytyczne od 150 zł netto"
+            />
+          </div>
+          <p className="mx-auto mt-4 max-w-md text-xs text-gray-600 dark:text-gray-400">
+            Kolejne kroki: audyt całej strony 10 zł, naprawa krytyczna od
+            150 zł, komplet według raportu.
+          </p>
+        </>
+      ) : (
+        <>
+          <p className="mx-auto mt-2 max-w-md text-sm text-gray-700 dark:text-gray-300">
+            Wyślij wynik, odpiszemy z ceną poprawek, w godz. 11–24.
+          </p>
+          <a
+            href={hrefProsba}
+            onClick={() => zglosZdarzenie("klik_po_wyniku")}
+            className="btn-primary mt-4"
+          >
+            Wyślij wynik do wyceny
+          </a>
+        </>
+      )}
     </div>
   );
 }

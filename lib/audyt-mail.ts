@@ -365,6 +365,11 @@ export function zlozRaportHtml(
     </p>
 
     <div style="margin-top:28px;padding-top:18px;border-top:1px solid #e5e7eb">
+      ${
+        d.wycena.pilne
+          ? `<a href="${BAZA}/audyt-strony/naprawa?utm_source=mail-audytu&utm_medium=email&utm_campaign=po-audycie" style="display:inline-block;background:#4338ca;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px;margin:0 8px 10px 0">Napraw krytyczne od 150 zł</a>`
+          : ""
+      }
       <a href="${BAZA}/kontakt" style="display:inline-block;background:#4338ca;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px">Zlecamy naprawę${d.wycena.pakiet ? ` za ${d.wycena.pakiet} zł` : ""}</a>
       <div style="font-size:13px;color:#6b7280;margin-top:12px">Albo odpisz na tę wiadomość, jeżeli chcesz najpierw o czymś dopytać.</div>
     </div>
@@ -433,7 +438,12 @@ export function zlozRaportTekst(d: DaneRaportu): string {
     l.push(
       `WYCENA: ${d.wycena.pakiet} zł za komplet (osobno ${d.wycena.osobno} zł).`,
     );
-    if (d.wycena.pilne) l.push(`Sama warstwa krytyczna: ${d.wycena.pilne} zł.`);
+    if (d.wycena.pilne) {
+      l.push(`Sama warstwa krytyczna: ${d.wycena.pilne} zł.`);
+      l.push(
+        `Napraw krytyczne od 150 zł, płatność online: ${BAZA}/audyt-strony/naprawa?utm_source=mail-audytu&utm_medium=email&utm_campaign=po-audycie`,
+      );
+    }
     l.push(
       `Czas: około ${d.wycena.dniRobocze} ${odmien(
         d.wycena.dniRobocze,

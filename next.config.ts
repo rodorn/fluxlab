@@ -320,6 +320,12 @@ const nextConfig: NextConfig = {
         destination: "/ksef-integracja",
         permanent: false,
       },
+      // 15.12: reklamy FluxCRM mogą kierować na krótki adres /crm (był 404); query z gclid i utm zostaje.
+      {
+        source: "/crm",
+        destination: "/wlasny-crm",
+        permanent: false,
+      },
       // 30.11: /naleznosci zwracalo 404 (FL_marketing), strona jest pod dluzszym adresem.
       {
         source: "/naleznosci",

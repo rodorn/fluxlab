@@ -31,16 +31,19 @@ function zgodaMeta(): boolean {
   }
 }
 
-/** Piksel Meta tylko po „Akceptuj” w banerze z wersji obejmującej Meta
- *  (fluxlab_zgoda_meta, od 14.11.2026). Bez zgody skrypt Meta się nie ładuje.
- *  Ładuje się po pierwszym malowaniu, żeby nie spowalniać strony. */
+/** Piksel Meta w trybie zgody: ładuje się po pierwszym malowaniu z `consent revoke`
+ *  (zdarzenia bez ciasteczek), a po „Akceptuj” w banerze z wersji obejmującej Meta
+ *  (fluxlab_zgoda_meta, od 14.11.2026) przełącza się na `consent grant`. */
 export default function PikselMeta() {
   const sciezka = usePathname();
   const [wlaczony, setWlaczony] = useState(false);
 
   useEffect(() => {
     const sprawdz = () => {
-      if (!zgodaMeta() || window.fbq) return;
+      if (window.fbq) {
+        window.fbq("consent", zgodaMeta() ? "grant" : "revoke");
+        return;
+      }
       const f = function (...a: unknown[]) {
         if (f.callMethod) f.callMethod(...a);
         else f.queue.push(a);
@@ -55,6 +58,7 @@ export default function PikselMeta() {
       s.async = true;
       s.src = "https://connect.facebook.net/en_US/fbevents.js";
       document.head.append(s);
+      f("consent", zgodaMeta() ? "grant" : "revoke");
       f("init", PIKSEL);
       setWlaczony(true);
     };

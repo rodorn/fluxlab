@@ -6,7 +6,7 @@ declare global {
 
 export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
-type EventParams = Record<string, string | number | boolean | undefined>;
+type EventParams = Record<string, string | number | boolean | object | undefined>;
 
 export function event(name: string, params: EventParams = {}): void {
   if (typeof window === "undefined" || typeof window.gtag !== "function")
@@ -28,6 +28,22 @@ export function konwersjaAds(rodzaj: keyof typeof ADS_ETYKIETY): void {
   if (!ADS_ID || !etykieta) return;
   if (typeof window === "undefined" || typeof window.gtag !== "function") return;
   window.gtag("event", "conversion", { send_to: `${ADS_ID}/${etykieta}` });
+  window.dispatchEvent(new Event("gtag-teraz"));
+}
+
+/** Etykieta konwersji „zakup” z konta Google Ads. Pusta, dopóki w koncie nie
+ *  powstanie akcja konwersji: z pustą etykietą nic nie jest wysyłane. */
+const ETYKIETA_ZAKUP_ADS: string = "";
+
+export function konwersjaZakupuAds(wartosc: number, idTransakcji: string): void {
+  if (!ADS_ID || !ETYKIETA_ZAKUP_ADS) return;
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("event", "conversion", {
+    send_to: `${ADS_ID}/${ETYKIETA_ZAKUP_ADS}`,
+    value: wartosc,
+    currency: "PLN",
+    transaction_id: idTransakcji,
+  });
   window.dispatchEvent(new Event("gtag-teraz"));
 }
 

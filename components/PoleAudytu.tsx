@@ -38,6 +38,10 @@ export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { 
           id="domena-glowna"
           type="text"
           inputMode="url"
+          autoCapitalize="none"
+          autoComplete="url"
+          autoCorrect="off"
+          spellCheck={false}
           value={domena}
           onChange={(e) => setDomena(e.target.value)}
           onFocus={(e) => e.currentTarget.select()}
