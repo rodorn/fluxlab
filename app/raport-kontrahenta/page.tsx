@@ -5,11 +5,11 @@ import { PodgladRaportu } from "@/components/RaportKontrahenta";
 export const metadata: Metadata = {
   title: "Raport o kontrahencie w PDF, 19 zł | Fluxlab",
   description:
-    "Wpisujesz NIP, a w kilka minut dostajesz mailem PDF: status VAT, rachunki z białej listy, odpis z KRS i ogłoszenia w MSiG. 19 zł netto.",
+    "Wpisujesz NIP, a w kilka minut dostajesz PDF z 17 źródeł: biała lista VAT, pełna historia KRS, MSiG, sankcje, KNF, wyroki, media, przetargi, domena. Wskaźnik ryzyka i werdykt. 19 zł netto.",
   alternates: { canonical: "/raport-kontrahenta" },
   openGraph: {
     title: "Raport o kontrahencie w PDF, 19 zł | Fluxlab",
-    description: "Status VAT, rachunki, KRS i Monitor Sądowy i Gospodarczy w jednym PDF.",
+    description: "17 źródeł o firmie w jednym PDF: wskaźnik ryzyka, oś czasu zmian w KRS, sankcje, wyroki, media.",
     locale: "pl_PL",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, raport o kontrahencie w PDF" }],
@@ -24,21 +24,21 @@ export default function Page() {
       typ="usluga"
       breadcrumb="Raport kontrahenta"
       h1="Sprawdź nowego kontrahenta, zanim podpiszesz umowę albo zapłacisz"
-      lead="Podajesz NIP, a my zbieramy dane z trzech rejestrów publicznych w jeden PDF: wykaz podatników VAT, Krajowy Rejestr Sądowy i Monitor Sądowy i Gospodarczy. Raport przychodzi mailem."
+      lead="Podajesz NIP, a my sprawdzamy firmę w 17 źródłach: rejestrach, listach sankcyjnych, wyrokach, mediach i w jej domenie. Na pierwszej stronie PDF dostajesz werdykt, wskaźnik ryzyka od 0 do 100 i 3 rzeczy do sprawdzenia przed przelewem."
       ctaLabel="Zamów raport"
       ctaNote="19 zł netto jednorazowo, płatność kartą"
       checks={[
         {
-          title: "Status VAT i rachunki",
-          desc: "Czy firma jest czynnym podatnikiem i jakie rachunki ma na białej liście. Całą listę rachunków dostajesz w PDF.",
+          title: "Werdykt i wskaźnik ryzyka",
+          desc: "Zielony, żółty albo czerwony wynik od 0 do 100 z listą sygnałów, za które firma dostała punkty, i z tabelą, które źródła odpowiedziały.",
         },
         {
-          title: "Odpis z KRS",
-          desc: "Forma prawna, adres, kapitał zakładowy, sposób reprezentacji i adres do e-Doręczeń, jeśli firma go wpisała.",
+          title: "Oś czasu z całej historii KRS",
+          desc: "Zmiany zarządu, siedziby, nazwy, kapitału i prokury, spóźnione sprawozdania finansowe i ogłoszenia w MSiG, ułożone według dat. Częste zmiany zarządu widać od razu.",
         },
         {
-          title: "Ogłoszenia w MSiG",
-          desc: "Ogłoszenia o spółce z ostatnich 5 lat z datą i numerem Monitora. Na górze raportu jest krótkie podsumowanie, na co zwrócić uwagę.",
+          title: "Ślady poza rejestrami",
+          desc: "Listy sankcyjne UE, USA i MSWiA, ostrzeżenia KNF, wyroki sądów, wzmianki w mediach o upadłości lub prokuraturze, przetargi w TED, wiek domeny, poczta firmowa i siedziba na mapie.",
         },
       ]}
       pricing={[
@@ -48,8 +48,8 @@ export default function Page() {
           kup: "raport-kontrahenta",
           desc: "Netto, jednorazowo. Jeden NIP, jeden raport w PDF.",
           features: [
-            "wykaz VAT, KRS i MSiG w jednym pliku",
-            "podsumowanie z oznaczeniem rzeczy do sprawdzenia",
+            "17 źródeł w jednym pliku, każde z linkiem do oryginału",
+            "werdykt, wskaźnik ryzyka i oś czasu firmy",
             "PDF na Twój adres e-mail, zwykle w ciągu kilku minut",
             "zwrot pieniędzy, gdy NIP jest błędny albo firmy nie ma w wykazie",
           ],
@@ -59,7 +59,7 @@ export default function Page() {
       faq={[
         {
           q: "Co dokładnie dostaniesz?",
-          a: "Plik PDF z podsumowaniem, danymi z wykazu podatników VAT, odpisem z KRS (dla spółek i innych podmiotów wpisanych do KRS) oraz listą ogłoszeń w Monitorze Sądowym i Gospodarczym.",
+          a: "PDF na kilka stron. Pierwsza: werdykt, wskaźnik ryzyka i 3 rzeczy do sprawdzenia przed przelewem. Dalej oś czasu firmy, a potem każde źródło osobno: wykaz VAT z rachunkami, pełna historia KRS, MSiG, listy sankcyjne UE, USA i MSWiA, ostrzeżenia KNF, orzeczenia sądów (SAOS), wzmianki w mediach, przetargi w TED, domena i poczta firmowa oraz mapa siedziby.",
         },
         {
           q: "Czy raport pokazuje członków zarządu?",
@@ -71,7 +71,7 @@ export default function Page() {
         },
         {
           q: "Czy raport obejmuje upadłość?",
-          a: "Nie. Od 2021 roku postanowienia o upadłości są publikowane w Krajowym Rejestrze Zadłużonych, którego raport nie obejmuje. Piszemy o tym w samym PDF.",
+          a: "Częściowo. Sprawdzamy ogłoszenia w MSiG, wpisy w KRS i media pod kątem upadłości i restrukturyzacji. Krajowy Rejestr Zadłużonych nie udostępnia danych automatom, więc w PDF jest link, pod którym sprawdzisz go ręcznie w minutę.",
         },
         {
           q: "Co jeśli wpiszę zły NIP?",
@@ -79,7 +79,7 @@ export default function Page() {
         },
         {
           q: "Czy raport jest opinią o wiarygodności firmy?",
-          a: "Nie. To zestawienie danych z rejestrów publicznych z dnia raportu, bez oceny uczciwości kontrahenta.",
+          a: "Nie. Wskaźnik to suma punktów za sygnały znalezione w źródłach publicznych w dniu raportu, na przykład częste zmiany zarządu, spóźnione sprawozdania albo wzmianki o prokuraturze. To nie jest opinia prawna ani ocena uczciwości firmy.",
         },
       ]}
       formId="order_raport_kontrahenta"
@@ -88,7 +88,7 @@ export default function Page() {
       submitLabel="Wyślij zapytanie"
       microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Raport o kontrahencie w PDF"
-      serviceDesc="Raport z wykazu VAT, KRS i MSiG w pliku PDF wysyłanym mailem, za 19 zł netto."
+      serviceDesc="Raport o firmie z 17 źródeł publicznych z werdyktem i wskaźnikiem ryzyka, w pliku PDF wysyłanym mailem, za 19 zł netto."
       serviceType="Weryfikacja kontrahenta"
     />
   );

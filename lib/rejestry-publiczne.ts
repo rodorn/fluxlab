@@ -53,9 +53,14 @@ export async function podatnikPoNip(nip: string): Promise<Podatnik | null> {
     cache: "no-store",
     signal: AbortSignal.timeout(15000),
   });
-  if (r.status === 404 || r.status === 400) return null;
+  if (r.status === 404) return null;
+  const j = await r.json().catch(() => null);
+  if (r.status === 400) {
+    if (j?.code === "WL-196") throw new Error("MF aktualizacja");
+    return null;
+  }
   if (!r.ok) throw new Error(`MF ${r.status}`);
-  const s = (await r.json())?.result?.subject;
+  const s = j?.result?.subject;
   if (!s) return null;
   return {
     nazwa: s.name ?? "",
@@ -88,6 +93,44 @@ export async function adresEDoreczenKrs(
       odpis?.odpis?.dane?.dzial1?.siedzibaIAdres
         ?.adresDoDoreczenElektronicznychWpisanyDoBAE ?? null,
     stanZDnia: odpis?.odpis?.naglowekA?.stanZDnia ?? "",
+  };
+}
+
+type Wpis = { nrWpisuWprow?: string; nrWpisuWykr?: string };
+
+const naDate = (t: string) => {
+  const [d, m, r] = t.split(".").map(Number);
+  return new Date(r, m - 1, d);
+};
+
+/** Skrót z odpisu pełnego KRS do darmowego podglądu raportu kontrahenta. */
+export async function skrotKrs(krs: string) {
+  const r = await fetch(`https://api-krs.ms.gov.pl/api/krs/OdpisPelny/${krs}?rejestr=P&format=json`, {
+    headers: { "User-Agent": "curl/8.5.0", Accept: "application/json" },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!r.ok) return null;
+  const o = JSON.parse((await r.text()).replace(/[\u0000-\u001f]/g, " "))?.odpis;
+  const wpisy: { numerWpisu: number; dataWpisu: string }[] = o?.naglowekP?.wpis ?? [];
+  if (!wpisy.length) return null;
+  const dataWpisu = new Map(wpisy.map((w) => [String(w.numerWpisu), naDate(w.dataWpisu)]));
+  const granica = new Date();
+  granica.setFullYear(granica.getFullYear() - 2);
+  const swieze = (nr?: string) => !!nr && (dataWpisu.get(nr)?.getTime() ?? 0) >= granica.getTime();
+  const d = o.dane ?? {};
+  const kapital = ((d.dzial1?.kapital?.wysokoscKapitaluZakladowego ?? []) as (Wpis & { wartosc: string })[]).find((k) => !k.nrWpisuWykr);
+  const sklad = ((d.dzial2?.reprezentacja?.[0]?.sklad ?? []) as { funkcjaWOrganie?: Wpis[] }[]).map((s) => s.funkcjaWOrganie?.[0] ?? {});
+  const sprawozdania = ((d.dzial3?.wzmiankiOZlozonychDokumentach?.wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego ?? []) as { pozycja?: { dataZlozenia: string; zaOkresOdDo: string }[] }[])
+    .map((x) => x.pozycja?.[0])
+    .filter((x): x is { dataZlozenia: string; zaOkresOdDo: string } => !!x?.dataZlozenia)
+    .sort((a, b) => naDate(b.dataZlozenia).getTime() - naDate(a.dataZlozenia).getTime());
+  return {
+    rejestracja: wpisy[0].dataWpisu,
+    wpisowZaRok: wpisy.filter((w) => naDate(w.dataWpisu).getTime() >= Date.now() - 365 * 864e5).length,
+    kapital: kapital ? `${kapital.wartosc} PLN` : null,
+    zarzadTeraz: sklad.filter((s) => !s.nrWpisuWykr).length,
+    zmianyZarzadu: sklad.filter((s) => swieze(s.nrWpisuWprow) || swieze(s.nrWpisuWykr)).length,
+    sprawozdanie: sprawozdania[0] ? { data: sprawozdania[0].dataZlozenia, okres: sprawozdania[0].zaOkresOdDo } : null,
   };
 }
 

@@ -4,12 +4,30 @@ import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import KupOnline from "@/components/KupOnline";
 
-type Odp = { ok: boolean; error?: string; nazwa?: string; statusVat?: string; krs?: string | null; adres?: string; rachunki?: number };
+type Skrot = { rejestracja: string; wpisowZaRok: number; kapital: string | null; zarzadTeraz: number; zmianyZarzadu: number; sprawozdanie: { data: string; okres: string } | null };
+type Odp = { ok: boolean; error?: string; nazwa?: string; statusVat?: string; krs?: string | null; adres?: string; rachunki?: number; skrot?: Skrot | null };
+
+const lata = (data: string) => {
+  const [d, m, r] = data.split(".").map(Number);
+  const n = Math.floor((Date.now() - new Date(r, m - 1, d).getTime()) / (365.25 * 864e5));
+  return n < 1 ? "mniej niż rok" : n === 1 ? "1 rok" : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? `${n} lata` : `${n} lat`;
+};
+
+const zl = (k: string) => `${Math.round(Number(k.replace(/[^\d,]/g, "").replace(",", "."))).toLocaleString("pl-PL")} zł`;
+
+const W_RAPORCIE = [
+  "wskaźnik ryzyka od 0 do 100 i 3 rzeczy do sprawdzenia przed przelewem",
+  "oś czasu: zmiany zarządu, siedziby, nazwy, kapitału i prokury",
+  "ogłoszenia w Monitorze Sądowym i Gospodarczym",
+  "listy sankcyjne UE, USA (OFAC) i MSWiA, ostrzeżenia KNF",
+  "orzeczenia sądów, wzmianki w mediach, przetargi publiczne",
+  "wiek domeny, poczta firmowa, adres siedziby na mapie",
+];
 
 const POLE =
   "w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent focus:ring-2 focus:ring-accent/30";
 
-/** Darmowy podgląd raportu: podstawowe dane z wykazu VAT, bez płatności i bez maila. */
+/** Darmowy podgląd raportu: dane z wykazu VAT i skrót z KRS, bez płatności i bez maila. */
 export function PodgladRaportu() {
   const [nip, setNip] = useState("");
   const [stan, setStan] = useState<"cisza" | "laduje" | "ok" | "blad">("cisza");
@@ -48,7 +66,7 @@ export function PodgladRaportu() {
             Wstaw przykład
           </button>
         </div>
-        <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">Podgląd pokazuje dane z wykazu VAT. Odpis z KRS i Monitor Sądowy i Gospodarczy są w pełnym raporcie. Nic nie zapisujemy.</p>
+        <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">Podgląd pokazuje dane z wykazu VAT i skrót z KRS. Pełny raport sprawdza 17 źródeł. Nic nie zapisujemy.</p>
         {stan === "blad" && (
           <p role="alert" className="mt-3 text-sm text-red-700 dark:text-red-400">
             {blad}
@@ -66,7 +84,30 @@ export function PodgladRaportu() {
             {d.krs && <div>KRS: {d.krs}</div>}
             {d.adres && <div>Adres: {d.adres}</div>}
             <div>Rachunków w wykazie: {d.rachunki}</div>
+            {d.skrot && (
+              <>
+                <div>
+                  W KRS od: {d.skrot.rejestracja} ({lata(d.skrot.rejestracja)})
+                </div>
+                {d.skrot.kapital && <div>Kapitał zakładowy: {zl(d.skrot.kapital)}</div>}
+                <div>
+                  Zarząd: {d.skrot.zarzadTeraz} os., zmian w ostatnich 2 latach:{" "}
+                  <span className={d.skrot.zmianyZarzadu >= 4 ? "font-semibold text-amber-700 dark:text-amber-400" : ""}>{d.skrot.zmianyZarzadu}</span>
+                </div>
+                <div>Wpisów w KRS w ostatnim roku: {d.skrot.wpisowZaRok}</div>
+                <div>Ostatnie sprawozdanie finansowe: {d.skrot.sprawozdanie ? `złożone ${d.skrot.sprawozdanie.data}` : "brak w KRS"}</div>
+              </>
+            )}
           </dl>
+          <p className="mt-4 text-sm font-medium text-gray-900 dark:text-white">W pełnym raporcie PDF dodatkowo:</p>
+          <ul className="mt-2 space-y-1 text-sm text-gray-600 dark:text-gray-300">
+            {W_RAPORCIE.map((t) => (
+              <li key={t} className="flex gap-2">
+                <span aria-hidden className="text-accent">✓</span>
+                {t}
+              </li>
+            ))}
+          </ul>
           <div className="mt-4 max-w-sm">
             <KupOnline id="raport-kontrahenta" className="btn-primary w-full text-center" etykieta="Kup pełny raport PDF: 19 zł netto" />
           </div>
