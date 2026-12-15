@@ -21,10 +21,10 @@ export default function LiczbyFluxlab() {
         {KARTY.map(([liczba, opis]) => (
           <li
             key={opis}
-            className="rounded-2xl border border-gray-800 bg-gray-950 p-6 text-white shadow-[0_0_40px_-12px_rgba(99,102,241,0.35)]"
+            className="rounded-2xl border border-gray-200 bg-white p-6 text-gray-900 dark:border-white/10 dark:bg-white/[0.03] dark:text-white"
           >
-            <p className="text-4xl font-extrabold tabular-nums text-accent sm:text-5xl">{liczba}</p>
-            <p className="mt-2 text-sm leading-relaxed text-gray-300">{opis}</p>
+            <p className="text-4xl font-semibold tabular-nums tracking-[-0.035em] sm:text-5xl">{liczba}</p>
+            <p className="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">{opis}</p>
           </li>
         ))}
       </ul>
