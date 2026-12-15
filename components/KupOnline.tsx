@@ -21,6 +21,7 @@ export default function KupOnline({
   const [blad, setBlad] = useState("");
   const [email, setEmail] = useState("");
   const [przerwana, setPrzerwana] = useState("");
+  const [powod, setPowod] = useState("");
 
   useEffect(() => {
     const wroc = (e: PageTransitionEvent) => {
@@ -99,6 +100,34 @@ export default function KupOnline({
           >
             Wróć do płatności
           </a>
+          {!powod ? (
+            <span className="mt-3 block text-xs">
+              Dlaczego nie zapłacono?
+              <span className="mt-1 flex flex-wrap gap-2">
+                {[
+                  ["cena", "Za drogo"],
+                  ["zakres", "Niejasny zakres"],
+                  ["czas", "Nie teraz"],
+                  ["zaufanie", "Brak zaufania"],
+                  ["inne", "Inny powód"],
+                ].map(([k, t]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    onClick={() => {
+                      setPowod(k);
+                      zglosZdarzenie(`porzuc_${k}`);
+                    }}
+                    className="rounded-full border border-gray-300 px-3 py-1 hover:border-accent dark:border-gray-600"
+                  >
+                    {t}
+                  </button>
+                ))}
+              </span>
+            </span>
+          ) : (
+            <span className="mt-3 block text-xs">Dziękujemy za odpowiedź.</span>
+          )}
         </span>
       )}
       <label className="mb-2 block text-left text-xs text-gray-600 dark:text-gray-400">
