@@ -1239,10 +1239,10 @@ p {
 
 /* Drugi krój: wyróżnione słowa w nagłówkach. */
 .slowo-szeryf {
-  font-family: var(--font-serif), ui-monospace, monospace;
+  font-family: inherit;
   font-style: normal;
-  font-weight: 500;
-  letter-spacing: -0.04em;
+  font-weight: inherit;
+  letter-spacing: inherit;
   padding-right: 0.04em;
   color: rgb(var(--accent));
 }
@@ -1327,7 +1327,7 @@ blockquote {
 }
 .prose-justify article.max-w-3xl > h2:first-of-type + p::first-letter {
   float: left;
-  font-family: var(--font-serif), ui-monospace, monospace;
+  font-family: inherit;
   font-style: normal;
   font-size: 4.1em;
   line-height: 0.8;
@@ -1701,7 +1701,7 @@ main figure > figcaption:not(:has(p))::before {
   animation: hero-nic-rysuj 0.9s cubic-bezier(0.65, 0, 0.35, 1) 1.5s forwards;
 }
 .hero-nic__podpis {
-  font-family: var(--font-serif), ui-monospace, monospace;
+  font-family: inherit;
   font-style: normal;
   font-size: 0.9375rem;
   white-space: nowrap;
@@ -1832,10 +1832,10 @@ form[data-obszyta] .btn-primary::after {
 }
 
 .numer-sekcji {
-  font-family: var(--font-serif), ui-monospace, monospace;
+  font-family: inherit;
   font-style: normal;
   font-weight: 500;
-  font-size: 1.1rem;
+  font-size: 1rem;
   letter-spacing: 0;
   text-transform: none;
   margin-right: 0.3em;

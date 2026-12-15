@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { ViewTransition } from "react";
-import { JetBrains_Mono, Instrument_Sans } from "next/font/google";
+import { Instrument_Sans } from "next/font/google";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import PomiarFormularzy from "@/components/PomiarFormularzy";
 import PomiarAds from "@/components/PomiarAds";
@@ -29,15 +29,6 @@ const instrumentSans = Instrument_Sans({
   display: "optional",
   adjustFontFallback: false,
   fallback: ["Instrument Sans Zastepczy", "system-ui", "sans-serif"],
-});
-
-// Drugi krój (mono) tylko na wyróżnione słowa w nagłówkach, numery sekcji i podpisy.
-const mono = JetBrains_Mono({
-  variable: "--font-serif",
-  subsets: ["latin", "latin-ext"],
-  weight: ["500"],
-  display: "swap",
-  fallback: ["ui-monospace", "Menlo", "Consolas", "monospace"],
 });
 
 export const viewport: Viewport = {
@@ -248,7 +239,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${instrumentSans.variable} ${mono.variable} font-sans`}>
+      <body className={`${instrumentSans.variable} font-sans`}>
         <PrzejdzDoTresci />
         <div
           hidden
