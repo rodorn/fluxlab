@@ -615,14 +615,12 @@ export const categories: Category[] = [
         title: "KSeF w małej firmie od 2027",
         description:
           "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, kary do 100% VAT, logowanie, biuro rachunkowe i praca offline. Lista na koniec roku.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/e-doreczenia-w-firmie",
         title: "e-Doręczenia w firmie: obowiązek i 14 dni",
         description:
           "e-Doręczenia dla firm: kto musi mieć adres (JDG od 1 października 2026), jak założyć skrzynkę, zasada 14 dni i dostęp dla biura rachunkowego.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta",
@@ -636,84 +634,72 @@ export const categories: Category[] = [
         title: "Automatyzacja obsługi klienta",
         description:
           "Jak zautomatyzować obsługę klienta w małej firmie, nie psując relacji: 5 kroków, czego nie automatyzować i plan wdrożenia na 30 dni.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/otwarcie-maila-z-oferta",
         title: "Otwarcie maila a przeczytanie oferty",
         description:
           "20 otwarć maila z ofertą i 0 wejść na stronę oferty w 4 tygodnie. Sprawdź, czemu otwarcie to słaby sygnał i kiedy zadzwonić do klienta.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/crm-dla-posrednika-kredytowego-jedna-sprawa",
         title: "CRM dla pośrednika kredytowego",
         description:
           "CRM dla pośrednika kredytowego: jak wygląda jedna sprawa hipoteczna od formularza po prowizję. Przykład z 25 sprawami i 168 tys. zł prowizji.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer",
         title: "n8n na serwerze czy Zapier",
         description:
           "n8n na własnym serwerze, n8n cloud czy Zapier? Porównanie kosztu przy 1 tys., 10 tys. i 100 tys. operacji, limity, RODO i prosta reguła wyboru.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/crm-dla-malej-firmy-excel-gotowy-czy-wlasny",
         title: "CRM dla małej firmy: Excel czy własny",
         description:
           "CRM dla małej firmy: arkusz, gotowy CRM czy własny? Czas startu, koszt przez trzy lata, plusy i minusy oraz trzy pytania, które rozstrzygają wybór.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/strona-dla-malej-firmy-wordpress-wix-czy-nextjs",
         title: "Strona firmy: WordPress, Wix czy Next.js",
         description:
           "WordPress, Wix czy Next.js dla małej firmy? Czas startu, koszt przez trzy lata, plusy i minusy każdej drogi oraz trzy pytania, które rozstrzygają wybór.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/crm-dla-posrednika-kredytowego-arkusz-czy-crm",
         title: "CRM pośrednika: arkusz, gotowy czy branżowy",
         description:
           "Arkusz z kalendarzem, gotowy CRM czy system pod pośrednika kredytowego? Tabela trzech dróg, cztery cele biura, trzy pytania przed zakupem i FAQ.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/lejek-wazony-posrednik-kredytowy",
         title: "Lejek ważony",
         description:
           "Lejek ważony u pośrednika kredytowego: 25 otwartych spraw to 159 780 zł na papierze i 34 218 zł po ważeniu szansą. Zobacz, jak to liczyć i planować.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/wizytowka-google-i-google-ads",
         title: "Wizytówka Google i Google Ads",
         description:
           "Jak prowadzić Profil Firmy w Google: weryfikacja, kategoria, zdjęcia, posty, opinie i statystyki. Kiedy dołożyć Google Ads, ile kosztuje i jak liczyć telefony.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/strona-ktora-sprzedaje",
         title: "Strona, która sprzedaje: 8 rzeczy przed zleceniem",
         description:
           "Zlecasz stronę firmową? Sprawdź przed umową cel, treści, formularz, wygodę na telefonie, szybkość, własność domeny, wymagane informacje i warunki umowy.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/crm-dla-firmy-fotowoltaicznej-zeszyt-arkusz-czy-crm",
         title: "CRM dla firmy OZE: zeszyt, arkusz, CRM",
         description:
           "Jak pilnować klienta firmy OZE przez dziewięć etapów? Zeszyt, arkusz i CRM z etapami: plusy, minusy, czas dziennie, wdrożenie, dwa dodatki i trzy sygnały do zmiany.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/kalkulator-oze-formularz-wycena-czy-kalkulator",
         title: "Kalkulator OZE: formularz, wycena, kalkulator",
         description:
           "Jak zbierać zapytania do firmy OZE? Formularz z numerem, ręczna wycena w arkuszu i kalkulator z automatyczną odpowiedzią i portalem: plusy, minusy, czas pracy, wdrożenie i reguła wyboru.",
-        bezOkladki: true,
       },
     ],
   },

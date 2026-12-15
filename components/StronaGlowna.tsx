@@ -260,7 +260,6 @@ export default function StronaGlowna({
             <>
               <NaglowekSklada
                 tekst={"Ile zapytań gubi Twoja strona?"}
-                wyroznione={["gubi", "Twoja", "strona?"]}
               />
               <p className="animate-fade-up-1 mx-auto mt-7 max-w-xl text-lg text-gray-600 sm:text-xl dark:text-white/65">
                 Wpisz adres i w minutę zobacz, co odstrasza klientów. Przy
@@ -287,7 +286,6 @@ export default function StronaGlowna({
             <>
               <NaglowekSklada
                 tekst={"Strona dla firmy w\u00a03\u00a0dni"}
-                wyroznione={["w\u00a03\u00a0dni"]}
               />
               <p className="animate-fade-up-1 mx-auto mt-6 max-w-xl text-lg text-gray-600 dark:text-white/65">
                 Do 5 podstron za 2 900 zł, cena z góry. Zostaw numer, oddzwonimy
@@ -317,7 +315,6 @@ export default function StronaGlowna({
             <>
               <NaglowekSklada
                 tekst={"Strona, która przynosi zapytania"}
-                wyroznione={["przynosi", "zapytania"]}
               />
               <PodtytulZrodlo />
               <div
