@@ -34,7 +34,10 @@ export default function EtykietaNocna() {
   return (
     <div className="pointer-events-none absolute inset-x-0 top-3 flex justify-center lg:top-5">
       <p className="hero-pigulka pointer-events-auto inline-flex animate-fade-up rounded-full border border-accent/40 bg-accent/5 px-4 py-1.5 text-sm font-medium text-accent">
-        {tekst}
+        {tekst}{" "}
+        <a href="/produkty" className="underline underline-offset-2">
+          Zobacz cennik
+        </a>
       </p>
     </div>
   );
