@@ -119,7 +119,13 @@ export async function skrotKrs(krs: string) {
   const swieze = (nr?: string) => !!nr && (dataWpisu.get(nr)?.getTime() ?? 0) >= granica.getTime();
   const d = o.dane ?? {};
   const kapital = ((d.dzial1?.kapital?.wysokoscKapitaluZakladowego ?? []) as (Wpis & { wartosc: string })[]).find((k) => !k.nrWpisuWykr);
-  const sklad = ((d.dzial2?.reprezentacja?.[0]?.sklad ?? []) as { funkcjaWOrganie?: Wpis[] }[]).map((s) => s.funkcjaWOrganie?.[0] ?? {});
+  const sklad = ((d.dzial2?.reprezentacja?.[0]?.sklad ?? []) as Record<string, Wpis[]>[]).map((s) => {
+    const wpisyOsoby = Object.values(s).flatMap((v) => (Array.isArray(v) ? v : []));
+    return {
+      teraz: !s.funkcjaWOrganie?.at(-1)?.nrWpisuWykr,
+      swieza: wpisyOsoby.some((w) => swieze(w.nrWpisuWprow) || swieze(w.nrWpisuWykr)),
+    };
+  });
   const sprawozdania = ((d.dzial3?.wzmiankiOZlozonychDokumentach?.wzmiankaOZlozeniuRocznegoSprawozdaniaFinansowego ?? []) as { pozycja?: { dataZlozenia: string; zaOkresOdDo: string }[] }[])
     .map((x) => x.pozycja?.[0])
     .filter((x): x is { dataZlozenia: string; zaOkresOdDo: string } => !!x?.dataZlozenia)
@@ -128,8 +134,8 @@ export async function skrotKrs(krs: string) {
     rejestracja: wpisy[0].dataWpisu,
     wpisowZaRok: wpisy.filter((w) => naDate(w.dataWpisu).getTime() >= Date.now() - 365 * 864e5).length,
     kapital: kapital ? `${kapital.wartosc} PLN` : null,
-    zarzadTeraz: sklad.filter((s) => !s.nrWpisuWykr).length,
-    zmianyZarzadu: sklad.filter((s) => swieze(s.nrWpisuWprow) || swieze(s.nrWpisuWykr)).length,
+    zarzadTeraz: sklad.filter((s) => s.teraz).length,
+    zmianyZarzadu: sklad.filter((s) => s.swieza).length,
     sprawozdanie: sprawozdania[0] ? { data: sprawozdania[0].dataZlozenia, okres: sprawozdania[0].zaOkresOdDo } : null,
   };
 }
