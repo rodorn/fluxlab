@@ -36,5 +36,5 @@ export const poradnikiKategorie: Category[] = (Object.keys(KLASTRY) as Poradnik[
   description: KLASTRY[k].description,
   articles: wszystkiePoradniki
     .filter((p) => p.klaster === k)
-    .map((p) => ({ href: `/strefa-wiedzy/${p.slug}`, title: p.tytul, description: p.opis, bezOkladki: true as const })),
+    .map((p) => ({ href: `/strefa-wiedzy/${p.slug}`, title: p.tytul, description: p.opis })),
 }));
