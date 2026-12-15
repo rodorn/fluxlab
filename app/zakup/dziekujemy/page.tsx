@@ -39,7 +39,7 @@ export default async function ZakupDziekujemy({
   const o = OFERTA[p];
   return (
     <>
-      <PomiarZakupu wartosc={o?.miesiecznie ? 0 : (o?.netto ?? 0)} produkt={p} />
+      <PomiarZakupu wartosc={o?.miesiecznie ? 0 : (o?.netto ?? 0)} produkt={p} nazwa={o?.nazwa} />
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">

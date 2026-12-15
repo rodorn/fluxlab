@@ -5,6 +5,7 @@ import FormularzKrotki from "@/components/FormularzKrotki";
 import TrybReklamy from "@/components/TrybReklamy";
 import H1Wariant from "@/components/H1Wariant";
 import AnkietaWyjscia from "@/components/AnkietaWyjscia";
+import KupOnline from "@/components/KupOnline";
 
 export const metadata: Metadata = {
   title: "Integracja systemu z KSeF dla firm z własnym ERP | Fluxlab",
@@ -109,6 +110,58 @@ export default function KsefIntegracjaErp() {
           <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-700 dark:text-gray-300">
             Dla firm od 50 faktur miesięcznie. API KSeF 2.0, schemat FA(3),
             tokeny i certyfikaty bierzemy na siebie.
+          </p>
+          <div
+            id="kup"
+            className="mx-auto mt-6 grid max-w-3xl gap-4 text-left sm:grid-cols-2"
+          >
+            <div className="rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800">
+              <p className="font-semibold text-gray-900 dark:text-white">
+                Odbiór faktur z KSeF
+              </p>
+              <p className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">
+                1 900 zł{" "}
+                <span className="text-sm font-semibold text-gray-600 dark:text-gray-400">
+                  netto
+                </span>
+              </p>
+              <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+                Faktury kosztowe z KSeF trafiają do Twojego systemu. Termin: 5
+                dni roboczych od dostępów.
+              </p>
+              <div className="mt-3">
+                <KupOnline
+                  id="ksef-erp-odbior"
+                  className="btn-primary w-full"
+                  etykieta="Zamawiam za 1 900 zł netto"
+                />
+              </div>
+            </div>
+            <div className="rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800">
+              <p className="font-semibold text-gray-900 dark:text-white">
+                Wystawianie i odbiór faktur
+              </p>
+              <p className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">
+                3 900 zł{" "}
+                <span className="text-sm font-semibold text-gray-600 dark:text-gray-400">
+                  netto
+                </span>
+              </p>
+              <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+                Wysyłka w schemacie FA(3) z walidacją, kolejka ponowień,
+                pierwszy miesiąc opieki w cenie.
+              </p>
+              <div className="mt-3">
+                <KupOnline
+                  id="ksef-erp-wystawianie"
+                  className="btn-primary w-full"
+                  etykieta="Zamawiam za 3 900 zł netto"
+                />
+              </div>
+            </div>
+          </div>
+          <p className="mx-auto mt-3 max-w-2xl text-sm text-gray-700 dark:text-gray-300">
+            Wolisz najpierw wycenę? Formularz poniżej, rozpoznanie jest bezpłatne.
           </p>
           <span id="kontakt" className="block scroll-mt-16" />
           <FormularzKrotki
