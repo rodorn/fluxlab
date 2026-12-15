@@ -50,7 +50,12 @@ type Wybor = {
   tylkoDarmowe: boolean;
 };
 
-const PUSTY: Wybor = { filar: null, grupa: null, pasmo: null, tylkoDarmowe: false };
+const PUSTY: Wybor = {
+  filar: null,
+  grupa: null,
+  pasmo: null,
+  tylkoDarmowe: false,
+};
 
 const pasujace = (w: Wybor) =>
   PRODUCTS.filter(
@@ -83,13 +88,13 @@ export default function KatalogProduktow() {
   const [wybor, setWybor] = useState<Wybor>(PUSTY);
   // Karty kategorii renderujemy dopiero po pierwszym otwarciu: zamknięty katalog
   // nie ładuje kilkuset kart naraz.
-  const [otwarte, setOtwarte] = useState<string[]>([]);
   const { filar, grupa, pasmo, tylkoDarmowe } = wybor;
   // Zdarzenie liczymy raz na sesje: interesuje nas, ilu odwiedzajacych w
   // ogole uzylo filtra, a nie ile razy przelaczyli. Przedzial ceny ma wlasne
   // zdarzenie, bo to osobne pytanie: czy ludzie wybieraja po rodzaju pracy,
   // czy po tym, ile moga wydac.
-  const filtrAktywny = filar !== null || grupa !== null || pasmo !== null || tylkoDarmowe;
+  const filtrAktywny =
+    filar !== null || grupa !== null || pasmo !== null || tylkoDarmowe;
   const zgloszone = useRef(false);
   const zgloszonaCena = useRef(false);
 
@@ -98,7 +103,9 @@ export default function KatalogProduktow() {
       zgloszone.current = true;
       zglosZdarzenie("zawezono_katalog");
     }
-    setWybor((obecny) => pogodz({ ...obecny, ...zmiana }, Object.keys(zmiana) as (keyof Wybor)[]));
+    setWybor((obecny) =>
+      pogodz({ ...obecny, ...zmiana }, Object.keys(zmiana) as (keyof Wybor)[]),
+    );
   }
 
   // Grupa nalezy do jednego filaru i jej przyciski znikaja razem z nim, wiec
@@ -135,7 +142,8 @@ export default function KatalogProduktow() {
   // liczy sie ja przy pozostalych wlaczonych filtrach. Bez uzgadniania: gdyby
   // liczyc po zdjeciu przedzialu ceny, obszar bez pozycji w tym przedziale
   // pokazywalby pelny stan i przeczyl wcisnietemu obok przyciskowi.
-  const ilePo = (zmiana: Partial<Wybor>) => pasujace({ ...wybor, ...zmiana }).length;
+  const ilePo = (zmiana: Partial<Wybor>) =>
+    pasujace({ ...wybor, ...zmiana }).length;
 
   const pasuje = pasujace(wybor);
 
@@ -196,17 +204,18 @@ export default function KatalogProduktow() {
             sam podzial powiedziany dwa razy, a na telefonie jedenascie
             przyciskow spychalo katalog pod krawedz ekranu. */}
         <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {filar && grupyWFilarze.map((g) => (
-            <button
-              key={g}
-              type="button"
-              onClick={() => wybierzGrupe(g)}
-              aria-pressed={grupa === g}
-              className={`${PRZYCISK} ${grupa === g ? AKTYWNY : NIEAKTYWNY}`}
-            >
-              {GROUP_LABEL[g]} ({ilePo({ grupa: g })})
-            </button>
-          ))}
+          {filar &&
+            grupyWFilarze.map((g) => (
+              <button
+                key={g}
+                type="button"
+                onClick={() => wybierzGrupe(g)}
+                aria-pressed={grupa === g}
+                className={`${PRZYCISK} ${grupa === g ? AKTYWNY : NIEAKTYWNY}`}
+              >
+                {GROUP_LABEL[g]} ({ilePo({ grupa: g })})
+              </button>
+            ))}
           <button
             type="button"
             onClick={przelaczDarmowe}
@@ -226,7 +235,9 @@ export default function KatalogProduktow() {
           Ile kosztuje wejście?
         </p>
         <div className="mt-2 flex flex-wrap gap-1.5 sm:gap-2">
-          {PRICE_BAND_ORDER.filter((b) => ilePo({ pasmo: b }) > 0 || pasmo === b).map((b) => (
+          {PRICE_BAND_ORDER.filter(
+            (b) => ilePo({ pasmo: b }) > 0 || pasmo === b,
+          ).map((b) => (
             <button
               key={b}
               type="button"
@@ -239,7 +250,10 @@ export default function KatalogProduktow() {
           ))}
         </div>
 
-        <p aria-live="polite" className="mt-4 text-sm text-gray-600 dark:text-gray-300">
+        <p
+          aria-live="polite"
+          className="mt-4 text-sm text-gray-600 dark:text-gray-300"
+        >
           <span className="font-semibold text-gray-900 dark:text-white">
             {pasuje.length} z {PRODUCTS.length} pozycji
           </span>
@@ -263,11 +277,6 @@ export default function KatalogProduktow() {
             <details
               key={`${f}-${filtrAktywny}`}
               open={filtrAktywny}
-              onToggle={(e) => {
-                if (e.currentTarget.open && !otwarte.includes(f)) {
-                  setOtwarte((o) => [...o, f]);
-                }
-              }}
               className="group"
             >
               <summary className="max-w-3xl mx-auto cursor-pointer list-none text-center [&::-webkit-details-marker]:hidden">
@@ -278,14 +287,14 @@ export default function KatalogProduktow() {
                   {CATEGORY_INTRO[f]}
                 </p>
                 <span className="mt-3 inline-flex text-sm font-semibold text-accent group-open:hidden">
-                  Pokaż pozycje ({pasuje.filter((p) => p.category === f).length})
+                  Pokaż pozycje ({pasuje.filter((p) => p.category === f).length}
+                  )
                 </span>
                 <span className="mt-3 hidden text-sm font-semibold text-accent group-open:inline-flex">
                   Zwiń
                 </span>
               </summary>
-              {(filtrAktywny || otwarte.includes(f)) &&
-              GROUP_ORDER.filter((g) =>
+              {GROUP_ORDER.filter((g) =>
                 pasuje.some((p) => p.category === f && p.grupa === g),
               ).map((g) => (
                 <section key={g} className="mt-10">
