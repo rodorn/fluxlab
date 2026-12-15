@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
+import { OFERTA, cenaOferty } from "@/lib/sprzedaz";
 
 export const metadata: Metadata = {
   title: "Darmowe szablony do pobrania | Fluxlab",
@@ -17,16 +18,19 @@ const SZABLONY = [
     plik: "/szablony/brief-strony-internetowej.md",
     tytul: "Brief strony internetowej",
     opis: "15 pytań, które zadajemy przed wyceną strony. Odpowiedz hasłami i odeślij.",
+    oferta: "wizytowka-strona",
   },
   {
     plik: "/szablony/checklista-przed-startem-strony.md",
     tytul: "Checklista przed startem strony",
     opis: "Treść, formularze, technika i to, co sprawdzić tydzień po starcie.",
+    oferta: "wizytowka-strona",
   },
   {
     plik: "/szablony/checklista-ksef-dla-malej-firmy.md",
     tytul: "Checklista KSeF dla małej firmy",
     opis: "Dostęp, program do faktur, kontrahenci i awarie. Z podziałem na ciebie i księgową.",
+    oferta: "faktury-z-excela",
   },
 ];
 
@@ -48,12 +52,14 @@ export default function Szablony() {
               </p>
             </div>
             <div className="max-w-5xl mx-auto sierota-md-3 grid md:grid-cols-3 gap-6">
-              {SZABLONY.map((s) => (
+              {SZABLONY.map((s) => {
+                const o = OFERTA[s.oferta];
+                return (
+                <div key={s.plik} className="flex flex-col">
                 <a
-                  key={s.plik}
                   href={s.plik}
                   download
-                  className="group flex flex-col rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 hover:border-accent/40 transition-colors"
+                  className="group flex flex-col flex-1 rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 hover:border-accent/40 transition-colors"
                 >
                   <h2 className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-accent transition-colors mb-2">
                     {s.tytul}
@@ -63,7 +69,15 @@ export default function Szablony() {
                   </p>
                   <span className="text-sm font-medium text-accent">Pobierz plik .md</span>
                 </a>
-              ))}
+                <a
+                  href={o.strona}
+                  className="mt-3 text-sm text-center rounded-xl border border-accent/40 px-4 py-2 font-medium text-accent hover:bg-accent/10 transition-colors"
+                >
+                  Zrobimy to za Ciebie: {o.nazwa}, {cenaOferty(o)} netto
+                </a>
+                </div>
+                );
+              })}
             </div>
           </div>
         </section>
