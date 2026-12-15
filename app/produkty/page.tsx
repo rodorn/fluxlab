@@ -329,18 +329,18 @@ export default function ProduktyPage() {
               id="budzet-2026"
               className="text-xl font-bold text-gray-900 dark:text-white md:text-2xl"
             >
-              Zapłać w grudniu i obniż podatek za 2026
+              Odbierz fakturę w grudniu i obniż podatek za 2026
             </h2>
             <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              Wydatek na firmę zamówiony i opłacony do 31 grudnia zaliczysz do
-              kosztów 2026, więc zmniejszy dochód, od którego płacisz podatek
-              (dotyczy skali podatkowej i podatku liniowego, ryczałt kosztów nie
-              odlicza). Od 1 stycznia 2027 przez KSeF muszą przechodzić także
-              faktury z kas i drobna sprzedaż do 10 tys. zł miesięcznie, więc
-              integracja z KSeF (od 1 900 zł netto) to wydatek, który i tak Cię
-              czeka. Pierwszy proces do zautomatyzowania zamówisz od 900 zł.
-              Płacisz przed startem pracy, start ustalamy razem, także na
-              styczeń.
+              Faktura na wydatek firmowy z datą do 31 grudnia trafia do kosztów
+              2026, więc zmniejsza dochód, od którego płacisz podatek (dotyczy
+              skali podatkowej i podatku liniowego, ryczałt kosztów nie
+              odlicza). Zamawiasz online, a fakturę VAT dostajesz po opłaceniu.
+              Od 1 stycznia 2027 przez KSeF muszą przechodzić także faktury z
+              kas i drobna sprzedaż do 10 tys. zł miesięcznie, więc integracja z
+              KSeF (od 1 900 zł netto) to wydatek, który i tak Cię czeka.
+              Pierwszy proces do zautomatyzowania zamówisz od 900 zł. Start
+              pracy ustalamy razem, także na styczeń.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/ksef-integracja" className="btn-primary inline-flex">
