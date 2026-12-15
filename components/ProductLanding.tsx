@@ -97,6 +97,8 @@ export interface ProductLandingProps {
   microCopy: string;
   /** Dodatkowe pole formularza, np. liczba pism miesięcznie. */
   poleFormularza?: { etykieta: string; placeholder: string };
+  /** Pole adresu w pierwszym ekranie, uruchamia narzędzie strony. */
+  poleHero?: ReactNode;
   opisFormularza?: { podpowiedzi: string[]; placeholder: string };
   /** Domyślna forma kontaktu w formularzu. */
   serviceName: string;
@@ -258,6 +260,7 @@ export default function ProductLanding(p: ProductLandingProps) {
             {p.podLeadem && (
               <p data-poza-reklama="" className={`mt-3 text-sm text-gray-600 dark:text-gray-300${p.krotkiPierwszyEkranTel ? " max-md:hidden" : ""}`}>{p.podLeadem}</p>
             )}
+            {p.poleHero}
             {(p.cena ?? cenaOd(p.pricing)) && (
               <p
                 {...(p.start1zl || p.cenyReklama ? { "data-poza-reklama": "" } : {})}

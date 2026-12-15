@@ -9,6 +9,7 @@ import MenuDesktop from "./MenuDesktop";
 import LicznikKoszyka from "./LicznikKoszyka";
 import type { LinkMenu, PozycjaMenu } from "@/lib/menu";
 import { useSciezka } from "@/lib/use-sciezka";
+import PasekZamowienia from "./PasekZamowienia";
 
 /** Na telefonie w kategorii pokazujemy tylko 5 linków, po kolei z każdej
  *  kolumny, bo pełna lista przytłaczała. Resztę daje „Zobacz wszystko”.
@@ -108,7 +109,8 @@ export default function HeaderKlient({
   /** Strona produktu z płatnością online: przycisk „Kup” zamiast telefonu i wyceny. */
   kup?: string;
 }) {
-  const bezTelefonu = useSciezka() === "/wlasny-crm";
+  const sciezka = useSciezka();
+  const bezTelefonu = sciezka === "/wlasny-crm";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [mobGrupa, setMobGrupa] = useState<string | null>(null);
@@ -204,6 +206,7 @@ export default function HeaderKlient({
           : "border-b border-transparent"
       }`}
     >
+      {sciezka === "/" && <PasekZamowienia ukryj={scrolled} />}
       {/* Pełna szerokość, bez container-wide */}
       <div className="flex items-center justify-between h-16 px-5 lg:px-8">
         {/* Logo */}

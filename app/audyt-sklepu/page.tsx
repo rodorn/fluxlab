@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import AudytCheck from "@/components/AudytCheck";
+import PoleAudytu from "@/components/PoleAudytu";
 import ProductLanding from "@/components/ProductLanding";
 import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 
@@ -38,6 +39,16 @@ export default function Page() {
         h1="Sprawdź, gdzie Twój sklep gubi klientów, zanim zapłacisz za reklamę"
         lead="Wpisz adres sklepu, a w trzy minuty dostaniesz listę poprawek z ceną naprawy: szybkość produktu na telefonie, koszyk, płatności i dane dla Google. Za darmo."
         bezPrzyciskowHero
+        poleHero={
+          <PoleAudytu
+            zdarzenie="audyt_sklepu_z_hero"
+            cel="/audyt-sklepu"
+            poczatek=""
+            placeholder="adres-twojego-sklepu.pl"
+            przycisk="Sprawdź za darmo"
+            opis="Strona główna, kategoria i produkt na telefonie, koszyk, płatności. Wynik w 3 minuty, bez rejestracji."
+          />
+        }
         ctaLabel="Zbadaj sklep za darmo"
         ctaNote="Diagnoza nic nie kosztuje"
         powiazane={[

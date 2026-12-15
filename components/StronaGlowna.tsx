@@ -10,6 +10,8 @@ import TrackedCTA from "@/components/TrackedCTA";
 import WirtualnyHandlowiec from "@/components/WirtualnyHandlowiec";
 import WitajPonownie from "@/components/WitajPonownie";
 import EtykietaNocna from "@/components/EtykietaNocna";
+import LiczbyHero from "@/components/LiczbyHero";
+import ZgloszenieCrm from "@/components/ZgloszenieCrm";
 import NaglowekSklada from "@/components/NaglowekSklada";
 import PodtytulZrodlo from "@/components/PodtytulZrodlo";
 import RevealOnScroll from "@/components/RevealOnScroll";
@@ -248,13 +250,7 @@ export default function StronaGlowna({
         <section className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-6 pt-16 pb-16 text-center lg:pt-20">
           <WitajPonownie />
           <EtykietaNocna />
-          <Link
-            href="/produkty"
-            data-poza-reklama=""
-            className="mb-6 inline-block text-sm font-semibold text-accent hover:underline"
-          >
-            Stałe ceny, płatność online, faktura VAT →
-          </Link>
+          <LiczbyHero />
           <ZdarzenieRaz nazwa={`hak_${wariant}`} />
           {wariant === "audyt" ? (
             <>
@@ -341,6 +337,7 @@ export default function StronaGlowna({
               >
                 Landing od 790 zł, naprawa obecnej strony od 150 zł
               </p>
+              <ZgloszenieCrm />
               <FormularzKrotki formId="krotki_home" />
             </>
           )}

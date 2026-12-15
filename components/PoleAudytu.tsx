@@ -16,16 +16,32 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
  * salonami samochodowymi. Badania zeszły niżej, na miejsce dowodu, a tu jest
  * jedyna rzecz, która dotyczy każdego, kto tu trafił: jego własna strona.
  */
-export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { zdarzenie?: string }) {
+export default function PoleAudytu({
+  zdarzenie = "audyt_ze_strony_glownej",
+  cel = "/audyt-strony",
+  poczatek = "fluxlab.pl",
+  placeholder = "twojafirma.pl",
+  przycisk = "Zrób darmowy audyt",
+  opis = "Szybkość, certyfikat, widoczność w Google i u asystentów AI, poczta. Wynik w minutę, bez rejestracji i bez adresu e-mail.",
+}: {
+  zdarzenie?: string;
+  cel?: string;
+  poczatek?: string;
+  placeholder?: string;
+  przycisk?: string;
+  opis?: string;
+}) {
   const router = useRouter();
-  const [domena, setDomena] = useState("fluxlab.pl");
+  const [domena, setDomena] = useState(poczatek);
 
   function wyslij(e: React.FormEvent) {
     e.preventDefault();
     const czysta = domena.trim();
     if (!czysta) return;
     zglosZdarzenie(zdarzenie);
-    router.push(`/audyt-strony?domena=${encodeURIComponent(czysta)}`);
+    const adres = `${cel}?domena=${encodeURIComponent(czysta)}`;
+    if (window.location.pathname === cel) window.location.assign(`${adres}#narzedzie`);
+    else router.push(adres);
   }
 
   return (
@@ -45,16 +61,15 @@ export default function PoleAudytu({ zdarzenie = "audyt_ze_strony_glownej" }: { 
           value={domena}
           onChange={(e) => setDomena(e.target.value)}
           onFocus={(e) => e.currentTarget.select()}
-          placeholder="twojafirma.pl"
+          placeholder={placeholder}
           className="flex-1 rounded-lg border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 outline-none transition-colors focus:border-accent dark:border-white/15 dark:bg-white/[0.04] dark:text-white"
         />
         <button type="submit" className="btn-primary">
-          Zrób darmowy audyt
+          {przycisk}
         </button>
       </form>
       <p className="mt-2.5 text-center text-xs text-gray-500 dark:text-white/50">
-        Szybkość, certyfikat, widoczność w Google i u asystentów AI, poczta.
-        Wynik w minutę, bez rejestracji i bez adresu e-mail.
+        {opis}
       </p>
     </div>
   );
