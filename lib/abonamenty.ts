@@ -69,7 +69,7 @@ export const ABONAMENTY: Abonament[] = [
       {
         nazwa: "Dostosowanie Twoich cen do konkurencji",
         href: "/kontakt?utm_source=abonament-ceny",
-        cena: "wycena po rozmowie",
+        cena: "199 zł/mies.",
       },
     ],
   },
