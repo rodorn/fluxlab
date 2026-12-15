@@ -22,6 +22,13 @@ export const OFERTA: Record<string, Oferta> = {
     strona: "/strona-po-wlamaniu",
     pole: ADRES,
   },
+  "wlamanie-czyszczenie": {
+    nazwa: "Czyszczenie strony po włamaniu",
+    netto: 299,
+    miesiecznie: false,
+    strona: "/strona-po-wlamaniu",
+    pole: ADRES,
+  },
   "pogotowie-diagnoza": {
     nazwa: "Diagnoza automatyzacji",
     netto: 49,
@@ -913,6 +920,7 @@ export function poZaplacie(id: string, o: Oferta): string {
 
 const PRZYCISK: Record<string, string> = {
   "wlamanie-diagnoza": "Zamów diagnozę",
+  "wlamanie-czyszczenie": "Zamów czyszczenie",
   "strona-3-dni": "Zamów stronę",
   "pogotowie-diagnoza": "Zamów diagnozę",
   "chatbot-audyt": "Zamów audyt chatbota",

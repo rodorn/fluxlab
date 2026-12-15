@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Zhakowana strona WordPress, diagnoza od 49 zł | Fluxlab",
     description:
-      "Porównujemy pliki z oryginałami z repozytorium WordPressa, usuwamy backdoory i mówimy, którędy weszli. Diagnoza 49 zł, czyszczenie od 299 zł.",
+      "Porównujemy pliki z oryginałami z repozytorium WordPressa, usuwamy backdoory i mówimy, którędy weszli. Diagnoza 49 zł, czyszczenie 299 zł.",
     locale: "pl_PL",
     type: "website",
     images: [
@@ -69,7 +69,8 @@ export default function Page() {
         },
         {
           name: "Czyszczenie",
-          price: "od 299 zł",
+          price: "299 zł",
+          kup: "wlamanie-czyszczenie",
           desc: "Strona ma wrócić do normalnego działania.",
           features: [
             "wszystko z diagnozy",
@@ -103,7 +104,7 @@ export default function Page() {
       }}
       microCopy="Dostępy przysyłasz po ustaleniu zakresu."
       serviceName="Czyszczenie strony po włamaniu"
-      serviceDesc="Usuwanie infekcji z WordPressa i WooCommerce: porównanie plików z oryginałami, skan bazy, raport wejścia i zabezpieczenie. Diagnoza 49 zł, czyszczenie od 299 zł."
+      serviceDesc="Usuwanie infekcji z WordPressa i WooCommerce: porównanie plików z oryginałami, skan bazy, raport wejścia i zabezpieczenie. Diagnoza 49 zł, czyszczenie 299 zł."
       serviceType="Usuwanie skutków włamania na stronę"
     />
   );
