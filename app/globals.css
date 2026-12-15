@@ -1990,3 +1990,17 @@ form[data-obszyta] .btn-primary::after {
     animation: none;
   }
 }
+
+/* Tryb jasny: zamiast dymu WebGL spokojne orbity w kolorze akcentu (odpowiednik ciemnego kosmosu) */
+html:not(.dark) .swiatlo-fraktal {
+  display: none;
+}
+html:not(.dark) .tlo-hero__warstwa {
+  background:
+    radial-gradient(34% 40% at 82% 40%, rgb(var(--accent) / 0.09), transparent 70%),
+    repeating-radial-gradient(circle at 82% 40%, transparent 0 58px, rgb(var(--accent) / 0.13) 58px 59px),
+    radial-gradient(30% 34% at 22% 50%, rgb(34 184 238 / 0.05), transparent 70%);
+}
+html:not(.dark) .tlo-hero__siatka {
+  opacity: 0.55;
+}
