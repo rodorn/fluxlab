@@ -33,9 +33,9 @@ export default function EtykietaNocna() {
   if (!tekst) return null;
   return (
     <div className="pointer-events-none absolute inset-x-0 top-3 flex justify-center lg:top-5">
-      <p className="hero-pigulka pointer-events-auto inline-flex gap-1.5 animate-fade-up rounded-full border border-accent/40 bg-accent/5 px-4 py-1.5 text-sm font-medium text-accent">
-        {tekst}
-        <a href="#kontakt" className="font-semibold underline underline-offset-2">
+      <p className="hero-pigulka pointer-events-auto animate-fade-up rounded-full border border-accent/40 bg-accent/5 px-3 py-1.5 text-center text-xs font-medium text-accent sm:px-4 sm:text-sm">
+        {tekst}{" "}
+        <a href="#kontakt" className="whitespace-nowrap font-semibold underline underline-offset-2">
           Pracujmy razem →
         </a>
       </p>

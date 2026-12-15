@@ -26,9 +26,9 @@ export default function Page() {
       ctaNote="19 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {
-          przed: "Gdy znajdziesz auto, sprawdź jego cenę:",
-          kotwica: "wycena auta z ogłoszeń",
-          href: "/wycena-auta-z-ogloszen",
+          przed: "Gdy znajdziesz auto, sprawdź je przed kupnem:",
+          kotwica: "sprawdzenie auta z Otomoto i OLX",
+          href: "/sprawdz-auto",
           po: ".",
         },
       ]}

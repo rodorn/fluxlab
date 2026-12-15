@@ -486,11 +486,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/wycena-auta-z-ogloszen`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
       url: `${baseUrl}/alert-nowych-ogloszen-auta`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
@@ -801,11 +796,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/polityka-hasel`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
       url: `${baseUrl}/pilnowanie-konkurentow`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
@@ -832,11 +822,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/kontrola-banera-cookies`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/czytelnosc-tekstow`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     },
@@ -881,16 +866,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/streszczenie-umowy`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/odpowiedz-podatkowa`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
       url: `${baseUrl}/faktury-pdf-do-excela`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
@@ -902,11 +877,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/tlumaczenie-strony-en-de`,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/porownanie-umow`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     },

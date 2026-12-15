@@ -29,8 +29,7 @@ const NAJCZESCIEJ = [
 
 const CO_CHCESZ = [
   ["Sprawdzić kontrahenta", "/raport-kontrahenta"],
-  ["Porównać dwie wersje umowy", "/porownanie-umow"],
-  ["Sprawdzić cenę auta z ogłoszenia", "/wycena-auta-z-ogloszen"],
+  ["Sprawdzić auto przed kupnem", "/sprawdz-auto"],
   ["Połączyć formularz z CRM i mailem", "/pakiet-formularz-crm-mail"],
   ["Zamówić stronę firmową", "/strony-www"],
   ["Podłączyć KSeF", "/ksef-integracja"],
@@ -41,8 +40,8 @@ const CO_CHCESZ = [
 
 const NA_POCZATEK = [
   "/raport-kontrahenta",
-  "/porownanie-umow",
-  "/wycena-auta-z-ogloszen",
+  "/sprawdz-auto",
+  "/raport-o-firmie-w-internecie",
 ]
   .map((h) => PRODUCTS_ALL.find((p) => p.href === h))
   .filter((p) => p !== undefined);

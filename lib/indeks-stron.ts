@@ -368,11 +368,6 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona ofertowa z formularzem pod adresem fluxlab.pl/l/twoja-nazwa. Wypełniasz ankietę po płatności, zgłoszenia trafiają mailem na Twój adres."
   },
   {
-    "url": "/wycena-auta-z-ogloszen",
-    "tytul": "Wycena auta z ogłoszeń Otomoto, 19 zł",
-    "opis": "Raport cen podobnych aut z Otomoto dla Twojego ogłoszenia: mediana, zakres cen i najbardziej podobne oferty. Mail zaraz po zamówieniu."
-  },
-  {
     "url": "/alert-nowych-ogloszen-auta",
     "tytul": "Alert nowych ogłoszeń aut z Otomoto, 19 zł/mies.",
     "opis": "Mail z nowymi ogłoszeniami spełniającymi Twoje kryteria z Otomoto, sprawdzane co pół godziny. Pierwszy mail ze stanem na start po zamówieniu."
@@ -648,16 +643,6 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Wpisz adres sklepu: rozpoznamy platformę, zmierzymy stronę główną, kategorię i produkt na telefonie, sprawdzimy cache, obrazy, schema produktu, koszyk, regulamin i płatności. Za darmo, z ceną naprawy."
   },
   {
-    "url": "/streszczenie-umowy",
-    "tytul": "Streszczenie umowy i ryzyk z PDF, 29 zł",
-    "opis": "Wgraj umowę w PDF, a dostaniesz kluczowe zapisy, terminy, kary, ryzyka i punkty do negocjacji. Wynik po kilku minutach, 29 zł netto."
-  },
-  {
-    "url": "/porownanie-umow",
-    "tytul": "Porównanie dwóch wersji umowy z PDF, 19 zł",
-    "opis": "Wgraj dwie wersje umowy w PDF, a dostaniesz listę zmian: co było, co jest i co to zmienia. Wynik po kilku minutach, 19 zł netto."
-  },
-  {
     "url": "/regulamin-sklepu-z-ankiety",
     "tytul": "Regulamin sklepu i polityka prywatności, 99 zł",
     "opis": "Odpowiadasz na 15 pytań o sklep, a dostajesz regulamin i politykę prywatności gotowe do wklejenia na stronę. 99 zł netto jednorazowo."
@@ -671,11 +656,6 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "url": "/faktury-pdf-do-excela",
     "tytul": "Faktury PDF do Excela, 49 zł/mies.",
     "opis": "Wgraj faktury w PDF, a dostaniesz arkusz Excel z numerem, datami, NIP-ami i kwotami. Do 100 faktur w miesiącu, 49 zł netto miesięcznie."
-  },
-  {
-    "url": "/odpowiedz-podatkowa",
-    "tytul": "Wstępna odpowiedź podatkowa od AI, 29 zł",
-    "opis": "Opisz sprawę podatkową, a dostaniesz wstępną odpowiedź z podstawą, krokami i ryzykami. Wynik po kilku minutach, 29 zł netto."
   },
   {
     "url": "/opisy-produktow-z-csv",

@@ -69,8 +69,6 @@ function Pogrupowana({ s, wyroznione = [] }: { s: Sekcja; wyroznione?: string[] 
 
 const KUP_OD_RECKI = [
   "/raport-kontrahenta",
-  "/porownanie-umow",
-  "/wycena-auta-z-ogloszen",
   "/raport-o-firmie-w-internecie",
   "/pakiet-formularz-crm-mail",
 ]

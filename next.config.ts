@@ -291,6 +291,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 15.12: usługi, które AI zrobi samo za darmo, zdjęte ze sklepu.
+      ...[
+        ["/porownanie-umow", "/raport-kontrahenta"],
+        ["/streszczenie-umowy", "/raport-kontrahenta"],
+        ["/wycena-auta-z-ogloszen", "/sprawdz-auto"],
+        ["/polityka-hasel", "/audyt-poczty"],
+        ["/czytelnosc-tekstow", "/audyt-strony"],
+        ["/odpowiedz-podatkowa", "/kalkulator-podatkowy"],
+      ].map(([source, destination]) => ({ source, destination, permanent: true })),
       // Subdomena mta-sts sluzy tylko polityce poczty; reszta nie moze byc
       // druga kopia strony w Google.
       {
