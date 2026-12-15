@@ -40,7 +40,6 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen",
         title: "Narzędzie do automatyzacji rozliczeń",
         description: "Excel, Make, Zapier czy własny skrypt: jak wybrać poziom do skali rozliczeń.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji",
@@ -109,14 +108,12 @@ export const categories: Category[] = [
         title: "Lead w weekend po Black Friday",
         description:
           "Dyżur handlowca w domu, odpoczynek i które leady mają kogoś budzić.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/przerwa-swiateczna-w-firmie",
         title: "Przerwa świąteczna w firmie",
         description:
           "Autoodpowiedź z datą powrotu, dyżur na pilne sprawy i lista zapytań na 7 stycznia.",
-        bezOkladki: true,
       },
     ],
   },
@@ -131,14 +128,12 @@ export const categories: Category[] = [
         title: "Wygasające domeny: jak znaleźć dobrą",
         description:
           "Skąd wiadomo, że domena wygasa, co sprawdzić w jej historii i kiedy lepiej wybrać wolną.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/monitoring-konkurencji-co-sprawdzac",
         title: "Monitoring konkurencji: co sprawdzać",
         description:
           "Ceny, nowe usługi, opinie i szybkość stron: co obserwować i jak często.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/zapier-vs-make",
@@ -203,7 +198,6 @@ export const categories: Category[] = [
         title: "Biała lista VAT: nowy adres API do 1 grudnia 2026",
         description:
           "API wykazu podatników VAT działa pod adresem wykazpodatnikowvat.mf.gov.pl/api. Stary wl-api.mf.gov.pl działa do 1.12.2026. Co zmienić w ERP, CRM i automatyzacjach.",
-        bezOkladki: true,
       },
     ],
   },
@@ -332,176 +326,150 @@ export const categories: Category[] = [
         title: "Kiedy odliczyć VAT z faktury z KSeF",
         description:
           "Liczy się dzień nadania numeru KSeF, nie data wystawienia.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-dla-kontrahenta-zagranicznego-ksef",
         title: "Faktura dla kontrahenta zagranicznego w KSeF",
         description: "Wystawiasz w KSeF, klientowi wysyłasz PDF z kodem QR.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/ksef-jdg-zwolniona-z-vat",
         title: "KSeF w JDG zwolnionej z VAT",
         description:
           "Faktury dla firm w KSeF od 1 kwietnia 2026, mimo zwolnienia.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/data-wystawienia-faktury-ksef",
         title: "Data wystawienia faktury w KSeF",
         description:
           "Faktura online jest wystawiona w dniu wysyłki do KSeF, nie nadania numeru.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-vat-rr-ksef",
         title: "Faktura VAT RR w KSeF",
         description:
           "Dobrowolnie od 1 kwietnia 2026; obowiązek, gdy rolnik wskaże nabywcę.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/zaw-fa-ksef",
         title: "ZAW-FA w spółce",
         description:
           "Jedna osoba w zgłoszeniu nadaje uprawnienia pozostałym; gdy odejdzie, nowe ZAW-FA.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-do-paragonu-ksef",
         title: "Faktura do paragonu a KSeF",
         description:
           "Faktura z kasy poza KSeF do końca 2026; od 2027 dla firm już w KSeF.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef",
         title: "Oznaczenie FP w KSeF",
         description:
           "Faktura do paragonu z oznaczeniem FP nie podwaja sprzedaży ani VAT.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/limit-10-tys-poza-ksef",
         title: "Limit 10 tys. zł poza KSeF",
         description:
           "Faktura, którą przekraczasz 10 tys. zł w miesiącu, i wszystkie kolejne idą przez KSeF.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/ocr-a-ksef",
         title: "OCR a KSeF",
         description:
           "Faktury z KSeF to gotowy plik XML, OCR zostaje przy dokumentach spoza systemu.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/upo-w-ksef",
         title: "UPO w KSeF",
         description:
           "Urzędowe poświadczenie odbioru to dowód przyjęcia faktury, nie jej numer.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/certyfikat-ksef",
         title: "Certyfikat KSeF",
         description:
           "Bez certyfikatu typu offline nie wystawisz faktury w awarii KSeF; wyrób go wcześniej.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/proforma-ksef",
         title: "Proforma a KSeF",
         description:
           "Proforma nie jest fakturą i zostaje poza KSeF; fakturę wystawiasz po zapłacie.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-wewnetrzna-ksef",
         title: "Faktura wewnętrzna a KSeF",
         description:
           "Faktura wewnętrzna nie jest fakturą w rozumieniu ustawy i zostaje poza KSeF; w JPK typ WEW.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/gutschrift-ksef",
         title: "Gutschrift a KSeF",
         description:
           "Bez umowy o samofakturowanie to nie faktura; własną wystawiasz w KSeF.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/zalacznik-do-faktury-ksef",
         title: "Załącznik do faktury w KSeF",
         description:
           "Tylko XML i po zgłoszeniu w e-US; PDF i protokół wysyłasz osobno.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/numeracja-faktur-ksef-2027",
         title: "Numeracja faktur w KSeF w 2027",
         description: "Numer bez roku da w 2027 błąd 440, duplikat faktury.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/numer-ksef-w-przelewie",
         title: "Numer KSeF w przelewie od 2027",
         description: "Od 1.01.2027 numer KSeF albo zbiorczy identyfikator w tytule, także w MPP.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktury-z-ksef-po-zmianie-biura",
         title: "Faktury z KSeF po zmianie biura",
         description:
           "Nowe biuro pobierze faktury z 2026 z KSeF po nadaniu uprawnienia.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktury-kosztowe-z-ksef",
         title: "Faktury kosztowe z KSeF",
         description: "KSeF nie powiadamia o fakturach, program musi pobierać je sam.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala",
         title: "Faktura, gdy KSeF nie działa",
         description:
           "Offline24, niedostępność i awaria: kiedy dosłać fakturę do KSeF.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-zaliczkowa-ksef",
         title: "Faktura zaliczkowa w KSeF",
         description:
           "Zaliczka, rozliczenie i numery KSeF zaliczek w fakturze końcowej.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/samofakturowanie-ksef",
         title: "Samofakturowanie w KSeF",
         description: "Umowa, uprawnienie w KSeF i pole P_17.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/oznaczenia-jpk-ksef",
         title: "Oznaczenia KSeF w JPK_VAT",
         description: "Numer KSeF, OFF, BFK czy DI: co wpisać w ewidencji.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/blad-w-fakturze-ksef",
         title: "Błąd w fakturze w KSeF",
         description:
           "Korekta, zły NIP i odrzucony plik: jak poprawić fakturę w KSeF.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/faktura-dla-osoby-prywatnej-ksef",
         title: "Faktura dla osoby prywatnej a KSeF",
         description:
           "Dla konsumenta KSeF jest dobrowolny; jak przekazać fakturę z KSeF.",
-        bezOkladki: true,
       },
     ],
   },
@@ -522,7 +490,6 @@ export const categories: Category[] = [
         title: "Zmiana formy opodatkowania na 2027",
         description:
           "Termin 20 lutego (w 2027 sobota), wniosek w CEIDG i jak policzyć, czy się opłaca.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/ryczalt-czy-liniowy",
@@ -557,14 +524,12 @@ export const categories: Category[] = [
         title: "e-Doręczenia: adres prywatny i firmowy",
         description:
           "W JDG to dwie osobne skrzynki, prywatna nie zastąpi firmowej.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen",
         title: "Czy firma ma adres do e-Doręczeń",
         description:
           "Adres firmy jest we wpisie w CEIDG albo KRS, urzędu w wyszukiwarce gov.pl.",
-        bezOkladki: true,
       },
     ],
   },
@@ -579,28 +544,24 @@ export const categories: Category[] = [
         title: "Obiekcje klienta: jak na nie odpowiadać",
         description:
           "Obiekcje klienta w sprzedaży B2B: trzy rodzaje, zasada „nie kontrargumentuj”, zdania, które zgadzają się z klientem, i sposób na odpowiedzi umieszczone na stronie, zanim klient zadzwoni.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/klient-mowi-za-drogo",
         title: "Klient mówi, że za drogo: co zrobić",
         description:
           "Klient mówi, że za drogo? Pięć powodów, dla których to rzadko jest cena, trzy pytania o przewagę, sposób pokazania różnicy i pytania, które kończą spór o rabat.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/klient-nie-odpowiada-na-oferte",
         title: "Klient nie odpowiada na ofertę",
         description:
           "Klient nie odpowiada na ofertę? Cztery powody milczenia, plan kontaktu na 14 dni, wiadomość o wycofaniu oferty i pytania, które zapobiegają ciszy.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/spotkanie-z-klientem-przygotowanie",
         title: "Przygotowanie do spotkania z klientem",
         description:
           "Jak przygotować się do spotkania z klientem: 5 kroków przed, 6 zasad w trakcie i 2 rzeczy po spotkaniu oraz 8 błędów, które kosztują sprawę.",
-        bezOkladki: true,
       },
     ],
   },
@@ -627,7 +588,6 @@ export const categories: Category[] = [
         title: "Od czego zacząć automatyzację obsługi klienta",
         description:
           "Zacznij od jednej powtarzalnej sprawy, zmierz efekt po dwóch tygodniach i dopiero wtedy bierz następną.",
-        bezOkladki: true,
       },
       {
         href: "/strefa-wiedzy/automatyzacja-obslugi-klienta",
