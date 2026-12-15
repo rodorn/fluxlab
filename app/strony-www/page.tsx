@@ -146,10 +146,18 @@ export default function StronyWww() {
                 firmowa w 5, sklep w 7.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-                <a href="#kontakt" className="btn-primary">
+                <a href="#kup-strone" className="btn-primary">
+                  Kup stronę od 2 900 zł, termin 3 dni
+                </a>
+                <a href="#kontakt" className="btn-secondary">
                   Napisz do nas
                 </a>
               </div>
+              <ul className="animate-fade-up-4 mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm text-gray-600 dark:text-gray-300">
+                <li>do 5 podstron</li>
+                <li>formularz do CRM</li>
+                <li>hosting w cenie</li>
+              </ul>
               <FormularzKrotki formId="krotki_web" />
             </div>
           </div>
