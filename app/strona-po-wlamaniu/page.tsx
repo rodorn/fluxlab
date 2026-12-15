@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Zhakowana strona WordPress, czyszczenie i raport | Fluxlab",
+  title: "Zhakowana strona WordPress, diagnoza od 49 zł | Fluxlab",
   description:
     "Strona przekierowuje na obce serwisy albo Google ją oznaczył. Porównujemy pliki z oryginałami, usuwamy backdoory i mówimy, którędy weszli. Od 49 zł.",
   alternates: { canonical: "/strona-po-wlamaniu" },
   openGraph: {
-    title: "Zhakowana strona WordPress, czyszczenie i raport | Fluxlab",
+    title: "Zhakowana strona WordPress, diagnoza od 49 zł | Fluxlab",
     description:
       "Porównujemy pliki z oryginałami z repozytorium WordPressa, usuwamy backdoory i mówimy, którędy weszli. Diagnoza 49 zł, czyszczenie od 299 zł.",
     locale: "pl_PL",
@@ -27,9 +27,9 @@ export default function Page() {
   return (
     <ProductLanding
       slug="strona-po-wlamaniu"
-      breadcrumb="Strona po włamaniu"
+      breadcrumb="Ratunek po włamaniu na stronę"
       eyebrow="Ratunek po włamaniu"
-      h1="Zhakowana strona, posprzątana do końca"
+      h1="Zhakowana strona? Diagnoza za 49 zł i czyszczenie do końca"
       lead="Przywrócony backup zwykle przywraca też backdoora. Porównujemy każdy plik strony z oryginałem z repozytorium WordPressa, więc obce pliki znamy w minuty."
       ctaLabel="Zgłoś włamanie"
       ctaNote="Odpisujemy najszybciej, jak się da"

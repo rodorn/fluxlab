@@ -39,6 +39,15 @@ function sterowanaSkryptem(): boolean {
       localStorage.setItem("fl_nie_licz", "1");
       return true;
     }
+    // Podgląd Tag Assistant i debug GTM to wejścia właściciela strony, nie klientów.
+    const odsylacz = document.referrer ? new URL(document.referrer).hostname : "";
+    if (
+      odsylacz === "tagassistant.google.com" ||
+      /[?&](gtm_debug|gtm_auth|gtm_preview)=/.test(location.search)
+    ) {
+      localStorage.setItem("fl_nie_licz", "1");
+      return true;
+    }
     return /HeadlessChrome|Puppeteer|Playwright|Lighthouse|InspectionTool|bot|crawler|spider/i.test(
       navigator.userAgent,
     );
@@ -75,6 +84,13 @@ function Zliczanie() {
 
   useEffect(() => {
     zapamietajZrodlo();
+    try {
+      if (!sessionStorage.getItem("fl_t0")) {
+        sessionStorage.setItem("fl_t0", String(Date.now()));
+      }
+    } catch {
+      /* brak pamięci sesji: czas do zakupu będzie nieznany */
+    }
     if (sterowanaSkryptem()) return;
     // Wyłączenie ustawione na /nie-licz-mnie, dla osób pracujących nad stroną.
     try {

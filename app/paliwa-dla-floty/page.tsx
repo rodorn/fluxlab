@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Ceny paliw dla floty: hurt Orlenu i Twoje stacje | Fluxlab",
+  title: "Ceny paliw dla floty: hurt Orlenu, 29 zł/mies. | Fluxlab",
   description:
     "Codziennie rano hurtowe ceny Orlenu i ceny stacji, które wskażesz, tylko świeże, z datą wpisu. Dla firm z flotą aut. 29 zł netto miesięcznie.",
   alternates: { canonical: "/paliwa-dla-floty" },
   openGraph: {
-    title: "Ceny paliw dla floty: hurt Orlenu i Twoje stacje | Fluxlab",
+    title: "Ceny paliw dla floty: hurt Orlenu, 29 zł/mies. | Fluxlab",
     description:
       "Hurtowe ceny Orlenu i ceny wskazanych stacji w jednym mailu każdego ranka.",
     type: "website",

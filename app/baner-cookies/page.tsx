@@ -5,7 +5,7 @@ import ProductLanding from "@/components/ProductLanding";
 export const metadata: Metadata = {
   title: "Baner cookies i Consent Mode v2, 29 zł/mies. | Fluxlab",
   description:
-    "Lekki baner zgody na cookies: Consent Mode v2, blokowanie Google Analytics i pikseli do czasu zgody, równorzędne przyciski. Poniżej 6 KB, bez limitu odsłon, 29 zł netto miesięcznie.",
+    "Lekki baner cookies: Consent Mode v2, blokowanie Google Analytics i pikseli do czasu zgody, równorzędne przyciski. Poniżej 6 KB, 29 zł netto miesięcznie.",
   alternates: { canonical: "/baner-cookies" },
   openGraph: {
     title: "Baner cookies i Consent Mode v2, 29 zł/mies. | Fluxlab",

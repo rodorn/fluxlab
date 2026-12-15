@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Pogotowie automatyzacji, naprawa n8n i Make | Fluxlab",
+  title: "Pogotowie automatyzacji n8n i Make, od 49 zł | Fluxlab",
   description:
     "Stanęła integracja i nie schodzą zamówienia. Czytamy logi wykonań, znajdujemy wygasłe poświadczenia i ciche awarie. Diagnoza 49 zł, naprawa od 490 zł.",
   alternates: { canonical: "/pogotowie-automatyzacji" },
   openGraph: {
-    title: "Pogotowie automatyzacji, naprawa n8n i Make | Fluxlab",
+    title: "Pogotowie automatyzacji n8n i Make, od 49 zł | Fluxlab",
     description:
       "Stanęła integracja i nie schodzą zamówienia. Czytamy logi wykonań, znajdujemy wygasłe poświadczenia i ciche awarie. Diagnoza 49 zł, naprawa od 490 zł.",
     locale: "pl_PL",

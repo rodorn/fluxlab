@@ -3,12 +3,12 @@ import ProductLanding from "@/components/ProductLanding";
 import HttpsCheck from "@/components/HttpsCheck";
 
 export const metadata: Metadata = {
-  title: "Naprawa HTTPS, koniec ostrzeżeń przeglądarki | Fluxlab",
+  title: "Naprawa HTTPS i certyfikatu od 39 zł | Fluxlab",
   description:
-    "Wygasły certyfikat oznacza pełnoekranowe ostrzeżenie dla każdego odwiedzającego. Diagnozujemy przyczynę i naprawiamy szyfrowanie razem z przekierowaniami.",
+    "Wygasły certyfikat to pełnoekranowe ostrzeżenie dla każdego odwiedzającego. Diagnozujemy przyczynę i naprawiamy HTTPS z przekierowaniami. Od 39 zł.",
   alternates: { canonical: "/naprawa-https" },
   openGraph: {
-    title: "Naprawa HTTPS, koniec ostrzeżeń przeglądarki | Fluxlab",
+    title: "Naprawa HTTPS i certyfikatu od 39 zł | Fluxlab",
     description:
       "Diagnoza i naprawa warstwy szyfrowania: wygasły certyfikat, certyfikat hostingu, pętla przekierowań, mieszana treść.",
     locale: "pl_PL",

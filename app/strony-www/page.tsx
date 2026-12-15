@@ -18,12 +18,12 @@ import TabelaCennika from "@/components/TabelaCennika";
 import DlaZakupow from "@/components/DlaZakupow";
 
 export const metadata: Metadata = {
-  title: "Tworzenie stron WWW i poprawki w obecnych | Fluxlab",
+  title: "Strony WWW i poprawki w obecnych od 790 zł | Fluxlab",
   description:
     "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI. Hosting w cenie wdrożenia. Landing page od 790 zł, strona w 3 dni 2 900 zł.",
   alternates: { canonical: "/strony-www" },
   openGraph: {
-    title: "Tworzenie stron WWW i poprawki w obecnych | Fluxlab",
+    title: "Strony WWW i poprawki w obecnych od 790 zł | Fluxlab",
     description: "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI.",
     locale: "pl_PL",
     type: "website",

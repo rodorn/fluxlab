@@ -3,12 +3,12 @@ import ProductLanding from "@/components/ProductLanding";
 import DomenaCheck from "@/components/DomenaCheck";
 
 export const metadata: Metadata = {
-  title: "Kto jest właścicielem domeny, sprawdź za darmo | Fluxlab",
+  title: "Właściciel domeny: test za darmo, od 49 zł | Fluxlab",
   description:
-    "W rejestrze wpisany jest jeden podmiot i to on decyduje o adresie, stronie i poczcie. Sprawdź za darmo, czy to Twoja firma i kiedy wygasa rejestracja.",
+    "Jeden podmiot z rejestru decyduje o adresie, stronie i poczcie. Sprawdź za darmo, czy to Twoja firma i kiedy wygasa rejestracja. Pilnowanie od 49 zł mies.",
   alternates: { canonical: "/wlasnosc-domeny" },
   openGraph: {
-    title: "Kto jest właścicielem domeny, sprawdź za darmo | Fluxlab",
+    title: "Właściciel domeny: test za darmo, od 49 zł | Fluxlab",
     description:
       "Abonent domeny decyduje o stronie i poczcie firmowej. Sprawdzenie w publicznym rejestrze, od ręki i bez rejestracji.",
     locale: "pl_PL",

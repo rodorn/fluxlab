@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Audyt chatbota, co asystent AI mówi klientom | Fluxlab",
+  title: "Audyt chatbota: co mówi klientom, 69 zł | Fluxlab",
   description:
     "Zadajemy Twojemu botowi 150 realnych pytań klienta i zderzamy odpowiedzi z cennikiem, regulaminem i zasadami zwrotów. Wyłapujemy halucynacje. 69 zł.",
   alternates: { canonical: "/audyt-chatbota" },

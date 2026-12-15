@@ -61,3 +61,27 @@ export function zglosZdarzenie(zdarzenie: string, sciezka?: string): void {
     keepalive: true,
   }).catch(() => {});
 }
+
+/** Przedział czasu od wejścia na stronę w tej sesji, do zdarzeń kup_czas_*.
+ *  Znacznik fl_t0 ustawia LicznikWizyt przy pierwszej odsłonie. */
+export function przedzialOdWejscia(): string {
+  try {
+    const t0 = Number(sessionStorage.getItem("fl_t0"));
+    if (!t0) return "nieznany";
+    const s = (Date.now() - t0) / 1000;
+    if (s < 30) return "do30s";
+    if (s < 120) return "do2m";
+    if (s < 300) return "do5m";
+    if (s < 900) return "do15m";
+    return "ponad15m";
+  } catch {
+    return "nieznany";
+  }
+}
+
+/** Wysłany formularz: jedno wspólne zdarzenie do liczenia współczynnika
+ *  oraz zdarzenie z typem formularza (lead_<typ>) do rozbicia. */
+export function zglosFormularz(typ: string): void {
+  zglosZdarzenie("formularz_wyslany");
+  zglosZdarzenie(`lead_${typ}`);
+}

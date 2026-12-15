@@ -312,6 +312,109 @@ Ceny energii na jutro, godzina po godzinie, na https://fluxlab.pl/ceny-energii-j
 - [Opieka nad wizytówką Google](https://fluxlab.pl/profil-firmy-google): uporządkowany Profil Firmy w Google, post co tydzień, odpowiedzi na opinie i miesięczny pomiar telefonów z Map. 349 zł netto miesięcznie, sprawdzenie obecnego wpisu 0 zł.
 - [Benchmarking konkurencji](https://fluxlab.pl/benchmarking-konkurencji): cykliczny raport o cenach, nowych usługach, social mediach, szybkości stron i opiniach Google konkurentów. Co miesiąc 39 zł, co tydzień 49 zł, codziennie 69 zł netto miesięcznie.
 
+## Wszystkie produkty z ceną netto i adresem zakupu
+
+Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
+
+- [Diagnoza strony po włamaniu](https://fluxlab.pl/strona-po-wlamaniu): Diagnoza strony po włamaniu 49 zł.
+- [Diagnoza automatyzacji](https://fluxlab.pl/pogotowie-automatyzacji): Diagnoza automatyzacji 49 zł; Opieka nad automatyzacjami 299 zł mies.
+- [Audyt chatbota](https://fluxlab.pl/audyt-chatbota): Audyt chatbota 69 zł; Audyt chatbota z regresją 199 zł mies.
+- [Audyt marż](https://fluxlab.pl/audyt-marz): Audyt marż 49 zł; Comiesięczny rachunek marż 149 zł mies.
+- [Prowadzenie profilu firmy w Google](https://fluxlab.pl/profil-firmy-google): Prowadzenie profilu firmy w Google 349 zł mies.
+- [Sprzedaż ze Stripe co dzień](https://fluxlab.pl/sprzedaz-stripe-codziennie): Sprzedaż ze Stripe co dzień 19 zł mies.
+- [Formularz do arkusza i Teams lub Slacka](https://fluxlab.pl/formularz-do-arkusza-i-teams): Formularz do arkusza i Teams lub Slacka 19 zł mies.
+- [Firma w internecie: raport PDF](https://fluxlab.pl/raport-o-firmie-w-internecie): Firma w internecie: raport PDF 29 zł.
+- [Raport dostępności WCAG](https://fluxlab.pl/raport-dostepnosci-wcag): Raport dostępności WCAG 49 zł.
+- [Załączniki z maila do folderów na Dysku](https://fluxlab.pl/zalaczniki-z-maila-do-folderow): Załączniki z maila do folderów na Dysku 19 zł mies.
+- [Faktury z maila na Dysk i do arkusza](https://fluxlab.pl/faktury-z-maila-na-dysk): Faktury z maila na Dysk i do arkusza 29 zł mies.
+- [Transkrypcja nagrań ze streszczeniem](https://fluxlab.pl/transkrypcja-nagran): Transkrypcja nagrań ze streszczeniem 49 zł mies.
+- [Protokół ze spotkania z listą zadań](https://fluxlab.pl/protokol-ze-spotkania): Protokół ze spotkania z listą zadań 79 zł mies.
+- [Posty z artykułów: LinkedIn i Facebook](https://fluxlab.pl/posty-z-artykulow-bloga): Posty z artykułów: LinkedIn i Facebook 49 zł mies.
+- [Omnibus w sklepie: raport](https://fluxlab.pl/omnibus-w-sklepie): Omnibus w sklepie: raport 29 zł.
+- [Benchmarking konkurencji raz w miesiącu](https://fluxlab.pl/benchmarking-konkurencji): Benchmarking konkurencji raz w miesiącu 39 zł mies.; Benchmarking konkurencji raz w tygodniu 49 zł mies.; Benchmarking konkurencji codziennie 69 zł mies.
+- [Skaner domen: wyszukiwanie](https://fluxlab.pl/skaner-domen): Skaner domen: wyszukiwanie 29 zł; Skaner domen: pilnowanie do 20 domen 9 zł mies.
+- [SPF, DKIM i DMARC z instrukcją](https://fluxlab.pl/spf-dkim-dmarc): SPF, DKIM i DMARC z instrukcją 19 zł.
+- [Polityka haseł dla firmy](https://fluxlab.pl/polityka-hasel): Polityka haseł dla firmy 19 zł.
+- [Pilnowanie rekordów DNS jednej domeny](https://fluxlab.pl/pilnowanie-dns): Pilnowanie rekordów DNS jednej domeny 9 zł mies.
+- [Bezpieczny odbiór plików od klientów](https://fluxlab.pl/bezpieczny-odbior-plikow): Bezpieczny odbiór plików od klientów 19 zł mies.
+- [Polityka cookies ze skanu strony](https://fluxlab.pl/polityka-cookies): Polityka cookies ze skanu strony 49 zł.
+- [Kopia zapasowa WordPressa](https://fluxlab.pl/kopia-wordpressa): Kopia zapasowa WordPressa 29 zł mies.
+- [Miesięczny skan wtyczek WordPressa](https://fluxlab.pl/skan-wtyczek-wordpress): Miesięczny skan wtyczek WordPressa 29 zł mies.
+- [Pilnowanie zmian u konkurentów](https://fluxlab.pl/pilnowanie-konkurentow): Pilnowanie zmian u konkurentów 29 zł mies.
+- [Artykuł z filmu YouTube co tydzień](https://fluxlab.pl/artykul-z-filmu-youtube): Artykuł z filmu YouTube co tydzień 99 zł mies.
+- [Kontrola banera cookies i Consent Mode v2](https://fluxlab.pl/kontrola-banera-cookies): Kontrola banera cookies i Consent Mode v2 19 zł.
+- [Strona firmy z wizytówki Google](https://fluxlab.pl/strona-wizytowka): Strona firmy z wizytówki Google 99 zł; Utrzymanie strony z wizytówki Google 19 zł mies.
+- [Raport Google Analytics prostym językiem](https://fluxlab.pl/raport-google-analytics): Raport Google Analytics prostym językiem 29 zł mies.
+- [Raport Google Ads z alertem przepalania](https://fluxlab.pl/raport-google-ads): Raport Google Ads z alertem przepalania 49 zł mies.
+- [Czytelność i poprawność tekstów strony](https://fluxlab.pl/czytelnosc-tekstow): Czytelność i poprawność tekstów strony 19 zł.
+- [Monitoring wersji językowych](https://fluxlab.pl/kontrola-jezykow): Monitoring wersji językowych 99 zł mies.
+- [Skan przecen w sklepie](https://fluxlab.pl/rejestr-cen): Skan przecen w sklepie 49 zł; Rejestr cen 99 zł mies.
+- [Monitoring kart paliwowych](https://fluxlab.pl/kontrola-paliwa): Monitoring kart paliwowych 149 zł mies.
+- [Pilnowanie mapy strony](https://fluxlab.pl/mapa-strony): Pilnowanie mapy strony 99 zł mies.
+- [Monitoring dostępności strony](https://fluxlab.pl/monitoring-dostepnosci): Monitoring dostępności strony 19 zł mies.
+- [Pilnowanie cen konkurencji](https://fluxlab.pl/pilnowanie-cen-konkurencji): Pilnowanie cen konkurencji 39 zł mies.
+- [Szybkość strony co miesiąc](https://fluxlab.pl/szybkosc-strony-co-miesiac): Szybkość strony co miesiąc 19 zł mies.
+- [Pilnowanie wizytówki Google](https://fluxlab.pl/pilnowanie-wizytowki-google): Pilnowanie wizytówki Google 29 zł mies.
+- [Widoczność na frazy w Google](https://fluxlab.pl/widocznosc-na-frazy-w-google): Widoczność na frazy w Google 39 zł mies.
+- [Audyt strony co miesiąc](https://fluxlab.pl/audyt-strony-co-miesiac): Audyt strony co miesiąc 19 zł mies.
+- [Strażnik konwersji](https://fluxlab.pl/straznik-konwersji): Strażnik konwersji 29 zł mies.
+- [Zmiany w KRS kontrahentów](https://fluxlab.pl/zmiany-w-krs-kontrahentow): Zmiany w KRS kontrahentów 29 zł mies.
+- [Alert MSiG](https://fluxlab.pl/alert-msig): Alert MSiG 39 zł mies.
+- [Alert wycieku haseł](https://fluxlab.pl/alert-wycieku-hasel): Alert wycieku haseł 19 zł mies.
+- [Strażnik formularza kontaktowego](https://fluxlab.pl/straznik-formularza): Strażnik formularza kontaktowego 19 zł mies.
+- [Pilnowanie ważności certyfikatu](https://fluxlab.pl/naprawa-https): Pilnowanie ważności certyfikatu 39 zł mies.
+- [Monitoring widoczności w Google](https://fluxlab.pl/widocznosc-w-google): Monitoring widoczności w Google 39 zł mies.
+- [Pilnowanie domeny](https://fluxlab.pl/wlasnosc-domeny): Pilnowanie domeny 49 zł mies.
+- [Landing na jedną kampanię](https://fluxlab.pl/landing-z-platnoscia): Landing na jedną kampanię 299 zł; Landing z płatnością 790 zł; Landing na kolejną kampanię 190 zł.
+- [Naprawa warunków wstępnych widoczności w AI](https://fluxlab.pl/widocznosc-w-ai): Naprawa warunków wstępnych widoczności w AI 890 zł.
+- [Wdrożenie pojedynczego przepływu n8n](https://fluxlab.pl/wdrozenie-n8n-cena): Wdrożenie pojedynczego przepływu n8n 790 zł; Opieka nad n8n 190 zł mies.
+- [Formularz leadów z listą zgłoszeń](https://fluxlab.pl/formularz-leadow): Formularz leadów z listą zgłoszeń 49 zł mies.
+- [Odpowiedź na leada w minutę](https://fluxlab.pl/odpowiedz-na-leada): Odpowiedź na leada w minutę 29 zł mies.
+- [Prośba o opinię Google](https://fluxlab.pl/prosba-o-opinie-google): Prośba o opinię Google 29 zł mies.
+- [Kalkulator wyceny na stronę](https://fluxlab.pl/kalkulator-wyceny): Kalkulator wyceny na stronę 49 zł mies.
+- [Widget opinii na stronę](https://fluxlab.pl/widget-opinii): Widget opinii na stronę 39 zł mies.
+- [Baner cookies i Consent Mode v2](https://fluxlab.pl/baner-cookies): Baner cookies i Consent Mode v2 29 zł mies.
+- [Czat AI z wiedzy strony](https://fluxlab.pl/czat-ai-na-strone): Czat AI z wiedzy strony 99 zł mies.
+- [Zamówienia publiczne BZP](https://fluxlab.pl/zamowienia-publiczne-bzp): Zamówienia publiczne BZP 49 zł mies.
+- [Rezerwacje online](https://fluxlab.pl/rezerwacje-online): Rezerwacje online 39 zł mies.
+- [Ankieta NPS](https://fluxlab.pl/ankieta-nps): Ankieta NPS 29 zł mies.
+- [Ocena leada przez AI](https://fluxlab.pl/ocena-leada-ai): Ocena leada przez AI 29 zł mies.
+- [Dane firmy do leada z NIP](https://fluxlab.pl/dane-firmy-z-nip): Dane firmy do leada z NIP 19 zł mies.
+- [Audyt asystenta AI](https://fluxlab.pl/asystent-ai-na-stronie): Audyt asystenta AI 69 zł.
+- [Streszczenie umowy i ryzyk](https://fluxlab.pl/streszczenie-umowy): Streszczenie umowy i ryzyk 29 zł.
+- [Porównanie dwóch wersji umowy](https://fluxlab.pl/porownanie-umow): Porównanie dwóch wersji umowy 19 zł.
+- [Faktury PDF do Excela](https://fluxlab.pl/faktury-pdf-do-excela): Faktury PDF do Excela 49 zł mies.
+- [Tłumaczenie strony na angielski i niemiecki](https://fluxlab.pl/tlumaczenie-strony-en-de): Tłumaczenie strony na angielski i niemiecki 199 zł.
+- [Regulamin sklepu i polityka prywatności](https://fluxlab.pl/regulamin-sklepu-z-ankiety): Regulamin sklepu i polityka prywatności 99 zł.
+- [Wstępna odpowiedź podatkowa](https://fluxlab.pl/odpowiedz-podatkowa): Wstępna odpowiedź podatkowa 29 zł.
+- [Opieka nad stroną: 2 poprawki na kwartał, monitoring](https://fluxlab.pl/strony-www): Opieka nad stroną: 2 poprawki na kwartał, monitoring 300 zł mies.; Opieka nad stroną: 5 poprawek na kwartał, monitoring 600 zł mies.; Opieka nad stroną: 10 poprawek na kwartał, monitoring 1 280 zł mies.
+- [Formularz, CRM i mail: gotowy pakiet](https://fluxlab.pl/pakiet-formularz-crm-mail): Formularz, CRM i mail: gotowy pakiet 1 200 zł.
+- [Nabory dotacji OZE: alert o zmianach na stronach programów](https://fluxlab.pl/nabory-dotacji-oze): Nabory dotacji OZE: alert o zmianach na stronach programów 19 zł mies.
+- [Faktury kosztowe z KSeF na maila, codziennie](https://fluxlab.pl/faktury-kosztowe-z-ksef-na-mail): Faktury kosztowe z KSeF na maila, codziennie 29 zł mies.
+- [Kontrola faktur kosztowych z KSeF przed zapłatą](https://fluxlab.pl/kontrola-faktur-kosztowych): Kontrola faktur kosztowych z KSeF przed zapłatą 39 zł mies.
+- [Faktury z Excela do KSeF](https://fluxlab.pl/faktury-z-excela-do-ksef): Faktury z Excela do KSeF 49 zł mies.
+- [Paragon do arkusza](https://fluxlab.pl/paragon-do-arkusza): Paragon do arkusza 29 zł mies.
+- [Wzmianki o firmie w sieci co tydzień](https://fluxlab.pl/wzmianki-o-firmie-w-sieci): Wzmianki o firmie w sieci co tydzień 39 zł mies.
+- [Nowe spółki w branży i regionie co tydzień](https://fluxlab.pl/nowe-spolki-w-branzy-i-regionie): Nowe spółki w branży i regionie co tydzień 49 zł mies.
+- [Przypomnienia o płatnościach faktur z KSeF](https://fluxlab.pl/przypomnienia-o-platnosciach): Przypomnienia o płatnościach faktur z KSeF 39 zł mies.
+- [Należności i przeterminowane faktury z KSeF co tydzień](https://fluxlab.pl/naleznosci-i-przeterminowane-faktury): Należności i przeterminowane faktury z KSeF co tydzień 29 zł mies.
+- [Paczka miesięczna faktur z KSeF dla biura rachunkowego](https://fluxlab.pl/paczka-miesieczna-dla-biura): Paczka miesięczna faktur z KSeF dla biura rachunkowego 19 zł mies.
+- [Alert zmian stóp NBP i WIRON](https://fluxlab.pl/alert-stop-procentowych): Alert zmian stóp NBP i WIRON 19 zł mies.
+- [Kalkulator raty i leasingu dla komisu](https://fluxlab.pl/kalkulator-raty-komis): Kalkulator raty i leasingu dla komisu 49 zł mies.
+- [Wycena auta z ogłoszeń](https://fluxlab.pl/wycena-auta-z-ogloszen): Wycena auta z ogłoszeń 19 zł.
+- [Alert nowych ogłoszeń auta](https://fluxlab.pl/alert-nowych-ogloszen-auta): Alert nowych ogłoszeń auta 19 zł mies.
+- [Dzienny mail z cenami paliw: hurt Orlenu i Twoje stacje](https://fluxlab.pl/paliwa-dla-floty): Dzienny mail z cenami paliw: hurt Orlenu i Twoje stacje 29 zł mies.
+- [Kalkulator zdolności kredytowej dla pośrednika](https://fluxlab.pl/kalkulator-zdolnosci-kredytowej): Kalkulator zdolności kredytowej dla pośrednika 49 zł mies.
+- [Kalkulator PV z magazynem dla instalatora](https://fluxlab.pl/kalkulator-pv-z-magazynem): Kalkulator PV z magazynem dla instalatora 99 zł mies.
+- [Newsletter z bloga](https://fluxlab.pl/newsletter-z-bloga): Newsletter z bloga 29 zł mies.
+- [Landing z formularzem w 10 minut](https://fluxlab.pl/landing-z-formularza): Landing z formularzem w 10 minut 29 zł mies.
+- [Weryfikacja rachunków przed przelewem](https://fluxlab.pl/weryfikacja-rachunkow): Weryfikacja rachunków przed przelewem 29 zł mies.
+- [Monitoring kontrahentów na białej liście VAT](https://fluxlab.pl/monitoring-kontrahentow): Monitoring kontrahentów na białej liście VAT 29 zł mies.
+- [Raport kontrahenta w PDF](https://fluxlab.pl/raport-kontrahenta): Raport kontrahenta w PDF 19 zł.
+- [Sprawdzenie auta przed zakupem](https://fluxlab.pl/sprawdzenie-auta): Sprawdzenie auta przed zakupem 19 zł.
+- [Porównanie SEO z 3 konkurentami](https://fluxlab.pl/porownanie-seo): Porównanie SEO z 3 konkurentami 29 zł.
+- [Wpięcie formularza ze strony w Twój CRM](https://fluxlab.pl/integracje-api): Wpięcie formularza ze strony w Twój CRM 299 zł.
+
 ## Własne badania
 
 - [Co jest nie tak ze stronami dealerów samochodowych](https://fluxlab.pl/strefa-wiedzy/co-jest-nie-tak-ze-stronami-dealerow): 386 sprawdzonych stron.

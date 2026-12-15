@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { event as gaEvent } from "@/lib/gtag";
+import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 /** purchase w GA4 po powrocie ze Stripe; raz na sesję płatności. */
 export default function PomiarZakupu({ wartosc, produkt }: { wartosc: number; produkt: string }) {
@@ -13,6 +14,7 @@ export default function PomiarZakupu({ wartosc, produkt }: { wartosc: number; pr
       if (localStorage.getItem(klucz)) return;
       localStorage.setItem(klucz, "1");
     } catch {}
+    zglosZdarzenie(`zakup_ok_${produkt}`.slice(0, 40));
     gaEvent("purchase", {
       transaction_id: id,
       value: wartosc,

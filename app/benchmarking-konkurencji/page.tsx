@@ -4,7 +4,7 @@ import ProductLanding from "@/components/ProductLanding";
 export const metadata: Metadata = {
   title: "Monitoring i analiza konkurencji od 39 zł/mies. | Fluxlab",
   description:
-    "Monitoring konkurencji: ceny, nowe usługi, social media, szybkość stron i opinie Google. Analiza konkurencji w raporcie codziennie, co tydzień albo co miesiąc, od 39 zł netto.",
+    "Monitoring konkurencji: ceny, nowe usługi, social media, szybkość stron i opinie Google. Raport codziennie, co tydzień albo co miesiąc, od 39 zł netto.",
   alternates: { canonical: "/benchmarking-konkurencji" },
   openGraph: {
     title: "Monitoring i analiza konkurencji od 39 zł/mies. | Fluxlab",

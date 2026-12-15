@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Wygasające domeny .pl i monitoring domeny od 9 zł/mies. | Fluxlab",
+  title: "Wygasające domeny .pl, monitoring od 9 zł/mies. | Fluxlab",
   description:
-    "Sprawdzamy, które domeny wygasają i które są wolne pod frazy Twojej branży. Raport do 48 godzin za 29 zł netto, monitoring domeny (do 20 adresów) za 9 zł miesięcznie.",
+    "Sprawdzamy, które domeny wygasają i które są wolne pod frazy Twojej branży. Raport do 48 godzin za 29 zł netto, monitoring (do 20 adresów) 9 zł mies.",
   alternates: { canonical: "/skaner-domen" },
   openGraph: {
-    title: "Wygasające domeny .pl i monitoring domeny od 9 zł/mies. | Fluxlab",
+    title: "Wygasające domeny .pl, monitoring od 9 zł/mies. | Fluxlab",
     description:
       "Wygasające i wolne domeny .pl pod Twoje frazy w jednym raporcie, a do tego codzienny monitoring wybranych domen.",
     locale: "pl_PL",
