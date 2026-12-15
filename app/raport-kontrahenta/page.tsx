@@ -25,6 +25,24 @@ export default function Page() {
       breadcrumb="Raport kontrahenta"
       h1="Sprawdź nowego kontrahenta, zanim podpiszesz umowę albo zapłacisz"
       lead="Podajesz NIP, a my sprawdzamy firmę w 17 źródłach: rejestrach, listach sankcyjnych, wyrokach, mediach i w jej domenie. Na pierwszej stronie PDF dostajesz werdykt, wskaźnik ryzyka od 0 do 100 i 3 rzeczy do sprawdzenia przed przelewem."
+      podLeadem={
+        <a href="/pobierz/przyklad-raport-kontrahenta.pdf" target="_blank" className="font-semibold text-accent underline underline-offset-2">
+          Zobacz przykładowy raport: CD Projekt, PDF, 9 stron →
+        </a>
+      }
+      poCenniku={
+        <a href="/pobierz/przyklad-raport-kontrahenta.pdf" target="_blank" className="group mx-auto block max-w-sm">
+          <img
+            src="/pobierz/przyklad-raport-kontrahenta-1.webp"
+            alt="Pierwsza strona przykładowego raportu: werdykt niskie ryzyko, wskaźnik 0 na 100, 3 rzeczy przed przelewem i tabela 17 źródeł"
+            width={800}
+            height={1131}
+            loading="lazy"
+            className="w-full rounded-xl border border-gray-200 shadow-md transition group-hover:shadow-lg dark:border-gray-700"
+          />
+          <span className="mt-3 block font-semibold text-accent underline underline-offset-2">Pierwsza strona przykładowego raportu. Otwórz cały PDF →</span>
+        </a>
+      }
       ctaLabel="Zamów raport"
       ctaNote="19 zł netto jednorazowo, płatność kartą"
       checks={[
