@@ -48,6 +48,7 @@ export const SEKCJE: Sekcja[] = [
         hub: "/automatyzacja-leadow-crm",
         strony: [
           s("/wlasny-crm", "Własny CRM (FluxCRM)"),
+          s("/pakiet-formularz-crm-mail", "Formularz, CRM i mail w 5 dni"),
           s("/automatyzacja-leadow-crm", "Automatyzacja leadów w CRM"),
           s("/automatyzacja-procesow-biznesowych", "Automatyzacja procesów biznesowych"),
           s("/automatyzacja-formularza-do-pipedrive", "Formularz do Pipedrive"),

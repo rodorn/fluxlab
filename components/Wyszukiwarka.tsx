@@ -78,6 +78,7 @@ export default function Wyszukiwarka({
   const [zapytanie, setZapytanie] = useState("");
   const [aktywny, setAktywny] = useState(0);
   const [wiersze, setWiersze] = useState<Wiersz[]>([]);
+  const [ceny, setCeny] = useState<Record<string, string>>({});
   const okno = useRef<HTMLDivElement>(null);
   const pole = useRef<HTMLInputElement>(null);
   const lista = useRef<HTMLUListElement>(null);
@@ -103,6 +104,10 @@ export default function Wyszukiwarka({
   useEffect(() => {
     if (!otwarte || wiersze.length) return;
     let anulowano = false;
+    import("@/lib/products").then((m) => {
+      if (anulowano) return;
+      setCeny(Object.fromEntries(m.CENNIK.map((p) => [p.href, p.price])));
+    });
     import("@/lib/indeks-stron").then((m) => {
       if (anulowano) return;
       setWiersze(
@@ -337,9 +342,18 @@ export default function Wyszukiwarka({
                     <span className="truncate text-sm font-medium text-gray-900 dark:text-white">
                       {podswietl(w.wpis.tytul, w.tytulN, slowa)}
                     </span>
-                    <span className="hidden shrink-0 text-xs text-gray-400 sm:block">
-                      {w.wpis.url}
-                    </span>
+                    {ceny[w.wpis.url] ? (
+                      <span className="shrink-0 text-xs font-semibold text-accent">
+                        {ceny[w.wpis.url]}
+                        <span className="ml-2 rounded-md bg-accent/10 px-2 py-0.5">
+                          Kup
+                        </span>
+                      </span>
+                    ) : (
+                      <span className="hidden shrink-0 text-xs text-gray-400 sm:block">
+                        {w.wpis.url}
+                      </span>
+                    )}
                   </div>
                   <p className="mt-0.5 line-clamp-2 text-xs leading-snug text-gray-500 dark:text-white/55">
                     {slowa.length

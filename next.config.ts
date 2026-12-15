@@ -326,6 +326,17 @@ const nextConfig: NextConfig = {
         destination: "/naleznosci-i-przeterminowane-faktury",
         permanent: false,
       },
+      // 15.12: adresy z planu cyklu zwracaly 404 (cykl/z12-404-*.txt), strony sa pod innymi sciezkami.
+      {
+        source: "/kalkulator-zus",
+        destination: "/narzedzia/kalkulator-zus",
+        permanent: false,
+      },
+      {
+        source: "/faktura-vat-rr-ksef",
+        destination: "/strefa-wiedzy/faktura-vat-rr-ksef",
+        permanent: false,
+      },
       // Facebook skleja link z kolejnym slowem posta (21.11: /narzedziaprzepisanie
       // i /narzedziaspotkań z m.facebook.com konczyly sie 404).
       {

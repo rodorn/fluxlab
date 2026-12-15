@@ -84,6 +84,7 @@ export const MENU: PozycjaMenu[] = [
         tytul: "CRM i leady",
         linki: [
           l("/wlasny-crm"),
+          l("/pakiet-formularz-crm-mail", "1 200 zł"),
           l("/automatyzacja-leadow-crm"),
           l("/automatyczne-przypisywanie-leadow"),
           l("/automatyzacja-follow-up"),
@@ -181,7 +182,7 @@ export const MENU: PozycjaMenu[] = [
   },
   {
     id: "produkty",
-    etykieta: "Gotowe usługi",
+    etykieta: "Kup od ręki od 19 zł",
     href: "/produkty",
     kolumny: [
       {
@@ -216,10 +217,10 @@ export const MENU: PozycjaMenu[] = [
       },
     ],
     kafel: {
-      tytul: "Wszystkie produkty",
-      opis: "Gotowe usługi z ceną z góry, rezygnacja w dowolnym dniu.",
-      href: "/produkty",
-      cta: "Zobacz listę",
+      tytul: "Raport o kontrahencie, 19 zł",
+      opis: "Wykaz VAT, KRS i MSiG w jednym PDF na Twój e-mail. Płacisz online.",
+      href: "/raport-kontrahenta",
+      cta: "Kup za 19 zł",
     },
   },
   {

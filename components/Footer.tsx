@@ -3,6 +3,8 @@ import Link from "next/link";
 import { SEKCJE, type Sekcja, type Strona } from "@/lib/sekcje";
 import { categories } from "@/lib/categories";
 import ZnakFl from "./ZnakFl";
+import KolumnaStopki from "./KolumnaStopki";
+import { PRODUCTS } from "@/lib/products";
 import KopiujMail from "./KopiujMail";
 import StatusOnline from "./StatusOnline";
 import Kolofon from "./Kolofon";
@@ -18,21 +20,11 @@ const sekcja = (slug: string): Sekcja => SEKCJE.find((x) => x.slug === slug)!;
 const POMIN = new Set(["/cv", "/panel", "/dziekuje"]);
 
 const LINK = "text-sm text-gray-600 dark:text-gray-400 hover:text-accent transition-colors";
-const NAGLOWEK_KOLUMNY =
-  "text-sm font-semibold text-gray-900 dark:text-white hover:text-accent transition-colors";
-
 function Kolumna({ s, children }: { s: Sekcja; children: React.ReactNode }) {
   return (
-    <div>
-      {s.hub ? (
-        <Link href={s.hub} prefetch={false} className={NAGLOWEK_KOLUMNY}>
-          {s.nazwa}
-        </Link>
-      ) : (
-        <p className="text-sm font-semibold text-gray-900 dark:text-white">{s.nazwa}</p>
-      )}
-      <div className="mt-3 space-y-4">{children}</div>
-    </div>
+    <KolumnaStopki nazwa={s.nazwa} hub={s.hub}>
+      {children}
+    </KolumnaStopki>
   );
 }
 
@@ -75,6 +67,16 @@ function Pogrupowana({ s, wyroznione = [] }: { s: Sekcja; wyroznione?: string[] 
   );
 }
 
+const KUP_OD_RECKI = [
+  "/raport-kontrahenta",
+  "/porownanie-umow",
+  "/wycena-auta-z-ogloszen",
+  "/raport-o-firmie-w-internecie",
+  "/pakiet-formularz-crm-mail",
+]
+  .map((h) => PRODUCTS.find((p) => p.href === h))
+  .filter((p) => p !== undefined);
+
 const USLUGI_W_STOPCE = [
   "/automatyzacja-dla-biur-rachunkowych",
   "/integracja-crm-z-erp",
@@ -99,7 +101,7 @@ const PROFILE = [
   ["Zleca.pl", "https://zleca.pl/wykonawca/fluxlab-strony-internetowe-i-automatyzacja-1790016801"],
 ] as const;
 
-export default function Footer() {
+export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
   const uslugi = sekcja("uslugi");
   const narzedzia = sekcja("narzedzia");
   const cennik = sekcja("cennik");
@@ -114,9 +116,11 @@ export default function Footer() {
 
   return (
     <>
-    <div data-poza-reklama="">
-      <StopkaCta />
-    </div>
+    {!bezCta && (
+      <div data-poza-reklama="">
+        <StopkaCta />
+      </div>
+    )}
     <footer className="border-t border-gray-100 dark:border-gray-800 py-10">
       <div className="container-wide">
         <p data-tylko-reklama="" className="text-center text-sm text-gray-700 dark:text-gray-300">
@@ -128,9 +132,20 @@ export default function Footer() {
             Regulamin
           </Link>
         </p>
-        <div data-poza-reklama="" className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+        <div data-poza-reklama="" className="grid gap-x-8 sm:gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           <Pogrupowana s={uslugi} wyroznione={USLUGI_W_STOPCE} />
           <Pogrupowana s={narzedzia} wyroznione={NARZEDZIA_W_STOPCE} />
+          <KolumnaStopki nazwa="Kup od ręki" hub="/produkty">
+            <ul className="space-y-1.5">
+              {KUP_OD_RECKI.map((p) => (
+                <li key={p.href}>
+                  <Link href={p.href} prefetch={false} className={LINK}>
+                    {p.name}, {p.price}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </KolumnaStopki>
           <Kolumna s={wiedza}>
             <Lista strony={wiedzaStrony} />
           </Kolumna>
@@ -167,6 +182,15 @@ export default function Footer() {
               className="hover:text-accent transition-colors"
             >
               Sprawdź na białej liście VAT
+            </a>
+            <span aria-hidden="true" className="hidden sm:inline">·</span>
+            <a
+              href="https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-accent transition-colors"
+            >
+              Wpis w CEIDG
             </a>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
             <KopiujMail adres="pawel@fluxlab.pl" className="hover:text-accent transition-colors" />

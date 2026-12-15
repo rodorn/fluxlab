@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { FILARY } from "@/lib/filary";
 import GraZlapLeada from "@/components/GraZlapLeada";
@@ -25,6 +25,18 @@ const norm = (s: string) =>
 
 export default function Strona404() {
   const [q, setQ] = useState("");
+  const [tanie, setTanie] = useState<{ name: string; price: string; href: string }[]>([]);
+  useEffect(() => {
+    import("@/lib/products").then((m) => {
+      setTanie(
+        m.CENNIK.map((p) => ({ p, k: m.cenaWejscia(p.price) }))
+          .filter((x) => x.k !== null && x.k > 0 && !x.p.href.includes("#"))
+          .sort((a, b) => (a.k as number) - (b.k as number))
+          .slice(0, 5)
+          .map(({ p }) => ({ name: p.name, price: p.price, href: p.href })),
+      );
+    });
+  }, []);
   const wyniki = STRONY.filter((s) => norm(s.t + " " + s.h).includes(norm(q.trim())));
 
   return (
@@ -70,6 +82,27 @@ export default function Strona404() {
           </li>
         )}
       </ul>
+
+      {tanie.length > 0 && (
+        <div className="mt-8 text-left">
+          <p className="mb-2 text-center text-sm font-semibold text-gray-900 dark:text-white">
+            Kup od ręki
+          </p>
+          <ul className="space-y-1.5">
+            {tanie.map((p) => (
+              <li key={p.href}>
+                <Link
+                  href={p.href}
+                  className="flex items-center justify-between rounded-xl px-4 py-2 bg-white/70 dark:bg-white/5 ring-1 ring-gray-200/60 dark:ring-white/10 hover:ring-accent/40 text-gray-900 dark:text-white hover:text-accent transition-colors"
+                >
+                  <span className="font-medium">{p.name}</span>
+                  <span className="text-sm font-bold text-accent">{p.price}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
         <Link href="/" className="btn-primary">

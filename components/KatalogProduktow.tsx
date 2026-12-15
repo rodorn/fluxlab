@@ -81,6 +81,9 @@ function pogodz(w: Wybor, swieze: (keyof Wybor)[] = []): Wybor {
 
 export default function KatalogProduktow() {
   const [wybor, setWybor] = useState<Wybor>(PUSTY);
+  // Karty kategorii renderujemy dopiero po pierwszym otwarciu: zamknięty katalog
+  // nie ładuje kilkuset kart naraz.
+  const [otwarte, setOtwarte] = useState<string[]>([]);
   const { filar, grupa, pasmo, tylkoDarmowe } = wybor;
   // Zdarzenie liczymy raz na sesje: interesuje nas, ilu odwiedzajacych w
   // ogole uzylo filtra, a nie ile razy przelaczyli. Przedzial ceny ma wlasne
@@ -260,6 +263,11 @@ export default function KatalogProduktow() {
             <details
               key={`${f}-${filtrAktywny}`}
               open={filtrAktywny}
+              onToggle={(e) => {
+                if (e.currentTarget.open && !otwarte.includes(f)) {
+                  setOtwarte((o) => [...o, f]);
+                }
+              }}
               className="group"
             >
               <summary className="max-w-3xl mx-auto cursor-pointer list-none text-center [&::-webkit-details-marker]:hidden">
@@ -276,7 +284,8 @@ export default function KatalogProduktow() {
                   Zwiń
                 </span>
               </summary>
-              {GROUP_ORDER.filter((g) =>
+              {(filtrAktywny || otwarte.includes(f)) &&
+              GROUP_ORDER.filter((g) =>
                 pasuje.some((p) => p.category === f && p.grupa === g),
               ).map((g) => (
                 <section key={g} className="mt-10">

@@ -562,7 +562,7 @@ export const PRODUCTS: Product[] = [
     grupa: "naprawy",
     cta: "Zgłoś awarię",
     bullets: [
-      "odpowiedź do 2 godzin w godzinach pracy",
+      "odpisujemy codziennie w godz. 11–24",
       "naprawa wyceniana po diagnozie",
       "przejęcie opieki po wykonawcy, który zniknął",
     ],
@@ -1851,6 +1851,21 @@ export const PRODUCTS: Product[] = [
       "gotowy lejek, leady z formularza i poczty",
       "aplikacja na komputer i telefon",
       "import kontaktów z arkusza",
+    ],
+  },
+  {
+    category: "automatyzacja",
+    name: "Formularz, CRM i mail w 5 dni",
+    tagline: "Zapytanie ze strony trafia do CRM, klient dostaje potwierdzenie",
+    desc: "Netto, jednorazowo. Formularz na Twojej stronie wpięty w CRM, mail potwierdzający dla klienta i powiadomienie dla Ciebie. Płacisz online, gotowe w 5 dni roboczych, bez abonamentu.",
+    price: "1 200 zł",
+    href: "/pakiet-formularz-crm-mail",
+    grupa: "wdrozenia",
+    cta: "Zobacz pakiet",
+    bullets: [
+      "formularz wpięty w CRM",
+      "mail potwierdzający dla klienta",
+      "powiadomienie z linkiem do karty",
     ],
   },
   {

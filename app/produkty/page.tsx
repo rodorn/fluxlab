@@ -27,14 +27,35 @@ const NAJCZESCIEJ = [
   .map((h) => PRODUCTS_ALL.find((p) => p.href === h))
   .filter((p) => p !== undefined);
 
+const CO_CHCESZ = [
+  ["Sprawdzić kontrahenta", "/raport-kontrahenta"],
+  ["Porównać dwie wersje umowy", "/porownanie-umow"],
+  ["Sprawdzić cenę auta z ogłoszenia", "/wycena-auta-z-ogloszen"],
+  ["Połączyć formularz z CRM i mailem", "/pakiet-formularz-crm-mail"],
+  ["Zamówić stronę firmową", "/strony-www"],
+  ["Podłączyć KSeF", "/ksef-integracja"],
+]
+  .flatMap(([cel, href]) => {
+    const produkt = PRODUCTS_ALL.find((p) => p.href === href);
+    return produkt ? [{ cel, produkt }] : [];
+  });
+
+const NA_POCZATEK = [
+  "/raport-kontrahenta",
+  "/porownanie-umow",
+  "/wycena-auta-z-ogloszen",
+]
+  .map((h) => PRODUCTS_ALL.find((p) => p.href === h))
+  .filter((p) => p !== undefined);
+
 const ZASADY = [
   [
     "Stała cena",
     "Nie liczymy godzin. Przed startem dostajesz jedną kwotę za całość.",
   ],
   [
-    "Useme, potem faktura",
-    "Pierwsze zlecenie przez Useme, pieniądze dostajemy po Twoim odbiorze. Kolejne fakturą przed startem.",
+    "Płatność online, faktura VAT",
+    "Usługi ze stałą ceną kupujesz w sklepie i płacisz przed startem pracy, faktura VAT przychodzi mailem. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
   ],
   [
     "Bez ukrytych kosztów",
@@ -79,6 +100,10 @@ const ZASADY_AUDYTU = [
     "Do 200 podstron, raport mailem, płacisz po otrzymaniu.",
   ],
   [
+    "Pierwszy zakup 29 zł",
+    "Newsletter z bloga albo landing z formularzem w 10 minut: 29 zł netto miesięcznie, 14 dni za darmo.",
+  ],
+  [
     "Cena naprawy w raporcie",
     "Przy każdym problemie koszt usunięcia. Wycena wiąże 30 dni.",
   ],
@@ -100,14 +125,10 @@ const GWARANCJA = [
   [
     "Założenia na piśmie",
     "W ofercie wypisujemy, od czego zależy wynik, np. dostęp do API Twojego systemu. Jeśli założenie się nie sprawdzi, mówimy o tym, zanim pójdziemy dalej.",
-  [
-    "Pierwszy zakup 29 zł",
-    "Newsletter z bloga albo landing z formularzem w 10 minut: 29 zł netto miesięcznie, 14 dni za darmo.",
-  ],
   ],
   [
-    "Płacisz po odbiorze",
-    "Pierwsze zlecenie idzie przez Useme: pieniądze trafiają do nas dopiero, gdy zaakceptujesz pracę. Osobna umowa nie jest potrzebna.",
+    "Zakres znasz przed płatnością",
+    "Co dostajesz i za ile, jest na stronie każdej usługi, zanim zapłacisz. Warunki zwrotu, jeśli są, opisujemy przy tej usłudze.",
   ],
   [
     "Rezygnacja z dnia na dzień",
@@ -159,7 +180,7 @@ const PYTANIA_PRODUKTY = [
   },
   {
     q: "Jak wygląda płatność?",
-    a: "Pierwsze zlecenie przez Useme. Kolejne na fakturę VAT płatną przed startem, usługi miesięczne na początku miesiąca. Bez zaliczek.",
+    a: "Usługi ze stałą ceną płacisz online przed startem pracy (karta albo przelew), faktura VAT przychodzi mailem. Usługi miesięczne rozliczamy na początku miesiąca. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
   },
   {
     q: "Czy mogę zrezygnować z CRM?",
@@ -196,6 +217,63 @@ export default function ProduktyPage() {
           </div>
         </section>
 
+
+        <section className="container-wide pb-10" aria-labelledby="co-chcesz">
+          <h2 id="co-chcesz" className="h2-sekcji mb-6 text-center">
+            Co chcesz zrobić?
+          </h2>
+          <ul className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {CO_CHCESZ.map(({ cel, produkt }) => (
+              <li key={produkt.href}>
+                <Link
+                  href={produkt.href}
+                  className="flex h-full items-center justify-between gap-3 rounded-2xl border border-gray-200 p-4 transition-colors hover:border-accent dark:border-white/10"
+                >
+                  <span className="text-sm font-semibold text-gray-900 dark:text-white">
+                    {cel}
+                  </span>
+                  <span className="shrink-0 text-sm font-bold text-accent">
+                    {produkt.price}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="container-wide pb-10" aria-labelledby="na-poczatek">
+          <h2 id="na-poczatek" className="h2-sekcji mb-2 text-center">
+            Na dobry początek, od 19 zł
+          </h2>
+          <p className="mb-6 text-center text-sm text-gray-600 dark:text-gray-400">
+            Płacisz online, wynik przychodzi mailem.
+          </p>
+          <ul className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-3">
+            {NA_POCZATEK.map((p) => (
+              <li key={p.href}>
+                <Link
+                  href={p.href}
+                  className="flex h-full flex-col rounded-2xl border border-gray-200 p-5 transition-colors hover:border-accent dark:border-white/10"
+                >
+                  <span className="text-sm font-semibold text-gray-900 dark:text-white">
+                    {p.name}
+                  </span>
+                  <span className="mt-1 flex-1 text-sm text-gray-600 dark:text-gray-400">
+                    {p.tagline}
+                  </span>
+                  <span className="mt-4 flex items-center justify-between">
+                    <span className="text-lg font-bold text-accent">
+                      {p.price}
+                    </span>
+                    <span className="text-sm font-semibold text-accent">
+                      Kup online
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <section
           className="container-wide pb-10"
@@ -257,10 +335,10 @@ export default function ProduktyPage() {
                 Integracja z KSeF
               </Link>
               <Link
-                href="/kontakt"
+                href="/ksef-integracja"
                 className="text-sm font-semibold text-accent hover:underline self-center"
               >
-                Zapytaj o termin startu
+                Integracja z KSeF od 1 900 zł netto
               </Link>
             </div>
           </div>
@@ -271,14 +349,7 @@ export default function ProduktyPage() {
         <section className="container-wide pb-10" aria-label="Wycena przez AI">
           <WycenaAI />
           <p className="mt-4 text-center text-sm text-gray-600 dark:text-gray-400">
-            Wolisz porozmawiać?{" "}
-            <Link
-              href="/kontakt?forma=meet&utm_source=produkty"
-              className="font-semibold text-accent hover:underline"
-            >
-              Umów 30 minut w Google Meet
-            </Link>{" "}
-            albo napisz na{" "}
+            Wolisz napisać? Wyślij na{" "}
             <a
               href="mailto:pawel@fluxlab.pl"
               className="font-semibold text-accent hover:underline"

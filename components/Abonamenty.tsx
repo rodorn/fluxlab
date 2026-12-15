@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ABONAMENTY } from "@/lib/abonamenty";
 import DoKoszyka from "@/components/DoKoszyka";
+import { DNI_PROBY } from "@/lib/stripe-opcje";
 
 export default function Abonamenty() {
   return (
@@ -23,6 +24,9 @@ export default function Abonamenty() {
               </span>
               <span className="mt-2 block text-2xl font-bold text-accent">
                 {a.miesiecznie}
+              </span>
+              <span className="mt-1 block text-sm font-semibold text-gray-900 dark:text-white">
+                {DNI_PROBY} dni próby
               </span>
             </Link>
             <ul className="mt-4 space-y-1 text-sm text-gray-700 dark:text-gray-300">
