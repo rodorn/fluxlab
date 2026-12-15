@@ -143,15 +143,45 @@ const KROKI_KONTAKTU = {
 };
 
 const KARTY_START = [
-  ["/audyt-strony", "Darmowy audyt strony", "0 zł", "Wpisz adres, wynik w minutę."],
-  ["/raport-kontrahenta", "Raport o kontrahencie", "19 zł", "Wykaz VAT, KRS i MSiG w jednym PDF."],
-  ["/pakiet-formularz-crm-mail", "Formularz, CRM i mail", "1 200 zł", "Gotowe w 5 dni, płatność online."],
+  [
+    "/audyt-strony",
+    "Darmowy audyt strony",
+    "0 zł",
+    "Wpisz adres, wynik w minutę.",
+  ],
+  [
+    "/raport-kontrahenta",
+    "Raport o kontrahencie",
+    "19 zł",
+    "Wykaz VAT, KRS i MSiG w jednym PDF.",
+  ],
+  [
+    "/pakiet-formularz-crm-mail",
+    "Formularz, CRM i mail",
+    "1 200 zł",
+    "Gotowe w 5 dni, płatność online.",
+  ],
 ] as const;
 
 const KARTY_ZAKUP = [
-  ["/strony-www", "Strona firmowa", "2 900 zł", "Do 5 podstron, gotowa w 3 dni."],
-  ["/pakiet-formularz-crm-mail", "Formularz, CRM i mail", "1 200 zł", "Zapytania trafiają do CRM, gotowe w 5 dni."],
-  ["/raport-kontrahenta", "Raport o kontrahencie", "19 zł", "Sprawdzasz firmę przed umową."],
+  [
+    "/strony-www",
+    "Strona firmowa",
+    "2 900 zł",
+    "Do 5 podstron, gotowa w 3 dni.",
+  ],
+  [
+    "/pakiet-formularz-crm-mail",
+    "Formularz, CRM i mail",
+    "1 200 zł",
+    "Zapytania trafiają do CRM, gotowe w 5 dni.",
+  ],
+  [
+    "/raport-kontrahenta",
+    "Raport o kontrahencie",
+    "19 zł",
+    "Sprawdzasz firmę przed umową.",
+  ],
 ] as const;
 
 function KartyCen({
@@ -205,7 +235,11 @@ const WYNIKI = [
   ["6,4×", "mniej danych do pobrania niż na starej stronie"],
 ];
 
-export default function StronaGlowna({ wariant = "strony" }: { wariant?: WariantHaka }) {
+export default function StronaGlowna({
+  wariant = "strony",
+}: {
+  wariant?: WariantHaka;
+}) {
   preload("/fonts/fraunces-hero.woff2", {
     as: "font",
     type: "font/woff2",
@@ -241,12 +275,16 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
                 wyroznione={["gubi", "Twoja", "strona?"]}
               />
               <p className="animate-fade-up-1 mx-auto mt-7 max-w-xl text-lg text-gray-600 sm:text-xl dark:text-white/65">
-                Wpisz adres i w minutę zobacz, co odstrasza klientów. Przy każdym problemie cena naprawy, od 150 zł.
+                Wpisz adres i w minutę zobacz, co odstrasza klientów. Przy
+                każdym problemie cena naprawy, od 150 zł.
               </p>
               <PoleAudytu zdarzenie="audyt_z_haka" />
               <p className="animate-fade-up-1 mt-5 text-sm text-gray-600 dark:text-white/60">
                 Nie masz strony?{" "}
-                <Link href="/strony-www" className="font-semibold text-accent underline underline-offset-2">
+                <Link
+                  href="/strony-www"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
                   Nowa w 3 dni za 2 900 zł
                 </Link>
               </p>
@@ -264,54 +302,70 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
                 wyroznione={["w\u00a03\u00a0dni"]}
               />
               <p className="animate-fade-up-1 mx-auto mt-6 max-w-xl text-lg text-gray-600 dark:text-white/65">
-                Do 5 podstron za 2 900 zł, cena z góry. Zostaw numer, oddzwonimy z propozycją.
+                Do 5 podstron za 2 900 zł, cena z góry. Zostaw numer, oddzwonimy
+                z propozycją.
               </p>
               <FormularzKrotki
                 formId="krotki_home_telefon"
                 zawsze
                 naglowek="Zostaw numer, oddzwonimy w godzinach pracy"
                 przycisk="Oddzwońcie do mnie"
-                telefon={{ pytanie: "Czego potrzebujesz", opcje: ["nowa strona", "poprawki obecnej", "sklep", "inne"] }}
+                telefon={{
+                  pytanie: "Czego potrzebujesz",
+                  opcje: ["nowa strona", "poprawki obecnej", "sklep", "inne"],
+                }}
               />
               <p className="animate-fade-up-1 mt-4 text-sm text-gray-600 dark:text-white/60">
                 Landing od 790 zł, naprawa obecnej strony od 150 zł.{" "}
-                <Link href="/strony-www" className="font-semibold text-accent underline underline-offset-2">
+                <Link
+                  href="/strony-www"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
                   Zobacz ceny
                 </Link>
               </p>
             </>
           ) : (
             <>
-          <NaglowekSklada
-            tekst={"Strona, która przynosi zapytania"}
-            wyroznione={["przynosi", "zapytania"]}
-          />
-          <PodtytulZrodlo />
-          <div data-poza-reklama="" className="animate-fade-up-1 mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
-            <a
-              id="cta-hero"
-              href="#kontakt"
-              className="btn-primary btn-lg w-full sm:w-auto sm:min-w-60"
-            >
-              Bezpłatna wycena, 0 zł
-            </a>
-            <a
-              href="/strony-www"
-              className="btn-secondary btn-lg w-full sm:w-60"
-            >
-              Zobacz ceny stron
-            </a>
-          </div>
-          <p data-poza-reklama="" className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60">
-            Landing od 790 zł, naprawa obecnej strony od 150 zł
-          </p>
-          <FormularzKrotki formId="krotki_home" />
+              <NaglowekSklada
+                tekst={"Strona, która przynosi zapytania"}
+                wyroznione={["przynosi", "zapytania"]}
+              />
+              <PodtytulZrodlo />
+              <div
+                data-poza-reklama=""
+                className="animate-fade-up-1 mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row"
+              >
+                <a
+                  id="cta-hero"
+                  href="#kontakt"
+                  className="btn-primary btn-lg w-full sm:w-auto sm:min-w-60"
+                >
+                  Bezpłatna wycena, 0 zł
+                </a>
+                <a
+                  href="/strony-www"
+                  className="btn-secondary btn-lg w-full sm:w-60"
+                >
+                  Zobacz ceny stron
+                </a>
+              </div>
+              <p
+                data-poza-reklama=""
+                className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60"
+              >
+                Landing od 790 zł, naprawa obecnej strony od 150 zł
+              </p>
+              <FormularzKrotki formId="krotki_home" />
             </>
           )}
           <HeroNic />
         </section>
 
-        <section aria-label="Kup od ręki" className="container-wide relative pb-12">
+        <section
+          aria-label="Kup od ręki"
+          className="container-wide relative pb-12"
+        >
           <KartyCen karty={KARTY_START} lokalizacja="hero_karty" />
         </section>
 
@@ -633,14 +687,16 @@ export default function StronaGlowna({ wariant = "strony" }: { wariant?: Wariant
           className="scroll-mt-20 border-t border-gray-200 dark:border-white/10 py-16"
         >
           <div className="container-wide">
-            <span data-nic aria-hidden="true" className="wezel-nici" />
             <RevealOnScroll>
-              <div className="mb-10">
+              <div>
                 <h2 className="mb-4 text-center text-2xl font-bold tracking-tight">
                   Wiesz, czego potrzebujesz? Kup od razu
                 </h2>
                 <KartyCen karty={KARTY_ZAKUP} lokalizacja="kontakt_sklep" />
               </div>
+            </RevealOnScroll>
+            <span data-nic aria-hidden="true" className="wezel-nici" />
+            <RevealOnScroll>
               <LandingForm
                 formId="home"
                 heading="Napisz, czego potrzebujesz"
