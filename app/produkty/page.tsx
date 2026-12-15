@@ -213,6 +213,16 @@ export default function ProduktyPage() {
                 </Link>
                 .
               </p>
+              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                Z darmowego narzędzia{" "}
+                <Link
+                  href="/adresy-do-edoreczen"
+                  className="font-semibold text-accent hover:underline"
+                >
+                  Adresy do e-Doręczeń
+                </Link>{" "}
+                wysłaliśmy 314 wyników na maile, od 6 listopada do 5 grudnia.
+              </p>
             </div>
           </div>
         </section>

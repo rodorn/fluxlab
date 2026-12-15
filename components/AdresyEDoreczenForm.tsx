@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import RamkaOferty from "@/components/RamkaOferty";
 
 type Wiersz = {
   nip: string;
@@ -202,6 +203,12 @@ export default function AdresyEDoreczenForm() {
               </li>
             ))}
           </ul>
+          <RamkaOferty
+            tytul="Integracja z e-Doręczeniami od 1 490 zł netto"
+            tekst="Pisma i dowody doręczenia trafiają prosto do Twojego systemu. Rozpoznanie, czy i czym da się go spiąć, jest bezpłatne."
+            href="/e-doreczenia-integracja"
+            przycisk="Zobacz zakres i cenę"
+          />
         </div>
       )}
     </div>

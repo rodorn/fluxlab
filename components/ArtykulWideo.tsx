@@ -64,6 +64,7 @@ export default function ArtykulWideo({
   d,
   ramka,
   formularz,
+  kartaKoniec,
 }: {
   d: ArtykulWideoDane;
   formularz?: {
@@ -71,6 +72,13 @@ export default function ArtykulWideo({
     naglowek: string;
     opis: string;
     przycisk: string;
+  };
+  kartaKoniec?: {
+    tytul: string;
+    tekst: string;
+    href: string;
+    przycisk?: string;
+    kup?: string;
   };
   ramka?: {
     tytul: string;
@@ -283,6 +291,7 @@ export default function ArtykulWideo({
           </div>
         </div>
         <div className="container-wide pb-12">
+          {kartaKoniec && <RamkaOferty {...kartaKoniec} />}
           {formularz && (
             <FormularzKrotki
               formId={`dol_${formularz.formId}`}

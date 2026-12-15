@@ -210,6 +210,14 @@ export default function RealizacjePage() {
                     {w.liczbaOpis}
                   </span>
                 </p>
+                <Link
+                  href={w.podobne?.href ?? "/produkty"}
+                  className="btn-secondary mt-4 text-center"
+                >
+                  {w.podobne
+                    ? `Chcę podobne, ${w.podobne.cena} netto`
+                    : "Chcę podobne, zobacz cennik"}
+                </Link>
               </article>
             ))}
           </div>

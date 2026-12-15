@@ -9,6 +9,14 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
+      kartaKoniec={{
+        tytul: "Pilnuj kontrahentów automatycznie, 29 zł/mies. netto",
+        tekst:
+          "Codziennie sprawdzamy Twoich kontrahentów na białej liście VAT i dajemy znać, gdy któryś zmieni status.",
+        href: "/monitoring-kontrahentow",
+        przycisk: "Zobacz, jak to działa",
+        kup: "monitoring-kontrahentow",
+      }}
       ramka={{
         tytul: "Sprawdzaj kontrahentów, zanim zapłacisz fakturę",
         tekst:

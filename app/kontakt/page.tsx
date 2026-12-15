@@ -48,6 +48,24 @@ export default function KontaktPage() {
             <p className="mt-2 text-xs text-gray-500 dark:text-white/50">
               Jednoosobowa działalność gospodarcza wpisana do CEIDG.
             </p>
+            <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+              <a
+                href="https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx"
+                target="_blank"
+                rel="noopener"
+                className="text-accent hover:underline"
+              >
+                Sprawdź wpis w CEIDG
+              </a>
+              <a
+                href="https://www.podatki.gov.pl/wykaz-podatnikow-vat-wyszukiwarka"
+                target="_blank"
+                rel="noopener"
+                className="text-accent hover:underline"
+              >
+                Sprawdź na białej liście VAT
+              </a>
+            </p>
           </div>
         </section>
         <FaqSekcja pytania={PYTANIA_KONTAKT} sciezka="/kontakt" className="container-wide py-14" />

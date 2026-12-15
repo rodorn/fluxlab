@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { WDROZENIA } from "@/lib/wdrozenia";
 
 const W = WDROZENIA[0];
@@ -168,6 +169,14 @@ export default function RealizacjaFinreal() {
             <span className="mx-auto mt-3 block max-w-xs text-sm text-gray-600 dark:text-gray-400">
               {W.liczbaOpis}
             </span>
+            {W.podobne && (
+              <Link
+                href={W.podobne.href}
+                className="btn-secondary mt-5 inline-block"
+              >
+                Chcę podobne, {W.podobne.cena} netto
+              </Link>
+            )}
           </p>
         </div>
       </div>

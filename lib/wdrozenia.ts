@@ -4,6 +4,8 @@ export interface Wdrozenie {
   efekt: string;
   liczba: string;
   liczbaOpis: string;
+  /** Najbliższy produkt z cennika: adres i cena wejścia (netto). */
+  podobne?: { href: string; cena: string };
 }
 
 /* Pierwsza pozycja to klient Fluxlab FINREAL (zgoda na pokazanie marki od
@@ -18,6 +20,7 @@ export const WDROZENIA: Wdrozenie[] = [
       "Projekt z Figmy przenieśliśmy na Next.js z CMS. Stare adresy przekierowane, strona na produkcji 12 dni od startu prac, przy terminie 5 tygodni.",
     liczba: "45 → 97",
     liczbaOpis: "punktów w audycie, strona główna 6,4 raza lżejsza",
+    podobne: { href: "/strony-www", cena: "od 2 900 zł" },
   },
   {
     tytul: "Wybór aut do zakupu z tysięcy ogłoszeń",
@@ -27,6 +30,7 @@ export const WDROZENIA: Wdrozenie[] = [
       "System co dzień zbiera oferty, ocenia ich atrakcyjność i zakłada zespołowi zadania tylko przy tych, które warto sprawdzić.",
     liczba: "kilkanaście tys.",
     liczbaOpis: "ofert przeglądanych dziennie bez udziału człowieka",
+    podobne: { href: "/alert-nowych-ogloszen-auta", cena: "19 zł/mies." },
   },
   {
     tytul: "Wniosek leasingowy wypełniany z CRM",
@@ -36,6 +40,7 @@ export const WDROZENIA: Wdrozenie[] = [
       "Automat przenosi dane przez 8 kroków wniosku i zatrzymuje się przed wysłaniem. Handlowiec tylko sprawdza i składa.",
     liczba: "8 kroków",
     liczbaOpis: "formularza wypełnianych automatycznie",
+    podobne: { href: "/integracje-api", cena: "od 299 zł" },
   },
   {
     tytul: "Zdjęcia do ogłoszeń bez danych dealera",

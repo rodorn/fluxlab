@@ -133,9 +133,21 @@ export default async function ZakupDziekujemy({
                   <KupOnline id="opieka-300" />
                 </div>
               )}
+              <p className="mt-8 text-sm text-gray-600 dark:text-gray-300">
+                Pytania odsyłaj wprost na{" "}
+                <a
+                  href="mailto:pawel@fluxlab.pl"
+                  className="text-accent hover:underline"
+                >
+                  pawel@fluxlab.pl
+                </a>
+                , odpisuję osobiście.
+                <br />
+                Paweł Iwanek, FluxLab
+              </p>
               <Link
                 href={o?.strona ?? "/"}
-                className="btn-secondary mt-8 inline-block"
+                className="btn-secondary mt-6 inline-block"
               >
                 Wróć na stronę
               </Link>

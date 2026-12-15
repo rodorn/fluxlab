@@ -81,6 +81,25 @@ const steps = [
   },
 ];
 
+const ZAKUP_ONLINE = [
+  [
+    "1. Płatność",
+    "Klikasz „Kup online” i płacisz kartą przez Stripe. Dane karty nie trafiają do FluxLab. Cena jest na stronie, netto i z VAT 23%.",
+  ],
+  [
+    "2. Potwierdzenie",
+    "Zaraz po płatności dostajesz potwierdzenie mailem. Abonamenty mają 14 dni za darmo, płacisz dopiero po okresie próbnym.",
+  ],
+  [
+    "3. Start",
+    "Przy produktach z panelem dostęp otwiera się od razu. Przy tych, które liczą z Twoich danych, wgrywasz plik zaraz po płatności, a wynik przychodzi mailem. Usługi uruchamiane automatycznie startują w kilka minut i dostajesz mail startowy.",
+  ],
+  [
+    "4. Zlecenia z wdrożeniem",
+    "Przy produktach wymagających pracy po naszej stronie odzywamy się w 1 dzień roboczy, żeby zacząć. Pakiet CRM jest gotowy w 5 dni roboczych od otrzymania dostępów.",
+  ],
+];
+
 const pricingPrinciples = [
   {
     title: "Stała cena za projekt",
@@ -251,6 +270,34 @@ export default function JakPracuje() {
                   <div className="py-6 lg:py-8">
                     <div className="max-w-4xl mx-auto space-y-6">
                       {steps.map(renderStep)}
+                    </div>
+                  </div>
+                ),
+              },
+              {
+                label: "Zakup online",
+                content: (
+                  <div className="py-6 lg:py-8">
+                    <div className="max-w-4xl mx-auto">
+                      <div className="text-center mb-8">
+                        <h2 className="h2-sekcji mb-3">
+                          Od płatności do wyniku
+                        </h2>
+                        <p className="text-gray-600 dark:text-gray-400">
+                          Produkty z przyciskiem „Kup online” kupujesz bez rozmowy. Płatność idzie przez Stripe, a dalej zależy od produktu.
+                        </p>
+                      </div>
+                      <div className="grid gap-4 md:grid-cols-2">
+                        {ZAKUP_ONLINE.map(([tytul, opis]) => (
+                          <div
+                            key={tytul}
+                            className="rounded-2xl border border-gray-100 bg-white p-6 dark:border-gray-700 dark:bg-gray-800/60"
+                          >
+                            <h3 className="font-semibold text-gray-900 dark:text-white">{tytul}</h3>
+                            <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">{opis}</p>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 ),

@@ -4,6 +4,7 @@ import HasloSlownika from "@/components/HasloSlownika";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
@@ -173,6 +174,15 @@ export default function CzyFirmaMaAdresArticle() {
                 ))}
               </div>
             </section>
+          </div>
+
+          <div className="max-w-3xl mx-auto">
+            <RamkaOferty
+              tytul="Integracja z e-Doręczeniami od 1 490 zł netto"
+              tekst="Pisma i dowody doręczenia trafiają prosto do Twojego systemu. Rozpoznanie, czy i czym da się go spiąć, jest bezpłatne."
+              href="/e-doreczenia-integracja"
+              przycisk="Zobacz zakres i cenę"
+            />
           </div>
 
           <div className="max-w-3xl mx-auto mt-16">
