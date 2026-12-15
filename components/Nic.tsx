@@ -144,12 +144,13 @@ export default function Nic() {
       svg!.style.height = `${H}px`;
       if (kotwice.length < 2) return;
 
-      const kontener = main!.querySelector<HTMLElement>(".container-wide");
-      const brzeg = kontener
-        ? kontener.getBoundingClientRect().left -
-          m.left +
-          parseFloat(getComputedStyle(kontener).paddingLeft)
-        : 24;
+      // Tor mieści się w najwęższym marginesie ze wszystkich kontenerów,
+      // inaczej szerszy kontener (np. sekcja kart) wchodzi na nić.
+      const brzegi = [...main!.querySelectorAll<HTMLElement>(".container-wide")].map(
+        (k) =>
+          k.getBoundingClientRect().left - m.left + parseFloat(getComputedStyle(k).paddingLeft),
+      );
+      const brzeg = brzegi.length ? Math.min(...brzegi) : 24;
       const tor = Math.max(9, brzeg / 2);
       const strony = [W - tor, tor];
 
