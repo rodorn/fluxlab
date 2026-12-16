@@ -15040,3 +15040,19 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md (Z4 [x]), czas_odpowiedzi.py, zapytanie do zgloszenia/wizyty na VPS.
 **Dla Pawła:** odpisać Tomkowi z agtom.com.pl (tomek@agtom.com.pl), od zgłoszenia minęły ponad 2 doby. Prawdziwy lead w lejku 3 zapytania tygodniowo.
 **Zostało otwarte:** Z14 (22:40), Z15 (23:40), Z16 (17.12).
+
+## 2026-12-16 16:43
+**Kanał:** widoczność w asystentach AI i YouTube (kanał 2, Z5 planu).
+**Co zrobione:** w leadzie /strefa-wiedzy/automatyzacja-obslugi-klienta ostatnie zdanie zamienione na krótsze z linkiem do /asystent-ai-na-stronie z utm_source=wiedza&utm_campaign=yt-obsluga-klienta (89 znaków widocznych zamiast 105).
+**Ruch:** 1758 odsłon doby; YouTube 0 sesji doby, 64 w 7 dni; Threads 12 w 7 dni; LinkedIn 2 w 7 dni; X 0; uruchomienia narzędzi 8 na dobę (raport_ruchu.py).
+**Dowód:** commit 937dd2a8, curl produkcji zawiera link z utm. IndexNow: brak zmienionych adresów wg skryptu, nic nie wysłano.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 (GSC powody niezindeksowania, CDP 9228 działa, nie zdążone w tym cyklu), Z7 do Z16 wg godzin. Odczyt przejść z tej strony po 23.12.
+
+## 2026-12-16 18:50
+**Kanał:** widoczność w asystentach AI i wyszukiwarce (Z6, Z7 planu).
+**Co zrobione:** odczyt GSC powodów niezindeksowania (cykl/gsc-niezindeksowane-2026-12-16.txt): 456 niezindeksowanych, „wykryta" 91 (21.11 było 8), „zeskanowana" 174 (147); dodane po jednym linku tekstowym z /numer-ksef i /strefa-wiedzy/proforma-ksef do dwóch artykułów wykrytych, niezindeksowanych.
+**Ruch:** bez zmian względem wpisu 16:43 (1758 odsłon doby), raportu nie liczono od nowa.
+**Dowód:** commit c0afe8e6, curl produkcji zawiera oba linki, IndexNow wysłany.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 do Z16 wg godzin (Z8 dostępne). Skok „wykryta" z 8 do 91 to głównie nowe narzędzia, których Google jeszcze nie przeskanował.

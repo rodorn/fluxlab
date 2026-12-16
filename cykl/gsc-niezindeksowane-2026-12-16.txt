@@ -1,0 +1,25 @@
+# GSC Indeksowanie → Strony, odczyt 2026-12-16 18:50, raport „Ostatnia aktualizacja: 11.12.2026”; poprzedni odczyt: gsc-niezindeksowane-2026-11-21.txt
+# Zindeksowano 278, nie zindeksowano 456 (8 przyczyn). Znane adresy razem 734.
+# przyczyna | liczba 16.12 | uwaga
+alternatywna z prawidłowym canonical | 97 |
+strona zawiera przekierowanie | 72 |
+nie znaleziono (404) | 14 |
+noindex | 3 |
+zablokowana przez robots.txt | 1 |
+zeskanowana, nie zindeksowana | 174 | 21.11 było 147 (+27)
+wykryta, nie zindeksowana | 91 | 21.11 było 8 (+83); 85 z 91 jest w sitemap.xml (21.11: 8 z 8); 29 to artykuły /strefa-wiedzy
+zablokowana innym błędem 4xx | 4 | weryfikacja rozpoczęta
+błąd przekierowania | 0 |
+#
+# 10 artykułów z „wykryta, nie zindeksowana” pasujących do zapytań GSC (28 dni, fluxlab.pl):
+# zapytanie GSC (wyśw., poz.) -> artykuł
+porównanie kosztów automatyzacji vs zatrudniania (81, 1,9); ile kosztuje n8n (10-17); automatyzacja procesów biznesowych koszt (8, 21) | https://fluxlab.pl/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu
+roi z automatyzacji (24, 35) | https://fluxlab.pl/strefa-wiedzy/koszt-automatyzacji-zadania-operacje
+które firmy pomogą zautomatyzować procesy księgowe (8, 7,9) | https://fluxlab.pl/strefa-wiedzy/automatyzacja-biura-rachunkowego
+automatyzacja biura (11, 10,4); automatyzacja księgowań listy płac (15) | https://fluxlab.pl/strefa-wiedzy/automatyzacja-obiegu-dokumentow
+automatyzacja ofert / faktur (7) | https://fluxlab.pl/strefa-wiedzy/automatyzacja-fakturowania-w-malej-firmie
+automatyzacja procesów biznesowych firmy (14, 27,6) | https://fluxlab.pl/strefa-wiedzy/jakie-procesy-automatyzowac-najpierw
+automatyzacja onboardingu / zasilania raportów (13) | https://fluxlab.pl/strefa-wiedzy/jak-zmapowac-proces-przed-automatyzacja
+skrót mvp / skrot mvp (14, 10-17) | https://fluxlab.pl/strefa-wiedzy/zakres-mvp
+hosting na landing page (6, 49,7) | https://fluxlab.pl/strefa-wiedzy/domena-i-hosting-dla-firmy
+automatyzacja e-commerce (20, 43) | https://fluxlab.pl/strefa-wiedzy/porzucone-koszyki-automatyzacja
