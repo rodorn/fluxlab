@@ -106,7 +106,9 @@ export default function HeroWow() {
       const ex = rc.left - rs.left + rc.width / 2 - chip.offsetWidth / 2;
       const ey = rc.top - rs.top + rc.height / 2 - chip.offsetHeight / 2;
       const mx = (sx + ex) / 2;
-      const my = Math.min(sy, ey) - (telefon ? 60 : 120) * Math.random() - 40;
+      const my = z
+        ? Math.min(sy, ey) - (telefon ? 10 : 50)
+        : Math.min(sy, ey) - (telefon ? 60 : 120) * Math.random() - 40;
       const a = chip.animate(
         [
           {
