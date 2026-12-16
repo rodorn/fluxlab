@@ -1,7 +1,12 @@
-/** Druga część: po przecinku, a bez przecinka dwa ostatnie słowa. */
+const LACZNIK = /^(któr[aey]|którzy|co|że|bo|aby|żeby|gdy|kiedy|zanim|jak|gdzie)$/i;
+
+/** Druga część: po przecinku (łącznik zostaje w pierwszej linii), a bez przecinka dwa ostatnie słowa. */
 function podzial(slowa: string[]) {
   const przecinek = slowa.findIndex((s) => s.endsWith(","));
-  if (przecinek >= 0 && przecinek < slowa.length - 1) return przecinek + 1;
+  if (przecinek >= 0 && przecinek < slowa.length - 1) {
+    const od = przecinek + 1;
+    return LACZNIK.test(slowa[od]) && od < slowa.length - 1 ? od + 1 : od;
+  }
   return Math.max(1, slowa.length - 2);
 }
 

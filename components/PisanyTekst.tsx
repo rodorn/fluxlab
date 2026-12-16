@@ -48,7 +48,11 @@ export default function PisanyTekst({
   }, [tekst, id]);
 
   const przecinek = tekst.search(/[,:?!]\s/);
-  const k = przecinek > 0 ? przecinek + 2 : tekst.length;
+  let k = przecinek > 0 ? przecinek + 2 : tekst.length;
+  const lacznik = tekst
+    .slice(k)
+    .match(/^(któr[aey]|którzy|co|że|bo|aby|żeby|gdy|kiedy|zanim|jak|gdzie) (?=\S)/i);
+  if (lacznik) k += lacznik[0].length;
   const odcinek = (a: number, b: number) => {
     const m = Math.min(Math.max(n, a), b);
     return (
