@@ -113,8 +113,14 @@ export default function ProformaKsefArticle() {
               <h2 className="mb-4 h2-sekcji">Faktura po proformie</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Gdy klient zapłaci, wystawiasz zwykłą fakturę albo zaliczkową w
-                KSeF. Numer proformy możesz wpisać w opisie, żeby klient łatwo
-                dopasował płatność.
+                KSeF. Przy wielu proformach{" "}
+                <Link
+                  href="/strefa-wiedzy/automatyzacja-fakturowania-w-malej-firmie"
+                  className="text-accent hover:underline"
+                >
+                  wystawianie faktur zautomatyzujesz
+                </Link>
+                .
               </p>
             </section>
             <section>

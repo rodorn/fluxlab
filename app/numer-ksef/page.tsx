@@ -40,7 +40,8 @@ const czesci: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   },
   {
     q: "2 znaki: suma kontrolna",
-    a: "CRC-8 z pierwszych 32 znaków. Literówka prawie zawsze zmienia sumę, więc wychodzi od razu.",
+    a: "CRC-8 z pierwszych 32 znaków. Tę regułę da się wpiąć w obieg dokumentów firmy.",
+    linki: [{ fraza: "obieg dokumentów firmy", href: "/strefa-wiedzy/automatyzacja-obiegu-dokumentow" }],
   },
 ];
 
