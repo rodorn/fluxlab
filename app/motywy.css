@@ -981,3 +981,9 @@ html[data-motyw="matrix"] header :is(.btn-primary, .btn-secondary) {
 html[data-motyw="hightech"] header :is(.btn-primary, .btn-secondary) {
   letter-spacing: 0.06em;
 }
+html[data-motyw="matrix"] header nav {
+  letter-spacing: -0.045em;
+}
+html[data-motyw="natura"] h1 .szeryf-ciag {
+  font-size: 0.86em;
+}
