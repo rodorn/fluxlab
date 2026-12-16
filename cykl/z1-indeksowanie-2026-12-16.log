@@ -5,3 +5,4 @@
 11:00:22 | https://fluxlab.pl/strefa-wiedzy/faktura-wewnetrzna-ksef | Adres URL znajduje się w Google | prośba przesłana
 11:01:01 | https://fluxlab.pl/strefa-wiedzy/numeracja-faktur-ksef-2027 | Adres URL znajduje się w Google | limit dnia
 11:01 pula 10: zużyte 5 (ksef-2027-w-malej-firmie, numer-ksef, proforma-ksef, numer-ksef-w-przelewie, faktura-wewnetrzna-ksef); numeracja-faktur-ksef-2027 odrzucone limitem dnia. Indeks (odczyt 11.12): 278 zindeksowanych / 456 nie; mapa https://fluxlab.pl/sitemap.xml: 369 wykrytych, odczyt 15.12, Sukces.
+22:43 pula 10: zużyte 5 z rana; próba dla biala-lista-vat-nowe-api odrzucona limitem dnia, przerwano bez ponawiania (pula wraca ok. 09:00 czasu polskiego)

@@ -15064,3 +15064,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 30955217, curl produkcji zawiera nowy opis; IndexNow: skrypt nie wykrył zmienionych adresów (zmiana tylko opisu), nic nie wysłano. Wiadomość do FL_rolki doręczona 20:43.
 **Dla Pawła:** nic.
 **Zostało otwarte:** odpowiedź FL_rolki w sprawie posta; Z10 (od 18:40, dostępne), Z11 (od 19:40, dostępne). Lokalny build nadal zepsuty (symlink node_modules), Vercel buduje.
+
+## 2026-12-16 22:50
+**Kanał:** widoczność w wyszukiwarce (Z12, Z13 planu).
+**Co zrobione:** Z12: prośba indeksowania dla biala-lista-vat-nowe-api odrzucona limitem dnia GSC (pula 10 wyczerpana, rano przyjęto 5), przerwano bez ponawiania, plan [!]. Z13: odczyt tabeli wizyt po zmianie linku w leadzie białej listy.
+**Ruch:** 1758 odsłon doby (odczyt z 16:43, raportu nie liczono od nowa). Biała lista: sesje Google na artykule 44 w dobie przed zmianą, 6 po (od 11:04, 11,6 h); przejść na /sprawdz-kontrahenta 0 z 6 (przed 0 z 44), uruchomień z artykułu 0.
+**Dowód:** cykl/z1-indeksowanie-2026-12-16.log, cykl/plan-ruchu.md (Z12 [!], Z13 [x]). Bez zmian w kodzie, bez deployu.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 po odnowieniu puli GSC ok. 09:00 17.12 (biala-lista-vat-nowe-api, e-doreczenia-w-firmie, numeracja-faktur-ksef-2027). Z13: próba za mała, powtórzyć odczyt 17.12 rano, zanim wzorzec linku pójdzie na numer-ksef i proforma-ksef. Z14 od 22:40 dostępne, Z15 od 23:40.
