@@ -15032,3 +15032,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 5c274d59; HTML produkcji zawiera nowy opis i „jest już wyłączony” (curl). Lokalny `next build` pada jak dotąd (Turbopack, dowiązanie node_modules), build robi Vercel; spojnosc.mjs bez uwag do zmienionego pliku. IndexNow: „brak zmienionych adresów”, nic nie wysłano.
 **Dla Pawła:** nic.
 **Zostało otwarte:** kolejne zadania planu wg godzin; FAQ tego artykułu ma 5 pytań (zasada max 4).
+
+## 2026-12-16 14:43
+**Kanał:** pomiar lejka (kanał 3/4, zgłoszenia z /audyt-strony).
+**Co zrobione:** Z4: sprawdzone 4 zgłoszenia z 7 dni (plan zakładał 6). 3 to spam (#77 lolashapiro.com z google-ads, #78 i #79 mehwishnaazseo@gmail.com z ofertą SEO). Prawdziwy lead: #81 tomek@agtom.com.pl, 14.12 16:44, audyt agtom.com.pl z /audyt-strony. W Zoho Sent brak odpowiedzi do agtom.
+**Ruch:** bez zmian względem wpisu 12:43 (1822 odsłony doby), tego cyklu raport nie liczony od nowa.
+**Dowód:** cykl/plan-ruchu.md (Z4 [x]), czas_odpowiedzi.py, zapytanie do zgloszenia/wizyty na VPS.
+**Dla Pawła:** odpisać Tomkowi z agtom.com.pl (tomek@agtom.com.pl), od zgłoszenia minęły ponad 2 doby. Prawdziwy lead w lejku 3 zapytania tygodniowo.
+**Zostało otwarte:** Z14 (22:40), Z15 (23:40), Z16 (17.12).
