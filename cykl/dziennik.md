@@ -15080,3 +15080,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** wszystkie 44 zwróciły 200, 0 błędów 4xx i 5xx; mapa witryny ma 279 adresów, najnowszy lastmod 2026-12-16T20:53Z. Plan: Z14 [x].
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 od 23:40, Z16 od 17.12 06:40, Z12 po odnowieniu puli GSC.
+
+## 2026-12-17 00:50
+**Kanał:** widoczność w asystentach AI i Google (Z10, Z11), ocena kanałów (Z15).
+**Co zrobione:** Z10: strona z zapytań o koszty to /strefa-wiedzy/automatyzacja-vs-zatrudnienie, jej pierwszy akapit ma już odpowiedź z liczbami (od 900 zł netto vs etat 6 000 zł ok. 7 240 zł miesięcznie), więc bez zmiany tekstu. Z11: 5 adresów zmian dnia zgłoszonych w Bing (quota left 95) i IndexNow (2 z 3 punktów).
+**Ruch:** doba 1829 odsłon, 697 osób wg raport_ruchu; po odsiewie pomiar-kanalow: 109 sesji ludzi (24 h), 735 (7 dni). Źródła 24 h / 7 dni: bez odsyłacza 56 / 326, Google 29 / 168, google-ads 7 / 100, b2b 6 / 63, Facebook 4 / 22, YouTube 0 / 16, Bing 4 / 15, Threads 1 / 13, chatgpt.com 0 / 2, LinkedIn 0 / 2, X 0 / 0. Wyjścia do grupy KSeF 0 / 0. /strefa-wiedzy/biala-lista-vat-nowe-api: 132 odsłony doby, nadal najczęściej otwierana po stronie głównej (0 przejść do narzędzia w Z13, próba za mała). Zmiany Z2, Z3, Z5, Z7, Z9 wdrożone 16.12 (commity 5c274d59, 937dd2a8, c0afe8e6, 30955217), na GSC za wcześnie.
+**Dowód:** Bing submiturl: 5 adresów, 00:44, quota left 95; plan: Z10, Z11, Z15 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 po odnowieniu puli GSC ok. 09:00 17.12, Z16 od 06:40; odczyt Z13 powtórzyć rano.
