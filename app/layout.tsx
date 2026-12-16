@@ -17,8 +17,11 @@ import Mikrotypografia from "@/components/Mikrotypografia";
 import CiszaPrzyPrzewijaniu from "@/components/CiszaPrzyPrzewijaniu";
 import ZgodyMarketingowe from "@/components/ZgodyMarketingowe";
 import Opoznione, { PoPierwszymMalowaniu } from "@/components/Opoznione";
+import { zmienneFontow } from "./fonty-motywow";
 import "./globals.css";
+import OzdobyMotywu from "@/components/OzdobyMotywu";
 import "./runda3.css";
+import "./motywy.css";
 
 // display optional: gdy krój nie zdąży w 100 ms, zostaje zastępczy do końca
 // wizyty, zamiast podmiany, po której nagłówki zmieniały liczbę wierszy
@@ -235,11 +238,11 @@ export default function RootLayout({
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var h=document.documentElement;var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(s===null&&d)){h.classList.add('dark')}else{h.classList.remove('dark')}try{var m=localStorage.getItem('motyw');if(m==='matrix'||m==='oldmoney'||m==='performance'||m==='hightech'){h.dataset.motyw=m;h.classList.toggle('dark',m!=='oldmoney')}}catch(e){}})()`,
+            __html: `(function(){var h=document.documentElement;var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(s===null&&d)){h.classList.add('dark')}else{h.classList.remove('dark')}try{var m=localStorage.getItem('motyw');if(['matrix','oldmoney','performance','hightech','steampunk','natura'].indexOf(m)>=0){h.dataset.motyw=m;h.classList.toggle('dark',m!=='oldmoney'&&m!=='natura')}}catch(e){}})()`,
           }}
         />
       </head>
-      <body className={`${instrumentSans.variable} font-sans`}>
+      <body className={`${instrumentSans.variable} ${zmienneFontow} font-sans`}>
         <PrzejdzDoTresci />
         <div
           hidden
@@ -249,6 +252,7 @@ export default function RootLayout({
           }}
         />
         <TloKursora />
+        <OzdobyMotywu />
         <TloPodstrony />
         <GoogleAnalytics />
         <PomiarFormularzy />

@@ -10,7 +10,9 @@ type Motyw =
   | "matrix"
   | "oldmoney"
   | "performance"
-  | "hightech";
+  | "hightech"
+  | "steampunk"
+  | "natura";
 
 const MOTYWY: {
   id: Motyw;
@@ -60,6 +62,20 @@ const MOTYWY: {
     opis: "granat i neonowy cyjan",
     ciemny: true,
     probka: ["#02060f", "#22d3ee", "#a78bfa"],
+  },
+  {
+    id: "steampunk",
+    nazwa: "Steampunk",
+    opis: "mosiądz, miedź i para",
+    ciemny: true,
+    probka: ["#1c130c", "#c8963e", "#b4613a"],
+  },
+  {
+    id: "natura",
+    nazwa: "Natura",
+    opis: "góry, las i mgła",
+    ciemny: false,
+    probka: ["#eef2ea", "#2f5d3a", "#8aa39b"],
   },
 ];
 
