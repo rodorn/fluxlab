@@ -30,6 +30,7 @@ const WEWNETRZNE = new Set([
   "produkty",
   "lista-ksef-2027",
   "abonament-ceny",
+  "wiedza",
 ]);
 const WAZNOSC_MS = 90 * 24 * 60 * 60 * 1000;
 
@@ -82,6 +83,21 @@ export function zapamietajZrodlo(): void {
             czas: z.czas ?? Date.now(),
           }),
         );
+      } catch {}
+    else if (teraz.referrer)
+      // Wejscie z wynikow Google i innych stron bez utm: bez tego po
+      // przejsciu na druga strone formularz widzi tylko odsylacz fluxlab.pl.
+      // Nie nadpisuje zrodla z utm ani z reklamy.
+      try {
+        const z = zapamietane();
+        if (
+          new URL(teraz.referrer).hostname !== window.location.hostname &&
+          !(z && (z.utm_source || z.gclid || z.gbraid || z.wbraid || z.fbclid))
+        )
+          localStorage.setItem(
+            KLUCZ,
+            JSON.stringify({ ...teraz, czas: Date.now() }),
+          );
       } catch {}
     return;
   }
