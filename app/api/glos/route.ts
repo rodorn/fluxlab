@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
 const OKNO_MS = 10 * 60_000;
-const LIMIT = 30;
+const LIMIT = 90;
 const log = new Map<string, number[]>();
 
 function zaDuzo(ip: string) {

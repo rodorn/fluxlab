@@ -53,7 +53,7 @@ ZASADY:
 - Gdy rozmowa doszła do wyceny (klient opisał, czego potrzebuje, i chce ceny albo terminu), dopisz w ostatniej linii znacznik [[WYCENA: opis potrzeb klienta w 1–3 zdaniach, na ty, bez danych osobowych]]. Znacznika nie używaj w innych sytuacjach i nie wspominaj o nim w treści.`;
 
 const GLOS =
-  "\n\nROZMOWA GŁOSOWA: odpowiedź zostanie przeczytana na głos. Najwyżej 2 krótkie zdania, bez linków, list, adresów i znaczników. Kwoty pisz słownie tak, jak się je wymawia.";
+  "\n\nROZMOWA GŁOSOWA (ta zasada ma pierwszeństwo przed wszystkimi wyżej): odpowiedź zostanie przeczytana na głos. Najwyżej 2 krótkie zdania, razem do 35 słów. Podaj tylko najważniejszą liczbę albo fakt. Bez linków, list, adresów e-mail, numerów telefonu i znaczników; zamiast kontaktu zapytaj, czy dopytać o szczegóły. Kwoty pisz słownie tak, jak się je wymawia, np. dwa tysiące dziewięćset złotych netto.";
 
 type Wiadomosc = { rola: "ja" | "bot"; tekst: string };
 

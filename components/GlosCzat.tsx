@@ -252,15 +252,30 @@ export default function GlosCzat() {
     if ((stanRef.current as Stan) === "mowi") sluchaj();
   }
 
+  // Każde zdanie syntezowane osobno i równolegle: pierwsze gra od razu,
+  // kolejne dociągają się w trakcie.
   async function mow(tekst: string) {
-    try {
-      const r = await fetch("/api/glos", {
+    const czesci: string[] = [];
+    for (const z of tekst.match(/[^.!?…]+[.!?…]*/g) ?? []) {
+      const o = czesci.length - 1;
+      if (!z.trim()) continue;
+      if (o > 0 && czesci[o].length < 60) czesci[o] += " " + z.trim();
+      else czesci.push(z.trim());
+    }
+    const pobrania = czesci.map((c) =>
+      fetch("/api/glos", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ tekst }),
-      });
-      if (!r.ok || stanRef.current !== "mowi") return;
-      const url = URL.createObjectURL(await r.blob());
+        body: JSON.stringify({ tekst: c }),
+      })
+        .then((r) => (r.ok ? r.blob() : null))
+        .catch(() => null),
+    );
+    for (const p of pobrania) {
+      const blob = await p;
+      if (stanRef.current !== "mowi") return;
+      if (!blob) continue;
+      const url = URL.createObjectURL(blob);
       const a = glosnik.current ?? new Audio();
       glosnik.current = a;
       a.src = url;
@@ -271,7 +286,7 @@ export default function GlosCzat() {
         a.play().catch(() => ok());
       });
       URL.revokeObjectURL(url);
-    } catch {}
+    }
   }
 
   function zatrzymajNagrywanie() {
@@ -380,7 +395,10 @@ export default function GlosCzat() {
           aria-label="Rozmowa głosowa"
           className="asy-dymek glos-okno fixed z-50 flex w-[min(20rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white text-sm shadow-2xl dark:border-white/10 dark:bg-gray-900"
           style={{
-            right: Math.max(12, Math.min(poz.right - 48, innerWidth - 12 - 320)),
+            right: Math.max(
+              12,
+              Math.min(poz.right - 48, innerWidth - 12 - 320),
+            ),
             bottom: poz.bottom + 60,
           }}
         >
