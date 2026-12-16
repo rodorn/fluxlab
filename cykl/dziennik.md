@@ -15016,3 +15016,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Plan:** 16 zadań, `cykl/plan-ruchu.md`, od 09:40 do 23:40 oraz Z16 17.12 06:40; hamulec „utrzymaj" (sonnet, medium).
 
 **Dla Pawła:** (1) Useme: Zapytanie o współpracę z biuro.jolly@gmail.com (15.12, poprawka w programie, kwota z góry, diagnoza bezpłatna) czeka w Zoho INBOX::634 bez odpowiedzi; to sprawa FL_freelancer, decyzja o warunkach rozliczenia, ok. 3 min. (2) Outreach mailowy pozostaje wstrzymany od 19.11; wznowienie tylko na jego decyzję.
+
+## 2026-12-16 11:05
+**Kanał:** 2/3 (indeksowanie wiedzy o KSeF, widoczność artykułu o białej liście).
+**Co zrobione:** Z1: prośby indeksowania GSC przyjęte dla 5 adresów (ksef-2027-w-malej-firmie, numer-ksef, proforma-ksef, numer-ksef-w-przelewie, faktura-wewnetrzna-ksef), szósty odrzucony limitem dnia; zapisane narzędzie `gsc-indeksuj`. Z2: w pierwszym akapicie biala-lista-vat-nowe-api zdanie „Poniżej sprawdzisz…” zastąpiono linkiem „Sprawdź teraz, czy kontrahent jest na białej liście” do /sprawdz-kontrahenta (utm wiedza/biala-lista-wstep), krótsze niż było; lead obsługuje teraz odnośnik `[tekst](href)`.
+**Ruch:** ostatnia doba 1781 odsłon, 574 osoby (b2b-email 644, www.google.com 266, facebook 72, google-ads 59, b2b 58); tydzień 11418 / 3920. Indeks GSC (odczyt 11.12): 278 zindeksowanych / 456 nie; mapa 369 wykrytych, odczyt 15.12.
+**Dowód:** commit c68ab8fa; https://fluxlab.pl/strefa-wiedzy/biala-lista-vat-nowe-api (wdrożone 11:04, link w HTML produkcji); cykl/z1-indeksowanie-2026-12-16.log. Uwaga: lokalny `next build` nadal pada (Turbopack, dowiązanie node_modules), spójność i tsc dla zmienionych plików bez błędów, build robi Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 (aktualność faktów i opis artykułu, od 11:40), numeracja-faktur-ksef-2027 bez prośby GSC (limit dnia).
