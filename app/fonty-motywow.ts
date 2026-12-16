@@ -68,7 +68,12 @@ const grotesk = Space_Grotesk({
   preload: false,
 });
 
-const cinzel = Cinzel({ weight: ["600", "700"], subsets: ["latin", "latin-ext"], variable: "--f-cinzel", preload: false });
+const cinzel = Cinzel({
+  weight: ["600", "700"],
+  subsets: ["latin", "latin-ext"],
+  variable: "--f-cinzel",
+  preload: false,
+});
 const fraunces = Fraunces({
   style: ["normal", "italic"],
   subsets: ["latin", "latin-ext"],
@@ -86,6 +91,8 @@ export const zmienneFontow = [
   barlow,
   chakra,
   grotesk,
+  cinzel,
+  fraunces,
 ]
   .map((f) => f.variable)
   .join(" ");

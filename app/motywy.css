@@ -969,3 +969,15 @@ html[data-motyw="natura"] .efekt-motywu--natura {
     background-position: 0 0;
   }
 }
+
+html[data-motyw] :is(.btn-primary, .btn-secondary) {
+  white-space: nowrap;
+}
+html[data-motyw="matrix"] header :is(.btn-primary, .btn-secondary) {
+  letter-spacing: 0.02em;
+  font-size: 0.8rem;
+  padding-inline: 0.9rem;
+}
+html[data-motyw="hightech"] header :is(.btn-primary, .btn-secondary) {
+  letter-spacing: 0.06em;
+}
