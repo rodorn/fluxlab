@@ -52,6 +52,9 @@ ZASADY:
 - Pytania niezwiązane z ofertą FluxLab zbywaj jednym zdaniem i wracaj do tematu.
 - Gdy rozmowa doszła do wyceny (klient opisał, czego potrzebuje, i chce ceny albo terminu), dopisz w ostatniej linii znacznik [[WYCENA: opis potrzeb klienta w 1–3 zdaniach, na ty, bez danych osobowych]]. Znacznika nie używaj w innych sytuacjach i nie wspominaj o nim w treści.`;
 
+const GLOS =
+  "\n\nROZMOWA GŁOSOWA: odpowiedź zostanie przeczytana na głos. Najwyżej 2 krótkie zdania, bez linków, list, adresów i znaczników. Kwoty pisz słownie tak, jak się je wymawia.";
+
 type Wiadomosc = { rola: "ja" | "bot"; tekst: string };
 
 function opisStrony(pathname: unknown, tytul: unknown): string {
@@ -81,6 +84,7 @@ export async function POST(req: Request) {
   try {
     const body = await req.json();
     kontekst = opisStrony(body.pathname, body.tytul);
+    if (body.glos === true) kontekst += GLOS;
     historia = Array.isArray(body.historia) ? body.historia : [];
   } catch {
     return NextResponse.json({ error: "Nieprawidłowe dane" }, { status: 400 });

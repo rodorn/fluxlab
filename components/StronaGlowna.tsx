@@ -11,6 +11,7 @@ import WirtualnyHandlowiec from "@/components/WirtualnyHandlowiec";
 import WitajPonownie from "@/components/WitajPonownie";
 import EtykietaNocna from "@/components/EtykietaNocna";
 import LiczbyHero from "@/components/LiczbyHero";
+import AsystentGlosowy from "@/components/AsystentGlosowy";
 import ZgloszenieCrm from "@/components/ZgloszenieCrm";
 import NaglowekSklada from "@/components/NaglowekSklada";
 import PodtytulZrodlo from "@/components/PodtytulZrodlo";
@@ -248,6 +249,7 @@ export default function StronaGlowna({
         <TloHero />
         <Nic />
         <section className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-6 pt-16 pb-16 text-center lg:pt-20">
+          <AsystentGlosowy />
           <WitajPonownie />
           <EtykietaNocna />
           <LiczbyHero />
