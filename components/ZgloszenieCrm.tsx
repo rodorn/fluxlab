@@ -35,7 +35,7 @@ const ZGLOSZENIA = [
   ],
 ];
 
-/** Karta pod hero: co kilka sekund wpada kolejne zapytanie (w steampunku po każdej kopercie z maszyny). */
+/** Karta pod hero: co kilka sekund wpada kolejne zapytanie (w steampunku po każdej kopercie z maszyny, bez niej co kilka sekund). */
 export default function ZgloszenieCrm() {
   const ref = useRef<HTMLElement>(null);
   const [nr, setNr] = useState(0);
@@ -45,7 +45,11 @@ export default function ZgloszenieCrm() {
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches)
       return;
     let widoczne = false;
-    const dalej = () => setNr((n) => n + 1);
+    let ostatnie = 0;
+    const dalej = () => {
+      ostatnie = performance.now();
+      setNr((n) => n + 1);
+    };
     const obs = new IntersectionObserver(([w]) => {
       widoczne = w.isIntersecting;
     });
@@ -54,7 +58,8 @@ export default function ZgloszenieCrm() {
       if (
         widoczne &&
         !document.hidden &&
-        document.documentElement.dataset.motyw !== "steampunk"
+        (document.documentElement.dataset.motyw !== "steampunk" ||
+          performance.now() - ostatnie > 6000)
       )
         dalej();
     }, 4800);
