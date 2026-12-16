@@ -91,6 +91,8 @@ export interface ProductLandingProps {
   /** Narzędzie tuż pod pierwszym ekranem także na stronie usługi. */
   narzedzieWyzej?: boolean;
   bezNazwyNarzedzia?: boolean;
+  /** Formularz kontaktowy zaraz po cenniku, przed sekcjami o zakupie, pytaniami i powiązanymi. */
+  formularzWyzej?: boolean;
   formHeading: string;
   formIntro: string;
   submitLabel: string;
@@ -214,6 +216,20 @@ export default function ProductLanding(p: ProductLandingProps) {
         },
       ].filter((f, i, t) => t.findIndex((x) => x.q === f.q) === i)
     : p.faq;
+  const formularz = (
+    <div id="zamow" className="mt-16 scroll-mt-20">
+      <LandingForm
+        formId={p.formId}
+        heading={p.formHeading}
+        intro={p.formIntro}
+        submitLabel={p.submitLabel}
+        microCopy={p.microCopy}
+        pole={p.poleFormularza}
+        opis={p.opisFormularza}
+      />
+      {p.poFormularzu && <div className="mt-8">{p.poFormularzu}</div>}
+    </div>
+  );
   const narzedzie = p.tool && (
     <div
       id="narzedzie"
@@ -542,6 +558,8 @@ export default function ProductLanding(p: ProductLandingProps) {
           )}
           </details>
 
+          {p.formularzWyzej && formularz}
+
           <DlaZakupow className="mt-16" harmonogram={p.harmonogram} kup={kupId} />
           <KtoICzego className="mt-6" />
 
@@ -571,18 +589,7 @@ export default function ProductLanding(p: ProductLandingProps) {
 
           <RelatedProducts slug={p.slug} />
 
-          <div id="zamow" className="mt-16 scroll-mt-20">
-            <LandingForm
-              formId={p.formId}
-              heading={p.formHeading}
-              intro={p.formIntro}
-              submitLabel={p.submitLabel}
-              microCopy={p.microCopy}
-              pole={p.poleFormularza}
-              opis={p.opisFormularza}
-            />
-            {p.poFormularzu && <div className="mt-8">{p.poFormularzu}</div>}
-          </div>
+          {!p.formularzWyzej && formularz}
 
           {kupId && (
             <section aria-label="Kup online" className="mx-auto mt-16 max-w-md text-center">

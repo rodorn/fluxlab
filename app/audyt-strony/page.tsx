@@ -132,6 +132,7 @@ export default function Page() {
           a: "Do audytu nie, wystarczy publiczny adres. Przy naprawie raport wypisuje, które dostępy są potrzebne.",
         },
       ]}
+      formularzWyzej
       formId="audyt_strony_naprawa"
       poFormularzu={<ZamowAudytCalosci miejsce="dol" />}
       formHeading="Raport pokazał coś, czego nie chcesz ruszać sam"

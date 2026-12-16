@@ -196,6 +196,7 @@ export default function WlasnyCrm() {
           a: "Rezygnujesz w dowolnym dniu i płacisz tylko za dni korzystania. Dane i ich eksport zostają u ciebie.",
         },
       ]}
+      formularzWyzej
       formId="wlasny_crm"
       formHeading="Napisz, skąd dziś przychodzą Twoje leady"
       formIntro="Formularz, telefon, poczta, polecenia. Odpiszemy z zakresem i ceną."
