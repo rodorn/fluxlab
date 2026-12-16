@@ -3,8 +3,8 @@
   "tytulStrony": "Biała lista VAT: nowy adres API do 1 grudnia 2026",
   "h1": "Biała lista VAT ma nowy adres API. Co zmienić w systemach firmy do 1 grudnia 2026",
   "tytulKrotki": "Biała lista VAT: nowy adres API",
-  "opis": "API wykazu podatników VAT działa pod adresem wykazpodatnikowvat.mf.gov.pl/api. Stary wl-api.mf.gov.pl działa do 1.12.2026. Co zmienić w ERP, CRM i automatyzacjach.",
-  "lead": "Ministerstwo Finansów przeniosło API białej listy VAT z wl-api.mf.gov.pl na wykazpodatnikowvat.mf.gov.pl/api. Stary adres działa do 1 grudnia 2026, od 2 grudnia zapytania na niego przestają być obsługiwane. Jeśli program księgowy, CRM, skrypt albo scenariusz w Zapier sprawdza kontrahentów automatycznie, zmień adres teraz. [Sprawdź teraz, czy kontrahent jest na białej liście](/sprawdz-kontrahenta?utm_source=wiedza&utm_campaign=biala-lista-wstep).",
+  "opis": "Stary adres wl-api.mf.gov.pl jest już wyłączony. API białej listy VAT działa pod wykazpodatnikowvat.mf.gov.pl/api. Co zmienić w ERP, CRM i skryptach.",
+  "lead": "Ministerstwo Finansów przeniosło API białej listy VAT z wl-api.mf.gov.pl na wykazpodatnikowvat.mf.gov.pl/api. Stary adres był obsługiwany do 1 grudnia 2026 i już nie odpowiada. Jeśli program księgowy, CRM, skrypt albo scenariusz w Zapier sprawdza kontrahentów automatycznie, zmień adres od razu. [Sprawdź teraz, czy kontrahent jest na białej liście](/sprawdz-kontrahenta?utm_source=wiedza&utm_campaign=biala-lista-wstep).",
   "opublikowano": "2026-11-12T08:33:00+01:00",
   "kategoria": {
     "nazwa": "Integracje",
@@ -15,7 +15,7 @@
       "h2": "Co zmieniło się 15 października 2026",
       "akapity": [
         "15 października 2026 usługa API pod adresem wl-api.mf.gov.pl została przeniesiona do nowej witryny wykazpodatnikowvat.mf.gov.pl/api. Razem z adresem zmienił się certyfikat bezpieczeństwa witryny.",
-        "Stary adres będzie obsługiwany do 1 grudnia 2026. Krajowa Administracja Skarbowa prosi, żeby do tego dnia zaktualizować zakładki i zapisane odnośniki. Źródło: komunikat „API Wykazu podatników VAT” na gov.pl/web/kas/api-wykazu-podatnikow-vat.",
+        "Stary adres był obsługiwany do 1 grudnia 2026. Krajowa Administracja Skarbowa prosiła o aktualizację zakładek i zapisanych odnośników do tego dnia. Źródło: komunikat „API Wykazu podatników VAT” na gov.pl/web/kas/api-wykazu-podatnikow-vat.",
         "Zmienia się tylko adres serwera. Metody i ścieżki zapytań są takie same, więc w większości systemów wystarczy podmienić początek adresu."
       ],
       "linki": [
@@ -33,7 +33,7 @@
       "tabela": {
         "naglowki": [
           "Usługa",
-          "Stary adres, działa do 1.12.2026",
+          "Stary adres, wyłączony po 1.12.2026",
           "Nowy adres"
         ],
         "wiersze": [
@@ -108,9 +108,9 @@
       ]
     },
     {
-      "h2": "Plan na kolejne dni przed 1 grudnia",
+      "h2": "Plan naprawy po wyłączeniu starego adresu",
       "akapity": [
-        "Najpierw spisz miejsca, w których firma odpytuje białą listę. Potem zmień adres, zacznij od środowiska testowego, i dopisz nowy host do zapory. Na koniec wyślij zapytanie testowe z każdego systemu. Zostaw sobie zapas przed 1 grudnia, bo poprawka w programie od dostawcy może przyjść z opóźnieniem."
+        "Spisz miejsca, w których firma odpytuje białą listę. Zmień adres, zacznij od środowiska testowego, i dopisz nowy host do zapory. Na koniec wyślij zapytanie testowe z każdego systemu. Jeśli zapytania z któregoś zwracają błąd połączenia, ten system wciąż używa starego adresu."
       ],
       "linki": [
         {
@@ -130,8 +130,8 @@
       "a": "https://wykazpodatnikowvat.mf.gov.pl/api/ dla API produkcyjnego i https://wykazpodatnikowvat-test.mf.gov.pl/api/ dla testowego. API WL2 działa pod adresem https://wykazpodatnikowvat.mf.gov.pl/api2."
     },
     {
-      "q": "Do kiedy działa stary adres wl-api.mf.gov.pl?",
-      "a": "Według komunikatu Krajowej Administracji Skarbowej stary adres będzie obsługiwany do 1 grudnia 2026. Usługa działa pod nowym adresem od 15 października 2026."
+      "q": "Czy stary adres wl-api.mf.gov.pl jeszcze działa?",
+      "a": "Nie. Według komunikatu KAS był obsługiwany do 1 grudnia 2026, a 16 grudnia nazwa nie jest już rozpoznawana w DNS. Nowy adres działa od 15 października 2026."
     },
     {
       "q": "Czy zmieniają się ścieżki i format odpowiedzi API?",
@@ -143,7 +143,7 @@
     },
     {
       "q": "Co zrobić, jeśli program księgowy sam sprawdza białą listę?",
-      "a": "Zapytaj dostawcę programu, czy Twoja wersja łączy się już z nowym adresem, i zainstaluj aktualizację przed 1 grudnia 2026. Jeśli firma ogranicza połączenia wychodzące, dopisz host wykazpodatnikowvat.mf.gov.pl do listy dozwolonych adresów."
+      "a": "Zapytaj dostawcę programu, czy Twoja wersja łączy się już z nowym adresem, i zainstaluj aktualizację. Jeśli firma ogranicza połączenia wychodzące, dopisz host wykazpodatnikowvat.mf.gov.pl do listy dozwolonych adresów."
     }
   ],
   "cta": {
