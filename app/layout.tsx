@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { ViewTransition } from "react";
-import { Instrument_Sans } from "next/font/google";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import PomiarFormularzy from "@/components/PomiarFormularzy";
 import PomiarAds from "@/components/PomiarAds";
@@ -17,22 +16,11 @@ import Mikrotypografia from "@/components/Mikrotypografia";
 import CiszaPrzyPrzewijaniu from "@/components/CiszaPrzyPrzewijaniu";
 import ZgodyMarketingowe from "@/components/ZgodyMarketingowe";
 import Opoznione, { PoPierwszymMalowaniu } from "@/components/Opoznione";
-import { zmienneFontow } from "./fonty-motywow";
+import "./fonty.css";
 import "./globals.css";
 import OzdobyMotywu from "@/components/OzdobyMotywu";
 import "./runda3.css";
 import "./motywy.css";
-
-// display optional: gdy krój nie zdąży w 100 ms, zostaje zastępczy do końca
-// wizyty, zamiast podmiany, po której nagłówki zmieniały liczbę wierszy
-// i treść podskakiwała (CLS). Zastępczy dopasowany jest w globals.css.
-const instrumentSans = Instrument_Sans({
-  variable: "--font-sans",
-  subsets: ["latin", "latin-ext"],
-  display: "optional",
-  adjustFontFallback: false,
-  fallback: ["Instrument Sans Zastepczy", "system-ui", "sans-serif"],
-});
 
 export const viewport: Viewport = {
   themeColor: [
@@ -110,6 +98,8 @@ export default function RootLayout({
   return (
     <html lang="pl" suppressHydrationWarning>
       <head>
+        <link rel="preload" href="/fonty/instrument-sans-latin-normal-400_700.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonty/instrument-serif-latin-italic-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <style>
           {
             "html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}"
@@ -242,7 +232,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${instrumentSans.variable} ${zmienneFontow} font-sans`}>
+      <body className="font-sans">
         <PrzejdzDoTresci />
         <div
           hidden
