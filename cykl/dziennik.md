@@ -14993,3 +14993,26 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Dowód:** cykl/plan-ruchu.md (Z15 [x]), wyjścia pomiaru z 22:43.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (od 23:40), ponowienie Z11 po odnowie limitu GSC. Do oceny 15.12: pozycje stron z Z1, Z2, Z5, Z6 w GSC.
+
+<!-- WYSLANO 2026-12-15 00:01 -->
+
+Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od ostatniego raportu, raportu nie dodano.
+<!-- WYSLANO 2026-12-16 08:14 (bez raportu, brak wpisów) -->
+
+## 2026-12-16 08:43
+**Kanał:** brak (strateg nie dostarczył planu: cykl/plan-ruchu.md ma datę 14.12, 34 h, nowy z 16.12 06:15 nie powstał).
+**Co zrobione:** nic nie dowieziono. Z16 oznaczone [!]: IndexNow „brak adresów zmienionych", prośb GSC dla numer-ksef i proforma-ksef nie złożono (brak skryptu, ręczna Inspekcja URL przez CDP niewykonana w tym przebiegu).
+**Ruch:** 14.12 162 odsłony, 15.12 153, 16.12 do 08:43 25 (raport_ruchu.py); źródła i lejek w wyjściu raportu; przód 7 dni: 3872 sesji, 16 rozpoczęło formularz, 3 wysłały.
+**Dowód:** cykl/plan-ruchu.md (Z16 [!]), `node scripts/indexnow.mjs` bez zmian.
+**Dla Pawła:** nic.
+**Zostało otwarte:** prośby GSC dla /numer-ksef i /strefa-wiedzy/proforma-ksef (limit powinien być odnowiony); nowy plan stratega. Uwaga: w repo są niezatwierdzone zmiany Hero/steampunk niezwiązane z tym cyklem, nie ruszałem.
+
+## Strategia dobowa 2026-12-16
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 151 ludzi (bez odsyłacza 72, Google 53, google-ads 15, Bing 4, Facebook 4, YouTube 2); 7 dni: 730 (14.12: 621, +18%). `raport_ruchu.py`: 1854 odsłony / 567 osób (ok. 614 to piksele b2b-email), tydzień 11334 / 3887. Skok Google to jedna strona: 52 z 53 sesji na biala-lista-vat-nowe-api, 0 przejść do narzędzia. GSC 7 dni: 85 kliknięć (14 marka), 4,92 tys. wyświetleń, CTR 1,7%, poz. 13,1. Lejek 7 dni: 16 form_start, 3 zapytania, 5 z 6 zgłoszeń bez odpowiedzi. Resend: bez outreachu od 6.10; Zoho: 0 odpowiedzi na outreach. LinkedIn 2, X 0, bez godzin. Plan z 14.12: 14 z 16 wykonanych (Z11, Z16 [!] limit GSC i brak skryptu).
+
+**Trzy najważniejsze zadania na dziś:** Z2 link do narzędzia /sprawdz-kontrahenta w pierwszym akapicie biala-lista-vat-nowe-api (54 sesje Google doby, 0 przejść); Z3 aktualizacja faktów i opisu tego artykułu (termin 1.12.2026 minął, zapytania „wl-api.mf.gov.pl"); Z1 prośby indeksowania GSC z nowej puli (6 adresów) i skrypt `gsc-indeksuj`.
+
+**Plan:** 16 zadań, `cykl/plan-ruchu.md`, od 09:40 do 23:40 oraz Z16 17.12 06:40; hamulec „utrzymaj" (sonnet, medium).
+
+**Dla Pawła:** (1) Useme: Zapytanie o współpracę z biuro.jolly@gmail.com (15.12, poprawka w programie, kwota z góry, diagnoza bezpłatna) czeka w Zoho INBOX::634 bez odpowiedzi; to sprawa FL_freelancer, decyzja o warunkach rozliczenia, ok. 3 min. (2) Outreach mailowy pozostaje wstrzymany od 19.11; wznowienie tylko na jego decyzję.
