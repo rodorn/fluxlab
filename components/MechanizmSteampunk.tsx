@@ -146,6 +146,15 @@ export default function MechanizmSteampunk() {
     const czopy = prawy.querySelectorAll<SVGElement>(".sp-czop");
     const wskazowka = el(prawy, ".sp-wskazowka");
     const para = el(lewy, ".sp-wylot");
+    const licznik = el(prawy, ".sp-licznik");
+    let zapytania = 0;
+    let ostSkok = 0;
+    const doliczone = () => {
+      zapytania++;
+      licznik.textContent = String(zapytania).padStart(3, "0");
+      cisnienie = Math.min(1, cisnienie + 0.3);
+    };
+    window.addEventListener("fl:zapytanie", doliczone);
 
     const ruch = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let kat = 0;
@@ -179,6 +188,17 @@ export default function MechanizmSteampunk() {
       tlok.setAttribute("transform", `translate(${tx.toFixed(1)} 0)`);
       const skok = (tx - (c.x + DL_KORBOWODU - R_KORBY)) / (2 * R_KORBY);
       para.style.opacity = String(Math.max(0, skok - 0.6) * 2.2);
+      // Pełny suw tłoka wypycha z rury kopertę z zapytaniem (leci do nagłówka, HeroWow).
+      if (skok > 0.97 && ostSkok <= 0.97) {
+        const r = para.getBoundingClientRect();
+        if (r.width)
+          window.dispatchEvent(
+            new CustomEvent("fl:wyrzut", {
+              detail: { x: r.left + r.width / 2, y: r.top + r.height / 2 },
+            }),
+          );
+      }
+      ostSkok = skok;
       // Wiązar jak w parowozie: koła p i s obracają się tak samo.
       const fp = pp.i * kat;
       const wx = Math.cos(fp) * 30;
@@ -205,14 +225,15 @@ export default function MechanizmSteampunk() {
       ostY = scrollY;
       const cel = 1 + Math.min(7, v / 250);
       predkosc += (cel - predkosc) * (cel > predkosc ? 0.25 : 0.03);
-      cisnienie = Math.min(1, 0.18 + (predkosc - 1) / 6);
-      kat += dt * 0.32 * predkosc;
+      const bazowe = 0.15 + (predkosc - 1) / 6;
+      cisnienie += (bazowe - cisnienie) * Math.min(1, dt * 1.2);
+      kat += dt * 0.75 * predkosc;
       rysuj();
       raf = requestAnimationFrame(krok);
     };
 
     rysuj();
-    if (ruch) return;
+    if (ruch) return () => window.removeEventListener("fl:zapytanie", doliczone);
     const start = () => {
       cancelAnimationFrame(raf);
       if (!widoczny || document.hidden) return;
@@ -228,6 +249,7 @@ export default function MechanizmSteampunk() {
     document.addEventListener("visibilitychange", start);
     return () => {
       io.disconnect();
+      window.removeEventListener("fl:zapytanie", doliczone);
       document.removeEventListener("visibilitychange", start);
       cancelAnimationFrame(raf);
     };
@@ -308,8 +330,12 @@ export default function MechanizmSteampunk() {
               />
             );
           })}
-          <text y={24} textAnchor="middle" className="sp-manometr-napis">
-            BAR
+          <text y={17} textAnchor="middle" className="sp-manometr-napis">
+            ZAPYTANIA
+          </text>
+          <rect x={-19} y={23} width={38} height={15} rx={2} className="sp-licznik-okno" />
+          <text y={34.5} textAnchor="middle" className="sp-licznik">
+            000
           </text>
           <g className="sp-wskazowka">
             <path d="M-2.5 6 L0 -42 L2.5 6 Z" />

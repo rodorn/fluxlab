@@ -67,13 +67,23 @@ export default function HeroWow() {
       ostatniRuch = performance.now();
     };
     window.addEventListener("pointermove", ruch, { passive: true });
+    const wyrzut = (e: Event) => {
+      if (maszyna()) lec((e as CustomEvent<{ x: number; y: number }>).detail);
+    };
+    window.addEventListener("fl:wyrzut", wyrzut);
 
     let nr = Math.floor(Math.random() * ZAPYTANIA.length);
     let timer = 0;
     let wLocie = 0;
+    const maszyna = () => document.documentElement.dataset.motyw === "steampunk";
     const wypusc = () => {
       timer = window.setTimeout(wypusc, 2600 + Math.random() * 1800);
-      if (!widoczne || document.hidden || wLocie >= 3) return;
+      if (!maszyna()) lec();
+    };
+    /** Bez punktu startu zapytanie wlatuje zza lewej albo prawej krawędzi;
+        w steampunku wylatuje z rury maszyny (zdarzenie fl:wyrzut). */
+    const lec = (z?: { x: number; y: number }) => {
+      if (!widoczne || document.hidden || wLocie >= (z ? 4 : 3)) return;
       const rs = sekcja.getBoundingClientRect();
       const rc = cel.getBoundingClientRect();
       const telefon = rs.width < 640;
@@ -84,10 +94,15 @@ export default function HeroWow() {
       chip.append(ZAPYTANIA[nr++ % ZAPYTANIA.length]);
       warstwa.append(chip);
       wLocie++;
-      const lewa = Math.random() < 0.5;
-      const sx = lewa ? -chip.offsetWidth - 10 : rs.width + 10;
-      const sy =
-        rc.top - rs.top + (Math.random() - 0.5) * (telefon ? 260 : 420);
+      const lewa = z ? z.x < rc.left : Math.random() < 0.5;
+      const sx = z
+        ? z.x - rs.left - chip.offsetWidth / 2
+        : lewa
+          ? -chip.offsetWidth - 10
+          : rs.width + 10;
+      const sy = z
+        ? z.y - rs.top - chip.offsetHeight / 2
+        : rc.top - rs.top + (Math.random() - 0.5) * (telefon ? 260 : 420);
       const ex = rc.left - rs.left + rc.width / 2 - chip.offsetWidth / 2;
       const ey = rc.top - rs.top + rc.height / 2 - chip.offsetHeight / 2;
       const mx = (sx + ex) / 2;
@@ -95,7 +110,7 @@ export default function HeroWow() {
       const a = chip.animate(
         [
           {
-            transform: `translate(${sx}px,${sy}px) scale(1) rotate(${lewa ? -8 : 8}deg)`,
+            transform: `translate(${sx}px,${sy}px) scale(${z ? 0.2 : 1}) rotate(${lewa ? -8 : 8}deg)`,
             opacity: 0,
           },
           {
@@ -121,6 +136,7 @@ export default function HeroWow() {
         cel.classList.remove("h1-lyk");
         void cel.offsetWidth;
         cel.classList.add("h1-lyk");
+        window.dispatchEvent(new Event("fl:zapytanie"));
         const plus = document.createElement("span");
         plus.className = "hero-plus";
         plus.textContent = "+1";
@@ -148,6 +164,7 @@ export default function HeroWow() {
       cancelAnimationFrame(raf);
       clearTimeout(timer);
       window.removeEventListener("pointermove", ruch);
+      window.removeEventListener("fl:wyrzut", wyrzut);
       document.removeEventListener("visibilitychange", widok);
       h1.classList.remove("h1-blask");
     };

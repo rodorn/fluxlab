@@ -819,12 +819,22 @@ html[data-motyw="steampunk"] .efekt-motywu--steampunk {
   stroke: #a32a16;
 }
 .sp-manometr-napis {
-  font: 600 9px var(--f-cinzel), Georgia, serif;
+  font: 600 7px var(--f-cinzel), Georgia, serif;
   fill: #4a2e10;
   letter-spacing: 0.1em;
 }
 .sp-wskazowka {
   fill: #a32a16;
+}
+.sp-licznik-okno {
+  fill: #1c120a;
+  stroke: #b07e30;
+  stroke-width: 1.5;
+}
+.sp-licznik {
+  font: 700 11px ui-monospace, "SFMono-Regular", Menlo, monospace;
+  fill: #f1cf86;
+  letter-spacing: 0.12em;
 }
 @media (max-width: 767px) {
   .sp-mechanizm {
