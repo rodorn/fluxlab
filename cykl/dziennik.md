@@ -15024,3 +15024,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit c68ab8fa; https://fluxlab.pl/strefa-wiedzy/biala-lista-vat-nowe-api (wdrożone 11:04, link w HTML produkcji); cykl/z1-indeksowanie-2026-12-16.log. Uwaga: lokalny `next build` nadal pada (Turbopack, dowiązanie node_modules), spójność i tsc dla zmienionych plików bez błędów, build robi Vercel.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 (aktualność faktów i opis artykułu, od 11:40), numeracja-faktur-ksef-2027 bez prośby GSC (limit dnia).
+
+## 2026-12-16 12:43
+**Kanał:** 2/3 (widoczność artykułu o białej liście VAT).
+**Co zrobione:** Z3: artykuł biala-lista-vat-nowe-api poprawiony na stan faktyczny: wl-api.mf.gov.pl jest już wyłączony (brak rozwiązania DNS, tak samo wl-test), nowy adres odpowiada 200. Poprawione: description (149 zn., zaczyna się od faktu o wyłączeniu), lead, akapit o starym adresie, nagłówek kolumny tabeli, sekcja „Plan naprawy po wyłączeniu starego adresu”, dwie odpowiedzi FAQ. Tytuł bez zmian, plik krótszy o 78 znaków.
+**Ruch:** ostatnia doba 1822 odsłony, 589 osób; tydzień 11446 / 3942; top: / (328), biala-lista-vat-nowe-api (297).
+**Dowód:** commit 5c274d59; HTML produkcji zawiera nowy opis i „jest już wyłączony” (curl). Lokalny `next build` pada jak dotąd (Turbopack, dowiązanie node_modules), build robi Vercel; spojnosc.mjs bez uwag do zmienionego pliku. IndexNow: „brak zmienionych adresów”, nic nie wysłano.
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne zadania planu wg godzin; FAQ tego artykułu ma 5 pytań (zasada max 4).
