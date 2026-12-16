@@ -20,6 +20,7 @@ export default function NaglowekSklada({ tekst }: { tekst: string }) {
         <span key={i} className={i >= od ? "szeryf-ciag" : undefined}>
           {i === od && <br className="hidden sm:inline" />}
           <span
+            data-t={s}
             className={
               i >= od ? "h1-sklada h1-szeryf" : "h1-sklada"
             }
