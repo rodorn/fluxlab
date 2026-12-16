@@ -1,24 +1,3 @@
-
-- **Temat:** „FluxLab strona, 23:20, krótki link /grupa-ksef liczy wejścia do grupy KSeF”. Godzina w temacie jest przybliżona, bo mail wyszedł o 23:16.
-- **Okres:** od 15:16 do 23:15, 8 wpisów cyklu w dzienniku.
-- **Jedna zmiana na stronie:** commit `4a9584c` z 15:34, czyli `fluxlab.pl/grupa-ksef`. Sprawdziłem, że na produkcji zwraca 302 do grupy KSeF na Facebooku.
-- **Analiza:** bilans planu doby 26 do 27.10 z wpisu 22:45.
-- **Dalsze sekcje maila:**
-  - czego nie udało się zrobić (Z19 czeka na timer o 01:45, social przyprowadził 0 osób),
-  - pełny wynik raportu ruchu z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09 godz. 16:00,
-  - stan listy audytowej,
-  - jedno zdanie wniosku.
-- **Uruchomienia narzędzi:** spadły z 4 do 0 od 17:43. Mail opisuje to jako przesunięcie okna doby, a nie awarię, bo od 06:30 ludzie nie uruchomili ich wcale.
-- **Zrzut ekranu:** brak, bo `/grupa-ksef` to przekierowanie bez widoku.
-- **Lista audytowa:** liczby przepisałem z poprzedniego raportu (techniczny 10 zamkniętych z 15, treści 15 z 16, SEO 1 z 7). `AUDYT_*.md` nie mają znaczników `[x]`, więc ich nie przeliczyłem. Od poprzedniego raportu nic z listy nie ruszało.
-- **Następna pozycja audytu:** pozycja 9, czyli 176 KB JavaScriptu na każdej stronie. Czeka na zwolnienie hamulca „audyt”.
-=== 2026-10-26 23:16:48 koniec, kod 0
-=== 2026-10-27 07:03:00 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z pawel@fluxlab.pl o 07:04. Temat to „FluxLab strona, 07:05, trzy linki do artykułu o automatyzacji procesów”. Poczta nie zgłosiła błędu, ale odbioru w skrzynce nie sprawdzałem. Na końcu dziennika dopisałem znacznik `<!-- WYSLANO 2026-10-27 07:04 -->`.
-
-Treść maila:
-- **Zmiana:** jedyna w tym okresie to trzy linki wewnętrzne do artykułu o automatyzacji procesów biznesowych (commit a6fb76d). Artykuł ma 246 wyświetleń w Google i zero kliknięć.
-- **Analiza GSC:** wzrost niezindeksowanych stron z 153 do 212 to w większości kopie z mta-sts i wariantu www, więc nic nie wymaga naprawy.
 - **Zgłoszenie do Google:** timer o 01:45 wysłał 2 z 2 próśb o indeksowanie.
 - **Czego nie udało się zrobić:** social media nie przyprowadzają ludzi, zimne maile mają 0 odpowiedzi, a audyty stoją przez hamulec „audyt: NIE”.
 - **Ruch:** pełny wynik raportu ruchu z zastrzeżeniem o danych sprzed 21.09.2026. Uruchomień narzędzi jest 0, bez zmiany względem poprzednich raportów.
@@ -1498,3 +1477,24 @@ Są też sekcje o pomiarach bez zmian w kodzie, o tym, czego się nie udało zro
 - **Lista audytowa:** w tej dobie nie zamknięto żadnej pozycji, więc liczby są takie same jak w poprzednim raporcie. Jako następną biorę pozycję 13 z audytu technicznego (strony z jednym linkiem przychodzącym). Liczb nie przeliczałem od nowa na plikach `AUDYT_*.md`, tylko przepisałem je z poprzedniego raportu.
 - **Ruch:** w dobie było 1353 odsłony i 590 osób, w tym ok. 640 odsłon to piksele maili b2b-email. Uruchomienia narzędzi: 2 na dobę, tyle samo co w poprzednim odczycie. Zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00 i podział na przeglądarki są w raporcie.
 === 2026-12-14 08:00:29 koniec, kod 0
+=== 2026-12-14 23:59:15 start raportu
+Raport dodany na podstronę panelu, bez maila: https://panel.fluxlab.pl/raporty?id=2026-12-14-5e969093
+
+- **Zmiany:** 6 zmian na stronie, każda z osobną sekcją. Zrzut ekranu (nowy artykuł o zmianie formy opodatkowania na 2027, telefon 390 px) jest wklejony w treść raportu.
+- **Czego nie udało się zrobić:** sekcja o tym jest w raporcie. Wchodzą w nią ponowna prośba GSC dla ksef-2027-w-malej-firmie (limit dobowy), lokalny build, brak og:image i ocena wpływu zmian na pozycje.
+- **Ruch:** 2038 odsłon i 800 osób w dobie, 10374 odsłon i 3761 osób w tygodniu. Uruchomienia narzędzi: 2, bez zmiany wobec poprzedniego raportu. Raport zawiera podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00.
+- **Lista audytowa:** żadna pozycja nie została zamknięta. Dalej bierzemy pozycję 13 z audytu technicznego (strony z jednym linkiem przychodzącym).
+- **Wniosek:** to ostatnie zdanie raportu.
+- **Dziennik:** na końcu dopisałem `<!-- WYSLANO 2026-12-15 00:01 -->`.
+
+Do sprawdzenia:
+- Mimo że harmonogram zakłada 7:03, raport poszedł o 00:01, bo taka była godzina uruchomienia. Nagłówek raportu mówi „do 15.12 07:03”, a faktyczny koniec okresu to 00:01. Panel ma id z datą 14.12.
+- Wpisu Z16 (od 23:40) nie było jeszcze w dzienniku, więc wejdzie do następnego raportu.
+=== 2026-12-15 00:01:08 koniec, kod 0
+=== 2026-12-16 08:14:26 start raportu
+Nie dodałem raportu, bo w `cykl/dziennik.md` nie ma żadnego wpisu po ostatnim znaczniku `<!-- WYSLANO 2026-12-15 00:01 -->`. Znacznik był ostatnią linią pliku.
+
+Commity z ostatnich godzin (hero, steampunk, motywy) powstały poza cyklem i nie trafiły do dziennika, więc nie wchodzą do tego raportu.
+
+Na końcu dziennika dopisałem notatkę, że doba minęła bez zmian. Dodałem też znacznik `<!-- WYSLANO 2026-12-16 08:14 (bez raportu, brak wpisów) -->`, żeby następny raport czytał od tego miejsca.
+=== 2026-12-16 08:14:48 koniec, kod 0

@@ -1,98 +1,3 @@
-| Pomiar | Wynik |
-|---|---|
-| Wysłane / doręczone / odbite | 12 / 9 / 3 (te same adresy co w Z10) |
-| Zgłoszenia jako spam | 0 |
-| Odpowiedzi w Zoho od 13.11 18:40 | 0, przyszedł tylko automatyczny raport TLS od Google |
-| Prośby o wypisanie | 0 |
-| Wejścia na stronę z tych maili (`utm_campaign=wordpress`) | 0 z 24 wszystkich sesji od 18:40, licząc bez odsiewu |
-
-**Ruch z ostatniej doby:** 234 odsłony, 147 osób. Sesje: Threads 4, YouTube 3, X 3, LinkedIn 0. Narzędzie uruchomiono raz.
-
-Z14 jest oznaczone `[x]` z dowodem w `cykl/plan-ruchu.md:39`, a wpis dopisałem na końcu `cykl/dziennik.md`. Następne zadanie, Z15, można brać dopiero od 02:40, więc ten cykl nie robi nic więcej.
-
-Search Console jest nadal wylogowany i trzeba się do niego zalogować w profilu `~/.config/chrome-google`: https://search.google.com/search-console
-=== 2026-11-14 00:44:09 koniec, kod 0
-=== 2026-11-14 02:43:00 start
-Zrobiłem Z15 z planu: tabelę ruchu według kanałów i dób. Następne zadania jeszcze nie są dostępne: Z16 od 04:40, Z17 od 06:00. W tym cyklu nic nie poszło w świat, bo to zadanie pomiarowe.
-
-Tabela liczy sesje po odrzuceniu automatów i testów (pary, serie testowe, salwy, wyjścia do grupy KSeF). Kanał to źródło pierwszej odsłony sesji.
-
-| kanał | 14.11 (do 02:43) | 13.11 | 12.11 | 7 dni |
-|---|---|---|---|---|
-| bez odsyłacza | 6 | 14 | 40 | 158 |
-| www.google.com | 1 | 4 | 3 | 37 |
-| google-ads | 0 | 9 | 4 | 20 |
-| youtube | 0 | 2 | 1 | 14 |
-| x | 0 | 3 | 2 | 7 |
-| pozostałe | 0 | 3 | 4 | 31 |
-| mail/wordpress | 0 | 0 | 0 | 0 |
-| razem | 7 | 35 | 54 | 267 |
-
-- **Kanały z zerem przez 3 doby (12-14.11):** Facebook w całości, useme.com, hajsmetrics, com.google.android.gm, ustawygospodarcze.pl oraz mail/wordpress. Mail/wordpress to pierwsza partia outreachu: 9 maili doszło i nie dało ani jednego wejścia.
-- **Ostatnia doba według raportu ruchu:** 245 odsłon i 158 osób, o 14% więcej niż średnia. Ta liczba zawiera piksel otwarć maili. W 7 dni było 928 sesji, z tego 5 rozpoczęło formularz, a 1 wysłało zapytanie, które wciąż czeka na odpowiedź.
-
-Wynik jest w `cykl/plan-ruchu.md` (Z15 oznaczone jako `[x]`), a pełna tabela w `cykl/dziennik.md`, we wpisie z 14.11 02:45.
-
-**Dla Pawła:** Search Console nadal jest wylogowany. Trzeba się zalogować na https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-=== 2026-11-14 02:43:59 koniec, kod 0
-=== 2026-11-14 04:43:00 start
-Ten przebieg zamknął jedno zadanie z planu, Z16. Z17 zostaje na następny przebieg, bo plan pozwala je brać dopiero od 06:00.
-
-- **Z16, mapa witryny:** https://fluxlab.pl/sitemap.xml ma 185 adresów, tyle samo co 13.11 o 00:45. Oba adresy z Z12 są w mapie: /wlasny-crm i /strefa-wiedzy/faktura-vat-rr-ksef. Z2 nie zgłosił żadnych adresów. Wiadomość do autora strony nie była potrzebna. Zadanie oznaczyłem `[x]` z dowodem w `cykl/plan-ruchu.md:41`.
-- **Ruch w ostatniej dobie:** 245 odsłon i 157 osób, o 14% więcej niż średnia. Źródła:
-
-  | Źródło | Liczba |
-  |---|---|
-  | b2b-email | 150 |
-  | google-ads | 9 |
-  | www.google.com | 6 |
-  | www.facebook.com | 5 |
-  | threads | 4 |
-
-  Narzędzia uruchomiono raz. W ciągu 7 dni formularz zaczęło 5 osób, 1 wysłała zapytanie i nadal czeka na odpowiedź.
-- **Dziennik:** dopisałem wpis z 04:45 na końcu `cykl/dziennik.md`.
-- **Do kliknięcia przez Pawła:** Search Console jest nadal wylogowany: https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-
-Kodu strony nie zmieniałem, więc nie było commita ani zgłoszenia przez IndexNow.
-=== 2026-11-14 04:43:29 koniec, kod 0
-=== 2026-11-14 06:43:00 start
-=== 2026-11-14 08:43:00 start
-Z3 zamknięte, Z4 czeka na skrypt badający domeny w tle (ok. 40 min). Wpis do dziennika dopiszę, gdy skończy.
-=== 2026-11-14 09:33:01 koniec, kod 0
-=== 2026-11-14 10:43:00 start
-=== 2026-11-14 12:43:00 start
-=== 2026-11-14 14:43:00 start
-=== 2026-11-14 16:43:00 start
-=== 2026-11-14 18:43:00 start
-W tym cyklu nic nie dowiozłem. Z1–Z10 są już zamknięte (Z7 z oznaczeniem [!]), a następne zadanie, Z11 (zgłoszenie w Bing i IndexNow zmian, które inne sesje zrobiły 14.11), można wziąć dopiero od 20:40. Plan zabrania brać zadanie przed tą godziną, więc dopisałem do dziennika tylko wpis „czekam na Z11 o 20:40”.
-
-Ruch z ostatniej doby:
-- **`pomiar-kanalow.py`:** 46 osób po odsiewie botów (w 7 dni 281). Źródła: bez odsyłacza 30, Google 5, google-ads 5, X 2, chatgpt.com 2, po 1 z instagram, t.co i m.facebook.com.
-- **`raport_ruchu.py`:** 167 odsłon i 129 osób, czyli 28% poniżej średniej. 88 z tych odsłon to otwarcia wysłanych maili (źródło b2b-email), a nie wejścia na stronę.
-
-Dla Ciebie zostaje zalogowanie do Search Console w profilu `~/.config/chrome-google`; jesteś wylogowany już 17. dobę.
-
-Wpis jest w `cykl/dziennik.md`, na końcu pliku.
-=== 2026-11-14 18:43:29 koniec, kod 0
-=== 2026-11-14 20:43:00 start
-Zadanie Z11 z planu na 14.11 jest zamknięte. Zgłosiłem przez IndexNow 4 adresy, które inne sesje zmieniły dziś po 06:40. Yandex i Naver je przyjęły (200), wspólny punkt IndexNow jak co dzień odrzucił zgłoszenie (403).
-
-| Adres | Commit | HTTP | robots |
-|---|---|---|---|
-| /automatyzacja-procesow-biznesowych | cf909347 | 200 | index |
-| /strefa-wiedzy/make-vs-n8n | cf909347 | 200 | index |
-| /wdrozenie-n8n-cena | cf909347 | 200 | index |
-| /polityka-prywatnosci | 11e2e9cf | 200 | index |
-
-Pominąłem `app/layout.tsx` i `app/api/contact/route.ts`, bo to nie są osobne podstrony.
-
-**Ruch z ostatniej doby:**
-- **Bez automatów i testów:** 47 osób (279 w 7 dni). 32 weszły bez odsyłacza, 5 z Google, 5 z Google Ads, po 2 z X i chatgpt.com, pojedyncze z Facebooka i t.co.
-- **Wszystkie odsłony:** 171 odsłon i 131 osób, ale 89 to otwarcia maili outreachu, a nie wejścia ludzi. Narzędzia uruchomiono 3 razy, 2 osoby zaczęły wypełniać formularz.
-
-Wpis jest w `cykl/dziennik.md`, a dowód dopisany przy Z11 w `cykl/plan-ruchu.md:35`. Następne zadanie, Z12 (bilans dnia), można zacząć dopiero o 22:40.
-
-Do kliknięcia: trzeba zalogować się do Search Console w profilu `~/.config/chrome-google`, który od 17 dni jest wylogowany.
 === 2026-11-14 20:43:57 koniec, kod 0
 === 2026-11-14 22:43:00 start
 Z12 (bilans dnia 14.11) jest zrobione. Bilans, czyli tabela kanałów za dwie doby, jest dopisany do `cykl/dziennik.md`, a zadanie oznaczone `[x]` w `cykl/plan-ruchu.md:36`.
@@ -1999,3 +1904,98 @@ Wpis w `cykl/dziennik.md` dodany, `cykl/plan-ruchu.md` zaktualizowany, commit `7
 === 2026-12-14 18:47:40 koniec, kod 0
 === 2026-12-14 20:43:00 start
 === 2026-12-14 22:43:00 start
+Z15 jest wykonane i wypchnięte na `origin/main` (commit `9064ee55`). Cykl zmierzył ruch i zapisał ocenę kanałów w `cykl/dziennik.md`.
+
+Zmian na stronie nie było. Lokalny build niemożliwy, a Z15 to tylko pomiar i dziennik, więc `next build`, `spojnosc.mjs`, `jakosc.mjs` i IndexNow nie były potrzebne.
+
+**Ruch**
+- Ostatnia doba: 2023 odsłony, 816 osób (+36% wobec średniej).
+- Ostatni tydzień: 10 326 odsłon, 3754 osoby.
+- Po odsiewie botów i własnej automatyki zostało 160 sesji w dobie i 639 w tygodniu.
+
+**Kanały (sesje doba / 7 dni)**
+
+| Kanał | Doba | 7 dni |
+|---|---|---|
+| bez odsyłacza | 66 | 275 |
+| Google organiczny | 51 | 104 |
+| google-ads | 22 | 106 |
+| b2b | 3 | 72 |
+| Facebook | 9 | 47 |
+| YouTube | 4 | 15 |
+| Bing | 3 | 12 |
+| LinkedIn | 2 | 3 |
+| Threads | 1 | 5 |
+| AI (chatgpt.com) | 1 | 3 |
+| X | 0 | 0 |
+
+**Zmiany dnia (Z1, Z2, Z4, Z5, Z6, Z8):** wszystkie wdrożone między 07:40 a 14:40, czyli 8–15 godzin temu. Za wcześnie, żeby oceniać ich wpływ na pozycje w Google.
+
+**Zostaje otwarte**
+- Z16 od 23:40.
+- Ponowienie Z11 (prośby do Search Console) po odnowie limitu, około 00:44.
+
+**Dla Pawła:** nic.
+=== 2026-12-14 22:44:10 koniec, kod 0
+=== 2026-12-15 00:43:00 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 00:43:01 koniec, kod 0
+=== 2026-12-15 02:43:00 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 02:43:03 koniec, kod 0
+=== 2026-12-15 04:43:00 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 04:43:03 koniec, kod 0
+=== 2026-12-15 06:43:00 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 06:43:02 koniec, kod 0
+=== 2026-12-15 08:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 08:43:01 koniec, kod 0
+=== 2026-12-15 10:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 10:43:01 koniec, kod 0
+=== 2026-12-15 12:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 12:43:01 koniec, kod 0
+=== 2026-12-15 14:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 14:43:02 koniec, kod 0
+=== 2026-12-15 16:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 16:43:02 koniec, kod 0
+=== 2026-12-15 18:43:01 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 18:43:02 koniec, kod 0
+=== 2026-12-15 20:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 20:43:01 koniec, kod 0
+=== 2026-12-15 22:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 22:43:01 koniec, kod 0
+=== 2026-12-16 00:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 00:43:01 koniec, kod 0
+=== 2026-12-16 02:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 02:43:01 koniec, kod 0
+=== 2026-12-16 04:43:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 04:43:01 koniec, kod 0
+=== 2026-12-16 06:43:01 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 06:43:02 koniec, kod 0
+=== 2026-12-16 08:43:00 start
+Ten cykl nic nie dowiózł. Zadanie Z16 oznaczyłem w planie jako `[!]`.
+
+- **Plan:** `cykl/plan-ruchu.md` jest z 14.12, ma około 34 godzin i strateg nie dostarczył nowego. Z16 było jedynym otwartym zadaniem, więc je wziąłem.
+- **Z16:** `node scripts/indexnow.mjs` odpowiedział „brak adresów zmienionych", więc nic nie wysłałem. Nie złożyłem próśb GSC dla `/numer-ksef` i `/strefa-wiedzy/proforma-ksef`. Nie ma na to skryptu, a ręczne prowadzenie Inspekcji URL przez CDP w tym przebiegu pominąłem. Limit dobowy powinien już być odnowiony.
+- **Ruch:** 14.12 było 162 odsłon, 15.12 153, a 16.12 do 08:43 25. Z ostatnich 7 dni: 3872 sesji, 16 rozpoczęło formularz, 3 wysłały zapytanie.
+- **Dziennik:** wpis w `cykl/dziennik.md` jest dopisany. Niezatwierdzonych zmian Hero i steampunk w repo nie ruszałem.
+=== 2026-12-16 08:44:38 koniec, kod 0
+=== 2026-12-16 10:43:00 start
+=== 2026-12-16 12:43:00 start
+=== 2026-12-16 14:43:00 start
+=== 2026-12-16 16:43:00 start
+=== 2026-12-16 18:43:00 start
+=== 2026-12-16 20:43:00 start

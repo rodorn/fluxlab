@@ -318,3 +318,160 @@ Will run service as unit: fluxlab-strategia-ponow-1795587305.service
 === 2026-12-12 06:15:00 start
 === 2026-12-13 06:15:01 start
 === 2026-12-14 06:15:00 start
+=== 2026-12-15 06:15:00 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 06:15:03 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797311703.timer
+Will run service as unit: fluxlab-strategia-ponow-1797311703.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 07:15:04 start
+You've hit your weekly limit · resets Dec 16, 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 07:15:07 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797315307.timer
+Will run service as unit: fluxlab-strategia-ponow-1797315307.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 08:15:07 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 08:15:09 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797318909.timer
+Will run service as unit: fluxlab-strategia-ponow-1797318909.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 09:15:09 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 09:15:12 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797322512.timer
+Will run service as unit: fluxlab-strategia-ponow-1797322512.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 10:15:12 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 10:15:15 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797326115.timer
+Will run service as unit: fluxlab-strategia-ponow-1797326115.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 11:15:15 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 11:15:18 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797329718.timer
+Will run service as unit: fluxlab-strategia-ponow-1797329718.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 12:15:19 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 12:15:20 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797333320.timer
+Will run service as unit: fluxlab-strategia-ponow-1797333320.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 13:33:51 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 13:33:52 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797338032.timer
+Will run service as unit: fluxlab-strategia-ponow-1797338032.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 14:33:52 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 14:33:54 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797341634.timer
+Will run service as unit: fluxlab-strategia-ponow-1797341634.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 16:19:53 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 16:19:55 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797347995.timer
+Will run service as unit: fluxlab-strategia-ponow-1797347995.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 18:04:15 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 18:04:16 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797354256.timer
+Will run service as unit: fluxlab-strategia-ponow-1797354256.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 19:04:17 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 19:04:18 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797357858.timer
+Will run service as unit: fluxlab-strategia-ponow-1797357858.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 20:04:18 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 20:04:20 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797361460.timer
+Will run service as unit: fluxlab-strategia-ponow-1797361460.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 21:34:43 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 21:34:45 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797366885.timer
+Will run service as unit: fluxlab-strategia-ponow-1797366885.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 22:34:45 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 22:34:46 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797370486.timer
+Will run service as unit: fluxlab-strategia-ponow-1797370486.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-15 23:34:47 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-15 23:34:48 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797374088.timer
+Will run service as unit: fluxlab-strategia-ponow-1797374088.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 00:34:48 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 00:34:50 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797377690.timer
+Will run service as unit: fluxlab-strategia-ponow-1797377690.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 01:34:50 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 01:34:51 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797381291.timer
+Will run service as unit: fluxlab-strategia-ponow-1797381291.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 02:34:51 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 02:34:53 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797384893.timer
+Will run service as unit: fluxlab-strategia-ponow-1797384893.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 03:34:53 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 03:34:54 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797388494.timer
+Will run service as unit: fluxlab-strategia-ponow-1797388494.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 04:34:55 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 04:34:58 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797392098.timer
+Will run service as unit: fluxlab-strategia-ponow-1797392098.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 05:34:58 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 05:35:00 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797395700.timer
+Will run service as unit: fluxlab-strategia-ponow-1797395700.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 06:15:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 06:15:01 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797398101.timer
+Will run service as unit: fluxlab-strategia-ponow-1797398101.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 06:35:00 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 06:35:02 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797399302.timer
+Will run service as unit: fluxlab-strategia-ponow-1797399302.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 07:15:02 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 07:15:03 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797401703.timer
+Will run service as unit: fluxlab-strategia-ponow-1797401703.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 07:35:02 start
+You've hit your weekly limit · resets 8am (Europe/Warsaw) · out of usage credits
+=== 2026-12-16 07:35:03 koniec, kod 1
+Running timer as unit: fluxlab-strategia-ponow-1797402903.timer
+Will run service as unit: fluxlab-strategia-ponow-1797402903.service
+=== limit, ponowna próba za 1 h
+=== 2026-12-16 09:05:00 start
