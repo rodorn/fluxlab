@@ -15072,3 +15072,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z1-indeksowanie-2026-12-16.log, cykl/plan-ruchu.md (Z12 [!], Z13 [x]). Bez zmian w kodzie, bez deployu.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z12 po odnowieniu puli GSC ok. 09:00 17.12 (biala-lista-vat-nowe-api, e-doreczenia-w-firmie, numeracja-faktur-ksef-2027). Z13: próba za mała, powtórzyć odczyt 17.12 rano, zanim wzorzec linku pójdzie na numer-ksef i proforma-ksef. Z14 od 22:40 dostępne, Z15 od 23:40.
+
+## 2026-12-16 22:55
+**Kanał:** kontrola techniczna (Z14 planu).
+**Co zrobione:** curl -I na 44 adresach: 40 najczęściej otwieranych stron doby, strony zmienione dziś, /sitemap.xml, /llms.txt.
+**Ruch:** bez zmian względem wpisu 22:50.
+**Dowód:** wszystkie 44 zwróciły 200, 0 błędów 4xx i 5xx; mapa witryny ma 279 adresów, najnowszy lastmod 2026-12-16T20:53Z. Plan: Z14 [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 23:40, Z16 od 17.12 06:40, Z12 po odnowieniu puli GSC.
