@@ -2909,7 +2909,7 @@ html[data-motyw="oldmoney"] .efekt-motywu--oldmoney {
   height: 2px;
   width: 30%;
   border-radius: 2px;
-  background: linear-gradient(90deg, transparent, rgb(255 59 48 / 0.85));
+  background: linear-gradient(90deg, transparent, rgb(47 107 255 / 0.85));
   animation: mot-smuga 1.6s cubic-bezier(0.5, 0, 0.9, 0.6) infinite;
 }
 .efekt-motywu--oldmoney {
@@ -2994,7 +2994,7 @@ html[data-motyw="oldmoney"] .h1-szeryf {
   background-image: linear-gradient(100deg, #1b4332 0%, #8a6a35 100%);
 }
 html[data-motyw="performance"] .h1-szeryf {
-  background-image: linear-gradient(100deg, #ff3b30, #ff9500);
+  background-image: linear-gradient(100deg, #2f6bff, #6fb4ff);
 }
 html[data-motyw="hightech"] .h1-szeryf {
   background-image: linear-gradient(100deg, #22d3ee, #a78bfa);
@@ -3014,7 +3014,7 @@ html[data-motyw="oldmoney"] .btn-primary {
     0 8px 20px -8px rgb(27 67 50 / 0.5);
 }
 html[data-motyw="performance"] .btn-primary {
-  background-image: linear-gradient(135deg, #ff3b30 0%, #c81010 100%);
+  background-image: linear-gradient(135deg, #2f6bff 0%, #0a34d8 100%);
 }
 html[data-motyw="hightech"] .btn-primary {
   background-image: linear-gradient(135deg, #22d3ee 0%, #0891b2 100%);
