@@ -1,4 +1,5 @@
 import SwiatloFraktal from "./SwiatloFraktal";
+import EfektMotywu from "./EfektMotywu";
 
 /** Dekoracyjne tło hero: fraktalne światło (WebGL) pod siatką punktów. */
 export default function TloHero() {
@@ -9,6 +10,7 @@ export default function TloHero() {
     >
       <div className="tlo-hero__warstwa">
         <SwiatloFraktal />
+        <EfektMotywu />
         <div className="tlo-hero__siatka" />
       </div>
     </div>
