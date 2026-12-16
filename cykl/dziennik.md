@@ -15056,3 +15056,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit c0afe8e6, curl produkcji zawiera oba linki, IndexNow wysłany.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 do Z16 wg godzin (Z8 dostępne). Skok „wykryta" z 8 do 91 to głównie nowe narzędzia, których Google jeszcze nie przeskanował.
+
+## 2026-12-16 20:50
+**Kanał:** widoczność w wyszukiwarce i dystrybucja (Z8, Z9 planu).
+**Co zrobione:** Z8: temat Facebooka (biała lista VAT, kąt „sprawdź kontrahenta przed przelewem”) wysłany do FL_rolki, bo sesji FL_meta nie ma, a ~/Projekty/fluxlab-meta należy do FL_rolki. Z9: nowy `opis` strony e-doreczenia-w-firmie odpowiada wprost (JDG od 1.10.2026, 14 dni), ta sama długość, tytuł bez zmian.
+**Ruch:** 1758 odsłon doby (odczyt z 16:43, nie liczono od nowa); Facebook 4 sesje doby, 45 w 7 dni.
+**Dowód:** commit 30955217, curl produkcji zawiera nowy opis, IndexNow wysłany. Wiadomość do FL_rolki doręczona 20:43.
+**Dla Pawła:** nic.
+**Zostało otwarte:** odpowiedź FL_rolki w sprawie posta; Z10 (od 18:40, dostępne), Z11 (od 19:40, dostępne). Lokalny build nadal zepsuty (symlink node_modules), Vercel buduje.
