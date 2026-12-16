@@ -3033,16 +3033,16 @@ html[data-motyw] .btn-primary:hover {
   color: var(--blask, rgb(var(--accent)));
   -webkit-text-fill-color: var(--blask, rgb(var(--accent)));
   background: none;
-  text-shadow: 0 0 0.35em var(--blask-cien, rgb(var(--accent) / 0.55));
+  text-shadow: none;
   pointer-events: none;
-  -webkit-mask-clip: no-clip;
-  mask-clip: no-clip;
   -webkit-mask-image: radial-gradient(circle 1.6em at var(--bx, -999px) var(--by, -999px), #000 0%, rgb(0 0 0 / 0.5) 45%, transparent 100%);
   mask-image: radial-gradient(circle 1.6em at var(--bx, -999px) var(--by, -999px), #000 0%, rgb(0 0 0 / 0.5) 45%, transparent 100%);
 }
 .dark {
   --blask: #fff;
-  --blask-cien: rgb(var(--accent) / 0.9);
+}
+h1 .szeryf-ciag + .szeryf-ciag {
+  margin-left: 0.12em;
 }
 .h1-lyk {
   animation: h1-lyk 650ms cubic-bezier(0.22, 1, 0.36, 1);
