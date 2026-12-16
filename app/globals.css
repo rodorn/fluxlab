@@ -3035,6 +3035,8 @@ html[data-motyw] .btn-primary:hover {
   background: none;
   text-shadow: 0 0 0.35em var(--blask-cien, rgb(var(--accent) / 0.55));
   pointer-events: none;
+  -webkit-mask-clip: no-clip;
+  mask-clip: no-clip;
   -webkit-mask-image: radial-gradient(circle 1.6em at var(--bx, -999px) var(--by, -999px), #000 0%, rgb(0 0 0 / 0.5) 45%, transparent 100%);
   mask-image: radial-gradient(circle 1.6em at var(--bx, -999px) var(--by, -999px), #000 0%, rgb(0 0 0 / 0.5) 45%, transparent 100%);
 }
@@ -3080,8 +3082,8 @@ html[data-motyw] .btn-primary:hover {
 }
 .hero-plus {
   position: absolute;
-  font-weight: 700;
-  font-size: 1rem;
+  font-weight: 800;
+  font-size: 1.35rem;
   color: rgb(var(--accent));
   text-shadow: 0 0 12px rgb(var(--accent) / 0.8);
   animation: hero-plus 1.1s ease-out forwards;

@@ -108,7 +108,7 @@ export default function HeroWow() {
             opacity: 1,
             offset: 0.6,
           },
-          { transform: `translate(${ex}px,${ey}px) scale(0.15)`, opacity: 0 },
+          { transform: `translate(${ex}px,${ey}px) scale(0.3)`, opacity: 0.2 },
         ],
         {
           duration: telefon ? 2400 : 2900,
