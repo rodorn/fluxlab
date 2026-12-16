@@ -113,7 +113,20 @@ export default function ArtykulWideo({
             </span>
             <h1 className="mt-4 h1-artykulu">{d.h1}</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              {d.lead}
+              {d.lead.split(/(\[[^\]]+\]\([^)]+\))/).map((c, i) => {
+                const m = c.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+                return m ? (
+                  <Link
+                    key={i}
+                    href={m[2]}
+                    className="font-semibold text-accent hover:underline"
+                  >
+                    {m[1]}
+                  </Link>
+                ) : (
+                  c
+                );
+              })}
             </p>
             {formularz && (
               <FormularzKrotki
