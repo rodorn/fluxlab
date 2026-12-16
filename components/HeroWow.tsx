@@ -2,21 +2,8 @@
 
 import { useEffect, useRef } from "react";
 
-const ZAPYTANIA = [
-  "Gabinet, Wola: wycena strony",
-  "Warsztat: wolny termin jutro?",
-  "Kancelaria: oferta dla firmy",
-  "Salon: rezerwacja online",
-  "Hurtownia: cennik B2B",
-  "Szkoła językowa: zapisy",
-  "Dekarz: dach 120 m²",
-  "Fizjoterapia: wizyta w sobotę",
-  "Biuro rachunkowe: nowa firma",
-  "Catering: 40 osób, piątek",
-];
-
 /** Hero: światło pod kursorem przesuwa się po literach nagłówka (bez kursora wędruje samo),
- *  a zapytania wpadają do słowa „zapytania”. Działa tylko, gdy hero jest widoczne. */
+ *  a w steampunku koperty z maszyny wpadają do słowa „zapytania”. Działa tylko, gdy hero jest widoczne. */
 export default function HeroWow() {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -72,47 +59,31 @@ export default function HeroWow() {
     };
     window.addEventListener("fl:wyrzut", wyrzut);
 
-    let nr = Math.floor(Math.random() * ZAPYTANIA.length);
-    let timer = 0;
     let wLocie = 0;
     const maszyna = () => document.documentElement.dataset.motyw === "steampunk";
-    const wypusc = () => {
-      timer = window.setTimeout(wypusc, 2600 + Math.random() * 1800);
-      if (!maszyna()) lec();
-    };
-    /** Bez punktu startu zapytanie wlatuje zza lewej albo prawej krawędzi;
-        w steampunku wylatuje z rury maszyny (zdarzenie fl:wyrzut). */
-    const lec = (z?: { x: number; y: number }) => {
-      if (!widoczne || document.hidden || wLocie >= (z ? 4 : 3)) return;
+    /** Koperta wylatuje z rury maszyny (zdarzenie fl:wyrzut) i wpada do słowa „zapytania”. */
+    const lec = (z: { x: number; y: number }) => {
+      if (!widoczne || document.hidden || wLocie >= 4) return;
       const rs = sekcja.getBoundingClientRect();
       const rc = cel.getBoundingClientRect();
       const telefon = rs.width < 640;
       const chip = document.createElement("div");
-      chip.className = "hero-zapytanie";
+      chip.className = "hero-zapytanie hero-koperta";
       chip.innerHTML =
         '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
-      chip.append(ZAPYTANIA[nr++ % ZAPYTANIA.length]);
       warstwa.append(chip);
       wLocie++;
-      const lewa = z ? z.x < rc.left : Math.random() < 0.5;
-      const sx = z
-        ? z.x - rs.left - chip.offsetWidth / 2
-        : lewa
-          ? -chip.offsetWidth - 10
-          : rs.width + 10;
-      const sy = z
-        ? z.y - rs.top - chip.offsetHeight / 2
-        : rc.top - rs.top + (Math.random() - 0.5) * (telefon ? 260 : 420);
+      const lewa = z.x < rc.left;
+      const sx = z.x - rs.left - chip.offsetWidth / 2;
+      const sy = z.y - rs.top - chip.offsetHeight / 2;
       const ex = rc.left - rs.left + rc.width / 2 - chip.offsetWidth / 2;
       const ey = rc.top - rs.top + rc.height / 2 - chip.offsetHeight / 2;
       const mx = (sx + ex) / 2;
-      const my = z
-        ? Math.min(sy, ey) - (telefon ? 10 : 50)
-        : Math.min(sy, ey) - (telefon ? 60 : 120) * Math.random() - 40;
+      const my = Math.min(sy, ey) - (telefon ? 10 : 50);
       const a = chip.animate(
         [
           {
-            transform: `translate(${sx}px,${sy}px) scale(${z ? 0.2 : 1}) rotate(${lewa ? -8 : 8}deg)`,
+            transform: `translate(${sx}px,${sy}px) scale(0.2) rotate(${lewa ? -8 : 8}deg)`,
             opacity: 0,
           },
           {
@@ -158,13 +129,11 @@ export default function HeroWow() {
       if (!document.hidden) ruszaj();
     };
     document.addEventListener("visibilitychange", widok);
-    timer = window.setTimeout(wypusc, 1600);
     ruszaj();
 
     return () => {
       obs.disconnect();
       cancelAnimationFrame(raf);
-      clearTimeout(timer);
       window.removeEventListener("pointermove", ruch);
       window.removeEventListener("fl:wyrzut", wyrzut);
       document.removeEventListener("visibilitychange", widok);

@@ -3130,3 +3130,52 @@ h1 .szeryf-ciag + .szeryf-ciag {
     padding: 0.3rem 0.6rem 0.3rem 0.5rem;
   }
 }
+.hero-koperta {
+  padding: 0.45rem;
+}
+.zgloszenie-pola {
+  animation: zgloszenie-wejscie 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes zgloszenie-wejscie {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.zgloszenie-kropka {
+  position: relative;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: rgb(16 185 129);
+}
+.zgloszenie-kropka::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: inherit;
+  animation: zgloszenie-ping 1.2s cubic-bezier(0, 0, 0.2, 1) both;
+}
+@keyframes zgloszenie-ping {
+  from {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  to {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zgloszenie-pola,
+  .zgloszenie-kropka::after {
+    animation: none;
+  }
+}
