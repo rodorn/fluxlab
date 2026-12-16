@@ -4,7 +4,13 @@ import { useEffect, useRef, useState } from "react";
 
 /** Tekst pisany znak po znaku, gdy sekcja wejdzie w widok, tylko raz na sesję. Układ stoi
  *  od początku, bo cały tekst jest w drzewie, a nieujawniona część ma przezroczystość 0. */
-export default function PisanyTekst({ tekst, id }: { tekst: string; id: string }) {
+export default function PisanyTekst({
+  tekst,
+  id,
+}: {
+  tekst: string;
+  id: string;
+}) {
   const ref = useRef<HTMLSpanElement>(null);
   const [n, setN] = useState(tekst.length);
 
@@ -41,10 +47,26 @@ export default function PisanyTekst({ tekst, id }: { tekst: string; id: string }
     };
   }, [tekst, id]);
 
+  const przecinek = tekst.search(/[,:?!]\s/);
+  const k = przecinek > 0 ? przecinek + 2 : tekst.length;
+  const odcinek = (a: number, b: number) => {
+    const m = Math.min(Math.max(n, a), b);
+    return (
+      <>
+        {tekst.slice(a, m)}
+        <span className={m < b ? "opacity-0" : ""}>{tekst.slice(m, b)}</span>
+      </>
+    );
+  };
+
   return (
     <span ref={ref}>
-      {tekst.slice(0, n)}
-      <span className={n < tekst.length ? "opacity-0" : ""}>{tekst.slice(n)}</span>
+      {odcinek(0, k)}
+      {k < tekst.length && (
+        <span className="h1-szeryf szeryf-naglowek">
+          {odcinek(k, tekst.length)}
+        </span>
+      )}
     </span>
   );
 }
