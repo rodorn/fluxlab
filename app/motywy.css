@@ -352,8 +352,8 @@ html[data-motyw="performance"] :is(.h1-szeryf, .szeryf-ciag) {
 }
 html[data-motyw="performance"] .h1-szeryf {
   color: transparent;
-  -webkit-text-stroke: 2px #ff3b30;
-  background-image: linear-gradient(90deg, #ff3b30 0 50%, transparent 50% 100%);
+  -webkit-text-stroke: 2px #2f6bff;
+  background-image: linear-gradient(90deg, #2f6bff 0 50%, transparent 50% 100%);
   background-size: 200% 100%;
   background-position: 100% 0;
   animation: pf-tankuj 1.4s 0.5s cubic-bezier(0.7, 0, 0.2, 1) forwards;
@@ -377,8 +377,8 @@ html[data-motyw="performance"]
   margin-bottom: 0.25em;
   font-size: 0.4em;
   letter-spacing: 0.25em;
-  color: #ff3b30;
-  -webkit-text-fill-color: #ff3b30;
+  color: #2f6bff;
+  -webkit-text-fill-color: #2f6bff;
   -webkit-text-stroke: 0;
 }
 html[data-motyw="performance"] .section-label {
@@ -389,7 +389,7 @@ html[data-motyw="performance"] .section-label {
   font-weight: 700;
   font-size: 0.85rem;
   letter-spacing: 0.2em;
-  color: #ff3b30;
+  color: #2f6bff;
 }
 html[data-motyw="performance"] .section-label::before {
   content: "";
@@ -401,7 +401,7 @@ html[data-motyw="performance"] .section-label::before {
   transform: translateY(-50%) skewX(-24deg);
   background: repeating-linear-gradient(
     90deg,
-    #ff3b30 0 3px,
+    #2f6bff 0 3px,
     transparent 3px 6px
   );
 }
@@ -414,7 +414,7 @@ html[data-motyw="performance"]
   ) {
   border-radius: 0 22px 0 22px;
   border-color: rgb(255 255 255 / 0.08);
-  border-left: 3px solid #ff3b30;
+  border-left: 3px solid #2f6bff;
   background-color: #111;
   background-image:
     linear-gradient(
@@ -447,8 +447,8 @@ html[data-motyw="performance"]
     .czat-okno
   ):hover {
   transform: skewY(calc(var(--skos, 0) * 1deg)) translateX(6px);
-  border-color: rgb(255 59 48 / 0.5);
-  box-shadow: -12px 0 30px -14px rgb(255 59 48 / 0.7);
+  border-color: rgb(47 107 255 / 0.5);
+  box-shadow: -12px 0 30px -14px rgb(47 107 255 / 0.7);
 }
 html[data-motyw="performance"] header.fixed::after,
 html[data-motyw="performance"] header.sticky::after {
@@ -475,8 +475,8 @@ html[data-motyw="performance"] header.sticky::after {
   display: block;
   height: 100%;
   width: calc(var(--obroty, 0) * 100%);
-  background: linear-gradient(90deg, #ffcc00, #ff9500 60%, #ff3b30);
-  box-shadow: 0 0 12px #ff3b30;
+  background: linear-gradient(90deg, #6fb4ff, #2f6bff 60%, #0a34d8);
+  box-shadow: 0 0 12px #2f6bff;
 }
 
 /* ================= HIGH TECH: HUD, reflektor, wsporniki ================= */
@@ -1186,8 +1186,8 @@ html[data-motyw="performance"] .nic__koralik {
   clip-path: polygon(0 0, 62% 0, 100% 50%, 62% 100%, 0 100%, 22% 50%);
   background: linear-gradient(
     90deg,
-    rgb(255 69 58 / 0.2),
-    rgb(255 69 58) 60%,
+    rgb(47 107 255 / 0.2),
+    rgb(47 107 255) 60%,
     #fff
   );
   box-shadow: none;

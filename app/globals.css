@@ -2773,14 +2773,14 @@ html[data-motyw="performance"] {
   --gray-800: 28 28 28;
   --gray-900: 18 18 18;
   --gray-950: 9 9 9;
-  --accent: 255 69 58;
-  --accent-hover: 255 120 110;
-  --accent-solid: 200 16 16;
-  --article-link: #ff6b60;
+  --accent: 47 107 255;
+  --accent-hover: 96 145 255;
+  --accent-solid: 10 52 214;
+  --article-link: #6b9bff;
   --siatka-punkt: rgb(255 255 255 / 0.08);
-  --przycisk-cien: 0 6px 18px -4px rgba(255, 59, 48, 0.55);
-  --przycisk-cien-hover: 0 12px 28px -6px rgba(255, 59, 48, 0.7);
-  --karta-cien-glow: 0 0 40px -8px rgba(255, 59, 48, 0.35);
+  --przycisk-cien: 0 6px 18px -4px rgba(47, 107, 255, 0.55);
+  --przycisk-cien-hover: 0 12px 28px -6px rgba(47, 107, 255, 0.7);
+  --karta-cien-glow: 0 0 40px -8px rgba(47, 107, 255, 0.35);
 }
 html[data-motyw="performance"] h1,
 html[data-motyw="performance"] h2 {

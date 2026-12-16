@@ -52,9 +52,9 @@ const MOTYWY: {
   {
     id: "performance",
     nazwa: "Performance",
-    opis: "karbon i wyścigowa czerwień",
+    opis: "karbon i głęboki błękit",
     ciemny: true,
-    probka: ["#0a0a0a", "#ff3b30", "#f5f5f5"],
+    probka: ["#0a0a0a", "#2f6bff", "#f5f5f5"],
   },
   {
     id: "hightech",
