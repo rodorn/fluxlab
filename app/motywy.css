@@ -1115,3 +1115,219 @@ html[data-motyw="matrix"] header nav {
 html[data-motyw="natura"] h1 .szeryf-ciag {
   font-size: 0.86em;
 }
+
+/* Koralik na nici przez stronę główną (components/Nic.tsx): w każdym motywie
+   inny obiekt, z własnym ogonem i ruchem. Transform ustawia skrypt, więc
+   kształt i animacje idą przez tło, cień i pseudoelementy. */
+html[data-motyw] .nic__koralik::before,
+html[data-motyw] .nic__koralik::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+/* matrix: spadający znak z zielonym ogonem */
+html[data-motyw="matrix"] .nic__koralik {
+  width: 12px;
+  height: 16px;
+  margin: -8px 0 0 -6px;
+  border-radius: 1px;
+  background: #e8ffee;
+  box-shadow: 0 0 14px 4px rgb(0 255 65 / 0.85);
+}
+html[data-motyw="matrix"] .nic__koralik::before {
+  left: 3px;
+  bottom: 100%;
+  width: 6px;
+  height: 46px;
+  background: linear-gradient(to top, rgb(0 255 65 / 0.85), transparent);
+}
+html[data-motyw="matrix"] .nic__koralik::after {
+  inset: 3px 2px;
+  background: repeating-linear-gradient(#0a0a0a 0 2px, transparent 2px 4px);
+}
+html[data-motyw="matrix"] .nic__linia {
+  filter: drop-shadow(0 0 4px rgb(0 255 65 / 0.8));
+}
+
+/* old money: perła na złotej nitce */
+html[data-motyw="oldmoney"] .nic__koralik {
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  background: radial-gradient(
+    circle at 32% 28%,
+    #fff 0 14%,
+    #f6edd6 38%,
+    #cdb987 78%,
+    #8f7a45 100%
+  );
+  box-shadow:
+    0 0 0 1px rgb(150 126 66),
+    0 5px 9px rgb(60 44 14 / 0.4),
+    inset -2px -3px 5px rgb(120 96 40 / 0.45);
+}
+html[data-motyw="oldmoney"] .nic__koralik::before {
+  inset: -6px;
+  border-radius: 9999px;
+  border: 1px solid rgb(176 144 70 / 0.55);
+}
+html[data-motyw="oldmoney"] .nic__linia {
+  stroke-width: 1.25;
+  stroke: rgb(150 126 66);
+}
+
+/* performance: strzałka wyścigowa z długim czerwonym ogonem */
+html[data-motyw="performance"] .nic__koralik {
+  width: 26px;
+  height: 14px;
+  margin: -7px 0 0 -13px;
+  border-radius: 0;
+  clip-path: polygon(0 0, 62% 0, 100% 50%, 62% 100%, 0 100%, 22% 50%);
+  background: linear-gradient(
+    90deg,
+    rgb(255 69 58 / 0.2),
+    rgb(255 69 58) 60%,
+    #fff
+  );
+  box-shadow: none;
+}
+html[data-motyw="performance"] .nic__linia {
+  stroke-width: 3.5;
+  stroke-linecap: butt;
+}
+
+/* high tech: pakiet danych, pierścień skanera i błysk */
+html[data-motyw="hightech"] .nic__koralik {
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 2px;
+  background: #ecfeff;
+  box-shadow:
+    0 0 0 3px rgb(34 211 238 / 0.55),
+    0 0 20px 6px rgb(34 211 238 / 0.75);
+}
+html[data-motyw="hightech"] .nic__koralik::before {
+  inset: -12px;
+  border: 1px solid rgb(34 211 238 / 0.7);
+  border-radius: 9999px;
+  animation: nic-sonar 1.1s ease-out infinite;
+}
+@keyframes nic-sonar {
+  from {
+    transform: scale(0.4);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+html[data-motyw="hightech"] .nic__linia {
+  stroke-width: 1.5;
+  filter: drop-shadow(0 0 3px rgb(34 211 238 / 0.9));
+}
+
+/* steampunk: obracające się kółko zębate z mosiądzu */
+html[data-motyw="steampunk"] .nic__koralik {
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-motyw="steampunk"] .nic__koralik::before {
+  inset: 0;
+  border-radius: 9999px;
+  background:
+    radial-gradient(circle, #2a1a0c 0 3px, transparent 3.5px),
+    radial-gradient(
+      circle,
+      transparent 0 6px,
+      #c8963e 6.5px 9px,
+      transparent 9.5px
+    ),
+    conic-gradient(from 0deg, #8a5f1e 0 10deg, transparent 10deg 30deg);
+  -webkit-mask:
+    radial-gradient(circle, #000 0 11px, transparent 11.5px),
+    conic-gradient(#000 0 10deg, transparent 10deg 20deg);
+  mask: radial-gradient(circle, #000 0 11px, transparent 11.5px);
+  box-shadow: 0 0 0 2px #3a2610 inset;
+  animation: nic-obrot 1.4s linear infinite;
+}
+html[data-motyw="steampunk"] .nic__koralik::after {
+  inset: 3px;
+  border-radius: 9999px;
+  border: 3px dotted #f3d28a;
+  animation: nic-obrot 1.4s linear infinite reverse;
+}
+@keyframes nic-obrot {
+  to {
+    transform: rotate(360deg);
+  }
+}
+html[data-motyw="steampunk"] .nic__linia {
+  stroke-width: 3;
+}
+
+/* natura: liść ze strużką pyłku */
+html[data-motyw="natura"] .nic__koralik {
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border-radius: 0 100% 0 100%;
+  background: linear-gradient(135deg, #b6e2a8, rgb(47 93 58));
+  box-shadow: 0 2px 5px rgb(20 50 25 / 0.45);
+  animation: nic-wiatr 1.6s ease-in-out infinite;
+}
+html[data-motyw="natura"] .nic__koralik::before {
+  inset: 9px -26px 9px 20px;
+  background: radial-gradient(
+      circle,
+      rgb(143 207 140 / 0.9) 0 2px,
+      transparent 2.5px
+    )
+    0 0 / 9px 6px repeat-x;
+}
+@keyframes nic-wiatr {
+  50% {
+    border-radius: 100% 0 100% 0;
+  }
+}
+html[data-motyw="natura"] .nic__linia {
+  stroke-width: 2;
+}
+
+/* Węzły nici: każdy motyw ma własny kształt znacznika. */
+html[data-motyw="matrix"] .nic__wezel {
+  clip-path: inset(0);
+  stroke: rgb(0 255 65);
+  filter: drop-shadow(0 0 4px rgb(0 255 65));
+}
+html[data-motyw="performance"] .nic__wezel {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  stroke-width: 3;
+}
+html[data-motyw="hightech"] .nic__wezel {
+  clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%);
+  filter: drop-shadow(0 0 5px rgb(34 211 238));
+}
+html[data-motyw="steampunk"] .nic__wezel {
+  stroke: #8a5f1e;
+  stroke-width: 4;
+  stroke-dasharray: 2.4 1.6;
+}
+html[data-motyw="oldmoney"] .nic__wezel {
+  stroke: rgb(150 126 66);
+  stroke-width: 1;
+  filter: drop-shadow(0 0 0 transparent)
+    drop-shadow(0 1px 1px rgb(60 44 14 / 0.4));
+}
+html[data-motyw="natura"] .nic__wezel {
+  stroke: rgb(47 93 58);
+  stroke-dasharray: 1 3;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
