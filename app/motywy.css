@@ -718,9 +718,6 @@ html[data-motyw="steampunk"] .btn-secondary {
 html[data-motyw="steampunk"] main img {
   filter: sepia(0.55) saturate(1.1) contrast(1.05);
 }
-html[data-motyw="steampunk"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(170deg) saturate(0.8) sepia(0.5);
-}
 .sp-zebatka {
   position: absolute;
   translate: -50% -50%;
@@ -874,9 +871,6 @@ html[data-motyw="natura"] .btn-primary {
 }
 html[data-motyw="natura"] .btn-secondary {
   border-radius: 999px;
-}
-html[data-motyw="natura"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(-120deg) saturate(0.6);
 }
 .nt-krajobraz {
   position: absolute;

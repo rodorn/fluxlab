@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 const POMIN =
-  "header, footer, nav, [role=dialog], [role=menu], .czat-okno, .asy, .bez-szeryfu";
+  "header, footer, nav, [role=dialog], [role=menu], .czat-okno, .glos-okno, .bez-szeryfu";
 
 function podziel(el: HTMLElement) {
   if (el.dataset.szeryf || el.querySelector(".h1-szeryf") || el.closest(POMIN))

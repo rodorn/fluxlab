@@ -2544,170 +2544,142 @@ html:not(.dark) .tlo-hero__siatka {
   opacity: 0.55;
 }
 
-/* Asystent głosowy w hero strony głównej */
-.asy-halo {
+/* Rozmowa głosowa: mała ikona obok przycisku czatu */
+.glos-przycisk {
+  color: rgb(var(--accent));
+  background: rgb(var(--biel, 255 255 255) / 0.92);
+  border: 1px solid rgb(var(--accent) / 0.35);
+  box-shadow:
+    0 8px 24px -8px rgb(var(--accent-solid) / 0.45),
+    0 2px 6px rgb(0 0 0 / 0.08);
+  backdrop-filter: blur(8px);
+  transition:
+    transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.3),
+    background-color 0.2s,
+    color 0.2s;
+}
+.dark .glos-przycisk {
+  background: rgb(17 24 39 / 0.9);
+  color: rgb(var(--accent));
+}
+.glos-przycisk:hover {
+  transform: scale(1.08);
+}
+.glos-przycisk:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 3px;
+}
+.glos-przycisk[data-stan="slucha"],
+.glos-przycisk[data-stan="mowi"] {
+  background: rgb(var(--accent-solid));
+  color: #fff;
+  border-color: transparent;
+}
+.glos-fala {
   position: absolute;
-  top: -14px;
-  left: 50%;
-  width: 116px;
-  height: 116px;
-  margin-left: -58px;
-  border-radius: 9999px;
-  background: conic-gradient(
-    from 0deg,
-    #22d3ee,
-    #6366f1,
-    #a855f7,
-    #ec4899,
-    #22d3ee
-  );
-  filter: blur(16px);
-  opacity: 0.5;
-  animation: asy-obrot 7s linear infinite;
+  inset: -1px;
+  border-radius: 999px;
   pointer-events: none;
+  border: 2px solid rgb(var(--accent) / 0.55);
+  opacity: 0;
+  transform: scale(1);
+  transition:
+    transform 0.08s linear,
+    opacity 0.2s;
 }
-.asy-halo[data-stan="pyta"],
-.asy-halo[data-stan="slucha"] {
-  opacity: 0.85;
-  animation-duration: 2.5s;
+.glos-przycisk[data-stan="slucha"] .glos-fala {
+  opacity: calc(0.35 + var(--poziom, 0) * 0.65);
+  transform: scale(calc(1.08 + var(--poziom, 0) * 0.55));
 }
-.asy-halo[data-stan="mysli"] {
-  opacity: 0.9;
-  animation-duration: 0.9s;
+.glos-przycisk[data-stan="mowi"] .glos-fala {
+  animation: glos-puls 1.6s ease-out infinite;
 }
-.asy-halo[data-stan="odmowa"] {
-  opacity: 0.2;
-}
-.asy-kula {
+.glos-kropki,
+.glos-slupki {
   position: relative;
-  width: 88px;
-  height: 88px;
-  border-radius: 9999px;
-  cursor: pointer;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 14px;
-  background: radial-gradient(
-    circle at 34% 28%,
-    #ffffff 0%,
-    #c7d2fe 10%,
-    #818cf8 32%,
-    #4f46e5 58%,
-    #312e81 82%,
-    #1e1b4b 100%
-  );
-  box-shadow:
-    0 0 calc(24px + var(--poziom, 0) * 70px) rgb(99 102 241 / 0.55),
-    inset 0 -10px 22px rgb(15 10 60 / 0.45),
-    inset 0 4px 10px rgb(255 255 255 / 0.35);
-  transform: translateY(var(--ky, 0px)) scale(calc(1 + var(--poziom, 0) * 0.16));
-  transition:
-    transform 0.12s ease-out,
-    box-shadow 0.12s ease-out;
-  outline-offset: 6px;
+  gap: 3px;
 }
-.asy-kula:hover {
-  transform: translateY(var(--ky, 0px))
-    scale(calc(1.06 + var(--poziom, 0) * 0.16));
+.glos-kropki i {
+  width: 5px;
+  height: 5px;
+  border-radius: 99px;
+  background: currentColor;
+  animation: glos-kropka 1s ease-in-out infinite;
 }
-.asy-oko {
-  width: 9px;
-  height: 14px;
-  border-radius: 9999px;
-  background: #fff;
-  box-shadow: 0 0 8px rgb(255 255 255 / 0.9);
-  transform: translate(var(--ox, 0px), var(--oy, 0px));
-  transition: transform 0.08s linear;
-  animation: asy-mrug 5s infinite;
-}
-.asy-kula[data-stan="slucha"] .asy-oko {
+.glos-slupki i {
+  width: 3px;
   height: 16px;
+  border-radius: 99px;
+  background: currentColor;
+  transform-origin: center;
+  animation: glos-slupek 0.9s ease-in-out infinite;
 }
-.asy-kula[data-stan="mysli"] .asy-oko {
-  height: 4px;
-  animation: none;
+.glos-kropki i:nth-child(2),
+.glos-slupki i:nth-child(2) {
+  animation-delay: 0.15s;
 }
-.asy-kula[data-stan="odmowa"] .asy-oko {
-  height: 3px;
-  animation: none;
+.glos-kropki i:nth-child(3),
+.glos-slupki i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.glos-slupki i:nth-child(4) {
+  animation-delay: 0.45s;
+}
+.glos-ja {
+  background: rgb(var(--accent-solid));
+  color: #fff;
 }
 .asy-dymek {
   animation: asy-dymek 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.2);
-  transform-origin: right top;
-}
-.asy-gest {
-  display: inline-flex;
-  width: 22px;
-  height: 22px;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9999px;
-  background: rgb(99 102 241 / 0.12);
-  color: rgb(var(--accent));
-  font-size: 13px;
-}
-.asy-gest-y {
-  animation: asy-kiw 1.2s ease-in-out infinite;
-}
-.asy-gest-x {
-  animation: asy-krec 1.2s ease-in-out infinite;
-}
-@keyframes asy-obrot {
-  to {
-    transform: rotate(360deg);
-  }
-}
-@keyframes asy-mrug {
-  0%,
-  92%,
-  100% {
-    scale: 1 1;
-  }
-  95% {
-    scale: 1 0.1;
-  }
+  transform-origin: right bottom;
 }
 @keyframes asy-dymek {
   from {
     opacity: 0;
-    transform: translateX(10px) scale(0.92);
+    transform: translateY(10px) scale(0.94);
   }
   to {
     opacity: 1;
     transform: none;
   }
 }
-@keyframes asy-kiw {
+@keyframes glos-puls {
+  from {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+}
+@keyframes glos-kropka {
   0%,
   100% {
     transform: translateY(0);
+    opacity: 0.4;
   }
-  25% {
+  50% {
     transform: translateY(-4px);
-  }
-  75% {
-    transform: translateY(4px);
+    opacity: 1;
   }
 }
-@keyframes asy-krec {
+@keyframes glos-slupek {
   0%,
   100% {
-    transform: translateX(0);
+    transform: scaleY(0.3);
   }
-  25% {
-    transform: translateX(-4px);
-  }
-  75% {
-    transform: translateX(4px);
+  50% {
+    transform: scaleY(1);
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .asy-halo,
-  .asy-oko,
-  .asy-gest-y,
-  .asy-gest-x,
-  .asy-dymek {
+  .asy-dymek,
+  .glos-kropki i,
+  .glos-slupki i,
+  .glos-przycisk[data-stan="mowi"] .glos-fala {
     animation: none;
   }
 }
@@ -3047,16 +3019,4 @@ html[data-motyw="hightech"] .btn-primary {
 }
 html[data-motyw] .btn-primary:hover {
   filter: brightness(1.1);
-}
-html[data-motyw="matrix"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(-110deg) saturate(1.4);
-}
-html[data-motyw="oldmoney"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(-95deg) saturate(0.55) brightness(0.85);
-}
-html[data-motyw="performance"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(115deg) saturate(1.5);
-}
-html[data-motyw="hightech"] :is(.asy-kula, .asy-halo) {
-  filter: hue-rotate(-55deg) saturate(1.3);
 }

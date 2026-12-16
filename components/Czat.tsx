@@ -5,6 +5,7 @@ import { useSciezka } from "@/lib/use-sciezka";
 
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { czyOnline } from "@/components/StatusOnline";
+import GlosCzat from "@/components/GlosCzat";
 
 type Wiadomosc = {
   rola: "ja" | "bot";
@@ -319,6 +320,7 @@ export default function Czat() {
           Zapytaj
         </span>
       </button>
+      <GlosCzat />
 
       {otwarty && (
         <div

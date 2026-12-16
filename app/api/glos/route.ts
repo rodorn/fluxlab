@@ -2,13 +2,6 @@ import { NextResponse } from "next/server";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
-const STALE: Record<string, string> = {
-  pytanie:
-    "Cześć! Chcesz ze mną porozmawiać? Kiwnij kursorem w górę i w dół, jeśli tak. W bok, jeśli nie.",
-  tak: "Super. Słucham, o co chcesz zapytać?",
-  nie: "Jasne, nie przeszkadzam. Gdyby co, jestem tutaj.",
-};
-
 const OKNO_MS = 10 * 60_000;
 const LIMIT = 30;
 const log = new Map<string, number[]>();
@@ -40,21 +33,10 @@ async function mow(tekst: string) {
   });
 }
 
-function audio(r: Response, cache: string) {
+function audio(r: Response) {
   return new NextResponse(r.body, {
-    headers: { "Content-Type": "audio/mpeg", "Cache-Control": cache },
+    headers: { "Content-Type": "audio/mpeg", "Cache-Control": "no-store" },
   });
-}
-
-export async function GET(req: Request) {
-  const k = new URL(req.url).searchParams.get("k") ?? "";
-  const tekst = STALE[k];
-  if (!tekst || !OPENAI_API_KEY) {
-    return NextResponse.json({ error: "Brak" }, { status: 404 });
-  }
-  const r = await mow(tekst);
-  if (!r.ok) return NextResponse.json({ error: "TTS" }, { status: 502 });
-  return audio(r, "public, max-age=86400, s-maxage=31536000, immutable");
 }
 
 export async function POST(req: Request) {
@@ -74,5 +56,5 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Brak tekstu" }, { status: 400 });
   const r = await mow(tekst);
   if (!r.ok) return NextResponse.json({ error: "TTS" }, { status: 502 });
-  return audio(r, "no-store");
+  return audio(r);
 }
