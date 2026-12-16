@@ -718,18 +718,22 @@ html[data-motyw="steampunk"] .btn-secondary {
 html[data-motyw="steampunk"] main img {
   filter: sepia(0.55) saturate(1.1) contrast(1.05);
 }
+html[data-motyw="steampunk"] .efekt-motywu--steampunk {
+  z-index: 1;
+}
 .sp-mechanizm {
   position: absolute;
   overflow: visible;
-  opacity: 0.85;
+  opacity: 0.62;
+  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.55));
 }
 .sp-mechanizm--lewy {
-  left: max(-70px, calc(50% - 860px));
+  left: max(-10px, calc(50% - 780px));
   top: 3%;
   width: min(440px, 38vw);
 }
 .sp-mechanizm--prawy {
-  right: max(-40px, calc(50% - 840px));
+  right: max(-10px, calc(50% - 780px));
   top: 34%;
   width: min(380px, 33vw);
 }
@@ -824,7 +828,7 @@ html[data-motyw="steampunk"] main img {
 }
 @media (max-width: 767px) {
   .sp-mechanizm {
-    opacity: 0.4;
+    opacity: 0.3;
   }
   .sp-mechanizm--lewy {
     width: 230px;
