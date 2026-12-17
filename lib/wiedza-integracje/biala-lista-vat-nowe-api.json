@@ -4,7 +4,7 @@
   "h1": "Biała lista VAT ma nowy adres API. Co zmienić w systemach firmy do 1 grudnia 2026",
   "tytulKrotki": "Biała lista VAT: nowy adres API",
   "opis": "Stary adres wl-api.mf.gov.pl jest już wyłączony. API białej listy VAT działa pod wykazpodatnikowvat.mf.gov.pl/api. Co zmienić w ERP, CRM i skryptach.",
-  "lead": "Ministerstwo Finansów przeniosło API białej listy VAT z wl-api.mf.gov.pl na wykazpodatnikowvat.mf.gov.pl/api. Stary adres był obsługiwany do 1 grudnia 2026 i już nie odpowiada. Jeśli program księgowy, CRM, skrypt albo scenariusz w Zapier sprawdza kontrahentów automatycznie, zmień adres od razu. [Sprawdź teraz, czy kontrahent jest na białej liście](/sprawdz-kontrahenta?utm_source=wiedza&utm_campaign=biala-lista-wstep).",
+  "lead": "Ministerstwo Finansów przeniosło API białej listy VAT z wl-api.mf.gov.pl na wykazpodatnikowvat.mf.gov.pl/api. Stary adres był obsługiwany do 1 grudnia 2026 i już nie odpowiada. Jeśli program księgowy, CRM, skrypt albo scenariusz w Zapier sprawdza kontrahentów automatycznie, zmień adres od razu.",
   "opublikowano": "2026-11-12T08:33:00+01:00",
   "kategoria": {
     "nazwa": "Integracje",
@@ -17,12 +17,6 @@
         "15 października 2026 usługa API pod adresem wl-api.mf.gov.pl została przeniesiona do nowej witryny wykazpodatnikowvat.mf.gov.pl/api. Razem z adresem zmienił się certyfikat bezpieczeństwa witryny.",
         "Stary adres był obsługiwany do 1 grudnia 2026. Krajowa Administracja Skarbowa prosiła o aktualizację zakładek i zapisanych odnośników do tego dnia. Źródło: komunikat „API Wykazu podatników VAT” na gov.pl/web/kas/api-wykazu-podatnikow-vat.",
         "Zmienia się tylko adres serwera. Metody i ścieżki zapytań są takie same, więc w większości systemów wystarczy podmienić początek adresu."
-      ],
-      "linki": [
-        {
-          "tekst": "Sprawdź NIP i konto firmy na białej liście",
-          "href": "/sprawdz-kontrahenta?utm_source=fluxlab&utm_medium=artykul&utm_content=biala-lista-vat-nowe-api"
-        }
       ]
     },
     {
@@ -83,10 +77,6 @@
         "Na fluxlab.pl zmieniliśmy adres w trzech narzędziach 12 listopada 2026. Zapytanie o ten sam NIP z obu adresów zwróciło taką samą odpowiedź."
       ],
       "linki": [
-        {
-          "tekst": "Sprawdź NIP i konto kontrahenta w wykazie VAT",
-          "href": "/sprawdz-kontrahenta"
-        },
         {
           "tekst": "Weryfikacja rachunków z listy przelewów: CSV albo API",
           "href": "/weryfikacja-rachunkow"

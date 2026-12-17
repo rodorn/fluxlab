@@ -9,6 +9,7 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
+      poleNip
       kartaKoniec={{
         tytul: "Pilnuj kontrahentów automatycznie, 29 zł/mies. netto",
         tekst:

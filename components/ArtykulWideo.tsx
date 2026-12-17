@@ -8,6 +8,7 @@ import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import PoleNipKontrahenta from "@/components/PoleNipKontrahenta";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export type ArtykulWideoDane = {
@@ -65,8 +66,10 @@ export default function ArtykulWideo({
   ramka,
   formularz,
   kartaKoniec,
+  poleNip,
 }: {
   d: ArtykulWideoDane;
+  poleNip?: boolean;
   formularz?: {
     formId: string;
     naglowek: string;
@@ -128,6 +131,7 @@ export default function ArtykulWideo({
                 );
               })}
             </p>
+            {poleNip && <PoleNipKontrahenta />}
             {formularz && (
               <FormularzKrotki
                 formId={`gora_${formularz.formId}`}

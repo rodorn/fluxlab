@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Przyklady from "@/components/Przyklady";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import SzkieletWyniku from "@/components/SzkieletWyniku";
@@ -59,6 +59,17 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
     "idle",
   );
   const [leadBlad, setLeadBlad] = useState("");
+
+  const zAdresu = useRef(false);
+  useEffect(() => {
+    if (zAdresu.current) return;
+    zAdresu.current = true;
+    const z = new URLSearchParams(window.location.search)
+      .get("nip")
+      ?.replace(/\D/g, "");
+    if (z && z.length === 10) void uruchom(z, false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   async function sprawdz(e: React.FormEvent) {
     e.preventDefault();
