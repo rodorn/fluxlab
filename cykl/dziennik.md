@@ -15155,3 +15155,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** Bing lista „Today at 14:51": ksef-2027, ksef-integracja, narzedzia/kalkulator-zus, strefa-wiedzy/gutschrift-ksef; `node scripts/indexnow.mjs`: brak nowych zmian od ostatniego zgłoszenia.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 wg godziny; strony z cytowaniami (numer-ksef, biala-lista-vat) kandydatami do Z9.
+
+## 2026-12-17 16:52
+**Kanał:** płatny ruch google-ads (plan: Z8).
+**Co zrobione:** zestawienie sesji google-ads z 7 dni według strony wejścia i zlecenie do właściciela kampanii (FL_reklamy), bez zmian w reklamach.
+**Ruch:** raport_ruchu.py doba: 1723 odsłony / 687 osób, z czego ok. 830 odsłon to piksele b2b-email. google-ads 7 dni: 92 sesje po odsiewie (poprzedni odczyt 104).
+**Dowód:** /audyt-strony 43 sesje, 4 form_start, 1 lead; /wlasny-crm 29, 0, 0 (kampania fluxcrm); /ksef-integracja-erp 14, 0; /wdrozenie-n8n-cena 3, 0; sesja napisz „Doręczono do FL_reklamy (16:43)".
+**Dla Pawła:** nic.
+**Zostało otwarte:** odpowiedź FL_reklamy w sprawie /wlasny-crm; kolejne zadania wg planu (Z9 i dalej).
