@@ -15147,3 +15147,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 2826f671, https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef (description sprawdzony curlem), cykl/z1-indeksowanie-2026-12-17.log, IndexNow 2 z 3. Lokalny build nadal niedostępny, buduje Vercel.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z7 od 13:40; Z13 ma 7 próśb z puli.
+
+## 2026-12-17 14:43
+**Kanał:** widoczność w asystentach AI i Bing (plan: Z7).
+**Co zrobione:** Bing URL Submission przyjął 4 adresy zmienione dziś (Success: 4, quota 96); odczyt AI Performance. Powstało narzędzie `bing-zglos URL...`.
+**Ruch:** Bing AI Performance 7 dni: 202 cytowania (3 M: 600), 15.12: 58. Top 5 stron: numer-ksef 42, biala-lista-vat-nowe-api 38, faktura-zaliczkowa-ksef 22, proforma-ksef 22, faktura-wewnetrzna-ksef 19. Poprzedni odczyt (14.12) top: ryczalt-czy-liniowy 53, numer-ksef 41, teraz ryczalt poza top 9.
+**Dowód:** Bing lista „Today at 14:51": ksef-2027, ksef-integracja, narzedzia/kalkulator-zus, strefa-wiedzy/gutschrift-ksef; `node scripts/indexnow.mjs`: brak nowych zmian od ostatniego zgłoszenia.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 wg godziny; strony z cytowaniami (numer-ksef, biala-lista-vat) kandydatami do Z9.
