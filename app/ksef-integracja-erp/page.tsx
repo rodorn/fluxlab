@@ -111,6 +111,10 @@ export default function KsefIntegracjaErp() {
             Dla firm od 50 faktur miesięcznie. API KSeF 2.0, schemat FA(3),
             tokeny i certyfikaty bierzemy na siebie.
           </p>
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-gray-700 dark:text-gray-300">
+            Wystawiasz w Fakturowni lub inFakcie? Wysyłkę do KSeF mają
+            wbudowaną. My spinamy faktury kosztowe z Twoim ERP albo sklepem.
+          </p>
           <div
             id="kup"
             className="mx-auto mt-6 grid max-w-3xl gap-4 text-left sm:grid-cols-2"
