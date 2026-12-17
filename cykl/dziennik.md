@@ -15122,3 +15122,20 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md, 17 zadań otwartych, najwcześniejsze Z1 07:40.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 od 07:40.
+<!-- WYSLANO 2026-12-17 07:04 -->
+
+## 2026-12-17 08:55
+**Kanał:** KSeF/narzędzia (konwersja z artykułu do narzędzia), plan Z1 i Z2.
+**Co zrobione:** Z1: lead agtom (tomek@agtom.com.pl, audyt-strony, 14.12 16:44) bez odpowiedzi, ok. 3900 min; 4 zgłoszenia z 7 dni bez odpowiedzi. Z2: w artykule biala-lista-vat-nowe-api pole NIP prowadzi do /sprawdz-kontrahenta?nip=..., narzędzie czyta `nip` z adresu i od razu sprawdza.
+**Ruch:** `pomiar-kanalow.py` z 06:43: 106 ludzi w 24 h (Google 28, google-ads 7, Bing 4, Facebook 4+1), 7 dni: 736.
+**Dowód:** commit 9ecc19e2, https://fluxlab.pl/strefa-wiedzy/biala-lista-vat-nowe-api, https://fluxlab.pl/sprawdz-kontrahenta?nip=5252674798
+**Dla Pawła:** lead agtom.com.pl (tomek@agtom.com.pl, audyt z 14.12) czeka na odpowiedź ok. 65 h, w Wysłanych Zoho brak maila do niego; odpowiedź ok. 5 min.
+**Zostało otwarte:** Z3 od 09:40; odczyt przejść z pola w Z14.
+
+## 2026-12-17 10:52
+**Kanał:** KSeF/narzędzia (plan Z3 i Z4, pomiar GSC i opis pod zapytanie o Mały ZUS Plus).
+**Co zrobione:** Z3: GSC 7 dni dla trzech stron (kalkulator-zus 4 klik/251 wyśw./CTR 1,6%/poz. 10,1; gutschrift-ksef 1/131/0,8%/poz. 3,6; sprawdz-kontrahenta 0/21/poz. 11,7). Z4: title i description kalkulatora ZUS przepisane pod „kalkulator mały zus plus 2027”, krótsze niż poprzednie.
+**Ruch:** `pomiar-kanalow.py` z 06:43: 106 ludzi w 24 h (Google 28, google-ads 7, Bing 4, Facebook 4+1), 7 dni: 736.
+**Dowód:** cykl/z3-gsc-2026-12-17.txt, commit 40bb91a1, https://fluxlab.pl/narzedzia/kalkulator-zus (title i description sprawdzone curlem), IndexNow 2 z 3. Lokalny build nadal nie działa (node_modules), buduje Vercel. Filtr `page=!` z pełnym adresem zwraca 0, działa `page=*slug`; adres kalkulatora w planie bez /narzedzia jest błędny.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 od 11:40; Z6 zmienić opis gutschrift-ksef (poz. 3, 0 klików na 49 wyśw. „gutschrift”).
