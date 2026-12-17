@@ -15163,3 +15163,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** /audyt-strony 43 sesje, 4 form_start, 1 lead; /wlasny-crm 29, 0, 0 (kampania fluxcrm); /ksef-integracja-erp 14, 0; /wdrozenie-n8n-cena 3, 0; sesja napisz „Doręczono do FL_reklamy (16:43)".
 **Dla Pawła:** nic.
 **Zostało otwarte:** odpowiedź FL_reklamy w sprawie /wlasny-crm; kolejne zadania wg planu (Z9 i dalej).
+
+## 2026-12-17 17:00
+**Kanał:** Facebook (plan: Z10) i AI (Z9 pominięte).
+**Co zrobione:** sprawdzono, że posta o białej liście VAT z 16.12 nie ma, i wysłano przypomnienie do FL_rolki. Z9 oznaczone [!]: wszystkie strony z top 5 cytowań Bing były zmieniane po 11.12, więc warunek zadania nie przechodzi; stron nie ruszano.
+**Ruch:** Facebook doba 4 sesje, 7 dni 39 (pomiar-kanalow.py: 106 ludzi doby, 742 w 7 dni).
+**Dowód:** „Doręczono do FL_rolki”; brak wpisów o białej liście w ~/Projekty/fluxlab-meta/posty/dziennik.log od 16.12.
+**Dla Pawła:** nic.
+**Zostało otwarte:** czy FL_rolki opublikuje temat; Z11 od 17:40.
