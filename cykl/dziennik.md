@@ -15171,3 +15171,27 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** „Doręczono do FL_rolki”; brak wpisów o białej liście w ~/Projekty/fluxlab-meta/posty/dziennik.log od 16.12.
 **Dla Pawła:** nic.
 **Zostało otwarte:** czy FL_rolki opublikuje temat; Z11 od 17:40.
+
+## 2026-12-17 18:50
+**Kanał:** dystrybucja narzędzi (plan: Z11).
+**Co zrobione:** zestawienie widoków i uruchomień narzędzi z 7 dni; do Z12 wskazano /audyt-kurierski, bez zmian na stronie.
+**Ruch:** raport_ruchu.py doba: odsłony z pikselami b2b-email, 7 dni narzędzia: /audyt-strony 44 widoki, 14 uruchomień (32%); reszta poniżej 15 widoków.
+**Dowód:** cykl/z11-narzedzia-2026-12-17.txt, /sprawdzenie-nip 9/1, /audyt-kurierski 8/0, /numer-ksef 6/0, /kalkulator-zus 5/4.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z12 na /audyt-kurierski (dlaczego 0 uruchomień przy 8 widokach).
+
+## 2026-12-17 19:00
+**Kanał:** dystrybucja narzędzi (plan: Z12).
+**Co zrobione:** nic nie wdrożono: Z12 oznaczone [!], bo przykład w polu na /audyt-kurierski już jest (pola wypełnione, dwa przyciski z gotową pozycją), a próba 8 widoków z 0 uruchomień jest za mała na wniosek o układzie ekranu.
+**Ruch:** 7 dni /audyt-kurierski: 11 sesji, 8 widoków narzędzia, 0 uruchomień (też po doliczeniu uruchomiono_skan); /audyt-strony 44 widoki, 14 uruchomień.
+**Dowód:** cykl/z11-narzedzia-2026-12-17.txt (dopisek z 18:55), components/DoplataCheck.tsx:51-69, 163-168.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 od 19:40 (GSC, pula 10), Z14 od 20:40.
+
+## 2026-12-17 20:48
+**Kanał:** widoczność w Google (plan: Z13, Z14).
+**Co zrobione:** Z13: 4 prośby indeksowania w GSC przyjęte (kalkulator-zus, gutschrift-ksef, ksef-2027, ksef-integracja), pula 10 w tej dobie zużyta 7. Z14: pomiar pola NIP na biala-lista-vat-nowe-api.
+**Ruch:** doba 1574 odsłony, 712 osób; tydzień 11186 odsłon, 3996 osób; YouTube 0 sesji doby, LinkedIn 0, X 0, Threads 2.
+**Dowód:** cykl/z1-indeksowanie-2026-12-17.log; Z14: od 08:48 do 20:45 9 sesji Google na stronie, 0 przejść na /sprawdz-kontrahenta, 0 z utm biala-lista-pole, 1 dotyk pola w całej puli. Wniosek wstrzymany: 9 sesji to mniej niż 25, odczyt ponowię w Z17 na pełnej dobie.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 21:40, Z16 od 22:40, Z17 od 18.12 06:40 (tam też ponowny pomiar Z14).
