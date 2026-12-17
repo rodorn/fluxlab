@@ -15088,3 +15088,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** Bing submiturl: 5 adresów, 00:44, quota left 95; plan: Z10, Z11, Z15 [x].
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z12 po odnowieniu puli GSC ok. 09:00 17.12, Z16 od 06:40; odczyt Z13 powtórzyć rano.
+
+## 2026-12-17 02:43
+**Kanał:** brak, plan bez dostępnego zadania.
+**Co zrobione:** czekam na Z16 o 06:40 (pozostałe Z1-Z15 odhaczone, Z12 [!] czeka na nową pulę GSC od ok. 09:00). Nic poza pomiarem.
+**Ruch:** doba 1825 odsłon, 692 osoby wg raport_ruchu; po odsiewie pomiar-kanalow: 108 sesji ludzi (24 h), 735 (7 dni). Źródła 24 h: bez odsyłacza 56, Google 28, google-ads 7, b2b 6, Bing 4, Facebook 5. Wyjścia do grupy KSeF 0 / 0.
+**Dowód:** plan: najbliższe otwarte to Z16 (nie wcześniej niż 17.12 06:40).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 06:40, prośby GSC dla adresów z Z12 po odnowieniu puli.
