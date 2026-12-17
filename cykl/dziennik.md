@@ -15114,3 +15114,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Plan:** 17 zadań, `cykl/plan-ruchu.md`, od 07:40 do 22:40 oraz Z17 18.12 06:40; hamulec „utrzymaj" (sonnet, medium). Artykuł z kalendarza (21.12) przypada na poniedziałek, nie w tym planie.
 
 **Dla Pawła:** (1) Lead agtom.com.pl z 14.12 (audyt, tomek@agtom.com.pl): Z1 sprawdza rano, czy ktoś odpisał; jeśli nie, odpowiedź to ok. 5 min. (2) Outreach mailowy pozostaje wstrzymany od 19.11 (73 maile, 0 odpowiedzi); wznowienie tylko na decyzję Pawła.
+
+## 2026-12-17 06:43
+**Kanał:** brak, plan ruchu bez dostępnego zadania.
+**Co zrobione:** nic poza pomiarem; czekam na Z1 o 07:40 (wszystkie zadania mają „nie wcześniej niż" po 06:43).
+**Ruch:** `pomiar-kanalow.py` 24 h: 106 ludzi (bez odsyłacza 54, Google 28, google-ads 7, b2b 6, Bing 4, Facebook 4+1); 7 dni: 736. Wyjścia do grupy KSeF: 0.
+**Dowód:** cykl/plan-ruchu.md, 17 zadań otwartych, najwcześniejsze Z1 07:40.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 od 07:40.
