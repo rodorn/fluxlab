@@ -152,7 +152,7 @@ export default function KsefIntegracja() {
         },
         {
           q: "Co się zmienia w KSeF 1 stycznia 2027?",
-          a: "Kończą się przepisy przejściowe: znika limit 10 tys. zł miesięcznie na faktury poza KSeF, a faktury z kas też muszą przechodzić przez system. Kary z art. 106ni według projektu ustawy UD477 przesunięto na 1 stycznia 2028, ale sam obowiązek wystawiania faktur w KSeF zostaje bez zmian.",
+          a: "Kończą się przepisy przejściowe: znika limit 10 tys. zł miesięcznie na faktury poza KSeF, a faktury z kas też muszą przechodzić przez system. Kary z art. 106ni zostały przesunięte na 1 stycznia 2028 (nowelizację podpisał prezydent 16 grudnia 2026), ale sam obowiązek wystawiania faktur w KSeF zostaje bez zmian.",
         },
         {
           q: "Mamy program księgowy, który obsługuje KSeF. Po co nam integracja?",
