@@ -15139,3 +15139,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z3-gsc-2026-12-17.txt, commit 40bb91a1, https://fluxlab.pl/narzedzia/kalkulator-zus (title i description sprawdzone curlem), IndexNow 2 z 3. Lokalny build nadal nie działa (node_modules), buduje Vercel. Filtr `page=!` z pełnym adresem zwraca 0, działa `page=*slug`; adres kalkulatora w planie bez /narzedzia jest błędny.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 od 11:40; Z6 zmienić opis gutschrift-ksef (poz. 3, 0 klików na 49 wyśw. „gutschrift”).
+
+## 2026-12-17 12:43
+**Kanał:** widoczność w Google/asystentach (plan: Z5, Z6).
+**Co zrobione:** 3 prośby indeksowania w GSC przyjęte (biala-lista-vat-nowe-api, e-doreczenia-w-firmie, numeracja-faktur-ksef-2027); opis gutschrift-ksef zaczyna od polskiego „samofaktura" (130 zn. zamiast 145).
+**Ruch:** doba 1789 odsłon, 765 osób; b2b-email 954, www.google.com 123, b2b 92, facebook 24, bing 20; YouTube 0 sesji doby, LinkedIn 0, X 0, Threads 2.
+**Dowód:** commit 2826f671, https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef (description sprawdzony curlem), cykl/z1-indeksowanie-2026-12-17.log, IndexNow 2 z 3. Lokalny build nadal niedostępny, buduje Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 od 13:40; Z13 ma 7 próśb z puli.
