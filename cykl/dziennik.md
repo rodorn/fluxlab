@@ -15203,3 +15203,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** Z15: wszystko 200; /mail/5433bb2cf3 daje 404, bo to ścieżka zdarzenia otwarcia maila z lib/mail-zdarzenie.ts, nie strona. sitemap lastmod 2026-12-17T11:46Z. Z16 (`cykl/pomiar-kanalow.py`, po odsiewie sesje doba / 7 dni): bez odsyłacza 62 / 355, Google organiczny 17 / 167, google-ads 0 / 88, b2b 10 / 60, Facebook 8 / 44, YouTube 0 / 10, Threads 2 / 6, Bing 2 / 15, AI (chatgpt, gemini) 1 / 2, LinkedIn 0 / 3, X 0 / 0.
 **Dla Pawła:** nic.
 **Zostało otwarte:** plan na 18.12: X wyłączony (0 sesji w 7 dni), LinkedIn do wyłączenia, jeśli Z17 potwierdzi 0 przez 3 doby; Z17 od 18.12 06:40, w tym ponowny pomiar Z14.
+
+## 2026-12-18 00:43
+**Kanał:** brak (plan ruchu, czekam na Z17 o 06:40).
+**Co zrobione:** nic poza pomiarem, bo jedyne otwarte zadanie Z17 ma „nie wcześniej niż 18.12 06:40"; Z9 i Z12 są [!] z wcześniejszych cykli.
+**Ruch:** `pomiar-kanalow.py`: 24 h 100 sesji, 118 odsłon (bez odsyłacza 64, google 16, b2b 11, facebook 8, threads 2, bing 2, gemini 1); 7 dni 745 sesji, 977 odsłon. Wyjścia do grupy KSeF: 0 / 0.
+**Dowód:** brak, bez zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40 (plan zamknięty, ponowny pomiar Z14, ponowienie próśb GSC).
