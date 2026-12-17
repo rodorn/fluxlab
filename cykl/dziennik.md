@@ -15096,3 +15096,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** plan: najbliższe otwarte to Z16 (nie wcześniej niż 17.12 06:40).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 od 06:40, prośby GSC dla adresów z Z12 po odnowieniu puli.
+
+## 2026-12-17 04:43
+**Kanał:** brak, plan bez dostępnego zadania.
+**Co zrobione:** nic poza pomiarem. Jedyne otwarte zadanie to Z16 z godziną „nie wcześniej niż 17.12 06:40", a jest 04:43; plan zabrania brania zadań przed godziną.
+**Ruch:** doba 1817 odsłon, 689 osób wg raport_ruchu. Źródła: b2b-email 824 odsłony (otwarcia maili), www.google.com 144, b2b 53, www.bing.com 27, google-ads 25; Threads 1 sesja, LinkedIn 0, YouTube 0. Lejek 7 dni: 3925 sesji, 11 rozpoczęło formularz, 1 wysłało. Uruchomienia narzędzi: 9 na dobę.
+**Dowód:** cykl/plan-ruchu.md: Z16 jedyne „- [ ]", start 06:40.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 od 06:40; prośby GSC dla adresów z Z12 po odnowieniu puli ok. 09:00.
