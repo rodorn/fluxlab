@@ -15195,3 +15195,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z1-indeksowanie-2026-12-17.log; Z14: od 08:48 do 20:45 9 sesji Google na stronie, 0 przejść na /sprawdz-kontrahenta, 0 z utm biala-lista-pole, 1 dotyk pola w całej puli. Wniosek wstrzymany: 9 sesji to mniej niż 25, odczyt ponowię w Z17 na pełnej dobie.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 od 21:40, Z16 od 22:40, Z17 od 18.12 06:40 (tam też ponowny pomiar Z14).
+
+## 2026-12-17 22:50
+**Kanał:** widoczność w Google i kontrola techniczna (plan: Z15, Z16).
+**Co zrobione:** Z15: kontrola 200 dla 14 adresów (najczęstsze strony, zmienione dziś, sitemap.xml, llms.txt), żaden błąd do poprawy. Z16: ocena kanałów dnia.
+**Ruch:** doba 1570 odsłon, 703 osoby; tydzień 11181 odsłon, 3994 osoby. Źródła doby: b2b-email 913, google 99, b2b 73, bing 21, facebook 20.
+**Dowód:** Z15: wszystko 200; /mail/5433bb2cf3 daje 404, bo to ścieżka zdarzenia otwarcia maila z lib/mail-zdarzenie.ts, nie strona. sitemap lastmod 2026-12-17T11:46Z. Z16 (`cykl/pomiar-kanalow.py`, po odsiewie sesje doba / 7 dni): bez odsyłacza 62 / 355, Google organiczny 17 / 167, google-ads 0 / 88, b2b 10 / 60, Facebook 8 / 44, YouTube 0 / 10, Threads 2 / 6, Bing 2 / 15, AI (chatgpt, gemini) 1 / 2, LinkedIn 0 / 3, X 0 / 0.
+**Dla Pawła:** nic.
+**Zostało otwarte:** plan na 18.12: X wyłączony (0 sesji w 7 dni), LinkedIn do wyłączenia, jeśli Z17 potwierdzi 0 przez 3 doby; Z17 od 18.12 06:40, w tym ponowny pomiar Z14.
