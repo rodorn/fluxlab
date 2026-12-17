@@ -15104,3 +15104,13 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md: Z16 jedyne „- [ ]", start 06:40.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 od 06:40; prośby GSC dla adresów z Z12 po odnowieniu puli ok. 09:00.
+
+## Strategia dobowa 2026-12-17
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 105 ludzi (bez odsyłacza 53, Google 28, google-ads 7, b2b 6, Bing 4, Facebook 4); 7 dni: 735 (16.12: 730). `raport_ruchu.py`: 1723 odsłony / 687 osób (ok. 830 to piksele b2b-email), tydzień 11225 / 3923. GSC 7 dni (do 15.12): 122 kliknięcia, 5,9 tys. wyświetleń, CTR 2,1%, poz. 11,4; poza marką „kalkulator mały zus plus 2027" 82 wyśw. / 1 klik, „wl api mf gov pl" 75 / 1, „gutschrift" 49 / 0. Lejek 7 dni: 3923 sesji → 11 form_start → 1 zapytanie. Biała lista VAT: 0 przejść do narzędzia z 6 sesji po linku.
+
+**Trzy najważniejsze zadania na dziś:** Z2 pole NIP w pierwszym ekranie biala-lista-vat-nowe-api (44 sesje Google doby, 0 przejść); Z3 i Z4 pomiar GSC i opis kalkulator-zus pod „kalkulator mały zus plus 2027"; Z5 prośby indeksowania GSC z nowej puli (3 adresy czekają od Z12 z 16.12).
+
+**Plan:** 17 zadań, `cykl/plan-ruchu.md`, od 07:40 do 22:40 oraz Z17 18.12 06:40; hamulec „utrzymaj" (sonnet, medium). Artykuł z kalendarza (21.12) przypada na poniedziałek, nie w tym planie.
+
+**Dla Pawła:** (1) Lead agtom.com.pl z 14.12 (audyt, tomek@agtom.com.pl): Z1 sprawdza rano, czy ktoś odpisał; jeśli nie, odpowiedź to ok. 5 min. (2) Outreach mailowy pozostaje wstrzymany od 19.11 (73 maile, 0 odpowiedzi); wznowienie tylko na decyzję Pawła.
