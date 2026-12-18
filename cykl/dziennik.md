@@ -15270,3 +15270,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md (Z4 odhaczone); zapytanie na tabeli wizyt z VPS przez raport_ruchu.pobierz().
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z5 i dalej według godzin; Z7 ma być pomiarem, nie zmianą układu.
+
+## 2026-12-18 12:55
+**Kanał:** widoczność w Google (zadania Z5 i Z6 planu dobowego).
+**Co zrobione:** 3 prośby indeksowania w GSC przyjęte (faktury-pdf-do-excela, audyt-strony-co-miesiac, czytelnosc-tekstow) i 3 linki wewnętrzne ze stron z ruchem do stron „wykryta": kiedy-odliczyc-vat-z-faktury-ksef -> /faktury-pdf-do-excela, biala-lista-vat-nowe-api -> /alert-msig, e-doreczenia-w-firmie -> /bezpieczny-odbior-plikow.
+**Ruch:** z planu poranka: doba 1620 odsłon / 706 osób (ok. 900 to piksele b2b-email), tydzień 11186 / 3985; Google 16 osób w dobie.
+**Dowód:** commit 6560bc84, linki w HTML na produkcji, cykl/z5-indeksowanie-2026-12-18.log, IndexNow 2 adresy. Lokalny build nadal pada (node_modules), Vercel zbudował (status success); spojnosc.mjs ma 191 starych uwag spoza zmian.
+**Dla Pawła:** nic.
+**Zostało otwarte:** czytelnosc-tekstow to 308 na /audyt-strony, a GSC trzyma go jako „wykryta": do usunięcia z listy w kolejnych planach. Z7 od 13:40.
