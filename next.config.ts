@@ -291,6 +291,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 18.12: Nagrywarka ma własną domenę, podstrona nie może być drugą kopią.
+      { source: "/nagrywarka-rozmow", destination: "https://nagrywarka.app/", permanent: true },
       // 15.12: usługi, które AI zrobi samo za darmo, zdjęte ze sklepu.
       ...[
         ["/porownanie-umow", "/raport-kontrahenta"],
