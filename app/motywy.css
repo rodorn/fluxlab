@@ -1388,7 +1388,7 @@ html[data-motyw="matrix"] .kod-realizacji span {
   width: 0;
   overflow: hidden;
   white-space: pre;
-  animation: mx-pisz 7s steps(46, end) infinite;
+  animation: mx-pisz 7s steps(32, end) infinite;
   animation-delay: calc(var(--n) * 0.35s);
 }
 @keyframes mx-pisz {
@@ -1397,7 +1397,7 @@ html[data-motyw="matrix"] .kod-realizacji span {
   }
   10%,
   88% {
-    width: 46ch;
+    width: 32ch;
   }
   100% {
     width: 0;

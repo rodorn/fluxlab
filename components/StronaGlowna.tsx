@@ -570,12 +570,12 @@ export default function StronaGlowna({
             <pre aria-hidden="true" className="kod-realizacji mx-auto mt-8 max-w-3xl">
               {[
                 "$ finreal --raport",
-                "klient      : finreal.pl",
-                "czas        : 12 dni (plan: 5 tygodni)",
-                "audyt       : 45 -> 97/100",
-                "dane        : 6,2 MB -> 6,4x mniej",
-                "stare adresy: 301, nic nie zniknęło z Google",
-                "status      : na produkcji",
+                "klient : finreal.pl",
+                "czas   : 12 dni (plan: 5 tyg.)",
+                "audyt  : 45 -> 97/100",
+                "dane   : 6,4x mniej do pobrania",
+                "adresy : 301, bez strat w Google",
+                "status : na produkcji",
               ].map((l, i) => (
                 <span key={i} style={{ ["--n" as string]: i }}>
                   {l}
