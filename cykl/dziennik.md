@@ -15334,3 +15334,26 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z15-indeks-2026-12-18.txt. Indeks 288 zindeksowanych / 449 nie (jak w Z2). „wl api mf gov pl" 7 dni 1 klik/102 wyśw., „kalkulator mały zus plus 2027" 1/84, nowa fraza „mały zus plus 2027 kalkulator" 0/19. Sesji z utm cytowanie-narzedzie i biala-lista-pole: 0.
 **Dla Pawła:** nic.
 **Zostało otwarte:** powtórzyć odczyt GSC po 20.12, gdy dojdą dane z 17-19.12 i nowy stan indeksu; przegląd 404/5xx z logu wizyt nadal nie zrobiony. Plan na 18.12 zamknięty poza Z17 (19.12).
+
+## 2026-12-19 00:50
+**Kanał:** pomiar kanałów (zadanie Z16).
+**Co zrobione:** ocena kanałów dnia z `pomiar-kanalow.py` (24 h i 7 dni, po odsiewie botów) i `raport_ruchu.py`.
+**Ruch:** `raport_ruchu.py`: doba 1519 odsłon, 655 osób (b2b-email 871, google 129, b2b 78, chatgpt.com 27, facebook 23); tydzień 11140 / 3989. `pomiar-kanalow.py`: 90 ludzi w dobie, 739 w 7 dni.
+
+| Kanał | Doba | 7 dni | Uwaga |
+|---|---|---|---|
+| bez odsyłacza | 55 | 366 | największy, nie do przypisania |
+| Google organiczny | 15 | 172 | główny kanał z wyszukiwarki |
+| google-ads | 0 | 72 | w dobie brak sesji (nocna pora) |
+| b2b | 11 | 58 | |
+| Facebook (wszystkie warianty) | 6 | 39 | |
+| Bing | 2 | 17 | |
+| YouTube | 2 | 12 | |
+| AI (chatgpt, gemini) | 3 | 5 | |
+| Threads | 0 | 3 | |
+| LinkedIn | 0 | 3 | |
+| X | 0 | 0 | |
+
+**Dowód:** tabela powyżej, wejście dla strategii z 19.12 (Krok 2).
+**Dla Pawła:** nic.
+**Zostało otwarte:** propozycja do następnego planu: X wyłączyć (0 wejść w 7 dni), Threads i LinkedIn zostawić tylko jako dodatek do publikacji (3 sesje na tydzień każdy); wysiłek przesunąć na Google organiczny i ruch z utm. Z17 od 06:40.
