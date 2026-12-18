@@ -131,7 +131,8 @@ html[data-motyw="matrix"] main :is(div, figure):has(> :is(img[src*="finreal"], i
   position: relative;
   z-index: 61;
 }
-html[data-motyw="matrix"] main .ramka-3d:has(img[src*="finreal"]) {
+html[data-motyw="matrix"] main :is(.reveal, .ramka-3d):has(img[src*="finreal"]) {
+  position: relative;
   z-index: 61;
 }
 html[data-motyw="matrix"] ::selection {
