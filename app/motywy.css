@@ -135,6 +135,9 @@ html[data-motyw="matrix"] main :is(.reveal, .ramka-3d):has(img[src*="finreal"]) 
   position: relative;
   z-index: 61;
 }
+html[data-motyw="matrix"] :is(header.naglowek-szklo, .cookie-consent, .przycisk-do-gory, .przycisk-czatu, .glos-przycisk, .fixed.bottom-0) {
+  z-index: 62;
+}
 html[data-motyw="matrix"] ::selection {
   background: #00ff41;
   color: #000;
