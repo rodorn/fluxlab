@@ -15294,3 +15294,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** zgłoszone: /ksef-integracja-erp, /nagrywarka-rozmow, /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef, /strefa-wiedzy/biala-lista-vat-nowe-api; cykl/plan-ruchu.md (Z9 odhaczone).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 i dalej wg planu.
+
+## 2026-12-18 17:05
+**Kanał:** widoczność w asystentach AI, wejście z cytowań Bing do narzędzia (zadanie Z10).
+**Co zrobione:** w artykule o fakturze zaliczkowej w KSeF (22 cytowania w Bing w tydzień) link do sprawdzenia numeru KSeF niesie teraz `utm_source=bing&utm_campaign=cytowanie-narzedzie`; długość tekstu bez zmian.
+**Ruch:** z poprzedniego wpisu: doba 1620 odsłon / 706 osób.
+**Dowód:** commit a413e9f2, link w HTML na produkcji, IndexNow wysłany. Kandydat: biala-lista-vat-nowe-api i numer-ksef odpadły (zmieniane po 11.12), proforma-ksef zmieniona 16.12. Lokalny build nadal pada (node_modules), Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** w Z15 policzyć sesje z kampanią cytowanie-narzedzie. Z11 od 17:40.
