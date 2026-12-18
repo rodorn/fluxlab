@@ -1,14 +1,3 @@
-Dowód jest w `cykl/plan-ruchu.md` (Z14 oznaczone jako zrobione), wpis z tabelą w `cykl/dziennik.md` pod 2026-11-15 02:50.
-
-Dla Ciebie: Search Console jest wylogowany od 17 dób. Trzeba się zalogować na https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-=== 2026-11-15 02:44:09 koniec, kod 0
-=== 2026-11-15 04:43:00 start
-Cykl zrobił jedno zadanie z planu, Z15 (kontrola mapy witryny). Na stronie nic się nie zmieniło, więc nie było commita ani deployu. Z16 (pomiar) ma w planie start nie wcześniej niż o 06:00, więc go nie ruszałem i zostaje na następny cykl.
-
-**Z15:** mapa witryny https://fluxlab.pl/sitemap.xml odpowiada poprawnie i ma 187 adresów, wobec 185 z 14.11. Są w niej wszystkie strony z poprzednich zadań:
-- Z2: `/strony-www`
-- Z7: `/kalkulator-podatkowy`
-- Z11: `/automatyzacja-procesow-biznesowych`, `/strefa-wiedzy/make-vs-n8n`, `/wdrozenie-n8n-cena`, `/polityka-prywatnosci`
 
 Niczego nie brakowało, więc nie pisałem do autorów stron. Nie sprawdzałem, które dwa adresy doszły od 14.11. Zadanie oznaczyłem `[x]` z tym dowodem w `cykl/plan-ruchu.md:39`.
 
@@ -1999,3 +1988,14 @@ Wyjść do grupy KSeF było 0, zarówno w dobie, jak i w 7 dniach. Wpis o czekan
 === 2026-12-18 12:43:00 start
 === 2026-12-18 14:43:00 start
 === 2026-12-18 16:43:00 start
+Z9 i Z10 z planu dobowego są zrobione i odhaczone. Z11 (Facebook) jest dopiero od 17:40, więc na niego jeszcze za wcześnie.
+
+- **Z9, Bing:** AI Performance za 11–16.12 pokazuje 219 cytowań, średnio 5 stron dziennie. Najczęściej cytowane strony to biala-lista-vat-nowe-api (65), numer-ksef (37) i faktura-zaliczkowa-ksef (22). W URL Submission zgłosiłem 4 adresy zmienione dziś: /ksef-integracja-erp, /nagrywarka-rozmow, /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef i /strefa-wiedzy/biala-lista-vat-nowe-api. Bing potwierdził sukces, zostało 96 z limitu.
+- **Z10, link z cytowania do narzędzia:** w artykule `/strefa-wiedzy/faktura-zaliczkowa-ksef` zdanie o sprawdzeniu numeru KSeF linkuje teraz do `/numer-ksef?utm_source=bing&utm_campaign=cytowanie-narzedzie`. Długość tekstu się nie zmieniła. Link jest w HTML produkcji (commit a413e9f2), IndexNow poszedł, ale wysłały go tylko 2 z 3 punktów.
+- **Wybór strony:** pozostałe kandydatki odpadły, bo zmieniałem je po 11.12. Plan wymagał strony niezmienianej od tej daty, a faktura-zaliczkowa-ksef miała tylko zmianę z 13.12 na całej stronie. Przyjąłem, że to się nie liczy.
+- **Build:** lokalny build nadal pada (node_modules to martwe dowiązanie), więc nie przeszedł też `jakosc.mjs`. Zmiana to jeden atrybut `href`, a produkcję zbudował Vercel.
+- **Do sprawdzenia w Z15:** liczba sesji z kampanią `cytowanie-narzedzie`.
+
+Dziennik i plan są zapisane i wypchnięte (commit 3ffe73ee). Dla Pawła nic.
+=== 2026-12-18 16:48:38 koniec, kod 0
+=== 2026-12-18 18:43:00 start

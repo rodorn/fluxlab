@@ -15310,3 +15310,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md (Z11 odhaczone), zapytanie do ruch.sqlite na VPS.
 **Dla Pawła:** nic.
 **Zostało otwarte:** w następnym przebiegu sprawdzić, czy pojawiła się kampania biala-lista; dalej Z12 wg planu.
+
+## 2026-12-18 18:50
+**Kanał:** widoczność w wyszukiwarce, kandydaci pod title (zadanie Z12).
+**Co zrobione:** z GSC (28 dni: 268 kliknięć, 14,3 tys. wyświetleń, poz. 12,4) wybrano 6 zapytań z pozycji 8-20 i ≥ 20 wyświetleń; pierwszy kandydat do zmiany title w Z13: „mały zus plus 2027 kalkulator" na /narzedzia/kalkulator-zus.
+**Ruch:** bez zmian względem wpisu 18:45.
+**Dowód:** cykl/z12-kandydaci-2026-12-18.txt.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 od 19:40; zapytanie „webhook" bez zidentyfikowanej strony.

@@ -1,0 +1,8 @@
+Z12, GSC 28 dni (odczyt 18.12 18:44), pozycja 8-20, >= 20 wyświetleń. Kolejność wg wyświetleń. Strona: dopasowanie po slugu i tytule, bez filtra page=.
+zapytanie | wyśw. | poz. | strona | tytuł aktualny | tytuł zawiera zapytanie
+kalkulator mały zus plus 2027 | 190 | 8,5 | /narzedzia/kalkulator-zus (własna zmiana 16-17.12, wolno ruszać) | Kalkulator Mały ZUS Plus 2027 i zdrowotna | tak
+automatyzacja raportowania | 48 | 19,1 | /automatyzacja-raportowania | Automatyzacja raportowania i danych w firmie | tak
+mały zus plus 2027 kalkulator | 29 | 9,1 | /narzedzia/kalkulator-zus (własna zmiana 16-17.12, wolno ruszać) | Kalkulator Mały ZUS Plus 2027 i zdrowotna | nie
+jak sprawdzić czy mam adres do e doręczeń | 28 | 8,2 | /strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen | Jak sprawdzić, czy masz adres do e-Doręczeń | nie
+webhook | 28 | 10,1 | strona niezidentyfikowana (brak slugu w app/) | - | nie
+crm dla firm leasingowych | 25 | 14,5 | /automatyzacja-crm-leasing | CRM dla firm leasingowych i brokerów leasingu | tak
