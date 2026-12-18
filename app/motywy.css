@@ -1126,6 +1126,28 @@ html[data-motyw="hightech"] header :is(.btn-primary, .btn-secondary) {
 }
 html[data-motyw="matrix"] header nav {
   letter-spacing: -0.045em;
+  font-size: 0.78rem;
+}
+html[data-motyw="matrix"] header :is(nav a, nav button) {
+  padding-inline: 0.35rem;
+}
+/* matrix: font mono jest szerszy, więc pełne menu mieści się dopiero od 1440 px;
+   niżej zostaje hamburger, a numer telefonu i skrót Ctrl K nie wchodzą do paska. */
+html[data-motyw="matrix"] header kbd,
+html[data-motyw="matrix"] header a[href^="tel"] span {
+  display: none !important;
+}
+@media (min-width: 1280px) and (max-width: 1439px) {
+  html[data-motyw="matrix"] header nav.xl\:flex,
+  html[data-motyw="matrix"] header div.xl\:flex {
+    display: none !important;
+  }
+  html[data-motyw="matrix"] header div.xl\:hidden {
+    display: flex !important;
+  }
+  html[data-motyw="matrix"] header .menu-mob.xl\:hidden {
+    display: block !important;
+  }
 }
 html[data-motyw="natura"] h1 .szeryf-ciag {
   font-size: 0.86em;
