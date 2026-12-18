@@ -1,0 +1,7 @@
+Z15 18.12.2026 22:50
+Indeks (GSC, aktualizacja 14.12, bez nowszej): zindeksowano 288, nie zindeksowano 449; Z2 miało to samo (288/449, wykryta 81, zeskanowana 177). Zmiany z 18.12 nie są jeszcze widoczne.
+Skuteczność, dane GSC do 16.12 (przed zmianą title z 18.12):
+ wl api mf gov pl: 7 dni 1 klik/102 wyśw.; 28 dni 1/108
+ kalkulator mały zus plus 2027: 7 dni 1/84; 28 dni 1/190
+ mały zus plus 2027 kalkulator: 7 dni 0/19; 28 dni 0/29
+Sesje z utm_campaign=cytowanie-narzedzie: 0; biala-lista-pole: 0 (w bazie tylko biala-lista-sprawdz-kontrahenta, threads, 1 sesja, 17.12).

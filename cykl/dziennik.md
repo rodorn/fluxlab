@@ -15326,3 +15326,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit de47a4e6, title na produkcji, IndexNow wysłany (2 z 3 punktów przyjęło).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z15 od 21:40; przegląd 404/5xx z logu wizyt nie zrobiony. Lokalny build nadal pada (node_modules), Vercel zbudował.
+
+## 2026-12-18 22:50
+**Kanał:** widoczność w wyszukiwarce, pomiar (zadanie Z15).
+**Co zrobione:** pomiar stanu indeksu i zapytań po dzisiejszych zmianach; GSC nie ma jeszcze danych po 16.12 ani indeksu nowszego niż 14.12, więc efektów Z3, Z5, Z6, Z10, Z13 nie da się dziś ocenić.
+**Ruch:** doba 1519 odsłon, 668 osób; spadek 5% wobec średniej 1599; YouTube 4 sesje, Threads 0, LinkedIn 0.
+**Dowód:** cykl/z15-indeks-2026-12-18.txt. Indeks 288 zindeksowanych / 449 nie (jak w Z2). „wl api mf gov pl" 7 dni 1 klik/102 wyśw., „kalkulator mały zus plus 2027" 1/84, nowa fraza „mały zus plus 2027 kalkulator" 0/19. Sesji z utm cytowanie-narzedzie i biala-lista-pole: 0.
+**Dla Pawła:** nic.
+**Zostało otwarte:** powtórzyć odczyt GSC po 20.12, gdy dojdą dane z 17-19.12 i nowy stan indeksu; przegląd 404/5xx z logu wizyt nadal nie zrobiony. Plan na 18.12 zamknięty poza Z17 (19.12).
