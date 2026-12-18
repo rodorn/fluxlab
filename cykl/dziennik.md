@@ -15318,3 +15318,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z12-kandydaci-2026-12-18.txt.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13 od 19:40; zapytanie „webhook" bez zidentyfikowanej strony.
+
+## 2026-12-18 20:55
+**Kanał:** widoczność w wyszukiwarce (zadania Z13 i Z14).
+**Co zrobione:** /narzedzia/kalkulator-zus dostał title z frazą „mały zus plus 2027 kalkulator" na początku i krótszy description; kontrola techniczna 20 adresów: wszystkie 200, mapa witryny 363 adresy, llms.txt 200.
+**Ruch:** doba 1527 odsłon, 682 osoby; źródła: b2b-email 872, www.google.com 151, b2b 58, chatgpt.com 27, www.facebook.com 23.
+**Dowód:** commit de47a4e6, title na produkcji, IndexNow wysłany (2 z 3 punktów przyjęło).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 od 21:40; przegląd 404/5xx z logu wizyt nie zrobiony. Lokalny build nadal pada (node_modules), Vercel zbudował.
