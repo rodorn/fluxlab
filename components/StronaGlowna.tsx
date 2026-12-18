@@ -567,6 +567,21 @@ export default function StronaGlowna({
                 </div>
               </div>
             </RevealOnScroll>
+            <pre aria-hidden="true" className="kod-realizacji mx-auto mt-8 max-w-3xl">
+              {[
+                "$ finreal --raport",
+                "klient      : finreal.pl",
+                "czas        : 12 dni (plan: 5 tygodni)",
+                "audyt       : 45 -> 97/100",
+                "dane        : 6,2 MB -> 6,4x mniej",
+                "stare adresy: 301, nic nie zniknęło z Google",
+                "status      : na produkcji",
+              ].map((l, i) => (
+                <span key={i} style={{ ["--n" as string]: i }}>
+                  {l}
+                </span>
+              ))}
+            </pre>
             <div className="mx-auto mt-10 flex max-w-2xl flex-col items-center gap-3 rounded-2xl border border-gray-200 bg-white/70 p-5 text-center sm:flex-row sm:justify-between sm:text-left dark:border-white/10 dark:bg-white/5">
               <p className="text-sm text-gray-700 dark:text-white/75">
                 <span className="font-semibold text-gray-900 dark:text-white">
