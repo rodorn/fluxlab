@@ -15302,3 +15302,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit a413e9f2, link w HTML na produkcji, IndexNow wysłany. Kandydat: biala-lista-vat-nowe-api i numer-ksef odpadły (zmieniane po 11.12), proforma-ksef zmieniona 16.12. Lokalny build nadal pada (node_modules), Vercel zbudował.
 **Dla Pawła:** nic.
 **Zostało otwarte:** w Z15 policzyć sesje z kampanią cytowanie-narzedzie. Z11 od 17:40.
+
+## 2026-12-18 18:45
+**Kanał:** dystrybucja, pomiar Facebooka (zadanie Z11).
+**Co zrobione:** sprawdzono, czy post o białej liście VAT wyszedł: rolki gotowej 17.12 (z linkiem `utm_source=facebook&utm_campaign=biala-lista`) nie ma w ruchu, bo w bazie wizyt jest 0 sesji z tą kampanią; FL_rolki śpi, przypomnienie doręczono do FL_SoMe.
+**Ruch:** Facebook 24 h: 27 sesji, 7 dni: 187 sesji; największe strony wejścia w tygodniu: /narzedzia (21), /kalkulator-podatkowy (4), /strony-www (4), /sprawdz-kontrahenta (3). Strona o białej liście dostała w dobie 3 sesje z kampanii 1448.
+**Dowód:** cykl/plan-ruchu.md (Z11 odhaczone), zapytanie do ruch.sqlite na VPS.
+**Dla Pawła:** nic.
+**Zostało otwarte:** w następnym przebiegu sprawdzić, czy pojawiła się kampania biala-lista; dalej Z12 wg planu.
