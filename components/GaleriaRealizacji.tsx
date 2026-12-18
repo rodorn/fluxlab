@@ -193,6 +193,17 @@ export default function GaleriaRealizacji() {
           </p>
         </div>
       </div>
+
+      <p className="mt-8 text-center text-base text-gray-600 dark:text-gray-300">
+        Aplikacja na Androida:{" "}
+        <a
+          href="https://nagrywarka.app/"
+          className="font-semibold text-accent hover:underline"
+        >
+          Nagrywarka rozmów na Androida
+        </a>
+        .
+      </p>
     </section>
   );
 }
