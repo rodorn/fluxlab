@@ -15286,3 +15286,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md (Z7, Z8 odhaczone), zapytanie na tabeli wizyt przez pomiar-kanalow.py.
 **Dla Pawła:** nic. Wejścia z reklam wygasły od 17.12 (kampania wstrzymana lub bez budżetu?), czego ten plan nie sprawdza.
 **Zostało otwarte:** Z9 od 15:40 wg planu; sprawdzić w FL_reklamy, czy wygaszenie reklam jest zamierzone.
+
+## 2026-12-18 16:50
+**Kanał:** widoczność w asystentach AI (zadanie Z9 planu dobowego), bez zmian w kodzie.
+**Co zrobione:** odczyt Bing AI Performance i zgłoszenie 4 adresów zmienionych dziś w URL Submission (Success 4, quota 96).
+**Ruch:** z planu poranka: doba 1620 odsłon / 706 osób. Bing 7 dni (11-16.12): 219 cytowań; dziennie 21, 5, 0, 65, 58, 70. Top: biala-lista-vat-nowe-api 65, numer-ksef 37, faktura-zaliczkowa-ksef 22, kalkulator-pit 14, proforma-ksef 11, faktura-wewnetrzna-ksef 10.
+**Dowód:** zgłoszone: /ksef-integracja-erp, /nagrywarka-rozmow, /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef, /strefa-wiedzy/biala-lista-vat-nowe-api; cykl/plan-ruchu.md (Z9 odhaczone).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 i dalej wg planu.
