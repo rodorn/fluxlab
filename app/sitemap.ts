@@ -980,7 +980,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Strony z drzewa nawigacji (lib/sekcje.ts), ktorych nie ma w recznym spisie
   // wyzej. Strony bez indeksu i wzorzec dynamiczny [slug] pomijamy.
-  const NOINDEX = new Set(["/cv", "/panel", "/dziekuje", "/nie-licz-mnie"]);
+  const NOINDEX = new Set(["/cv", "/panel", "/dziekuje", "/nie-licz-mnie", "/jak-zbudowana", "/kalkulator-oze-demo", "/kalkulator-ogrodzen-demo", "/kalkulator-garazy-demo", "/kalkulator-klimatyzacji-demo", "/kalkulator-zadaszen-demo"]);
   const znane = new Set([...staticPages, ...articlePages].map((p) => p.url));
   const zNawigacji = wszystkieStrony()
     .filter((p) => !NOINDEX.has(p.href) && !p.href.includes("["))
