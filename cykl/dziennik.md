@@ -15245,3 +15245,12 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** brak, zmiana tylko w dzienniku.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 od 07:40, potem Z2-Z16, Z17 od 19.12 06:40.
+<!-- WYSLANO 2026-12-18 07:08 -->
+
+## 2026-12-18 08:58
+**Kanał:** pomiar (zadania Z1 i Z2 planu dobowego).
+**Co zrobione:** sprawdzono lead agtom i zgłoszenia w Zoho oraz odczytano Search Console (7 i 28 dni, strony, indeksowanie), wynik w cykl/z2-gsc-2026-12-18.txt.
+**Ruch:** ostatnia doba 1519 odsłon, 678 osób; tydzień 11075 odsłon, 3969 osób; z YouTube 0 sesji w dobie (48 w 7 dni), z LinkedIn 0 (2), z Threads 2 (11). GSC 7 dni: 140 klik, 6,24 tys. wyśw., poz. 10,3; kalkulator-zus 5 klik / 237 wyśw.
+**Dowód:** cykl/z2-gsc-2026-12-18.txt, cykl/plan-ruchu.md (Z1, Z2 odhaczone).
+**Dla Pawła:** lead tomek@agtom.com.pl (audyt-strony, 14.12 16:44) bez odpowiedzi od 88 godzin; nasz raport otwarto 14.12 18:48 i 23:14. 5 minut na odpowiedź do niego, zgłoszenie id 81.
+**Zostało otwarte:** Z3 i dalej; pozycji kalkulator-zus nie odczytano (kolumna Średnia pozycja ukryta w tabeli GSC); indeksowanie w GSC aktualne na 14.12.

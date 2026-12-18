@@ -1,0 +1,8 @@
+GSC 18.12.2026 08:55 (dane do 16.12)
+7 dni: 140 klik, 6,24 tys. wyśw., CTR 2,2%, poz. 10,3
+28 dni: 268 klik, 14,3 tys. wyśw., CTR 1,9%, poz. 12,4
+Strony 7 dni (top 10, klik/wyśw.): biala-lista-vat-nowe-api 97/2728; / 15/42; narzedzia/kalkulator-zus 5/237; gutschrift-ksef 3/145; kontakt 3/35; zmiana-formy-opodatkowania-2027 2/57; narzedzia/kalkulator-pit 2/30; e-doreczenia-w-firmie 1/117; numer-ksef 1/115; kiedy-odliczyc-vat-z-faktury-ksef 1/93
+Strony 28 dni (top 10): biala-lista-vat-nowe-api 126/3550; / 60/181; czy-firma-ma-adres-do-e-doreczen 16/1409; kontakt 9/130; numer-ksef 7/484; kalkulator-zus 5/521; gutschrift-ksef 5/370; kiedy-odliczyc-vat 4/483; faktura-vat-rr-ksef 3/240; e-doreczenia-w-firmie 2/513
+kalkulator-zus: 7 dni 5 klik / 237 wyśw. (przed 17.12: 4/251/poz. 10,1); pozycji nie odczytano (kolumna ukryta)
+Indeksowanie (aktualizacja 14.12): zindeksowano 288, nie zindeksowano 449; zeskanowana-niezindeksowana 177, wykryta-niezindeksowana 81
+Wykryta, 10 adresów: alert-msig, alert-nowych-ogloszen-auta, alert-stop-procentowych, alert-wycieku-hasel, artykul-z-filmu-youtube, audyt-strony-co-miesiac, bezpieczny-odbior-plikow, czarne-listy, czytelnosc-tekstow, faktury-pdf-do-excela (wszystkie https://fluxlab.pl/<slug>)
