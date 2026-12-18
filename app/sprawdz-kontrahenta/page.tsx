@@ -62,12 +62,13 @@ const pricing = [
   },
   {
     name: "Pełny raport",
-    price: "0 zł",
+    price: "19 zł netto",
+    href: "/raport-kontrahenta",
     desc: "Komplet do decyzji o umowie albo większej zaliczce.",
     features: [
       "wszystko z szybkiego sprawdzenia",
       "odpis KRS i wiek domeny",
-      "raport PDF z uzasadnieniem każdej flagi",
+      "raport PDF z 17 źródeł i uzasadnieniem każdej flagi",
     ],
     featured: true,
   },
@@ -189,10 +190,10 @@ export default function SprawdzKontrahentaPage() {
                     ))}
                   </ul>
                   <a
-                    href="#zamow"
+                    href={"href" in t ? t.href : "#zamow"}
                     className="btn-primary mt-6 w-full text-center"
                   >
-                    Zamawiam {t.name.toLowerCase()}
+                    {"href" in t ? "Kup pełny raport za 19 zł" : "Zamawiam " + t.name.toLowerCase()}
                   </a>
                 </div>
               ))}
@@ -222,7 +223,7 @@ export default function SprawdzKontrahentaPage() {
             <LandingForm
               formId="order_sprawdz_kontrahenta"
               heading="Zamów sprawdzenie kontrahenta"
-              intro="Podaj NIP firmy, numer konta i adres strony. Napisz, czy chcesz szybki check czy pełny raport. Oba są darmowe."
+              intro="Podaj NIP firmy, numer konta i adres strony. Szybki check jest darmowy. Pełny raport w PDF kosztuje 19 zł netto i zamówisz go na osobnej stronie."
               submitLabel="Wyślij firmę do sprawdzenia"
               microCopy="Odpowiedź w godz. 11–24. Bez opłat."
             />
@@ -239,7 +240,7 @@ export default function SprawdzKontrahentaPage() {
             "@type": "Service",
             name: "Sprawdzony kontrahent, raport ryzyka przed transakcją",
             description:
-              "Weryfikacja firmy przed przelewem: wykaz VAT, odpis KRS, wiek domeny oraz sprawdzenie, czy numer konta figuruje w wykazie tej firmy. Szybki check i pełny raport za darmo.",
+              "Weryfikacja firmy przed przelewem: wykaz VAT, odpis KRS, wiek domeny oraz sprawdzenie, czy numer konta figuruje w wykazie tej firmy. Szybki check za darmo, pełny raport w PDF za 19 zł netto.",
             provider: { "@id": "https://fluxlab.pl/#organization" },
             areaServed: { "@type": "Country", name: "Polska" },
             serviceType: "Weryfikacja kontrahenta",
@@ -254,7 +255,7 @@ export default function SprawdzKontrahentaPage() {
               {
                 "@type": "Offer",
                 name: "Pełny raport",
-                price: "0",
+                price: "19",
                 priceCurrency: "PLN",
               },
             ],
