@@ -1,0 +1,20 @@
+# Z3 GSC 7 dni (9-15.12.2026), filtr strony page=*slug (filtr page=! dla pełnego adresu zwraca 0), odczyt 17.12
+
+## /narzedzia/kalkulator-zus (adres w planie bez /narzedzia jest błędny): 4 klik, 251 wyśw., CTR 1,6%, poz. 10,1 (16.12: 225 / 2 / 10,1 wg dziennika)
+zapytanie	klik	wyśw	CTR	poz
+kalkulator mały zus plus 2027	1	82	1,2%	8,7
+mały zus plus kalkulator 2027	1	6	16,7%	8,5
+mały zus plus 2027 kalkulator	0	27	0%	9,1
+wniosek: ZMIENIAĆ (Z4): CTR 1,6% przy poz. 8,5-9 na 82+27+6 wyśw. zapytań o „mały zus plus kalkulator 2027”; tytuł ma „Kalkulator ZUS 2027: Mały ZUS Plus”, brak frazy „kalkulator mały zus plus 2027” w kolejności zapytania
+
+## /strefa-wiedzy/gutschrift-ksef: 1 klik, 131 wyśw., CTR 0,8%, poz. 3,6
+gutschrift	0	49	0%	3,0
+gutschrift co to	0	10	0%	6,2
+gutschrift co to znaczy	0	4	0%	10,3
+wniosek: ZMIENIAĆ opis w Z6 (poz. 3 i 0 kliknięć na 49 wyśw. to opis/tytuł, który nie odpowiada na samo „gutschrift” w wynikach; zacząć od polskiej definicji w pierwszym zdaniu)
+
+## /sprawdz-kontrahenta: 0 klik, 21 wyśw., CTR 0%, poz. 11,7
+jak sprawdzić firmę przed przelewem	0	9	0%	9,1
+jak sprawdzić firmę przed wystawieniem faktury	0	4	0%	10,5
+jak sprawdzić firmę przed zapłatą	0	2	0%	20,0
+wniosek: NIE ZMIENIAĆ opisu: 21 wyśw. i poz. 11,7 (druga strona), problemem jest pozycja, nie CTR; ruch da biała lista VAT (Z2)

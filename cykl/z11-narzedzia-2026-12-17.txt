@@ -1,0 +1,34 @@
+Z11, narzędzia, 7 dni do 2026-12-17 18:43 (ruch.sqlite przez pomiar-kanalow.wiersze, bez botów; sesje unikalne)
+sciezka | sesje | widok_narzedzia | narzedzie_start | uruchomienia %
+/audyt-strony | 58 | 44 | 14 | 32%
+/sprawdzenie-nip | 11 | 9 | 1 | 11%
+/audyt-kurierski | 11 | 8 | 0 | 0%
+/sprawdz-kontrahenta | 7 | 7 | 3 | 43%
+/numer-ksef | 7 | 6 | 0 | 0%
+/narzedzia/kalkulator-zus | 5 | 5 | 4 | 80%
+/narzedzia/kalkulator-pit | 4 | 4 | 3 | 75%
+/czarne-listy | 3 | 3 | 0 | 0%
+/narzedzia/porownanie-form-opodatkowania | 1 | 1 | 1 | 100%
+/czujka-rejestrowa | 1 | 1 | 0 | 0%
+/czat-ai-na-strone | 1 | 1 | 0 | 0%
+/narzedzia/etat-b2b-outsourcing | 2 | 0 | 0 | -%
+/audyt-chatbota | 1 | 0 | 0 | -%
+/narzedzia/mapa-procesow | 5 | 0 | 0 | -%
+/e-doreczenia-integracja | 4 | 0 | 0 | -%
+/demo/rezerwacje-opieka-zwierzat | 2 | 0 | 0 | -%
+/demo/rezerwacje-wycieczek | 1 | 0 | 0 | -%
+/narzedzia/generator-dokumentow | 2 | 0 | 0 | -%
+/kalkulator-podatkowy | 6 | 0 | 0 | -%
+/narzedzia/porownywarka-ofert-it | 1 | 0 | 0 | -%
+/narzedzia/planer-mvp | 1 | 0 | 0 | -%
+/kalkulator-wyceny | 1 | 0 | 0 | -%
+/audyt-sklepu | 1 | 0 | 0 | -%
+/narzedzia/narzedzia-integratora | 1 | 0 | 0 | -%
+/narzedzia/koszt-recznej-pracy | 3 | 0 | 0 | -%
+
+Top 3 (min. 15 widoków) wg widoków na uruchomienie:
+/audyt-strony 44 14
+
+Wniosek: próg 15 widoków przechodzi tylko /audyt-strony (44 widoki, 14 uruchomień, 32%), więc zestawienia trzech nie ma. Do Z12 wskazane: /audyt-kurierski (8 widoków, 0 uruchomień, największa liczba widoków przy zerze); następne w kolejce /numer-ksef (6 widoków, 0) i /sprawdzenie-nip (9 widoków, 1).
+
+Sprawdzenie 18:55: uruchomienia liczone razem z uruchomiono_skan i uruchomiono_skan_przyklad dają te same liczby (audyt-kurierski 0 z 8, brak różnicy), więc zero nie jest błędem pomiaru. /audyt-kurierski ma już wypełnione pola (15 / 20 / 8,50) i dwa przyciski z gotowym przykładem (DoplataCheck.tsx, Przyklady.tsx).

@@ -4674,7 +4674,7 @@ Wniosek: 6 osób, żadna nic nie uruchomiła, nikt nie zostawił adresu; nowe zd
 **Kanał:** pomiar (plan Z14), KSeF jako magnes (linkowanie wewnętrzne), dystrybucja narzędzi (przegląd).
 **Co zrobione:** Z14 zamknięte w oknie od 13:46 (wcześniejsze przebiegi odkładały je wbrew planowi, który pozwala brać je od razu). Artykuł /strefa-wiedzy/faktura-zaliczkowa-ksef dostał pierwszy link z treści: fraza „faktury zaliczkowej” w FAQ /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef, bez nowych słów. Gofin: 1559899 = 404, brak nowych wątków.
 **Ruch:** ostatnia doba 44 odsłony, 35 osób. Źródła: www.facebook.com 3, l.facebook.com 2, www.google.com 1, facebook.com 1. Narzędzia 3 (audyt 3, numer_ksef_przyklad 3). Od 13:46 do 15:45 zero wejść w bazie (ostatnie 12:24, kolektor działa). Resend: o 14:29 audyt adwokatkurek.pl 61/100 bez wiersza w bazie (blokada licznika albo `fl_nie_licz`). Zoho od 13:46: 0.
-**Dowód:** plan Z14 => liczby; commit 232386f; produkcja (wdrożenie ok. 12 min po pushu): /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef = 200 i zawiera href do /strefa-wiedzy/faktura-zaliczkowa-ksef; build i `spojnosc.mjs` OK; IndexNow wysłany.
+**Dowód:** plan Z14 => liczby; commit 232386f; produkcja (wdrożenie ok. 12 min po pushu): /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef = 200 i zawiera href do /strefa-wiedzy/faktura-zaliczkowa-ksef; build i `spojnosc.mjs` OK; IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** bez zmian: komentarz Gofin 1559894 (tekst we wpisie 09:50) oraz komentarze z wpisów 08:50 (1559884), 13:55 (1559826) i 14:55 (1559890), Profit Polska, timery grup FB, decyzja o źródle adresów dla outreachu.
 **Zostało otwarte:** Z18 (po 23:50, z /strefa-wiedzy/blad-w-fakturze-ksef i /strefa-wiedzy/faktura-zaliczkowa-ksef, jeśli jest miejsce), Z20, Z22, Z23. Gofin: następne sprawdzenie od 1559899.
 
@@ -14248,7 +14248,7 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Kanał:** widoczność w asystentach AI i Google (wykonanie Z4 planu).
 **Co zrobione:** pierwsze akapity trzech stron zamienione na bezpośrednią odpowiedź na zapytania z pozycją 8-9 i 0 kliknięć: kalkulator-zus, automatyzacja-pipedrive, adresy-do-edoreczen; długość nie rośnie.
 **Ruch:** doba 1728 odsłon, 606 osób (wzrost 72%); źródła: b2b-email 768, b2b 128, google 111, facebook 62, panel 54.
-**Dowód:** commit 67bd64c7, curl 200 z nowym tekstem na trzech adresach, IndexNow wysłany. Dane: ~/Projekty/domeny-strony/_gsc/2026-12-08-fluxlab.pl.txt. Pełny build lokalnie nie działa (znane), spojnosc zgłasza tylko wcześniejsze uwagi spoza tych plików.
+**Dowód:** commit 67bd64c7, curl 200 z nowym tekstem na trzech adresach, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json). Dane: ~/Projekty/domeny-strony/_gsc/2026-12-08-fluxlab.pl.txt. Pełny build lokalnie nie działa (znane), spojnosc zgłasza tylko wcześniejsze uwagi spoza tych plików.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** efekt sprawdzić za 14 dni w GSC; następne Z5.
 
@@ -14403,7 +14403,7 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Kanał:** brak (plan ruchu, Z10; magnes KSeF).
 **Co zrobione:** Z10: na /ksef-integracja-erp formularz i CTA stały już w pierwszym ekranie na 390 px, skrócono akapit pod H1 (14033 → 13962 znaków). Lokalny build nie działa (node_modules), kontrola na produkcji po deployu Vercela.
 **Ruch:** ruchy --mapa dla strony: 21 odsłon, mediana 6,2 s, 18 bez kliknięcia; bez nowego raportu dobowego od 15:20 (412 osób / 24 h).
-**Dowód:** commit 00e7581f, https://fluxlab.pl/ksef-integracja-erp (200, 0 błędów konsoli), IndexNow wysłany.
+**Dowód:** commit 00e7581f, https://fluxlab.pl/ksef-integracja-erp (200, 0 błędów konsoli), IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** pusto.
 **Zostało otwarte:** kolejne zadanie z planu po Z10; prośba GSC dla ocr-a-ksef po resecie limitu (10.12).
 
@@ -14427,7 +14427,7 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Kanał:** widoczność w asystentach AI (plan ruchu, Z15).
 **Co zrobione:** Nowa krótka strona dla pytania „gdzie zacząć automatyzację obsługi klienta” (GSC 20 wyśw., poz. 6,7): odpowiedź na górze, 3 sekcje, 3 pytania FAQ, link z poradnika wideo, kategoria i sekcje, sitemap.
 **Ruch:** raport_ruchu.py ostatnia doba: 91 ludzi / 24 h wg ostatniego pomiaru kanałów (bez odsyłacza, google-ads, www.google.com, facebook, b2b); YouTube 12 sesji.
-**Dowód:** commit a3758767, https://fluxlab.pl/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta (200), IndexNow wysłany. tsc czysty; lokalny build niedostępny (node_modules), buduje Vercel.
+**Dowód:** commit a3758767, https://fluxlab.pl/strefa-wiedzy/od-czego-zaczac-automatyzacje-obslugi-klienta (200), IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json). tsc czysty; lokalny build niedostępny (node_modules), buduje Vercel.
 **Dla Pawła:** pusto.
 **Zostało otwarte:** Z16 (od 22:40, prośba GSC dla nowej strony i zmienionych dziś, limit 10/dobę).
 
@@ -14507,13 +14507,13 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Kanał:** AI i wyszukiwarki / konwersja (Z9 z planu ruchu).
 **Co zrobione:** /kontakt: dwa pytania FAQ scalone w jedno (wycena 0 zł w odpowiedzi o formularzu), tekst krótszy o 92 znaki. Mapa ruchów: 20 wizyt/7 dni, mediana 28 s, 8 bez kliknięcia, 3 kliknięcia Wyślij.
 **Ruch:** ostatnia doba 1903 odsłony, 735 osób (ostatni odczyt; raport_ruchu.py nie wypisał nowych danych); źródła: b2b-email 994, google.com 86, facebook 84.
-**Dowód:** commit 5a76eb9f, live potwierdzony curlem, IndexNow wysłany.
+**Dowód:** commit 5a76eb9f, live potwierdzony curlem, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 (GSC/Bing, od 16:40) w następnym cyklu; Z11 od 17:40. Lokalny build pada (node_modules na /mnt/xpg), sprawdzenie przez Vercel. Dwa formularze (oddzwonienie i główny) w CTA to kandydat do uproszczenia, wymaga zmiany wspólnego komponentu.
 
 ## 2026-12-10 18:58
 **Kanał:** AI i wyszukiwarki (Z10 z planu ruchu) plus pomiar reklam (Z12).
-**Co zrobione:** Bing URL Submission przyjął 3 strony zmienione dziś (zautomatyzowac-raportowanie, automatyzacja-crm-leasing, kontakt), IndexNow wysłany. GSC bez próśb: pula 10/dobę wyczerpana od Z2 (10:46), odnowienie ok. 09:00 11.12.
+**Co zrobione:** Bing URL Submission przyjął 3 strony zmienione dziś (zautomatyzowac-raportowanie, automatyzacja-crm-leasing, kontakt), IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json). GSC bez próśb: pula 10/dobę wyczerpana od Z2 (10:46), odnowienie ok. 09:00 11.12.
 **Ruch:** ostatnia doba 91 sesji, 126 odsłon; źródła: bez odsyłacza 38, google.com 17, b2b 16, google-ads 12, youtube 4, bing 2, chatgpt 1, gemini 1. 7 dni: 587 sesji.
 **Dowód:** cykl/z10-indeksowanie-2026-12-10.log; Bing "Success: 3 URLs submitted"; IndexNow 2 z 3 punktów (Bing/Yandex-wspólny 403, Yandex i Naver 200). Z12: od 9.12 11:10 20 sesji z google-ads, 1 form_start, 1 przejście do /kontakt (/ksef-integracja-erp 16 sesji, 0 form_start; /wlasny-crm 4 sesje, 1 form_start).
 **Dla Pawła:** nic (20 sesji < progu 40, karta decyzji niepotrzebna).
@@ -14539,7 +14539,7 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 **Kanał:** AI/asystenci i dystrybucja wewnętrzna (Z15).
 **Co zrobione:** Dwa linki wewnętrzne z artykułów o największym ruchu: automatyzacja-obslugi-klienta do od-czego-zaczac-automatyzacje-obslugi-klienta oraz ksef-2027-w-malej-firmie do ocr-a-ksef (pole `linki` w JSON, bez zmiany akapitów).
 **Ruch:** ostatnia doba 1645 odsłon, 650 osób (+38% wobec średniej); z YouTube 14 sesji doba, 71 w 7 dni, głównie /strefa-wiedzy/automatyzacja-obslugi-klienta (67).
-**Dowód:** commit de669641, oba linki widoczne w `curl` na produkcji, IndexNow wysłany.
+**Dowód:** commit de669641, oba linki widoczne w `curl` na produkcji, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 po 23:40, Z17 od 04:40. Lokalny build dalej niedostępny (node_modules na /mnt/xpg), build robi Vercel.
 
@@ -14653,7 +14653,7 @@ Wniosek: Google naturalny wrócił z 19 do 4 sesji w dobie (skok z 30.11 nie utr
 
 ## 2026-12-12 00:55
 **Kanał:** widoczność w asystentach AI / ruch wewnętrzny (Z15, Z16 z planu).
-**Co zrobione:** Z15: artykuł o KSeF dla JDG (najczęstsze wejście z YouTube) dostał w liście kontrolnej link do /strefa-wiedzy/ryczalt-czy-liniowy, strony poprawionej w Z6. Z16: GSC dalej na limicie dnia, prośb 0, IndexNow wysłany.
+**Co zrobione:** Z15: artykuł o KSeF dla JDG (najczęstsze wejście z YouTube) dostał w liście kontrolnej link do /strefa-wiedzy/ryczalt-czy-liniowy, strony poprawionej w Z6. Z16: GSC dalej na limicie dnia, prośb 0, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Ruch:** 24 h: 1581 odsłon, 661 osób (z raportu: /, /audyt-strony 51, biala-lista-vat-nowe-api 46); YouTube 4 sesje doba, 71 w 7 dni; Threads 5 sesji; 7 dni: 9561 odsłon, 3375 osób; narzędzia 0 uruchomień.
 **Dowód:** commit ed5e7059, `curl https://fluxlab.pl/strefa-wiedzy/ksef-2027-w-malej-firmie` pokazuje link; cykl/z16-indeksowanie-2026-12-11.log. Budżet: wstrzymaj, poprawki=false, ale Z15 to zadanie planu (jedna pozycja listy), więc wykonane. Lokalny build nadal nie działa (node_modules), kontrola przez Vercel.
 **Dla Pawła:** nic.
@@ -15053,7 +15053,7 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Kanał:** widoczność w asystentach AI i wyszukiwarce (Z6, Z7 planu).
 **Co zrobione:** odczyt GSC powodów niezindeksowania (cykl/gsc-niezindeksowane-2026-12-16.txt): 456 niezindeksowanych, „wykryta" 91 (21.11 było 8), „zeskanowana" 174 (147); dodane po jednym linku tekstowym z /numer-ksef i /strefa-wiedzy/proforma-ksef do dwóch artykułów wykrytych, niezindeksowanych.
 **Ruch:** bez zmian względem wpisu 16:43 (1758 odsłon doby), raportu nie liczono od nowa.
-**Dowód:** commit c0afe8e6, curl produkcji zawiera oba linki, IndexNow wysłany.
+**Dowód:** commit c0afe8e6, curl produkcji zawiera oba linki, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 do Z16 wg godzin (Z8 dostępne). Skok „wykryta" z 8 do 91 to głównie nowe narzędzia, których Google jeszcze nie przeskanował.
 
@@ -15259,6 +15259,6 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Kanał:** widoczność w asystentach i Google (zadanie Z3 planu dobowego).
 **Co zrobione:** title i description strony /strefa-wiedzy/biala-lista-vat-nowe-api zaczynają się teraz od „wl-api.mf.gov.pl" (zapytanie z 186 wyśw. tygodniowo); długość title bez zmiany (49 zn.), opisu krótsza (149 -> 133).
 **Ruch:** z raportu poranka: doba 1519 odsłon, 678 osób; tydzień 11075 odsłon, 3969 osób.
-**Dowód:** commit 3a848f50, produkcja zwraca nowy `<title>` i opis, IndexNow wysłany.
+**Dowód:** commit 3a848f50, produkcja zwraca nowy `<title>` i opis, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** nic (lead agtom z 08:58 dalej czeka na odpowiedź).
 **Zostało otwarte:** Z4 od 10:40 (przejścia z pola NIP), dalej Z5-Z16; lokalny build nadal pada (node_modules), sprawdzenie dała produkcja Vercela.

@@ -1,43 +1,3 @@
-- **Zgłoszenie do Google:** timer o 01:45 wysłał 2 z 2 próśb o indeksowanie.
-- **Czego nie udało się zrobić:** social media nie przyprowadzają ludzi, zimne maile mają 0 odpowiedzi, a audyty stoją przez hamulec „audyt: NIE”.
-- **Ruch:** pełny wynik raportu ruchu z zastrzeżeniem o danych sprzed 21.09.2026. Uruchomień narzędzi jest 0, bez zmiany względem poprzednich raportów.
-- **Lista audytowa:** liczby takie jak w poprzednim raporcie. Następna w kolejce jest pozycja 9 z audytu technicznego (176 KB JavaScriptu na każdej stronie).
-
-Dwa uzupełnienia wobec zaleceń:
-- **Przeglądarki:** raport ruchu nie ma osobnej tabeli przeglądarek, więc podałem listę „Czym wchodzili” i napisałem to w mailu.
-- **Zrzut ekranu:** nie dołączyłem go, bo trzy linki w tekście nie są wyraźną zmianą wizualną.
-=== 2026-10-27 07:04:47 koniec, kod 0
-=== 2026-10-27 15:15:52 start raportu
-Raport poszedł na iwanekpawel55@gmail.com o 15:17 z tematem „FluxLab strona, 15:20, llms.txt wskazuje materiały PDF”. Na końcu dziennika dopisałem `<!-- WYSLANO 2026-10-27 15:17 -->`. Wysłałem go na podstawie `report.txt` i `payload_raport.json`. Wersji HTML nie otwierałem i nie sprawdzałem, jak mail wygląda w skrzynce.
-
-- **Zmiana na stronie:** jedna, w `llms.txt` (commit 808553d). Dopisałem do niego stronę `/materialy` z pięcioma plikami PDF. To nie jest zmiana wizualna, więc zrzutu ekranu w mailu nie ma.
-- **Pozostałe wpisy z dziennika:** pięć krótkich sekcji, wszystkie poza kodem strony.
-  - Linki do artykułu o VAT w seriach postów i w README dwóch repozytoriów.
-  - Prośby o zaindeksowanie trzech stron.
-  - Szkic artykułu o e-Doręczeniach, sprawdzony z gov.pl.
-  - Dane z Search Console za 19 do 25.10 i baza 28 dni do oceny 3.11.
-  - Pomiar południowy kanałów.
-- **Sekcja „czego nie udało się”:**
-  - Z5: frazy już stoją w tytułach obu stron, więc nic nie zmieniałem.
-  - Z11: seria zgłoszeń na 28.10 byłaby pusta.
-  - Zadania Z13 do Z16 czekają na godziny wieczorne.
-  - Audyty są wstrzymane przez hamulec budżetu.
-- **Ruch:** pełny wynik z `raport_ruchu.py`, podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00. Uruchomienia narzędzi spadły do zera: ostatnie 4 były w pomiarze z 26.10 o 16:43, a od 17:45 każdy pomiar pokazywał 0.
-- **Lista audytowa:** liczby bez zmian względem poprzedniego raportu, bo `git log` nie pokazuje commitów w plikach `AUDYT_*.md` w tym okresie. Następna w kolejce jest pozycja 9 z audytu technicznego (176 KB JavaScriptu na każdej stronie).
-
-Parę zdań w sekcjach poprawiłem po przeczytaniu, bo wychodziły poza to, co jest w dzienniku.
-=== 2026-10-27 15:17:42 koniec, kod 0
-=== 2026-10-27 23:16:07 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z tematem „FluxLab strona, 23:20, bez zmian w kodzie, pomiar i bilans planu doby”. Skrypt potwierdził wysyłkę, ale skrzynki odbiorczej nie sprawdzałem. W dzienniku dopisałem na końcu `<!-- WYSLANO 2026-10-27 23:17 -->`.
-
-- **Zawartość:** od 15:17 do 22:45 nie wdrożono żadnej zmiany w kodzie ani treści strony. Mail opisuje pomiary i bilans doby (zadania Z13 do Z16), więc nie ma sekcji o zmianie wizualnej i nie dołączyłem zrzutu ekranu.
-- **Powód braku zmian:** budżet pracy zszedł do poziomu „zwolnij” (praca przycięta do 15%).
-- **Czego nie udało się zrobić:** seria zgłoszeń do indeksowania (Z11) nie powstała, bo nie było kandydatów, a zadanie Z5 pominąłem celowo, bo fraza „błąd 440” jest już w tytule strony.
-- **Ruch:** doba 74 odsłony i 59 osób, tydzień 920 odsłon i 528 osób. Uruchomienia narzędzi wzrosły z 0 do 1 (numer_ksef). Mail zawiera też podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026, godz. 16:00.
-- **Lista audytowa:**
-  - audyt techniczny: 10 z 15 pozycji zamkniętych;
-  - audyt treści: 22 zamknięte, 1 zbiorcza otwarta;
-  - audyt SEO: 1 zamknięta, 4 częściowe, 2 do zrobienia.
 - **Co dalej:** jutrzejszy kamień to `/integracja-crm-z-erp`.
 
 Dwa pliki innej sesji (`app/ksef-2027/page.tsx`, `app/numer-ksef/page.tsx`) mają niezatwierdzoną zmianę. Nie ruszałem ich i nie dodałem do żadnego commita.
@@ -1498,3 +1458,43 @@ Commity z ostatnich godzin (hero, steampunk, motywy) powstały poza cyklem i nie
 
 Na końcu dziennika dopisałem notatkę, że doba minęła bez zmian. Dodałem też znacznik `<!-- WYSLANO 2026-12-16 08:14 (bez raportu, brak wpisów) -->`, żeby następny raport czytał od tego miejsca.
 === 2026-12-16 08:14:48 koniec, kod 0
+=== 2026-12-17 07:03:00 start raportu
+Raport dobowy jest dodany na podstronie panelu: https://panel.fluxlab.pl/raporty?id=2026-12-17-ba8b73e2. Nie poszedł mailem. W dzienniku dopisałem znacznik `<!-- WYSLANO 2026-12-17 07:04 -->`.
+
+- **Zmiany:** 10 sekcji, każda z opisem tego, co było źle, co zrobiłem, dowodu i efektu. Najważniejsza zmiana to karta CRM w hero strony głównej, razem ze zrzutem z telefonu 390 px.
+- **Czego nie udało się zrobić:** sekcja jest w raporcie. Główne punkty: limit dnia w GSC zablokował prośbę dla `biala-lista-vat-nowe-api`, lokalny `next build` nadal pada, lead agtom.com.pl czeka na odpowiedź Pawła, a outreach jest wstrzymany.
+- **Ruch:** pełny wynik z `raport_ruchu.py`, z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09.2026 godz. 16:00. Uruchomienia narzędzi spadły do 2 na dobę, wcześniej było 8 (odczyt z 16.12 16:43) i 9 (odczyt z 17.12 04:43). Dokładnej godziny spadku nie da się wskazać, bo raport liczy ruchome 24 h.
+- **Lista audytowa:**
+  - Audyt techniczny: 10 z 15 pozycji zamkniętych.
+  - Audyt SEO: 1 z 7 zamknięta i 4 częściowe.
+  - Audyt treści: 23 pozycje zamknięte i 1 zbiorcza otwarta.
+  - Dalej bierzemy pozycję 13 z audytu technicznego, strony z jednym linkiem przychodzącym, bo te same linki wewnętrzne pomagają też niezindeksowanym artykułom.
+
+W tej dobie cykle nie zamknęły żadnej pozycji z list audytowych, praca szła planem ruchu; raport mówi to wprost.
+
+Zrzut jest wbity w HTML jako data URI (panel nie obsługuje `cid`), a animacji hero w ruchu nie sprawdzałem osobno; raport też to zaznacza.
+
+Wniosek: zapytania z Google na artykule o białej liście dalej nie przechodzą do narzędzia (0 z 6 sesji po zmianie), a lejek 7 dni to 11 rozpoczętych formularzy i 1 wysłane zapytanie, więc problemem jest konwersja, nie ruch.
+=== 2026-12-17 07:04:45 koniec, kod 0
+=== 2026-12-18 07:03:00 start raportu
+Raport dobowy FL_strona z 18.12 jest dodany na panelu: https://panel.fluxlab.pl/raporty?id=2026-12-18-00621cda. Na końcu dziennika dopisałem `<!-- WYSLANO 2026-12-18 07:08 -->`.
+
+Wysłałem go bez `--mail`, z załącznikiem: zrzutem artykułu o białej liście VAT w widoku telefonu 390 px. Dwie rzeczy odbiegają od tego, o co prosiłeś:
+- HTML poszedł z `/tmp/tresc.html`, nie z `tresc.html` w repo, bo ten stary plik leży tam jako niezatwierdzony.
+- Zrzut jest dołączony jako zwykły załącznik panelu, nie jako cid, bo `raport dodaj` nie ma takiej opcji. Tekst raportu nie przeszedł dodatkowej korekty ortografii poza jednym przejściem po poprawkach.
+
+W raporcie jest 6 zmian na stronie z osobnymi sekcjami:
+- pole NIP w artykule o białej liście VAT,
+- nowy title i opis kalkulatora ZUS,
+- opis `gutschrift-ksef` zaczynający się od „samofaktura",
+- kary KSeF od 1.01.2028 opisane jako ustawa,
+- zdanie dla użytkowników Fakturowni i inFaktu na `/ksef-integracja-erp`,
+- strona pobrania nagrywarki rozmów, potem 301 na nagrywarka.app. Tej nie ma w dzienniku cykli.
+
+Poza zmianami raport ma sekcję „Czego NIE udało się zrobić", pełny wynik ruchu z podziałem na przeglądarki i zastrzeżeniem o danych sprzed 21.09.2026, stan listy audytowej i jedno zdanie wniosku.
+
+Trzy rzeczy, które warto wiedzieć:
+- Nie zamknąłem żadnej pozycji audytu: audyt techniczny ma 10 z 15 zamkniętych, SEO 1 z 7, a w treściach zostały pojedyncze punkty. Jako następne w kolejce wpisałem pozycje 14 i 15 z audytu technicznego, ale to moja rekomendacja, nie ustalenie z planu.
+- Efekt pola NIP jest jeszcze niemierzalny: w pomiarze były 9 sesji z Google przy progu 25.
+- Liczby, o ile wzrosła lub spadła liczba uruchomień narzędzi, nie podałem, bo poprzedni raport jej nie zapisał. W ostatniej dobie było 1 uruchomienie przy progu 30 na dobę.
+=== 2026-12-18 07:04:36 koniec, kod 0

@@ -1,61 +1,3 @@
-=== 2026-11-14 22:43:00 start
-Z12 (bilans dnia 14.11) jest zrobione. Bilans, czyli tabela kanałów za dwie doby, jest dopisany do `cykl/dziennik.md`, a zadanie oznaczone `[x]` w `cykl/plan-ruchu.md:36`.
-
-| Kanał (po odsiewie, doby do 22:43) | 13/14.11 | 14/15.11 |
-|---|---|---|
-| Ludzie | 43 | 51 |
-| Bez odsyłacza | 20 | 33 |
-| Google (bezpłatne wyniki) | 4 | 5 |
-| Reklamy Google: sesje, odsłony na sesję, rozpoczęte formularze | 10, 1,6, 2 | 5, 1,0, 0 |
-| Kampania mailowa `wordpress` | 0 | 0 |
-| chatgpt.com | 1 | 2 |
-| Uruchomienia narzędzi | 2 | 3 |
-| Rozpoczęte formularze / zgłoszenia | 2 / 0 | 2 / 0 |
-
-- **Wynik planu:** 11 z 12 zadań na dziś zrobionych. Z7 (pytanie o termin zmiany formy opodatkowania w FAQ kalkulatora) wstrzymane, bo budżet tygodnia jest w rytmie „zwolnij” i zmiany treści strony są wstrzymane.
-- **Maile na poniedziałek 16.11:** 30 gotowych zamiast 48 z planu. Wyszukiwanie kandydatów dało tylko 6 nowych firm, bo 94 ze 100 stron z problemem nie ma firmowego adresu.
-- **Facebook:** wrócił po trzech dobach zera, 4 wejścia, ale każde skończyło się na jednej stronie.
-- **Google:** najlepsza sesja przyszła z wyszukiwarki na /numer-ksef: 5 odsłon, 2 uruchomienia narzędzia, rozpoczęty formularz i przejście na /kontakt, ale zapytanie nie zostało wysłane.
-
-Search Console jest wylogowany 17. dobę. Trzeba się zalogować w profilu `~/.config/chrome-google`: https://search.google.com/search-console
-
-Następne zadanie, Z13 (sprawdzenie nocnych odpowiedzi na maile), można wziąć 15.11 od 00:40, więc w tym cyklu nic więcej nie robię.
-=== 2026-11-14 22:44:07 koniec, kod 0
-=== 2026-11-15 00:43:00 start
-Zadanie Z13 z planu na 14.11, czyli nocne sprawdzenie odpowiedzi na wysyłkę do stron na WordPressie, jest zrobione. Nikt nie odpowiedział i nikt nie wszedł z linków w tych mailach.
-
-| Miara | Wynik |
-|---|---|
-| Maile wysłane / doręczone / odbite (Resend) | 12 / 9 / 3, bez zmian (odbite: dental-practice.pl, medicavision.pl, magnolianailbar.pl) |
-| Odpowiedzi w Zoho od 14.11 10:40 | 0, w skrzynce przyszedł tylko automatyczny raport TLS od Google |
-| Prośby o wypisanie | 0 |
-| Wejścia z kampanii `utm_campaign=wordpress` od 14.11 10:40 | 0 (wszystkich sesji było 135, licząc przed odsiewem botów) |
-| Ruch z ostatniej doby | 196 odsłon, 149 osób, 14% mniej niż średnia z 7 dni (228,9) |
-
-Nic nie poszło w świat i nie ma nic do zrobienia dla Ciebie. Wynik dopisałem w `cykl/plan-ruchu.md:37`, a wpis z 00:50 jest na końcu `cykl/dziennik.md`.
-
-Następne zadania można zacząć dopiero o określonych godzinach, więc zostają na kolejne przebiegi: Z14 o 02:40, Z15 o 04:40, Z16 o 06:00.
-=== 2026-11-15 00:44:23 koniec, kod 0
-=== 2026-11-15 02:43:00 start
-W tym przebiegu zrobiłem Z14 z planu, tabelę kanałów po dobach po odsiewie botów. To zadanie pomiarowe, więc nic nie poszło w świat. Z15 i Z16 można brać dopiero od 04:40 i 06:00.
-
-| kanał | 15.11 (do 02:43) | 14.11 | 13.11 | 7 dni |
-|---|---|---|---|---|
-| ludzie razem | 7 | 46 | 35 | 282 |
-| bez odsyłacza | 4 | 29 | 14 | 168 |
-| google organic | 0 | 5 | 4 | 34 |
-| google-ads | 3 | 5 | 5 | 24 |
-| facebook | 0 | 5 | 0 | 12 |
-| youtube | 0 | 0 | 2 | 12 |
-| chatgpt | 0 | 1 | 4 | 9 |
-| x | 0 | 0 | 3 | 7 |
-| threads | 0 | 0 | 2 | 4 |
-| instagram | 0 | 0 | 1 | 2 |
-| mail/wordpress | 0 | 0 | 0 | 0 |
-
-- **Ruch z reklam Google:** przez 3 doby było 13 wejść. 12 z nich skończyło się na jednej stronie i żadne nie zaczęło formularza ani nie uruchomiło narzędzia.
-- **Kanały z zerem przez 3 doby:** mail/wordpress (zero także w 7 dniach), linkedin, perplexity, useme.com, github.com, ustawygospodarcze.pl, hajsmetrics i aplikacja Gmail.
-- **Lejek z 7 dni:** 954 sesje, 7 rozpoczętych formularzy, 1 wysłane zapytanie.
 
 Moje dzienne liczby reklam Google są inne niż w tabeli poprzedniego cyklu: dla 13.11 mam 5 wejść, tamta tabela miała 9. Liczę po dobach kalendarzowych i według źródła pierwszej odsłony. Nie sprawdzałem, skąd dokładnie bierze się różnica.
 
@@ -1999,3 +1941,61 @@ Ten cykl nic nie dowiózł. Zadanie Z16 oznaczyłem w planie jako `[!]`.
 === 2026-12-16 18:43:00 start
 === 2026-12-16 20:43:00 start
 === 2026-12-16 22:43:00 start
+=== 2026-12-17 00:43:00 start
+Wykonane są trzy zadania z planu: Z10, Z11 i Z15. Wpis w dzienniku `cykl/dziennik.md` (17.12 00:50) i commit `a08ea183` są wypchnięte na `main`.
+
+- **Z10:** zapytania o koszty automatyzacji prowadzą na `/strefa-wiedzy/automatyzacja-vs-zatrudnienie`. Jej pierwszy akapit na produkcji ma już bezpośrednią odpowiedź z liczbami: automat od 900 zł netto, etat za 6 000 zł to ok. 7 240 zł miesięcznie. Nie zmieniałem tekstu, żeby go nie wydłużać.
+- **Z11:** IndexNow przyjęły 2 z 3 punktów (Yandex, Naver); wspólny endpoint dał 403 jak zwykle. Do Bing zgłosiłem 5 adresów zmian dnia, zostało 95 z limitu. Sesja Bing wygasła, więc odnowiłem ją przez `AuthorizeGoogle`. AI Performance w Bing nie odczytywałem.
+- **Z15:** ruch z ostatniej doby to 1829 odsłon i 697 osób. Po odsiewie botów i automatyki jest to 109 sesji ludzi w dobie i 735 w tygodniu. Pełna tabela źródeł jest w dzienniku. Największe: bez odsyłacza 56 w dobie (326 w tygodniu), Google 29 (168), google-ads 7 (100) i b2b 6 (63). Strona `biala-lista-vat-nowe-api` miała 132 odsłony w dobie. Zmiany z 16.12 mają za mało czasu na odczyt w Search Console.
+
+Z12 czeka na odnowienie puli Search Console ok. 09:00, a Z16 jest dostępne od 06:40. Dla Pawła nic.
+=== 2026-12-17 00:46:08 koniec, kod 0
+=== 2026-12-17 02:43:00 start
+=== 2026-12-17 04:43:00 start
+=== 2026-12-17 06:43:00 start
+=== 2026-12-17 08:43:00 start
+=== 2026-12-17 10:43:00 start
+=== 2026-12-17 12:43:00 start
+=== 2026-12-17 14:43:00 start
+Z7 jest zrobione i wypchnięte na `origin/main` (commit `c4b8478d`). Następne zadanie otwarte w planie to Z8.
+
+- **Bing, cytowania w AI Performance:**
+  - 7 dni: 202 cytowania (3 miesiące: 600), 15.12 było 58.
+  - Top 5 stron: `numer-ksef` 42, `biala-lista-vat-nowe-api` 38, `faktura-zaliczkowa-ksef` 22, `proforma-ksef` 22, `faktura-wewnetrzna-ksef` 19.
+- **Bing URL Submission:** przyjął 4 adresy (Success: 4, quota 96): `/ksef-2027`, `/ksef-integracja`, `/narzedzia/kalkulator-zus`, `/strefa-wiedzy/gutschrift-ksef`. `biala-lista-vat-nowe-api` była już zgłoszona o 00:44, więc jej nie powtarzałem. Wpis na liście Bing jest z 14:51.
+- **IndexNow:** `node scripts/indexnow.mjs` nie wysłał nic, bo nie ma zmian od poprzedniego zgłoszenia.
+- **Narzędzie:** przy okazji powstało `~/.local/bin/bing-zglos URL...`, które zgłasza adresy w Bing jedną komendą. Przy zwykłym wpisywaniu panel „Submit URLs" sam się zamykał i nic nie wysyłał. Zadziałało dopiero ustawienie wartości przez setter z pamięci projektu.
+
+W planie i w dzienniku (`cykl/dziennik.md`) Z7 jest oznaczone jako zrobione z dowodem. Raportu `raport_ruchu.py` w tym przebiegu nie czytałem do końca, więc w dzienniku jest ruch z Bing, a nie liczba odsłon doby. Dla Pawła nic.
+=== 2026-12-17 14:52:25 koniec, kod 0
+=== 2026-12-17 16:43:00 start
+=== 2026-12-17 18:43:00 start
+Z11 jest zrobione. Z12 oznaczyłem jako `[!]`, bo nie było czego zmienić.
+
+- **Z11:** zestawienie jest w `cykl/z11-narzedzia-2026-12-17.txt`. Próg 15 widoków w 7 dni przechodzi tylko `/audyt-strony`: 44 widoki, 14 uruchomień (32%). Trójki do wskazania więc nie ma. Do Z12 wskazałem `/audyt-kurierski`: 8 widoków, 0 uruchomień. Dalej są `/numer-ksef` (6 widoków, 0 uruchomień) i `/sprawdzenie-nip` (9 widoków, 1 uruchomienie).
+- **Z12:** `/audyt-kurierski` ma już wypełnione pola (15 / 20 / 8,50) i dwa przyciski z gotowym przykładem (`components/DoplataCheck.tsx:51-69`). Zero uruchomień nie wynika z pomiaru, bo po doliczeniu zdarzeń `uruchomiono_skan` i `uruchomiono_skan_przyklad` liczby są te same. Próba 8 widoków jest za mała na wniosek o układzie ekranu. Nic nie wdrożyłem, a przyczynę wpisałem w plan i w `cykl/z11-narzedzia-2026-12-17.txt`.
+- **Ruch:** w dzienniku zapisałem 7-dniowe liczby dla narzędzi. Nie zapisałem liczby odsłon z ostatniej doby, bo wyjście `raport_ruchu.py` przyciął Fluxdesk i nie zobaczyłem jej.
+- **Dziennik i plan:** wpisy z 18:50 i 19:00 są w `cykl/dziennik.md`. Zostały trzy otwarte zadania (`- [ ]`), w tym Z13 (od 19:40) i Z14 (od 20:40). Niczego nie commitowałem, bo zmieniły się tylko pliki cyklu.
+=== 2026-12-17 18:44:24 koniec, kod 0
+=== 2026-12-17 20:43:00 start
+=== 2026-12-17 22:43:00 start
+=== 2026-12-18 00:43:00 start
+=== 2026-12-18 02:43:00 start
+=== 2026-12-18 04:43:00 start
+Ten cykl niczego nie dowiózł. Jedyne otwarte zadanie w planie, Z17, ma „nie wcześniej niż 18.12 06:40", a plan zabrania brania go przed tą godziną. Teraz jest 04:43.
+
+Ruch z ostatniej doby (`pomiar-kanalow.py`): 101 sesji i 119 odsłon. Główne źródła:
+
+| Źródło | Sesje |
+|---|---|
+| bez odsyłacza | 64 |
+| google | 16 |
+| b2b | 11 |
+| facebook | 8 |
+| threads | 2 |
+
+Wyjść do grupy KSeF było 0, zarówno w dobie, jak i w 7 dniach. Wpis o czekaniu na Z17 jest w `cykl/dziennik.md`. Repo poza dziennikiem jest bez zmian.
+=== 2026-12-18 04:43:18 koniec, kod 0
+=== 2026-12-18 06:43:00 start
+=== 2026-12-18 08:43:00 start
+=== 2026-12-18 10:43:01 start
