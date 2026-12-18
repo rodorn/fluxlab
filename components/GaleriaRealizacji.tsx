@@ -38,6 +38,15 @@ const PRACE = [
     link: "/czat-ai-na-strone",
     opis: "Czat odpowiada klientom tylko na podstawie informacji wklejonych w panelu. Można go wypróbować na stronie produktu.",
   },
+  {
+    id: "nagrywarka",
+    nazwa: "Nagrywarka rozmów",
+    rodzaj: "Aplikacja na Androida",
+    adres: "nagrywarka.app",
+    link: "https://nagrywarka.app/",
+    linkTekst: "Nagrywarka rozmów na Androida",
+    opis: "Darmowa aplikacja, która sama nagrywa zwykłe rozmowy telefoniczne. Nagrania zostają na telefonie, bez konta i reklam.",
+  },
 ];
 
 function Przelacznik({
@@ -133,7 +142,7 @@ export default function GaleriaRealizacji() {
               {...(zewn ? { target: "_blank", rel: "noopener" } : {})}
               className="text-sm font-semibold text-accent hover:underline"
             >
-              Zobacz na żywo →
+              {p.linkTekst ?? "Zobacz na żywo"} →
             </a>
           </div>
 
