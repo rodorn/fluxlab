@@ -1,9 +1,9 @@
 {
   "slug": "biala-lista-vat-nowe-api",
-  "tytulStrony": "Biała lista VAT: nowy adres API do 1 grudnia 2026",
+  "tytulStrony": "wl-api.mf.gov.pl: nowy adres API białej listy VAT",
   "h1": "Biała lista VAT ma nowy adres API. Co zmienić w systemach firmy do 1 grudnia 2026",
   "tytulKrotki": "Biała lista VAT: nowy adres API",
-  "opis": "Stary adres wl-api.mf.gov.pl jest już wyłączony. API białej listy VAT działa pod wykazpodatnikowvat.mf.gov.pl/api. Co zmienić w ERP, CRM i skryptach.",
+  "opis": "wl-api.mf.gov.pl to wyłączony adres API białej listy VAT. Teraz: wykazpodatnikowvat.mf.gov.pl/api. Co zmienić w ERP, CRM i skryptach.",
   "lead": "Ministerstwo Finansów przeniosło API białej listy VAT z wl-api.mf.gov.pl na wykazpodatnikowvat.mf.gov.pl/api. Stary adres był obsługiwany do 1 grudnia 2026 i już nie odpowiada. Jeśli program księgowy, CRM, skrypt albo scenariusz w Zapier sprawdza kontrahentów automatycznie, zmień adres od razu.",
   "opublikowano": "2026-11-12T08:33:00+01:00",
   "kategoria": {
