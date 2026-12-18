@@ -15278,3 +15278,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 6560bc84, linki w HTML na produkcji, cykl/z5-indeksowanie-2026-12-18.log, IndexNow 2 adresy. Lokalny build nadal pada (node_modules), Vercel zbudował (status success); spojnosc.mjs ma 191 starych uwag spoza zmian.
 **Dla Pawła:** nic.
 **Zostało otwarte:** czytelnosc-tekstow to 308 na /audyt-strony, a GSC trzyma go jako „wykryta": do usunięcia z listy w kolejnych planach. Z7 od 13:40.
+
+## 2026-12-18 14:50
+**Kanał:** pomiar (zadania Z7 i Z8 planu dobowego), bez zmian na stronie.
+**Co zrobione:** biała lista VAT: 27 sesji od 17.12 08:48 (14 z Google), 17 widziało pole NIP, 1 je dotknęło, 0 uruchomień narzędzia, więc położenie pola nie jest przeszkodą i układu nie ruszamy. Google Ads po zmianie formularza: 2 sesje, wniosku brak.
+**Ruch:** z planu poranka: doba 1620 odsłon / 706 osób, Google 16 osób w dobie. Wejścia google-ads: 16.12 29, 17.12 7, 18.12 0 (przedtem 57-126 dziennie).
+**Dowód:** cykl/plan-ruchu.md (Z7, Z8 odhaczone), zapytanie na tabeli wizyt przez pomiar-kanalow.py.
+**Dla Pawła:** nic. Wejścia z reklam wygasły od 17.12 (kampania wstrzymana lub bez budżetu?), czego ten plan nie sprawdza.
+**Zostało otwarte:** Z9 od 15:40 wg planu; sprawdzić w FL_reklamy, czy wygaszenie reklam jest zamierzone.
