@@ -15262,3 +15262,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 3a848f50, produkcja zwraca nowy `<title>` i opis, IndexNow zgłoszony dla adresu (lastmod podbity w daty-stron.json).
 **Dla Pawła:** nic (lead agtom z 08:58 dalej czeka na odpowiedź).
 **Zostało otwarte:** Z4 od 10:40 (przejścia z pola NIP), dalej Z5-Z16; lokalny build nadal pada (node_modules), sprawdzenie dała produkcja Vercela.
+
+## 2026-12-18 11:05
+**Kanał:** pomiar (zadanie Z4 planu dobowego).
+**Co zrobione:** policzono przejścia z /strefa-wiedzy/biala-lista-vat-nowe-api na /sprawdz-kontrahenta od 17.12 08:48: 10 sesji Google, 0 przejść, 1 uruchomienie narzędzia w oknie. Próg wniosku to 25 sesji, więc zmiany układu pola nie robiono.
+**Ruch:** bez zmian względem wpisu z 10:55 (doba 1519 odsłon, 678 osób).
+**Dowód:** cykl/plan-ruchu.md (Z4 odhaczone); zapytanie na tabeli wizyt z VPS przez raport_ruchu.pobierz().
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z5 i dalej według godzin; Z7 ma być pomiarem, nie zmianą układu.
