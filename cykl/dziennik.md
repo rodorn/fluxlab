@@ -15254,3 +15254,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z2-gsc-2026-12-18.txt, cykl/plan-ruchu.md (Z1, Z2 odhaczone).
 **Dla Pawła:** lead tomek@agtom.com.pl (audyt-strony, 14.12 16:44) bez odpowiedzi od 88 godzin; nasz raport otwarto 14.12 18:48 i 23:14. 5 minut na odpowiedź do niego, zgłoszenie id 81.
 **Zostało otwarte:** Z3 i dalej; pozycji kalkulator-zus nie odczytano (kolumna Średnia pozycja ukryta w tabeli GSC); indeksowanie w GSC aktualne na 14.12.
+
+## 2026-12-18 10:55
+**Kanał:** widoczność w asystentach i Google (zadanie Z3 planu dobowego).
+**Co zrobione:** title i description strony /strefa-wiedzy/biala-lista-vat-nowe-api zaczynają się teraz od „wl-api.mf.gov.pl" (zapytanie z 186 wyśw. tygodniowo); długość title bez zmiany (49 zn.), opisu krótsza (149 -> 133).
+**Ruch:** z raportu poranka: doba 1519 odsłon, 678 osób; tydzień 11075 odsłon, 3969 osób.
+**Dowód:** commit 3a848f50, produkcja zwraca nowy `<title>` i opis, IndexNow wysłany.
+**Dla Pawła:** nic (lead agtom z 08:58 dalej czeka na odpowiedź).
+**Zostało otwarte:** Z4 od 10:40 (przejścia z pola NIP), dalej Z5-Z16; lokalny build nadal pada (node_modules), sprawdzenie dała produkcja Vercela.
