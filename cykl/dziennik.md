@@ -15211,3 +15211,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** brak, bez zmian w repo.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 06:40 (plan zamknięty, ponowny pomiar Z14, ponowienie próśb GSC).
+
+## 2026-12-18 02:43
+**Kanał:** brak (plan ruchu, czekam na Z17 o 06:40).
+**Co zrobione:** nic poza pomiarem: jedyne otwarte zadanie Z17 ma „nie wcześniej niż 18.12 06:40", a plan zabrania brania go przed tą godziną.
+**Ruch:** `raport_ruchu.py`: doba 1597 odsłon, 701 osób (głównie b2b-email 918 odsłon będących zdarzeniami otwarcia maila, google 100, b2b 77, bing 21, facebook 20); 7 dni 11203 odsłony, 3996 osób; YouTube 0 sesji w dobie, X 0 w 7 dni, LinkedIn 2 w 7 dni, Threads 2 w dobie. Formularze 7 dni: 3996 sesji, 10 rozpoczęło, 1 wysłało.
+**Dowód:** brak, bez zmian w repo poza dziennikiem.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40.
