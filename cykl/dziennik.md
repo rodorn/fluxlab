@@ -15219,3 +15219,21 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** brak, bez zmian w repo poza dziennikiem.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 06:40.
+
+## 2026-12-18 04:43
+**Kanał:** brak (plan ruchu, czekam na Z17 o 06:40).
+**Co zrobione:** nic poza pomiarem: jedyne otwarte zadanie Z17 ma „nie wcześniej niż 18.12 06:40", a plan zabrania brania go przed tą godziną.
+**Ruch:** `pomiar-kanalow.py`: 24 h 101 sesji, 119 odsłon (bez odsyłacza 64, google 16, b2b 11, facebook 8, threads 2); 7 dni 744 osoby. Wyjścia do grupy KSeF: 0 / 0.
+**Dowód:** brak, bez zmian w repo poza dziennikiem.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40.
+
+## Strategia dobowa 2026-12-18
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 104 ludzi (bez odsyłacza 67, Google 16, b2b 11, Facebook 8, Threads 2, Bing 2); 7 dni: 743 (google-ads 86). `raport_ruchu.py`: 1620 odsłon / 706 osób (ok. 900 to piksele b2b-email), tydzień 11186 / 3985. GSC 7 dni (10-16.12): 140 kliknięć (poprzednio 122), 6,24 tys. wyświetleń, CTR 2,2%, poz. 10,3; „wl api mf gov pl" 102 wyśw. / 1 klik, „wl-api.mf.gov.pl" 84 / 0, „kalkulator mały zus plus 2027" 84 / 1. Lejek 7 dni: 3985 sesji → 11 form_start → 1 zapytanie. Pole NIP na białej liście: 9 sesji Google, 0 przejść (za mało na wniosek). Outreach wstrzymany od 19.11, Zoho bez odpowiedzi na outreach.
+
+**Trzy najważniejsze zadania na dziś:** Z3 tytuł i opis białej listy VAT pod „wl-api.mf.gov.pl" (186 wyśw. tygodniowo, 1 klik); Z5 i Z6 prośby indeksowania i linki wewnętrzne do stron „wykryta" (456 niezindeksowanych); Z10 link do narzędzia na stronie z cytowaniami Bing (202 w 7 dni, 15 sesji z Binga).
+
+**Plan:** 17 zadań, `cykl/plan-ruchu.md`, od 07:40 do 22:40 oraz Z17 19.12 06:40; hamulec „przyspiesz" (sonnet, high). Artykuł z kalendarza (21.12) w planie na poniedziałek.
+
+**Dla Pawła:** (1) Lead agtom.com.pl z 14.12 (tomek@agtom.com.pl, audyt) bez odpowiedzi ok. 90 h; odpowiedź ok. 5 min, Z1 sprawdza rano. (2) Outreach mailowy wstrzymany od 19.11 (73 maile, 0 odpowiedzi): wznowienie tylko na decyzję Pawła (ok. 2 min na kartę).
