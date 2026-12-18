@@ -11,13 +11,13 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Automatyzacja vs zatrudnienie: porównanie kosztów",
+  title: "Porównanie kosztów: automatyzacja vs zatrudnienie | Fluxlab",
   description:
-    "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł miesięcznie, automat od 900 zł netto.",
+    "Ile kosztuje pracownik, a ile automat? Pensja 6 000 zł to ok. 7 240 zł miesięcznie, automatyzacja od 900 zł netto. Wyliczenie i punkt zwrotu.",
   openGraph: {
-    title: "Automatyzacja vs zatrudnienie: porównanie kosztów",
+    title: "Porównanie kosztów: automatyzacja vs zatrudnienie | Fluxlab",
     description:
-      "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł miesięcznie, automat od 900 zł netto.",
+      "Ile kosztuje pracownik, a ile automat? Pensja 6 000 zł to ok. 7 240 zł miesięcznie, automatyzacja od 900 zł netto. Wyliczenie i punkt zwrotu.",
     locale: "pl_PL",
     type: "article",
     images: [
