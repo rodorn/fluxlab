@@ -103,6 +103,12 @@
         "Gdy wysyłasz pismo do urzędu, na przykład odwołanie, zapisz dowód wysłania razem z pismem. Ma datę i godzinę, więc to Twój dowód, że zmieściłeś się w terminie.",
         "Do końca 2025 roku pismo wysłane do urzędu przez ePUAP miało taki sam skutek jak e-Doręczenie. Od 2026 roku już nie, więc pisma do urzędów wysyłaj ze skrzynki e-Doręczeń.",
         "Takie proste nawyki kosztują kilka minut tygodniowo, a oszczędzają kłopotów przy terminach i kontrolach."
+      ],
+      "linki": [
+        {
+          "tekst": "Bezpieczny odbiór plików od klientów",
+          "href": "/bezpieczny-odbior-plikow"
+        }
       ]
     },
     {

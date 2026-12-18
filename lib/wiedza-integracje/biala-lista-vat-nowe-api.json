@@ -110,6 +110,10 @@
         {
           "tekst": "Kiedy odliczyć VAT z faktury KSeF",
           "href": "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef"
+        },
+        {
+          "tekst": "Alert o upadłości kontrahenta w MSiG",
+          "href": "/alert-msig"
         }
       ]
     }

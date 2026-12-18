@@ -42,12 +42,19 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   {
     q: "Czy przy zaliczce liczy się data zapłaty?",
     a: "Zapłata tworzy obowiązek podatkowy u sprzedawcy, ale odliczenie i tak nie może wypaść przed okresem, w którym nadano numer KSeF faktury zaliczkowej.",
-    linki: [{ fraza: "faktury zaliczkowej", href: "/strefa-wiedzy/faktura-zaliczkowa-ksef" }],
+    linki: [
+      {
+        fraza: "faktury zaliczkowej",
+        href: "/strefa-wiedzy/faktura-zaliczkowa-ksef",
+      },
+    ],
   },
   {
     q: "A faktura wystawiona w trybie offline?",
     a: "Też liczy się dzień nadania numeru po przesłaniu do KSeF, nie dzień odebrania wizualizacji z kodem QR podpisanym certyfikatem KSeF.",
-    linki: [{ fraza: "certyfikatem KSeF", href: "/strefa-wiedzy/certyfikat-ksef" }],
+    linki: [
+      { fraza: "certyfikatem KSeF", href: "/strefa-wiedzy/certyfikat-ksef" },
+    ],
   },
   {
     q: "Gdzie sprawdzić datę nadania numeru?",
@@ -75,8 +82,14 @@ export default function KiedyOdliczycVatKsefArticle() {
               Kiedy odliczyć VAT z faktury z KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Najwcześniej w rozliczeniu za miesiąc, w którym KSeF
-              nadał numer (<Link href="/strefa-wiedzy/upo-w-ksef" className="text-accent hover:underline">UPO</Link>).{" "}
+              Najwcześniej w rozliczeniu za miesiąc, w którym KSeF nadał numer (
+              <Link
+                href="/strefa-wiedzy/upo-w-ksef"
+                className="text-accent hover:underline"
+              >
+                UPO
+              </Link>
+              ).{" "}
               <Link
                 href="/strefa-wiedzy/data-wystawienia-faktury-ksef"
                 className="text-accent hover:underline"
@@ -104,8 +117,15 @@ export default function KiedyOdliczycVatKsefArticle() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Przy rozliczeniu miesięcznym VAT można odliczyć jeszcze w jednym
                 z trzech kolejnych miesięcy (art. 86 ust. 11). Faktury z
-                przełomu miesiąca warto więc sprawdzać po dacie numeru, a nie po
-                dacie na wydruku.
+                przełomu miesiąca sprawdzaj po dacie numeru, a faktury z PDF-ów
+                zbierzesz{" "}
+                <Link
+                  href="/faktury-pdf-do-excela"
+                  className="text-accent hover:underline"
+                >
+                  w jednym Excelu
+                </Link>
+                .
               </p>
             </section>
             <section>
@@ -165,7 +185,10 @@ export default function KiedyOdliczycVatKsefArticle() {
               headline: "Kiedy odliczyć VAT z faktury z KSeF",
               description: OPIS,
               datePublished: "2026-10-10",
-              dateModified: dataZmiany("/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef", "2026-10-10"),
+              dateModified: dataZmiany(
+                "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef",
+                "2026-10-10",
+              ),
               author: {
                 "@type": "Organization",
                 name: "Fluxlab",
