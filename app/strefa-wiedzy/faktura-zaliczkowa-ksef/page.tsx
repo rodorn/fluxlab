@@ -99,7 +99,7 @@ export default function FakturaZaliczkowaKsefArticle() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Numer KSeF ma ponad 30 znaków i łatwo w nim o literówkę. Nasze{" "}
                 <Link
-                  href="/numer-ksef"
+                  href="/numer-ksef?utm_source=bing&utm_campaign=cytowanie-narzedzie"
                   className="text-accent hover:underline"
                 >
                   sprawdzenie numeru KSeF
