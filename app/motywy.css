@@ -123,6 +123,14 @@ html[data-motyw="matrix"] :is(h1, .btn-primary):hover {
 html[data-motyw="matrix"] main img {
   filter: grayscale(1) sepia(1) hue-rotate(70deg) saturate(3.2) brightness(0.8);
 }
+/* matrix: zrzuty stron klientów w prawdziwych kolorach, bez zielonego filtra i linii CRT */
+html[data-motyw="matrix"] main :is(img[src*="finreal"], img[src*="galeria-"]) {
+  filter: none;
+}
+html[data-motyw="matrix"] main :is(div, figure):has(> :is(img[src*="finreal"], img[src*="galeria-"], video)) {
+  position: relative;
+  z-index: 61;
+}
 html[data-motyw="matrix"] ::selection {
   background: #00ff41;
   color: #000;
