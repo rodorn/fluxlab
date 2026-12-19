@@ -101,7 +101,14 @@ export default function GutschriftKsefArticle() {
                   KSeF jak krajową
                 </Link>{" "}
                 i wysyłasz ją klientowi z kodem QR. Gdy umowa jest podpisana,
-                fakturuje klient, a Ty własnych faktur już nie wystawiasz.
+                fakturuje klient, a jego Gutschrifty w PDF{" "}
+                <Link
+                  href="/faktury-pdf-do-excela"
+                  className="text-accent hover:underline"
+                >
+                  zamienisz w arkusz do rozliczeń
+                </Link>
+                .
               </p>
             </section>
             <section>
