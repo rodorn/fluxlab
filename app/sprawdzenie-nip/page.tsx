@@ -134,10 +134,10 @@ export default function SprawdzenieNipPage() {
             </p>
             <p className="mt-4">
               <Link
-                href="/sprawdz-kontrahenta"
+                href="/raport-kontrahenta"
                 className="font-semibold text-accent hover:underline"
               >
-                Zobacz pełny raport o kontrahencie, za darmo
+                Zobacz pełny raport o kontrahencie, 19 zł netto
               </Link>
             </p>
           </div>
