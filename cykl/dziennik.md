@@ -15357,3 +15357,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** tabela powyżej, wejście dla strategii z 19.12 (Krok 2).
 **Dla Pawła:** nic.
 **Zostało otwarte:** propozycja do następnego planu: X wyłączyć (0 wejść w 7 dni), Threads i LinkedIn zostawić tylko jako dodatek do publikacji (3 sesje na tydzień każdy); wysiłek przesunąć na Google organiczny i ruch z utm. Z17 od 06:40.
+
+## 2026-12-19 02:43
+**Kanał:** brak (plan ruchu).
+**Co zrobione:** nic nie dowieziono, bo jedyne otwarte zadanie Z17 ma termin „nie wcześniej niż 19.12 06:40", a plan zabrania brać zadanie przed tą godziną. Czekam na Z17 o 06:40.
+**Ruch:** `raport_ruchu.py`: doba 1546 odsłon, 657 osób (b2b-email 875, google 149, b2b 78, chatgpt.com 27, facebook 23); tydzień 11165 / 3990. `pomiar-kanalow.py`: 93 ludzi w 24 h, 742 w 7 dni; 3 uruchomienia narzędzi w dobie.
+**Dowód:** `cykl/plan-ruchu.md`, linia 31 (Z17 jedyne „- [ ]").
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 od 06:40.
