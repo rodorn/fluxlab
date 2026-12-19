@@ -15460,3 +15460,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** Z10: rolka FB https://www.facebook.com/reel/1854336492435152/ wyszła 18.12 19:00 z linkiem utm, ale 0 sesji z Facebooka z tą kampanią (na FB tylko serie podglądów linków). Z11: `cykl/z11-kody-2026-12-19.txt`, 70 adresów z ogona wizyt, wszystkie 200. Z12: commit eb299273, produkcja ma `href="/wlasny-crm"`, IndexNow wysłany. Lokalny build nadal pada (symlink node_modules), sprawdzono produkcję po wdrożeniu Vercela.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13 (przejścia po zmianie Z3), Z14, Z17 (od 20.12 02:40), Z18 (od 20.12 05:40).
+
+## 2026-12-19 23:05
+**Kanał:** narzędzia (zadania planu Z13, Z14, Z15).
+**Co zrobione:** Z13 pomiar po zmianie Z3 (za mało danych), Z14 wybór narzędzia z najniższym odsetkiem uruchomień (/sprawdzenie-nip, 10%), Z15 w komponencie NipCheck pole i przycisk przeniesione nad przykłady, opis skrócony do jednego zdania.
+**Ruch:** ostatnia doba 893 odsłony, 421 osób (44% poniżej średniej 1589); tydzień 10805 odsłon, 3897 osób. Źródła doby: b2b-email 497, facebook 68, google 50, b2b 35, youtube 8. Lejek 7 dni: 10 rozpoczęło formularz, 0 wysłało.
+**Dowód:** Z13: przed Z3 135 sesji Google na biała-lista (12 widzi narzędzie, 2 przechodzą dalej), po Z3 0 sesji Google, więc brak wniosku, powtórzenie w Z18. Z14: cykl/z14-narzedzia-2026-12-19.txt. Z15: commit fdb9798b, zrzut z telefonu odczytany (pole i przycisk nad zgięciem). Lokalny build zepsuty, spojnosc ma stare ostrzeżenia, buduje Vercel; komponent jest też na /sprawdz-kontrahenta.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (od 22:40, GSC), Z17 (od 20.12 02:40), Z18 (od 20.12 05:40; liczby uruchomień /sprawdzenie-nip i powtórka Z13).
