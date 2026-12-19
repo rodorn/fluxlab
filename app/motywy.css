@@ -169,8 +169,12 @@ html[data-motyw="matrix"] ::selection {
 
 /* ================= OLD MONEY: papier, złoto, kapitaliki ================= */
 html[data-motyw="oldmoney"] body {
-  background-image: url(/motywy/marmur.webp);
-  background-size: 1024px;
+  background-image:
+    linear-gradient(rgb(var(--gray-50) / 0.78), rgb(var(--gray-50) / 0.78)),
+    url(/motywy/marmur.webp);
+  background-size:
+    auto,
+    1024px;
 }
 html[data-motyw="oldmoney"] .tlo-hero__siatka,
 html[data-motyw="oldmoney"] .tlo-hero__warstwa::after {
