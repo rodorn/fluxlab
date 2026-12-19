@@ -572,6 +572,12 @@ export const categories: Category[] = [
       "Filmy FluxLab w formie artykułów: KSeF 2027, e-Doręczenia, automatyzacja obsługi, statystyki ofert, CRM i lejek ważony dla pośrednika. Film i pełny tekst na jednej stronie.",
     articles: [
       {
+        href: "/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow",
+        title: "Forma opodatkowania 2027: 6 ruchów",
+        description:
+          "Skala, liniowy czy ryczałt w 2027: sześć legalnych ruchów na przykładzie JDG z 288 tys. zł przychodu. Różnica do 19,5 tys. zł rocznie. Stan na 19.12.2026.",
+      },
+      {
         href: "/strefa-wiedzy/ksef-2027-w-malej-firmie",
         title: "KSeF w małej firmie od 2027",
         description:

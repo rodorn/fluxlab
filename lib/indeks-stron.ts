@@ -1123,6 +1123,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Formy opodatkowania JDG, składka zdrowotna, mały ZUS Plus i VAT, porównania i kalkulacje na 2026 rok."
   },
   {
+    "url": "/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow",
+    "tytul": "Forma opodatkowania 2027: 6 legalnych ruchów",
+    "opis": "Skala, liniowy czy ryczałt w 2027: sześć legalnych ruchów na przykładzie JDG z 288 tys. zł przychodu. Różnica do 19,5 tys. zł rocznie. Stan na 19.12.2026."
+  },
+  {
     "url": "/strefa-wiedzy/ksef-2027-w-malej-firmie",
     "tytul": "KSeF dla JDG od 2027: limit, kary, logowanie",
     "opis": "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, kary do 100% VAT, logowanie, biuro rachunkowe i praca offline. Lista na koniec roku."

@@ -269,6 +269,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy", "Strefa wiedzy"),
           s("/slownik", "Słownik pojęć"),
           s("/materialy", "Materiały do pobrania"),
+          s("/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow", "Wideo: Forma opodatkowania 2027, 6 ruchów"),
           s("/strefa-wiedzy/ksef-2027-w-malej-firmie", "Wideo: KSeF w małej firmie od 2027"),
           s("/strefa-wiedzy/e-doreczenia-w-firmie", "Wideo: e-Doręczenia w firmie: obowiązek i 14 dni"),
           s("/strefa-wiedzy/automatyzacja-obslugi-klienta", "Wideo: Automatyzacja obsługi klienta"),
