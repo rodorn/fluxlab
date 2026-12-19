@@ -15387,3 +15387,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 - Decyzja bez pilności: czy kiedykolwiek wznawiać outreach mailowy (73 maile, 0 odpowiedzi; wstrzymany od 19.11); plan zakłada, że nie.
 
 **Kanały (doba / 7 dni):** Google 18 / 174, google-ads 0 / 72 (ruch zatrzymany od 18.12), b2b 11 / 58, Facebook 5 / 39, Bing 2 / 17, YouTube 3 / 12, Threads 0 / 3, LinkedIn 0 / 3, X 0 / 0 (wyłączony w planie).
+
+## 2026-12-19 06:43
+**Kanał:** brak (plan ruchu).
+**Co zrobione:** nic, czekam na Z1 o 07:40; wszystkie otwarte zadania planu (Z1-Z18) mają godzinę późniejszą niż teraz, a plan zabrania brania ich wcześniej.
+**Ruch:** `pomiar-kanalow.py` 24 h: 91 ludzi (bez odsyłacza 53, Google 18, b2b 11, Facebook 5, Bing 2, YouTube 3); 7 dni: 742. Wyjścia do grupy KSeF: 0.
+**Dowód:** brak, zmiana tylko w dzienniku.
+**Dla Pawła:** nic poza listą ze strategii (lead agtom.com.pl do odpisania w Zoho).
+**Zostało otwarte:** Z1 od 07:40.
