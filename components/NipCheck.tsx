@@ -157,18 +157,9 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
         Sprawdź firmę teraz, za darmo
       </h2>
       <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-        Wpisz NIP albo kliknij przykład. Po kilku sekundach zobaczysz status
-        VAT, rachunki z białej listy, KRS i CEIDG. Bez konta.
+        Status VAT, rachunki z białej listy, KRS i CEIDG w kilka sekund. Bez
+        konta.
       </p>
-      <Przyklady
-        pozycje={[
-          { wartosc: "5252674798", etykieta: "NIP Allegro" },
-          { wartosc: "7342867148", etykieta: "NIP CD Projekt" },
-        ]}
-        onWybor={uruchom}
-        zablokowane={stan === "ladowanie"}
-        wstep="Nie masz pod ręką numeru? Zobacz na gotowym przykładzie:"
-      />
       <form onSubmit={sprawdz} className="mt-5 flex flex-col gap-3 sm:flex-row">
         <input
           value={nip}
@@ -186,6 +177,15 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
           {stan === "ladowanie" ? "Sprawdzamy..." : "Sprawdź NIP"}
         </button>
       </form>
+      <Przyklady
+        pozycje={[
+          { wartosc: "5252674798", etykieta: "NIP Allegro" },
+          { wartosc: "7342867148", etykieta: "NIP CD Projekt" },
+        ]}
+        onWybor={uruchom}
+        zablokowane={stan === "ladowanie"}
+        wstep="Bez numeru pod ręką? Zobacz przykład:"
+      />
 
       {stan === "ladowanie" && <SzkieletWyniku />}
       {stan === "blad" && (

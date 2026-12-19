@@ -1,0 +1,13 @@
+Widoki (widok_narzedzia) i uruchomienia (narzedzie_start), sesje bez botów, 7 dni do 19.12.2026 22:55.
+adres | widoki | uruchomienia | %
+/audyt-strony | 32 | 14 | 43,8
+/narzedzia/kalkulator-zus | 12 | 10 | 83,3
+/narzedzia/kalkulator-pit | 5 | 4 | 80,0
+/sprawdz-kontrahenta | 9 | 3 | 33,3
+/numer-ksef | 5 | 2 | 40,0
+/sprawdzenie-nip | 10 | 1 | 10,0
+Strony niebędące narzędziem (pominięte w wyborze): / 47 widoków, 2 uruchomienia (4,3%); /narzedzia 29 i 0; artykuł biala-lista-vat-nowe-api 19 i 0; /produkty 6 i 0.
+Wybrane: /sprawdzenie-nip (jedyne narzędzie z >=10 widokami i najniższym %: 10%).
+Pierwszy ekran na telefonie 390 px (zrzut /tmp/telefon-1797716638622.png): okruszki, etykieta, nagłówek 2 linie, lead 2 linie, "Wypróbuj za darmo", karta z nagłówkiem, 3 linie opisu, przykłady (NIP Allegro, NIP CD Projekt), pole NIP z placeholderem. Przycisk "Sprawdź" jest pod zgięciem, a dolny pasek cookies zasłania dół ekranu (pole i przycisk).
+Co blokuje: tekst nad polem (nagłówek + 3 linie opisu + linia o przykładach) spycha pole i przycisk "Sprawdź" poniżej zgięcia; osoba widzi pole, ale nie widzi akcji.
+Propozycja Z15: skrócić opis nad polem do jednego zdania, żeby przycisk "Sprawdź" mieścił się nad zgięciem.
