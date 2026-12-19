@@ -1,0 +1,13 @@
+Z4 GSC 19.12.2026 12:52, 28 dni (dane do 17.12; gutschrift dodatkowo 7 dni). Odczyt: page=!<url> przez Chrome CDP 9228.
+strona | klik/wyśw./CTR/poz. 28 dni | top zapytania (klik/wyśw./poz.) | title na produkcji | title zawiera zapytanie | zmieniana po 11.12
+/strefa-wiedzy/gutschrift-ksef | 5/398/1,3%/5,5 (7 dni: 2/144/1,4%/4,1) | gutschrift 0/150/6,5; gutschrift co to 0/48/6,4; gutschrift co to znaczy 0/8/9,3 | "Gutschrift: co to jest i czy trafia do KSeF?" | tak | tak (17.12, opis: polski odpowiednik)
+/numer-ksef (adres bez /strefa-wiedzy; pod /strefa-wiedzy/numer-ksef jest 404) | 7/489/1,4%/9,3 | numer ksef faktury 0/10/66,8; sprawdzanie faktur 0/9/20,9; ksef sprawdzenie faktury 0/5/10,4; sprawdz ksef 0/4/9,5 | "Sprawdź numer KSeF faktury: NIP, data i suma" | tak | tak (18.12, cofnięcie title/description), EMBARGO FL_SEO do 31.12
+/strefa-wiedzy/e-doreczenia-w-firmie | 2/525/0,4%/7,7 | ile sie czeka na skrzynke e doręczenia 0/3/8,7; e-doręczenia dla firm 0/3/9,3; e doręczenia dla firmy jednoosobowej 0/2/11,5 (reszta zapytań ukryta) | "e-Doręczenia dla firm: obowiązek i 14 dni na odbiór" | tak | nie (ostatnia zmiana 8.11)
+/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 4/476/0,8%/6,5 | odliczenie vat w ksef 0/4/71,0; faktura w ksef 0/1/8,0 (pozycje 24-71 to szum) | "Odliczysz VAT od miesiąca nadania numeru KSeF" | nie (brak "odliczenie VAT w KSeF" na początku) | tak (18.12, tylko linki wewnętrzne, title bez zmian)
+/kontakt | 10/135/7,4%/1,8 | fluxlab 2/73/1,1; flux lab 2/7/4,1 | "Kontakt" | nie, ale to zapytania nawigacyjne o markę (poz. 1,1), title nie do poprawy | tak (15.12)
+
+WNIOSEK dla Z5: żaden wiersz nie spełnia obu warunków (title bez frazy i brak zmiany po 11.12). Najbliżej:
+- kiedy-odliczyc-vat-z-faktury-ksef: title bez frazy, ale zapytania na poz. 24-71 (szum), więc title nie pomoże; zmieniany tylko linkami, title od dawna ten sam.
+- e-doreczenia-w-firmie: największy zasięg bez ruchu (525 wyśw., CTR 0,4% przy poz. 7,7), nietknięta od 8.11, bez embargo z listy; title ma frazę, ale zapytania to "ile się czeka", "dla firmy jednoosobowej", "e-doręczenia dla firm" -> kandydat do Z5 (title z "e-Doręczenia dla firm" na początku już jest, więc zmiana to doprecyzowanie description pod "ile trwa").
+- numer-ksef i kalkulator-zus: embargo FL_SEO do 31.12, nie ruszać.
+- gutschrift: zmieniana 17.12, 5/398; zapytanie "gutschrift" poz. 6,5, dane po zmianie dopiero w Z17.
