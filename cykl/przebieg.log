@@ -1,38 +1,4 @@
 
-Niczego nie brakowało, więc nie pisałem do autorów stron. Nie sprawdzałem, które dwa adresy doszły od 14.11. Zadanie oznaczyłem `[x]` z tym dowodem w `cykl/plan-ruchu.md:39`.
-
-**Ruch:**
-
-| Okres | Odsłony | Osoby |
-|---|---|---|
-| Ostatnia doba | 191 | 143 (17% poniżej średniej) |
-| 7 dni | 1569 | 957 (o 155% więcej niż średnio) |
-
-- **Źródła z doby:** b2b-email 90, google-ads 9, facebook 9, www.google.com 8, m.facebook.com 7.
-- **Narzędzia:** uruchomione 3 razy w dobę.
-- **Formularze w 7 dni:** 7 osób zaczęło wypełniać, 1 wysłała zapytanie.
-
-Wpis z tymi danymi jest w `cykl/dziennik.md`.
-=== 2026-11-15 04:43:32 koniec, kod 0
-=== 2026-11-15 06:43:00 start
-Zrobione w tym cyklu: Z1 i Z2 z planu na 15.11. Z3 można zacząć dopiero od 08:40, więc na tym kończę.
-
-| Zadanie | Wynik |
-|---|---|
-| Z1, stan | `fluxlab-strona.timer` jest włączony. Budżet ma rytm „zwolnij”, prognoza wynosi 118% tygodnia, hamulec jest w stanie alarmu. Z16 planu z 14.11 jest zamknięty pomiarem stratega. |
-| Z2, IndexNow | 6 zmienionych adresów (/, /strony-www, /n8n, /automatyzacja-procesow-biznesowych, /polityka-prywatnosci, /dla-zespolu) odpowiada 200 i żaden nie ma noindex. Zgłoszenie przyjęły Yandex (200) i Naver (200). Wspólny punkt api.indexnow.org odrzucił je kodem 403, tak samo jak przy wcześniejszych zgłoszeniach. |
-
-Liczby ruchu wziąłem z pomiaru stratega z 06:15: 54 osoby po odsiewie w ostatniej dobie i 290 w tygodniu. Najwięcej sesji było bez odsyłacza (32), potem google-ads (8), Facebook (6), Google (4) i chatgpt (4).
-
-W `cykl/plan-ruchu.md` oznaczyłem Z1 i Z2 jako zrobione i dopisałem dowody. Wpis jest w `cykl/dziennik.md`. Niczego nie commitowałem.
-
-Następne zadania to Z3 (adresy dla stron WordPress z problemem, ale bez maila) od 08:40 i Z6 (nowe branże) od 12:40.
-=== 2026-11-15 06:43:57 koniec, kod 0
-=== 2026-11-15 08:43:00 start
-Badanie trwa w tle, wynik przyjdzie powiadomieniem.
-
-Zrobiłem Z3 z planu na 15.11. Z4 można zacząć dopiero od 10:40, więc w tym cyklu nie było już żadnego dostępnego zadania.
-
 **Z3, szukanie adresów dla stron z problemem:**
 - Napisałem nowy skrypt `~/Projekty/mail-audyt/wp_adresy_luzne.py`. Szuka adresu łagodniejszą regułą:
   - (a) adres w domenie firmy, ale nie imienny;
@@ -1999,3 +1965,36 @@ Z9 i Z10 z planu dobowego są zrobione i odhaczone. Z11 (Facebook) jest dopiero 
 Dziennik i plan są zapisane i wypchnięte (commit 3ffe73ee). Dla Pawła nic.
 === 2026-12-18 16:48:38 koniec, kod 0
 === 2026-12-18 18:43:00 start
+=== 2026-12-18 20:43:00 start
+=== 2026-12-18 22:43:01 start
+=== 2026-12-19 00:43:00 start
+=== 2026-12-19 02:43:00 start
+=== 2026-12-19 04:43:00 start
+=== 2026-12-19 06:43:01 start
+=== 2026-12-19 08:43:00 start
+Z1 i Z2 są zrobione i odhaczone w `cykl/plan-ruchu.md`, każde z dowodem. Nic nie poszło na produkcję i nie było commita, bo oba zadania to pomiary.
+
+**Z1, Search Console dla strony biała lista VAT** (`cykl/z1-biala-lista-gsc-2026-12-19.txt`):
+- Z 97 kliknięć w 7 dni widoczne zapytania dają tylko 4. Reszta to zapytania anonimowe.
+- Wszystkie ujawnione zapytania dotyczą API Ministerstwa Finansów (`wl-api.mf.gov.pl`, „biała lista vat api"). Średnia pozycja to 3,9.
+- Kliknięcia dziennie: 14.12 było 34, 15.12 było 42, potem 12 i 4. To jednorazowy skok na świeży komunikat techniczny, nie stały popyt na narzędzie.
+
+**Z2, zachowanie sesji z Google** (`cykl/z2-biala-lista-zachowanie-2026-12-19.txt`):
+- 121 sesji z Google w 12-19.12. 9 z nich (7%) widzi narzędzie, 2 przechodzą na `/sprawdz-kontrahenta`, a `narzedzie_start` ma 0.
+- Ludzie czytają: 78 sesji zostaje ponad 30 s. Ale tylko 12 dociera do trzech czwartych strony.
+- Na telefonie pole NIP leży pod zgięciem (ok. 690 px) i częściowo zasłania je pasek cookies.
+
+Z3 (podniesienie pola NIP w okolice pierwszego ekranu, bez dokładania tekstu) ma w planie godzinę „nie wcześniej niż 09:40", więc zostaje na kolejny cykl. Wpis w `cykl/dziennik.md` jest dopisany.
+=== 2026-12-19 08:47:11 koniec, kod 0
+=== 2026-12-19 10:43:00 start
+=== 2026-12-19 12:43:00 start
+=== 2026-12-19 14:43:00 start
+Z6 zrobione: wszystkie 5 próśb o zindeksowanie w Search Console ma status „prośba przesłana” (14:44–14:46). Na tym kończę ten przebieg.
+
+- **Co poszło:** dwie strony ze świeżą treścią, czyli `/strefa-wiedzy/biala-lista-vat-nowe-api` i `/strefa-wiedzy/e-doreczenia-w-firmie`. Do tego trzy adresy z listy „wykryta”: `/alert-msig`, `/alert-nowych-ogloszen-auta` i `/alert-stop-procentowych`.
+- **Pominięte:** `czytelnosc-tekstow`, bo ma redirect. `faktury-pdf-do-excela` i `audyt-strony-co-miesiac` miały prośby już 18.12.
+- **Dowód:** log `cykl/z6-indeksowanie-2026-12-19.log`. Plan (`cykl/plan-ruchu.md`) i dziennik (`cykl/dziennik.md`) są zaktualizowane.
+- **Ruch:** nie robiłem nowego pomiaru, w dzienniku jest stan z 09:05 (91 osób na dobę, Google 18).
+- **Dalej:** Z16 o 22:40 porówna indeks z 288 zindeksowanych i 449 niezindeksowanych (stan z 14.12). Z17 i Z18 zaczynają się dopiero 20.12.
+=== 2026-12-19 14:46:29 koniec, kod 0
+=== 2026-12-19 16:43:00 start

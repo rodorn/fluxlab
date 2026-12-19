@@ -1,30 +1,3 @@
-- **Co dalej:** jutrzejszy kamień to `/integracja-crm-z-erp`.
-
-Dwa pliki innej sesji (`app/ksef-2027/page.tsx`, `app/numer-ksef/page.tsx`) mają niezatwierdzoną zmianę. Nie ruszałem ich i nie dodałem do żadnego commita.
-
-Nie sprawdzałem, czy poprzedni `report_data.json` nie był potrzebny do czegoś innego. Jego kopia leży w `skrypty-raport/report_data.poprzedni.json`.
-=== 2026-10-27 23:17:57 koniec, kod 0
-=== 2026-10-28 07:03:00 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z `pawel@fluxlab.pl`. Wysyłkę potwierdził tylko komunikat skryptu. Nie sprawdzałem, czy mail dotarł. Temat: „FluxLab strona, 07:10, pomiar fraz o koszt n8n i kontrola szkicu na 2.11”. W dzienniku dopisałem `<!-- WYSLANO 2026-10-28 07:04 -->`.
-
-- **Zmiany na stronie:** w tym okresie nie było żadnej, wszystkie 6 commitów dotyczy dziennika, planu ruchu i szkiców. Dlatego mail nie ma zrzutu ekranu.
-- **Zadania opisane osobno:**
-  - Z17, seria indeksowania z 28.10, której nie było.
-  - Z1, kandydat n8n: `/wdrozenie-n8n-cena` nie ma w tytule fraz o koszt.
-  - Z2, kontrola szkicu na 2.11: 12 z 12 faktów zgodnych ze źródłem.
-  - Z10, nowy szkic na 16.11.
-  - Z5, prośba o link do `/numer-ksef` w seriach social.
-  - Z6, wejścia z AI.
-- **Czego nie udało się zrobić:** poprawka kamienia `/integracja-crm-z-erp` czeka na 09:00 w planie. Sześć nocnych cykli nie zrobiło nic, bo plan był zamknięty, a budżet miał status „zwolnij”. Wiadomość do sesji X leży w skrzynce, bez potwierdzenia odczytu.
-- **Ruch:** doba 50 odsłon i 43 osoby, czyli 64% poniżej średniej. Tydzień 884 odsłony i 498 osób. Uruchomienia narzędzi wzrosły z 1 do 2 od 01:43. Mail zawiera też podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00.
-- **Lista audytowa:** bez zmian. Pozycje zamknięte w audycie technicznym: 10 z 15. W audycie treści zamknięto 22 pozycje i została 1 zbiorcza. W audycie SEO zamknięto 1, 4 są częściowe i 2 do zrobienia. Dalej bierzemy `/integracja-crm-z-erp`, bo ma popyt na pozycjach 10 do 15, a poprawka jest tania i mierzalna.
-
-Pliki `AUDYT_*.md` nie mają list z checkboxami, więc liczby audytowe przepisałem z poprzedniego raportu. Żaden commit w tym okresie ich nie ruszał.
-=== 2026-10-28 07:04:56 koniec, kod 0
-=== 2026-10-29 07:03:00 start raportu
-Raport poszedł na iwanekpawel55@gmail.com z pawel@fluxlab.pl o 7:05. Temat: „FluxLab strona, 07:03, pierwszy akapit odpowiada wprost na 6 stronach”. Wysyłka zwróciła potwierdzenie z numerem wiadomości, ale samego maila nie otwierałem. Treść przeczytałem i poprawiłem przed wysyłką.
-
-- **Zakres:** objąłem okres od 28.10 07:04, a nie od ostatniego znacznika. Znacznik `<!-- WYSLANO 2026-10-29 06:20 -->` postawił mail stratega o planie doby, a ostatni raport zbiorczy poszedł 28.10 o 07:04. Gdybym czytał od 06:20, pominąłbym 8 wdrożonych zmian. Napisałem to w nagłówku maila.
 - **Zmiany:** każda ma osobną sekcję. To 2 zmiany na /integracja-crm-z-erp (tytuł i opis oraz dwa linki wewnętrzne) i 6 nowych pierwszych akapitów. Do tego poprawka w outreachu, którą zgłosiłem właścicielowi kampanii, i sekcja z pomiarami.
 - **Czego nie udało się:** sekcja jest w mailu. Najważniejsze: 0 zapytań od ludzi i brak jeszcze efektu w liczbach, a cykle bez pracy wynikały z planu i budżetu.
 - **Ruch:** pełny wynik raportu, w tym podział na przeglądarki i zastrzeżenie o danych sprzed 21.09 godz. 16:00. Uruchomienia narzędzi: 7 wobec 1 w poprzednim pomiarze, wzrost o 6. Wszystkie przyszły do 12:47 28.10.
@@ -1498,3 +1471,30 @@ Trzy rzeczy, które warto wiedzieć:
 - Efekt pola NIP jest jeszcze niemierzalny: w pomiarze były 9 sesji z Google przy progu 25.
 - Liczby, o ile wzrosła lub spadła liczba uruchomień narzędzi, nie podałem, bo poprzedni raport jej nie zapisał. W ostatniej dobie było 1 uruchomienie przy progu 30 na dobę.
 === 2026-12-18 07:04:36 koniec, kod 0
+=== 2026-12-19 07:03:00 start raportu
+Raport dobowy jest dodany do panelu, bez maila: https://panel.fluxlab.pl/raporty?id=2026-12-19-cf7e9882. Do dziennika dopisałem znacznik `<!-- WYSLANO 2026-12-19 07:06 -->`.
+
+Treść bierze wpisy z dziennika od 18.12 07:08 i commity z tego okresu. Raport ma sekcje w tej kolejności:
+- **Zmiany z osobna:**
+  - tytuł i opis białej listy VAT pod frazę „wl-api.mf.gov.pl”;
+  - tytuł kalkulatora ZUS;
+  - trzy linki wewnętrzne do stron „wykrytych”;
+  - link z utm w artykule o fakturze zaliczkowej;
+  - kafel Nagrywarki w Realizacjach;
+  - poprawki motywu Matrix (osiem commitów).
+- **Czego nie udało się zrobić:**
+  - efektów zmian nie da się jeszcze ocenić, bo Search Console nie ma danych po 16.12;
+  - lead agtom.com.pl czeka na odpowiedź od ok. 110 godzin;
+  - post na Facebooku o białej liście VAT nie wyszedł;
+  - Google Ads dają 0 wejść od 18.12;
+  - przegląd 404 i 5xx nie został zrobiony;
+  - lokalny build nadal pada;
+  - trzy cykle w nocy nie miały nic do zrobienia.
+- **Ruch:** dziś 673 osoby w dobie. Uruchomień narzędzi w dobie jest 3, wobec 1 w poprzednim raporcie, czyli o 2 więcej od 18.12 07:03. Jest też podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00.
+- **Stan audytów:** w tej dobie nie zamknięto żadnej pozycji. Następne w kolejce są pozycje 14 i 15 z audytu technicznego.
+- **Wniosek:** jedno zdanie na końcu.
+
+Nie dołączyłem zrzutu ekranu zmiany w motywie Matrix. Motyw włącza się przełącznikiem w przeglądarce, a headless Chrome nie dał się nim sterować. Napisałem o tym w raporcie. Wpisy o Matrixie i kaflu Nagrywarki oparłem tylko na commitach, bo w dzienniku ich nie ma. Podałem, że nie ma sprawdzenia na telefonie.
+
+Liczby w sekcji „Stan listy audytowej” przepisałem z poprzedniego raportu, bo w tej dobie żadna pozycja się nie zmieniła. Moje liczenie wierszy w `AUDYT_TECHNICZNY.md` dało 14 oznaczonych „zrobione” na 29 wierszy tabel, ale nie mapuje się to wprost na 15 pozycji z poprzedniego raportu. Jeśli chcesz, sprawdzę to dokładniej.
+=== 2026-12-19 07:04:59 koniec, kod 0

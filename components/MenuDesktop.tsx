@@ -9,7 +9,7 @@ import type { LinkMenu, PozycjaMenu } from "@/lib/menu";
  *  linku pod kursorem, a w cenniku są suwaki z prawdziwymi cenami. */
 
 const LINK_NAV =
-  "relative z-10 inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm 2xl:px-3 font-medium text-gray-600 transition-colors hover:text-gray-900 dark:text-gray-300 dark:hover:text-white";
+  "relative z-10 inline-flex items-center gap-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm min-[1760px]:px-3 font-medium text-gray-600 transition-colors hover:text-gray-900 dark:text-gray-300 dark:hover:text-white";
 
 function Strzalka({ otwarte }: { otwarte: boolean }) {
   return (
@@ -252,7 +252,7 @@ export default function MenuDesktop({
       data-poza-reklama=""
       ref={nav}
       aria-label="Menu główne"
-      className="relative hidden flex-1 items-center justify-center gap-1 px-3 xl:flex 2xl:px-6"
+      className="relative hidden flex-1 items-center justify-center gap-1 px-3 xl:flex min-[1760px]:px-6"
       onMouseLeave={zamknij}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null))
@@ -292,8 +292,8 @@ export default function MenuDesktop({
           >
             {p.krotko ? (
               <>
-                <span className="2xl:hidden">{p.krotko}</span>
-                <span className="hidden 2xl:inline">{p.etykieta}</span>
+                <span className="min-[1760px]:hidden">{p.krotko}</span>
+                <span className="hidden min-[1760px]:inline">{p.etykieta}</span>
               </>
             ) : (
               p.etykieta

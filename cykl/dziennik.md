@@ -15395,3 +15395,44 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** brak, zmiana tylko w dzienniku.
 **Dla Pawła:** nic poza listą ze strategii (lead agtom.com.pl do odpisania w Zoho).
 **Zostało otwarte:** Z1 od 07:40.
+<!-- WYSLANO 2026-12-19 07:06 -->
+
+## 2026-12-19 09:05
+**Kanał:** KSeF/narzędzia, wykonanie planu ruchu (Z1, Z2).
+**Co zrobione:** zmierzono, kto ląduje na stronie biała lista VAT (Z1: GSC, Z2: zachowanie sesji Google); nic nie opublikowano.
+**Ruch:** 24 h wg poprzedniego wpisu: 91 osób (Google 18, b2b 11, Facebook 5, Bing 2, YouTube 3). Strona białej listy: 97 klik/2,91 tys. wyśw./poz. 3,9 w 7 dni, skok 14-15.12 (76 klik), potem 12 i 4.
+**Dowód:** cykl/z1-biala-lista-gsc-2026-12-19.txt, cykl/z2-biala-lista-zachowanie-2026-12-19.txt. Wniosek Z1: widoczne zapytania to 4 z 97 klik, wszystkie jawne o API MF (wl-api.mf.gov.pl), więc to ruch na świeży komunikat techniczny. Z2: 121 sesji Google, 9 widzi narzędzie (7%), 2 przechodzą na /sprawdz-kontrahenta, 0 narzedzie_start; pole NIP pod zgięciem i częściowo przykryte paskiem cookies.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 od 09:40 (podnieść pole NIP w okolicę pierwszego ekranu bez dokładania tekstu).
+
+## 2026-12-19 10:50
+**Kanał:** KSeF/narzędzia, wykonanie planu ruchu (Z3).
+**Co zrobione:** skrócono lead strony biała lista VAT o zdanie powtórzone w sekcji i FAQ (295→228 znaków), pole NIP wyżej na telefonie.
+**Ruch:** bez nowego pomiaru od 09:05 (91 osób/24 h, Google 18, b2b 11, Facebook 5).
+**Dowód:** commit 6e23c6c1, produkcja potwierdzona, zrzut /tmp/telefon-1797673565196.png. Lokalny build zepsuty (node_modules), więc spojnosc/jakosc nie przeszły lokalnie; buduje Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z4 i dalej wg planu; w Z13 sprawdzić przejścia na /sprawdz-kontrahenta i narzedzie_start.
+
+## 2026-12-19 13:00
+**Kanał:** KSeF/narzędzia i AI, wykonanie planu ruchu (Z4, Z5).
+**Co zrobione:** odczyt GSC dla pięciu stron (28 dni) i zmiana description /strefa-wiedzy/e-doreczenia-w-firmie (139→124 znaków, fraza „jednoosobowych działalności” pod zapytania o JDG).
+**Ruch:** bez nowego pomiaru od 09:05 (91 osób/24 h, Google 18, b2b 11, Facebook 5).
+**Dowód:** cykl/z4-strony-gsc-2026-12-19.txt, commit 502ee281, produkcja potwierdzona curlem, indexnow.mjs bez adresów do zgłoszenia. numer-ksef i kalkulator-zus pod embargiem FL_SEO do 31.12. Lokalny build nadal zepsuty (node_modules), buduje Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 od 12:45 (prośby indeksowania, w tym e-doreczenia-w-firmie) i dalej wg planu.
+
+## 2026-12-19 14:47
+**Kanał:** widoczność w wyszukiwarce, wykonanie planu ruchu (Z6).
+**Co zrobione:** 5 próśb indeksowania w GSC (2 strony ze świeżą treścią z Z3/Z5 i 3 adresy z listy „wykryta”).
+**Ruch:** bez nowego pomiaru od 09:05 (91 osób/24 h, Google 18, b2b 11, Facebook 5).
+**Dowód:** cykl/z6-indeksowanie-2026-12-19.log, każdy adres „prośba przesłana”.
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne zadania wg planu po ich godzinach; Z16 (22:40) zmierzy indeks względem 288/449.
+
+## 2026-12-19 16:55
+**Kanał:** widoczność w wyszukiwarce, wykonanie planu ruchu (Z7).
+**Co zrobione:** link kontekstowy w /strefa-wiedzy/gutschrift-ksef do /faktury-pdf-do-excela (strona „wykryta”) w miejsce zdania bez linku, bez wydłużania akapitu. Dwóch pozostałych linków nie wymuszano: biala-lista-vat-nowe-api już linkuje /alert-msig, a kalkulator-zus nie ma naturalnego powiązania z /bezpieczny-odbior-plikow.
+**Ruch:** bez nowego pomiaru od 09:05 (91 osób/24 h, Google 18, b2b 11, Facebook 5).
+**Dowód:** commit a59e2d08, grep linku w HTML produkcji, IndexNow zgłosił 1 adres. Lokalny build zepsuty (node_modules), buduje Vercel.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z8 (Bing) i dalej wg planu; w Z16 sprawdzić, czy faktury-pdf-do-excela wyszła z „wykrytej”.

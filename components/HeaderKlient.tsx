@@ -224,7 +224,7 @@ export default function HeaderKlient({
         <MenuDesktop pozycje={menu} opisy={opisy} />
 
         {/* Right */}
-        <div className="hidden xl:flex items-center gap-2 shrink-0 2xl:gap-3">
+        <div className="hidden xl:flex items-center gap-2 shrink-0 min-[1760px]:gap-3">
           <button
             type="button"
             data-poza-reklama=""
@@ -235,7 +235,7 @@ export default function HeaderKlient({
           >
             {IKONA_LUPY}
             <span className="text-sm">Szukaj</span>
-            <kbd className="hidden rounded border border-gray-300 px-1 text-[11px] font-sans 2xl:inline dark:border-white/20">Ctrl K</kbd>
+            <kbd className="hidden rounded border border-gray-300 px-1 text-[11px] font-sans min-[1760px]:inline dark:border-white/20">Ctrl K</kbd>
           </button>
           <ThemeToggle />
           <LicznikKoszyka />
