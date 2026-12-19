@@ -15436,3 +15436,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit a59e2d08, grep linku w HTML produkcji, IndexNow zgłosił 1 adres. Lokalny build zepsuty (node_modules), buduje Vercel.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z8 (Bing) i dalej wg planu; w Z16 sprawdzić, czy faktury-pdf-do-excela wyszła z „wykrytej”.
+
+## 2026-12-19 18:46
+**Kanał:** widoczność w asystentach AI i wyszukiwarce, wykonanie planu ruchu (Z8).
+**Co zrobione:** 18 adresów zmienionych w ostatnich 3 dniach (strefa-wiedzy KSeF, numer-ksef, ksef-integracja, audyt-strony i inne) zgłoszonych wsadem w Bing URL Submission.
+**Ruch:** ostatnia doba 882 odsłony, 431 osób (spadek 44% wobec średniej); 30 dni 12035 osób. Lejek formularzy 7 dni: 3904 sesji, 10 form_start, 0 wysłanych.
+**Dowód:** cykl/z8-bing-2026-12-19.txt, w Bing 18 wpisów „Today at 18:44”. AI Performance: 734 cytowań od 7.10 (okno 3M); liczby 7-dniowej nie odczytano.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16 (22:40) pomiar indeksu; kolejne zadania wg planu po ich godzinach.
