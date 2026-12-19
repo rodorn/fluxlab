@@ -1,0 +1,77 @@
+200 /strefa-wiedzy/kategoria/poradniki-procesy wejsc=30 sesji=30 -> 
+200 /raport-o-firmie-w-internecie wejsc=23 sesji=23 -> 
+200 /kontakt wejsc=22 sesji=20 -> 
+200 /sprawdzenie-nip wejsc=19 sesji=19 -> 
+200 /strefa-wiedzy/ksef-2027-w-malej-firmie wejsc=18 sesji=18 -> 
+200 /szablony wejsc=17 sesji=17 -> 
+200 /strefa-wiedzy/kategoria/poradniki-mvp wejsc=17 sesji=17 -> 
+200 /narzedzia/kalkulator-zus wejsc=16 sesji=15 -> 
+200 /strefa-wiedzy/kategoria/poradniki-chatbot wejsc=15 sesji=15 -> 
+200 /realizacje wejsc=15 sesji=15 -> 
+200 /kalkulator-podatkowy wejsc=15 sesji=15 -> 
+200 /integracje-api wejsc=15 sesji=15 -> 
+200 /regulamin wejsc=14 sesji=14 -> 
+200 /strefa-wiedzy/jak-zmapowac-proces-przed-automatyzacja wejsc=13 sesji=13 -> 
+200 /sprawdz-kontrahenta wejsc=13 sesji=12 -> 
+200 /numer-ksef wejsc=13 sesji=12 -> 
+200 /narzedzia/kalkulator-pit wejsc=13 sesji=9 -> 
+200 /strefa-wiedzy/jakie-procesy-automatyzowac-najpierw wejsc=11 sesji=11 -> 
+200 /strefa-wiedzy/limity-api-rate-limit wejsc=10 sesji=9 -> 
+200 /strefa-wiedzy/automatyzacja-fakturowania-w-malej-firmie wejsc=10 sesji=10 -> 
+200 /narzedzia/koszt-recznej-pracy wejsc=9 sesji=9 -> 
+200 /ksef-integracja-erp wejsc=9 sesji=9 -> 
+200 /strefa-wiedzy/koszt-integracji-sklepu wejsc=8 sesji=8 -> 
+200 /strefa-wiedzy/klucz-api-czy-oauth wejsc=8 sesji=8 -> 
+200 /narzedzia/koszt-obslugi-zamowienia wejsc=8 sesji=4 -> 
+200 /ksef-2027 wejsc=8 sesji=8 -> 
+200 /jak-pracuje wejsc=8 sesji=8 -> 
+200 /strefa-wiedzy/zmiana-formy-opodatkowania-2027 wejsc=7 sesji=7 -> 
+200 /strefa-wiedzy/no-code-czy-kod-mvp wejsc=7 sesji=7 -> 
+200 /strefa-wiedzy/kategoria/crm wejsc=7 sesji=7 -> 
+200 /strefa-wiedzy/chatbot-a-rodo-i-dane-klientow wejsc=7 sesji=7 -> 
+200 /pakiet-formularz-crm-mail wejsc=7 sesji=4 -> 
+200 /narzedzia/narzedzia-integratora wejsc=7 sesji=5 -> 
+200 /jak-zbudowana wejsc=7 sesji=6 -> 
+200 /audyt-poczty wejsc=7 sesji=7 -> 
+200 /audyt-kurierski wejsc=7 sesji=7 -> 
+200 /wdrozenie-n8n-cena wejsc=6 sesji=6 -> 
+200 /strefa-wiedzy/integracja-z-kurierami wejsc=6 sesji=6 -> 
+200 /strefa-wiedzy/agent-ai-a-chatbot-roznice wejsc=6 sesji=6 -> 
+200 /nabory-dotacji-oze wejsc=6 sesji=6 -> 
+200 /koszt-recznej-obslugi-leadow wejsc=6 sesji=6 -> 
+200 /strefa-wiedzy/oznaczenia-jpk-ksef wejsc=5 sesji=5 -> 
+200 /strefa-wiedzy/numer-ksef-w-przelewie wejsc=5 sesji=5 -> 
+200 /strefa-wiedzy/nearshore-offshore-onshore wejsc=5 sesji=4 -> 
+200 /strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef wejsc=5 sesji=5 -> 
+200 /strefa-wiedzy/kategoria/poradniki-wspolpraca-it wejsc=5 sesji=5 -> 
+200 /strefa-wiedzy/gutschrift-ksef wejsc=5 sesji=4 -> 
+200 /strefa-wiedzy/automatyzacja-obiegu-dokumentow wejsc=5 sesji=5 -> 
+200 /polityka-prywatnosci wejsc=5 sesji=4 -> 
+200 /ksef-integracja wejsc=5 sesji=5 -> 
+200 /demo/rezerwacje-opieka-zwierzat wejsc=5 sesji=3 -> 
+200 /crm-dla-posrednikow-kredytowych wejsc=5 sesji=5 -> 
+200 /wlasnosc-domeny wejsc=4 sesji=4 -> 
+200 /strefa-wiedzy/maly-zus-plus-kiedy-sie-oplaca wejsc=4 sesji=4 -> 
+200 /strefa-wiedzy/kategoria/jdg-i-podatki wejsc=4 sesji=4 -> 
+200 /strefa-wiedzy/bledy-w-rejestrze-obiektow-hotelarskich wejsc=4 sesji=4 -> 
+200 /strefa-wiedzy wejsc=4 sesji=2 -> 
+200 /spf-dkim-dmarc wejsc=4 sesji=4 -> 
+200 /porownanie wejsc=4 sesji=4 -> 
+200 /paragon-do-arkusza wejsc=4 sesji=4 -> 
+200 /narzedzia/generator-dokumentow wejsc=4 sesji=4 -> 
+200 /mapa-strony wejsc=4 sesji=1 -> 
+200 /audyt-sklepu wejsc=4 sesji=4 -> 
+200 /alert-wycieku-hasel wejsc=4 sesji=4 -> 
+200 /zamowienia-publiczne-bzp wejsc=3 sesji=3 -> 
+200 /tansze-automatyzacje wejsc=3 sesji=3 -> 
+200 /strefa-wiedzy/zapier-vs-make wejsc=3 sesji=3 -> 
+200 /strefa-wiedzy/zapier-make-n8n-porownanie wejsc=3 sesji=3 -> 
+200 /strefa-wiedzy/wizytowka-google-i-google-ads wejsc=3 sesji=3 -> 
+200 /strefa-wiedzy/synchronizacja-stanow-magazynowych wejsc=3 sesji=3 -> 
+
+== Linki wewnętrzne w repo do adresów z redirectem (next.config.ts) ==
+/crm (307 -> /wlasny-crm): app/narzedzia/generator-dokumentow/page.tsx:63 (href), components/PasekAkcji.tsx:14 (do sprawdzenia, czy to link czy lista ścieżek)
+/cennik (301 -> /produkty): components/HeaderKlient.tsx:356 (tylko fallback)
+/hajs (307 z utm) i /wizytowka (302 z utm): celowe, linki partnerskie, nie ruszać
+== Wniosek ==
+70 adresów z ogona wizyt 7 dni (pozycje 11-80): 70 x 200, zero 404 i 5xx. Do Z12: 1-2 linki na /crm (jeden 307), /cennik tylko fallback.

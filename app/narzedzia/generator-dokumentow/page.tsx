@@ -60,7 +60,7 @@ export default function Page() {
         {
           przed: "Umowy z klientami wymagają też porządku w danych. Zobacz, ",
           kotwica: "jak CRM trzyma historię współpracy",
-          href: "/crm",
+          href: "/wlasny-crm",
           po: ".",
         },
         {
