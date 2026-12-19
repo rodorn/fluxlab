@@ -15452,3 +15452,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 258db643, curl https://fluxlab.pl/llms.txt zawiera wszystkie 5 adresów. Build lokalny pominięty (zmiana tylko w pliku tekstowym, lokalny build zepsuty), Vercel wdrożył.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z10 i dalej wg planu.
+
+## 2026-12-19 20:50
+**Kanał:** dystrybucja i usuwanie przeszkód (zadania planu Z10, Z11, Z12).
+**Co zrobione:** sprawdzono posty i 404 z logu wizyt, a w generatorze dokumentów link wewnętrzny z przekierowania `/crm` (307) zamieniono na `/wlasny-crm`.
+**Ruch:** ostatnia doba 908 odsłon, 429 osób (43% poniżej średniej 1589); tydzień 10800 odsłon, 3897 osób. YouTube 5 sesji w dobie (37 w tydzień), Threads 1 (9), LinkedIn 0 (1), X 0. Lejek 7 dni: 10 rozpoczęło formularz, 0 wysłało.
+**Dowód:** Z10: rolka FB https://www.facebook.com/reel/1854336492435152/ wyszła 18.12 19:00 z linkiem utm, ale 0 sesji z Facebooka z tą kampanią (na FB tylko serie podglądów linków). Z11: `cykl/z11-kody-2026-12-19.txt`, 70 adresów z ogona wizyt, wszystkie 200. Z12: commit eb299273, produkcja ma `href="/wlasny-crm"`, IndexNow wysłany. Lokalny build nadal pada (symlink node_modules), sprawdzono produkcję po wdrożeniu Vercela.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 (przejścia po zmianie Z3), Z14, Z17 (od 20.12 02:40), Z18 (od 20.12 05:40).
