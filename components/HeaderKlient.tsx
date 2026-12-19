@@ -234,7 +234,7 @@ export default function HeaderKlient({
             className="flex items-center gap-2 rounded-lg border border-gray-200 px-2.5 py-1.5 text-gray-500 transition-colors hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:border-white/10 dark:text-gray-400 dark:hover:text-white"
           >
             {IKONA_LUPY}
-            <span className="text-sm">Szukaj</span>
+            <span className="hidden text-sm min-[1440px]:inline">Szukaj</span>
             <kbd className="hidden rounded border border-gray-300 px-1 text-[11px] font-sans min-[1760px]:inline dark:border-white/20">Ctrl K</kbd>
           </button>
           <ThemeToggle />
