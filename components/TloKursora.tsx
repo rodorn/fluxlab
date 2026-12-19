@@ -135,8 +135,13 @@ export default function TloKursora() {
       }
     };
 
+    let odczyt = 0;
     const rysuj = (t: number) => {
       klatka = 0;
+      if (t - odczyt > 120) {
+        czytajKolory();
+        odczyt = t;
+      }
       mysz.cx += (mysz.x - mysz.cx) * 0.22;
       mysz.cy += (mysz.y - mysz.cy) * 0.22;
       const ox = Math.round(mysz.cx - R);
