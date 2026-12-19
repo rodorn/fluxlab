@@ -1,0 +1,6 @@
+Z16, odczyt GSC 2026-12-20 00:50 (sc-domain:fluxlab.pl)
+Mapy witryn: https://fluxlab.pl/sitemap.xml, przesłano 22.11.2026, ostatni odczyt 19.12.2026, stan Sukces, wykryte strony 358 (cel z 18.12: ok. 363), filmy 0.
+Indeksowanie stron: ostatnia aktualizacja raportu nadal 14.12.2026, więc indeksu nie da się ocenić po zmianach z 18-19.12.
+Zindeksowano 288 (14.12: 288), nie zindeksowano 449 (14.12: 449), bez zmian.
+Przyczyny (8): alternatywna strona z kanonicznym 95; przekierowanie 74; 404 14; noindex 3; robots.txt 1; zeskanowana, niezindeksowana 177; wykryta, niezindeksowana 81; inny błąd 4xx 4 (weryfikacja rozpoczęta). Suma 449.
+Wniosek: mapa odczytana wczoraj (358 adresów), raport indeksu stoi w miejscu od 6 dni; ocena w kolejnym odczycie po aktualizacji.

@@ -15468,3 +15468,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** Z13: przed Z3 135 sesji Google na biała-lista (12 widzi narzędzie, 2 przechodzą dalej), po Z3 0 sesji Google, więc brak wniosku, powtórzenie w Z18. Z14: cykl/z14-narzedzia-2026-12-19.txt. Z15: commit fdb9798b, zrzut z telefonu odczytany (pole i przycisk nad zgięciem). Lokalny build zepsuty, spojnosc ma stare ostrzeżenia, buduje Vercel; komponent jest też na /sprawdz-kontrahenta.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (od 22:40, GSC), Z17 (od 20.12 02:40), Z18 (od 20.12 05:40; liczby uruchomień /sprawdzenie-nip i powtórka Z13).
+
+## 2026-12-20 00:52
+**Kanał:** pomiar indeksu (zadanie planu Z16, GSC).
+**Co zrobione:** Z16: odczyt Map witryn i raportu Indeksowanie stron w GSC, zapis liczb w pliku. Mapa odczytana 19.12, 358 adresów (cel ok. 363); raport indeksu nadal z 14.12 (288 zindeksowanych, 449 nie, bez zmian), więc indeksu po zmianach nie da się ocenić.
+**Ruch:** ostatnia doba 874 odsłony, 406 osób (45% poniżej średniej 1591); tydzień 10794 odsłony, 3878 osób. Źródła doby: b2b-email 480, facebook 68, google 50, b2b 17, youtube 8.
+**Dowód:** cykl/z16-indeks-2026-12-19.txt; przyczyny niezindeksowania: kanoniczna 95, przekierowanie 74, 404 14, noindex 3, robots 1, zeskanowana 177, wykryta 81, 4xx 4.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 (od 20.12 02:40), Z18 (od 20.12 05:40); ponowny odczyt indeksu, gdy data aktualizacji raportu przekroczy 14.12.
