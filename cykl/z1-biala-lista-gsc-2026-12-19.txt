@@ -1,0 +1,7 @@
+GSC 19.12.2026 08:55, strona /strefa-wiedzy/biala-lista-vat-nowe-api (dane do 17.12)
+7 dni (11-17.12): 97 klik, 2,91 tys. wyśw., CTR 3,3%, poz. 3,9
+28 dni (20.11-17.12): 128 klik, 3,8 tys. wyśw., CTR 3,4%, poz. 4,0
+Wykres dzienny kliknięć/wyświetleń: 11.12 4/67; 12.12 0/15; 13.12 1/23; 14.12 34/921; 15.12 42/1042; 16.12 12/548; 17.12 4/293
+Top 10 zapytań 7 dni (klik/wyśw./poz.): wl api mf gov pl 1/121/5,6; biała lista vat api 1/26/7,7; asseco 1/2/1,0; biała lista 1/1/1,0; wl-api.mf.gov.pl 0/106/6,0; biała lista api 0/11/8,8; mf api 0/7/5,7; biala lista api 0/6/8,2; api biała lista 0/6/10,5; plik płaski biała lista 0/5/9,8 (62 zapytań łącznie)
+Top 10 zapytań 28 dni: wl api mf gov pl 1/127/7,0; biała lista vat api 1/42/7,2; asseco 1/2/1,0; biała lista 1/1/1,0; wl-api.mf.gov.pl 0/106/6,0; biała lista api 0/15/9,2; mf api 0/11/6,5; api biała lista 0/9/10,1; api wykazu podatników vat 0/8/8,5; wykaz podatników vat api 0/6/3,8
+WNIOSEK: widoczne zapytania dają łącznie 4 z 97 kliknięć, więc ok. 93 kliknięcia to zapytania anonimowe GSC; wszystkie ujawnione dotyczą API Białej Listy (host wl-api.mf.gov.pl, "biała lista vat api"), a 14-15.12 (76 klik) to skok po zmianie hosta/awarii API, od 16.12 spada (12, 4), więc to ruch na świeży komunikat techniczny, nie stały popyt na narzędzie.

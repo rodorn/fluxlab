@@ -1,0 +1,6 @@
+Sesje Google (bez kampanii) na /strefa-wiedzy/biala-lista-vat-nowe-api, 12-19.12.2026, bez botów (pomiar-kanalow.py): 121 sesji; 149 odsłon desktop, 8 telefon.
+odslona 121 | aktywny_10s 106 | aktywny_30s 78 | przewiniecie_25 95 | przewiniecie_50 46 | przewiniecie_75 12 | wyjscie_30s 57 | wyjscie_0s 14 | widok_narzedzia 9 | narzedzie_start 0 | dotyk_pola 1 | zgoda_tak 20 | zgoda_nie 8
+Przejścia na /sprawdz-kontrahenta: 2 sesje (1,7%); na /strefa-wiedzy/numer-ksef-w-przelewie: 1.
+Rozkład: do pola NIP dociera 9 z 121 sesji (7%, widok_narzedzia), rusza je 0 (narzedzie_start) lub 1 (dotyk_pola); czyta dobrze: 78 sesji zostaje 30 s, więc to ludzie czytający, nie odbicia.
+Pierwszy ekran na telefonie (390 px): nawigacja, okruszki, przycisk "Streść w 3 punktach", etykieta, nagłówek 4 linie, początek leadu (4 linie); po 15 s dolny pasek cookies zasłania dół ekranu. Pole NIP i przycisk "Sprawdź" zaczynają się pod linią zgięcia (ok. 690 px) i na pierwszym ekranie są częściowo przykryte paskiem cookies; "W artykule" zaczyna się dopiero ok. 800 px.
+Wniosek dla Z3: narzędzie jest za leadem, a 59% czytających (przewiniecie_25) dociera tylko do 1/4 strony; 12 do 3/4. Pole NIP trzeba podnieść w okolicę zgięcia (przed "W artykule") albo skrócić lead.

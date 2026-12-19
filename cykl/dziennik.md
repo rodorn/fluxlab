@@ -15444,3 +15444,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z8-bing-2026-12-19.txt, w Bing 18 wpisów „Today at 18:44”. AI Performance: 734 cytowań od 7.10 (okno 3M); liczby 7-dniowej nie odczytano.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16 (22:40) pomiar indeksu; kolejne zadania wg planu po ich godzinach.
+
+## 2026-12-19 18:52
+**Kanał:** widoczność w asystentach AI, wykonanie planu ruchu (Z9).
+**Co zrobione:** w /llms.txt brakowało białej listy VAT (nowe API) i kalkulatora ZUS; dopisana jedna linia z jednozdaniowymi odpowiedziami, pozostałe trzy adresy już były.
+**Ruch:** bez nowego pomiaru od 18:46 (882 odsłony, 431 osób/24 h).
+**Dowód:** commit 258db643, curl https://fluxlab.pl/llms.txt zawiera wszystkie 5 adresów. Build lokalny pominięty (zmiana tylko w pliku tekstowym, lokalny build zepsuty), Vercel wdrożył.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10 i dalej wg planu.
