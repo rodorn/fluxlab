@@ -15373,3 +15373,17 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** `cykl/plan-ruchu.md`, linia 31.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 od 06:40.
+
+## Strategia dobowa 2026-12-19
+
+**Wynik doby:** `pomiar-kanalow.py` 24 h: 91 ludzi (bez odsyłacza 53, Google 18, b2b 11, Facebook 5, Bing 2, YouTube 3); 7 dni: 742. `raport_ruchu.py`: 1536 odsłon / 664 osoby, tydzień 11170 / 3997. GSC 7 dni (11-17.12): 134 kliknięcia, 6,34 tys. wyświetleń, CTR 2,1%, poz. 10; strona biala-lista-vat-nowe-api daje 97 z 134 kliknięć (2909 wyśw.). Indeks 288 / 449 bez zmian (aktualizacja GSC 14.12). Lejek 7 dni: 3997 sesji → 10 form_start → 0 zapytań; narzędzia 3 uruchomienia w dobie. Zoho: 0 odpowiedzi na outreach. Plan 18.12: 16 z 16 wykonanych.
+
+**Plan:** 18 zadań (Z1-Z18, sobota 07:40 do niedzieli 05:40), bez outreachu. Oś: jedyna strona z ruchem z Google (biała lista VAT) i jej przejście do narzędzia, strony z wyświetleniami bez kliknięć, indeksowanie, Bing/llms.txt, kontrola 404/redirectów, tarcie w narzędziach.
+
+**Trzy najważniejsze zadania na dziś:** Z1-Z3 (biała lista VAT: zapytania, zachowanie sesji Google, jedna zmiana układu), bo 72% kliknięć z Google trafia na jedną stronę i 0 z niej przechodzi do narzędzia.
+
+**Dla Pawła:**
+- Lead agtom.com.pl (tomek@agtom.com.pl, audyt strony, 14.12 16:44) bez odpowiedzi ok. 110 h: odpisać w Zoho, 5 min. Jedyna firmowa konwersja lejka w tygodniu.
+- Decyzja bez pilności: czy kiedykolwiek wznawiać outreach mailowy (73 maile, 0 odpowiedzi; wstrzymany od 19.11); plan zakłada, że nie.
+
+**Kanały (doba / 7 dni):** Google 18 / 174, google-ads 0 / 72 (ruch zatrzymany od 18.12), b2b 11 / 58, Facebook 5 / 39, Bing 2 / 17, YouTube 3 / 12, Threads 0 / 3, LinkedIn 0 / 3, X 0 / 0 (wyłączony w planie).
