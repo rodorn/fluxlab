@@ -272,7 +272,7 @@ export default function FormularzKrotki({
           inputMode={telefon ? "tel" : "email"}
           required
           autoComplete={telefon ? "tel" : "email"}
-          placeholder={telefon ? "Telefon *" : "Telefon albo e-mail *"}
+          placeholder={telefon ? "Telefon, np. 600 100 200 *" : "E-mail, np. jan@firma.pl *"}
           className={pole}
         />
         {bladKontakt && (
