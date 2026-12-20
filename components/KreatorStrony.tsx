@@ -636,6 +636,7 @@ export default function KreatorStrony() {
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
         @keyframes kreator-z{0%,30%{opacity:0;transform:translateY(18px) scale(.96)}38%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
         .kreator-ramka{container-type:inline-size}
+        .dark .kreator-cien{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 50px 140px -30px var(--kreator-glow),0 0 90px -20px var(--kreator-glow)}
         @container (min-width:600px){.kreator-vt{display:none}}
         @container (max-width:599.98px){.kreator-vk{display:none}}
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
@@ -750,7 +751,14 @@ export default function KreatorStrony() {
           }}
         />
         <div
-          className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/15 dark:shadow-[0_0_0_1px_rgba(255,255,255,0.06),0_60px_160px_-40px_var(--kreator-glow)]"
+          aria-hidden
+          className="pointer-events-none absolute -inset-x-16 -inset-y-10 -z-10 hidden rounded-[3rem] blur-3xl transition-colors duration-700 dark:block"
+          style={{
+            background: `radial-gradient(55% 50% at 50% 55%, ${akcent}70, transparent 72%)`,
+          }}
+        />
+        <div
+          className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/15 kreator-cien"
           style={{ ["--kreator-glow" as string]: `${akcent}cc` }}
         >
           <div className="flex items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-white/10 dark:bg-[#1b1b22]">
