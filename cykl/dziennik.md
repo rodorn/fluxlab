@@ -15476,3 +15476,12 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z16-indeks-2026-12-19.txt; przyczyny niezindeksowania: kanoniczna 95, przekierowanie 74, 404 14, noindex 3, robots 1, zeskanowana 177, wykryta 81, 4xx 4.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 (od 20.12 02:40), Z18 (od 20.12 05:40); ponowny odczyt indeksu, gdy data aktualizacji raportu przekroczy 14.12.
+
+## 2026-12-20 02:55
+**Kanał:** pomiar (Z17 planu, GSC, KSeF/narzędzia).
+**Co zrobione:** Z17: odczyt dzień po dniu skuteczności 11-18.12 dla dwóch stron i dwóch zapytań; nic nie zmieniano.
+**Ruch:** ostatnia doba wg raportu z 00:52: 874 odsłony, 406 osób; b2b-email 480, facebook 68, google 50.
+**Dowód:** cykl/z17-gsc-2026-12-20.txt. Biała lista VAT 18.12: 5 klik, 154 wyśw., CTR 3,2%, poz. 4,9 (średnia 11-17.12: 13,9 klik, 415,6 wyśw., CTR 3,3%; wyśw. spadają po piku 14-15.12, CTR bez zmiany). Kalkulator ZUS 18.12: 2 klik, 73 wyśw., poz. 6,9 (średnia 0,43 klik, 32,9 wyśw., poz. ok. 10,3). „kalkulator mały zus plus 2027” 18.12: 2 klik, 20 wyśw., poz. 2,2 (wcześniej 7,6-9,3). „wl api mf gov pl” 18.12: 0/10, poz. 7,7.
+**Kierunek (nie wniosek, jeden dzień po zmianie):** kalkulator ZUS po zmianie 18.12 ok. 20:00 ma lepszą pozycję i więcej kliknięć, ale część dnia to jeszcze stary title; biała lista nie pokazuje wzrostu CTR po zmianie title (3,2% vs 3,3%). Pełna ocena 21.12.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 (od 20.12 05:40).
