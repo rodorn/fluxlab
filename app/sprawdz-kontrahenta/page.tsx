@@ -71,6 +71,20 @@ const pricing = [
       "raport PDF z 17 źródeł i uzasadnieniem każdej flagi",
     ],
     featured: true,
+    przycisk: "Kup pełny raport za 19 zł",
+  },
+  {
+    name: "Monitoring",
+    price: "29 zł/mies.",
+    href: "/monitoring-kontrahentow",
+    desc: "Dla stałych kontrahentów: sprawdzamy ich za Ciebie codziennie.",
+    features: [
+      "do 50 NIP-ów",
+      "status VAT i rachunki w wykazie MF codziennie",
+      "mail tylko wtedy, gdy coś się zmieni",
+    ],
+    featured: false,
+    przycisk: "Włącz monitoring",
   },
 ];
 
@@ -144,7 +158,7 @@ export default function SprawdzKontrahentaPage() {
 
           <div className="mt-16">
             <h2 className="h2-sekcji">Cennik</h2>
-            <div className="mt-8 grid gap-6 md:grid-cols-2 items-stretch">
+            <div className="mt-8 grid gap-6 md:grid-cols-3 items-stretch">
               {pricing.map((t) => (
                 <div
                   key={t.name}
@@ -193,7 +207,7 @@ export default function SprawdzKontrahentaPage() {
                     href={"href" in t ? t.href : "#zamow"}
                     className="btn-primary mt-6 w-full text-center"
                   >
-                    {"href" in t ? "Kup pełny raport za 19 zł" : "Zamawiam " + t.name.toLowerCase()}
+                    {"przycisk" in t ? t.przycisk : "Zamawiam " + t.name.toLowerCase()}
                   </a>
                 </div>
               ))}
