@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 /** Jedna linia przez całą stronę główną. Zaczyna się na końcu rysunku w hero,
  *  przechodzi marginesami i przecina oś w każdym punkcie [data-nic], na zmianę
@@ -348,6 +349,145 @@ export default function Nic() {
       kolo.classList.add("nic__wezel--blysk");
     }
 
+    // Kliknięcie koralika: wybuch iskier i fala, a z jego miejsca dwa impulsy
+    // światła biegną po nici. Ten w przód dorysowuje nić do samego formularza
+    // i zapala po drodze węzły, ten w tył przebiega już narysowaną część.
+    let impuls = 0;
+    const SMUGA = 140;
+    const impulsy = [...svg.querySelectorAll<SVGPathElement>(".nic__impuls")];
+    const kometa = main.querySelector<HTMLElement>(".nic__kometa")!;
+
+    function iskry(x: number, y: number) {
+      const BOK = 560;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const cv = document.createElement("canvas");
+      cv.className = "nic__iskry";
+      cv.width = cv.height = BOK * dpr;
+      cv.style.transform = `translate(${x - BOK / 2}px,${y - BOK / 2}px)`;
+      main!.appendChild(cv);
+      for (let i = 0; i < 2; i++) {
+        const f = document.createElement("span");
+        f.className = "nic__fala-klik";
+        f.style.transform = `translate(${x}px,${y}px)`;
+        f.style.animationDelay = `${i * 0.14}s`;
+        main!.appendChild(f);
+        f.addEventListener("animationend", () => f.remove());
+      }
+      const ctx = cv.getContext("2d")!;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const kolor = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "79 70 229";
+      const czastki = Array.from({ length: 64 }, (_, i) => {
+        const a = (i / 64) * Math.PI * 2 + Math.random() * 0.4;
+        const v = 2.5 + Math.random() * 8;
+        return {
+          x: BOK / 2,
+          y: BOK / 2,
+          vx: Math.cos(a) * v,
+          vy: Math.sin(a) * v,
+          zycie: 0,
+          koniec: 45 + Math.random() * 45,
+          biala: Math.random() < 0.35,
+          g: 1 + Math.random() * 1.6,
+        };
+      });
+      let klatka = 0;
+      const krokIskier = () => {
+        klatka++;
+        ctx.clearRect(0, 0, BOK, BOK);
+        ctx.globalCompositeOperation = "lighter";
+        if (klatka < 18) {
+          const b = 1 - klatka / 18;
+          const g = ctx.createRadialGradient(BOK / 2, BOK / 2, 0, BOK / 2, BOK / 2, 30 + klatka * 7);
+          g.addColorStop(0, `rgb(255 255 255 / ${0.9 * b})`);
+          g.addColorStop(0.3, `rgb(${kolor} / ${0.6 * b})`);
+          g.addColorStop(1, `rgb(${kolor} / 0)`);
+          ctx.fillStyle = g;
+          ctx.fillRect(0, 0, BOK, BOK);
+        }
+        let zywe = 0;
+        for (const c of czastki) {
+          if (c.zycie > c.koniec) continue;
+          zywe++;
+          const px = c.x;
+          const py = c.y;
+          c.vx *= 0.94;
+          c.vy = c.vy * 0.94 + 0.06;
+          c.x += c.vx;
+          c.y += c.vy;
+          c.zycie++;
+          const al = 1 - c.zycie / c.koniec;
+          ctx.strokeStyle = c.biala ? `rgb(255 255 255 / ${al})` : `rgb(${kolor} / ${al})`;
+          ctx.lineWidth = c.g * al + 0.4;
+          ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.moveTo(px - c.vx * 1.5, py - c.vy * 1.5);
+          ctx.lineTo(c.x, c.y);
+          ctx.stroke();
+        }
+        if (zywe || klatka < 18) requestAnimationFrame(krokIskier);
+        else cv.remove();
+      };
+      requestAnimationFrame(krokIskier);
+    }
+
+    function wybuch() {
+      if (bezRuchu || !punkty.length) return;
+      zglosZdarzenie("klik_koralik");
+      const i = Math.floor(poz);
+      iskry(punkty[i * 2], punkty[i * 2 + 1]);
+      koralik.classList.remove("nic__koralik--klik");
+      void koralik.offsetWidth;
+      koralik.classList.add("nic__koralik--klik");
+      const d = linia.getAttribute("d") || "";
+      impulsy.forEach((p) => p.setAttribute("d", d));
+      const ostatni = punkty.length / 2 - 1;
+      const od = Math.max(poz, koniecHero);
+      const wstecz = od - koniecHero;
+      const czasPrzod = Math.min(2600, Math.max(900, (ostatni - od) * KROK * 0.55));
+      const czasTyl = Math.min(1600, Math.max(500, wstecz * KROK * 0.55));
+      const t0 = performance.now();
+      let przod = od;
+      let tyl = od;
+      cancelAnimationFrame(impuls);
+      svg!.classList.add("nic--impuls");
+      kometa.classList.add("nic__kometa--jest");
+      const gladko = (u: number) => (u < 0.5 ? 4 * u * u * u : 1 - (-2 * u + 2) ** 3 / 2);
+      const smuga = (p: SVGPathElement, glowa: number, kierunek: 1 | -1, zgasla: number) => {
+        const dl = (glowa - koniecHero) * KROK;
+        p.style.strokeDasharray = `${SMUGA} 1000000`;
+        p.style.strokeDashoffset = String(kierunek > 0 ? -(dl - SMUGA) : -dl);
+        p.style.opacity = String(zgasla);
+      };
+      const klatka = (teraz: number) => {
+        const up = Math.min(1, (teraz - t0) / czasPrzod);
+        const ut = Math.min(1, (teraz - t0) / czasTyl);
+        const nowyPrzod = od + (ostatni - od) * gladko(up);
+        const nowyTyl = od - wstecz * gladko(ut);
+        indeksyWezlow.forEach((k, n) => {
+          if (!wezly[n]) return;
+          if ((k > przod && k <= nowyPrzod) || (k < tyl && k >= nowyTyl)) blysk(wezly[n].kolo);
+        });
+        przod = nowyPrzod;
+        tyl = nowyTyl;
+        if (przod > zasieg) zasieg = przod;
+        rysuj();
+        const j = Math.floor(przod);
+        kometa.style.transform = `translate(${punkty[j * 2]}px,${punkty[j * 2 + 1]}px)`;
+        kometa.style.opacity = String(up < 1 ? 1 : 0);
+        smuga(impulsy[0], przod, 1, up < 1 ? 1 : 0);
+        smuga(impulsy[1], przod, 1, up < 1 ? 1 : 0);
+        smuga(impulsy[2], tyl, -1, ut < 1 ? 1 : 0);
+        smuga(impulsy[3], tyl, -1, ut < 1 ? 1 : 0);
+        if (up < 1 || ut < 1) impuls = requestAnimationFrame(klatka);
+        else {
+          impuls = 0;
+          svg!.classList.remove("nic--impuls");
+          kometa.classList.remove("nic__kometa--jest");
+        }
+      };
+      impuls = requestAnimationFrame(klatka);
+    }
+
     function rysuj() {
       const dl = Math.max(0, Math.round((zasieg - koniecHero) * KROK));
       if (dl === narysowane) return;
@@ -463,8 +603,11 @@ export default function Nic() {
     if (animacjaHero) animacjaHero.finished.then(ruszaj, ruszaj);
     else start = window.setTimeout(ruszaj, Math.max(0, START - performance.now()));
     window.addEventListener("scroll", przewijanie, { passive: true });
+    koralik.addEventListener("click", wybuch);
     return () => {
       odpiety = true;
+      koralik.removeEventListener("click", wybuch);
+      cancelAnimationFrame(impuls);
       clearTimeout(start);
       window.removeEventListener("scroll", przewijanie);
       cancelAnimationFrame(ruch);
@@ -491,6 +634,10 @@ export default function Nic() {
         <path className="nic__jasna" fill="none" clipPath="url(#nic-okno)" />
         <path className="nic__szew" fill="none" />
         <path className="nic__szew" fill="none" />
+        <path className="nic__impuls nic__impuls--poswiata" fill="none" />
+        <path className="nic__impuls" fill="none" />
+        <path className="nic__impuls nic__impuls--poswiata" fill="none" />
+        <path className="nic__impuls" fill="none" />
         <g className="nic__wezly" />
         <g className="nic__supel">
           <circle className="nic__fala" r="6" />
@@ -502,7 +649,8 @@ export default function Nic() {
           <path className="nic__ptaszek" d="M-4.5 0.5L-1.5 3.5L4.5 -3" pathLength={1} />
         </g>
       </svg>
-      <span aria-hidden="true" className="nic__koralik" />
+      <span aria-hidden="true" className="nic__koralik" title="Kliknij" />
+      <span aria-hidden="true" className="nic__kometa" />
       <span aria-hidden="true" className="nic__koralik nic__koralik--szew" />
       <span aria-hidden="true" className="nic__koralik nic__koralik--szew" />
     </>
