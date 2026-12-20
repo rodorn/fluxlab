@@ -618,7 +618,7 @@ export default function StronaGlowna({
               <h2 className="text-balance text-4xl font-bold tracking-tighter lg:text-5xl">
                 <PisanyTekst
                   id="handlowiec"
-                  tekst="Powiemy, co zrobimy dla Twojej firmy"
+                  tekst="Zaproponujemy, co możemy zrobić dla Twojej firmy"
                 />
               </h2>
             </RevealOnScroll>
