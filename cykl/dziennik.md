@@ -15485,3 +15485,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Kierunek (nie wniosek, jeden dzień po zmianie):** kalkulator ZUS po zmianie 18.12 ok. 20:00 ma lepszą pozycję i więcej kliknięć, ale część dnia to jeszcze stary title; biała lista nie pokazuje wzrostu CTR po zmianie title (3,2% vs 3,3%). Pełna ocena 21.12.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z18 (od 20.12 05:40).
+
+## 2026-12-20 04:45
+**Kanał:** brak (plan).
+**Co zrobione:** nic nie dowieziono: czekam na Z18 o 05:40, jedyne otwarte zadanie planu.
+**Ruch:** pomiar-kanalow.py, 24 h: 71 sesji ludzi, 81 odsłon; bez odsyłacza 47, facebook 11, google 6, b2b 5. Wyjścia do grupy KSeF 0 (24 h i 7 dni). 7 dni: 736 ludzi.
+**Dowód:** cykl/plan-ruchu.md (Z18 z „nie wcześniej niż 20.12 05:40”).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 (od 20.12 05:40).
