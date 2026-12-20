@@ -632,7 +632,7 @@ export default function KreatorStrony() {
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
         .kreator-w1{animation-delay:.02s}.kreator-w2{animation-delay:.08s}.kreator-w3{animation-delay:.16s}.kreator-w4{animation-delay:.24s}.kreator-w5{animation-delay:.3s}
         .kreator-zapytanie{animation:kreator-z 6s cubic-bezier(.22,1,.36,1) .6s infinite both}
-        @keyframes kreator-f{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+        @keyframes kreator-f{from{opacity:.01;transform:scale(1.06)}to{opacity:1;transform:none}}
         .kreator-foto img{animation:kreator-f 1.1s cubic-bezier(.22,1,.36,1) both}
         .kreator-makieta *{transition:background-color .5s,color .5s,border-color .5s,box-shadow .5s}
         @keyframes kreator-k{50%{opacity:0}}
@@ -795,12 +795,33 @@ export default function KreatorStrony() {
           </div>
           <div
             ref={ramka}
-            className="relative w-full"
             style={{
               height: skala ? wys * skala : undefined,
-              aspectRatio: skala ? undefined : "960 / 560",
             }}
+            className={skala ? "relative w-full" : "relative aspect-[360/600] w-full sm:aspect-[960/560]"}
           >
+            {skala === 0 && (
+              <>
+                <script
+                  dangerouslySetInnerHTML={{
+                    __html:
+                      "(function(){var r=document.currentScript.parentElement,w=r.clientWidth;r.style.setProperty('--ks',String(w/(w<600?360:960)))})()",
+                  }}
+                />
+                <div
+                  className="absolute left-0 top-0 origin-top-left sm:hidden"
+                  style={{ width: SZER_TEL, height: WYS_TEL, transform: "scale(var(--ks,0.95))" }}
+                >
+                  <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
+                </div>
+                <div
+                  className="absolute left-0 top-0 hidden origin-top-left sm:block"
+                  style={{ width: SZER_KOMP, height: WYS_KOMP, transform: "scale(var(--ks,1))" }}
+                >
+                  <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={false} />
+                </div>
+              </>
+            )}
             {skala > 0 && !tel && podglTel && (
               <div
                 className="absolute inset-0 grid place-items-center"
