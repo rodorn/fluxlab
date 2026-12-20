@@ -535,8 +535,10 @@ export default function KreatorStrony() {
     const licz = () => {
       const w = el.clientWidth;
       const t = w < 600;
+      const k = w / (t ? SZER_TEL : SZER_KOMP);
+      el.style.setProperty("--ks", String(k));
       setTel(t);
-      setSkala(w / (t ? SZER_TEL : SZER_KOMP));
+      setSkala(k);
     };
     licz();
     const ro = new ResizeObserver(licz);
@@ -632,6 +634,9 @@ export default function KreatorStrony() {
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
         @keyframes kreator-z{0%,30%{opacity:0;transform:translateY(18px) scale(.96)}38%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
+        .kreator-ramka{container-type:inline-size}
+        @container (min-width:600px){.kreator-vt{display:none}}
+        @container (max-width:599.98px){.kreator-vk{display:none}}
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
         .kreator-w1{animation-delay:.02s}.kreator-w2{animation-delay:.08s}.kreator-w3{animation-delay:.16s}.kreator-w4{animation-delay:.24s}.kreator-w5{animation-delay:.3s}
         .kreator-zapytanie{animation:kreator-z 6s cubic-bezier(.22,1,.36,1) .6s infinite both}
@@ -801,30 +806,26 @@ export default function KreatorStrony() {
             style={{
               height: skala ? wys * skala : undefined,
             }}
-            className={skala ? "relative w-full" : "relative aspect-[360/600] w-full sm:aspect-[960/560]"}
+            className={`kreator-ramka relative w-full${skala ? "" : " aspect-[360/600] sm:aspect-[960/560]"}`}
           >
-            {skala === 0 && (
-              <>
-                <script
-                  dangerouslySetInnerHTML={{
-                    __html:
-                      "(function(){var r=document.currentScript.parentElement,w=r.clientWidth;r.style.setProperty('--ks',String(w/(w<600?360:960)))})()",
-                  }}
-                />
-                <div
-                  className="absolute left-0 top-0 origin-top-left sm:hidden"
-                  style={{ width: SZER_TEL, height: WYS_TEL, transform: "scale(var(--ks,0.95))" }}
-                >
-                  <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
-                </div>
-                <div
-                  className="absolute left-0 top-0 hidden origin-top-left sm:block"
-                  style={{ width: SZER_KOMP, height: WYS_KOMP, transform: "scale(var(--ks,1))" }}
-                >
-                  <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={false} />
-                </div>
-              </>
-            )}
+            <script
+              dangerouslySetInnerHTML={{
+                __html:
+                  "(function(){var r=document.currentScript.parentElement,w=r.clientWidth;r.style.setProperty('--ks',String(w/(w<600?360:960)))})()",
+              }}
+            />
+            <div
+              className="kreator-vt absolute left-0 top-0 origin-top-left"
+              style={{ width: SZER_TEL, height: WYS_TEL, transform: "scale(var(--ks,0.95))" }}
+            >
+              <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
+            </div>
+            <div
+              className="kreator-vk absolute left-0 top-0 origin-top-left"
+              style={{ width: SZER_KOMP, height: WYS_KOMP, transform: "scale(var(--ks,1))" }}
+            >
+              <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={false} />
+            </div>
             {skala > 0 && !tel && podglTel && (
               <div
                 className="absolute inset-0 grid place-items-center"
@@ -846,18 +847,6 @@ export default function KreatorStrony() {
                     </div>
                   );
                 })()}
-              </div>
-            )}
-            {skala > 0 && (tel || !podglTel) && (
-              <div
-                className="absolute left-0 top-0 origin-top-left"
-                style={{
-                  width: szer,
-                  height: wys,
-                  transform: `scale(${skala})`,
-                }}
-              >
-                <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={tel} />
               </div>
             )}
           </div>
