@@ -138,10 +138,6 @@ export default function LandingForm({
       zle(polaKontakt, "Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
-    if (!message) {
-      zle(polaOpis, "Napisz jednym zdaniem, czego potrzebujesz.");
-      return;
-    }
     setLoading(true);
     setErrorMsg(null);
     const data = {
@@ -298,13 +294,12 @@ export default function LandingForm({
 
         <div>
           <label htmlFor={`${formId}-message`} className={etykietaClass}>
-            Czego potrzebujesz? <span aria-hidden="true">*</span>
+            Czego potrzebujesz? <span className="font-normal opacity-70">(opcjonalnie)</span>
           </label>
           <textarea
             id={`${formId}-message`}
             name="message"
             rows={3}
-            required
             maxLength={1000}
             placeholder={
               opis?.placeholder ?? "Jedno zdanie, np. „strona dla firmy budowlanej”"

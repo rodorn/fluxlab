@@ -22,7 +22,7 @@ export default function FormularzKrotki({
   nip = false,
   samNumer = false,
   telefon,
-  opisOpcjonalny = false,
+  opisOpcjonalny = true,
   opcjeOpisu,
   kanal = false,
   bezTelefonu = false,
