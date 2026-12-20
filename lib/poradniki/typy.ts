@@ -37,4 +37,5 @@ export type Poradnik = {
   powiazane: { href: string; tytul: string }[];
   /** Wezwanie na końcu: do narzędzia lub usługi. */
   cta: { tytul: string; opis: string; href: string; przycisk: string };
+  oferta?: { tytul: string; tekst: string; href: string; przycisk: string };
 };

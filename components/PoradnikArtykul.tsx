@@ -6,6 +6,7 @@ import CTA from "@/components/CTA";
 import FaqSekcja from "@/components/FaqSekcja";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import RevealOnScroll from "@/components/RevealOnScroll";
+import RamkaOferty from "@/components/RamkaOferty";
 import IlustracjaPoradnika from "@/components/IlustracjaPoradnika";
 import { dataZmiany } from "@/lib/data-zmiany";
 import type { Poradnik, Sekcja } from "@/lib/poradniki/typy";
@@ -148,6 +149,7 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
           </nav>
 
           <article className="max-w-[44rem]">
+            {p.oferta && <RamkaOferty {...p.oferta} />}
             {p.sekcje.map((s) => (
               <RevealOnScroll key={s.h} as="section" className="mt-12 first:mt-0">
                 <h2 id={id(s.h)} className="scroll-mt-24 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">

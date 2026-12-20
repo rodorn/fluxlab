@@ -442,6 +442,12 @@ export const poradnikiStrony: Poradnik[] = [
       href: "/strony-www#cennik",
       przycisk: "Zobacz cennik i zamów",
     },
+    oferta: {
+      tytul: "Landing page na zamówienie od 490 zł netto",
+      tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Cena stała, bez wyceny.",
+      href: "/strony-www#cennik",
+      przycisk: "Zobacz cennik",
+    },
   },
   {
     slug: "domena-i-hosting-dla-firmy",
