@@ -9,6 +9,13 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
+      formularz={{
+        formId: "obsluga",
+        naglowek:
+          "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną",
+        opis: "Co chcesz zautomatyzować? Jedno zdanie *",
+        przycisk: "Wyślij, bezpłatna wycena",
+      }}
       kartaKoniec={{
         tytul: "Czat AI na Twoją stronę, 99 zł/mies. netto",
         tekst:
