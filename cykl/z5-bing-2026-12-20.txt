@@ -1,0 +1,6 @@
+Z5 Bing AI Performance 20.12.2026 (okres 3 M, widok 7 D niedostępny w tym widoku)
+Cytowania łącznie 772; ostatnie dni 65, 58, 70, 64, 38 (14-18.12), wcześniej 0-50.
+Grounding Queries: 1 zapytanie, "sprawdzenie nip firmy za darmo" (6 cytowań, 11,32%).
+Strony wg cytowań: biala-lista-vat-nowe-api 153; numer-ksef 63; ryczalt-czy-liniowy 62; faktura-zaliczkowa-ksef 53; faktura-wewnetrzna-ksef 44; sprawdzenie-nip 42; proforma-ksef 37; zaw-fa-ksef 31; jak-zautomatyzowac-raportowanie-w-firmie 24; jak-liczyc-zdrowotna-jdg 24.
+Odpowiedź dopiero pod pierwszym akapitem (do poprawy w Z6): jak-liczyc-zdrowotna-jdg (wstęp bez liczb), numer-ksef (wstęp opisuje narzędzie, nie numer).
+Pozostałe cytowane strony mają odpowiedź w pierwszym zdaniu.

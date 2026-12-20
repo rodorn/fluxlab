@@ -73,9 +73,9 @@ export default function SkladkaZdrowotnaJDGArticle() {
               Jak liczyć składkę zdrowotną w JDG w 2026
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Składka zdrowotna potrafi zmienić wynik porównania form
-              opodatkowania o kilka tysięcy złotych rocznie. Na skali, liniowym i
-              ryczałcie liczy się ją inaczej.
+              Na skali zdrowotna to 9% dochodu, na liniowym 4,9%, na
+              ryczałcie stała kwota zależna od przychodu. Minimum to 432,54 zł
+              miesięcznie.
             </p>
           </div>
         </section>
