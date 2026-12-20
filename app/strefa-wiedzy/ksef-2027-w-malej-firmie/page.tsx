@@ -9,6 +9,7 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
+      kwizKsef
       formularz={{
         formId: "ksef27",
         naglowek:

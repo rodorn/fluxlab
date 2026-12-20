@@ -3179,3 +3179,51 @@ h1 .szeryf-ciag + .szeryf-ciag {
     animation: none;
   }
 }
+
+/* Kwiz KSeF (components/KwizKsef.tsx) */
+.kwiz-poswiata {
+  position: absolute;
+  inset: -40% -20% auto auto;
+  width: 22rem;
+  height: 22rem;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgb(var(--accent) / 0.22), transparent 65%);
+  animation: kwiz-dryf 9s ease-in-out infinite alternate;
+}
+@keyframes kwiz-dryf {
+  to {
+    transform: translate(-3rem, 2rem) scale(1.15);
+  }
+}
+@keyframes kwiz-wejscie {
+  from {
+    opacity: 0.01;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.kwiz-wejscie {
+  animation: kwiz-wejscie 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.kwiz-punkt {
+  animation: kwiz-wejscie 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.kwiz-licznik {
+  animation: kwiz-wejscie 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+.kwiz-kropka {
+  animation: soft-pulse 2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .kwiz-poswiata,
+  .kwiz-wejscie,
+  .kwiz-punkt,
+  .kwiz-licznik,
+  .kwiz-kropka {
+    animation: none;
+  }
+}

@@ -8,6 +8,7 @@ import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import KwizKsef from "@/components/KwizKsef";
 import PoleNipKontrahenta from "@/components/PoleNipKontrahenta";
 import { dataZmiany } from "@/lib/data-zmiany";
 
@@ -67,9 +68,12 @@ export default function ArtykulWideo({
   formularz,
   kartaKoniec,
   poleNip,
+  kwizKsef,
 }: {
   d: ArtykulWideoDane;
   poleNip?: boolean;
+  /** Kwiz KSeF zamiast górnego formularza. */
+  kwizKsef?: boolean;
   formularz?: {
     formId: string;
     naglowek: string;
@@ -132,7 +136,8 @@ export default function ArtykulWideo({
               })}
             </p>
             {poleNip && <PoleNipKontrahenta />}
-            {formularz && (
+            {kwizKsef && <KwizKsef />}
+            {formularz && !kwizKsef && (
               <FormularzKrotki
                 formId={`gora_${formularz.formId}`}
                 zawsze
