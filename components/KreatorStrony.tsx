@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { useRouter } from "next/navigation";
 import { readUtm } from "@/lib/zrodlo";
 import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
@@ -324,7 +325,7 @@ function Makieta({
             key={foto}
             className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
           >
-            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" decoding="async" />
+            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
@@ -366,7 +367,7 @@ function Makieta({
             key={foto}
             className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
           >
-            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" decoding="async" />
+            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
@@ -433,6 +434,7 @@ function Makieta({
 }
 
 export default function KreatorStrony() {
+  preload("/kreator/zdrowie.webp", { as: "image", fetchPriority: "high" });
   const router = useRouter();
   const [nazwa, setNazwa] = useState(DEMO[0]);
   const [branza, setBranza] = useState(() => wykryj(DEMO[0]) ?? "inne");
@@ -630,7 +632,6 @@ export default function KreatorStrony() {
       data-poza-reklama=""
       className="animate-fade-up-1 mt-9 flex w-full max-w-5xl flex-col sm:block"
     >
-      <link rel="preload" as="image" href="/kreator/zdrowie.webp" fetchPriority="high" />
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
         @keyframes kreator-z{0%,30%{opacity:0;transform:translateY(18px) scale(.96)}38%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
