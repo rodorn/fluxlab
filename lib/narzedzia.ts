@@ -474,6 +474,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "lupa",
   },
   {
+    title: "Kalkulator odsetek ustawowych i handlowych",
+    description:
+      "Odsetki za opóźnienie dla kilku faktur naraz ze zmianami stóp NBP, rekompensata 40/70/100 EUR po kursie NBP i gotowa nota odsetkowa z danymi firm z NIP.",
+    href: "/narzedzia/kalkulator-odsetek",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator ZUS 2026 i 2027",
     description:
       "Składki społeczne i zdrowotna dla dużego ZUS, preferencyjnego, Małego ZUS Plus i ulgi na start, miesięcznie i rocznie. Każda stawka z linkiem do aktu.",
