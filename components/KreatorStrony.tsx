@@ -641,7 +641,7 @@ export default function KreatorStrony() {
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
         .kreator-w1{animation-delay:.02s}.kreator-w2{animation-delay:.08s}.kreator-w3{animation-delay:.16s}.kreator-w4{animation-delay:.24s}.kreator-w5{animation-delay:.3s}
         .kreator-zapytanie{animation:kreator-z 6s cubic-bezier(.22,1,.36,1) .6s infinite both}
-        @keyframes kreator-f{from{opacity:.01;transform:scale(1.06)}to{opacity:1;transform:none}}
+        @keyframes kreator-f{from{opacity:.01}to{opacity:1}}
         .kreator-foto img{animation:kreator-f 1.1s cubic-bezier(.22,1,.36,1) both}
         .kreator-makieta *{transition:background-color .5s,color .5s,border-color .5s,box-shadow .5s}
         @keyframes kreator-k{50%{opacity:0}}
