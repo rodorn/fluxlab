@@ -7,13 +7,13 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
 
 export const metadata: Metadata = {
-  title: "Automatyzacja follow-upów w CRM | Fluxlab",
+  title: "Automatyzacja follow-up w CRM: po 2, 5 i 10 dniach | Fluxlab",
   description:
-    "Follow-upy w CRM: przypomnienia sprzedażowe, sekwencje po etapach transakcji i eskalacje, które pilnują leadów zamiast handlowca.",
+    "Automatyczny follow-up w CRM: zadania po 2, 5 i 10 dniach z kontekstem rozmowy, eskalacja po 20 dniach. Pierwsza sekwencja działa w 5 do 10 dni.",
   openGraph: {
-    title: "Automatyzacja follow-upów w CRM | Fluxlab",
+    title: "Automatyzacja follow-up w CRM: po 2, 5 i 10 dniach | Fluxlab",
     description:
-      "Follow-upy w CRM: przypomnienia sprzedażowe, sekwencje po etapach transakcji i eskalacje, które pilnują leadów zamiast handlowca.",
+      "Automatyczny follow-up w CRM: zadania po 2, 5 i 10 dniach z kontekstem rozmowy, eskalacja po 20 dniach. Pierwsza sekwencja działa w 5 do 10 dni.",
     locale: "pl_PL",
     type: "website",
     images: [

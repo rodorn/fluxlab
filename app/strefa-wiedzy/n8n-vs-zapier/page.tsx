@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "n8n vs Zapier: ile kosztuje n8n i kiedy się opłaca | Fluxlab",
+  title: "Ile kosztuje n8n? Cennik 2026, porównanie z Zapier | Fluxlab",
   description:
-    "n8n vs Zapier: n8n na własnym serwerze od ok. 25 zł miesięcznie bez limitu wykonań, Zapier od 19,99 USD za 750 tasków. Kiedy self-hosting opłaca się firmie.",
+    "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
   openGraph: {
-    title: "n8n vs Zapier: ile kosztuje n8n i kiedy się opłaca | Fluxlab",
+    title: "Ile kosztuje n8n? Cennik 2026, porównanie z Zapier | Fluxlab",
     description:
-      "n8n vs Zapier: n8n na własnym serwerze od ok. 25 zł miesięcznie bez limitu wykonań, Zapier od 19,99 USD za 750 tasków. Kiedy self-hosting opłaca się firmie.",
+      "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -348,7 +348,7 @@ export default function N8nVsZapierArticle() {
             "@type": "Article",
             headline: "n8n vs Zapier, kiedy warto iść w self-hosting",
             description:
-              "n8n vs Zapier: n8n na własnym serwerze od ok. 25 zł miesięcznie bez limitu wykonań, Zapier od 19,99 USD za 750 tasków. Kiedy self-hosting opłaca się firmie.",
+              "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
             datePublished: "2026-04-19",
             dateModified: dataZmiany("/strefa-wiedzy/n8n-vs-zapier", "2026-04-19"),
             author: {

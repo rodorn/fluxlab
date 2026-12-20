@@ -3,9 +3,9 @@ import type { Poradnik } from "./typy";
 export const poradnikiIntegracje: Poradnik[] = [
   {
     slug: "webhook-co-to-jest",
-    tytul: "Webhook: co to jest i jak go skonfigurować krok po kroku",
+    tytul: "Webhook: co to jest? Przykład, test curl i HMAC",
     akcent: "Webhook",
-    opis: "Webhook to adres, na który aplikacja sama wysyła dane w chwili zdarzenia. Konfiguracja w 5 krokach, test przez curl, podpis HMAC i obsługa ponowień.",
+    opis: "Webhook to adres, na który aplikacja sama wysyła dane w chwili zdarzenia. Różnica webhook a API, konfiguracja w 5 krokach, test curl i podpis HMAC.",
     lead: "Webhook to adres URL w Twojej automatyzacji, na który inna aplikacja wysyła dane w momencie zdarzenia, na przykład nowego zamówienia. Dzięki temu nie musisz co kilka minut pytać o zmiany. Poniżej konfiguracja od zera, test i zabezpieczenie przed podszywaniem się.",
     klaster: "integracje",
     ilustracja: "polaczenia",

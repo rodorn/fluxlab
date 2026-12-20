@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Zapier vs Make vs n8n, wielkie porównanie 2026 | Fluxlab",
+  title: "n8n vs Make vs Zapier 2026: koszt przy 500 leadach | Fluxlab",
   description:
-    "Pełne porównanie Zapier, Make i n8n w 2026: pricing, integracje, krzywa nauki, skalowalność, compliance i koszt na różną skalę. Konkretne kryteria wyboru.",
+    "n8n czy Make czy Zapier? Przy 500 leadach miesięcznie: Make 9 USD, Zapier 19,99 USD, n8n 25 zł za serwer. Ceny 2026, limity i kiedy co wybrać.",
   openGraph: {
-    title: "Zapier vs Make vs n8n, wielkie porównanie 2026 | Fluxlab",
+    title: "n8n vs Make vs Zapier 2026: koszt przy 500 leadach | Fluxlab",
     description:
-      "Pełne porównanie Zapier, Make i n8n w 2026: pricing, integracje, krzywa nauki, skalowalność, compliance i koszt na różną skalę. Konkretne kryteria wyboru.",
+      "n8n czy Make czy Zapier? Przy 500 leadach miesięcznie: Make 9 USD, Zapier 19,99 USD, n8n 25 zł za serwer. Ceny 2026, limity i kiedy co wybrać.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -367,7 +367,7 @@ export default function ZapierMakeN8nPorownanieArticle() {
             "@type": "Article",
             headline: "Zapier vs Make vs n8n, wielkie porównanie 2026",
             description:
-              "Pełne porównanie Zapier, Make i n8n w 2026: pricing, integracje, krzywa nauki, skalowalność, compliance i koszt na różną skalę. Konkretne kryteria wyboru.",
+              "n8n czy Make czy Zapier? Przy 500 leadach miesięcznie: Make 9 USD, Zapier 19,99 USD, n8n 25 zł za serwer. Ceny 2026, limity i kiedy co wybrać.",
             datePublished: "2026-04-19",
             dateModified: dataZmiany(
               "/strefa-wiedzy/zapier-make-n8n-porownanie",
