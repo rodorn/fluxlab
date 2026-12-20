@@ -31,7 +31,7 @@ function zgodaMeta(): boolean {
   }
 }
 
-/** Piksel Meta w trybie zgody: ładuje się po pierwszym malowaniu z `consent revoke`
+/** Piksel Meta w trybie zgody: kolejka fbq od startu z `consent revoke`, skrypt po pierwszej interakcji
  *  (zdarzenia bez ciasteczek), a po „Akceptuj” w banerze z wersji obejmującej Meta
  *  (fluxlab_zgoda_meta, od 14.11.2026) przełącza się na `consent grant`. */
 export default function PikselMeta() {
@@ -39,11 +39,22 @@ export default function PikselMeta() {
   const [wlaczony, setWlaczony] = useState(false);
 
   useEffect(() => {
-    const sprawdz = () => {
-      if (window.fbq) {
-        window.fbq("consent", zgodaMeta() ? "grant" : "revoke");
-        return;
-      }
+    const ZDARZENIA = ["pointerdown", "touchstart", "scroll", "keydown"] as const;
+    let wstrzykniety = false;
+    const wstrzyknij = () => {
+      if (wstrzykniety) return;
+      wstrzykniety = true;
+      ZDARZENIA.forEach((z) => window.removeEventListener(z, wstrzyknij));
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = "https://connect.facebook.net/en_US/fbevents.js";
+      document.head.append(s);
+    };
+    const zgoda = () => {
+      window.fbq?.("consent", zgodaMeta() ? "grant" : "revoke");
+      wstrzyknij();
+    };
+    if (!window.fbq) {
       const f = function (...a: unknown[]) {
         if (f.callMethod) f.callMethod(...a);
         else f.queue.push(a);
@@ -54,19 +65,15 @@ export default function PikselMeta() {
       f.queue = [];
       window.fbq = f;
       window._fbq = f;
-      const s = document.createElement("script");
-      s.async = true;
-      s.src = "https://connect.facebook.net/en_US/fbevents.js";
-      document.head.append(s);
       f("consent", zgodaMeta() ? "grant" : "revoke");
       f("init", PIKSEL);
-      setWlaczony(true);
-    };
-    const zegar = setTimeout(sprawdz, 2500);
-    window.addEventListener("fluxlab-zgoda", sprawdz);
+    }
+    setWlaczony(true);
+    ZDARZENIA.forEach((z) => window.addEventListener(z, wstrzyknij, { passive: true, once: true }));
+    window.addEventListener("fluxlab-zgoda", zgoda);
     return () => {
-      clearTimeout(zegar);
-      window.removeEventListener("fluxlab-zgoda", sprawdz);
+      ZDARZENIA.forEach((z) => window.removeEventListener(z, wstrzyknij));
+      window.removeEventListener("fluxlab-zgoda", zgoda);
     };
   }, []);
 
