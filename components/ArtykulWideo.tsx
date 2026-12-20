@@ -90,7 +90,7 @@ export default function ArtykulWideo({
     przycisk?: string;
     kup?: string;
     demo?: string;
-    wczesnie?: boolean;
+    wczesnie?: boolean | number;
   };
 }) {
   const url = `https://fluxlab.pl${adres(d)}`;
@@ -274,7 +274,9 @@ export default function ArtykulWideo({
                   </section>
                   {ramka &&
                     i ===
-                      (ramka.wczesnie
+                      (typeof ramka.wczesnie === "number"
+                        ? ramka.wczesnie
+                        : ramka.wczesnie
                         ? 0
                         : Math.ceil(d.sekcje.length / 2) - 1) && (
                       <RamkaOferty {...{ ...ramka, wczesnie: undefined }} />
