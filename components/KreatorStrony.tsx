@@ -829,7 +829,7 @@ export default function KreatorStrony() {
             {skala > 0 && !tel && podglTel && (
               <div
                 className="absolute inset-0 grid place-items-center"
-                style={{ background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%)` }}
+                style={{ background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%), #f8fafc` }}
               >
                 {(() => {
                   const s2 = (WYS_KOMP * skala - 40) / (WYS_TEL + 24);
