@@ -397,7 +397,7 @@ export default function KwizKsef({ formId = "kwiz_ksef" }: { formId?: string }) 
               aria-label="Ustawcie mi KSeF"
               onSubmit={wyslij}
               noValidate
-              className="mt-5 grid gap-2.5 border-t border-gray-200 pt-4 sm:grid-cols-[1fr_auto] dark:border-white/10"
+              className="mt-5 flex flex-col gap-2.5 border-t border-gray-200 pt-4 dark:border-white/10"
             >
               <div
                 aria-hidden
@@ -436,11 +436,11 @@ export default function KwizKsef({ formId = "kwiz_ksef" }: { formId?: string }) 
                   </p>
                 )}
               </div>
-              <button type="submit" disabled={wysylka} className="btn-primary w-full sm:w-auto sm:px-7">
+              <button type="submit" disabled={wysylka} className="btn-primary w-full">
                 {wysylka ? "Wysyłam…" : "Ustawcie mi KSeF"}
               </button>
               {blad && (
-                <p role="alert" className="text-sm text-red-700 sm:col-span-2 dark:text-red-400">
+                <p role="alert" className="text-sm text-red-700 dark:text-red-400">
                   {blad}
                 </p>
               )}
