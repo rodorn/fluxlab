@@ -13,6 +13,8 @@ type Branza = {
   przycisk: string;
   kolor: string;
   zapytanie: [string, string];
+  widget: [string, [string, string, string]];
+  opisy: [string, string, string];
   slowa?: RegExp;
 };
 
@@ -25,6 +27,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Umów wizytę",
     kolor: "#0f766e",
     zapytanie: ["Anna", "Czy jest wolny termin w piątek po 16?"],
+    widget: ["Wolne terminy, jutro", ["9:30", "12:00", "16:15"]],
+    opisy: ["Pierwsza wizyta", "Plan leczenia", "Po urazie"],
     slowa:
       /fizjo|gabinet|dent|stomat|lekarz|klinik|przychodni|psycholog|rehab|zdrow|medy|ortod|weteryn/i,
   },
@@ -36,6 +40,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Wyceń remont",
     kolor: "#c2410c",
     zapytanie: ["Marek", "Ile za łazienkę 6 m²? Zdjęcia w załączniku."],
+    widget: ["Wycena w 24 h", ["Łazienka", "Kuchnia", "Całość"]],
+    opisy: ["Pod klucz", "Od projektu", "Z gwarancją"],
     slowa:
       /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|ogrod|okna|okien|stolar|posadz|malar|klimat/i,
   },
@@ -47,6 +53,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Zarezerwuj",
     kolor: "#be185d",
     zapytanie: ["Kasia", "Koloryzacja w sobotę rano, da się?"],
+    widget: ["Wolne dziś", ["11:00", "13:30", "17:45"]],
+    opisy: ["Od 60 zł", "Od 180 zł", "Od 90 zł"],
     slowa:
       /salon|fryz|beauty|kosmet|uroda|paznok|barber|spa\b|makija|brwi|rzęs|rzes|tatua/i,
   },
@@ -58,6 +66,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Zapytaj o ofertę",
     kolor: "#1d4ed8",
     zapytanie: ["Firma Nowak", "Szukamy księgowej od stycznia, JDG z VAT."],
+    widget: ["Konsultacja online", ["pon 10", "wt 14", "śr 9"]],
+    opisy: ["JDG i spółki", "Od 1 osoby", "Podatki, ZUS"],
     slowa:
       /kancel|biur|rachun|księg|ksieg|prawn|adwok|radc|notar|doradz|podat|ubezpiecz|nieruchom/i,
   },
@@ -69,6 +79,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Zobacz menu",
     kolor: "#b45309",
     zapytanie: ["Rezerwacja", "Stolik dla 6 osób, sobota 19:00."],
+    widget: ["Stolik na dziś", ["18:00", "19:30", "20:45"]],
+    opisy: ["Zmienia się co dzień", "Firmy i imprezy", "Bez dzwonienia"],
     slowa:
       /restaur|kawiar|pizz|bistro|\bbar\b|cater|gastro|pierog|kuchni|cukier|piekar|sushi|kebab|burger/i,
   },
@@ -80,6 +92,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Umów serwis",
     kolor: "#dc2626",
     zapytanie: ["Piotr", "Stuki przy hamowaniu, kiedy mogę podjechać?"],
+    widget: ["Wolne terminy serwisu", ["jutro 8", "jutro 13", "pt 9:30"]],
+    opisy: ["Wycena przed", "Komputerowa", "Wymiana, hotel"],
     slowa:
       /warszt|mechan|auto|samoch|opon|wulkan|serwis|detail|lakier|myjni|motocyk/i,
   },
@@ -91,6 +105,8 @@ const BRANZE: Record<string, Branza> = {
     przycisk: "Zapytaj o ofertę",
     kolor: "#6d28d9",
     zapytanie: ["Nowy klient", "Prosimy o ofertę na przyszły tydzień."],
+    widget: ["Bezpłatna wycena", ["Dziś", "Jutro", "Ten tydzień"]],
+    opisy: ["Ceny od razu", "Zdjęcia prac", "Z Google"],
   },
 };
 
@@ -121,47 +137,151 @@ const WYS_TEL = 600;
 const useIzoLayout =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
 
+const IKONY = [
+  "M8 2v3M16 2v3M3.5 9h17M5 4.5h14A1.5 1.5 0 0 1 20.5 6v13a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 19V6A1.5 1.5 0 0 1 5 4.5Zm3 9 2.5 2.5L16 11",
+  "M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z",
+  "M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Zm-3.5 9 2.5 2.5L15.5 10",
+];
+
+function Ikona({ d, kolor, r }: { d: string; kolor: string; r: number }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width={r}
+      height={r}
+      fill="none"
+      stroke={kolor}
+      strokeWidth={1.8}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={d} />
+    </svg>
+  );
+}
+
 function Makieta({
   nazwa,
+  klucz,
   b,
   kolor,
   tel,
 }: {
   nazwa: string;
+  klucz: string;
   b: Branza;
   kolor: string;
   tel: boolean;
 }) {
   const firma = nazwa.trim() || "Twoja Firma";
   const inicjal = firma[0]?.toUpperCase() ?? "T";
+  const foto = `/kreator/${klucz}.webp`;
+
+  const ocena = (
+    <span className="flex items-center gap-2.5">
+      <span
+        className="font-bold tracking-tight"
+        style={{ fontSize: tel ? 18 : 26 }}
+      >
+        4,9
+      </span>
+      <span className="leading-tight">
+        <span
+          className="block"
+          style={{ color: "#f59e0b", letterSpacing: 1.5, fontSize: tel ? 11 : 13 }}
+        >
+          ★★★★★
+        </span>
+        <span className="block text-slate-500" style={{ fontSize: tel ? 10 : 12 }}>
+          127 opinii w Google
+        </span>
+      </span>
+    </span>
+  );
+
+  const widget = (
+    <div
+      className={`rounded-2xl border border-white/70 bg-white/95 shadow-2xl backdrop-blur ${tel ? "p-3.5" : "p-4"}`}
+      style={{ boxShadow: `0 24px 48px -20px ${kolor}66, 0 8px 20px -12px rgba(15,23,42,.25)` }}
+    >
+      <div className="flex items-center justify-between">
+        <span className="font-semibold" style={{ fontSize: tel ? 13 : 14 }}>
+          {b.widget[0]}
+        </span>
+        <span className="flex items-center gap-1.5 text-emerald-600" style={{ fontSize: tel ? 10 : 11 }}>
+          <i className="block h-1.5 w-1.5 rounded-full bg-emerald-500" />
+          na żywo
+        </span>
+      </div>
+      <div className="mt-2.5 grid grid-cols-3 gap-2">
+        {b.widget[1].map((o, i) => (
+          <span
+            key={o}
+            className="rounded-lg border px-1 py-2 text-center font-semibold"
+            style={{
+              fontSize: tel ? 12 : 13,
+              background: i === 0 ? kolor : "#fff",
+              color: i === 0 ? "#fff" : "#334155",
+              borderColor: i === 0 ? kolor : "#e2e8f0",
+            }}
+          >
+            {o}
+          </span>
+        ))}
+      </div>
+      <p className="mt-2.5 text-slate-500" style={{ fontSize: tel ? 10.5 : 11.5 }}>
+        Potwierdzenie SMS od razu, bez dzwonienia
+      </p>
+    </div>
+  );
+
+  const zapytanie = (
+    <div
+      key={`z-${b.zapytanie[1]}`}
+      className={`kreator-zapytanie absolute z-20 flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-2xl ${tel ? "inset-x-6 top-[74px]" : "right-6 top-[92px] w-[290px]"}`}
+    >
+      <span className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-emerald-500 text-sm font-bold text-white">
+        @
+      </span>
+      <span className="min-w-0">
+        <span className="block text-[12.5px] font-semibold text-slate-900">
+          Nowe zapytanie ze strony{" "}
+          <span className="font-normal text-slate-400">· teraz</span>
+        </span>
+        <span className="mt-0.5 block text-[12.5px] leading-snug text-slate-600">
+          {b.zapytanie[0]}: {b.zapytanie[1]}
+        </span>
+      </span>
+    </div>
+  );
+
   return (
     <div
       className="kreator-makieta relative h-full w-full overflow-hidden bg-white text-left"
       style={{ fontFamily: "inherit", color: "#0f172a" }}
     >
       <div
-        className="absolute inset-x-0 top-0 h-[70%]"
-        style={{
-          background: `radial-gradient(120% 90% at 85% 10%, ${kolor}22, transparent 60%), linear-gradient(180deg, ${kolor}0d, #fff)`,
-        }}
+        className="pointer-events-none absolute -left-24 -top-24 h-[420px] w-[420px] rounded-full"
+        style={{ background: `radial-gradient(closest-side, ${kolor}1f, transparent)` }}
       />
       <div
-        className={`relative flex items-center justify-between ${tel ? "px-5 py-4" : "px-10 py-5"}`}
+        className={`relative z-10 flex items-center justify-between ${tel ? "px-5 py-3.5" : "px-9 py-4"}`}
       >
         <div className="flex items-center gap-2.5">
           <span
-            className="grid place-items-center rounded-lg font-bold text-white"
+            className="grid place-items-center rounded-xl font-bold text-white"
             style={{
-              background: kolor,
-              width: tel ? 30 : 34,
-              height: tel ? 30 : 34,
+              background: `linear-gradient(135deg, ${kolor}, ${kolor}b3)`,
+              width: tel ? 30 : 36,
+              height: tel ? 30 : 36,
               fontSize: tel ? 15 : 17,
             }}
           >
             {inicjal}
           </span>
           <span
-            className="max-w-[16ch] truncate font-semibold"
+            className="max-w-[16ch] truncate font-semibold tracking-tight"
             style={{ fontSize: tel ? 16 : 18 }}
           >
             {firma}
@@ -171,16 +291,16 @@ function Makieta({
           <span className="flex flex-col gap-1">
             <i className="block h-0.5 w-5 rounded bg-slate-800" />
             <i className="block h-0.5 w-5 rounded bg-slate-800" />
-            <i className="block h-0.5 w-5 rounded bg-slate-800" />
+            <i className="block h-0.5 w-3.5 self-end rounded bg-slate-800" />
           </span>
         ) : (
-          <div className="flex items-center gap-7 text-[15px] text-slate-600">
+          <div className="flex items-center gap-6 text-[14px] text-slate-600">
             <span>{b.uslugi[0]}</span>
             <span>Cennik</span>
             <span>Opinie</span>
             <span>Kontakt</span>
             <span
-              className="rounded-lg px-4 py-2 font-semibold text-white"
+              className="rounded-full px-4 py-2 font-semibold text-white"
               style={{ background: kolor }}
             >
               {b.przycisk}
@@ -189,120 +309,116 @@ function Makieta({
         )}
       </div>
 
-      <div
-        key={b.haslo}
-        className={`relative grid ${tel ? "grid-cols-1 gap-6 px-5 pt-6" : "grid-cols-[1.15fr_1fr] gap-10 px-10 pt-10"}`}
-      >
-        <div>
-          <p
-            className="kreator-w kreator-w1 font-semibold uppercase tracking-[0.14em]"
-            style={{ color: kolor, fontSize: tel ? 11 : 12 }}
+      {tel ? (
+        <>
+          <div
+            key={foto}
+            className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
           >
-            {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
-          </p>
-          <h3
-            className="kreator-w kreator-w2 mt-3 font-bold leading-[1.08] tracking-tight"
-            style={{ fontSize: tel ? 30 : 44 }}
-          >
-            {b.haslo}
-          </h3>
-          <p
-            className="kreator-w kreator-w3 mt-4 text-slate-600"
-            style={{ fontSize: tel ? 15 : 17, lineHeight: 1.5 }}
-          >
-            {b.pod}
-          </p>
-          <div className="kreator-w kreator-w4 mt-6 flex items-center gap-3">
-            <span
-              className="rounded-xl px-5 py-3 font-semibold text-white shadow-lg"
-              style={{
-                background: kolor,
-                fontSize: tel ? 15 : 16,
-                boxShadow: `0 10px 24px -10px ${kolor}`,
-              }}
-            >
-              {b.przycisk}
-            </span>
-            <span
-              className="rounded-xl border border-slate-300 px-5 py-3 font-semibold text-slate-700"
-              style={{ fontSize: tel ? 15 : 16 }}
-            >
-              Zadzwoń
+            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" decoding="async" />
+            <div
+              className="absolute inset-0"
+              style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
+            />
+            <span className="absolute bottom-3 left-3 rounded-2xl bg-white/95 px-3 py-2 shadow-lg">
+              {ocena}
             </span>
           </div>
-          <p
-            className="kreator-w kreator-w5 mt-5 text-slate-500"
-            style={{ fontSize: tel ? 13 : 14 }}
-          >
-            <span style={{ color: "#f59e0b", letterSpacing: 2 }}>★★★★★</span>{" "}
-            opinie klientów z Google
-          </p>
-        </div>
-        <div
-          className={`grid gap-3 ${tel ? "grid-cols-3" : "grid-cols-1 content-start pt-2"}`}
-        >
-          {b.uslugi.map((u, i) => (
-            <div
-              key={u}
-              className={`kreator-w rounded-2xl border border-slate-200 bg-white/90 shadow-sm ${tel ? "p-3" : "flex items-center gap-4 p-4"}`}
-              style={{ animationDelay: `${0.35 + i * 0.1}s` }}
+          <div key={b.haslo} className="relative px-5 pt-5">
+            <p
+              className="kreator-w kreator-w1 font-semibold uppercase tracking-[0.16em]"
+              style={{ color: kolor, fontSize: 10.5 }}
             >
+              {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
+            </p>
+            <h3
+              className="kreator-w kreator-w2 mt-2 font-bold leading-[1.08] tracking-tight"
+              style={{ fontSize: 26 }}
+            >
+              {b.haslo}
+            </h3>
+            <div className="kreator-w kreator-w3 mt-4 flex items-center gap-2.5">
               <span
-                className="grid shrink-0 place-items-center rounded-xl"
-                style={{
-                  background: `${kolor}18`,
-                  width: tel ? 32 : 44,
-                  height: tel ? 32 : 44,
-                }}
+                className="rounded-full px-5 py-2.5 text-[14px] font-semibold text-white"
+                style={{ background: kolor, boxShadow: `0 10px 22px -10px ${kolor}` }}
               >
-                <span
-                  className="rounded-full"
-                  style={{
-                    background: kolor,
-                    width: tel ? 10 : 14,
-                    height: tel ? 10 : 14,
-                  }}
-                />
+                {b.przycisk}
               </span>
-              <span
-                className={
-                  tel
-                    ? "mt-2 block text-[12px] font-semibold leading-tight"
-                    : "flex-1"
-                }
-              >
-                <span className={tel ? "" : "block text-[17px] font-semibold"}>
-                  {u}
-                </span>
-                {!tel && (
-                  <span className="mt-0.5 block text-[14px] text-slate-500">
-                    Termin i cena od razu na stronie
-                  </span>
-                )}
+              <span className="rounded-full border border-slate-300 px-4 py-2.5 text-[14px] font-semibold text-slate-700">
+                Zadzwoń
               </span>
-              {!tel && <span style={{ color: kolor }}>→</span>}
             </div>
-          ))}
-        </div>
-      </div>
-
-      <div
-        key={`z-${b.zapytanie[1]}`}
-        className={`kreator-zapytanie absolute flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xl ${tel ? "inset-x-4 bottom-4" : "bottom-6 right-8 w-[340px]"}`}
-      >
-        <span className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-emerald-500 text-sm font-bold text-white">
-          @
-        </span>
-        <span className="min-w-0">
-          <span className="block text-[13px] font-semibold text-slate-900">
-            Nowe zapytanie ze strony{" "}
-            <span className="font-normal text-slate-400">· teraz</span>
-          </span>
-          <span className="mt-0.5 block text-[13px] leading-snug text-slate-600">
-            {b.zapytanie[0]}: {b.zapytanie[1]}
-          </span>
-        </span>
-      </div>
+            <div className="kreator-w kreator-w4 mt-4">{widget}</div>
+          </div>
+        </>
+      ) : (
+        <>
+          <div
+            key={foto}
+            className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
+          >
+            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" decoding="async" />
+            <div
+              className="absolute inset-0"
+              style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
+            />
+          </div>
+          <div
+            className="kreator-w kreator-w3 absolute left-[49%] top-[300px] z-10 rounded-2xl bg-white px-4 py-3 shadow-xl"
+          >
+            {ocena}
+          </div>
+          <div className="kreator-w kreator-w5 absolute bottom-7 left-[50%] z-10 w-[300px]">
+            {widget}
+          </div>
+          <div key={b.haslo} className="relative w-[52%] pl-9 pr-6 pt-9">
+            <p
+              className="kreator-w kreator-w1 font-semibold uppercase tracking-[0.16em]"
+              style={{ color: kolor, fontSize: 12 }}
+            >
+              {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
+            </p>
+            <h3
+              className="kreator-w kreator-w2 mt-3 font-bold leading-[1.05] tracking-tight"
+              style={{ fontSize: 42 }}
+            >
+              {b.haslo}
+            </h3>
+            <p
+              className="kreator-w kreator-w3 mt-4 text-slate-600"
+              style={{ fontSize: 16, lineHeight: 1.55 }}
+            >
+              {b.pod}
+            </p>
+            <div className="kreator-w kreator-w4 mt-6 flex items-center gap-3">
+              <span
+                className="rounded-full px-6 py-3 text-[15px] font-semibold text-white"
+                style={{ background: kolor, boxShadow: `0 14px 28px -12px ${kolor}` }}
+              >
+                {b.przycisk}
+              </span>
+              <span className="rounded-full border border-slate-300 px-5 py-3 text-[15px] font-semibold text-slate-700">
+                Zadzwoń
+              </span>
+            </div>
+            <div className="kreator-w kreator-w5 mt-8 grid grid-cols-3 gap-3 border-t border-slate-200 pt-5">
+              {b.uslugi.map((u, i) => (
+                <div key={u} className="min-w-0">
+                  <span
+                    className="grid h-9 w-9 place-items-center rounded-xl"
+                    style={{ background: `${kolor}14` }}
+                  >
+                    <Ikona d={IKONY[i]} kolor={kolor} r={19} />
+                  </span>
+                  <span className="mt-2 block truncate text-[14px] font-semibold">{u}</span>
+                  <span className="block text-[12px] text-slate-500">{b.opisy[i]}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </>
+      )}
+      {zapytanie}
     </div>
   );
 }
@@ -430,8 +546,10 @@ export default function KreatorStrony() {
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
         .kreator-w1{animation-delay:.02s}.kreator-w2{animation-delay:.08s}.kreator-w3{animation-delay:.16s}.kreator-w4{animation-delay:.24s}.kreator-w5{animation-delay:.3s}
         .kreator-zapytanie{animation:kreator-z 6s cubic-bezier(.22,1,.36,1) .6s infinite both}
+        @keyframes kreator-f{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+        .kreator-foto img{animation:kreator-f 1.1s cubic-bezier(.22,1,.36,1) both}
         .kreator-makieta *{transition:background-color .5s,color .5s,border-color .5s,box-shadow .5s}
-        @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie{animation:none}}
+        @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie,.kreator-foto img{animation:none}}
       `}</style>
 
       <div className="mx-auto flex max-w-2xl flex-col gap-2.5 sm:flex-row">
@@ -547,7 +665,7 @@ export default function KreatorStrony() {
                   transform: `scale(${skala})`,
                 }}
               >
-                <Makieta nazwa={nazwa} b={b} kolor={akcent} tel={tel} />
+                <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={tel} />
               </div>
             )}
           </div>
