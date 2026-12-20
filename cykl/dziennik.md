@@ -15493,3 +15493,10 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/plan-ruchu.md (Z18 z „nie wcześniej niż 20.12 05:40”).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z18 (od 20.12 05:40).
+
+## Strategia dobowa 2026-12-20
+**Wynik doby:** 848 odsłon, 391 osób wg raportu (465 odsłon to otwarcia maili); pomiar ludzi: 71 sesji, 47 bez odsyłacza, Facebook 11, Google 6. Tydzień 3868 osób wg raportu. Lejek 7 dni: 10 form_start, 0 zapytań; uruchomienia narzędzi 0 w dobie. Zoho: 0 odpowiedzi na outreach. Plan 19.12: 17 z 18 wykonanych.
+**Kanały (doba / 7 dni):** Google 18 / 174; google-ads 0 / 72 (zatrzymany); Bing 2 / 17; Facebook 5 / 39; YouTube 3 / 12; Threads 0 / 9; LinkedIn 0 / 1; X 0 / 0 (wyłączony). GSC (dane do 18.12 z Z17): biała lista VAT 5 klik., 154 wyśw., poz. 4,9; kalkulator ZUS 2 klik., 73 wyśw. Danych GSC nie odczytywałem ponownie: źródłem jest Z17 z 20.12 02:50.
+**Trzy najważniejsze zadania na dziś:** Z2-Z3 (title i description dwóch stron z pozycji 4-15), Z5-Z6 (odpowiedź w pierwszym zdaniu na stronach cytowanych przez Bing), Z8 (post na Facebooku z utm o kalkulatorze ZUS).
+**Plan:** cykl/plan-ruchu.md, 19 zadań (Z1 = zamknięcie Z18 z planu 19.12; Z17-Z19 w poniedziałek 21.12 nad ranem).
+**Dla Pawła:** nic.
