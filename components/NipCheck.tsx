@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Przyklady from "@/components/Przyklady";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { readUtm } from "@/lib/zrodlo";
 import SzkieletWyniku from "@/components/SzkieletWyniku";
 import KupOnline from "@/components/KupOnline";
 
@@ -110,6 +111,17 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
   async function zamowRaport(e: React.FormEvent) {
     e.preventDefault();
     if (!wynik) return;
+    const kontakt = email.trim();
+    const maEmail = kontakt.includes("@");
+    if (
+      maEmail
+        ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(kontakt)
+        : kontakt.replace(/\D/g, "").length < 9
+    ) {
+      setLeadBlad("Wpisz numer telefonu albo pełny adres e-mail.");
+      setLeadStan("blad");
+      return;
+    }
     setLeadStan("wysylamy");
     setLeadBlad("");
     try {
@@ -117,34 +129,36 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          email,
+          email: maEmail ? kontakt : "",
+          phone: maEmail ? "" : kontakt,
           company: wynik.name || `NIP ${wynik.nip}`,
           problemType: "Weryfikacja kontrahenta",
-          problemScale: `Werdykt wstepny: ${wynik.verdict}`,
+          problemScale: `Werdykt wstępny: ${wynik.verdict}`,
           message: [
             `Sprawdzany NIP: ${wynik.nip}`,
             wynik.name ? `Nazwa z rejestru: ${wynik.name}` : "",
             `Status VAT: ${wynik.statusVat || "brak danych"}`,
             `Rachunki w wykazie: ${wynik.accountsCount ?? 0}`,
             wynik.warnings?.length
-              ? `Ostrzezenia: ${wynik.warnings.join(" | ")}`
-              : "Brak ostrzezen w szybkim sprawdzeniu",
-            "Zgloszenie z darmowego sprawdzenia NIP na stronie.",
+              ? `Ostrzeżenia: ${wynik.warnings.join(" | ")}`
+              : "Brak ostrzeżeń w szybkim sprawdzeniu",
+            "Zgłoszenie z darmowego sprawdzenia NIP na stronie.",
           ]
             .filter(Boolean)
             .join("\n"),
-          contactPref: "email",
+          contactPref: maEmail ? "email" : "phone",
+          ...readUtm(),
         }),
       });
       if (!res.ok) {
         const d = await res.json().catch(() => null);
-        setLeadBlad(d?.error || "Nie udalo sie wyslac zgloszenia.");
+        setLeadBlad(d?.error || "Nie udało się wysłać zgłoszenia.");
         setLeadStan("blad");
         return;
       }
       setLeadStan("ok");
     } catch {
-      setLeadBlad("Brak polaczenia. Sprobuj ponownie.");
+      setLeadBlad("Brak połączenia. Spróbuj ponownie.");
       setLeadStan("blad");
     }
   }
@@ -306,13 +320,13 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
           <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
             <p className="text-sm text-gray-700 dark:text-gray-300">
               {wynik.verdict === "ZIELONY"
-                ? "Płacisz od 15 000 zł? Sprawdź też, czy konto z faktury jest w wykazie, bo przelew na inne odbiera koszt i VAT. Podaj maila, odeślemy to z odpisem KRS."
+                ? "Płacisz od 15 000 zł? Sprawdź też, czy konto z faktury jest w wykazie, bo przelew na inne odbiera koszt i VAT. Zostaw telefon albo maila, odeślemy to z odpisem KRS."
                 : "Zanim cokolwiek przelejesz, warto sprawdzić resztę. Pełny raport dokłada odpis KRS (likwidacja, zaległości, wykreślenie), wiek domeny oraz sprawdzenie, czy numer konta, na który masz zapłacić, rzeczywiście należy do tej firmy."}
             </p>
 
             {leadStan === "ok" ? (
               <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                Mamy zgłoszenie. Odpiszemy na {email} z pełnym raportem.
+                Mamy zgłoszenie. Odezwiemy się na {email.trim()} z pełnym raportem.
               </p>
             ) : (
               <form data-kontaktowy onSubmit={zamowRaport} className="mt-4">
@@ -320,16 +334,16 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                   htmlFor="nipcheck-email"
                   className="block text-sm font-medium text-gray-900 dark:text-white"
                 >
-                  Podaj maila, odeślemy pełny raport dla tego numeru
+                  Telefon albo e-mail, odezwiemy się z pełnym raportem dla tego numeru
                 </label>
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <input
                     id="nipcheck-email"
-                    type="email" autoComplete="email" inputMode="email"
+                    type="text" autoComplete="email" inputMode="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="twoj@email.pl"
+                    placeholder="Telefon albo e-mail"
                     className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
                   />
                   <button
