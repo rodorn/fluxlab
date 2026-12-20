@@ -623,7 +623,7 @@ export default function KreatorStrony() {
             background: `radial-gradient(60% 60% at 50% 40%, ${akcent}55, transparent 70%)`,
           }}
         />
-        <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/10">
+        <div className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/10">
           <div className="flex items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2">
             <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
             <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />

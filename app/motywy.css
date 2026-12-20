@@ -1413,3 +1413,60 @@ html[data-motyw="matrix"] .kod-realizacji span {
     width: auto;
   }
 }
+
+/* Makieta strony klienta w kreatorze wygląda jak prawdziwa jasna strona w każdym motywie i trybie */
+.kreator-ramka {
+  --biel: 255 255 255;
+  --gray-50: 249 250 251;
+  --gray-100: 243 244 246;
+  --gray-200: 229 231 235;
+  --gray-300: 209 213 219;
+  --gray-400: 156 163 175;
+  --gray-500: 107 114 128;
+  --gray-600: 75 85 99;
+  --gray-700: 55 65 81;
+  --gray-800: 31 41 55;
+  --gray-900: 17 24 39;
+  --gray-950: 3 7 18;
+  --accent: 79 70 229;
+  --accent-hover: 67 56 202;
+  --accent-solid: 79 70 229;
+  --font-sans: "Instrument Sans", "Instrument Sans Zastepczy", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  text-shadow: none;
+  color-scheme: light;
+}
+html[data-motyw] .kreator-ramka.kreator-ramka {
+  position: relative;
+  z-index: 61;
+  border-radius: 1rem;
+  border-color: rgb(229 231 235);
+}
+html[data-motyw] .kreator-ramka.kreator-ramka :is(h1, h2, h3, h4) {
+  font-family: inherit;
+  font-style: normal;
+  font-variation-settings: normal;
+  text-transform: none;
+  text-shadow: none;
+  filter: none;
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  font-weight: revert-layer;
+  letter-spacing: revert-layer;
+  line-height: revert-layer;
+}
+html[data-motyw] .kreator-ramka.kreator-ramka :is(h1, h2, h3, h4)::before,
+html[data-motyw] .kreator-ramka.kreator-ramka :is(h1, h2, h3, h4)::after {
+  content: none;
+}
+html[data-motyw] .kreator-ramka.kreator-ramka img {
+  filter: none;
+}
+html[data-motyw] .kreator-ramka.kreator-ramka :is(.rounded-xl, .rounded-2xl, .rounded-3xl).border {
+  border-radius: revert-layer;
+  border-color: revert-layer;
+  background-color: revert-layer;
+  box-shadow: revert-layer;
+}
