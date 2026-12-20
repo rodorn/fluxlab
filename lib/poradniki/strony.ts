@@ -437,10 +437,10 @@ export const poradnikiStrony: Poradnik[] = [
       { href: "/audyt-strony", tytul: "Audyt strony" },
     ],
     cta: {
-      tytul: "Sprawdź, co hamuje konwersję Twojej strony",
-      opis: "Audyt strony wskaże problemy z szybkością, treścią i formularzem, zanim wydasz więcej na reklamę.",
-      href: "/audyt-strony",
-      przycisk: "Zamów audyt strony",
+      tytul: "Zrobimy Twój landing page od 490 zł netto",
+      opis: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie wdrożenia. Cena stała, bez wyceny.",
+      href: "/strony-www#cennik",
+      przycisk: "Zobacz cennik i zamów",
     },
   },
   {
