@@ -47,8 +47,7 @@ const offer = [
 const steps = [
   {
     title: "Diagnoza",
-    description:
-      "Mapa procesu i wąskie gardła, bezpłatnie.",
+    description: "Mapa procesu i wąskie gardła, bezpłatnie.",
   },
   {
     title: "Wdrożenie",
@@ -70,8 +69,7 @@ const pricing = [
 const faq = [
   {
     question: "Z czym działa integracja CRM?",
-    answer:
-      "Z Pipedrive, HubSpot i każdym CRM-em z API.",
+    answer: "Z Pipedrive, HubSpot i każdym CRM-em z API.",
   },
   {
     question: "Ile to kosztuje?",
@@ -136,7 +134,10 @@ export default function AutomatyzacjaLeadowCRM() {
     <>
       <Header />
       <main className="pt-16">
-        <Breadcrumbs href="/automatyzacja-leadow-crm" items={[{ label: "Automatyzacja leadów i CRM" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-leadow-crm"
+          items={[{ label: "Automatyzacja leadów i CRM" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
@@ -146,13 +147,21 @@ export default function AutomatyzacjaLeadowCRM() {
               <h1 className="h1-strony mt-4">
                 Automatyzacja CRM z AI bez pracy ręcznej
               </h1>
-              <div className="mt-6 md:hidden"><OddzwonTelefon formId="leady_crm" /></div>
+              <div className="mt-6 md:hidden">
+                <OddzwonTelefon formId="leady_crm" />
+              </div>
               <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-                <Link href="/wlasny-crm" className="text-accent hover:underline">
+                <Link
+                  href="/wlasny-crm"
+                  className="text-accent hover:underline"
+                >
                   Leady same trafiają do CRM
                 </Link>{" "}
                 i{" "}
-                <Link href="/case-study" className="text-accent hover:underline">
+                <Link
+                  href="/case-study"
+                  className="text-accent hover:underline"
+                >
                   dostają handlowca, zadanie i raport
                 </Link>
                 .
@@ -172,7 +181,6 @@ export default function AutomatyzacjaLeadowCRM() {
             </div>
           </div>
         </section>
-
 
         {/* Wybor etapu stoi przed katalogiem, bo to jedyna rzecz na tej
             stronie, ktora daje odpowiedz od razu i nie wymaga wpisywania
@@ -258,7 +266,13 @@ export default function AutomatyzacjaLeadowCRM() {
                           automatyczne follow-upy
                         </Link>
                         . W leasingu:{" "}
-                        <Link href="/automatyzacja-crm-leasing" className="text-accent hover:underline">CRM dla firm leasingowych</Link>.
+                        <Link
+                          href="/automatyzacja-crm-leasing"
+                          className="text-accent hover:underline"
+                        >
+                          CRM dla firm leasingowych
+                        </Link>
+                        .
                       </p>
                     </div>
                   </section>
@@ -308,8 +322,12 @@ export default function AutomatyzacjaLeadowCRM() {
                         ))}
                       </div>
                       <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
-                        Samo wpięcie formularza ze strony w CRM kosztuje 299 zł netto:{" "}
-                        <Link href="/integracje-api" className="font-semibold text-accent hover:underline">
+                        Samo wpięcie formularza ze strony w CRM kosztuje 299 zł
+                        netto:{" "}
+                        <Link
+                          href="/integracje-api"
+                          className="font-semibold text-accent hover:underline"
+                        >
                           integracje
                         </Link>
                       </p>
@@ -319,6 +337,20 @@ export default function AutomatyzacjaLeadowCRM() {
                           className="text-accent hover:underline"
                         >
                           Automatyzacja CRM: od czego zacząć
+                        </Link>
+                        ,{" "}
+                        <Link
+                          href="/strefa-wiedzy/jakie-procesy-automatyzowac-najpierw"
+                          className="text-accent hover:underline"
+                        >
+                          jakie procesy automatyzować najpierw
+                        </Link>{" "}
+                        i{" "}
+                        <Link
+                          href="/strefa-wiedzy/jak-zmapowac-proces-przed-automatyzacja"
+                          className="text-accent hover:underline"
+                        >
+                          jak zmapować proces przed automatyzacją
                         </Link>
                         .
                       </p>

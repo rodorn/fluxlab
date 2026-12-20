@@ -265,6 +265,13 @@ export default function Narzedzia() {
                 >
                   Część kodu jest otwarta
                 </Link>
+                . Budujesz produkt? Zobacz{" "}
+                <Link
+                  href="/strefa-wiedzy/zakres-mvp"
+                  className="text-accent hover:underline"
+                >
+                  jak ustalić zakres MVP
+                </Link>
                 .
               </p>
             </div>
@@ -274,14 +281,13 @@ export default function Narzedzia() {
                 Darmowy audyt Twojej strony
               </h2>
               <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                Wpisz adres strony firmy. Dostaniesz listę błędów z ceną
-                naprawy przy każdej pozycji.
+                Wpisz adres strony firmy. Dostaniesz listę błędów z ceną naprawy
+                przy każdej pozycji.
               </p>
               <PoleAudytu zdarzenie="audyt_z_narzedzi" />
             </div>
           </div>
         </section>
-
 
         <div id="sekcje" className="scroll-mt-20 container-wide py-12 pb-20">
           <div className="max-w-5xl mx-auto">
@@ -317,7 +323,7 @@ export default function Narzedzia() {
               heading="Chcesz, żebyśmy zrobili to za Ciebie?"
               intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
               submitLabel="Poproś o wycenę"
-                />
+            />
           </div>
         </section>
       </main>
