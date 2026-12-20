@@ -613,7 +613,7 @@ export default function KreatorStrony() {
     <div
       ref={korzen}
       data-poza-reklama=""
-      className="animate-fade-up-1 mt-9 w-full max-w-5xl"
+      className="animate-fade-up-1 mt-9 flex w-full max-w-5xl flex-col sm:block"
     >
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -629,7 +629,7 @@ export default function KreatorStrony() {
         @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie,.kreator-foto img{animation:none}}
       `}</style>
 
-      <div className="relative mx-auto flex max-w-2xl flex-col gap-2.5 sm:flex-row">
+      <div className="relative order-1 mx-auto flex w-full max-w-2xl flex-col gap-2.5 sm:flex-row">
         {demo && (
           <span
             aria-hidden
@@ -660,7 +660,7 @@ export default function KreatorStrony() {
           className="flex-1 rounded-xl border border-gray-300 bg-white px-4 py-3.5 text-base text-gray-900 shadow-sm outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/15 dark:border-white/15 dark:bg-white/[0.05] dark:text-white"
         />
       </div>
-      <div className="mx-auto mt-3 flex max-w-3xl flex-wrap items-center justify-center gap-1.5">
+      <div className="order-4 mx-auto mt-4 flex max-w-3xl flex-wrap items-center justify-center gap-1.5 sm:mt-3">
         {Object.entries(BRANZE).map(([k, v]) => (
           <button
             key={k}
@@ -706,7 +706,7 @@ export default function KreatorStrony() {
 
       <p
         aria-live="polite"
-        className="mx-auto mt-3 flex min-h-5 items-center justify-center gap-2 px-2 text-center text-xs text-gray-500 dark:text-white/55"
+        className="order-2 mx-auto mt-3 flex min-h-5 items-center justify-center gap-2 px-2 text-center text-xs text-gray-500 dark:text-white/55"
       >
         {demo && (
           <span className="relative flex h-2 w-2 shrink-0">
@@ -721,7 +721,7 @@ export default function KreatorStrony() {
             : "Podgląd zmienia się z każdą literą."}
       </p>
 
-      <div className="relative mx-auto mt-3 max-w-4xl">
+      <div className="relative order-3 mx-auto mt-3 w-full max-w-4xl">
         <div
           aria-hidden
           className="pointer-events-none absolute -inset-6 -z-10 rounded-[2rem] opacity-60 blur-3xl transition-colors duration-700"
@@ -781,7 +781,7 @@ export default function KreatorStrony() {
       <form
         onSubmit={wyslij}
         noValidate
-        className="mx-auto mt-7 max-w-2xl text-left"
+        className="order-5 mx-auto mt-7 w-full max-w-2xl text-left"
       >
         <p className="text-center text-base font-semibold text-gray-900 dark:text-white">
           Taka strona, gotowa w 2 dni, za 1 050 zł netto
