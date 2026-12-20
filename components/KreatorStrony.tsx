@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { preload } from "react-dom";
 import { useRouter } from "next/navigation";
 import { readUtm } from "@/lib/zrodlo";
 import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
@@ -434,8 +433,6 @@ function Makieta({
 }
 
 export default function KreatorStrony() {
-  preload("/kreator/inne.webp", { as: "image", fetchPriority: "high" });
-  preload("/kreator/zdrowie.webp", { as: "image" });
   const router = useRouter();
   const [nazwa, setNazwa] = useState("");
   const [branza, setBranza] = useState("inne");
@@ -627,6 +624,8 @@ export default function KreatorStrony() {
       data-poza-reklama=""
       className="animate-fade-up-1 mt-9 flex w-full max-w-5xl flex-col sm:block"
     >
+      <link rel="preload" as="image" href="/kreator/inne.webp" media="(min-width: 640px)" fetchPriority="high" />
+      <link rel="preload" as="image" href="/kreator/zdrowie.webp" media="(min-width: 640px)" />
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
         @keyframes kreator-z{0%,30%{opacity:0;transform:translateY(18px) scale(.96)}38%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
