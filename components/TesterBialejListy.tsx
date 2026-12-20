@@ -351,13 +351,13 @@ export default function TesterBialejListy() {
                 className="tbl-w overflow-hidden rounded-xl border border-gray-800 bg-gray-950"
                 style={{ animationDelay: "360ms" }}
               >
-                <div className="flex items-center gap-1 border-b border-gray-800 px-2 pt-2">
+                <div className="flex items-center gap-0.5 border-b border-gray-800 px-1.5 pt-2 sm:gap-1 sm:px-2">
                   {JEZYKI.map((j) => (
                     <button
                       key={j}
                       type="button"
                       onClick={() => setJezyk(j)}
-                      className={`rounded-t-md px-3 py-1.5 text-xs font-medium ${jezyk === j ? "bg-gray-800 text-white" : "text-gray-400 hover:text-white"}`}
+                      className={`rounded-t-md px-2 py-1.5 text-xs sm:px-3 font-medium ${jezyk === j ? "bg-gray-800 text-white" : "text-gray-400 hover:text-white"}`}
                     >
                       {j}
                     </button>
@@ -365,7 +365,7 @@ export default function TesterBialejListy() {
                   <button
                     type="button"
                     onClick={kopiuj}
-                    className="ml-auto mb-1 rounded-md bg-accent-solid px-3 py-1 text-xs font-semibold text-white"
+                    className="ml-auto mb-1 shrink-0 rounded-md bg-accent-solid px-2.5 py-1 text-xs font-semibold text-white"
                   >
                     {skopiowano ? "Skopiowano" : "Kopiuj"}
                   </button>
