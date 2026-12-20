@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import TaxCalculator from "@/app/kalkulator-podatkowy/TaxCalculator";
 
 export const metadata: Metadata = {
-  title: "Ryczałt czy liniowy w 2026, co się opłaca | Fluxlab",
+  title: "Ryczałt czy liniowy 2026? Policz w kalkulatorze | Fluxlab",
   description:
-    "Porównanie ryczałtu i podatku liniowego dla JDG w 2026. Kiedy ryczałt wygrywa, kiedy przegrywa i jak to policzyć na konkretnych liczbach.",
+    "Ryczałt czy liniowy dla JDG w 2026: wpisz przychód, a kalkulator pokaże podatek i zdrowotną w obu formach. Kiedy ryczałt wygrywa, kiedy przegrywa.",
   openGraph: {
-    title: "Ryczałt czy liniowy w 2026, co się opłaca | Fluxlab",
+    title: "Ryczałt czy liniowy 2026? Policz w kalkulatorze | Fluxlab",
     description:
-      "Porównanie ryczałtu i podatku liniowego dla JDG w 2026. Kiedy ryczałt wygrywa, kiedy przegrywa i jak to policzyć na konkretnych liczbach.",
+      "Ryczałt czy liniowy dla JDG w 2026: wpisz przychód, a kalkulator pokaże podatek i zdrowotną w obu formach. Kiedy ryczałt wygrywa, kiedy przegrywa.",
     locale: "pl_PL",
     type: "article",
     images: [

@@ -8,7 +8,7 @@ import WyslijKoledze from "@/components/WyslijKoledze";
 import UzasadnienieZakupu from "@/components/UzasadnienieZakupu";
 
 export const metadata: Metadata = {
-  title: "FluxLab w skrócie: do przesłania w firmie | Fluxlab",
+  title: "FluxLab w skrócie: oferta, ceny i dane firmy | Fluxlab",
   description:
     "Dla szefa, księgowości i działu zakupów: co robimy, ile kosztuje, jak wygląda współpraca, co gdy coś pójdzie nie tak, dane firmy. Do zapisania jako PDF.",
   alternates: { canonical: "/dla-zespolu" },

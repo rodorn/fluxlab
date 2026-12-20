@@ -142,14 +142,14 @@ const DO_KALKULATORA = PRODUCTS.flatMap((p) => {
 });
 
 export const metadata: Metadata = {
-  title: "Cennik: usługi ze stałą ceną | Fluxlab",
+  title: "Cennik: strona 1 050 zł, automatyzacje, integracje | Fluxlab",
   description:
-    "Cennik Fluxlab: usługi ze stałą ceną w działach automatyzacja, integracje i dane, systemy i strony oraz dla osób prywatnych.",
+    "Cennik Fluxlab ze stałą ceną: strona do 5 podstron w 2 dni za 1 050 zł netto, automatyzacje, integracje i dane. Zakres i termin przy każdej usłudze.",
   alternates: { canonical: "/produkty" },
   openGraph: {
-    title: "Cennik: usługi ze stałą ceną | Fluxlab",
+    title: "Cennik: strona 1 050 zł, automatyzacje, integracje | Fluxlab",
     description:
-      "Cennik Fluxlab: usługi ze stałą ceną w działach automatyzacja, integracje i dane, systemy i strony oraz dla osób prywatnych.",
+      "Cennik Fluxlab ze stałą ceną: strona do 5 podstron w 2 dni za 1 050 zł netto, automatyzacje, integracje i dane. Zakres i termin przy każdej usłudze.",
     locale: "pl_PL",
     type: "website",
     images: [

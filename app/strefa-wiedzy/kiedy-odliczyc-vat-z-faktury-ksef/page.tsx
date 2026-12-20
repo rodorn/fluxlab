@@ -12,11 +12,11 @@ const OPIS =
   "VAT z faktury KSeF odliczysz najwcześniej za miesiąc nadania jej numeru w KSeF, nie wystawienia. Wklej numer i zobacz ten miesiąc, bez logowania.";
 
 export const metadata: Metadata = {
-  title: "Odliczysz VAT od miesiąca nadania numeru KSeF | Fluxlab",
+  title: "Kiedy odliczyć VAT z faktury KSeF? Sprawdź miesiąc | Fluxlab",
   description:
     "VAT z faktury KSeF odliczysz najwcześniej za miesiąc nadania jej numeru w KSeF, nie wystawienia. Wklej numer i zobacz ten miesiąc, bez logowania.",
   openGraph: {
-    title: "Odliczysz VAT od miesiąca nadania numeru KSeF | Fluxlab",
+    title: "Kiedy odliczyć VAT z faktury KSeF? Sprawdź miesiąc | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

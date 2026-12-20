@@ -12,11 +12,11 @@ const OPIS =
   "Czy fakturę wewnętrzną wysyła się do KSeF? Nie, od 2014 roku nie jest fakturą w rozumieniu ustawy o VAT, zostaje w ewidencji jako dokument WEW.";
 
 export const metadata: Metadata = {
-  title: "Faktura wewnętrzna a KSeF: nie wysyłaj jej | Fluxlab",
+  title: "Faktura wewnętrzna a KSeF: czy wysyłać w 2026? | Fluxlab",
   description:
     "Faktura wewnętrzna a KSeF: nie wysyłaj jej. Od 2014 roku to nie faktura w rozumieniu ustawy o VAT, zostaje w ewidencji jako dokument WEW.",
   openGraph: {
-    title: "Faktura wewnętrzna a KSeF: nie wysyłaj jej | Fluxlab",
+    title: "Faktura wewnętrzna a KSeF: czy wysyłać w 2026? | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

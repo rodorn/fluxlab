@@ -3,9 +3,9 @@ import type { Poradnik } from "./typy";
 export const poradnikiSklepy: Poradnik[] = [
   {
     slug: "allegro-api-synchronizacja-ze-sklepem",
-    tytul: "Allegro API: synchronizacja ofert ze sklepem krok po kroku",
+    tytul: "Allegro API: synchronizacja ze sklepem w 5 krokach",
     akcent: "synchronizacja",
-    opis: "Jak połączyć sklep z Allegro przez REST API: dostęp OAuth, mapowanie kategorii, limity zapytań, import zamówień bez duplikatów i kontrola rozjazdów.",
+    opis: "Allegro API w praktyce: połączenie sklepu przez REST w 5 krokach, OAuth, mapowanie kategorii, limity zapytań i import zamówień bez duplikatów.",
     lead: "REST API Allegro pozwala sklepowi przez OAuth tworzyć i zmieniać oferty, aktualizować ceny i stany oraz pobierać zamówienia. Dzięki temu nie edytujesz niczego ręcznie w dwóch miejscach. Najpierw ustal, w którą stronę płyną dane.",
     klaster: "sklepy",
     ilustracja: "sklep",

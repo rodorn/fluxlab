@@ -11,14 +11,14 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Swój adres i adres kontrahenta znajdziesz we wpisie w CEIDG albo KRS, urzędu w wyszukiwarce na gov.pl. Co zrobić, gdy adresu nie ma.";
+  "Adres do e-Doręczeń sprawdzisz w 3 miejscach: wpis w CEIDG, odpis KRS dla spółki i wyszukiwarka urzędów na gov.pl. Co zrobić, gdy adresu nie ma.";
 
-const TYTUL = "Jak sprawdzić, czy masz adres do e-Doręczeń | Fluxlab";
+const TYTUL = "Jak sprawdzić adres do e-Doręczeń firmy: 3 miejsca | Fluxlab";
 
 export const metadata: Metadata = {
-  title: "Jak sprawdzić, czy masz adres do e-Doręczeń | Fluxlab",
+  title: "Jak sprawdzić adres do e-Doręczeń firmy: 3 miejsca | Fluxlab",
   description:
-    "Swój adres i adres kontrahenta znajdziesz we wpisie w CEIDG albo KRS, urzędu w wyszukiwarce na gov.pl. Co zrobić, gdy adresu nie ma.",
+    "Adres do e-Doręczeń sprawdzisz w 3 miejscach: wpis w CEIDG, odpis KRS dla spółki i wyszukiwarka urzędów na gov.pl. Co zrobić, gdy adresu nie ma.",
   openGraph: {
     title: TYTUL,
     description: OPIS,

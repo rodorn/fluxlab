@@ -9,13 +9,13 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Gutschrift to samofaktura: klient z Niemiec wystawia ją za Ciebie. Nie trafia do KSeF; bez umowy fakturę wystawiasz sam.";
+  "Gutschrift co to znaczy: samofaktura, którą klient z Niemiec wystawia za Ciebie. Do KSeF nie trafia; bez umowy o samofakturowanie wystawiasz fakturę sam.";
 
 export const metadata: Metadata = {
-  title: "Gutschrift co to? Czy trafia do KSeF | Fluxlab",
+  title: "Gutschrift: co to jest i czy trafia do KSeF? | Fluxlab",
   description: OPIS,
   openGraph: {
-    title: "Gutschrift co to? Czy trafia do KSeF | Fluxlab",
+    title: "Gutschrift: co to jest i czy trafia do KSeF? | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

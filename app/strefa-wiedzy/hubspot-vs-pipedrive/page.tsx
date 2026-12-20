@@ -8,13 +8,13 @@ import PrevNextArticle from "@/components/PrevNextArticle";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "HubSpot vs Pipedrive, który CRM dla małej firmy | Fluxlab",
+  title: "HubSpot vs Pipedrive 2026: ceny od 14 USD i wybór | Fluxlab",
   description:
-    "HubSpot vs Pipedrive w 2026 roku: ceny, funkcje, marketing, lock-in i koszt skalowania. Konkretne wskazówki dla małej firmy B2B wybierającej CRM.",
+    "HubSpot vs Pipedrive w 2026: Pipedrive od ok. 14 USD, HubSpot Starter od ok. 20 USD za osobę. Funkcje, marketing, koszt skalowania i wybór dla B2B.",
   openGraph: {
-    title: "HubSpot vs Pipedrive, który CRM dla małej firmy | Fluxlab",
+    title: "HubSpot vs Pipedrive 2026: ceny od 14 USD i wybór | Fluxlab",
     description:
-      "HubSpot vs Pipedrive w 2026 roku: ceny, funkcje, marketing, lock-in i koszt skalowania. Konkretne wskazówki dla małej firmy B2B wybierającej CRM.",
+      "HubSpot vs Pipedrive w 2026: Pipedrive od ok. 14 USD, HubSpot Starter od ok. 20 USD za osobę. Funkcje, marketing, koszt skalowania i wybór dla B2B.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -168,7 +168,7 @@ export default function HubspotVsPipedriveArticle() {
             "@type": "Article",
             headline: "HubSpot vs Pipedrive, który CRM dla małej firmy",
             description:
-              "HubSpot vs Pipedrive w 2026 roku: ceny, funkcje, marketing, lock-in i koszt skalowania. Konkretne wskazówki dla małej firmy B2B wybierającej CRM.",
+              "HubSpot vs Pipedrive w 2026: Pipedrive od ok. 14 USD, HubSpot Starter od ok. 20 USD za osobę. Funkcje, marketing, koszt skalowania i wybór dla B2B.",
             datePublished: "2026-04-19",
             dateModified: dataZmiany("/strefa-wiedzy/hubspot-vs-pipedrive", "2026-04-19"),
             author: {

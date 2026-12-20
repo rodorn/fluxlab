@@ -9,14 +9,14 @@ import KalkulatorZus from "@/components/KalkulatorZus";
 const HREF = "/narzedzia/kalkulator-zus";
 
 export const metadata: Metadata = {
-  title: "Kalkulator Mały ZUS Plus 2027 i zdrowotna | Fluxlab",
+  title: "Kalkulator Mały ZUS Plus 2027: składka w 10 sekund | Fluxlab",
   description:
-    "Kalkulator Mały ZUS Plus 2027: wpisz przychód, wynik od razu. Też duży ZUS, ulga na start i zdrowotna. Stawki z linkiem do aktu.",
+    "Kalkulator Mały ZUS Plus 2027: wpisz przychód i od razu zobacz składkę. Też duży ZUS, ulga na start i zdrowotna, stawki 2027 z linkiem do aktu.",
   alternates: { canonical: HREF },
   openGraph: {
-    title: "Kalkulator Mały ZUS Plus 2027 i zdrowotna | Fluxlab",
+    title: "Kalkulator Mały ZUS Plus 2027: składka w 10 sekund | Fluxlab",
     description:
-      "Kalkulator Mały ZUS Plus 2027: wpisz przychód, wynik od razu. Też duży ZUS, ulga na start i zdrowotna. Stawki z linkiem do aktu.",
+      "Kalkulator Mały ZUS Plus 2027: wpisz przychód i od razu zobacz składkę. Też duży ZUS, ulga na start i zdrowotna, stawki 2027 z linkiem do aktu.",
     locale: "pl_PL",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, kalkulator ZUS" }],

@@ -5,7 +5,7 @@ import EDoreczeniaCheck from "@/components/EDoreczeniaCheck";
 import { PODMIOTY } from "@/lib/terminy-e-doreczen";
 
 export const metadata: Metadata = {
-  title: "e-Doręczenia dla firm: od kiedy obowiązek? Sprawdź | Fluxlab",
+  title: "Od kiedy e-Doręczenia? Sprawdź termin swojej firmy | Fluxlab",
   description:
     "Od kiedy firma musi mieć adres do e-Doręczeń: spółka od 1.04.2025, JDG z CEIDG sprzed 2025 od 1.10.2026. Termin i odpis po KRS w 10 sekund.",
   alternates: { canonical: "/e-doreczenia-integracja" },

@@ -11,11 +11,11 @@ const OPIS =
   "Fakturę przyjętą przez KSeF poprawia tylko sprzedawca, fakturą korygującą. Przy złym NIP robi korektę do zera i nową fakturę, a odrzucony plik wysyła od nowa.";
 
 export const metadata: Metadata = {
-  title: "Błąd w fakturze w KSeF: jak ją poprawić | Fluxlab",
+  title: "Błąd w fakturze KSeF: korekta, zły NIP, odrzucenie | Fluxlab",
   description:
     "Fakturę przyjętą przez KSeF poprawia tylko sprzedawca, fakturą korygującą. Przy złym NIP robi korektę do zera i nową fakturę, a odrzucony plik wysyła od nowa.",
   openGraph: {
-    title: "Błąd w fakturze w KSeF: jak ją poprawić | Fluxlab",
+    title: "Błąd w fakturze KSeF: korekta, zły NIP, odrzucenie | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

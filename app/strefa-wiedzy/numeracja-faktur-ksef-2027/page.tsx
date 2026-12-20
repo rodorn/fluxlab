@@ -11,7 +11,7 @@ const OPIS =
   "KSeF odrzuca fakturę z błędem 440, gdy ten sam sprzedawca wysłał już taki numer. Numeracja bez roku w numerze zacznie się powtarzać w 2027.";
 
 export const metadata: Metadata = {
-  title: "Błąd 440 w KSeF (duplikat faktury): co zrobić | Fluxlab",
+  title: "KSeF błąd 440 (duplikat faktury): 2 kroki naprawy | Fluxlab",
   description:
     "Błąd 440 w KSeF oznacza duplikat: ten numer faktury już wysłano. Nadaj nowy numer, dopisz rok do wzoru (np. 1/01/2027) i wyślij ponownie.",
   openGraph: {

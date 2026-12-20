@@ -10,14 +10,14 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Faktura RR w KSeF nie jest obowiązkowa: od 1.04.2026 możesz ją tam wystawić, a gdy rolnik wskaże Cię w KSeF, wystawiasz tam wszystkie, aż cofnie wskazanie.";
+  "Faktura VAT RR to faktura za płody rolne od rolnika ryczałtowego. W KSeF od 1.04.2026 dobrowolna; gdy rolnik Cię wskaże, wystawiasz tam wszystkie.";
 
 export const metadata: Metadata = {
-  title: "Faktura RR w KSeF 2026: obowiązek czy papier? | Fluxlab",
+  title: "Faktura RR w KSeF 2026: co to i czy obowiązkowa? | Fluxlab",
   description:
-    "Faktura RR w KSeF nie jest obowiązkowa: od 1.04.2026 możesz ją tam wystawić, a gdy rolnik wskaże Cię w KSeF, wystawiasz tam wszystkie, aż cofnie wskazanie.",
+    "Faktura VAT RR to faktura za płody rolne od rolnika ryczałtowego. W KSeF od 1.04.2026 dobrowolna; gdy rolnik Cię wskaże, wystawiasz tam wszystkie.",
   openGraph: {
-    title: "Faktura RR w KSeF 2026: obowiązek czy papier? | Fluxlab",
+    title: "Faktura RR w KSeF 2026: co to i czy obowiązkowa? | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

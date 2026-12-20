@@ -41,11 +41,11 @@ const GRUPY_KOLEJNOSC = [
 ];
 
 export const metadata: Metadata = {
-  title: "Narzędzia: kalkulatory, audyty i decyzje | Fluxlab",
+  title: "Darmowe narzędzia dla firm: KSeF, ZUS, audyt WWW | Fluxlab",
   description:
-    "Automatyzacja podatków bez rejestracji: kalkulator podatkowy JDG, sprawdzenie numeru KSeF, koszt ręcznej obsługi leadów i inne.",
+    "Darmowe narzędzia bez rejestracji: kalkulator Mały ZUS Plus 2027, podatek JDG, sprawdzenie numeru KSeF i audyt strony. Wynik w kilka sekund.",
   openGraph: {
-    title: "Narzędzia: kalkulatory, audyty i decyzje | Fluxlab",
+    title: "Darmowe narzędzia dla firm: KSeF, ZUS, audyt WWW | Fluxlab",
     description:
       "Bezpłatne narzędzia online dla firm B2B: kalkulator kosztu ręcznej obsługi leadów, decyzja zatrudnić czy zautomatyzować i inne.",
     locale: "pl_PL",

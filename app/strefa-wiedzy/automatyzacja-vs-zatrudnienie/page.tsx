@@ -11,11 +11,11 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Porównanie kosztów: automatyzacja vs zatrudnienie | Fluxlab",
+  title: "Automatyzacja vs zatrudnienie: 7 240 zł czy 900 zł | Fluxlab",
   description:
     "Ile kosztuje pracownik, a ile automat? Pensja 6 000 zł to ok. 7 240 zł miesięcznie, automatyzacja od 900 zł netto. Wyliczenie i punkt zwrotu.",
   openGraph: {
-    title: "Porównanie kosztów: automatyzacja vs zatrudnienie | Fluxlab",
+    title: "Automatyzacja vs zatrudnienie: 7 240 zł czy 900 zł | Fluxlab",
     description:
       "Ile kosztuje pracownik, a ile automat? Pensja 6 000 zł to ok. 7 240 zł miesięcznie, automatyzacja od 900 zł netto. Wyliczenie i punkt zwrotu.",
     locale: "pl_PL",

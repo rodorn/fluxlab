@@ -12,11 +12,11 @@ const OPIS =
   "Czy OCR faktur jest potrzebny po KSeF? Dla faktur z KSeF nie, to gotowy plik XML. Zostaje przy fakturach zagranicznych i paragonach.";
 
 export const metadata: Metadata = {
-  title: "OCR a KSeF: kiedy jeszcze się przydaje | Fluxlab",
+  title: "OCR a KSeF: czy OCR faktur jest jeszcze potrzebny? | Fluxlab",
   description:
     "Czy OCR faktur jest potrzebny po KSeF? Dla faktur z KSeF nie, to gotowy plik XML. Zostaje przy fakturach zagranicznych i paragonach.",
   openGraph: {
-    title: "OCR a KSeF: kiedy jeszcze się przydaje | Fluxlab",
+    title: "OCR a KSeF: czy OCR faktur jest jeszcze potrzebny? | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",
