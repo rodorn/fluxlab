@@ -64,7 +64,7 @@ const TRESC_MIN = 500;
 
 function mb(b: number): string {
   return b >= 1_048_576
-    ? `${(b / 1_048_576).toFixed(1)} MB`
+    ? `${(b / 1_048_576).toFixed(1).replace(".", ",")} MB`
     : `${Math.round(b / 1024)} kB`;
 }
 
@@ -466,7 +466,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
       klucz: "wolno_na_komorce",
       obszar: "mobile",
       waga: m.sekundNa4G > 10 ? "krytyczne" : "wazne",
-      tytul: `Na łączu komórkowym strona pobiera się około ${m.sekundNa4G} s`,
+      tytul: `Na łączu komórkowym strona pobiera się około ${String(m.sekundNa4G).replace(".", ",")} s`,
       fakt: (() => {
         const zmierzone = p.zasoby.filter((z) => z.bajty !== null).length;
         return `${mb(m.wagaCalosci)} do pobrania, licząc dokument i ${zmierzone} ${odmien(

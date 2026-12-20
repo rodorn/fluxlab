@@ -189,7 +189,7 @@ export function zlozRaportHtml(
     ${wiersz("Waga dokumentu", waga(p.htmlBajty))}
     ${wiersz("Waga całości z plikami", waga(m.wagaCalosci))}
     ${wiersz("Plików zważonych", `${d.pomiar.zasoby.filter((z) => z.bajty !== null).length} z ${d.pomiar.zasoby.length} znalezionych`)}
-    ${wiersz("Szacowany czas pobrania na łączu komórkowym", m.sekundNa4G === null ? "nie zmierzono" : `około ${m.sekundNa4G} s przy 1,6 Mb/s`)}
+    ${wiersz("Szacowany czas pobrania na łączu komórkowym", m.sekundNa4G === null ? "nie zmierzono" : `około ${String(m.sekundNa4G).replace(".", ",")} s przy 1,6 Mb/s`)}
     ${wiersz("Kompresja dokumentu", p.kompresjaHtml ? esc(p.kompresjaHtml) : "brak")}
     ${wiersz("Serwer", p.serwer ? esc(p.serwer) : "nie podaje")}
     ${wiersz("Treść po odjęciu skryptów", `${p.trescZnakow} ${odmien(p.trescZnakow, "znak", "znaki", "znaków")}`)}
