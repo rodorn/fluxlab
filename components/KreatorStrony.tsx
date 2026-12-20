@@ -325,7 +325,7 @@ function Makieta({
             key={foto}
             className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
@@ -341,12 +341,12 @@ function Makieta({
             >
               {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
             </p>
-            <h3
+            <p
               className="kreator-w kreator-w2 mt-2 text-balance font-bold leading-[1.08] tracking-tight"
               style={{ fontSize: 26 }}
             >
               {b.haslo}
-            </h3>
+            </p>
             <div className="kreator-w kreator-w3 mt-4 flex items-center gap-2.5">
               <span
                 className="rounded-full px-5 py-2.5 text-[14px] font-semibold text-white"
@@ -367,7 +367,7 @@ function Makieta({
             key={foto}
             className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
@@ -388,12 +388,12 @@ function Makieta({
             >
               {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
             </p>
-            <h3
+            <p
               className="kreator-w kreator-w2 mt-3 text-balance font-bold leading-[1.05] tracking-tight"
               style={{ fontSize: 42 }}
             >
               {b.haslo}
-            </h3>
+            </p>
             <p
               className="kreator-w kreator-w3 mt-4 text-slate-600"
               style={{ fontSize: 16, lineHeight: 1.55 }}
