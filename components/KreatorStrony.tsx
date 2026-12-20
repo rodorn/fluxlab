@@ -477,7 +477,11 @@ export default function KreatorStrony() {
       }
       if (faza === "pisze") {
         n++;
-        ustaw(cel.slice(0, n));
+        setNazwa(cel.slice(0, n));
+        if (n === 1) {
+          const w = wykryj(cel);
+          if (w) setBranza(w);
+        }
         if (n >= cel.length) faza = "stoi";
         t = setTimeout(krok, n >= cel.length ? 2800 : 55 + Math.random() * 70);
       } else if (faza === "stoi") {
