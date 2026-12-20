@@ -592,10 +592,10 @@ async function zmierzMobile(
     (t) => !/\ssrcset=/i.test(t),
   ).length;
 
-  const htmlBajty = dok
-    ? przesyl(Buffer.from(html, "utf8"), dok.odp.headers)
-    : Buffer.byteLength(html, "utf8");
-  const wagaCalosci = htmlBajty + wagaZasobow;
+  const htmlBajty = Buffer.byteLength(html, "utf8");
+  const wagaCalosci =
+    (dok ? przesyl(Buffer.from(html, "utf8"), dok.odp.headers) : htmlBajty) +
+    wagaZasobow;
   // 1,6 Mb/s to ostrożny szacunek dla przeciętnego zasięgu poza centrum miasta.
   const sekundNa4G = wagaCalosci
     ? Number((wagaCalosci / (1_600_000 / 8)).toFixed(1))
