@@ -325,7 +325,7 @@ function Makieta({
             key={foto}
             className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} decoding="sync" alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
@@ -367,7 +367,7 @@ function Makieta({
             key={foto}
             className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} decoding="sync" alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
