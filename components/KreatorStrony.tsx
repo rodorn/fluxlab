@@ -706,13 +706,19 @@ export default function KreatorStrony() {
 
       <p
         aria-live="polite"
-        className={`mx-auto mt-3 flex h-5 items-center justify-center gap-2 text-xs text-gray-500 transition-opacity duration-500 dark:text-white/55 ${demo ? "opacity-100" : "opacity-0"}`}
+        className="mx-auto mt-3 flex min-h-5 items-center justify-center gap-2 px-2 text-center text-xs text-gray-500 dark:text-white/55"
       >
-        <span className="relative flex h-2 w-2">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-          <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-        </span>
-        {demo ? "Kreator sam składa przykładowe strony. Wpisz nazwę swojej firmy." : ""}
+        {demo && (
+          <span className="relative flex h-2 w-2 shrink-0">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+          </span>
+        )}
+        {demo
+          ? "Przykłady piszą się same. Wpisz swoją firmę."
+          : nazwa.trim()
+            ? "Zmień branżę albo kolor, podgląd przebuduje się od razu."
+            : "Podgląd zmienia się z każdą literą."}
       </p>
 
       <div className="relative mx-auto mt-3 max-w-4xl">
