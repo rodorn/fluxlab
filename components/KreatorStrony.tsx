@@ -325,7 +325,7 @@ function Makieta({
             key={foto}
             className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
           >
-            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
@@ -367,7 +367,7 @@ function Makieta({
             key={foto}
             className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
           >
-            <img src={foto} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
+            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
             <div
               className="absolute inset-0"
               style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
@@ -433,8 +433,15 @@ function Makieta({
   );
 }
 
+const ROZMIAR_FOTO = "(max-width: 599px) 330px, 740px";
+
 export default function KreatorStrony() {
-  preload("/kreator/zdrowie.webp", { as: "image", fetchPriority: "high" });
+  preload("/kreator/zdrowie.webp", {
+    as: "image",
+    fetchPriority: "high",
+    imageSrcSet: "/kreator/zdrowie-m.webp 600w, /kreator/zdrowie.webp 1100w",
+    imageSizes: ROZMIAR_FOTO,
+  });
   const router = useRouter();
   const [nazwa, setNazwa] = useState(DEMO[0]);
   const [branza, setBranza] = useState(() => wykryj(DEMO[0]) ?? "inne");
@@ -509,7 +516,7 @@ export default function KreatorStrony() {
     );
     io.observe(el);
     const wstepne = setTimeout(() => {
-      for (const k of Object.keys(BRANZE)) new Image().src = `/kreator/${k}.webp`;
+      for (const k of Object.keys(BRANZE)) new Image().src = `/kreator/${k}${innerWidth < 600 ? "-m" : ""}.webp`;
     }, 1500);
     return () => {
       clearTimeout(wstepne);
