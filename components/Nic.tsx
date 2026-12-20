@@ -447,7 +447,6 @@ export default function Nic() {
     };
     const obserwator = new ResizeObserver(zaplanuj);
     obserwator.observe(main);
-    uloz();
     // Po przejściu z podstrony zegar dokumentu dawno minął START, więc
     // czekamy na koniec animacji linii hero, a nie na stałą porę.
     let start = 0;

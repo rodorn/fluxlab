@@ -37,11 +37,11 @@ export default function HeroWow() {
         x = r.left + r.width * (0.5 + 0.48 * Math.sin(s * 0.55));
         y = r.top + r.height * (0.5 + 0.38 * Math.sin(s * 1.1 + 1));
       }
-      for (const w of slowa) {
-        const r = w.getBoundingClientRect();
-        w.style.setProperty("--bx", `${x - r.left}px`);
-        w.style.setProperty("--by", `${y - r.top}px`);
-      }
+      const pozycje = slowa.map((w) => w.getBoundingClientRect());
+      slowa.forEach((w, i) => {
+        w.style.setProperty("--bx", `${x - pozycje[i].left}px`);
+        w.style.setProperty("--by", `${y - pozycje[i].top}px`);
+      });
       raf = requestAnimationFrame(klatka);
     };
     const ruszaj = () => {
