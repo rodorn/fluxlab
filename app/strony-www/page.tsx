@@ -9,6 +9,7 @@ import FormularzKrotki from "@/components/FormularzKrotki";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
 import OsCzasuStrony from "@/components/OsCzasuStrony";
 import KonfiguratorStrony from "@/components/KonfiguratorStrony";
+import KreatorStrony from "@/components/KreatorStrony";
 import ZestawStrona from "@/components/ZestawStrona";
 import MakietaStrony from "@/components/MakietaStrony";
 import WyscigStron from "@/components/WyscigStron";
@@ -113,37 +114,25 @@ export default function StronyWww() {
               <p className="section-label mb-3 animate-fade-up-1">Usługa</p>
               <h1
                 id="hero-heading"
-                className="h1-strony mb-6 animate-fade-up-2"
+                className="h1-strony mb-4 animate-fade-up-2"
               >
                 Strony internetowe dla firm
               </h1>
-              <a
-                href="#konfigurator-heading"
-                className="animate-fade-up-2 mb-5 inline-flex flex-wrap items-baseline justify-center gap-x-2 rounded-2xl border border-accent/50 bg-accent/10 px-5 py-3 text-gray-900 dark:text-white"
-              >
-                <span className="text-sm font-semibold">Landing page</span>
-                <span className="text-2xl font-bold text-accent">od 490 zł netto</span>
-                <span className="w-full text-xs text-gray-600 dark:text-gray-300">
-                  jedna podstrona, formularz do CRM, hosting w cenie
-                </span>
-              </a>
-              <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed animate-fade-up-3">
-                Nowa strona albo poprawki w istniejącej. Prosta w 2 dni,
-                firmowa w 5, sklep w 7.
+              <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 leading-relaxed animate-fade-up-3">
+                Strona firmowa do 5 podstron w 2 dni za 1 050 zł netto. Wpisz
+                nazwę firmy i zobacz swoją.
               </p>
-              <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-                <a href="#kup-strone" className="btn-primary">
-                  Kup stronę od 1 050 zł, termin 2 dni
+              <KreatorStrony />
+              <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                Landing od 490 zł, sklep w 7 dni.{" "}
+                <a href="#kup-strone" className="font-semibold text-accent underline underline-offset-2">
+                  Kup od razu
+                </a>{" "}
+                albo{" "}
+                <a href="#kontakt" className="font-semibold text-accent underline underline-offset-2">
+                  napisz do nas
                 </a>
-                <a href="#kontakt" className="btn-secondary">
-                  Napisz do nas
-                </a>
-              </div>
-              <ul className="animate-fade-up-4 mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm text-gray-600 dark:text-gray-300">
-                <li>do 5 podstron</li>
-                <li>formularz do CRM</li>
-                <li>hosting w cenie</li>
-              </ul>
+              </p>
               <div className="mt-8">
                 <OddzwonTelefon formId="strony_www" />
               </div>

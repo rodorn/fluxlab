@@ -380,9 +380,9 @@ export default function KreatorStrony() {
       email: maEmail ? kontakt : "",
       company: nazwa.trim(),
       problemType:
-        "Strona do 5 podstron, 1 050 zł (kreator na stronie głównej)",
+        "Strona do 5 podstron, 1 050 zł (kreator)",
       problemScale: "nie-wiemy",
-      message: `Kreator na stronie głównej: firma „${nazwa.trim() || "nie podano"}”, branża: ${b.etykieta}, kolor ${akcent}, adres ${adresZ(nazwa)}. Chce taką stronę za 1 050 zł.`,
+      message: `Kreator strony: firma „${nazwa.trim() || "nie podano"}”, branża: ${b.etykieta}, kolor ${akcent}, adres ${adresZ(nazwa)}. Chce taką stronę za 1 050 zł.`,
       contactPref: maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       website: (f.elements.namedItem("website") as HTMLInputElement).value,
