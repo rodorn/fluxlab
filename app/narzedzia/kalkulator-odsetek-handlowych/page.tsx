@@ -7,9 +7,9 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import KalkulatorOdsetek from "@/components/KalkulatorOdsetek";
 
 const HREF = "/narzedzia/kalkulator-odsetek-handlowych";
-const TYTUL = "Kalkulator odsetek handlowych 2026 z notą odsetkową | Fluxlab";
+const TYTUL = "Kalkulator odsetek handlowych 2026 z notą | Fluxlab";
 const OPIS =
-  "Kalkulator odsetek za opóźnienie w transakcjach handlowych: kilka faktur naraz, stopy NBP z każdego półrocza, rekompensata 40/70/100 EUR i gotowa nota odsetkowa.";
+  "Kalkulator odsetek za opóźnienie w transakcjach handlowych: kilka faktur naraz, stopy NBP z każdego półrocza, rekompensata 40/70/100 EUR i nota odsetkowa.";
 
 export const metadata: Metadata = {
   title: TYTUL,

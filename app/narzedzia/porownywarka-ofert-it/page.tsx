@@ -3,7 +3,7 @@ import ProductLanding from "@/components/ProductLanding";
 import PorownywarkaOfertIt from "@/components/PorownywarkaOfertIt";
 
 const HREF = "/narzedzia/porownywarka-ofert-it";
-const TYTUL = "Porównywarka ofert IT: ukryte koszty i luki w ofercie | Fluxlab";
+const TYTUL = "Porównywarka ofert IT: ukryte koszty i luki | Fluxlab";
 const OPIS =
   "Wpisz lub wklej 2 do 4 ofert na system, stronę lub aplikację. Policzymy koszt na 12 i 36 miesięcy, wskażemy luki i ukryte koszty oraz ułożymy ranking.";
 

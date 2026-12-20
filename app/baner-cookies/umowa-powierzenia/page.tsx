@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Umowa powierzenia przetwarzania danych: baner cookies | Fluxlab",
+  title: "Umowa powierzenia danych: baner cookies | Fluxlab",
   description:
     "Umowa powierzenia (art. 28 RODO) dla usługi Baner cookies i Consent Mode v2: zakres danych w archiwum zgód, podprocesorzy, okres przechowywania, prawa audytu.",
   alternates: { canonical: "/baner-cookies/umowa-powierzenia" },

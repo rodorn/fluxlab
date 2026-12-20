@@ -496,9 +496,9 @@ export default function PorownywarkaOfertIt() {
                     className={`h-3 w-3 rounded-full ${kol.kropka}`}
                     aria-hidden="true"
                   />
-                  <h3 className="text-base font-semibold text-gray-900 dark:text-white">
+                  <h2 className="text-base font-semibold text-gray-900 dark:text-white">
                     Oferta {i + 1}
-                  </h3>
+                  </h2>
                 </div>
                 {oferty.length > 2 && (
                   <button
@@ -678,12 +678,12 @@ export default function PorownywarkaOfertIt() {
       )}
 
       <section className={`${KARTA} p-4 sm:p-5`} aria-labelledby="lk">
-        <h3
+        <h2
           id="lk"
           className="text-base font-semibold text-gray-900 dark:text-white"
         >
           Lista kontrolna oferty
-        </h3>
+        </h2>
         <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
           Zaznacz, co oferta wyraźnie zawiera. Pozycje oznaczone gwiazdką
           wynikają z pól powyżej. Krytyczne mają największą wagę.
@@ -846,12 +846,12 @@ export default function PorownywarkaOfertIt() {
             </div>
 
             <section className={`${KARTA} p-4 sm:p-5`} aria-labelledby="rk">
-              <h3
+              <h2
                 id="rk"
                 className="text-base font-semibold text-gray-900 dark:text-white"
               >
                 Tabela porównawcza
-              </h3>
+              </h2>
               <div className="mt-3 overflow-x-auto">
                 <table className="w-full min-w-[40rem] text-left text-sm">
                   <thead>
@@ -909,12 +909,12 @@ export default function PorownywarkaOfertIt() {
             </section>
 
             <section className={`${KARTA} p-4 sm:p-5`} aria-labelledby="wk">
-              <h3
+              <h2
                 id="wk"
                 className="text-base font-semibold text-gray-900 dark:text-white"
               >
                 Koszt w czasie
-              </h3>
+              </h2>
               <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
                 Przeciągnij uchwyt, żeby zmienić horyzont. Tania oferta z wysoką
                 opłatą miesięczną zwykle w pewnym momencie przestaje być tania.
@@ -958,17 +958,17 @@ export default function PorownywarkaOfertIt() {
             </section>
 
             <section aria-labelledby="ll" className="space-y-3">
-              <h3
+              <h2
                 id="ll"
                 className="text-base font-semibold text-gray-900 dark:text-white"
               >
                 Ranking, luki i ukryte koszty
-              </h3>
+              </h2>
               {pokaz.ranking.map((w, i) => (
                 <article key={w.oferta.id} className={`${KARTA} p-4 sm:p-5`}>
-                  <h4 className="text-base font-semibold text-gray-900 dark:text-white">
+                  <h3 className="text-base font-semibold text-gray-900 dark:text-white">
                     {i + 1}. {w.oferta.nazwa}
-                  </h4>
+                  </h3>
                   <ul className="mt-2 space-y-1 text-sm text-gray-700 dark:text-gray-200">
                     {(pokaz.wyjasnienia[w.oferta.id] ?? []).map((t) => (
                       <li key={t}>{t}</li>

@@ -517,9 +517,9 @@ export default function KalkulatorPit() {
       </div>
 
       <div className="md:col-span-2">
-        <h3 className="text-sm font-semibold text-gray-900 dark:text-white">
+        <h2 className="text-sm font-semibold text-gray-900 dark:text-white">
           Skąd te liczby ({rok})
-        </h3>
+        </h2>
         <ul className="mt-3 space-y-2 text-xs text-gray-600 dark:text-gray-400">
           {zrodla.map(({ nazwa, p }) => (
             <li key={nazwa}>

@@ -312,7 +312,7 @@ export default function MapaProcesow() {
         {/* PROCESY */}
         <div className="order-2 min-w-0 space-y-4 print:hidden lg:order-1">
           <div className="flex items-center justify-between gap-2">
-            <h3 className="text-base font-bold text-gray-900 dark:text-white">Twoje procesy ({procesy.length})</h3>
+            <h2 className="text-base font-bold text-gray-900 dark:text-white">Twoje procesy ({procesy.length})</h2>
             <div className="flex gap-2">
               <button type="button" className="btn-secondary !px-3 !py-2 text-sm" onClick={() => { uzycie(); setProcesy([]); setWybrany(null); }} disabled={procesy.length === 0}>Wyczyść</button>
               <button type="button" className="btn-primary !px-3 !py-2 text-sm" onClick={dodaj}>Dodaj proces</button>

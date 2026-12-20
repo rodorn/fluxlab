@@ -6,6 +6,7 @@ const OPIS =
   "Działający przykład kalkulatora zadaszenia tarasu i pergoli. Firma wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Przykładowy kalkulator zadaszeń i pergoli | Fluxlab",
   description:
     "Działający przykład kalkulatora zadaszenia tarasu i pergoli. Firma wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.",

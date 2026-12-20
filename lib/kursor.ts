@@ -230,7 +230,7 @@ function czytajCzlon(zrodlo: string): Czlon[] {
 
 function rodzajKursora(wartosc: string): "raczka" | "inny" | null {
   const v = wartosc.trim().toLowerCase();
-  if (/\b(pointer|hand)\b/.test(v) || /var\(|url\(/.test(v)) return "raczka";
+  if (/\b(pointer|hand|grab|grabbing|move|zoom-in|zoom-out)\b/.test(v) || /var\(|url\(/.test(v)) return "raczka";
   if (/^(inherit|initial|unset|revert|revert-layer)$/.test(v)) return null;
   return v ? "inny" : null;
 }

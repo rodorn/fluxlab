@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 import GeneratorDokumentow from "@/components/GeneratorDokumentow";
 
-const TYTUL = "Generator dokumentów dla małej firmy: umowy, NDA, checklisty | Fluxlab";
+const TYTUL = "Generator dokumentów: umowy, NDA, checklisty | Fluxlab";
 const OPIS =
   "Wypełnij pola, a obok powstaje gotowy wzór umowy, NDA lub pełnomocnictwa. Drukuj do PDF, kopiuj albo pobierz .doc. Dane zostają w przeglądarce. Za darmo.";
 

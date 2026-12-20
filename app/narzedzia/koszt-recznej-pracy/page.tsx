@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 import KosztRecznejPracy from "@/components/KosztRecznejPracy";
 
-const TYTUL = "Koszt ręcznej pracy i zwrot z automatyzacji, kalkulator | Fluxlab";
+const TYTUL = "Koszt ręcznej pracy i zwrot z automatyzacji | Fluxlab";
 const OPIS =
   "Policz, ile rocznie kosztuje ręczna praca, ile da automatyzacja, jaki będzie ROI i po ilu miesiącach zwróci się wdrożenie. Wykres zysku i założenia do zmiany.";
 

@@ -5,9 +5,9 @@ import ListaKsef2027 from "@/components/ListaKsef2027";
 import { PODATNICY } from "@/lib/terminy-ksef";
 
 export const metadata: Metadata = {
-  title: "Integracja z KSeF od 1 900 zł netto, bezpłatna wycena | Fluxlab",
+  title: "Integracja z KSeF od 1 900 zł netto, wycena 0 zł | Fluxlab",
   description:
-    "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Rozpoznanie i wycena 0 zł, wdrożenie w kilka tygodni.",
+    "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Wycena 0 zł, wdrożenie w kilka tygodni.",
   alternates: { canonical: "/ksef-integracja" },
   openGraph: {
     title:

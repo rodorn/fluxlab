@@ -139,6 +139,7 @@ function Przelacznik({
         type="button"
         role="switch"
         aria-checked={wl}
+        aria-label={etykieta}
         onClick={() => set(!wl)}
         className={`relative h-6 w-11 shrink-0 rounded-full transition ${wl ? "bg-accent" : "bg-gray-300 dark:bg-gray-700"}`}
       >

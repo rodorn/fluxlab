@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 import MapaProcesow from "@/components/MapaProcesow";
 
-const TYTUL = "Mapa procesów do automatyzacji: co zautomatyzować najpierw | Fluxlab";
+const TYTUL = "Mapa procesów: co zautomatyzować najpierw | Fluxlab";
 const OPIS =
   "Dodaj procesy firmy, a narzędzie oceni opłacalność i łatwość wdrożenia, ułoży je na macierzy i poda kolejność oraz oszczędność w godzinach i złotych.";
 

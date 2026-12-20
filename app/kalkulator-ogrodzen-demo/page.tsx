@@ -6,6 +6,7 @@ const OPIS =
   "Działający przykład kalkulatora ogrodzenia i bramy. Firma ogrodzeniowa wkleja go na swoją stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Przykładowy kalkulator ogrodzeń i bram na stronę | Fluxlab",
   description:
     "Działający przykład kalkulatora ogrodzenia i bramy. Firma ogrodzeniowa wkleja go na swoją stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.",

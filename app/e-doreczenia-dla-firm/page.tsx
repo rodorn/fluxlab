@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Odbiór pism i dowodów doręczenia, rozdział do działów według reguł. Bezpłatna diagnoza.",
     url: "/e-doreczenia-dla-firm",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, e-Doręczenia dla dużych firm" }],
   },
 };
 

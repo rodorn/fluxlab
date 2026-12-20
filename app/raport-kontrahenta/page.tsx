@@ -5,7 +5,7 @@ import { PodgladRaportu } from "@/components/RaportKontrahenta";
 export const metadata: Metadata = {
   title: "Raport o kontrahencie w PDF, 19 zł | Fluxlab",
   description:
-    "Wpisujesz NIP, a w kilka minut dostajesz PDF z 17 źródeł: biała lista VAT, pełna historia KRS, MSiG, sankcje, KNF, wyroki, media, przetargi, domena. Wskaźnik ryzyka i werdykt. 19 zł netto.",
+    "Wpisujesz NIP, a w kilka minut dostajesz PDF z 17 źródeł: biała lista VAT, historia KRS, MSiG, sankcje, wyroki, media. Wskaźnik ryzyka i werdykt. 19 zł netto.",
   alternates: { canonical: "/raport-kontrahenta" },
   openGraph: {
     title: "Raport o kontrahencie w PDF, 19 zł | Fluxlab",

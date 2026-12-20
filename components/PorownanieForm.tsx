@@ -209,9 +209,9 @@ export default function PorownanieForm() {
               } bg-gray-50/60 dark:bg-gray-900/40`}
             >
               <div className="flex items-baseline justify-between gap-2">
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
                   {f.nazwa}
-                </h3>
+                </h2>
                 {best[2026] === f.v && best[2027] === f.v ? (
                   <span className="text-xs font-semibold text-accent">
                     najwięcej na rękę
@@ -296,7 +296,7 @@ export default function PorownanieForm() {
         })}
       </div>
       <div className="mt-10">
-        <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Skąd te liczby</h3>
+        <h2 className="text-sm font-semibold text-gray-900 dark:text-white">Skąd te liczby</h2>
         <ul className="mt-3 space-y-2 text-xs text-gray-600 dark:text-gray-400">
           {LATA.flatMap((rok) => {
             const st = stawki(rok);

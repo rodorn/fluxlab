@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     title: "Landing z formularzem w 10 minut, 29 zł/mies. | Fluxlab",
     description: "Ankieta po płatności i gotowa strona ofertowa z formularzem. Zgłoszenia przychodzą na Twój e-mail.",
     type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, landing z formularzem" }],
   },
 };
 

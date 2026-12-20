@@ -6,6 +6,7 @@ const OPIS =
   "Przykład kalkulatora klimatyzacji i pompy powietrze-powietrze. Instalator wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Przykładowy kalkulator klimatyzacji | Fluxlab",
   description:
     "Przykład kalkulatora klimatyzacji i pompy powietrze-powietrze. Instalator wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.",

@@ -14,6 +14,7 @@ const OPIS =
   "Działający przykład kalkulatora oszczędności PV z opcją magazynu energii. Firma OZE osadza go na swojej stronie jednym iframe, a zapytania trafiają do jej CRM.";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Przykładowy kalkulator PV z magazynem dla OZE | Fluxlab",
   description:
     "Działający przykład kalkulatora oszczędności PV z opcją magazynu energii. Firma OZE osadza go na swojej stronie jednym iframe, a zapytania trafiają do jej CRM.",

@@ -4,7 +4,7 @@ import EtatB2bOutsourcing from "@/components/EtatB2bOutsourcing";
 
 const HREF = "/narzedzia/etat-b2b-outsourcing";
 const TYTUL =
-  "Etat, B2B czy outsourcing: kalkulator kosztu dla firmy 2026 | Fluxlab";
+  "Etat, B2B czy outsourcing: kalkulator kosztu 2026 | Fluxlab";
 const OPIS =
   "Porównaj roczny koszt programisty na etacie, B2B i outsourcingu: składki ZUS pracodawcy 2026, urlop, rekrutacja, sprzęt i wdrożenie. Założenia zmienisz.";
 

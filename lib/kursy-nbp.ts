@@ -7,7 +7,7 @@ export const WALUTY = [
 
 export type Kurs = { dzien: string; mid: number; tabela: string };
 
-export const MAX_DNI = 350;
+export const MAX_DNI = 366;
 
 export function dataOk(s: string): boolean {
   return /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + "T00:00:00Z"));
@@ -23,6 +23,19 @@ export function dzis(): string {
 }
 
 export async function pobierzKursy(
+  waluta: string,
+  od: string,
+  doDnia: string,
+): Promise<Kurs[]> {
+  const czesci: Promise<Kurs[]>[] = [];
+  for (let start = od; start <= doDnia; start = przesun(start, 300)) {
+    const koniec = przesun(start, 299) < doDnia ? przesun(start, 299) : doDnia;
+    czesci.push(pobierzOkres(waluta, start, koniec));
+  }
+  return (await Promise.all(czesci)).flat();
+}
+
+async function pobierzOkres(
   waluta: string,
   od: string,
   doDnia: string,

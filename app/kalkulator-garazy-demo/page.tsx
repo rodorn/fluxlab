@@ -6,6 +6,7 @@ const OPIS =
   "Działający przykład kalkulatora garażu blaszanego, wiaty lub hali. Producent wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: "Przykładowy kalkulator garaży, wiat i hal | Fluxlab",
   description:
     "Działający przykład kalkulatora garażu blaszanego, wiaty lub hali. Producent wkleja go na stronę, klient widzi koszt z montażem, a zapytanie trafia do firmy.",
