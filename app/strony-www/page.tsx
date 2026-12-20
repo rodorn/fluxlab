@@ -10,11 +10,7 @@ import OddzwonTelefon from "@/components/OddzwonTelefon";
 import OsCzasuStrony from "@/components/OsCzasuStrony";
 import KonfiguratorStrony from "@/components/KonfiguratorStrony";
 import ZestawStrona from "@/components/ZestawStrona";
-import GeneratorHasla from "@/components/GeneratorHasla";
-import PoleAudytu from "@/components/PoleAudytu";
-import WyscigStron from "@/components/WyscigStron";
 import MakietaStrony from "@/components/MakietaStrony";
-import TasmaEtapow from "@/components/TasmaEtapow";
 import TabelaCennika from "@/components/TabelaCennika";
 import DlaZakupow from "@/components/DlaZakupow";
 
@@ -88,16 +84,6 @@ const faq = [
       "Tak. Strona z CMS start i strona firmowa dostają prosty CMS, w którym edytujesz teksty jak dokument. Strona w 2 dni nie ma panelu, zmiany robimy my.",
   },
   {
-    question: "Hosting i domena?",
-    answer:
-      "Hosting jest w cenie wdrożenia. Domenę kupujesz na siebie (50-150 zł/rok), konfigurację robimy my.",
-  },
-  {
-    question: "Co jest w cenie landing page za 490 zł?",
-    answer:
-      "Jedna podstrona z formularzem, który trafia do CRM, hosting w cenie wdrożenia i zakres spisany w punktach. Cena netto. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Więcej podstron to strona w 2 dni od 1 050 zł.",
-  },
-  {
     question: "Co jest w cenie strony w 2 dni (1 050 zł)?",
     answer:
       "Do 5 podstron, formularz kontaktowy, kalendarz spotkań i hosting w cenie wdrożenia. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Płatność przez Useme albo fakturą z góry.",
@@ -130,7 +116,6 @@ export default function StronyWww() {
               >
                 Strony internetowe dla firm
               </h1>
-              <OddzwonTelefon formId="strony_www" />
               <a
                 href="#konfigurator-heading"
                 className="animate-fade-up-2 mb-5 inline-flex flex-wrap items-baseline justify-center gap-x-2 rounded-2xl border border-accent/50 bg-accent/10 px-5 py-3 text-gray-900 dark:text-white"
@@ -158,6 +143,9 @@ export default function StronyWww() {
                 <li>formularz do CRM</li>
                 <li>hosting w cenie</li>
               </ul>
+              <div className="mt-8">
+                <OddzwonTelefon formId="strony_www" />
+              </div>
               <FormularzKrotki formId="krotki_web" />
             </div>
           </div>
@@ -185,24 +173,11 @@ export default function StronyWww() {
           </div>
         </section>
 
-        <KonfiguratorStrony />
-
         <ZestawStrona />
 
-        <section id="audyt" className="scroll-mt-20 container-wide">
-          <div className="mx-auto max-w-5xl py-10 text-center lg:py-12">
-            <h2 className="h2-sekcji mb-3">Sprawdź swoją stronę w minutę</h2>
-            <PoleAudytu />
-          </div>
-        </section>
-
-        <GeneratorHasla />
+        <KonfiguratorStrony />
 
         <MakietaStrony />
-
-        <WyscigStron />
-
-        <TasmaEtapow />
 
         <section id="cennik" className="scroll-mt-20 container-wide">
           <div className="py-10 lg:py-12">
