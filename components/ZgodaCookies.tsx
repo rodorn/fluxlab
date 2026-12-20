@@ -80,7 +80,7 @@ export default function ZgodaCookies() {
       role="dialog"
       aria-label="Zgoda na cookies"
       hidden={!widoczne}
-      className="cookie-consent print:hidden fixed bottom-2 left-2 right-2 z-[45] rounded-xl border border-gray-200 bg-white p-3 text-xs shadow-2xl dark:border-white/10 dark:bg-gray-900 md:bottom-4 md:left-4 md:right-auto md:max-w-sm md:rounded-2xl md:p-4 md:text-sm"
+      className="cookie-consent print:hidden fixed bottom-2 left-2 right-2 z-[45] rounded-xl border border-gray-200 bg-white p-3 text-xs shadow-2xl dark:border-white/10 dark:bg-gray-900 md:bottom-4 md:left-4 md:right-auto md:max-w-2xl md:items-center md:gap-4 md:rounded-2xl md:px-4 md:py-2.5 md:text-[13px]"
     >
       <p className="text-gray-700 dark:text-gray-300">
         <span className="zgoda-krotko hidden">Ciasteczka tylko po zgodzie.</span>
@@ -88,17 +88,17 @@ export default function ZgodaCookies() {
           Ciasteczka Google Analytics{CLARITY_ID ? ", Microsoft Clarity" : ""} oraz reklam Google i Meta (w tym remarketing) zapisujemy tylko po „Akceptuj”.
         </span>
         <span className="hidden md:inline">
-          Liczymy odwiedziny w Google Analytics i skuteczność reklam Google i Meta. „Akceptuj” oznacza zgodę na ciasteczka analityczne i reklamowe, w tym na reklamy Google i Meta (Facebook, Instagram) dopasowane do tej wizyty (remarketing){CLARITY_ID ? " oraz na zapis przebiegu wizyty w Microsoft Clarity" : ""}. Bez zgody nic nie zapisujemy.
+          Analityka i reklamy Google i Meta (z remarketingiem){CLARITY_ID ? ", Microsoft Clarity" : ""} tylko po „Akceptuj”.
         </span>{" "}
         <Link href="/polityka-prywatnosci" className="text-accent underline underline-offset-2">
           Szczegóły
         </Link>
       </p>
-      <div className="zgoda-przyciski mt-2 flex gap-2 md:mt-3">
-        <button type="button" onClick={() => zapisz(true)} className="btn-primary flex-1 px-3 py-2 text-xs md:px-4 md:py-2 md:text-sm">
+      <div className="zgoda-przyciski mt-2 flex gap-2 md:mt-0 md:shrink-0">
+        <button type="button" onClick={() => zapisz(true)} className="btn-primary flex-1 px-3 py-2 text-xs md:px-4 md:py-1.5 md:text-[13px]">
           Akceptuj
         </button>
-        <button type="button" onClick={() => zapisz(false)} className="btn-secondary flex-1 px-3 py-2 text-xs md:px-4 md:py-2 md:text-sm">
+        <button type="button" onClick={() => zapisz(false)} className="btn-secondary flex-1 px-3 py-2 text-xs md:px-4 md:py-1.5 md:text-[13px]">
           Odrzuć
         </button>
       </div>

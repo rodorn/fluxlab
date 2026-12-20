@@ -319,6 +319,7 @@ export default function KreatorStrony() {
   const [wysylka, setWysylka] = useState(false);
   const ramka = useRef<HTMLDivElement>(null);
   const zgloszone = useRef(new Set<string>());
+  const przewiniete = useRef(false);
 
   const raz = (z: string) => {
     if (zgloszone.current.has(z)) return;
@@ -444,6 +445,12 @@ export default function KreatorStrony() {
           maxLength={40}
           autoComplete="organization"
           onChange={(e) => zmienNazwe(e.target.value)}
+          onFocus={(e) => {
+            if (przewiniete.current) return;
+            przewiniete.current = true;
+            const g = e.currentTarget.getBoundingClientRect().top;
+            if (g > 140) window.scrollBy({ top: g - 110, behavior: "smooth" });
+          }}
           placeholder="Wpisz nazwę firmy, np. Fizjo Wola"
           className="flex-1 rounded-xl border border-gray-300 bg-white px-4 py-3.5 text-base text-gray-900 shadow-sm outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/15 dark:border-white/15 dark:bg-white/[0.05] dark:text-white"
         />
@@ -589,6 +596,7 @@ export default function KreatorStrony() {
             {wysylka ? "Wysyłam…" : "Chcę tę stronę"}
           </button>
         </div>
+        <div data-zgody-kontener="" className="text-left" />
         {blad && (
           <p role="alert" className="mt-2 text-center text-sm text-red-600">
             {blad}

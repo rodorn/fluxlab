@@ -1372,6 +1372,12 @@ p {
     bottom: var(--zgoda-h, 0px);
   }
 }
+/* Komputer: okno zgody w jednej linii, tekst i przyciski obok siebie */
+@media (min-width: 768px) {
+  body .cookie-consent:not([hidden]) {
+    display: flex;
+  }
+}
 /* Telefon: okno zgody to jednolinijkowy pasek przyklejony do dołu (najwyżej 64 px); strona dostaje odstęp, więc formularz i przycisk Wyślij da się odsłonić */
 @media (max-width: 767px) {
   body .cookie-consent:not([hidden]) {
