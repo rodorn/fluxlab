@@ -754,7 +754,7 @@ export default function KreatorStrony() {
           aria-hidden
           className="pointer-events-none absolute -inset-x-16 -inset-y-10 -z-10 hidden rounded-[3rem] blur-3xl transition-colors duration-700 dark:block"
           style={{
-            background: `radial-gradient(55% 50% at 50% 55%, ${akcent}70, transparent 72%)`,
+            background: `radial-gradient(55% 50% at 50% 55%, ${akcent}4d, transparent 72%)`,
           }}
         />
         <div
