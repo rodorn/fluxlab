@@ -21,9 +21,9 @@ export default function LiczbyFluxlab() {
         {KARTY.map(([liczba, opis]) => (
           <li
             key={opis}
-            className="rounded-2xl border border-gray-200 bg-white p-6 text-gray-900 dark:border-white/10 dark:bg-white/[0.03] dark:text-white"
+            className="kafel-liczby relative overflow-hidden rounded-2xl border border-gray-200 bg-white p-6 text-gray-900 dark:border-white/10 dark:bg-white/[0.03] dark:text-white"
           >
-            <p className="text-4xl font-semibold tabular-nums tracking-[-0.035em] sm:text-5xl">{liczba}</p>
+            <p className="kafel-liczby__liczba text-4xl font-semibold tabular-nums tracking-[-0.035em] sm:text-5xl">{liczba}</p>
             <p className="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">{opis}</p>
           </li>
         ))}
