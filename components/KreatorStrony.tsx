@@ -494,7 +494,7 @@ export default function KreatorStrony() {
         clearTimeout(t);
         if (w.isIntersecting && demoRef.current) t = setTimeout(krok, 700);
       },
-      { threshold: 0.25 },
+      { threshold: 0 },
     );
     io.observe(el);
     return () => {
