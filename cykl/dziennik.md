@@ -15588,3 +15588,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 5e08fd94 (produkcja: link obecny w HTML /narzedzia/kalkulator-zus), cykl/z13-kalkulator-zus-2026-12-20.txt, cykl/z16-artykul-2026-12-21.txt. Lokalny build nie działa (znany stan), spojnosc.mjs bez uwag do zmienionego pliku.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17-Z19 w poniedziałek rano (GSC, indeks, zamknięcie doby); publikacja artykułu KSeF według szkicu.
+
+## 2026-12-21 00:43
+**Kanał:** brak (czekam na Z17 o 02:40).
+**Co zrobione:** nic nowego: w planie nie ma zadania, którego godzina „nie wcześniej niż" już minęła (najbliższe Z17 pon 02:40, GSC dane do 19.12).
+**Ruch:** pomiar-kanalow 00:43: doba 54 sesji (57 odsłon), bez odsyłacza 36, Google 5, Facebook ok. 6, Bing 2, LinkedIn 1; 7 dni 704 sesji, Google 175, google-ads 46, b2b 40. raport_ruchu: doba 748 odsłon / 396 osób (surowo), formularze 7 dni: 0 wysłanych zapytań.
+**Dowód:** brak zmian w kodzie, bez commita.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 (02:40), Z18 (03:40), Z19 (05:40).
