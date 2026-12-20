@@ -28,6 +28,7 @@ import FormularzKrotki from "@/components/FormularzKrotki";
 import SwiatloFraktal from "@/components/SwiatloFraktal";
 import PoleAudytu from "@/components/PoleAudytu";
 import ZdarzenieRaz from "@/components/ZdarzenieRaz";
+import KreatorStrony from "@/components/KreatorStrony";
 import type { WariantHaka } from "@/lib/warianty-haka";
 
 // Oferta jak w szkoleniu produktowym (16.10.2026): projekty z ceną z góry,
@@ -283,7 +284,7 @@ export default function StronaGlowna({
           ) : wariant === "telefon" ? (
             <>
               <NaglowekSklada
-                tekst={"Strona dla firmy w\u00a03\u00a0dni"}
+                tekst={"Strona dla firmy w\u00a02\u00a0dni"}
               />
               <p className="animate-fade-up-1 mx-auto mt-6 max-w-xl text-lg text-gray-600 dark:text-white/65">
                 Do 5 podstron za 1 050 zł, cena z góry. Zostaw numer, oddzwonimy
@@ -315,29 +316,18 @@ export default function StronaGlowna({
                 tekst={"Strona, która przynosi zapytania"}
               />
               <PodtytulZrodlo />
-              <div
-                data-poza-reklama=""
-                className="animate-fade-up-1 mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row"
-              >
-                <a
-                  id="cta-hero"
-                  href="#kontakt"
-                  className="btn-primary btn-lg w-full sm:w-auto sm:min-w-60"
-                >
-                  Bezpłatna wycena, 0 zł
-                </a>
-                <a
-                  href="/strony-www"
-                  className="btn-secondary btn-lg w-full sm:w-60"
-                >
-                  Zobacz ceny stron
-                </a>
-              </div>
+              <KreatorStrony />
               <p
                 data-poza-reklama=""
                 className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60"
               >
-                Landing od 490 zł, naprawa obecnej strony od 150 zł
+                Landing od 490 zł, naprawa obecnej strony od 150 zł.{" "}
+                <Link
+                  href="/strony-www"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
+                  Zobacz ceny
+                </Link>
               </p>
               <ZgloszenieCrm />
               <FormularzKrotki formId="krotki_home" />
