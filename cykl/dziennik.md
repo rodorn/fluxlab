@@ -15556,3 +15556,27 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 2e3b1882, curl produkcji pokazuje oba linki, IndexNow 2 adresy. Lokalny build niemożliwy (node_modules), spojnosc.mjs bez nowych uwag.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17-Z19 w poniedziałek rano.
+
+## 2026-12-20 16:43
+**Kanał:** widoczność / Facebook, wykonanie planu ruchu (Z8).
+**Co zrobione:** zlecono sesji fanpage'a post o kalkulatorze ZUS 2027 z linkiem z utm_source=facebook&utm_campaign=kalkulator-zus-post. FL_meta jest uśpiona, wiadomość przejęła FL_SoMe (doręczono 16:43). Przed zleceniem sprawdzono kolejkę: 0 wpisów z tym utm, wpisy o ZUS (853, 1464, 1471) istnieją, więc sesji kazano nie powtarzać ich treści.
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby, Facebook 5 w dobie / 39 w tygodniu, Google organiczny 5. Nowego odczytu raportu nie wpisano (tylko tabela rozmiarów), post jeszcze nie wyszedł.
+**Dowód:** wynik `sesja napisz FL_meta` (doręczono do FL_SoMe 16:43), plan-ruchu.md Z8 oznaczone.
+**Dla Pawła:** nic.
+**Zostało otwarte:** czy post wyszedł (odpowiedź sesji); w następnej dobie sesje z utm_campaign=kalkulator-zus-post; Z17-Z19 w poniedziałek rano.
+
+## 2026-12-20 18:43
+**Kanał:** pomiar / formularze (plan ruchu Z9).
+**Co zrobione:** rozbiór 10 form_start z 7 dni po sesjach; wskazane tarcie: brak pomiaru pola i wysłania.
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby, Google organiczny 5; nowego odczytu raportu nie powtarzano. W 7 dniach 10 form_start, 207 widok_formularza, 0 wysłań, 9 z 10 startów na telefonie.
+**Dowód:** cykl/z9-formularze-2026-12-20.txt, Z9 oznaczone w planie. Bez zmian w kodzie i bez commita.
+**Dla Pawła:** nic.
+**Zostało otwarte:** dopisać w PomiarFormularzy.tsx zdarzenia pola i wysłania (zadanie do wzięcia przez strategię); Z17-Z19 w poniedziałek rano.
+
+## 2026-12-20 20:43
+**Kanał:** konwersja ruchu (plan Z10-Z12), bez kanału zewnętrznego.
+**Co zrobione:** w formularzu krótkim pole kontaktu ma przykład w placeholderze (E-mail, np. jan@firma.pl); kontrola 60 losowych adresów z mapy: 60 razy 200, brak błędów.
+**Ruch:** raport_ruchu: 7 dni 3799 sesji, 7 form_start, 0 wysłanych zapytań; źródła bez zmian (szczegóły w raporcie).
+**Dowód:** commit 1ca20cc4 (READY, placeholder widoczny w curl /strony-www), cykl/z11-mapa-2026-12-20.txt. Lokalny build nie działa (znany stan), sprawdzenie przez Vercel; zrzut telefonu 390 px bez błędów konsoli (zbyt długi, by odczytać pole, potwierdzenie curlem).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13 (kalkulator ZUS, po 18:40) i dalsze w planie.
