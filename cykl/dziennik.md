@@ -15500,3 +15500,26 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Trzy najważniejsze zadania na dziś:** Z2-Z3 (title i description dwóch stron z pozycji 4-15), Z5-Z6 (odpowiedź w pierwszym zdaniu na stronach cytowanych przez Bing), Z8 (post na Facebooku z utm o kalkulatorze ZUS).
 **Plan:** cykl/plan-ruchu.md, 19 zadań (Z1 = zamknięcie Z18 z planu 19.12; Z17-Z19 w poniedziałek 21.12 nad ranem).
 **Dla Pawła:** nic.
+
+## 2026-12-20 06:50
+**Kanał:** pomiar wszystkich kanałów (Z1, zamknięcie planu 19.12).
+**Co zrobione:** plan 19.12 zamknięty; zmierzone kanały, uruchomienia /sprawdzenie-nip i powtórka Z13 na stronie biała lista.
+**Ruch:** raport_ruchu: doba 834 odsłony, 383 osoby (452 odsłony to piksele b2b-email), 7 dni 3865 osób. Sesje ludzi z pomiar-kanalow.py: 71 w dobie, 733 w 7 dni.
+
+| Kanał | doba | 7 dni |
+|---|---|---|
+| Google organiczny | 5 | 175 |
+| google-ads (zatrzymany) | 1 | 60 |
+| b2b | 5 | 47 |
+| Facebook (wszystkie domeny) | 11 | 48 |
+| YouTube | 0 | 11 |
+| Bing | 1 | 18 |
+| AI (chatgpt, gemini) | 0 | 5 |
+| Threads | 0 | 3 |
+| LinkedIn | 0 | 2 |
+| bez odsyłacza | 48 | 379 |
+
+/sprawdzenie-nip: 0 zdarzeń w dobie, 2 dni wstecz 4 odsłony i 0 uruchomień (zmiana fdb9798b jeszcze bez efektu, za mało danych). Z13 powtórzone: po 18.12 20:00 na biała-lista tylko 1 sesja Google, 0 przejść dalej; przed zmianą 139 sesji, 9 widziało narzędzie, 4 przeszły dalej. Wniosek: za mało danych, ocena 21.12.
+**Dowód:** cykl/z1-zamkniecie-2026-12-20.txt, cykl/plan-ruchu.md (Z1 [x]).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z2 i dalsze w planie.
