@@ -3276,7 +3276,7 @@ h1 .szeryf-ciag + .szeryf-ciag {
   border-radius: inherit;
   pointer-events: none;
   background:
-    radial-gradient(260px circle at var(--kx) var(--ky), rgb(var(--accent) / calc(0.09 * var(--kd))), transparent 70%);
+    radial-gradient(260px circle at var(--kx) var(--ky), rgb(var(--accent) / calc(0.14 * var(--kd))), transparent 70%);
 }
 .kafel-liczby__obwodka::after {
   content: "";
@@ -3295,10 +3295,11 @@ h1 .szeryf-ciag + .szeryf-ciag {
 }
 .dark .kafel-liczby__obwodka {
   background:
-    radial-gradient(260px circle at var(--kx) var(--ky), rgb(129 112 255 / calc(0.2 * var(--kd))), transparent 70%);
+    radial-gradient(320px circle at var(--kx) var(--ky), rgb(129 112 255 / calc(0.34 * var(--kd))), transparent 70%);
 }
 .dark .kafel-liczby__obwodka::after {
-  background: radial-gradient(200px circle at var(--kx) var(--ky), rgb(196 181 253 / var(--kd)), transparent 72%);
+  padding: 1.5px;
+  background: radial-gradient(240px circle at var(--kx) var(--ky), rgb(216 206 255 / var(--kd)), rgb(139 120 255 / calc(0.5 * var(--kd))) 40%, transparent 75%);
 }
 @media (hover: hover) and (pointer: fine) {
   .kafel-liczby:hover {
