@@ -135,15 +135,37 @@ export default function TloKursora() {
       }
     };
 
+    let karty: HTMLElement[] = [];
+    let prostokaty: DOMRect[] = [];
+    const wKarcie = (x: number, y: number, m: number) =>
+      prostokaty.some(
+        (k) =>
+          x > k.left - m && x < k.right + m && y > k.top - m && y < k.bottom + m,
+      );
+
     let odczyt = 0;
     const rysuj = (t: number) => {
       klatka = 0;
       if (t - odczyt > 120) {
         czytajKolory();
+        karty = [...document.querySelectorAll<HTMLElement>("[data-kursor-karta]")];
         odczyt = t;
       }
       mysz.cx += (mysz.x - mysz.cx) * 0.22;
       mysz.cy += (mysz.y - mysz.cy) * 0.22;
+      prostokaty = [];
+      for (const el of karty) {
+        const k = el.getBoundingClientRect();
+        if (k.bottom < 0 || k.top > innerHeight) continue;
+        const dx = Math.max(k.left - mysz.cx, 0, mysz.cx - k.right);
+        const dy = Math.max(k.top - mysz.cy, 0, mysz.cy - k.bottom);
+        const blisko = Math.max(0, 1 - Math.hypot(dx, dy) / R);
+        el.style.setProperty("--kx", `${(mysz.cx - k.left).toFixed(1)}px`);
+        el.style.setProperty("--ky", `${(mysz.cy - k.top).toFixed(1)}px`);
+        el.style.setProperty("--kd", blisko.toFixed(3));
+        if (blisko > 0) prostokaty.push(k);
+      }
+      const kursorWKarcie = wKarcie(mysz.cx, mysz.cy, 0);
       const ox = Math.round(mysz.cx - R);
       const oy = Math.round(mysz.cy - R);
       cv.style.transform = `translate3d(${ox}px,${oy}px,0)`;
@@ -153,7 +175,7 @@ export default function TloKursora() {
       const czas = t / 1000;
       const bezruch = t - ostatni;
 
-      if (bezruch > ZWLOKA && !fraktal) {
+      if (bezruch > ZWLOKA && !fraktal && !kursorWKarcie) {
         fraktal = {
           x: mysz.x,
           y: mysz.y,
@@ -188,7 +210,7 @@ export default function TloKursora() {
             (j + 0.15 + los(i, j, 4) * 0.7) * KROK +
             Math.sin(czas * f * 0.8 + a) * 6;
           const d = Math.hypot(x - mysz.cx, y - mysz.cy);
-          if (d > R) continue;
+          if (d > R || wKarcie(x, y, 6)) continue;
           const blask = 0.75 + 0.25 * Math.sin(czas * (1.3 + f * 2) + a * 3);
           pkt.push({
             x: x - ox,
@@ -207,6 +229,7 @@ export default function TloKursora() {
           const q = pkt[b];
           const d = Math.hypot(p.x - q.x, p.y - q.y);
           if (d > KROK * 1.55) continue;
+          if (wKarcie((p.x + q.x) / 2 + ox, (p.y + q.y) / 2 + oy, 2)) continue;
           const al = Math.min(p.w, q.w) * (1 - d / (KROK * 1.55)) * sila * 1.3;
           if (al < 0.02) continue;
           ctx.strokeStyle = `rgb(${kolor} / ${al})`;
@@ -217,7 +240,7 @@ export default function TloKursora() {
         }
       }
 
-      if (!fraktal) {
+      if (!fraktal && !kursorWKarcie) {
         const blisko = pkt
           .map((p) => ({ p, d: Math.hypot(p.x - mx, p.y - my) }))
           .sort((u, v) => u.d - v.d)
@@ -272,6 +295,7 @@ export default function TloKursora() {
     };
     const onLeave = () => {
       cv.style.opacity = "0";
+      for (const el of karty) el.style.setProperty("--kd", "0");
     };
     window.addEventListener("pointermove", onMove, { passive: true });
     document.documentElement.addEventListener("pointerleave", onLeave);
