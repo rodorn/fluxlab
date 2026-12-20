@@ -1,0 +1,4 @@
+Sesje Google (bez kampanii, bez botów) na /narzedzia/kalkulator-zus od 18.12 20:00 do 20.12 22:43: 2 sesje (za mało danych, < 10).
+Obie: odslona, widok_narzedzia, narzedzie_start, dotyk_pola, zgoda_tak, przewiniecie_25, aktywny_30s; przewiniecie_50 0.
+Przejścia na kolejną stronę: 0. Odsłon kalkulatora w ostatniej dobie: 1.
+Wniosek: nikt nie przechodzi dalej, więc Z14 (jeden link pod wynikiem) wykonać.

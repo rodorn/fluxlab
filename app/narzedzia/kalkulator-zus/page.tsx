@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -64,6 +65,9 @@ export default function KalkulatorZusPage() {
           <div className="mt-10">
             <NazwaNarzedzia href="/narzedzia/kalkulator-zus" />
             <KalkulatorZus />
+            <p className="mt-6 text-center text-gray-600 dark:text-gray-300">
+              Prowadzisz jednoosobową firmę? Od 2027 dojdzie KSeF: <Link href="/ksef-2027" className="font-semibold text-accent hover:underline">sprawdź, od kiedy dotyczy Ciebie</Link>.
+            </p>
           </div>
 
           <div className="mt-16 max-w-3xl mx-auto">
