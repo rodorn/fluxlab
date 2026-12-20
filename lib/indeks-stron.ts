@@ -598,9 +598,9 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Podatek z działalności (skala, liniowy, ryczałt) i z etatu: zaliczki miesięczne, zeznanie roczne, wspólne rozliczenie z małżonkiem i kwota na rękę."
   },
   {
-    "url": "/narzedzia/kalkulator-odsetek",
-    "tytul": "Kalkulator odsetek ustawowych i handlowych 2026",
-    "opis": "Odsetki ustawowe za opóźnienie, handlowe i maksymalne dla kilku faktur naraz, ze zmianami stóp NBP, rekompensatą 40 EUR i notą odsetkową."
+    "url": "/narzedzia/kalkulator-odsetek-handlowych",
+    "tytul": "Kalkulator odsetek handlowych 2026 z notą odsetkową",
+    "opis": "Odsetki za opóźnienie w transakcjach handlowych, ustawowe i maksymalne dla kilku faktur naraz, ze zmianami stóp NBP, rekompensatą 40 EUR i notą odsetkową."
   },
   {
     "url": "/narzedzia/kalkulator-zus",

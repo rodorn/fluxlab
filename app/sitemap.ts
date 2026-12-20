@@ -721,7 +721,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/narzedzia/kalkulator-odsetek`,
+      url: `${baseUrl}/narzedzia/kalkulator-odsetek-handlowych`,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     },

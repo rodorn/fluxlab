@@ -24,14 +24,14 @@ type Firma = { nip: string; nazwa: string; adres: string };
 
 const RODZAJE: { id: Rodzaj; nazwa: string; opis: string }[] = [
   {
-    id: "ustawowe",
-    nazwa: "Ustawowe za opóźnienie",
-    opis: "stopa referencyjna NBP + 5,5 pkt proc., art. 481 KC",
-  },
-  {
     id: "handlowe",
     nazwa: "Handlowe (B2B)",
     opis: "stopa referencyjna NBP + 10 pkt proc., stała przez półrocze",
+  },
+  {
+    id: "ustawowe",
+    nazwa: "Ustawowe za opóźnienie",
+    opis: "stopa referencyjna NBP + 5,5 pkt proc., art. 481 KC",
   },
   {
     id: "maksymalne",
@@ -185,7 +185,7 @@ function PoleNip({
 }
 
 export default function KalkulatorOdsetek() {
-  const [rodzaj, setRodzaj] = useState<Rodzaj>("ustawowe");
+  const [rodzaj, setRodzaj] = useState<Rodzaj>("handlowe");
   const [publiczny, setPubliczny] = useState(false);
   const [umowna, setUmowna] = useState("12");
   const [dolicz, setDolicz] = useState(true);

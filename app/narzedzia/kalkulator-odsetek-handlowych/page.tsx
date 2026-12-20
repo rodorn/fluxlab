@@ -6,10 +6,10 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import KalkulatorOdsetek from "@/components/KalkulatorOdsetek";
 
-const HREF = "/narzedzia/kalkulator-odsetek";
-const TYTUL = "Kalkulator odsetek ustawowych i handlowych 2026 | Fluxlab";
+const HREF = "/narzedzia/kalkulator-odsetek-handlowych";
+const TYTUL = "Kalkulator odsetek handlowych 2026 z notą odsetkową | Fluxlab";
 const OPIS =
-  "Kalkulator odsetek ustawowych za opóźnienie i w transakcjach handlowych: kilka faktur naraz, zmiany stóp NBP, rekompensata 40 EUR i gotowa nota odsetkowa.";
+  "Kalkulator odsetek za opóźnienie w transakcjach handlowych: kilka faktur naraz, stopy NBP z każdego półrocza, rekompensata 40/70/100 EUR i gotowa nota odsetkowa.";
 
 export const metadata: Metadata = {
   title: TYTUL,
@@ -26,12 +26,12 @@ export const metadata: Metadata = {
 
 const faq = [
   {
-    q: "Ile wynoszą odsetki ustawowe za opóźnienie w 2026 roku?",
-    a: "To stopa referencyjna NBP plus 5,5 punktu procentowego. Od 5 marca 2026 roku stopa referencyjna wynosi 3,75%, więc odsetki ustawowe za opóźnienie to 9,25% rocznie.",
+    q: "Ile wynoszą odsetki handlowe w 2026 roku?",
+    a: "Stopa referencyjna NBP z 1 stycznia albo 1 lipca plus 10 punktów procentowych. W drugim półroczu 2026 roku to 13,75% rocznie. Gdy dłużnikiem jest podmiot publiczny albo leczniczy, dolicza się 8 punktów zamiast 10.",
   },
   {
     q: "Czym różnią się odsetki handlowe od ustawowych?",
-    a: "Odsetki handlowe należą się między firmami. Wynoszą stopę referencyjną z 1 stycznia albo 1 lipca plus 10 punktów, a gdy dłużnikiem jest podmiot publiczny, plus 8. Stopa nie zmienia się przez całe półrocze, nawet gdy NBP zmieni stopy.",
+    a: "Handlowe należą się między firmami i są wyższe. Ustawowe za opóźnienie to stopa referencyjna plus 5,5 punktu, dziś 9,25%, i zmieniają się razem ze stopą NBP. Handlowe trzymają stopę z pierwszego dnia półrocza do jego końca. Kalkulator liczy oba rodzaje.",
   },
   {
     q: "Komu należy się rekompensata 40, 70 albo 100 euro?",
@@ -48,13 +48,13 @@ export default function KalkulatorOdsetekPage() {
     <>
       <Header />
       <main>
-        <Breadcrumbs href={HREF} items={[{ label: "Kalkulator odsetek" }]} />
+        <Breadcrumbs href={HREF} items={[{ label: "Kalkulator odsetek handlowych" }]} />
         <section className="container-wide pb-14 md:pb-20 pt-6">
           <div className="max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Narzędzie</p>
-            <h1 className="h1-strony">Kalkulator odsetek ustawowych za opóźnienie</h1>
+            <h1 className="h1-strony">Kalkulator odsetek za opóźnienie w transakcjach handlowych</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Odsetki ustawowe, handlowe i maksymalne dla kilku faktur naraz, z każdą zmianą stóp NBP od 2016 roku. Na końcu gotowa nota odsetkowa do wysłania dłużnikowi.
+              Odsetki od faktur zapłaconych po terminie, dla kilku faktur naraz, ze stopą NBP z każdego półrocza od 2016 roku i rekompensatą w euro. Na końcu gotowa nota odsetkowa do wysłania kontrahentowi.
             </p>
           </div>
 
@@ -91,7 +91,7 @@ export default function KalkulatorOdsetekPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            name: "Kalkulator odsetek ustawowych i handlowych",
+            name: "Kalkulator odsetek handlowych z notą odsetkową",
             url: `https://fluxlab.pl${HREF}`,
             applicationCategory: "FinanceApplication",
             operatingSystem: "Dowolna przeglądarka",

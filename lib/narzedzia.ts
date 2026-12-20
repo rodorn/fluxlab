@@ -474,10 +474,10 @@ export const businessTools: Narzedzie[] = [
     ikona: "lupa",
   },
   {
-    title: "Kalkulator odsetek ustawowych i handlowych",
+    title: "Kalkulator odsetek handlowych",
     description:
-      "Odsetki za opóźnienie dla kilku faktur naraz ze zmianami stóp NBP, rekompensata 40/70/100 EUR po kursie NBP i gotowa nota odsetkowa z danymi firm z NIP.",
-    href: "/narzedzia/kalkulator-odsetek",
+      "Odsetki za opóźnienie w transakcjach handlowych dla kilku faktur naraz ze zmianami stóp NBP, rekompensata 40/70/100 EUR po kursie NBP i gotowa nota odsetkowa z danymi firm z NIP.",
+    href: "/narzedzia/kalkulator-odsetek-handlowych",
     ikona: "kalkulator",
   },
   {
