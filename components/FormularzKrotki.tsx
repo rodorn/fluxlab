@@ -125,7 +125,7 @@ export default function FormularzKrotki({
       setBladKontakt(
         telefon
           ? "Wpisz numer telefonu, na który oddzwonimy."
-          : "Wpisz adres e-mail, na który odpiszemy.",
+          : "Wpisz numer telefonu albo adres e-mail.",
       );
       return;
     }
@@ -263,7 +263,7 @@ export default function FormularzKrotki({
       </div>
       <div className="mt-3 grid gap-2.5">
         <label className="sr-only" htmlFor={`krotki-kontakt-${formId}`}>
-          {telefon ? "Telefon (wymagane)" : "E-mail (wymagane)"}
+          {telefon ? "Telefon (wymagane)" : "Telefon albo e-mail (wymagane)"}
         </label>
         <input
           id={`krotki-kontakt-${formId}`}
@@ -272,7 +272,7 @@ export default function FormularzKrotki({
           inputMode={telefon ? "tel" : "email"}
           required
           autoComplete={telefon ? "tel" : "email"}
-          placeholder={telefon ? "Telefon *" : "E-mail *"}
+          placeholder={telefon ? "Telefon *" : "Telefon albo e-mail *"}
           className={pole}
         />
         {bladKontakt && (

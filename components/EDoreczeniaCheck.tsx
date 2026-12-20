@@ -529,7 +529,7 @@ export default function EDoreczeniaCheck({
 
                 {leadStan === "ok" ? (
                   <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                    Mamy zgłoszenie razem z tym wynikiem. Odezwiemy się na {email}
+                    Mamy zgłoszenie razem z tym wynikiem. Odezwiemy się na {email.trim()}{" "}
                     w godz. 11–24.
                   </p>
                 ) : (
