@@ -15523,3 +15523,12 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z1-zamkniecie-2026-12-20.txt, cykl/plan-ruchu.md (Z1 [x]).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z2 i dalsze w planie.
+<!-- WYSLANO 2026-12-20 07:04 -->
+
+## 2026-12-20 09:10
+**Kanał:** wyszukiwarka (Z2 i Z3 z planu).
+**Co zrobione:** GSC 28 dni: tylko 8 zapytań na poz. 4-15 z 30+ wyświetleniami; poprawione title i description /narzedzia/kalkulator-zus i /strefa-wiedzy/gutschrift-ksef (krócej: gutschrift title 54→46 zn., description 130→120; kalkulator description 135→128).
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby (452 to piksele b2b), 7 dni 3865 osób; Google organiczny 5 w dobie, 175 w 7 dni.
+**Dowód:** commit e2c3d130, cykl/z2-gsc-2026-12-20.txt, curl produkcji pokazuje nowe title i description, IndexNow wysłany. Build lokalny nie działa (node_modules to dowiązanie), spojnosc.mjs zgłasza „brak description" dla gutschrift (description idzie ze stałej OPIS, strona już wcześniej tak miała).
+**Dla Pawła:** nic.
+**Zostało otwarte:** ocena CTR po 27.12; następne Z4 (09:45).
