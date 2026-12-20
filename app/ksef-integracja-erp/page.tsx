@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import HeaderReklamy from "@/components/HeaderReklamy";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import KwizKsef from "@/components/KwizKsef";
 import TrybReklamy from "@/components/TrybReklamy";
 import H1Wariant from "@/components/H1Wariant";
 import AnkietaWyjscia from "@/components/AnkietaWyjscia";
@@ -115,6 +116,7 @@ export default function KsefIntegracjaErp() {
             Wystawiasz w Fakturowni lub inFakcie? Wysyłkę do KSeF mają
             wbudowaną. My spinamy faktury kosztowe z Twoim ERP albo sklepem.
           </p>
+          <KwizKsef />
           <div
             id="kup"
             className="mx-auto mt-6 grid max-w-3xl gap-4 text-left sm:grid-cols-2"

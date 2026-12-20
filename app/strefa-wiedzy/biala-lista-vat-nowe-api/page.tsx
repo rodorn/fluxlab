@@ -1,4 +1,5 @@
 import ArtykulWideo, { metadaneArtykuluWideo } from "@/components/ArtykulWideo";
+import TesterBialejListy from "@/components/TesterBialejListy";
 import d from "@/lib/wiedza-integracje/biala-lista-vat-nowe-api.json";
 
 export async function generateMetadata() {
@@ -9,7 +10,7 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
-      poleNip
+      wstawka={<TesterBialejListy />}
       kartaKoniec={{
         tytul: "Pilnuj kontrahentów automatycznie, 29 zł/mies. netto",
         tekst:

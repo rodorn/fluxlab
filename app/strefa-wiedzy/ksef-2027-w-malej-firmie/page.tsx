@@ -1,4 +1,5 @@
 import ArtykulWideo, { metadaneArtykuluWideo } from "@/components/ArtykulWideo";
+import KwizKsef from "@/components/KwizKsef";
 import d from "@/lib/wiedza-wideo/ksef-2027-w-malej-firmie.json";
 
 export async function generateMetadata() {
@@ -9,13 +10,7 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
-      formularz={{
-        formId: "ksef27",
-        naglowek:
-          "Integracja KSeF od 1 900 zł netto. Zostaw kontakt, odpiszemy z ceną",
-        opis: "Jaki program do faktur masz? *",
-        przycisk: "Wyślij, wycena integracji KSeF",
-      }}
+      wstawka={<KwizKsef />}
       kartaKoniec={{
         tytul: "Integracja KSeF z Twoim programem od 1 900 zł netto",
         tekst:
