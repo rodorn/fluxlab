@@ -15532,3 +15532,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit e2c3d130, cykl/z2-gsc-2026-12-20.txt, curl produkcji pokazuje nowe title i description, IndexNow wysłany. Build lokalny nie działa (node_modules to dowiązanie), spojnosc.mjs zgłasza „brak description" dla gutschrift (description idzie ze stałej OPIS, strona już wcześniej tak miała).
 **Dla Pawła:** nic.
 **Zostało otwarte:** ocena CTR po 27.12; następne Z4 (09:45).
+
+## 2026-12-20 10:50
+**Kanał:** wyszukiwarka (Z4 z planu).
+**Co zrobione:** 5 próśb indeksowania w GSC przyjętych (kalkulator-zus, gutschrift-ksef oraz 3 artykuły „wykryta": ile-kosztuje-automatyzacja-procesu, koszt-automatyzacji-zadania-operacje, automatyzacja-biura-rachunkowego); przy szóstej GSC zgłosił limit dnia, więc pula to ok. 5 na dobę, nie 10.
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby, Google organiczny 5 w dobie (nowego odczytu nie robiono w tym cyklu).
+**Dowód:** cykl/z4-indeksowanie-2026-12-20.log.
+**Dla Pawła:** nic.
+**Zostało otwarte:** 5 adresów czeka na kolejną pulę (automatyzacja-obiegu-dokumentow, automatyzacja-fakturowania-w-malej-firmie, jakie-procesy-automatyzowac-najpierw, jak-zmapowac-proces-przed-automatyzacja, zakres-mvp); następne Z5 (Bing, od 10:40).
