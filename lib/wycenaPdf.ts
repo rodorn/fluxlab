@@ -26,13 +26,6 @@ export type Wycena = {
   kup?: string;
 };
 
-export function kodujWycene(k: KonfiguracjaWyceny): string {
-  const bajty = new TextEncoder().encode(JSON.stringify(k));
-  let bin = "";
-  bajty.forEach((b) => (bin += String.fromCharCode(b)));
-  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-}
-
 export function dekodujWycene(d: string | undefined): Wycena | null {
   if (!d || d.length > 2000 || !/^[A-Za-z0-9_-]+$/.test(d)) return null;
   let k: unknown;

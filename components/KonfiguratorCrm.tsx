@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
-import { kodujWycene } from "@/lib/wycenaPdf";
+import { kodujWycene } from "@/lib/wycenaKod";
 import {
   MODULY_CRM,
   OSOBA_DODATKOWA,
