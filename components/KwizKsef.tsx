@@ -60,7 +60,7 @@ const PUNKT_ZRODLA: Record<string, string> = {
 };
 
 const LOGOWANIE =
-  "Sprawdź, czy umiesz zalogować się do KSeF Podpisem Zaufanym. Jeśli masz biuro rachunkowe, daj mu uprawnienie.";
+  "Zaloguj się do KSeF Podpisem Zaufanym i daj uprawnienie biuru rachunkowemu, jeśli je masz.";
 
 function wynik(o: Odp): {
   wariant: Wariant;
@@ -367,11 +367,11 @@ export default function KwizKsef({ formId = "kwiz_ksef" }: { formId?: string }) 
                 <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">{w.podtytul}</p>
               </div>
               {w.wariant === "od2027" && dni !== null && (
-                <div className="kwiz-licznik rounded-2xl border border-accent/30 bg-accent/10 px-5 py-3 text-center sm:min-w-36">
-                  <div className="text-5xl font-extrabold tabular-nums leading-none text-accent">
+                <div className="kwiz-licznik flex items-center justify-center gap-3 rounded-2xl border border-accent/30 bg-accent/10 px-5 py-2.5 sm:min-w-36 sm:flex-col sm:gap-1 sm:py-3 sm:text-center">
+                  <div className="text-4xl font-extrabold tabular-nums leading-none text-accent sm:text-5xl">
                     {dni === 0 ? "Dziś" : <Licznik cel={dni} />}
                   </div>
-                  <div className="mt-1 text-xs font-semibold text-gray-700 dark:text-gray-300">
+                  <div className="text-sm font-semibold leading-tight text-gray-700 sm:text-xs dark:text-gray-300">
                     {dni === 0 ? "obowiązek startuje" : `${slowoDni(dni)} do terminu`}
                   </div>
                 </div>
