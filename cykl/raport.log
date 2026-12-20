@@ -1,16 +1,3 @@
-- **Zmiany:** każda ma osobną sekcję. To 2 zmiany na /integracja-crm-z-erp (tytuł i opis oraz dwa linki wewnętrzne) i 6 nowych pierwszych akapitów. Do tego poprawka w outreachu, którą zgłosiłem właścicielowi kampanii, i sekcja z pomiarami.
-- **Czego nie udało się:** sekcja jest w mailu. Najważniejsze: 0 zapytań od ludzi i brak jeszcze efektu w liczbach, a cykle bez pracy wynikały z planu i budżetu.
-- **Ruch:** pełny wynik raportu, w tym podział na przeglądarki i zastrzeżenie o danych sprzed 21.09 godz. 16:00. Uruchomienia narzędzi: 7 wobec 1 w poprzednim pomiarze, wzrost o 6. Wszystkie przyszły do 12:47 28.10.
-- **Lista audytowa:** liczby przepisałem z poprzedniego raportu, bo nie było pracy nad audytem. Plików `AUDYT_*.md` nie przeliczałem. Co dalej: dziś o 08:00 nowy tytuł /wdrozenie-n8n-cena.
-- **Zrzut ekranu:** nie dołączyłem. Zmiany były tekstowe, nie układu ani wyglądu.
-
-Dopisałem znacznik `<!-- WYSLANO 2026-10-29 07:05 -->` na końcu dziennika.
-=== 2026-10-29 07:05:20 koniec, kod 0
-=== 2026-10-29 15:06:47 start raportu
-Raport poszedł o 15:08 na iwanekpawel55@gmail.com z tematem „FluxLab strona, 15:06, naprawa analizy lokalizacji i nowy tytuł o cenie n8n”. Skrypt wysyłki potwierdził wysyłkę. Treść przeczytałem w wersji tekstowej, ale HTML pod kątem wyglądu i ortografii przejrzałem tylko wyrywkowo.
-
-W dzienniku dopisałem znacznik `<!-- WYSLANO 2026-10-29 15:08 -->`.
-
 Mail obejmuje osiem wpisów dziennika od 07:05 i trzy zmiany na stronie:
 - **Nowy tytuł `/wdrozenie-n8n-cena`:** „Ile kosztuje n8n? Wdrożenie i cena | Fluxlab”.
 - **Dwa linki wewnętrzne** do tej strony, z `/n8n` i `/make-vs-n8n-crm`.
@@ -1498,3 +1485,16 @@ Nie dołączyłem zrzutu ekranu zmiany w motywie Matrix. Motyw włącza się prz
 
 Liczby w sekcji „Stan listy audytowej” przepisałem z poprzedniego raportu, bo w tej dobie żadna pozycja się nie zmieniła. Moje liczenie wierszy w `AUDYT_TECHNICZNY.md` dało 14 oznaczonych „zrobione” na 29 wierszy tabel, ale nie mapuje się to wprost na 15 pozycji z poprzedniego raportu. Jeśli chcesz, sprawdzę to dokładniej.
 === 2026-12-19 07:04:59 koniec, kod 0
+=== 2026-12-20 07:03:00 start raportu
+Raport dobowy z 20.12 jest na panelu: https://panel.fluxlab.pl/raporty?id=2026-12-20-2103abc4. Dodałem go poleceniem `raport dodaj` bez `--mail`. Treść przeczytałem przed dodaniem i nie ma w niej długich myślników. Na końcu dziennika dopisałem znacznik `<!-- WYSLANO 2026-12-20 07:04 -->`.
+
+W raporcie są:
+- **Zmiany:** po jednej sekcji na każdą z pięciu zmian (pole NIP wyżej na telefonie, nowy opis e-doręczeń, link w artykule o Gutschrift, `/llms.txt`, link w generatorze dokumentów). Do tego sekcja o zgłoszeniach do GSC i Bing oraz sekcja o pomiarach.
+- **Czego nie udało się zrobić:** sekcja obowiązkowa. Zmian jeszcze nie da się ocenić, bo dane GSC sięgają tylko 18.12, a raport indeksu stoi na 14.12. Lokalny build nadal nie działa.
+- **Ruch:** pełny wynik z `raport_ruchu.py`, podział na przeglądarki i zastrzeżenie o danych sprzed 21.09.2026 godz. 16:00. Uruchomienia narzędzi nie wzrosły ani nie spadły: w ostatniej dobie było ich 0. Porównania z poprzednią dobą nie wpisałem, bo nie miałem liczby do sprawdzenia.
+- **Lista audytowa:** w AUDYT_TECHNICZNY jest 24 zamkniętych pozycji i 5 do zrobienia. W AUDYT_TRESCI jest 19 zamkniętych i 1 do zrobienia. W AUDYT_SEO jest 1 zamknięta, 4 częściowe i 2 do zrobienia. Jako następną wskazałem pozycję 13 z audytu technicznego (strony z jednym linkiem przychodzącym), bo kontynuuje linkowanie stron „wykrytych”. To mój wybór, nie zapis z planu.
+- **Zrzut ekranu:** zrobiłem go na produkcji i wstawiłem do raportu jako obraz osadzony w treści, a nie jako załącznik cid. Panel nie obsługuje cid. Pokazuje `/sprawdzenie-nip` na telefonie po zmianie z 19.12.
+- **Wniosek:** na końcu jedno zdanie. Mówi, że ruch ludzi stoi na ok. 71 sesjach dziennie, uruchomień narzędzi wciąż jest 0, a o skuteczności zmian rozstrzygną dane GSC z 21.12.
+
+Pliki `cykl/dziennik.md` i `tresc.html` zostały w repozytorium bez commita.
+=== 2026-12-20 07:04:28 koniec, kod 0

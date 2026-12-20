@@ -15580,3 +15580,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit 1ca20cc4 (READY, placeholder widoczny w curl /strony-www), cykl/z11-mapa-2026-12-20.txt. Lokalny build nie działa (znany stan), sprawdzenie przez Vercel; zrzut telefonu 390 px bez błędów konsoli (zbyt długi, by odczytać pole, potwierdzenie curlem).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z13 (kalkulator ZUS, po 18:40) i dalsze w planie.
+
+## 2026-12-20 23:07
+**Kanał:** konwersja ruchu i KSeF (plan Z13-Z16), bez kanału zewnętrznego.
+**Co zrobione:** Z13 pomiar kalkulatora ZUS (2 sesje Google od 18.12 20:00, obie uruchomiły narzędzie, 0 przejść dalej, za mało danych); Z14 link do /ksef-2027 pod wynikiem kalkulatora; Z15 odrzucone (strona ma już ramkę i kartę oferty, 3 realne sesje YouTube w 14 dniach, 0 kliknięć); Z16 szkic artykułu KSeF na 21.12 w kalendarzu, z uwagą o przesunięciu sankcji na 1.01.2028.
+**Ruch:** pomiar-kanalow 22:43: doba 59 sesji, Google 4, Bing 3, Facebook ok. 6, LinkedIn 1; 7 dni 708 sesji, Google 174, google-ads 46.
+**Dowód:** commit 5e08fd94 (produkcja: link obecny w HTML /narzedzia/kalkulator-zus), cykl/z13-kalkulator-zus-2026-12-20.txt, cykl/z16-artykul-2026-12-21.txt. Lokalny build nie działa (znany stan), spojnosc.mjs bez uwag do zmienionego pliku.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17-Z19 w poniedziałek rano (GSC, indeks, zamknięcie doby); publikacja artykułu KSeF według szkicu.

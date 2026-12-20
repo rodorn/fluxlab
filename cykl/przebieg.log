@@ -1,55 +1,3 @@
-- Napisałem nowy skrypt `~/Projekty/mail-audyt/wp_adresy_luzne.py`. Szuka adresu łagodniejszą regułą:
-  - (a) adres w domenie firmy, ale nie imienny;
-  - (b) adres na gmail, wp, o2, onet lub interia, jeśli zawiera nazwę firmy.
-- W `wp_kandydaci.py` dodałem przed wywołaniem `main()` warunek `if __name__ == "__main__"`, żeby dało się importować jego funkcje. Na zwykłe uruchamianie tego skryptu to nie wpływa.
-- Wyniki:
-
-| Etap | Liczba |
-|---|---|
-| Sprawdzone strony (z 13 i 14.11, bez wykluczonych) | 240 |
-| Na WordPressie | 239 |
-| Z co najmniej 2 problemami | 69 |
-| Znaleziony adres: reguła a / b / zwykła reguła (generic) | 6 / 7 / 7 |
-| Gotowi do maila | 14 |
-
-- Lista 14 firm jest w `kandydaci-wp-2026-11-15.json`. Żadna z nich nie ma jeszcze przygotowanego maila w `maile_wp`.
-- Przykładowe adresy: rezerwacja@jetsetclinic.pl, apdentpoznan@gmail.com, salon@beauty-club.com.pl.
-
-**Ruch z ostatniej doby:** 194 odsłony i 146 osób, o 16% mniej niż średnio. Najwięcej przyszło z kampanii b2b-email (88), dalej Facebook, Google Ads i Google. Narzędzia uruchomiono 3 razy.
-
-**Dowód:** Z3 ma w `cykl/plan-ruchu.md` oznaczenie `[x]` z liczbami, a w `cykl/dziennik.md` dopisałem wpis z 09:13. Na stronie nic się nie zmieniło, więc nie było commita.
-
-Po Z4 będzie około 44 gotowych maili na poniedziałek (30 wcześniejszych i 14 nowych), a cel to 48. Brakujące muszą dołożyć Z6 i Z7 z nowymi branżami.
-=== 2026-11-15 09:13:10 koniec, kod 0
-=== 2026-11-15 10:43:00 start
-Zrobiłem w tym cyklu Z4 i Z5 z planu 15.11. Nic nie poszło w świat, bo w niedzielę plan zabrania wysyłki.
-
-| | Przed | Po |
-|---|---|---|
-| Pliki maili w `maile_wp/*.txt` | 42 | 56 (nowe 043–056) |
-| Gotowe niewysłane | 30 | 44 (plan zakłada 48) |
-
-- **Z4:** dla 14 kandydatów z Z3 powstały maile o długości 93–113 słów, każdy z datą 15.11. Wszystkie 7 domen firmowych mają serwer poczty (rekord MX), więc żadna nie trafiła do `pomijane.json`. Pozostałych 7 adresów jest na darmowych skrzynkach, których plan nie każe sprawdzać.
-- **Z5:** próbna wysyłka bez wysyłania pokazała 44 maile gotowe do poniedziałku, każdy z dwoma linkami ze znacznikiem kampanii. Przeczytałem 3 nowe maile (kot.krakow.pl, solnagrota.com, best-dent.com). Liczby zgadzają się z wynikami badania stron, a żaden adres nie należy do konkretnej osoby, więc niczego nie odrzuciłem.
-- **Ruch z ostatniej doby:** 199 odsłon i 152 osoby, o 14% mniej niż średnia. Źródła: b2b-email 96, m.facebook.com 10, facebook 9, www.google.com 8, google-ads 8. Narzędzia uruchomiono 2 razy, w 7 dni było 7 rozpoczętych formularzy i 1 zapytanie.
-- **Zapisy:** dowody dopisałem przy Z4 i Z5 w `cykl/plan-ruchu.md:28-29`, a wpis z godziny 10:43 w `cykl/dziennik.md`.
-- **Dalej:** brakujące 4 maile mają dołożyć Z6 (nowe branże, nie wcześniej niż 12:40) i Z7 (od 14:40).
-
-Dla Pawła nic do kliknięcia.
-=== 2026-11-15 10:44:30 koniec, kod 0
-=== 2026-11-15 12:43:00 start
-=== 2026-11-15 14:43:00 start
-W tym cyklu nic nie zostało wysłane ani opublikowane. Z7 oznaczyłem jako „[!] budżet”.
-
-- **Z7 (maile z kandydatów Z6):** pominięte. `budzet` pokazuje rytm „wstrzymaj” (prognoza 127% tygodnia, hamulec alarm, reset za 65 h), a plan pozwala na zadania [M] tylko poza tym rytmem. Trzy maile (altusfitness.pl, endorfina-kielce.pl, interoptyk.com.pl) nie są wygenerowane. Gotowych niewysłanych jest 44 przy celu 48.
-- **Kolejne zadania:** Z8 (rozpisanie maili na partie na poniedziałek) i Z9 (Google Ads) można wziąć dopiero od 16:40. Wpis w dzienniku: „czekam na Z8 o 16:40”.
-- **Ruch z ostatniej doby:** 209 odsłon i 147 osób, o 7% mniej niż średnia. Najwięcej wejść z b2b-email (76) i Facebooka (www 13, m 11, facebook 9), z google-ads 10. Narzędzia nie zostały uruchomione ani razu.
-
-Zmieniłem tylko `cykl/plan-ruchu.md:31` i dopisałem wpis do `cykl/dziennik.md`. Nic nie commitowałem.
-=== 2026-11-15 14:43:39 koniec, kod 0
-=== 2026-11-15 16:43:00 start
-=== 2026-11-15 18:43:00 start
-=== 2026-11-15 20:43:00 start
 === 2026-11-15 22:43:00 start
 Zrobiłem Z12 z planu, czyli bilans dnia. Nic nie poszło w świat: to zadanie pomiarowe, a w niedzielę nie ma wysyłek. Następne zadanie, Z13, ma termin „nie wcześniej niż 16.11 00:40”, więc na tym cyklu skończyłem.
 
@@ -1999,3 +1947,55 @@ Z6 zrobione: wszystkie 5 próśb o zindeksowanie w Search Console ma status „p
 === 2026-12-19 18:43:00 start
 === 2026-12-19 20:43:00 start
 === 2026-12-19 22:43:00 start
+Wykonane Z13, Z14 i Z15. Zmiana z Z15 jest na produkcji, zrzut z telefonu sprawdzony.
+
+- **Z13:** przed zmianą Z3 było 135 sesji Google na stronie białej listy VAT. 12 z nich widziało narzędzie, 2 przeszły na `/sprawdz-kontrahenta`. Po zmianie nie było ani jednej sesji Google (sobotnia noc), więc brak wniosku. Powtórka wejdzie do Z18.
+- **Z14:** narzędzie z ≥10 widokami i najniższym odsetkiem uruchomień to `/sprawdzenie-nip`: 10 widoków, 1 uruchomienie (10%). Wyniki są w `cykl/z14-narzedzia-2026-12-19.txt`. Przycisk „Sprawdź” był pod zgięciem, a pasek cookies zasłaniał dół ekranu.
+- **Z15:** w `components/NipCheck.tsx` opis nad polem skrócono do jednego zdania, a przykłady przeniesiono pod formularz. Na 390 px pole NIP i przycisk „Sprawdź NIP” są teraz nad zgięciem. Commit `fdb9798b`. Komponent jest też na `/sprawdz-kontrahenta`.
+
+**Ruch (ostatnia doba):** 893 odsłony, 421 osób, czyli 44% poniżej średniej. Źródła: b2b-email 497, Facebook 68, Google 50, b2b 35, YouTube 8. Lejek 7 dni: 10 rozpoczęło formularz, 0 wysłało.
+
+**Czego nie sprawdziłem:** lokalny build jest zepsuty, więc przed commitem nie przeszły `next build` ani `jakosc.mjs`. `spojnosc.mjs` pokazuje tylko ostrzeżenia w plikach, których nie zmieniałem. Build zrobił Vercel. IndexNow nie miał nic do zgłoszenia.
+
+Dziennik (`cykl/dziennik.md`) i plan są uzupełnione, dla Pawła nic. Następne to Z16 (od 22:40), Z17 (od 20.12 02:40) i Z18 (od 20.12 05:40).
+=== 2026-12-19 22:46:25 koniec, kod 0
+=== 2026-12-20 00:43:00 start
+=== 2026-12-20 02:43:00 start
+=== 2026-12-20 04:43:00 start
+=== 2026-12-20 06:43:01 start
+=== 2026-12-20 08:43:00 start
+=== 2026-12-20 10:43:00 start
+=== 2026-12-20 12:43:00 start
+=== 2026-12-20 14:43:00 start
+=== 2026-12-20 16:43:00 start
+Zadanie Z8 z planu jest zlecone, ale nie mam jeszcze potwierdzenia, że post wyszedł.
+
+Wysłałem `sesja napisz FL_meta` z poleceniem posta o kalkulatorze ZUS 2027. Link ma `utm_source=facebook&utm_campaign=kalkulator-zus-post`. FL_meta jest uśpiona, więc wiadomość przejęła FL_SoMe (doręczono 16:43). Odpowiedź z id i godziną posta ma przyjść od tej sesji. Gdy przyjdzie, trzeba ją dopisać do dziennika.
+
+Dublowania nie ma. W kolejce fanpage'a (1596 wpisów) nie ma ani jednego wpisu z tym utm. Są wpisy o ZUS (853, 1464, 1471), więc kazałem nie powtarzać ich treści.
+
+Plan i dziennik są zaktualizowane: Z8 ma `[x]` z dowodem wysyłki, a wpis w `cykl/dziennik.md` jest z 16:43. Nic nie commitowałem, bo nie zmieniałem kodu strony.
+
+Odczyt `raport_ruchu.py` na początku cyklu wyciął mi Fluxdesk, więc w dzienniku zostały liczby z Z1 06:50. To 834 odsłony, 383 osoby, Facebook 5 na dobę i Google organiczny 5. Nowego pomiaru nie wpisałem. Wynik tego pomiaru ma Z19 w poniedziałek o 05:40.
+
+Pozostałe otwarte zadania (Z17–Z19) mają godziny dopiero w poniedziałek rano, więc nie mogłem ich teraz brać. Po sesjach z tym utm sprawdzam w następnej dobie.
+=== 2026-12-20 16:43:44 koniec, kod 0
+=== 2026-12-20 18:43:00 start
+Zadanie Z9 z planu ruchu jest zrobione. Nic nie wysłałem na produkcji i nie zmieniałem kodu.
+
+- **Dane:** w ostatnich 7 dniach było 10 `form_start` (plan podawał je jako dobowe, ale w dobie jest 1), 207 `widok_formularza` i 0 wysłań. Na telefonie było 9 z 10 startów.
+- **Które formularze:**
+  - Pięć startów było na `/` albo `/strony-www`, zwykle po 12–36 s od wejścia.
+  - Dwa z nich to w rzeczywistości uruchomienie narzędzia, a nie prośba o wycenę.
+  - Realnych prób kontaktu jest więc około 6.
+- **Tarcie:** nie da się ustalić, na którym polu ludzie rezygnują. Nie ma zdarzenia pola ani zdarzenia wysłania, więc porzucenia nie da się odróżnić od wysłania bez śladu. Do wzięcia przez strategię: dopisać oba zdarzenia w `components/PomiarFormularzy.tsx`.
+- **Co widać mimo to:** starty na `/` i `/strony-www` kończą się wyjściem po około 30 s. Pole „Telefon/E-mail *” w `components/FormularzKrotki.tsx:273` jest wymagane.
+
+Z9 jest oznaczone `[x]` w `cykl/plan-ruchu.md`, wpis dodany do `cykl/dziennik.md`. Tabela startów jest w `cykl/z9-formularze-2026-12-20.txt`.
+
+Drugiego zadania nie brałem: Z17–Z19 są na poniedziałek rano, a w planie nie ma już innych otwartych.
+
+Raportu ruchu `raport_ruchu.py` nie uruchamiałem. W dzienniku są liczby z Z1 06:50: 834 odsłony, 383 osoby, Google organiczny 5.
+=== 2026-12-20 18:43:59 koniec, kod 0
+=== 2026-12-20 20:43:00 start
+=== 2026-12-20 22:43:00 start

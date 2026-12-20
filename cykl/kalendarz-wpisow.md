@@ -23,7 +23,7 @@ Zasady dla każdego wpisu:
   (duplikat strony /strefa-wiedzy/numer-ksef-w-przelewie, zmień kąt na: numer KSeF na przelewie, gdy faktury płaci księgowość albo bank firmowy: skąd wziąć numer z faktury i co wpisać przy płatności zbiorczej; albo weź następny temat bez strony)
 - [x] 14.12 | podatki | Zmiana formy opodatkowania na 2027: do kiedy i jak policzyć, czy się opłaca (nie dubluj ryczalt-czy-liniowy, tylko termin i decyzja). Link: /kalkulator-podatkowy. => 14.12 https://fluxlab.pl/strefa-wiedzy/zmiana-formy-opodatkowania-2027
   (częściowy duplikat stron /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026, /strefa-wiedzy/ryczalt-czy-liniowy i /strefa-wiedzy/skala-czy-liniowy-jdg, zmień kąt na: sam termin i procedura zmiany formy na 2027, bez porównania form, z linkiem do tych trzech stron)
-- [ ] 21.12 | CRM | Zamknięcie roku w CRM: porządek w lejku i dane do raportu rocznego w jeden dzień. Link: /automatyzacja-raportowania.
+- [x] 21.12 | CRM (pominięty, bramka CRM; w poniedziałek temat 28.12 przesunięty na 21.12, szkic cykl/z16-artykul-2026-12-21.txt) | Zamknięcie roku w CRM: porządek w lejku i dane do raportu rocznego w jeden dzień. Link: /automatyzacja-raportowania.
   (bramka CRM 11.11: jeśli 21.12 nadal obowiązuje, pomiń i weź następny temat)
 - [ ] 28.12 | KSeF | Pięć rzeczy do sprawdzenia w programie do faktur przed 1 stycznia 2027 (skrót z listy kontrolnej, nie kopia). Link: /ksef-2027, /strefa-wiedzy/numeracja-faktur-ksef-2027.
   (strona /ksef-2027 i /strefa-wiedzy/numeracja-faktur-ksef-2027 istnieją; wpis jest skrótem, więc zmień kąt na: pięć rzeczy do sprawdzenia w programie, których nie ma w liście na /ksef-2027, po przeczytaniu obu stron; bez nich weź następny temat)

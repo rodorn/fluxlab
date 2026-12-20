@@ -1,0 +1,10 @@
+Z16, 20.12.2026. Temat na poniedziałek 21.12: KSeF, pięć rzeczy do sprawdzenia w programie do faktur przed 1.01.2027 (przesunięty z 28.12; wpis CRM 21.12 pominięty, bramka CRM 11.11).
+Duplikaty: lista na /ksef-2027 (ListaKsef2027.tsx) już ma: faktury poza KSeF, kasa, numer w przelewie, pobieranie kosztowych, certyfikat/offline, numeracja. Artykuł bierze rzeczy, których tam nie ma, każda z linkiem do istniejącej strony (bez kopiowania treści).
+Plan 5 punktów (każdy: pytanie do programu, 2-3 zdania, link):
+1. Korekty: czy program wskazuje numer KSeF faktury pierwotnej. Link: /strefa-wiedzy/blad-w-fakturze-ksef
+2. Uprawnienia: czy księgowa/biuro mają nadane uprawnienia w KSeF i czy tokeny po 31.12.2026 nie są jedyną metodą (patrz certyfikat). Link: /strefa-wiedzy/certyfikat-ksef, /strefa-wiedzy/faktury-z-ksef-po-zmianie-biura
+3. Oznaczenia w JPK/FA: GTU, FP, ZAW przenoszą się na fakturę. Link: /strefa-wiedzy/oznaczenia-jpk-ksef, /strefa-wiedzy/zaw-fa-ksef
+4. Faktury poza zwykłym obiegiem: kontrahent zagraniczny, osoba prywatna, Gutschrift, samofakturowanie. Link: /strefa-wiedzy/faktura-dla-kontrahenta-zagranicznego-ksef, /strefa-wiedzy/faktura-dla-osoby-prywatnej-ksef
+5. Awaria: kto i jak wystawia, gdy KSeF nie działa; załączniki i proforma. Link: /strefa-wiedzy/faktura-gdy-ksef-nie-dziala, /strefa-wiedzy/zalacznik-do-faktury-ksef
+Uwaga do dat: sankcje z art. 106ni nowelizacja (druk 3245, podpis 16.12.2026, wejście 31.12.2026) przesuwa na 1.01.2028 (patrz lib/terminy-ksef.ts); nie pisać, że kary od 1.01.2027. Daty brać wyłącznie z lib/terminy-ksef.ts, źródła: ksef.podatki.gov.pl, Dz.U. Bez długich myślników, liczba mnoga, krótko (≤ 350 słów, FAQ ≤ 4).
+Publikacja: zadanie z planu na poniedziałek.

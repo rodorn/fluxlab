@@ -1,0 +1,20 @@
+Z9 formularze, 7 dni do 20.12 18:50 (licznik na VPS, wizyty po sesji). Nic nie wysyłano na produkcji.
+Zdarzenia 7 dni: form_start 10, widok_formularza 207, dotyk_pola 50, narzedzie_start 40, fokus_bez_dotyku 6. Zdarzenia wysłania formularza w tabeli wizyt nie ma (0).
+(Plan mówił "w dobie", w dobie jest 1; 10 to tydzień.)
+
+data         strona           s od wejścia  s do widoku formularza  urządz.  źródło       co dalej na stronie
+14.12 22:04  /kontakt          1   -   tel  -          przewija, aktywny 30 s
+14.12 22:49  /audyt-strony   110   -   tel  useme.com  przewija do 75%, wyjście po 30 s
+14.12 23:15  /                12  11   tel  -          zgoda, uruchomił narzędzie (narzedzie_start)
+14.12 23:15  /strony-www       3   -   tel  -          wyjście po 5 s
+15.12 22:34  /                 0   -   tel  -          tylko przewijanie
+16.12 05:18  /strony-www      78   1   tel  -          przewija, wyjście po 30 s
+16.12 05:39  /                17  10   tel  -          przeszedł do narzędzi
+16.12 18:29  /                36  27   tel  -          wyjście po 30 s
+18.12 03:10  /audyt-kurierski 28  27   pc   chatgpt    wyjście po 30 s
+20.12 12:03  /audyt-strony    36  35   tel  -          uruchomił audyt (to narzędzie, nie lead)
+
+Wnioski: 9 z 10 na telefonie; 0 wysłań; 5 z 10 start na stronie głównej "/" lub /strony-www (formularz niżej niż 1 ekran, start po 12-36 s).
+Dwa starty to w istocie narzędzie (audyt, narzędzia z "/"), nie prośba o wycenę, więc realnych prób kontaktu jest ok. 6.
+Tarcie (jedno): brak pomiaru, na którym polu ludzie rezygnują. Zdarzenia mówią tylko "start" i "wyjście", nie ma pola ostatniego dotkniętego ani zdarzenia wysłania, więc nie da się odróżnić porzucenia od wysłania bez śladu. Pierwszy krok: dopisać zdarzenia form_pole_<nazwa> przy pierwszym wpisie w danym polu i form_wyslano przy sukcesie (components/PomiarFormularzy.tsx). Bez tego każda zmiana formularza jest zgadywaniem.
+Tarcie drugie, widoczne w danych: starty na telefonie z "/" i /strony-www kończą się wyjściem po ok. 30 s bez dalszych zdarzeń, a pole "Telefon/E-mail *" jest wymagane (FormularzKrotki.tsx:273).
