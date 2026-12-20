@@ -624,7 +624,7 @@ export default function KreatorStrony() {
       data-poza-reklama=""
       className="animate-fade-up-1 mt-9 flex w-full max-w-5xl flex-col sm:block"
     >
-      <link rel="preload" as="image" href="/kreator/inne.webp" media="(min-width: 640px)" fetchPriority="high" />
+      <link rel="preload" as="image" href="/kreator/inne.webp" fetchPriority="high" />
       <link rel="preload" as="image" href="/kreator/zdrowie.webp" media="(min-width: 640px)" />
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
