@@ -12,6 +12,7 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { event as gaEvent, konwersjaAds } from "@/lib/gtag";
 import { readUtm } from "@/lib/zrodlo";
 import { identyfikatoryKlikniecia } from "@/components/PomiarAds";
+import AudytCoDalej from "@/components/AudytCoDalej";
 import DalejPoWyniku from "@/components/DalejPoWyniku";
 import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 import PopravTo from "@/components/PopravTo";
@@ -910,162 +911,19 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                   </span>
                 )}
               </div>
-              {wynik.wycena.pakiet > 0 && (
-                <div className="mt-5 rounded-xl border border-accent/40 bg-accent/5 p-4 text-center sm:text-left">
-                  <p className="text-sm font-semibold text-gray-700 dark:text-gray-300">
-                    Naprawa wszystkiego:{" "}
-                    <span className="whitespace-nowrap text-2xl font-extrabold text-gray-900 dark:text-white">
-                      {wynik.wycena.pakiet} zł
-                    </span>{" "}
-                    netto
-                  </p>
-                  <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
-                    Czas: około {wynik.wycena.dniRobocze}{" "}
-                    {wynik.wycena.dniRobocze === 1
-                      ? "dzień roboczy"
-                      : "dni roboczych"}{" "}
-                    od otrzymania dostępów
-                  </p>
-                  <a
-                    href={`/kontakt?opis=${encodeURIComponent(`Naprawa po audycie ${wynik.domena}, wycena ${wynik.wycena.pakiet} zł netto.`)}&utm_source=${sklep ? "audyt-sklepu" : "audyt-strony"}&utm_campaign=po-wyniku#kontakt`}
-                    onClick={() => {
-                      zglosZdarzenie("audyt_klik_zlecam");
-                      zglosZdarzenie("klik_po_wyniku");
-                    }}
-                    className="btn-primary mt-3"
-                  >
-                    Zleć naprawę
-                  </a>
-                </div>
-              )}
             </div>
           </div>
 
           {wynik.sklep && <PanelSklepu s={wynik.sklep} />}
 
-          <PopravTo
+          <AudytCoDalej
             domena={wynik.domena}
             punkty={wynik.punkty}
-            pozycje={wynik.ustalenia.map((u) => ({
-              waga: u.waga,
-              tytul: u.tytul,
-            }))}
+            ustalenia={wynik.ustalenia}
+            pakiet={wynik.wycena.pakiet}
+            dni={wynik.wycena.dniRobocze}
+            sklep={sklep}
           />
-
-          {wynik.punkty !== null && (
-            <PorownanieZFluxlab
-              domena={wynik.domena}
-              wynik={{
-                punkty: wynik.punkty,
-                krytyczne: liczby.krytyczne ?? 0,
-                wazne: liczby.wazne ?? 0,
-              }}
-            />
-          )}
-
-          {/* Płatny audyt całej strony */}
-          {wynik.osiagalna && (
-            <ZamowAudytCalosci domena={wynik.domena} miejsce="wynik" />
-          )}
-
-          {/* Raport na maila */}
-          <div className="rounded-2xl border border-gray-200 bg-gray-50/60 p-6 dark:border-gray-800 dark:bg-gray-900/40">
-            {mailStan === "ok" ? (
-              <div>
-                <p className="text-base font-bold text-emerald-700 dark:text-emerald-400">
-                  Wysłaliśmy raport na {email}
-                </p>
-                <p className="mt-1.5 text-sm text-gray-600 dark:text-gray-400">
-                  Jeżeli nie dotrze w ciągu kilku minut, zajrzyj do spamu.
-                  Zgodę wycofasz, odpisując jednym słowem.
-                </p>
-                <div className="mt-4 flex flex-col gap-2 sm:flex-row">
-                  <Link
-                    href="/kontakt?utm_source=bramka&utm_campaign=audyt-strony"
-                    onClick={() => zglosZdarzenie("klik_umow_15")}
-                    className="btn-primary"
-                  >
-                    Umów 15 minut
-                  </Link>
-                  <a
-                    href="https://www.facebook.com/groups/2196867334594283/"
-                    target="_blank"
-                    rel="noopener"
-                    onClick={() => zglosZdarzenie("klik_grupa")}
-                    className="btn-secondary"
-                  >
-                    Dołącz do grupy o stronach dla małych firm
-                  </a>
-                </div>
-              </div>
-            ) : (
-              <>
-                <h3 className="text-base font-bold text-gray-900 dark:text-white">
-                  Chcesz ten raport na maila?
-                </h3>
-                <p className="mt-1.5 text-sm text-gray-600 dark:text-gray-400">
-                  Wyślemy ten raport na Twój adres, bez listy wysyłkowej.
-                </p>
-                <form onSubmit={poproszOMaila} className="mt-4 space-y-3" data-bez-zgody="">
-                  <div className="flex flex-col gap-3 sm:flex-row">
-                    <input
-                      type="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="twoj@adres.pl"
-                      aria-label="Adres e-mail do wysyłki raportu"
-                      className="flex-1 rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
-                    />
-                    <button
-                      type="submit"
-                      disabled={mailStan === "wysylamy"}
-                      className="btn-primary disabled:opacity-50"
-                    >
-                      {mailStan === "wysylamy"
-                        ? "Wysyłamy..."
-                        : "Wyślij raport"}
-                    </button>
-                  </div>
-                  <label className="flex cursor-pointer items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400">
-                    <input
-                      id="audyt-zgoda-raport"
-                      type="checkbox"
-                      checked={zgoda}
-                      onChange={(e) => {
-                        setZgoda(e.target.checked);
-                        if (e.target.checked) setMailBlad("");
-                      }}
-                      className="mt-0.5 h-4 w-4 shrink-0 rounded border-gray-300 text-accent focus:ring-accent dark:border-gray-600"
-                    />
-                    <span>
-                      Zgadzam się na przesłanie raportu na podany adres i na
-                      kontakt w sprawie jego wyników. Zgodę mogę wycofać w
-                      każdej chwili, odpisując na wiadomość.
-                    </span>
-                  </label>
-                  <label className="block">
-                    <span className="text-sm text-gray-700 dark:text-gray-300">
-                      Czym zajmuje się Twoja firma i co teraz najbardziej Cię
-                      męczy? (nieobowiązkowe)
-                    </span>
-                    <textarea
-                      value={pytanie}
-                      onChange={(e) => setPytanie(e.target.value)}
-                      rows={2}
-                      placeholder="Na przykład: salon kosmetyczny, mało zapytań ze strony"
-                      className="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
-                    />
-                  </label>
-                  {mailStan === "blad" && (
-                    <p className="text-sm text-red-700 dark:text-red-400">
-                      {mailBlad}
-                    </p>
-                  )}
-                </form>
-              </>
-            )}
-          </div>
 
           {wynik.opis && (
             <div className="rounded-xl border-l-4 border-accent bg-gray-50 p-5 dark:bg-gray-900/50">
@@ -1081,7 +939,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
 
           {/* Ustalenia */}
           {wynik.ustalenia.length > 0 && (
-            <div>
+            <div id="audyt-ustalenia" className="scroll-mt-24">
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 <h3 className="mr-2 text-lg font-bold text-gray-900 dark:text-white">
                   Co znaleźliśmy
@@ -1193,6 +1051,130 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                 })}
               </div>
             </div>
+          )}
+
+          {/* Raport na maila */}
+          <div className="rounded-2xl border border-gray-200 bg-gray-50/60 p-6 dark:border-gray-800 dark:bg-gray-900/40">
+            {mailStan === "ok" ? (
+              <div>
+                <p className="text-base font-bold text-emerald-700 dark:text-emerald-400">
+                  Wysłaliśmy raport na {email}
+                </p>
+                <p className="mt-1.5 text-sm text-gray-600 dark:text-gray-400">
+                  Jeżeli nie dotrze w ciągu kilku minut, zajrzyj do spamu.
+                  Zgodę wycofasz, odpisując jednym słowem.
+                </p>
+                <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+                  <Link
+                    href="/kontakt?utm_source=bramka&utm_campaign=audyt-strony"
+                    onClick={() => zglosZdarzenie("klik_umow_15")}
+                    className="btn-primary"
+                  >
+                    Umów 15 minut
+                  </Link>
+                  <a
+                    href="https://www.facebook.com/groups/2196867334594283/"
+                    target="_blank"
+                    rel="noopener"
+                    onClick={() => zglosZdarzenie("klik_grupa")}
+                    className="btn-secondary"
+                  >
+                    Dołącz do grupy o stronach dla małych firm
+                  </a>
+                </div>
+              </div>
+            ) : (
+              <>
+                <h3 className="text-base font-bold text-gray-900 dark:text-white">
+                  Chcesz ten raport na maila?
+                </h3>
+                <p className="mt-1.5 text-sm text-gray-600 dark:text-gray-400">
+                  Wyślemy ten raport na Twój adres, bez listy wysyłkowej.
+                </p>
+                <form onSubmit={poproszOMaila} className="mt-4 space-y-3" data-bez-zgody="">
+                  <div className="flex flex-col gap-3 sm:flex-row">
+                    <input
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="twoj@adres.pl"
+                      aria-label="Adres e-mail do wysyłki raportu"
+                      className="flex-1 rounded-lg border border-gray-300 bg-white px-4 py-3 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
+                    />
+                    <button
+                      type="submit"
+                      disabled={mailStan === "wysylamy"}
+                      className="btn-primary disabled:opacity-50"
+                    >
+                      {mailStan === "wysylamy"
+                        ? "Wysyłamy..."
+                        : "Wyślij raport"}
+                    </button>
+                  </div>
+                  <label className="flex cursor-pointer items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400">
+                    <input
+                      id="audyt-zgoda-raport"
+                      type="checkbox"
+                      checked={zgoda}
+                      onChange={(e) => {
+                        setZgoda(e.target.checked);
+                        if (e.target.checked) setMailBlad("");
+                      }}
+                      className="mt-0.5 h-4 w-4 shrink-0 rounded border-gray-300 text-accent focus:ring-accent dark:border-gray-600"
+                    />
+                    <span>
+                      Zgadzam się na przesłanie raportu na podany adres i na
+                      kontakt w sprawie jego wyników. Zgodę mogę wycofać w
+                      każdej chwili, odpisując na wiadomość.
+                    </span>
+                  </label>
+                  <label className="block">
+                    <span className="text-sm text-gray-700 dark:text-gray-300">
+                      Czym zajmuje się Twoja firma i co teraz najbardziej Cię
+                      męczy? (nieobowiązkowe)
+                    </span>
+                    <textarea
+                      value={pytanie}
+                      onChange={(e) => setPytanie(e.target.value)}
+                      rows={2}
+                      placeholder="Na przykład: salon kosmetyczny, mało zapytań ze strony"
+                      className="mt-1 w-full rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
+                    />
+                  </label>
+                  {mailStan === "blad" && (
+                    <p className="text-sm text-red-700 dark:text-red-400">
+                      {mailBlad}
+                    </p>
+                  )}
+                </form>
+              </>
+            )}
+          </div>
+
+          <PopravTo
+            domena={wynik.domena}
+            punkty={wynik.punkty}
+            pozycje={wynik.ustalenia.map((u) => ({
+              waga: u.waga,
+              tytul: u.tytul,
+            }))}
+          />
+
+          {wynik.punkty !== null && (
+            <PorownanieZFluxlab
+              domena={wynik.domena}
+              wynik={{
+                punkty: wynik.punkty,
+                krytyczne: liczby.krytyczne ?? 0,
+                wazne: liczby.wazne ?? 0,
+              }}
+            />
+          )}
+
+          {/* Płatny audyt całej strony */}
+          {wynik.osiagalna && (
+            <ZamowAudytCalosci domena={wynik.domena} miejsce="wynik" />
           )}
 
           {/* Technologie strony */}
