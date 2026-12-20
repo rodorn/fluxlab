@@ -15,7 +15,8 @@
  */
 
 import { useEffect, useRef, useState } from "react";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
+import { readUtm } from "@/lib/zrodlo";
 import DalejPoWyniku from "@/components/DalejPoWyniku";
 import { PODMIOTY, type Podmiot } from "@/lib/terminy-e-doreczen";
 
@@ -229,6 +230,17 @@ export default function EDoreczeniaCheck({
   async function zamow(e: React.FormEvent) {
     e.preventDefault();
     if (!wynik) return;
+    const kontakt = email.trim();
+    const maEmail = kontakt.includes("@");
+    if (
+      maEmail
+        ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(kontakt)
+        : kontakt.replace(/\D/g, "").length < 9
+    ) {
+      setLeadBlad("Wpisz numer telefonu albo pełny adres e-mail.");
+      setLeadStan("blad");
+      return;
+    }
     setLeadStan("wysylamy");
     setLeadBlad("");
     try {
@@ -236,7 +248,11 @@ export default function EDoreczeniaCheck({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          email,
+          email: maEmail ? kontakt : "",
+          phone: maEmail ? "" : kontakt,
+          contactPref: maEmail ? "email" : "phone",
+          krotki: true,
+          ...readUtm(),
           company: "Sprawdzenie terminu e-Doręczeń",
           problemType: "e-Doręczenia",
           problemScale: skala ? skala.etykieta : "Skala nieokreślona",
@@ -259,6 +275,8 @@ export default function EDoreczeniaCheck({
         return;
       }
       setLeadStan("ok");
+      zglosZdarzenie("edoreczenia_zgloszenie");
+      zglosFormularz("edoreczenia_wynik");
     } catch {
       setLeadBlad("Brak połączenia. Spróbuj ponownie za chwilę.");
       setLeadStan("blad");
@@ -511,7 +529,7 @@ export default function EDoreczeniaCheck({
 
                 {leadStan === "ok" ? (
                   <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                    Mamy zgłoszenie razem z tym wynikiem. Odpiszemy na {email}
+                    Mamy zgłoszenie razem z tym wynikiem. Odezwiemy się na {email}
                     w godz. 11–24.
                   </p>
                 ) : (
@@ -520,17 +538,17 @@ export default function EDoreczeniaCheck({
                       htmlFor="edoreczenia-email"
                       className="block text-sm font-medium text-gray-900 dark:text-white"
                     >
-                      Podaj maila, odpiszemy, co w Twoim przypadku trzeba spiąć
-                      i za ile
+                      Zostaw telefon albo e-mail, powiemy, co w Twoim przypadku
+                      trzeba spiąć i za ile
                     </label>
                     <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                       <input
                         id="edoreczenia-email"
-                        type="email" autoComplete="email" inputMode="email"
+                        type="text" autoComplete="email" inputMode="email"
                         required
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
-                        placeholder="twoj@email.pl"
+                        placeholder="Telefon albo e-mail"
                         className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
                       />
                       <button
