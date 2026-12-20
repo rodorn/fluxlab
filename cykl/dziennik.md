@@ -15548,3 +15548,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** commit d0d86a9d, cykl/z5-bing-2026-12-20.txt, curl produkcji pokazuje nowe zdania, IndexNow 2 adresy. Lokalny build nadal niemożliwy (node_modules), spojnosc.mjs tylko stare uwagi o wartościach spoza skali.
 **Dla Pawła:** nic.
 **Zostało otwarte:** ocena cytowań tych dwóch stron 27.12; następne Z7 (linki do stron „wykryta"), potem Z8.
+
+## 2026-12-20 14:55
+**Kanał:** widoczność w wyszukiwarce, wykonanie planu ruchu (Z7).
+**Co zrobione:** dodano linki wewnętrzne do trzech stron „wykryta, nie zindeksowana": jakie-procesy-automatyzowac-najpierw i jak-zmapowac-proces-przed-automatyzacja z /automatyzacja-leadow-crm, zakres-mvp z /narzedzia. /narzedzia/kalkulator-zus pominięty, bo żaden z tych tematów tam nie pasuje.
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby, Google organiczny 5; nowego odczytu nie robiono.
+**Dowód:** commit 2e3b1882, curl produkcji pokazuje oba linki, IndexNow 2 adresy. Lokalny build niemożliwy (node_modules), spojnosc.mjs bez nowych uwag.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17-Z19 w poniedziałek rano.
