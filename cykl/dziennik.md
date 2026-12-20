@@ -15540,3 +15540,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z4-indeksowanie-2026-12-20.log.
 **Dla Pawła:** nic.
 **Zostało otwarte:** 5 adresów czeka na kolejną pulę (automatyzacja-obiegu-dokumentow, automatyzacja-fakturowania-w-malej-firmie, jakie-procesy-automatyzowac-najpierw, jak-zmapowac-proces-przed-automatyzacja, zakres-mvp); następne Z5 (Bing, od 10:40).
+
+## 2026-12-20 12:55
+**Kanał:** widoczność w asystentach AI (Z5 i Z6 z planu).
+**Co zrobione:** pierwsze zdanie dwóch cytowanych w Bing stron zastąpiono konkretną odpowiedzią: numer-ksef (35 znaków, z czego się składa) i jak-liczyc-zdrowotna-jdg (9% skala, 4,9% liniowy, ryczałt kwotowo, minimum 432,54 zł), bez wzrostu długości.
+**Ruch:** z Z1 06:50: doba 834 odsłony, 383 osoby, Google organiczny 5; nowego odczytu nie robiono. Bing AI Performance: 772 cytowania (3 M), ostatnie dni 38-70 dziennie (najwięcej z całego okresu), top biala-lista-vat-nowe-api 153; jedyne zapytanie ugruntowania "sprawdzenie nip firmy za darmo" (6).
+**Dowód:** commit d0d86a9d, cykl/z5-bing-2026-12-20.txt, curl produkcji pokazuje nowe zdania, IndexNow 2 adresy. Lokalny build nadal niemożliwy (node_modules), spojnosc.mjs tylko stare uwagi o wartościach spoza skali.
+**Dla Pawła:** nic.
+**Zostało otwarte:** ocena cytowań tych dwóch stron 27.12; następne Z7 (linki do stron „wykryta"), potem Z8.
