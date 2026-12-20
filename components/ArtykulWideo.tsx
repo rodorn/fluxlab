@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Fragment, type ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -65,11 +65,14 @@ export default function ArtykulWideo({
   d,
   ramka,
   formularz,
+  wstawka,
   kartaKoniec,
   poleNip,
 }: {
   d: ArtykulWideoDane;
   poleNip?: boolean;
+  /** Zamiast formularza pod wstępem. */
+  wstawka?: ReactNode;
   formularz?: {
     formId: string;
     naglowek: string;
@@ -132,6 +135,7 @@ export default function ArtykulWideo({
               })}
             </p>
             {poleNip && <PoleNipKontrahenta />}
+            {wstawka}
             {formularz && (
               <FormularzKrotki
                 formId={`gora_${formularz.formId}`}

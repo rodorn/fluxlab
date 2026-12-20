@@ -1,4 +1,5 @@
 import ArtykulWideo, { metadaneArtykuluWideo } from "@/components/ArtykulWideo";
+import KalkulatorObslugi from "@/components/KalkulatorObslugi";
 import d from "@/lib/wiedza-wideo/automatyzacja-obslugi-klienta.json";
 
 export async function generateMetadata() {
@@ -9,13 +10,7 @@ export default function Page() {
   return (
     <ArtykulWideo
       d={d}
-      formularz={{
-        formId: "obsluga",
-        naglowek:
-          "Zautomatyzuj obsługę klienta. Zostaw kontakt, odpiszemy z wyceną",
-        opis: "Co chcesz zautomatyzować? Jedno zdanie *",
-        przycisk: "Wyślij, bezpłatna wycena",
-      }}
+      wstawka={<KalkulatorObslugi />}
       kartaKoniec={{
         tytul: "Czat AI na Twoją stronę, 99 zł/mies. netto",
         tekst:
