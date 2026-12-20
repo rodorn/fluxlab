@@ -42,7 +42,7 @@ export default function OsCzasuStrony() {
       </ol>
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
         Terminy dla strony firmowej po akceptacji zakresu. Prosta strona jest
-        gotowa w 3 dni, sklep w 7.
+        gotowa w 2 dni, sklep w 7.
       </p>
     </div>
   );

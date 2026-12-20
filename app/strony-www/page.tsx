@@ -19,12 +19,12 @@ import TabelaCennika from "@/components/TabelaCennika";
 import DlaZakupow from "@/components/DlaZakupow";
 
 export const metadata: Metadata = {
-  title: "Strony WWW i poprawki w obecnych od 790 zł | Fluxlab",
+  title: "Strony WWW i poprawki w obecnych od 490 zł | Fluxlab",
   description:
-    "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI. Hosting w cenie wdrożenia. Landing page od 790 zł, strona w 3 dni 2 900 zł.",
+    "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI. Hosting w cenie wdrożenia. Landing page od 490 zł, strona w 2 dni 1 050 zł.",
   alternates: { canonical: "/strony-www" },
   openGraph: {
-    title: "Strony WWW i poprawki w obecnych od 790 zł | Fluxlab",
+    title: "Strony WWW i poprawki w obecnych od 490 zł | Fluxlab",
     description: "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI.",
     locale: "pl_PL",
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 const pricing = [
   {
     title: "Landing page",
-    price: "od 790 zł",
+    price: "od 490 zł",
     description: "Jedna podstrona, formularz podpięty do CRM, hosting w cenie wdrożenia.",
   },
   {
@@ -44,9 +44,9 @@ const pricing = [
     description: "Jedna rzecz: szybkość, formularz, certyfikat albo błąd. Przez Useme płacisz dopiero po sprawdzeniu efektu.",
   },
   {
-    title: "Strona w 3 dni",
-    price: "2 900 zł",
-    description: "Do 5 podstron, formularz, kalendarz spotkań. Gotowa w 3 dni, płatność przez Useme albo fakturą z góry.",
+    title: "Strona w 2 dni",
+    price: "1 050 zł",
+    description: "Do 5 podstron, formularz, kalendarz spotkań. Gotowa w 2 dni, płatność przez Useme albo fakturą z góry.",
     accent: true,
   },
   {
@@ -80,12 +80,12 @@ const faq = [
   {
     question: "Ile czasu zajmuje wdrożenie?",
     answer:
-      "Naprawa: zwykle ten sam lub następny dzień. Strona w 3 dni: 3 dni. Strona z CMS start: 4 dni. Strona firmowa z CMS: 5 dni. Sklep: 7 dni.",
+      "Naprawa: zwykle ten sam lub następny dzień. Strona do 5 podstron: 2 dni. Strona z CMS start: 4 dni. Strona firmowa z CMS: 5 dni. Sklep: 7 dni.",
   },
   {
     question: "Czy możemy modyfikować treści samodzielnie?",
     answer:
-      "Tak. Strona z CMS start i strona firmowa dostają prosty CMS, w którym edytujesz teksty jak dokument. Strona w 3 dni nie ma panelu, zmiany robimy my.",
+      "Tak. Strona z CMS start i strona firmowa dostają prosty CMS, w którym edytujesz teksty jak dokument. Strona w 2 dni nie ma panelu, zmiany robimy my.",
   },
   {
     question: "Hosting i domena?",
@@ -93,12 +93,12 @@ const faq = [
       "Hosting jest w cenie wdrożenia. Domenę kupujesz na siebie (50-150 zł/rok), konfigurację robimy my.",
   },
   {
-    question: "Co jest w cenie landing page za 790 zł?",
+    question: "Co jest w cenie landing page za 490 zł?",
     answer:
-      "Jedna podstrona z formularzem, który trafia do CRM, hosting w cenie wdrożenia i zakres spisany w punktach. Cena netto. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Więcej podstron to strona w 3 dni od 2 900 zł.",
+      "Jedna podstrona z formularzem, który trafia do CRM, hosting w cenie wdrożenia i zakres spisany w punktach. Cena netto. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Więcej podstron to strona w 2 dni od 1 050 zł.",
   },
   {
-    question: "Co jest w cenie strony w 3 dni (2 900 zł)?",
+    question: "Co jest w cenie strony w 2 dni (1 050 zł)?",
     answer:
       "Do 5 podstron, formularz kontaktowy, kalendarz spotkań i hosting w cenie wdrożenia. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Płatność przez Useme albo fakturą z góry.",
   },
@@ -136,18 +136,18 @@ export default function StronyWww() {
                 className="animate-fade-up-2 mb-5 inline-flex flex-wrap items-baseline justify-center gap-x-2 rounded-2xl border border-accent/50 bg-accent/10 px-5 py-3 text-gray-900 dark:text-white"
               >
                 <span className="text-sm font-semibold">Landing page</span>
-                <span className="text-2xl font-bold text-accent">od 790 zł netto</span>
+                <span className="text-2xl font-bold text-accent">od 490 zł netto</span>
                 <span className="w-full text-xs text-gray-600 dark:text-gray-300">
                   jedna podstrona, formularz do CRM, hosting w cenie
                 </span>
               </a>
               <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed animate-fade-up-3">
-                Nowa strona albo poprawki w istniejącej. Prosta w 3 dni,
+                Nowa strona albo poprawki w istniejącej. Prosta w 2 dni,
                 firmowa w 5, sklep w 7.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
                 <a href="#kup-strone" className="btn-primary">
-                  Kup stronę od 2 900 zł, termin 3 dni
+                  Kup stronę od 1 050 zł, termin 2 dni
                 </a>
                 <a href="#kontakt" className="btn-secondary">
                   Napisz do nas
@@ -239,7 +239,7 @@ export default function StronyWww() {
                       </h3>
                       <dl className="mt-4 divide-y divide-gray-200 text-sm dark:divide-gray-700">
                         {[
-                          ["Zakres i termin", "Spisane w ofercie przed startem: co robimy, w ilu dniach i za ile. Prosta strona 3 dni, firmowa 5, sklep 7."],
+                          ["Zakres i termin", "Spisane w ofercie przed startem: co robimy, w ilu dniach i za ile. Prosta strona 2 dni, firmowa 5, sklep 7."],
                           ["30 dni po odbiorze", "Bez opłat poprawiamy wszystko, co nie działa tak, jak opisaliśmy w ofercie."],
                           ["Hosting", "W cenie wdrożenia. Domena na Ciebie, jej konfigurację robimy my."],
                           ["Po 30 dniach", "Opieka od 300 zł miesięcznie albo pojedyncze poprawki od 150 zł."],
@@ -314,7 +314,7 @@ export default function StronyWww() {
             "@type": "Service",
             name: "Tworzenie stron WWW",
             description:
-              "Tworzenie nowych stron WWW i poprawki w obecnych. Next.js, Tailwind, mobile-first, AI w treści i obrazach. Strona w 3 dni za 2 900 zł.",
+              "Tworzenie nowych stron WWW i poprawki w obecnych. Next.js, Tailwind, mobile-first, AI w treści i obrazach. Strona w 2 dni za 1 050 zł.",
             provider: { "@id": "https://fluxlab.pl/#organization" },
             areaServed: { "@type": "Country", name: "Polska" },
             serviceType: "Tworzenie stron internetowych",
@@ -331,18 +331,18 @@ export default function StronyWww() {
               {
                 "@type": "Offer",
                 name: "Landing page",
-                price: "790",
+                price: "490",
                 priceCurrency: "PLN",
                 description:
                   "Jedna podstrona, formularz podpięty do CRM, hosting w cenie wdrożenia.",
               },
               {
                 "@type": "Offer",
-                name: "Strona w 3 dni",
-                price: "2900",
+                name: "Strona w 2 dni",
+                price: "1050",
                 priceCurrency: "PLN",
                 description:
-                  "Do 5 podstron, formularz, kalendarz spotkań, gotowa w 3 dni.",
+                  "Do 5 podstron, formularz, kalendarz spotkań, gotowa w 2 dni.",
               },
               {
                 "@type": "Offer",

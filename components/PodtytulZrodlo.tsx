@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const DOMYSLNY = "Strona firmowa do 5 podstron w 3 dni za 2\u00a0900 zł. Formularz od razu w Twojej skrzynce albo CRM.";
+const DOMYSLNY = "Strona firmowa do 5 podstron w 2 dni za 1\u00a0050 zł. Formularz od razu w Twojej skrzynce albo CRM.";
 
 const WARIANTY: Record<string, string> = {
   linkedin: "Lead B2B trafia od razu do handlowca, bez przepisywania. Cena z góry, gotowe w 2\u2060–\u20603\u00a0tygodnie.",

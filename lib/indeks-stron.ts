@@ -15,7 +15,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
-    "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 3 dni, firmowa w 5, sklep w 7."
+    "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."
   },
   {
     "url": "/wlasny-crm",

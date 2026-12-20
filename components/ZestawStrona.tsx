@@ -16,7 +16,7 @@ export default function ZestawStrona() {
       <div className="mx-auto max-w-5xl">
         <h2 className="h2-sekcji mb-3 text-center">Zamów stronę od razu</h2>
         <p className="mx-auto mb-8 max-w-2xl text-center text-gray-600 dark:text-gray-300">
-          Strona w 3 dni, do 5 podstron, formularz i kalendarz spotkań. Cena
+          Strona w 2 dni, do 5 podstron, formularz i kalendarz spotkań. Cena
           stała, bez wyceny i bez rozmowy.
         </p>
         <div className="grid gap-6 md:grid-cols-2">

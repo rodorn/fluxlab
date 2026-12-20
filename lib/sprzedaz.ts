@@ -577,8 +577,8 @@ export const OFERTA: Record<string, Oferta> = {
     wgraj: "pytanie",
   },
   "strona-3-dni": {
-    nazwa: "Strona w 3 dni, do 5 podstron",
-    netto: 2900,
+    nazwa: "Strona w 2 dni, do 5 podstron",
+    netto: 1050,
     miesiecznie: false,
     strona: "/strony-www",
     pole: "Nazwa firmy i adres obecnej strony (jeśli jest)",

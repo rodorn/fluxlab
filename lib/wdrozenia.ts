@@ -20,7 +20,7 @@ export const WDROZENIA: Wdrozenie[] = [
       "Projekt z Figmy przenieśliśmy na Next.js z CMS. Stare adresy przekierowane, strona na produkcji 12 dni od startu prac, przy terminie 5 tygodni.",
     liczba: "45 → 97",
     liczbaOpis: "punktów w audycie, strona główna 6,4 raza lżejsza",
-    podobne: { href: "/strony-www", cena: "od 2 900 zł" },
+    podobne: { href: "/strony-www", cena: "od 1 050 zł" },
   },
   {
     tytul: "Wybór aut do zakupu z tysięcy ogłoszeń",

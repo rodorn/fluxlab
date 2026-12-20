@@ -166,7 +166,7 @@ export const metadata: Metadata = {
 const PYTANIA_PRODUKTY = [
   {
     q: "Ile kosztują usługi?",
-    a: "Ceny netto są przy każdej pozycji: naprawa strony od 150 zł, strona do 5 podstron 2 900 zł, pierwszy krok automatyzacji od 900 zł, własny CRM od 499 zł miesięcznie. Cena nie zmienia się po starcie.",
+    a: "Ceny netto są przy każdej pozycji: naprawa strony od 150 zł, strona do 5 podstron 1 050 zł, pierwszy krok automatyzacji od 900 zł, własny CRM od 499 zł miesięcznie. Cena nie zmienia się po starcie.",
   },
   {
     q: "Jak zamówić kilka usług naraz?",
@@ -174,7 +174,7 @@ const PYTANIA_PRODUKTY = [
   },
   {
     q: "Ile trwa realizacja?",
-    a: "Strona do 5 podstron powstaje w 3 dni, pierwszy krok automatyzacji w 5 dni, większość wdrożeń kończy się w 2–3 tygodnie. Termin jest w ofercie.",
+    a: "Strona do 5 podstron powstaje w 2 dni, pierwszy krok automatyzacji w 5 dni, większość wdrożeń kończy się w 2–3 tygodnie. Termin jest w ofercie.",
   },
   {
     q: "Jak wygląda płatność?",

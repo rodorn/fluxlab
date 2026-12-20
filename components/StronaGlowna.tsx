@@ -40,7 +40,7 @@ const OFERTA = [
     opis: "Naprawa i poprawki obecnej strony albo nowa: landing, strona z CMS, sklep. Formularz trafia od razu do CRM albo na Twoją skrzynkę.",
     punkty: [
       "naprawa i poprawki: 150 / 290 / 490 zł",
-      "strona w 3 dni, do 5 podstron: 2 900 zł",
+      "strona w 2 dni, do 5 podstron: 1 050 zł",
       "strona z CMS: 3 900 albo 5 900 zł, sklep od 9 900 zł",
       "opieka nad stroną: od 300 zł/mies.",
     ],
@@ -169,8 +169,8 @@ const KARTY_ZAKUP = [
   [
     "/strony-www",
     "Strona firmowa",
-    "2 900 zł",
-    "Do 5 podstron, gotowa w 3 dni.",
+    "1 050 zł",
+    "Do 5 podstron, gotowa w 2 dni.",
   ],
   [
     "/pakiet-formularz-crm-mail",
@@ -270,14 +270,14 @@ export default function StronaGlowna({
                   href="/strony-www"
                   className="font-semibold text-accent underline underline-offset-2"
                 >
-                  Nowa w 3 dni za 2 900 zł
+                  Nowa w 2 dni za 1 050 zł
                 </Link>
               </p>
               <Link
                 href="/strony-www"
                 className="btn-primary btn-lg mt-5 w-full sm:w-auto sm:min-w-60"
               >
-                Zamów stronę, 2 900 zł
+                Zamów stronę, 1 050 zł
               </Link>
             </>
           ) : wariant === "telefon" ? (
@@ -286,7 +286,7 @@ export default function StronaGlowna({
                 tekst={"Strona dla firmy w\u00a03\u00a0dni"}
               />
               <p className="animate-fade-up-1 mx-auto mt-6 max-w-xl text-lg text-gray-600 dark:text-white/65">
-                Do 5 podstron za 2 900 zł, cena z góry. Zostaw numer, oddzwonimy
+                Do 5 podstron za 1 050 zł, cena z góry. Zostaw numer, oddzwonimy
                 z propozycją.
               </p>
               <FormularzKrotki
@@ -300,7 +300,7 @@ export default function StronaGlowna({
                 }}
               />
               <p className="animate-fade-up-1 mt-4 text-sm text-gray-600 dark:text-white/60">
-                Landing od 790 zł, naprawa obecnej strony od 150 zł.{" "}
+                Landing od 490 zł, naprawa obecnej strony od 150 zł.{" "}
                 <Link
                   href="/strony-www"
                   className="font-semibold text-accent underline underline-offset-2"
@@ -337,7 +337,7 @@ export default function StronaGlowna({
                 data-poza-reklama=""
                 className="animate-fade-up-1 mt-3 text-sm text-gray-600 dark:text-white/60"
               >
-                Landing od 790 zł, naprawa obecnej strony od 150 zł
+                Landing od 490 zł, naprawa obecnej strony od 150 zł
               </p>
               <ZgloszenieCrm />
               <FormularzKrotki formId="krotki_home" />
@@ -585,7 +585,7 @@ export default function StronaGlowna({
             <div className="mx-auto mt-10 flex max-w-2xl flex-col items-center gap-3 rounded-2xl border border-gray-200 bg-white/70 p-5 text-center sm:flex-row sm:justify-between sm:text-left dark:border-white/10 dark:bg-white/5">
               <p className="text-sm text-gray-700 dark:text-white/75">
                 <span className="font-semibold text-gray-900 dark:text-white">
-                  Chcesz podobną? 2 900 zł, 3 dni.
+                  Chcesz podobną? 1 050 zł, 2 dni.
                 </span>{" "}
                 Strona firmowa do 5 podstron, cena z góry.
               </p>

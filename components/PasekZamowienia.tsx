@@ -27,7 +27,7 @@ function wolny(d: Date) {
 function gotowa() {
   const teraz = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Warsaw" }));
   const d = new Date(teraz.getFullYear(), teraz.getMonth(), teraz.getDate());
-  for (let n = 0; n < 3; ) {
+  for (let n = 0; n < 2; ) {
     d.setDate(d.getDate() + 1);
     if (!wolny(d)) n++;
   }
@@ -44,9 +44,9 @@ export default function PasekZamowienia({ ukryj }: { ukryj: boolean }) {
       }`}
     >
       <p className="px-4 py-2 text-center text-xs sm:text-sm">
-        <span className="hidden sm:inline">Strona firmowa od 2 900 zł, gotowa w 3 dni. </span>
-        <span className="sm:hidden">Strona od 2 900 zł. </span>
-        {data ? `Zamów dziś, gotowa ${data}.` : "Zamów dziś, gotowa w 3 dni robocze."}{" "}
+        <span className="hidden sm:inline">Strona firmowa od 1 050 zł, gotowa w 2 dni. </span>
+        <span className="sm:hidden">Strona od 1 050 zł. </span>
+        {data ? `Zamów dziś, gotowa ${data}.` : "Zamów dziś, gotowa w 2 dni robocze."}{" "}
         <Link href="/strony-www" className="whitespace-nowrap font-semibold text-indigo-300 underline-offset-2 hover:underline">
           Zamów →
         </Link>

@@ -45,9 +45,9 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  title: "Strony od 2 900 zł, raporty od 19 zł, automatyzacja | Fluxlab",
+  title: "Strony od 1 050 zł, raporty od 19 zł, automatyzacja | Fluxlab",
   description:
-    "Strona firmowa od 2 900 zł w 3 dni, raport o kontrahencie od 19 zł, CRM i automatyzacja leadów. Stała cena, płatność online, faktura VAT.",
+    "Strona firmowa od 1 050 zł w 2 dni, raport o kontrahencie od 19 zł, CRM i automatyzacja leadów. Stała cena, płatność online, faktura VAT.",
   openGraph: {
     title: "Strony, automatyzacja, dane dla firm B2B | Fluxlab",
     description:

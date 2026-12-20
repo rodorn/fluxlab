@@ -1,6 +1,6 @@
 const LICZBY = [
-  ["3 dni", "do gotowej strony"],
-  ["2 900 zł", "stała cena netto"],
+  ["2 dni", "do gotowej strony"],
+  ["1 050 zł", "stała cena netto"],
   ["1 dzień", "na odpowiedź i fakturę"],
   ["11–24", "odbieramy codziennie"],
 ];
