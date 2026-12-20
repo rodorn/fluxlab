@@ -195,7 +195,13 @@ export default function StronyWww() {
                     <p className="mt-6 mx-auto max-w-3xl text-center text-sm text-gray-600 dark:text-gray-400">
                       Ceny netto. Zakres spisany w punktach i zamknięty, zmiana
                       poza zakresem to pozycja z cennika napraw. Płatność z góry,
-                      bez rabatów.
+                      bez rabatów.{" "}
+                      <Link
+                        href="/ile-kosztuje-strona-internetowa"
+                        className="font-semibold text-accent underline underline-offset-2"
+                      >
+                        Porównaj z cenami rynku
+                      </Link>
                     </p>
                     <div
                       id="gwarancja"

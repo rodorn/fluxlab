@@ -577,7 +577,13 @@ export default function StronaGlowna({
                 <span className="font-semibold text-gray-900 dark:text-white">
                   Chcesz podobną? 1 050 zł, 2 dni.
                 </span>{" "}
-                Strona firmowa do 5 podstron, cena z góry.
+                Strona firmowa do 5 podstron, cena z góry.{" "}
+                <Link
+                  href="/ile-kosztuje-strona-internetowa"
+                  className="font-semibold text-accent underline underline-offset-2"
+                >
+                  Porównaj z rynkiem
+                </Link>
               </p>
               <TrackedCTA
                 href="/strony-www"

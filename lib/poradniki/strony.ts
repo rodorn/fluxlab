@@ -918,6 +918,7 @@ export const poradnikiStrony: Poradnik[] = [
         tytul: "WordPress, Wix czy Next.js",
       },
       { href: "/strony-www", tytul: "Strony internetowe" },
+      { href: "/ile-kosztuje-strona-internetowa", tytul: "Ile kosztuje strona internetowa" },
       { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: {
