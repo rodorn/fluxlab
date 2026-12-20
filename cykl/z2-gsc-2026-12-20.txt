@@ -1,0 +1,11 @@
+Z2, GSC 20.12.2026 08:50 (sc-domain:fluxlab.pl), 28 dni, zapytania poza „fluxlab", poz. 4-15, min. 30 wyświetleń (zapytanie | klik | wyśw. | poz. | strona)
+kalkulator mały zus plus 2027 | 3 | 221 | 7,9 | /narzedzia/kalkulator-zus
+wl api mf gov pl | 1 | 137 | 7,0 | /strefa-wiedzy/biala-lista-vat-nowe-api
+biała lista vat api | 1 | 40 | 7,2 | /strefa-wiedzy/biala-lista-vat-nowe-api
+gutschrift | 0 | 154 | 6,6 | /strefa-wiedzy/gutschrift-ksef
+wl-api.mf.gov.pl | 0 | 116 | 6,0 | /strefa-wiedzy/biala-lista-vat-nowe-api
+gutschrift co to | 0 | 51 | 6,1 | /strefa-wiedzy/gutschrift-ksef
+allegro api | 0 | 42 | 10,1 | /strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem (zamrożona do 21.12)
+mały zus plus 2027 kalkulator | 0 | 38 | 8,4 | /narzedzia/kalkulator-zus
+(w danych jest tylko 8 zapytań spełniających warunek, nie 10; biała lista już zoptymalizowana 16.12)
+Do poprawy (Z3): /narzedzia/kalkulator-zus (259 wyśw., 4 klik/28 dni) i /strefa-wiedzy/gutschrift-ksef (205 wyśw. na 2 frazy, 0 klik na te zapytania).
