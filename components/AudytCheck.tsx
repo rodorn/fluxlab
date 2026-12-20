@@ -696,6 +696,12 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
   async function poproszOMaila(e: React.FormEvent) {
     e.preventDefault();
     if (!wynik) return;
+    if (!zgoda) {
+      setMailBlad("Zaznacz zgodę pod polem, wtedy wyślemy raport.");
+      setMailStan("blad");
+      document.getElementById("audyt-zgoda-raport")?.focus();
+      return;
+    }
     setMailStan("wysylamy");
     setMailBlad("");
     try {
@@ -1000,7 +1006,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                 <p className="mt-1.5 text-sm text-gray-600 dark:text-gray-400">
                   Wyślemy ten raport na Twój adres, bez listy wysyłkowej.
                 </p>
-                <form onSubmit={poproszOMaila} className="mt-4 space-y-3">
+                <form onSubmit={poproszOMaila} className="mt-4 space-y-3" data-bez-zgody="">
                   <div className="flex flex-col gap-3 sm:flex-row">
                     <input
                       type="email"
@@ -1013,7 +1019,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                     />
                     <button
                       type="submit"
-                      disabled={mailStan === "wysylamy" || !zgoda}
+                      disabled={mailStan === "wysylamy"}
                       className="btn-primary disabled:opacity-50"
                     >
                       {mailStan === "wysylamy"
@@ -1023,9 +1029,13 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                   </div>
                   <label className="flex cursor-pointer items-start gap-2.5 text-sm text-gray-600 dark:text-gray-400">
                     <input
+                      id="audyt-zgoda-raport"
                       type="checkbox"
                       checked={zgoda}
-                      onChange={(e) => setZgoda(e.target.checked)}
+                      onChange={(e) => {
+                        setZgoda(e.target.checked);
+                        if (e.target.checked) setMailBlad("");
+                      }}
                       className="mt-0.5 h-4 w-4 shrink-0 rounded border-gray-300 text-accent focus:ring-accent dark:border-gray-600"
                     />
                     <span>
