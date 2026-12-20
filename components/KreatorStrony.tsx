@@ -434,8 +434,8 @@ function Makieta({
 
 export default function KreatorStrony() {
   const router = useRouter();
-  const [nazwa, setNazwa] = useState("");
-  const [branza, setBranza] = useState("inne");
+  const [nazwa, setNazwa] = useState(DEMO[0]);
+  const [branza, setBranza] = useState(() => wykryj(DEMO[0]) ?? "inne");
   const [reczna, setReczna] = useState(false);
   const [kolor, setKolor] = useState<string | null>(null);
   const [skala, setSkala] = useState(0);
@@ -455,8 +455,9 @@ export default function KreatorStrony() {
     if (!el) return;
     let t: ReturnType<typeof setTimeout> | undefined;
     let i = 0;
-    let n = 0;
-    let faza: "pisze" | "stoi" | "kasuje" = "pisze";
+    let n = DEMO[0].length;
+    let faza: "pisze" | "stoi" | "kasuje" = "stoi";
+    let pierwszy = true;
     const wolno = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const ustaw = (v: string) => {
       setNazwa(v);
@@ -497,7 +498,10 @@ export default function KreatorStrony() {
     const io = new IntersectionObserver(
       ([w]) => {
         clearTimeout(t);
-        if (w.isIntersecting && demoRef.current) t = setTimeout(krok, 700);
+        if (w.isIntersecting && demoRef.current) {
+          t = setTimeout(krok, pierwszy ? 2200 : 700);
+          pierwszy = false;
+        }
       },
       { threshold: 0 },
     );
@@ -624,8 +628,7 @@ export default function KreatorStrony() {
       data-poza-reklama=""
       className="animate-fade-up-1 mt-9 flex w-full max-w-5xl flex-col sm:block"
     >
-      <link rel="preload" as="image" href="/kreator/inne.webp" fetchPriority="high" />
-      <link rel="preload" as="image" href="/kreator/zdrowie.webp" media="(min-width: 640px)" />
+      <link rel="preload" as="image" href="/kreator/zdrowie.webp" fetchPriority="high" />
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
         @keyframes kreator-z{0%,30%{opacity:0;transform:translateY(18px) scale(.96)}38%,92%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-6px)}}
