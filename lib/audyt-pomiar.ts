@@ -22,6 +22,7 @@ import { adresKontaktu, wykryjZapytania, type Zapytania } from "./audyt-zapytani
 import { zmierzKontrast } from "./audyt-kontrast";
 import { zmierzLighthouse, type WynikLighthouse } from "./audyt-lighthouse";
 import { odmien } from "./odmiana";
+import { gzipSync } from "node:zlib";
 import { znajdzLiterowki } from "./audyt-pisownia";
 import { arkuszeStrony, przygotujCss, sprawdzKursor } from "./kursor";
 import {
@@ -454,6 +455,15 @@ async function zmierzZasoby(
   );
 }
 
+/** fetch oddaje treść już rozpakowaną; telefon pobiera ją skompresowaną. */
+function przesyl(buf: Buffer, naglowki: Headers): number {
+  const kodowanie = naglowki.get("content-encoding");
+  if (!kodowanie || kodowanie === "identity") return buf.byteLength;
+  const dl = Number(naglowki.get("content-length"));
+  if (dl > 0 && dl < buf.byteLength) return dl;
+  return gzipSync(buf).byteLength;
+}
+
 /** Pobranie treści wyłącznie po to, żeby ją zważyć. */
 async function pobierzBajty(
   adres: string,
@@ -471,7 +481,7 @@ async function pobierzBajty(
       },
     });
     const buf = await odp.arrayBuffer();
-    return { odp, bajty: buf.byteLength };
+    return { odp, bajty: przesyl(Buffer.from(buf), odp.headers) };
   } catch {
     return null;
   } finally {
@@ -582,7 +592,9 @@ async function zmierzMobile(
     (t) => !/\ssrcset=/i.test(t),
   ).length;
 
-  const htmlBajty = Buffer.byteLength(html, "utf8");
+  const htmlBajty = dok
+    ? przesyl(Buffer.from(html, "utf8"), dok.odp.headers)
+    : Buffer.byteLength(html, "utf8");
   const wagaCalosci = htmlBajty + wagaZasobow;
   // 1,6 Mb/s to ostrożny szacunek dla przeciętnego zasięgu poza centrum miasta.
   const sekundNa4G = wagaCalosci
