@@ -98,8 +98,8 @@ export default function RootLayout({
   return (
     <html lang="pl" suppressHydrationWarning>
       <head>
-        <link rel="preload" href="/fonty/instrument-sans-latin-normal-400_700.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        <link rel="preload" href="/fonty/instrument-serif-latin-italic-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonty/instrument-sans-pl-normal-400_700.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href="/fonty/instrument-serif-pl-italic-400.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <style>
           {
             "html[data-zgoda-zapisana] .cookie-consent{display:none}html[data-reklama] [data-poza-reklama]{display:none!important}[data-tylko-reklama]{display:none}html[data-reklama] [data-tylko-reklama]{display:block}"
