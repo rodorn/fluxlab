@@ -41,6 +41,20 @@ const PRZYKLADY = [ // głos klienta
   "Chciałabym pierwszy raz zrobić botoks okolic oczu. Gdańsk, najlepiej sobota przed południem. Czy jest wcześniej konsultacja i ile kosztuje zabieg?", // głos klienta
 ];
 
+/** Karta odegrana bez kliknięcia: zapisany wynik /api/demo-lead dla pierwszego przykładu. */
+const KARTA_PRZYKLADU: Karta = {
+  temat: "Księgowość sklepu internetowego",
+  branza: "handel odzieżą",
+  miasto: "nie podano",
+  budzet: "nie podano",
+  termin: "od stycznia",
+  pilnosc: "średnia",
+  ocena: 78,
+  nastepny_krok: "Poprosić o biznesplan",
+  odpowiedz:
+    "Dzień dobry, dziękuję za wiadomość. Chętnie pomożemy w prowadzeniu księgowości sklepu internetowego z odzieżą oraz w ocenie, czy ryczałt będzie dla Pana/Pani korzystny. Proszę przesłać biznesplan, a po zapoznaniu się z nim wrócimy z propozycją dalszych kroków. Czy mogę prosić o dokument i krótką informację o planowanej formie działalności?",
+};
+
 const POLA: [keyof Karta, string][] = [
   ["branza", "Branża"],
   ["miasto", "Miasto"],
@@ -199,6 +213,31 @@ export default function ScenaLeada() {
   const telRef = useRef<HTMLDivElement | null>(null);
   const szkic = useRef<HTMLParagraphElement | null>(null);
   const ramka = useRef(0);
+  const ruszyl = useRef(false);
+  const [przyklad, setPrzyklad] = useState(false);
+
+  useEffect(() => {
+    const el = scena.current;
+    if (!el) return;
+    let t = 0;
+    const io = new IntersectionObserver(
+      ([w]) => {
+        if (!w.isIntersecting) return;
+        io.disconnect();
+        t = window.setTimeout(() => {
+          if (ruszyl.current) return;
+          setKarta(KARTA_PRZYKLADU);
+          setPrzyklad(true);
+        }, 900);
+      },
+      { threshold: 0.35 },
+    );
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      window.clearTimeout(t);
+    };
+  }, []);
 
   // Najechanie przewija szkic odpowiedzi w dół w tempie czytania, zjechanie wraca na górę.
   const przewin = (wDol: boolean) => {
@@ -294,6 +333,8 @@ export default function ScenaLeada() {
     e.preventDefault();
     if (stan === "czeka" || tekst.trim().length < 10) return;
     zglosZdarzenie("scena_leada");
+    ruszyl.current = true;
+    setPrzyklad(false);
     setKarta(null);
     setPisane("");
     setBlad("");
@@ -342,7 +383,10 @@ export default function ScenaLeada() {
           value={tekst}
           maxLength={500}
           rows={3}
-          onChange={(e) => setTekst(e.target.value)}
+          onChange={(e) => {
+            ruszyl.current = true;
+            setTekst(e.target.value);
+          }}
           className="w-full resize-none rounded-2xl border border-gray-300 bg-white px-5 py-4 text-base leading-relaxed outline-none transition-colors focus:border-accent dark:border-white/15 dark:bg-white/[0.04]"
         />
         <div className="mt-3 flex flex-wrap justify-center gap-2">
@@ -350,7 +394,10 @@ export default function ScenaLeada() {
             <button
               key={p}
               type="button"
-              onClick={() => setTekst(p)}
+              onClick={() => {
+                ruszyl.current = true;
+                setTekst(p);
+              }}
               className={`rounded-xl border px-3 py-1.5 text-xs transition-colors ${
                 tekst === p
                   ? "border-accent bg-accent/10 text-accent"
@@ -372,11 +419,13 @@ export default function ScenaLeada() {
           <p
             ref={zrodlo}
             className={`text-sm tabular-nums transition-opacity ${
-              stan === "start" ? "opacity-0" : "opacity-100"
+              stan === "start" && !przyklad ? "opacity-0" : "opacity-100"
             } ${stan === "gotowe" ? "text-accent" : "text-gray-500 dark:text-white/50"}`}
             aria-live="polite"
           >
-            {stan === "gotowe"
+            {przyklad
+              ? "Tak wygląda gotowa karta. Wyślij, a AI zrobi to na żywo."
+              : stan === "gotowe"
               ? `Karta w CRM i szkic odpowiedzi gotowe po ${sekundy(czas)} s`
               : stan === "blad"
                 ? blad
