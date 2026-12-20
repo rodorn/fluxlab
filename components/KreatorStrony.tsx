@@ -110,6 +110,15 @@ const BRANZE: Record<string, Branza> = {
   },
 };
 
+const DEMO = [
+  "Fizjo Wola",
+  "Remonty Nowak",
+  "Salon Bella",
+  "Biuro Rachunkowe Lis",
+  "Pizzeria Roma",
+  "Auto Serwis Kowal",
+];
+
 const KOLORY = ["#111827", "#1d4ed8", "#0f766e", "#be185d", "#c2410c"];
 
 function adresZ(nazwa: string): string {
@@ -436,6 +445,70 @@ export default function KreatorStrony() {
   const ramka = useRef<HTMLDivElement>(null);
   const zgloszone = useRef(new Set<string>());
   const przewiniete = useRef(false);
+  const [demo, setDemo] = useState(true);
+  const demoRef = useRef(true);
+  const korzen = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = korzen.current;
+    if (!el) return;
+    let t: ReturnType<typeof setTimeout> | undefined;
+    let i = 0;
+    let n = 0;
+    let faza: "pisze" | "stoi" | "kasuje" = "pisze";
+    const wolno = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ustaw = (v: string) => {
+      setNazwa(v);
+      const w = wykryj(v);
+      if (w) setBranza(w);
+    };
+    const krok = () => {
+      if (!demoRef.current) return;
+      const cel = DEMO[i];
+      if (wolno) {
+        ustaw(cel);
+        i = (i + 1) % DEMO.length;
+        t = setTimeout(krok, 4000);
+        return;
+      }
+      if (faza === "pisze") {
+        n++;
+        ustaw(cel.slice(0, n));
+        if (n >= cel.length) faza = "stoi";
+        t = setTimeout(krok, n >= cel.length ? 2800 : 55 + Math.random() * 70);
+      } else if (faza === "stoi") {
+        faza = "kasuje";
+        t = setTimeout(krok, 0);
+      } else {
+        n--;
+        setNazwa(cel.slice(0, n));
+        if (n <= 0) {
+          faza = "pisze";
+          i = (i + 1) % DEMO.length;
+          t = setTimeout(krok, 350);
+        } else t = setTimeout(krok, 22);
+      }
+    };
+    const io = new IntersectionObserver(
+      ([w]) => {
+        clearTimeout(t);
+        if (w.isIntersecting && demoRef.current) t = setTimeout(krok, 700);
+      },
+      { threshold: 0.25 },
+    );
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      clearTimeout(t);
+    };
+  }, []);
+
+  function stopDemo() {
+    if (!demoRef.current) return;
+    demoRef.current = false;
+    setDemo(false);
+    setNazwa("");
+  }
 
   const raz = (z: string) => {
     if (zgloszone.current.has(z)) return;
@@ -491,14 +564,15 @@ export default function KreatorStrony() {
       setBlad("Sprawdź adres e-mail, wygląda na niepełny.");
       return;
     }
+    const firma = demo ? "" : nazwa.trim();
     const dane = {
       imie: "",
       email: maEmail ? kontakt : "",
-      company: nazwa.trim(),
+      company: firma,
       problemType:
         "Strona do 5 podstron, 1 050 zł (kreator)",
       problemScale: "nie-wiemy",
-      message: `Kreator strony: firma „${nazwa.trim() || "nie podano"}”, branża: ${b.etykieta}, kolor ${akcent}, adres ${adresZ(nazwa)}. Chce taką stronę za 1 050 zł.`,
+      message: `Kreator strony: firma „${firma || "nie podano"}”, branża: ${demo ? "nie wybrano (demo)" : b.etykieta}, kolor ${akcent}, adres ${adresZ(firma)}. Chce taką stronę za 1 050 zł.`,
       contactPref: maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       website: (f.elements.namedItem("website") as HTMLInputElement).value,
@@ -537,6 +611,7 @@ export default function KreatorStrony() {
 
   return (
     <div
+      ref={korzen}
       data-poza-reklama=""
       className="animate-fade-up-1 mt-9 w-full max-w-5xl"
     >
@@ -549,10 +624,21 @@ export default function KreatorStrony() {
         @keyframes kreator-f{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
         .kreator-foto img{animation:kreator-f 1.1s cubic-bezier(.22,1,.36,1) both}
         .kreator-makieta *{transition:background-color .5s,color .5s,border-color .5s,box-shadow .5s}
+        @keyframes kreator-k{50%{opacity:0}}
+        .kreator-kursor{animation:kreator-k 1s steps(1) infinite}
         @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie,.kreator-foto img{animation:none}}
       `}</style>
 
-      <div className="mx-auto flex max-w-2xl flex-col gap-2.5 sm:flex-row">
+      <div className="relative mx-auto flex max-w-2xl flex-col gap-2.5 sm:flex-row">
+        {demo && (
+          <span
+            aria-hidden
+            className="pointer-events-none absolute inset-y-0 left-0 flex items-center whitespace-pre border border-transparent px-4 text-base"
+          >
+            <span className="invisible">{nazwa}</span>
+            <i className="kreator-kursor ml-px block h-5 w-0.5 rounded bg-accent" />
+          </span>
+        )}
         <label htmlFor="kreator-nazwa" className="sr-only">
           Nazwa Twojej firmy
         </label>
@@ -564,6 +650,7 @@ export default function KreatorStrony() {
           autoComplete="organization"
           onChange={(e) => zmienNazwe(e.target.value)}
           onFocus={(e) => {
+            stopDemo();
             if (przewiniete.current) return;
             przewiniete.current = true;
             const g = e.currentTarget.getBoundingClientRect().top;
@@ -579,6 +666,7 @@ export default function KreatorStrony() {
             key={k}
             type="button"
             onClick={() => {
+              stopDemo();
               setBranza(k);
               setReczna(true);
               raz("kreator_branza");
@@ -605,6 +693,7 @@ export default function KreatorStrony() {
               aria-label={`Kolor ${k}`}
               aria-pressed={akcent === k}
               onClick={() => {
+                stopDemo();
                 setKolor(k);
                 raz("kreator_kolor");
               }}
@@ -615,7 +704,18 @@ export default function KreatorStrony() {
         </span>
       </div>
 
-      <div className="relative mx-auto mt-6 max-w-4xl">
+      <p
+        aria-live="polite"
+        className={`mx-auto mt-3 flex h-5 items-center justify-center gap-2 text-xs text-gray-500 transition-opacity duration-500 dark:text-white/55 ${demo ? "opacity-100" : "opacity-0"}`}
+      >
+        <span className="relative flex h-2 w-2">
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
+          <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
+        </span>
+        {demo ? "Kreator sam składa przykładowe strony. Wpisz nazwę swojej firmy." : ""}
+      </p>
+
+      <div className="relative mx-auto mt-3 max-w-4xl">
         <div
           aria-hidden
           className="pointer-events-none absolute -inset-6 -z-10 rounded-[2rem] opacity-60 blur-3xl transition-colors duration-700"

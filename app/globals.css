@@ -1613,7 +1613,7 @@ blockquote {
     will-change: transform;
     animation: maska-sekcji linear both;
     animation-timeline: --maska-sekcji;
-    animation-range: entry 0% cover 45%;
+    animation-range: entry 0% entry 75%;
   }
   @keyframes maska-sekcji {
     from {
@@ -1627,7 +1627,7 @@ blockquote {
     border-radius: 2rem;
     animation: maska-sekcji linear both;
     animation-timeline: --maska-sekcji;
-    animation-range: entry 0% cover 45%;
+    animation-range: entry 0% entry 75%;
   }
 }
 @media (prefers-reduced-motion: reduce) {
