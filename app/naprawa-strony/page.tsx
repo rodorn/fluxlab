@@ -27,12 +27,44 @@ const punkty = [
   },
 ];
 
-export default function Page() {
+type Parametry = Promise<Record<string, string | string[] | undefined>>;
+
+export default async function Page({ searchParams }: { searchParams: Parametry }) {
+  const q = await searchParams;
+  const jeden = (k: string) => (typeof q[k] === "string" ? (q[k] as string) : "");
+  const wynik = /^\d{1,3}$/.test(jeden("w")) ? Number(jeden("w")) : null;
+  const czas = /^\d{1,2}([.,]\d)?$/.test(jeden("t")) ? jeden("t").replace(".", ",") : "";
+  const domena = /^[a-z0-9.-]{3,80}\.[a-z]{2,}$/.test(jeden("s")) ? jeden("s") : "";
+  const zMaila = wynik !== null && wynik <= 100;
   return (
     <>
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">
+          {zMaila ? (
+            <section className="mx-auto max-w-2xl text-center">
+              <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
+                Wynik audytu{domena ? `: ${domena}` : ""}
+              </p>
+              <div className="mx-auto mb-6 grid max-w-md grid-cols-2 gap-3">
+                <div className="rounded-2xl border border-red-200 bg-red-50 p-4 dark:border-red-900 dark:bg-red-950/40">
+                  <p className="text-4xl font-bold text-red-700 dark:text-red-400">{wynik}/100</p>
+                  <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">PageSpeed na telefonie, dobry od 90</p>
+                </div>
+                {czas && (
+                  <div className="rounded-2xl border border-red-200 bg-red-50 p-4 dark:border-red-900 dark:bg-red-950/40">
+                    <p className="text-4xl font-bold text-red-700 dark:text-red-400">{czas} s</p>
+                    <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">do pokazania treści, Google zaleca 2,5 s</p>
+                  </div>
+                )}
+              </div>
+              <h1 className="h1-strony mb-4">Naprawimy to od 250 zł netto</h1>
+              <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+                Zostaw telefon albo e-mail. Odeślemy listę poprawek z ceną, zanim cokolwiek zrobimy.
+                Płacisz dopiero po akceptacji zakresu.
+              </p>
+            </section>
+          ) : (
           <section className="mx-auto max-w-2xl text-center">
             <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
               Audyt strony
@@ -44,8 +76,8 @@ export default function Page() {
               przed startem.
             </p>
           </section>
-
-          <FormularzNaprawaStrony />
+          )}
+          <FormularzNaprawaStrony adres={domena} />
 
           <section className="mx-auto mt-14 max-w-3xl">
             <h2 className="mb-6 text-center text-2xl font-bold">Co sprawdzamy</h2>

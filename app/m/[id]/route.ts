@@ -15,6 +15,11 @@ export async function GET(
   const cel = wybrany === "/" ? "/produkty" : wybrany;
   if (token) await zapiszZdarzenieMaila(token, "klik_maila", request, cel);
   const url = new URL(cel, "https://fluxlab.pl");
+  const zapytanie = new URL(request.url).searchParams;
+  for (const [k, wzor] of [["w", /^\d{1,3}$/], ["t", /^\d{1,2}([.,]\d)?$/], ["s", /^[a-z0-9.-]{3,80}$/]] as const) {
+    const v = zapytanie.get(k);
+    if (v && wzor.test(v)) url.searchParams.set(k, v);
+  }
   url.searchParams.set("utm_source", "b2b");
   url.searchParams.set("utm_medium", "email");
   url.searchParams.set("utm_campaign", "b2b-firmy");

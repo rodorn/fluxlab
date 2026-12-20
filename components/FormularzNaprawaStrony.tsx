@@ -8,7 +8,7 @@ import { zglosFormularz } from "@/lib/zdarzenie";
 const pole =
   "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-base text-gray-900 placeholder-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-400";
 
-export default function FormularzNaprawaStrony() {
+export default function FormularzNaprawaStrony({ adres: adresStart = "" }: { adres?: string }) {
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
@@ -20,9 +20,9 @@ export default function FormularzNaprawaStrony() {
     const adres = w("adres");
     const telefon = w("telefon");
     if (!adres) return setBlad("Podaj adres strony.");
-    if (telefon.replace(/\D/g, "").length < 9)
-      return setBlad("Podaj numer telefonu (min. 9 cyfr).");
     const email = w("email");
+    if (telefon.replace(/\D/g, "").length < 9 && !/^\S+@\S+\.\S+$/.test(email))
+      return setBlad("Podaj telefon albo e-mail, żebyśmy mogli odesłać wycenę.");
     setWysylka(true);
     setBlad(null);
     try {
@@ -35,7 +35,7 @@ export default function FormularzNaprawaStrony() {
           contactPref: email ? "email" : "phone",
           problemType: "naprawa-strony",
           problemScale: "audyt",
-          message: `Oferta: naprawa-strony (kampania Google, bezpłatny audyt strony, poprawki 250 zł netto).\nAdres strony do sprawdzenia: ${adres}`,
+          message: `Oferta: naprawa-strony (${adresStart ? "z maila z audytem" : "kampania Google"}, bezpłatny audyt strony, poprawki 250 zł netto).\nAdres strony do sprawdzenia: ${adres}`,
           website: w("website"),
           krotki: true,
           skad: "",
@@ -82,6 +82,7 @@ export default function FormularzNaprawaStrony() {
           inputMode="url"
           autoComplete="url"
           placeholder="np. mojafirma.pl"
+          defaultValue={adresStart}
           className={pole}
           required
         />
@@ -97,12 +98,11 @@ export default function FormularzNaprawaStrony() {
           autoComplete="tel"
           placeholder="np. 600 123 456"
           className={pole}
-          required
         />
       </div>
       <div>
         <label htmlFor="ns-email" className="mb-1 block text-sm font-medium">
-          E-mail <span className="font-normal text-gray-600 dark:text-gray-400">(nieobowiązkowo)</span>
+          E-mail <span className="font-normal text-gray-600 dark:text-gray-400">(wystarczy telefon albo e-mail)</span>
         </label>
         <input
           id="ns-email"
@@ -119,7 +119,7 @@ export default function FormularzNaprawaStrony() {
         </p>
       )}
       <button type="submit" disabled={wysylka} className="btn-primary w-full">
-        {wysylka ? "Wysyłanie..." : "Sprawdź moją stronę"}
+        {wysylka ? "Wysyłanie..." : adresStart ? "Chcę wycenę naprawy" : "Sprawdź moją stronę"}
       </button>
       <p className="text-xs text-gray-600 dark:text-gray-400">
         Sprawdzenie jest bezpłatne i do niczego nie zobowiązuje. Zadzwonimy lub napiszemy z wynikiem.
