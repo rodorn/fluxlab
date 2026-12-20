@@ -119,7 +119,7 @@ function adresZ(nazwa: string): string {
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/ł/g, "l")
     .replace(/[^a-z0-9]+/g, "")
-    .slice(0, 22);
+    .slice(0, 30);
   return `${s || "twojafirma"}.pl`;
 }
 
@@ -332,7 +332,7 @@ function Makieta({
               {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
             </p>
             <h3
-              className="kreator-w kreator-w2 mt-2 font-bold leading-[1.08] tracking-tight"
+              className="kreator-w kreator-w2 mt-2 text-balance font-bold leading-[1.08] tracking-tight"
               style={{ fontSize: 26 }}
             >
               {b.haslo}
@@ -379,7 +379,7 @@ function Makieta({
               {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
             </p>
             <h3
-              className="kreator-w kreator-w2 mt-3 font-bold leading-[1.05] tracking-tight"
+              className="kreator-w kreator-w2 mt-3 text-balance font-bold leading-[1.05] tracking-tight"
               style={{ fontSize: 42 }}
             >
               {b.haslo}
