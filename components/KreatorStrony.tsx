@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 import { useRouter } from "next/navigation";
 import { readUtm } from "@/lib/zrodlo";
 import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
@@ -433,6 +434,8 @@ function Makieta({
 }
 
 export default function KreatorStrony() {
+  preload("/kreator/inne.webp", { as: "image", fetchPriority: "high" });
+  preload("/kreator/zdrowie.webp", { as: "image" });
   const router = useRouter();
   const [nazwa, setNazwa] = useState("");
   const [branza, setBranza] = useState("inne");
@@ -497,7 +500,11 @@ export default function KreatorStrony() {
       { threshold: 0 },
     );
     io.observe(el);
+    const wstepne = setTimeout(() => {
+      for (const k of Object.keys(BRANZE)) new Image().src = `/kreator/${k}.webp`;
+    }, 1500);
     return () => {
+      clearTimeout(wstepne);
       io.disconnect();
       clearTimeout(t);
     };

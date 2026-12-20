@@ -7,7 +7,7 @@ const LICZBY = [
 
 export default function LiczbyHero() {
   return (
-    <dl className="animate-fade-up mb-8 grid w-full max-w-3xl grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-4 sm:gap-x-0 sm:divide-x sm:divide-gray-200 dark:sm:divide-white/10">
+    <dl className="animate-fade-up mb-8 hidden w-full max-w-3xl grid-cols-2 gap-x-4 gap-y-4 sm:grid sm:grid-cols-4 sm:gap-x-0 sm:divide-x sm:divide-gray-200 dark:sm:divide-white/10">
       {LICZBY.map(([liczba, opis]) => (
         <div key={liczba} className="flex flex-col items-center px-2">
           <dt className="sr-only">{opis}</dt>
