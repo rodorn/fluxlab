@@ -2013,6 +2013,26 @@ main figure > figcaption:not(:has(p))::before {
 .slowo-szeryf.kursywa-jasna {
   color: rgb(255 255 255 / 0.8);
 }
+.dark .maska-sekcji::before {
+  background:
+    radial-gradient(70% 90% at 12% 0%, rgb(99 82 255 / 0.55), transparent 62%),
+    radial-gradient(
+      60% 80% at 100% 100%,
+      rgb(217 70 239 / 0.28),
+      transparent 60%
+    ),
+    linear-gradient(165deg, #191347 0%, #0c0a22 55%, #140b2e 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.14),
+    0 0 0 1px rgb(139 124 255 / 0.22),
+    0 50px 140px -50px rgb(99 82 255 / 0.7);
+}
+.dark .maska-sekcji .slowo-szeryf.kursywa-jasna {
+  color: transparent;
+  background: linear-gradient(180deg, #fff 5%, #c4b5fd 55%, #f0abfc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
 
 /* Nić: rysunek drogi zapytania w hero i linia przez stronę główną */
 .hero-nic__tusz {
@@ -3194,7 +3214,11 @@ h1 .szeryf-ciag + .szeryf-ciag {
   height: 22rem;
   border-radius: 9999px;
   pointer-events: none;
-  background: radial-gradient(circle, rgb(var(--accent) / 0.22), transparent 65%);
+  background: radial-gradient(
+    circle,
+    rgb(var(--accent) / 0.22),
+    transparent 65%
+  );
   animation: kwiz-dryf 9s ease-in-out infinite alternate;
 }
 @keyframes kwiz-dryf {
