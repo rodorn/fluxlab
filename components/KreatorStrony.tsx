@@ -443,6 +443,7 @@ export default function KreatorStrony() {
   const [kolor, setKolor] = useState<string | null>(null);
   const [skala, setSkala] = useState(0);
   const [tel, setTel] = useState(false);
+  const [podglTel, setPodglTel] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
   const [wysylka, setWysylka] = useState(false);
   const ramka = useRef<HTMLDivElement>(null);
@@ -756,10 +757,38 @@ export default function KreatorStrony() {
               </svg>
               {adresZ(nazwa)}
             </span>
-            <span className="hidden items-center gap-1.5 text-[11px] font-medium text-emerald-700 sm:flex">
+            <span className="hidden items-center gap-1.5 text-[11px] font-medium text-emerald-700 md:flex">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
               podgląd na żywo
             </span>
+            {!tel && (
+              <span
+                role="group"
+                aria-label="Widok podglądu"
+                className="ml-1 hidden shrink-0 rounded-lg border border-gray-200 bg-white p-0.5 sm:flex"
+              >
+                {[
+                  [false, "Komputer", "M3 5h18v11H3zM8 20h8M12 16v4"],
+                  [true, "Telefon", "M8 2.5h8A1.5 1.5 0 0 1 17.5 4v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5ZM11 18.5h2"],
+                ].map(([v, et, d]) => (
+                  <button
+                    key={et as string}
+                    type="button"
+                    aria-label={et as string}
+                    aria-pressed={podglTel === v}
+                    onClick={() => {
+                      setPodglTel(v as boolean);
+                      raz("kreator_widok");
+                    }}
+                    className={`grid h-6 w-7 place-items-center rounded-md transition ${podglTel === v ? "bg-gray-900 text-white" : "text-gray-500 hover:text-gray-900"}`}
+                  >
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                      <path d={d as string} />
+                    </svg>
+                  </button>
+                ))}
+              </span>
+            )}
           </div>
           <div
             ref={ramka}
@@ -769,7 +798,30 @@ export default function KreatorStrony() {
               aspectRatio: skala ? undefined : "960 / 560",
             }}
           >
-            {skala > 0 && (
+            {skala > 0 && !tel && podglTel && (
+              <div
+                className="absolute inset-0 grid place-items-center"
+                style={{ background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%)` }}
+              >
+                {(() => {
+                  const s2 = (WYS_KOMP * skala - 40) / (WYS_TEL + 24);
+                  return (
+                    <div
+                      className="kreator-w overflow-hidden rounded-[44px] border-[12px] border-gray-900 bg-gray-900 shadow-[0_30px_60px_-20px_rgba(15,23,42,0.55)]"
+                      style={{ width: (SZER_TEL + 24) * s2, height: (WYS_TEL + 24) * s2, borderWidth: 12 * s2, borderRadius: 44 * s2 }}
+                    >
+                      <div
+                        className="origin-top-left overflow-hidden"
+                        style={{ width: SZER_TEL, height: WYS_TEL, transform: `scale(${s2})`, borderRadius: 32 }}
+                      >
+                        <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
+                      </div>
+                    </div>
+                  );
+                })()}
+              </div>
+            )}
+            {skala > 0 && (tel || !podglTel) && (
               <div
                 className="absolute left-0 top-0 origin-top-left"
                 style={{
