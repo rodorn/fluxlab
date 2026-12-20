@@ -744,17 +744,20 @@ export default function KreatorStrony() {
       <div className="relative order-3 mx-auto mt-3 w-full max-w-4xl">
         <div
           aria-hidden
-          className="pointer-events-none absolute -inset-6 -z-10 rounded-[2rem] opacity-60 blur-3xl transition-colors duration-700"
+          className="pointer-events-none absolute -inset-6 -z-10 rounded-[2rem] opacity-60 dark:-inset-12 dark:opacity-90 blur-3xl transition-colors duration-700"
           style={{
             background: `radial-gradient(60% 60% at 50% 40%, ${akcent}55, transparent 70%)`,
           }}
         />
-        <div className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/10">
-          <div className="flex items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2">
+        <div
+          className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/15 dark:shadow-[0_0_0_1px_rgba(255,255,255,0.06),0_60px_160px_-40px_var(--kreator-glow)]"
+          style={{ ["--kreator-glow" as string]: `${akcent}cc` }}
+        >
+          <div className="flex items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-white/10 dark:bg-[#1b1b22]">
             <span className="h-2.5 w-2.5 rounded-full bg-red-400/80" />
             <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
             <span className="h-2.5 w-2.5 rounded-full bg-green-400/80" />
-            <span className="ml-2 flex min-w-0 flex-1 items-center gap-1.5 truncate rounded-lg bg-white px-3 py-1 text-left text-xs text-gray-500">
+            <span className="ml-2 flex min-w-0 flex-1 items-center gap-1.5 truncate rounded-lg bg-white px-3 py-1 text-left text-xs text-gray-500 dark:bg-white/[0.07] dark:text-gray-300">
               <svg
                 aria-hidden
                 width="10"
@@ -769,7 +772,7 @@ export default function KreatorStrony() {
               </svg>
               {adresZ(nazwa)}
             </span>
-            <span className="hidden items-center gap-1.5 text-[11px] font-medium text-emerald-700 md:flex">
+            <span className="hidden items-center gap-1.5 text-[11px] font-medium text-emerald-700 md:flex dark:text-emerald-400">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
               podgląd na żywo
             </span>
@@ -777,7 +780,7 @@ export default function KreatorStrony() {
               <span
                 role="group"
                 aria-label="Widok podglądu"
-                className="ml-1 hidden shrink-0 rounded-lg border border-gray-200 bg-white p-0.5 sm:flex"
+                className="ml-1 hidden shrink-0 rounded-lg border border-gray-200 bg-white p-0.5 sm:flex dark:border-white/10 dark:bg-white/[0.05]"
               >
                 {[
                   [false, "Komputer", "M3 5h18v11H3zM8 20h8M12 16v4"],
@@ -792,7 +795,7 @@ export default function KreatorStrony() {
                       setPodglTel(v as boolean);
                       raz("kreator_widok");
                     }}
-                    className={`grid h-6 w-7 place-items-center rounded-md transition ${podglTel === v ? "bg-gray-900 text-white" : "text-gray-500 hover:text-gray-900"}`}
+                    className={`grid h-6 w-7 place-items-center rounded-md transition ${podglTel === v ? "bg-gray-900 text-white dark:bg-white dark:text-gray-900" : "text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"}`}
                   >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                       <path d={d as string} />
@@ -852,6 +855,15 @@ export default function KreatorStrony() {
             )}
           </div>
         </div>
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-12 -top-px z-10 hidden h-px bg-gradient-to-r from-transparent via-white/80 to-transparent dark:block"
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-[10%] -bottom-16 -z-10 hidden h-28 rounded-[50%] opacity-70 blur-2xl transition-colors duration-700 dark:block"
+          style={{ background: `radial-gradient(50% 50% at 50% 50%, ${akcent}88, transparent 70%)` }}
+        />
       </div>
 
       <form
