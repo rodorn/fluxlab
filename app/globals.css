@@ -960,6 +960,21 @@ main[class*="max-w-"]:has(> nav[aria-label="Breadcrumb"]) {
 .dark .tlo-podstrony {
   display: block;
 }
+.tlo-kursora-blask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 440px;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  will-change: transform;
+}
+.dark .tlo-kursora-blask {
+  mix-blend-mode: screen;
+}
 .tlo-kursora {
   position: fixed;
   top: 0;
@@ -1158,6 +1173,7 @@ p {
   .czat-dymek,
   .tlo-hero__warstwa,
   .tlo-kursora,
+  .tlo-kursora-blask,
   .tlo-podstrony,
   .nic,
   button,
@@ -3259,53 +3275,6 @@ h1 .szeryf-ciag + .szeryf-ciag {
 }
 
 /* Kafle z liczbami: w ciemnym motywie świetlna krawędź u góry i liczba z gradientem */
-.kafel-liczby {
-  --kx: 50%;
-  --ky: -200px;
-  --kd: 0;
-  isolation: isolate;
-  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.kafel-liczby > p {
-  position: relative;
-  z-index: 1;
-}
-.kafel-liczby__obwodka {
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background:
-    radial-gradient(260px circle at var(--kx) var(--ky), rgb(var(--accent) / calc(0.14 * var(--kd))), transparent 70%);
-}
-.kafel-liczby__obwodka::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  padding: 1px;
-  background: radial-gradient(200px circle at var(--kx) var(--ky), rgb(var(--accent) / calc(0.95 * var(--kd))), transparent 72%);
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#000 0 0) content-box exclude,
-    linear-gradient(#000 0 0);
-}
-.dark .kafel-liczby__obwodka {
-  background:
-    radial-gradient(320px circle at var(--kx) var(--ky), rgb(129 112 255 / calc(0.34 * var(--kd))), transparent 70%);
-}
-.dark .kafel-liczby__obwodka::after {
-  padding: 1.5px;
-  background: radial-gradient(240px circle at var(--kx) var(--ky), rgb(216 206 255 / var(--kd)), rgb(139 120 255 / calc(0.5 * var(--kd))) 40%, transparent 75%);
-}
-@media (hover: hover) and (pointer: fine) {
-  .kafel-liczby:hover {
-    transform: translateY(-3px);
-  }
-}
 .dark .kafel-liczby {
   background: linear-gradient(180deg, rgb(255 255 255 / 0.055), rgb(255 255 255 / 0.015));
 }

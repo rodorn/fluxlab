@@ -70,17 +70,38 @@ function krysztal(sx: number, sy: number): Odcinek[] {
  * Tło każdej podstrony: pod kursorem rozjaśnia się konstelacja punktów połączonych światłem,
  * a gdy kursor stanie, z jego miejsca wyrasta delikatny fraktalny kryształ.
  */
+const KARTY =
+  "main :is(.rounded-lg,.rounded-xl,.rounded-2xl,.rounded-3xl,[class*='rounded-[']), [data-kursor-karta]";
+const RB = 220;
+
+type Karta = { el: HTMLElement; r: number };
+
+function czyKarta(el: HTMLElement): Karta | null {
+  const st = getComputedStyle(el);
+  const tlo = st.backgroundColor.match(/[\d.]+/g);
+  const alfa = tlo ? (tlo.length > 3 ? parseFloat(tlo[3]) : 1) : 0;
+  const ramka = parseFloat(st.borderTopWidth) > 0 && st.borderTopStyle !== "none";
+  if (!ramka && alfa < 0.02 && st.backgroundImage === "none") return null;
+  if (st.position === "fixed" || el.closest("header, nav, footer, [role=dialog]")) return null;
+  return { el, r: parseFloat(st.borderTopLeftRadius) || 0 };
+}
+
 export default function TloKursora() {
   const ref = useRef<HTMLCanvasElement | null>(null);
+  const refBlask = useRef<HTMLCanvasElement | null>(null);
 
   useEffect(() => {
     const cv = ref.current;
-    if (!cv) return;
+    const cb = refBlask.current;
+    if (!cv || !cb) return;
     const spokojny = window.matchMedia("(prefers-reduced-motion: reduce)");
     const dotyk = window.matchMedia("(hover: none), (pointer: coarse)");
     if (spokojny.matches || dotyk.matches) return;
     const ctx = cv.getContext("2d");
-    if (!ctx) return;
+    const cbx = cb.getContext("2d");
+    if (!ctx || !cbx) return;
+    cb.width = RB * 2 * Math.min(window.devicePixelRatio || 1, 2);
+    cb.height = cb.width;
 
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const W = R * 2;
@@ -135,7 +156,9 @@ export default function TloKursora() {
       }
     };
 
-    let karty: HTMLElement[] = [];
+    const pamiec = new WeakMap<HTMLElement, Karta | null>();
+    let karty: Karta[] = [];
+    let odczytKart = -1e9;
     let prostokaty: DOMRect[] = [];
     const wKarcie = (x: number, y: number, m: number) =>
       prostokaty.some(
@@ -148,22 +171,61 @@ export default function TloKursora() {
       klatka = 0;
       if (t - odczyt > 120) {
         czytajKolory();
-        karty = [...document.querySelectorAll<HTMLElement>("[data-kursor-karta]")];
         odczyt = t;
+      }
+      if (t - odczytKart > 600) {
+        odczytKart = t;
+        karty = [];
+        for (const el of document.querySelectorAll<HTMLElement>(KARTY)) {
+          let k = pamiec.get(el);
+          if (k === undefined) {
+            k = czyKarta(el);
+            pamiec.set(el, k);
+          }
+          if (k) karty.push(k);
+        }
       }
       mysz.cx += (mysz.x - mysz.cx) * 0.22;
       mysz.cy += (mysz.y - mysz.cy) * 0.22;
       prostokaty = [];
-      for (const el of karty) {
+      const blaski: { k: DOMRect; r: number; b: number }[] = [];
+      for (const { el, r } of karty) {
         const k = el.getBoundingClientRect();
-        if (k.bottom < 0 || k.top > innerHeight) continue;
+        if (k.width < 60 || k.height < 32) continue;
+        if (k.bottom < mysz.cy - RB || k.top > mysz.cy + RB) continue;
+        if (k.right < mysz.cx - RB || k.left > mysz.cx + RB) continue;
+        if (k.width > innerWidth * 0.92) continue;
         const dx = Math.max(k.left - mysz.cx, 0, mysz.cx - k.right);
         const dy = Math.max(k.top - mysz.cy, 0, mysz.cy - k.bottom);
-        const blisko = Math.max(0, 1 - Math.hypot(dx, dy) / R);
-        el.style.setProperty("--kx", `${(mysz.cx - k.left).toFixed(1)}px`);
-        el.style.setProperty("--ky", `${(mysz.cy - k.top).toFixed(1)}px`);
-        el.style.setProperty("--kd", blisko.toFixed(3));
-        if (blisko > 0) prostokaty.push(k);
+        const b = Math.max(0, 1 - Math.hypot(dx, dy) / R);
+        if (b <= 0) continue;
+        prostokaty.push(k);
+        blaski.push({ k, r, b });
+      }
+      const bx = Math.round(mysz.cx - RB);
+      const by = Math.round(mysz.cy - RB);
+      cb.style.transform = `translate3d(${bx}px,${by}px,0)`;
+      cbx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cbx.clearRect(0, 0, RB * 2, RB * 2);
+      const gx = mysz.cx - bx;
+      const gy = mysz.cy - by;
+      for (const { k, r, b } of blaski) {
+        const x = k.left - bx;
+        const y = k.top - by;
+        cbx.beginPath();
+        cbx.roundRect(x + 0.75, y + 0.75, k.width - 1.5, k.height - 1.5, Math.max(0, r - 0.75));
+        const wn = cbx.createRadialGradient(gx, gy, 0, gx, gy, RB);
+        wn.addColorStop(0, `rgb(${kolor} / ${0.13 * b * sila * 1.8})`);
+        wn.addColorStop(1, `rgb(${kolor} / 0)`);
+        cbx.fillStyle = wn;
+        cbx.fill();
+        const kr = cbx.createRadialGradient(gx, gy, 0, gx, gy, RB * 0.95);
+        kr.addColorStop(0, `rgb(${kolor} / ${Math.min(1, b * sila * 2)})`);
+        kr.addColorStop(0.45, `rgb(${kolor} / ${0.45 * b * sila * 1.8})`);
+        kr.addColorStop(1, `rgb(${kolor} / 0)`);
+        cbx.strokeStyle = kr;
+        cbx.lineWidth = 1.5;
+        cbx.stroke();
       }
       const kursorWKarcie = wKarcie(mysz.cx, mysz.cy, 0);
       const ox = Math.round(mysz.cx - R);
@@ -292,10 +354,11 @@ export default function TloKursora() {
         klatka = requestAnimationFrame(rysuj);
       }
       cv.style.opacity = "1";
+      cb.style.opacity = "1";
     };
     const onLeave = () => {
       cv.style.opacity = "0";
-      for (const el of karty) el.style.setProperty("--kd", "0");
+      cb.style.opacity = "0";
     };
     window.addEventListener("pointermove", onMove, { passive: true });
     document.documentElement.addEventListener("pointerleave", onLeave);
@@ -306,5 +369,10 @@ export default function TloKursora() {
     };
   }, []);
 
-  return <canvas ref={ref} aria-hidden="true" className="tlo-kursora" />;
+  return (
+    <>
+      <canvas ref={ref} aria-hidden="true" className="tlo-kursora" />
+      <canvas ref={refBlask} aria-hidden="true" className="tlo-kursora-blask" />
+    </>
+  );
 }
