@@ -7,7 +7,6 @@ import sitemap from "@/app/sitemap";
 import { businessTools, otherTools } from "@/lib/narzedzia";
 
 export const metadata: Metadata = {
-  robots: { index: false, follow: true },
   title: "Jak zbudowana jest ta strona | Fluxlab",
   description:
     "Next.js na Vercelu, własne narzędzia z AI i licznik wizyt bez ciasteczek. Krótko, z liczbami z repozytorium.",
