@@ -263,7 +263,7 @@ export default function GaleriaZdjec() {
                   )}
                 </div>
                 {duze !== null && zdj[duze] && (
-                  <div className="galPojaw absolute inset-0 flex flex-col bg-black/95 text-white">
+                  <div className="galPojaw absolute inset-0 z-10 flex flex-col bg-black text-white">
                     <div className="flex items-center justify-between px-3 py-2 text-[11px]">
                       <span>
                         {duze + 1} / {zdj.length}
