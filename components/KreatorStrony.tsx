@@ -64,7 +64,7 @@ const BRANZE: Record<string, Branza> = {
     opisy: ["Pod klucz", "Od projektu", "Z gwarancją"],
     uklad: "pelny",
     liczby: [
-      ["14 lat", "na rynku"],
+      ["24 h", "na wycenę"],
       ["380", "remontów"],
       ["5 lat", "gwarancji"],
     ],
