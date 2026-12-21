@@ -502,6 +502,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Wyszukiwarka PKD 2025",
+    description:
+      "Wpisz, czym się zajmujesz, albo stary kod PKD 2007. Dostaniesz kody PKD 2025 z opisem i listę do wniosku CEIDG.",
+    href: "/narzedzia/wyszukiwarka-pkd",
+    ikona: "lupa",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",

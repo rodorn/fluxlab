@@ -118,7 +118,14 @@ export default function KosztZalozeniaPage() {
               ))}
             </ol>
             <p className="mt-6 text-gray-600 dark:text-gray-300">
-              Ile zapłacisz w kolejnych latach, gdy skończą się ulgi, pokazuje{" "}
+              Kody do wniosku CEIDG-1 znajdziesz w{" "}
+              <Link
+                href="/narzedzia/wyszukiwarka-pkd"
+                className="text-accent hover:underline"
+              >
+                wyszukiwarce PKD 2025
+              </Link>
+              . Ile zapłacisz w kolejnych latach, gdy skończą się ulgi, pokazuje{" "}
               <Link
                 href="/narzedzia/koszty-prowadzenia-jdg"
                 className="text-accent hover:underline"

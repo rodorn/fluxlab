@@ -613,6 +613,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "ZUS od ulgi na start po duży ZUS, zdrowotna, podatek i koszty firmy miesiąc po miesiącu przez 5 lat, z kwotą na rękę."
   },
   {
+    "url": "/narzedzia/wyszukiwarka-pkd",
+    "tytul": "Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie",
+    "opis": "Znajdź kod PKD 2025 po tym, czym się zajmujesz, albo po starym kodzie PKD 2007. Opis każdego kodu, odpowiedniki i lista do wniosku CEIDG."
+  },
+  {
     "url": "/narzedzia/koszt-zalozenia-dzialalnosci",
     "tytul": "Koszt założenia działalności gospodarczej 2027: kalkulator",
     "opis": "Ile kosztuje założenie JDG albo spółki z o.o.: rejestracja, ZUS z ulgą na start, księgowa, KSeF, strona i domena. Na start, co miesiąc i za pierwszy rok."
