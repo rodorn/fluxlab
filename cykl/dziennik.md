@@ -15666,3 +15666,43 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** commit 306b2561, curl z produkcji pokazuje nowe metadane, IndexNow wysłany. Lokalny build nadal pada (symlink node_modules), spojnosc/jakosc nie przeszły lokalnie, Vercel zbudował.
 **Dla Pawła:** nic.
 **Zostało otwarte:** kolejne „- [ ]” w planie; pomiar pozycji obu stron po 28 dniach (ok. 18.01).
+
+## 2026-12-21 14:55
+**Kanał:** widoczność w wyszukiwarce (plan ruchu Z7, Bing).
+**Co zrobione:** próba wsadu 87 adresów (200 z VPS) w Bing URL Submission; Bing odrzucił, bo dzienny limit był już wyczerpany wsadem z 03:12. Odczyt AI Performance zrobiony.
+**Ruch:** raport_ruchu: kolejne liczby w raporcie zbiorczym; tydzień ok. 3700 sesji, 0 wysłanych formularzy. Bing AI Performance: 776 cytowań od 7.10, ostatnie dni 6, 8, 3, 1, 1; zapytanie „sprawdzenie nip firmy za darmo" (6 cytowań).
+**Dowód:** „Quota left for today : 0 URLs" na /webmasters/submiturl; lista adresów 87 w /tmp/bu200.txt.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z7 powtórzyć jutro po północy (limit); w planie zostały Z15 (20:40), Z16 (21:40), Z17 (wt 02:40), Z18 (wt 05:40), wszystkie z godziną w przyszłości.
+
+## 2026-12-21 16:55
+**Kanał:** KSeF/narzędzia (plan ruchu Z8, kalkulator ZUS).
+**Co zrobione:** FAQ kalkulatora ZUS miało stawki 2026, choć tytuł i kalkulator liczą 2027; wymieniono na 2027 (duży ZUS 1 904,66 zł bez chorobowej, 2 052,15 zł z chorobową, minimum zdrowotnej 445,50 zł, w styczniu 432,54 zł), zgodnie z wynikiem liczZus.
+**Ruch:** raport_ruchu: 1356 odsłon i 639 osób w dobie (-9% wobec średniej), tydzień 10126 odsłon; YouTube 0, LinkedIn 0.
+**Dowód:** commit 69b68221, produkcja zawiera „1 904,66”, IndexNow wysłany. Źródła w lib/podatki/reguly/2027.json (obwieszczenie MRPiPS MP 2026/1098, rozporządzenie RM Dz.U. 2026/1213). Lokalny build nadal pada (symlink node_modules), Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15 (20:40), Z16 (21:40), Z17 (wt 02:40), Z18 (wt 05:40); Z7 Bing po północy.
+
+## 2026-12-21 18:43
+**Kanał:** brak (wszystkie otwarte zadania planu mają godzinę w przyszłości).
+**Co zrobione:** nic nie dowieziono: Z15 (od 20:40), Z16 (od 21:40), Z17 (wt 02:40), Z18 (wt 05:40) jeszcze nie dojrzały, a plan zabrania brać zadania przed godziną; reszta zadań jest zamknięta.
+**Ruch:** raport_ruchu: 1682 odsłony i 809 osób w dobie (+14% wobec średniej), tydzień 9994 odsłony; źródła: b2b-email 1042 (głównie otwarcia maili), Google 124, b2b 93, Bing 26, Facebook 24; YouTube 0, LinkedIn 0, X 0, Threads 2. Lejek 7 dni: 7 form_start, 0 zapytań.
+**Dowód:** brak zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z15, Z16, Z17, Z18 w terminach z planu.
+
+## 2026-12-21 20:43
+**Kanał:** 2 (pomiar, wejścia z Facebooka)
+**Co zrobione:** Z9: strony wejścia z Facebooka i Instagrama z 7 dni zmierzone, FL_meta dostała temat posta (odliczanie KSeF 2027 albo /narzedzia z utm_source=facebook). Z10–Z14 i inne starsze zadania nadal otwarte, następny cykl bierze Z10.
+**Ruch:** pomiar-kanalow, 24 h: 91 sesji ludzi (47 bez odsyłacza); 7 dni: 650 sesji ludzi, Facebook ok. 41 sesji.
+**Dowód:** `sesja napisz FL_meta` doręczone 20:43; plan-ruchu.md linia Z9 oznaczona [x].
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z10, Z11, Z12, Z13, Z14 (terminy minęły), potem Z15–Z18.
+
+## 2026-12-21 23:05
+**Kanał:** brak z czterech (plan ruchu Z10, konwersja formularza).
+**Co zrobione:** formularz /kontakt miał już jedno pole obowiązkowe i opcjonalny opis; dodano adres pawel@fluxlab.pl jako alternatywę pod formularzem.
+**Ruch:** bez nowego odczytu; ostatni: 7 dni 7 form_start, 0 zapytań.
+**Dowód:** commit 61db3da3, produkcja zawiera mailto pod formularzem, IndexNow wysłany, telefon-test 0 błędów konsoli.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z11–Z14 (terminy minęły), Z15, Z16, Z17 (wt 02:40), Z18 (wt 05:40).
