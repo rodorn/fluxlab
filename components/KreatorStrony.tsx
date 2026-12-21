@@ -409,7 +409,7 @@ function Makieta({
             : u === "pelny"
               ? 46
               : u === "skos"
-                ? 44
+                ? 38
                 : u === "lewy"
                   ? 38
                   : u === "srodek"
@@ -707,7 +707,7 @@ function Makieta({
           <div className="mt-3">{naglowek}</div>
           <div className="mt-4">{pod}</div>
           <div className="kreator-w kreator-w4 mt-6">{przyciski(true)}</div>
-          <div className="kreator-w kreator-w5 mt-6 w-[360px]">{cennik}</div>
+          <div className="kreator-w kreator-w5 mt-6 w-[318px]">{cennik}</div>
         </div>
         <div className="kreator-w kreator-w5 absolute bottom-6 right-[300px] z-10 w-[250px]">
           {widget}
@@ -736,7 +736,7 @@ function Makieta({
         >
           {zdj("55% 50%")}
         </div>
-        <div className="kreator-w kreator-w3 absolute left-[30%] top-[110px] z-10 rounded-xl bg-white px-4 py-3 shadow-xl">
+        <div className="kreator-w kreator-w3 absolute left-[190px] top-[104px] z-10 rounded-xl bg-white px-4 py-3 shadow-xl">
           {ocena}
         </div>
         <div className="kreator-w kreator-w5 absolute bottom-16 left-16 z-10 w-[280px]">
@@ -818,7 +818,7 @@ function Makieta({
             }}
           />
         </div>
-        <div key={b.haslo} className="relative z-10 w-[50%] pl-9 pt-8">
+        <div key={b.haslo} className="relative z-10 w-[47%] pl-9 pt-8">
           {nadtytul}
           <div className="mt-4">{naglowek}</div>
           <div className="mt-4">{pod}</div>
