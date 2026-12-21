@@ -42,6 +42,12 @@ export default function Page() {
           href: "/strona-po-wlamaniu",
           po: ".",
         },
+        {
+          przed: "Strona nie jest na WordPressie albo coś innego nie działa? Poprawki zaczynają się od 250 zł:",
+          kotwica: "naprawa strony internetowej",
+          href: "/naprawa-strony",
+          po: ".",
+        },
       ]}
       checks={[
         {

@@ -40,6 +40,12 @@ export default function Page() {
           href: "/wlasnosc-domeny",
           po: ".",
         },
+        {
+          przed: "Strona działa, ale coś jeszcze trzeba poprawić? Poprawki od 250 zł:",
+          kotwica: "naprawa strony internetowej",
+          href: "/naprawa-strony",
+          po: ".",
+        },
       ]}
       checks={[
         {
