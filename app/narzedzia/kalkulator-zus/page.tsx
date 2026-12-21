@@ -42,10 +42,6 @@ const faq = [
     q: "Kto może skorzystać z Małego ZUS Plus?",
     a: "Firma, której przychód z poprzedniego roku nie przekroczył 120 000 zł i która prowadziła działalność co najmniej 60 dni. Podstawa to połowa średniego miesięcznego dochodu, nie mniej niż 30% minimalnego wynagrodzenia. Z ulgi można korzystać 36 miesięcy w ciągu 60.",
   },
-  {
-    q: "Czy w uldze na start płaci się coś do ZUS?",
-    a: "Tak, składkę zdrowotną. Społecznych nie płacisz przez pierwsze 6 pełnych miesięcy działalności.",
-  },
 ];
 
 export default function KalkulatorZusPage() {
