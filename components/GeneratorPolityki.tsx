@@ -708,7 +708,7 @@ export default function GeneratorPolityki() {
     if (!w.includes("polityka"))
       u.push({
         ton: "uwaga",
-        t: "Na stronie głównej nie ma linku do polityki prywatności. Dodaj go do stopki, najlepiej obok danych firmy.",
+        t: "W kodzie strony głównej nie znaleźliśmy linku do polityki prywatności. Jeśli go nie ma, dodaj go do stopki i przy formularzu.",
       });
     if (
       w.includes("polityka") &&
