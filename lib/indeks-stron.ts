@@ -278,6 +278,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona gabinetu masażu: rodzaje masażu z ceną i czasem, wolne terminy, vouchery na prezent i zapis online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/projektowanie-stron-internetowych-warszawa",
+    "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/tania-strona-internetowa",
     "tytul": "Tania strona internetowa za 1 050 zł netto",
     "opis": "Strona firmowa do 5 podstron w 2 dni: projekt pod telefon, teksty, formularz, hosting w cenie wdrożenia. 1 050 zł netto bez ukrytych kosztów."

@@ -295,6 +295,10 @@ export default function StronyWww() {
               <Link href="/tania-strona-internetowa" className="font-semibold text-accent underline underline-offset-2">
                 Ile naprawdę kosztuje tania strona
               </Link>
+              . Firma z Warszawy?{" "}
+              <Link href="/projektowanie-stron-internetowych-warszawa" className="font-semibold text-accent underline underline-offset-2">
+                Strony pod frazy z Twojej dzielnicy
+              </Link>
               .
             </p>
           </div>
