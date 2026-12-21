@@ -20,6 +20,7 @@ type Branza = {
   liczby?: [string, string][];
   cennik?: [string, string][];
   slowa?: RegExp;
+  foto?: string;
 };
 
 const BRANZE: Record<string, Branza> = {
@@ -179,6 +180,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "biuro",
     slowa: /kancel|prawn|adwok|radc|notar/i,
     z: {
+      foto: "o-prawo",
       haslo: "Pomoc prawna bez czekania na termin",
       pod: "Pierwsza konsultacja online w 48 godzin, koszt sprawy znasz przed startem.",
       uslugi: ["Prawo rodzinne", "Umowy i spory", "Windykacja"],
@@ -195,6 +197,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "biuro",
     slowa: /nieruchom/i,
     z: {
+      foto: "o-nieruchomosci",
       haslo: "Mieszkania z ceną, metrażem i planem od razu",
       pod: "Oferty ze zdjęciami i rzutami, prezentacja umówiona online.",
       uslugi: ["Sprzedaż", "Wynajem", "Wycena"],
@@ -211,6 +214,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "biuro",
     slowa: /ubezpiecz/i,
     z: {
+      foto: "o-ubezpieczenia",
       haslo: "Porównanie polis w 15 minut",
       pod: "OC, dom i firma: oferty kilku towarzystw obok siebie, bez wizyty w biurze.",
       uslugi: ["OC i AC", "Dom i mieszkanie", "Firma"],
@@ -227,6 +231,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "gastro",
     slowa: /pizz/i,
     z: {
+      foto: "o-pizza",
       haslo: "Pizza z pieca, dowóz w 35 minut",
       cennik: [
         ["Margherita", "32 zł"],
@@ -239,6 +244,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "gastro",
     slowa: /sushi/i,
     z: {
+      foto: "o-sushi",
       haslo: "Sushi na dowóz i na miejscu",
       cennik: [
         ["Zestaw 24 szt.", "89 zł"],
@@ -251,6 +257,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "gastro",
     slowa: /cukier|piekar|cukr|tort/i,
     z: {
+      foto: "o-cukiernia",
       haslo: "Torty na zamówienie, odbiór o wybranej godzinie",
       pod: "Zamówisz online z dwudniowym wyprzedzeniem, płacisz przy odbiorze.",
       uslugi: ["Torty", "Ciasta", "Słodki stół"],
@@ -268,6 +275,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "gastro",
     slowa: /kawiar|kaw[ay]\b|cafe|caf[eé]/i,
     z: {
+      foto: "o-kawiarnia",
       haslo: "Kawa, śniadania i stolik bez kolejki",
       cennik: [
         ["Flat white", "16 zł"],
@@ -280,6 +288,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "gastro",
     slowa: /kebab|burger/i,
     z: {
+      foto: "o-burger",
       haslo: "Zamów online, odbierz bez czekania",
       cennik: [
         ["Burger klasyk", "34 zł"],
@@ -292,6 +301,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "zdrowie",
     slowa: /dent|stomat|ortod|uśmiech|usmiech/i,
     z: {
+      foto: "o-dentysta",
       haslo: "Leczenie bez bólu i bez czekania",
       uslugi: ["Przegląd", "Leczenie", "Higienizacja"],
       zapytanie: ["Marta", "Boli ząb, czy jest termin jeszcze dziś?"],
@@ -302,6 +312,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "zdrowie",
     slowa: /weteryn|\bvet\b|zwierz/i,
     z: {
+      foto: "o-weterynarz",
       haslo: "Wizyta dla pupila bez stania w kolejce",
       uslugi: ["Szczepienia", "Konsultacja", "Zabiegi"],
       zapytanie: ["Ania", "Kot nie je od wczoraj, kiedy mogę przyjść?"],
@@ -312,6 +323,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "zdrowie",
     slowa: /psycholog|terap|psychiatr/i,
     z: {
+      foto: "o-psycholog",
       haslo: "Pierwsza rozmowa w tym tygodniu",
       pod: "Spotkania w gabinecie albo online, przypomnienie SMS dzień wcześniej.",
       uslugi: ["Konsultacja", "Terapia", "Online"],
@@ -323,6 +335,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "uroda",
     slowa: /barber/i,
     z: {
+      foto: "o-barber",
       haslo: "Strzyżenie i broda bez czekania",
       uslugi: ["Strzyżenie", "Broda", "Combo"],
       zapytanie: ["Kuba", "Strzyżenie z brodą jutro po 18?"],
@@ -333,6 +346,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "uroda",
     slowa: /tatua|tattoo|\bink\b/i,
     z: {
+      foto: "o-tatuaz",
       haslo: "Wzór, wycena i sesja bez telefonu",
       uslugi: ["Mały wzór", "Rękaw", "Konsultacja"],
       zapytanie: ["Ola", "Mały wzór na nadgarstek, ile i kiedy?"],
@@ -343,6 +357,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "auto",
     slowa: /opon|wulkan/i,
     z: {
+      foto: "o-opony",
       haslo: "Wymiana opon bez stania w kolejce",
       uslugi: ["Wymiana opon", "Wyważanie", "Hotel opon"],
       zapytanie: ["Bartek", "Zmiana na zimowe w sobotę, jest miejsce?"],
@@ -353,6 +368,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "inne",
     slowa: /foto|fotograf|film|wideo|video/i,
     z: {
+      foto: "o-foto",
       haslo: "Zdjęcia, które sprzedają, z terminem od ręki",
       pod: "Portfolio, pakiety z ceną i wolne terminy sesji na jednej stronie.",
       uslugi: ["Sesje", "Śluby", "Dla firm"],
@@ -367,6 +383,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     slowa:
       /jog|fitness|trener|siłown|silown|pilates|crossfit|taniec|tańc|tanc/i,
     z: {
+      foto: "o-fitness",
       haslo: "Zajęcia z zapisem online i karnetem w telefonie",
       pod: "Grafik na cały tydzień, pierwsze wejście za darmo, płatność kartą.",
       uslugi: ["Grafik zajęć", "Karnety", "Trening osobisty"],
@@ -380,6 +397,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "inne",
     slowa: /szkoł|szkol|kurs|korepet|język|jezyk|akadem|nauk/i,
     z: {
+      foto: "o-szkola",
       haslo: "Zapisy na kurs bez telefonów i maili",
       pod: "Grupy, poziomy i terminy w jednym miejscu, test poziomujący online.",
       uslugi: ["Kursy grupowe", "Indywidualnie", "Dla firm"],
@@ -393,6 +411,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "inne",
     slowa: /sprząt|sprzat|czyst|clean/i,
     z: {
+      foto: "o-sprzatanie",
       haslo: "Sprzątanie z ceną od razu, bez oględzin",
       pod: "Wpisz metraż, wybierz termin, zapłać po usłudze.",
       uslugi: ["Mieszkania", "Biura", "Po remoncie"],
@@ -406,6 +425,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
     k: "inne",
     slowa: /transport|przeprowadz|kurier|przewóz|przewoz/i,
     z: {
+      foto: "o-przeprowadzki",
       haslo: "Przeprowadzka z ceną przed przyjazdem",
       pod: "Wycena po liście rzeczy, ubezpieczenie ładunku i SMS z godziną przyjazdu.",
       uslugi: ["Mieszkania", "Firmy", "Transport mebli"],
@@ -611,7 +631,8 @@ function Makieta({
 }) {
   const firma = nazwa.trim() || "Twoja Firma";
   const inicjal = firma[0]?.toUpperCase() ?? "T";
-  const foto = `/kreator/${klucz}.webp`;
+  const zd = b.foto ?? klucz;
+  const foto = `/kreator/${zd}.webp`;
   const u = b.uklad;
   const ciemny = u === "pelny" || u === "menu" || u === "skos";
   const serif = u === "luk" || u === "menu";
@@ -632,7 +653,7 @@ function Makieta({
   const zdj = (pozycja = "65% 50%") => (
     <img
       src={foto}
-      srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`}
+      srcSet={`/kreator/${zd}-m.webp 600w, ${foto} 1100w`}
       sizes={ROZMIAR_FOTO}
       width={1100}
       height={733}
