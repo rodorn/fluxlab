@@ -11,14 +11,14 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Adres do e-Doręczeń sprawdzisz w 3 miejscach: wpis w CEIDG, odpis KRS dla spółki i wyszukiwarka urzędów na gov.pl. Co zrobić, gdy adresu nie ma.";
+  "Własny adres zobaczysz po zalogowaniu do e-Doręczeń, cudzy we wpisie CEIDG, odpisie KRS i wyszukiwarce urzędów na gov.pl. Co zrobić, gdy adresu nie ma.";
 
-const TYTUL = "Jak sprawdzić adres do e-Doręczeń firmy: 3 miejsca | Fluxlab";
+const TYTUL = "Jak sprawdzić, czy mam adres do e-Doręczeń (i czy ma go kontrahent)";
 
 export const metadata: Metadata = {
-  title: "Jak sprawdzić adres do e-Doręczeń firmy: 3 miejsca | Fluxlab",
+  title: "Jak sprawdzić, czy mam adres do e-Doręczeń (i czy ma go kontrahent)",
   description:
-    "Adres do e-Doręczeń sprawdzisz w 3 miejscach: wpis w CEIDG, odpis KRS dla spółki i wyszukiwarka urzędów na gov.pl. Co zrobić, gdy adresu nie ma.",
+    "Własny adres zobaczysz po zalogowaniu do e-Doręczeń, cudzy we wpisie CEIDG, odpisie KRS i wyszukiwarce urzędów na gov.pl. Co zrobić, gdy adresu nie ma.",
   openGraph: {
     title: TYTUL,
     description: OPIS,
@@ -106,6 +106,18 @@ export default function CzyFirmaMaAdresArticle() {
                 </HasloSlownika>{" "}
                 (BAE) i wygląda jak AE:PL-45928-68514-CHARA-16. Dane firm w
                 bazie widzą wszyscy użytkownicy e-Doręczeń.
+              </p>
+            </section>
+            <section>
+              <h2 className="mb-4 h2-sekcji">Jak sprawdzić, czy mam adres</h2>
+              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+                Zaloguj się do aplikacji e-Doręczenia na gov.pl profilem
+                zaufanym, mObywatelem albo przez bank. Jeśli firma ma skrzynkę,
+                zobaczysz ją razem z adresem w formacie
+                AE:PL-12345-67890-ABCDE-12. Możesz też wyszukać własny NIP w
+                wyszukiwarce firm na Biznes.gov.pl albo w odpisie KRS. Gdy
+                adresu nie ma w żadnym z tych miejsc, trzeba złożyć wniosek o
+                jego utworzenie.
               </p>
             </section>
             <section>
