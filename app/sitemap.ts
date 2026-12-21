@@ -81,6 +81,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/projektowanie-stron-internetowych-dabrowa-gornicza`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/projektowanie-stron-internetowych-jaworzno`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/projektowanie-stron-internetowych-jastrzebie-zdroj`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/projektowanie-stron-internetowych-konin`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/projektowanie-stron-internetowych-gniezno`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/projektowanie-stron-internetowych-elblag`,
       changeFrequency: "monthly" as const,
       priority: 0.8,

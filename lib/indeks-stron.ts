@@ -718,6 +718,31 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strony internetowe dla firm w Katowicach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
   },
   {
+    "url": "/projektowanie-stron-internetowych-dabrowa-gornicza",
+    "tytul": "Projektowanie stron internetowych w Dąbrowie Górniczej od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Dąbrowie Górniczej: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-jaworzno",
+    "tytul": "Projektowanie stron internetowych w Jaworznie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Jaworznie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-jastrzebie-zdroj",
+    "tytul": "Projektowanie stron internetowych w Jastrzębiu-Zdroju od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Jastrzębiu-Zdroju: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-konin",
+    "tytul": "Projektowanie stron internetowych w Koninie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Koninie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-gniezno",
+    "tytul": "Projektowanie stron internetowych w Gnieźnie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Gnieźnie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-elblag",
     "tytul": "Projektowanie stron internetowych w Elblągu od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Elblągu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
