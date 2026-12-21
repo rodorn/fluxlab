@@ -71,6 +71,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/strona-one-page`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/projektowanie-stron-internetowych-katowice`,
       changeFrequency: "monthly" as const,
       priority: 0.8,

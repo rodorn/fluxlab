@@ -226,6 +226,14 @@ export default function LandingNaZamowieniePage() {
               >
                 jak zrobić landing page
               </Link>
+              . Chcesz pokazać całą firmę na jednej stronie, z menu do sekcji?
+              Zobacz{" "}
+              <Link
+                href="/strona-one-page"
+                className="text-accent underline underline-offset-2"
+              >
+                stronę one page od 490 zł
+              </Link>
               .
             </p>
           </div>

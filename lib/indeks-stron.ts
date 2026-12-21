@@ -703,6 +703,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strony internetowe dla firm w Łodzi: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
   },
   {
+    "url": "/strona-one-page",
+    "tytul": "Strona one page dla firmy od 490 zł netto",
+    "opis": "Jedna strona z menu, które przewija do sekcji: usługi, cennik, opinie, kontakt z mapą. Projekt pod telefon i teksty w cenie. Od 490 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-katowice",
     "tytul": "Projektowanie stron internetowych w Katowicach od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Katowicach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
