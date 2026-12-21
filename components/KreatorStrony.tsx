@@ -637,7 +637,7 @@ export default function KreatorStrony() {
     <div
       ref={korzen}
       data-poza-reklama=""
-      className="mt-9 flex w-full max-w-5xl flex-col sm:block"
+      className="mt-9 flex w-full max-w-5xl flex-col overflow-x-clip sm:block"
     >
       <style>{`
         @keyframes kreator-w{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
