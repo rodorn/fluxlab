@@ -199,6 +199,71 @@ const DEMO: Demo[] = [
   { n: "Detailing Garaż 7", k: "detailing", c: "#0e7490", o: ["5,0", 88] },
 ];
 
+type Realizacja = { n: string; d: string; c: string };
+
+const REALIZACJE: Realizacja[] = [
+  { n: "FluxCRM", d: "fluxcrm.pl", c: "#4f46e5" },
+  { n: "Bałtyk Park", d: "baltyk-park.pl", c: "#c2410c" },
+  { n: "Zdolnometr", d: "zdolnometr.pl", c: "#15803d" },
+  { n: "4YourBaby", d: "4yourbaby.pl", c: "#ea580c" },
+  { n: "Kredyt Konsolidacyjny", d: "kredyt-konsolidacyjny.pl", c: "#0f766e" },
+  { n: "A-Consulting", d: "a-consulting.pl", c: "#047857" },
+  { n: "56 Kompania", d: "56kompania.pl", c: "#b91c1c" },
+  { n: "Portal dla Firm", d: "portal-dla-firm.pl", c: "#166534" },
+  { n: "Fluxdesk", d: "fluxdesk.pl", c: "#16a34a" },
+  {
+    n: "Niska Zdolność Kredytowa",
+    d: "niskazdolnosckredytowa.pl",
+    c: "#65a30d",
+  },
+  { n: "2-M.pl", d: "2-m.pl", c: "#c2410c" },
+];
+
+type Pozycja = { n: string; demo: number; real: number | null };
+
+const KOLEJKA: Pozycja[] = DEMO.flatMap((d, i) => {
+  const p: Pozycja[] = [{ n: d.n, demo: i, real: null }];
+  const j = (i - 1) / 2;
+  if (i % 2 === 1 && j < REALIZACJE.length)
+    p.push({ n: REALIZACJE[j].n, demo: i, real: j });
+  return p;
+});
+
+const WYS_REAL = { k: 1800, t: 1385 };
+
+function zrzutRealizacji(d: string, tel: boolean) {
+  return `/kreator/realizacje/${d}${tel ? "-m" : ""}.webp`;
+}
+
+function ZrzutRealizacji({
+  r,
+  tel,
+  wys,
+}: {
+  r: Realizacja;
+  tel: boolean;
+  wys: number;
+}) {
+  const h = tel ? WYS_REAL.t : WYS_REAL.k;
+  return (
+    <div
+      key={r.d}
+      className="kreator-w absolute inset-0 overflow-hidden bg-white"
+      style={{ height: wys }}
+    >
+      <img
+        src={zrzutRealizacji(r.d, tel)}
+        alt={`Strona ${r.d}, realizacja Fluxlab`}
+        width={tel ? SZER_TEL : SZER_KOMP}
+        height={h}
+        decoding="async"
+        className="kreator-real block max-w-none"
+        style={{ ["--dl" as string]: `${wys - h}px` }}
+      />
+    </div>
+  );
+}
+
 const KOLORY = [
   "#111827",
   "#1d4ed8",
@@ -1186,10 +1251,12 @@ function Rentgen({
   kolor,
   klucz,
   wersja,
+  wylacz,
 }: {
   kolor: string;
   klucz: string;
   wersja: string;
+  wylacz: boolean;
 }) {
   const okno = useRef<HTMLDivElement>(null);
   const warstwa = useRef<HTMLDivElement>(null);
@@ -1287,7 +1354,7 @@ function Rentgen({
         style={{
           width: PROMIEN * 2,
           height: PROMIEN * 2,
-          opacity: wlaczony ? 1 : 0,
+          opacity: wlaczony && !wylacz ? 1 : 0,
           willChange: "transform",
           maskImage: MASKA,
           WebkitMaskImage: MASKA,
@@ -1393,7 +1460,7 @@ function Rentgen({
         style={{
           width: PROMIEN * 2,
           height: PROMIEN * 2,
-          opacity: wlaczony ? 1 : 0,
+          opacity: wlaczony && !wylacz ? 1 : 0,
           willChange: "transform",
           boxShadow: `inset 0 0 0 1px ${kolor}aa, inset 0 0 36px ${kolor}55, 0 0 48px -8px ${kolor}aa`,
         }}
@@ -1421,6 +1488,7 @@ export default function KreatorStrony() {
   const [nazwa, setNazwa] = useState(DEMO[0].n);
   const [branza, setBranza] = useState(DEMO[0].k);
   const [demoI, setDemoI] = useState(0);
+  const [realI, setRealI] = useState<number | null>(null);
   const [reczna, setReczna] = useState(false);
   const [kolor, setKolor] = useState<string | null>(null);
   const [skala, setSkala] = useState(0);
@@ -1440,31 +1508,45 @@ export default function KreatorStrony() {
     if (!el) return;
     let t: ReturnType<typeof setTimeout> | undefined;
     let i = 0;
-    let n = DEMO[0].n.length;
+    let n = KOLEJKA[0].n.length;
     let faza: "pisze" | "stoi" | "kasuje" = "stoi";
     let pierwszy = true;
     const wolno = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const pokaz = (d: Demo, j: number) => {
-      setBranza(d.k);
-      setDemoI(j);
+    const pokaz = (p: Pozycja) => {
+      setBranza(DEMO[p.demo].k);
+      setDemoI(p.demo);
+      setRealI(p.real);
+      const nast = KOLEJKA.slice(i + 1).find((q) => q.real !== null);
+      if (nast?.real != null)
+        new Image().src = zrzutRealizacji(
+          REALIZACJE[nast.real].d,
+          innerWidth < 600,
+        );
     };
     const krok = () => {
       if (!demoRef.current) return;
-      const d = DEMO[i];
-      const cel = d.n;
+      const p = KOLEJKA[i];
+      const cel = p.n;
       if (wolno) {
         setNazwa(cel);
-        pokaz(d, i);
-        i = (i + 1) % DEMO.length;
+        pokaz(p);
+        i = (i + 1) % KOLEJKA.length;
         t = setTimeout(krok, 4000);
         return;
       }
       if (faza === "pisze") {
         n++;
         setNazwa(cel.slice(0, n));
-        if (n === 1) pokaz(d, i);
+        if (n === 1) pokaz(p);
         if (n >= cel.length) faza = "stoi";
-        t = setTimeout(krok, n >= cel.length ? 2800 : 55 + Math.random() * 70);
+        t = setTimeout(
+          krok,
+          n >= cel.length
+            ? p.real !== null
+              ? 6200
+              : 2800
+            : 55 + Math.random() * 70,
+        );
       } else if (faza === "stoi") {
         faza = "kasuje";
         t = setTimeout(krok, 0);
@@ -1473,7 +1555,7 @@ export default function KreatorStrony() {
         setNazwa(cel.slice(0, n));
         if (n <= 0) {
           faza = "pisze";
-          i = (i + 1) % DEMO.length;
+          i = (i + 1) % KOLEJKA.length;
           t = setTimeout(krok, 350);
         } else t = setTimeout(krok, 22);
       }
@@ -1504,6 +1586,7 @@ export default function KreatorStrony() {
     if (!demoRef.current) return;
     demoRef.current = false;
     setDemo(false);
+    setRealI(null);
     setNazwa("");
   }
 
@@ -1531,7 +1614,8 @@ export default function KreatorStrony() {
   }, []);
 
   const b = BRANZE[branza];
-  const akcent = kolor ?? (demo ? DEMO[demoI].c : b.kolor);
+  const real = demo && realI !== null ? REALIZACJE[realI] : null;
+  const akcent = kolor ?? (real ? real.c : demo ? DEMO[demoI].c : b.kolor);
   const ocenaF = demo ? DEMO[demoI].o : ocenaZ(nazwa || "Twoja Firma");
   const szer = tel ? SZER_TEL : SZER_KOMP;
   const wys = tel ? WYS_TEL : WYS_KOMP;
@@ -1624,12 +1708,14 @@ export default function KreatorStrony() {
         .kreator-w{animation:kreator-w .7s cubic-bezier(.22,1,.36,1) both}
         .kreator-w1{animation-delay:.02s}.kreator-w2{animation-delay:.08s}.kreator-w3{animation-delay:.16s}.kreator-w4{animation-delay:.24s}.kreator-w5{animation-delay:.3s}
         .kreator-zapytanie{animation:kreator-z 6s cubic-bezier(.22,1,.36,1) .6s infinite both}
+        @keyframes kreator-real{0%,10%{transform:none}100%{transform:translateY(var(--dl))}}
+        .kreator-real{animation:kreator-real 6.4s cubic-bezier(.45,.05,.4,1) .3s both}
         @keyframes kreator-f{from{opacity:.01}to{opacity:1}}
         .kreator-foto img{animation:kreator-f 1.1s cubic-bezier(.22,1,.36,1) both}
         .kreator-makieta *{transition:background-color .5s,color .5s,border-color .5s,box-shadow .5s}
         @keyframes kreator-k{50%{opacity:0}}
         .kreator-kursor{animation:kreator-k 1s steps(1) infinite}
-        @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie,.kreator-foto img{animation:none}}
+        @media (prefers-reduced-motion:reduce){.kreator-w,.kreator-zapytanie,.kreator-foto img,.kreator-real{animation:none}}
       `}</style>
 
       <div className="relative order-1 mx-auto flex w-full max-w-2xl flex-col gap-2.5 sm:flex-row">
@@ -1763,11 +1849,11 @@ export default function KreatorStrony() {
                 <rect x="5" y="11" width="14" height="10" rx="2" />
                 <path d="M8 11V7a4 4 0 0 1 8 0v4" />
               </svg>
-              {adresZ(nazwa)}
+              {real ? real.d : adresZ(nazwa)}
             </span>
             <span className="hidden items-center gap-1.5 text-[11px] font-medium text-emerald-700 md:flex dark:text-emerald-400">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
-              podgląd na żywo
+              {real ? "nasza realizacja" : "podgląd na żywo"}
             </span>
             {!tel && (
               <span
@@ -1841,6 +1927,7 @@ export default function KreatorStrony() {
                 ocenaF={ocenaF}
                 tel
               />
+              {real && tel && <ZrzutRealizacji r={real} tel wys={WYS_TEL} />}
             </div>
             <div
               className="kreator-vk absolute left-0 top-0 origin-top-left"
@@ -1858,6 +1945,9 @@ export default function KreatorStrony() {
                 ocenaF={ocenaF}
                 tel={false}
               />
+              {real && !tel && !podglTel && (
+                <ZrzutRealizacji r={real} tel={false} wys={WYS_KOMP} />
+              )}
             </div>
             {skala > 0 && !tel && podglTel && (
               <div
@@ -1896,13 +1986,42 @@ export default function KreatorStrony() {
                           tel
                           dlugi
                         />
+                        {real && (
+                          <ZrzutRealizacji r={real} tel wys={WYS_TEL_POD} />
+                        )}
                       </div>
                     </div>
                   );
                 })()}
               </div>
             )}
+            {real && (
+              <a
+                href={`https://${real.d}/`}
+                target="_blank"
+                rel="noopener"
+                onClick={() => zglosZdarzenie("kreator_realizacja_klik")}
+                className="kreator-w absolute bottom-3 left-3 z-30 flex items-center gap-2 rounded-full bg-gray-950/85 py-1.5 pl-2 pr-3 text-xs font-medium text-white shadow-lg ring-1 ring-white/15 backdrop-blur transition hover:bg-gray-950"
+              >
+                <span className="rounded-full bg-emerald-400 px-1.5 py-px text-[10px] font-bold uppercase tracking-wide text-emerald-950">
+                  Zrobiliśmy
+                </span>
+                {real.d}
+                <svg
+                  aria-hidden
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            )}
             <Rentgen
+              wylacz={!!real}
               kolor={akcent}
               klucz={branza}
               wersja={`${nazwa}|${branza}|${akcent}|${podglTel}|${skala}`}
