@@ -428,6 +428,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona escape roomu: pokoje z poziomem trudności, cennik za grupę, rezerwacja terminu online, urodziny i integracje firmowe. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-pralni",
+    "tytul": "Strona internetowa dla pralni od 1 050 zł netto w 2 dni",
+    "opis": "Strona pralni: cennik prania koszul, garniturów i kołder, czas realizacji, odbiór i dowóz, godziny otwarcia. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-krawcowej",
+    "tytul": "Strona internetowa dla krawcowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona krawcowej: cennik poprawek, skracanie, szycie na miarę, przeróbki sukien ślubnych i zapis na przymiarkę. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-stadniny",
+    "tytul": "Strona internetowa dla stadniny koni od 1 050 zł netto w 2 dni",
+    "opis": "Strona stadniny: jazdy konne dla dzieci i dorosłych z ceną, obozy, pensjonat dla koni, rezerwacja jazdy online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-zespolu-muzycznego",
+    "tytul": "Strona internetowa dla zespołu muzycznego od 1 050 zł netto w 2 dni",
+    "opis": "Strona zespołu muzycznego: nagrania z wesel, repertuar, skład, cena za wesele i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-piekarni",
+    "tytul": "Strona internetowa dla piekarni od 1 050 zł netto w 2 dni",
+    "opis": "Strona piekarni: pieczywo i wypieki ze zdjęciami, sklepy z godzinami, zamówienia na święta i dostawy dla firm. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-sklepu-zoologicznego",
+    "tytul": "Strona internetowa dla sklepu zoologicznego od 1 050 zł netto w 2 dni",
+    "opis": "Strona sklepu zoologicznego: karmy i marki, które masz na stanie, akwarystyka, zamówienie z odbiorem i dowóz karmy. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-wulkanizacji",
+    "tytul": "Strona internetowa dla wulkanizacji od 1 050 zł netto w 2 dni",
+    "opis": "Strona wulkanizacji: cennik wymiany opon za komplet, przechowalnia, naprawa, zapis na godzinę bez kolejki w sezonie. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-tapicera",
+    "tytul": "Strona internetowa dla tapicera od 1 050 zł netto w 2 dni",
+    "opis": "Strona tapicera: renowacje mebli przed i po, tapicerka samochodowa, cennik od, wzorniki tkanin i wycena ze zdjęcia. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-serwisu-rowerowego",
+    "tytul": "Strona internetowa dla serwisu rowerowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona serwisu rowerowego: cennik przeglądów i napraw, zapis na termin, rowery elektryczne, sprzedaż i wypożyczalnia. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szkoly-plywania",
+    "tytul": "Strona internetowa dla szkoły pływania od 1 050 zł netto w 2 dni",
+    "opis": "Strona szkoły pływania: grupy według wieku i poziomu, baseny i godziny, cennik za semestr i zapis dziecka online. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-krakow",
     "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."

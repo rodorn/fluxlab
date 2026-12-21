@@ -4254,4 +4254,521 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       { n: "Escape Room Tajemnica", k: "inne", c: "#334155", o: ["4,8", 71] },
     ],
   },
+  {
+    slug: "pralni",
+    dla: "pralni",
+    krotko: "Pralnia",
+    tytul: "Strona internetowa dla pralni od 1 050 zł netto w 2 dni",
+    opis: "Strona pralni: cennik prania koszul, garniturów i kołder, czas realizacji, odbiór i dowóz, godziny otwarcia. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient z garniturem przed weselem albo kołdrą po zimie szuka pralni blisko domu. Chce wiedzieć, ile zapłaci, kiedy odbierze i czy ktoś przyjedzie po rzeczy.",
+    musi: [
+      [
+        "Cennik za sztukę",
+        "Koszula, garnitur, płaszcz, kołdra, zasłony. Cena przy każdej pozycji.",
+      ],
+      [
+        "Czas realizacji",
+        "Standard i ekspres. Klient wie, czy zdąży przed uroczystością.",
+      ],
+      [
+        "Odbiór i dowóz",
+        "Obszar, dni i opłata. Formularz zamówienia odbioru spod drzwi.",
+      ],
+      ["Godziny i mapa", "Adres, parking i godziny otwarcia, także w soboty."],
+    ],
+    faq: [
+      {
+        q: "Czy pralnia potrzebuje strony, skoro ludzie przychodzą z ulicy?",
+        a: "Z ulicy przychodzą sąsiedzi. Ci, którzy szukają w Google „pralnia chemiczna” z dzielnicą, wybierają tę z cennikiem i godzinami na stronie.",
+      },
+      {
+        q: "Czy mogę przyjmować zamówienia odbioru przez stronę?",
+        a: "Tak. Klient wpisuje adres, termin i listę rzeczy, a zgłoszenie trafia do Ciebie na maila albo SMS-em.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Pralnia Chemiczna Perfekt",
+        k: "inne",
+        c: "#0369a1",
+        o: ["4,8", 142],
+      },
+      { n: "Pralnia Śnieżka", k: "inne", c: "#0f766e", o: ["4,9", 87] },
+      { n: "Pralnia Ekspres Nowak", k: "inne", c: "#4338ca", o: ["4,7", 66] },
+      { n: "Pralnia Biała Koszula", k: "inne", c: "#334155", o: ["4,8", 52] },
+    ],
+  },
+  {
+    slug: "krawcowej",
+    dla: "krawcowej",
+    krotko: "Krawcowa",
+    tytul: "Strona internetowa dla krawcowej od 1 050 zł netto w 2 dni",
+    opis: "Strona krawcowej: cennik poprawek, skracanie, szycie na miarę, przeróbki sukien ślubnych i zapis na przymiarkę. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Ktoś kupił spodnie za długie albo sukienkę na wesele, która nie leży. Szuka krawcowej blisko, z cennikiem poprawek i wolnym terminem przymiarki.",
+    musi: [
+      [
+        "Cennik poprawek",
+        "Skracanie spodni, wymiana zamka, zwężanie. Cena przy każdej usłudze.",
+      ],
+      [
+        "Szycie na miarę",
+        "Sukienki, garnitury, stroje na okazje. Zdjęcia uszytych rzeczy.",
+      ],
+      [
+        "Suknie ślubne",
+        "Poprawki sukni z terminami przymiarek. Panna młoda planuje to z wyprzedzeniem.",
+      ],
+      [
+        "Zapis na przymiarkę",
+        "Wolne godziny w kalendarzu albo formularz z opisem poprawki.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy krawcowa potrzebuje strony?",
+        a: "Ludzie szukają w Google „krawcowa” z dzielnicą i dzwonią do pierwszej, która ma cennik i godziny. Strona sprawia, że to Ty jesteś tą pierwszą.",
+      },
+      {
+        q: "Jak pokazać ceny, skoro każda poprawka jest inna?",
+        a: "Podajesz ceny od dla typowych poprawek. Klient wie, czego się spodziewać, a dokładną cenę ustalacie przy przymiarce.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Pracownia Krawiecka Igiełka",
+        k: "inne",
+        c: "#be185d",
+        o: ["4,9", 118],
+      },
+      { n: "Krawcowa Anna Wójcik", k: "inne", c: "#7c3aed", o: ["5,0", 74] },
+      { n: "Krawiectwo Na Miarę", k: "inne", c: "#0f766e", o: ["4,8", 61] },
+      {
+        n: "Poprawki Krawieckie Nitka",
+        k: "inne",
+        c: "#a16207",
+        o: ["4,9", 45],
+      },
+    ],
+  },
+  {
+    slug: "stadniny",
+    dla: "stadniny koni",
+    krotko: "Stadnina koni",
+    tytul: "Strona internetowa dla stadniny koni od 1 050 zł netto w 2 dni",
+    opis: "Strona stadniny: jazdy konne dla dzieci i dorosłych z ceną, obozy, pensjonat dla koni, rezerwacja jazdy online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Rodzic szuka jazd konnych dla dziecka, ktoś inny miejsca na rajd w weekend albo boksu dla swojego konia. Każdy chce zobaczyć konie, instruktorów i cennik.",
+    musi: [
+      [
+        "Cennik jazd",
+        "Lonża, jazda w grupie, lekcja indywidualna, teren. Cena za 30 i 60 minut.",
+      ],
+      [
+        "Obozy i półkolonie",
+        "Terminy, wiek, program i cena. Rodzice zapisują dzieci z wyprzedzeniem.",
+      ],
+      [
+        "Pensjonat dla koni",
+        "Boksy, padoki, pasza, opieka. Cena za miesiąc i wolne miejsca.",
+      ],
+      [
+        "Rezerwacja jazdy",
+        "Wolne godziny w kalendarzu. Mniej telefonów w czasie zajęć.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy stadnina potrzebuje strony, skoro ma Facebooka?",
+        a: "Facebook jest dla stałych klientów. Nowi szukają w Google „jazda konna” z miejscowością i wybierają stadninę, która ma cennik i zdjęcia na stronie.",
+      },
+      {
+        q: "Czy mogę zbierać zapisy na obozy przez stronę?",
+        a: "Tak. Formularz z danymi dziecka, terminem i zgodą rodzica trafia do Ciebie na maila.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Stadnina Koni Pod Lasem",
+        k: "inne",
+        c: "#15803d",
+        o: ["4,9", 156],
+      },
+      {
+        n: "Ośrodek Jeździecki Podkowa",
+        k: "inne",
+        c: "#a16207",
+        o: ["4,8", 98],
+      },
+      { n: "Stajnia Karino", k: "inne", c: "#7c2d12", o: ["5,0", 63] },
+      { n: "Klub Jeździecki Mustang", k: "inne", c: "#334155", o: ["4,8", 57] },
+    ],
+  },
+  {
+    slug: "zespolu-muzycznego",
+    dla: "zespołu muzycznego",
+    krotko: "Zespół muzyczny",
+    tytul:
+      "Strona internetowa dla zespołu muzycznego od 1 050 zł netto w 2 dni",
+    opis: "Strona zespołu muzycznego: nagrania z wesel, repertuar, skład, cena za wesele i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Para słucha kilku zespołów, zanim wybierze jeden na wesele. Chce usłyszeć, jak gracie na żywo, zobaczyć repertuar i od razu wiedzieć, czy data jest wolna.",
+    musi: [
+      [
+        "Nagrania na żywo",
+        "Filmy z wesel i imprez na pierwszym ekranie. Para chce Was usłyszeć.",
+      ],
+      [
+        "Repertuar",
+        "Lista utworów według stylu: polskie, zagraniczne, disco, biesiadne.",
+      ],
+      ["Skład i sprzęt", "Kto gra, na czym, czy macie światło i nagłośnienie."],
+      [
+        "Wolne daty",
+        "Formularz z datą i salą. Odpisujesz, czy gracie i za ile.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy zespół potrzebuje strony, skoro ma YouTube?",
+        a: "YouTube pokazuje nagrania, ale para szuka „zespół na wesele” z regionem. Strona z nagraniami, repertuarem i formularzem daty zamienia słuchanie w rezerwację.",
+      },
+      {
+        q: "Czy podawać cenę za wesele?",
+        a: "Tak, jako cenę od. Para wie, czy mieści się w budżecie, i nie pisze do Was na próżno.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Zespół Muzyczny Fantazja",
+        k: "inne",
+        c: "#7c3aed",
+        o: ["5,0", 112],
+      },
+      { n: "Zespół Muzyczny Impuls", k: "inne", c: "#b91c1c", o: ["4,9", 84] },
+      { n: "Kapela Echo", k: "inne", c: "#0369a1", o: ["5,0", 59] },
+      { n: "Zespół Muzyczny Rytm", k: "inne", c: "#a16207", o: ["4,8", 47] },
+    ],
+  },
+  {
+    slug: "piekarni",
+    dla: "piekarni",
+    krotko: "Piekarnia",
+    tytul: "Strona internetowa dla piekarni od 1 050 zł netto w 2 dni",
+    opis: "Strona piekarni: pieczywo i wypieki ze zdjęciami, sklepy z godzinami, zamówienia na święta i dostawy dla firm. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Ludzie szukają piekarni z prawdziwym chlebem na zakwasie, sklepu otwartego w niedzielę albo miejsca, gdzie zamówią pieczywo na komunię. Strona odpowiada na to w kilka sekund.",
+    musi: [
+      [
+        "Pieczywo ze zdjęciami",
+        "Chleby, bułki, drożdżówki. Skład i dni, w które pieczecie dany chleb.",
+      ],
+      [
+        "Sklepy i godziny",
+        "Adresy wszystkich punktów z mapą i godzinami, także w niedzielę.",
+      ],
+      [
+        "Zamówienia na okazje",
+        "Święta, komunie, imprezy. Formularz z datą odbioru i listą wypieków.",
+      ],
+      [
+        "Dostawy dla firm",
+        "Sklepy, restauracje, hotele. Warunki stałych dostaw i kontakt.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy piekarnia potrzebuje strony, skoro ma stałych klientów?",
+        a: "Stali klienci przyjdą i tak. Strona przynosi nowych, zamówienia na święta i odbiorców hurtowych, którzy szukają piekarni w Google.",
+      },
+      {
+        q: "Czy mogę przyjmować zamówienia na święta przez stronę?",
+        a: "Tak. Klient wybiera wypieki i dzień odbioru, a zamówienie trafia do Ciebie na maila. Mniej telefonów w najgorętszym tygodniu.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Piekarnia Na Zakwasie",
+        k: "gastro",
+        c: "#a16207",
+        o: ["4,9", 213],
+      },
+      {
+        n: "Piekarnia Rodzinna Kłos",
+        k: "gastro",
+        c: "#7c2d12",
+        o: ["4,8", 134],
+      },
+      { n: "Piekarnia Złoty Kłos", k: "gastro", c: "#b45309", o: ["4,7", 96] },
+      {
+        n: "Piekarnia Rzemieślnicza Mąka",
+        k: "gastro",
+        c: "#334155",
+        o: ["4,9", 71],
+      },
+    ],
+  },
+  {
+    slug: "sklepu-zoologicznego",
+    dla: "sklepu zoologicznego",
+    krotko: "Sklep zoologiczny",
+    tytul:
+      "Strona internetowa dla sklepu zoologicznego od 1 050 zł netto w 2 dni",
+    opis: "Strona sklepu zoologicznego: karmy i marki, które masz na stanie, akwarystyka, zamówienie z odbiorem i dowóz karmy. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Właściciel psa szuka konkretnej karmy blisko domu, akwarysta sklepu z żywymi rybami, ktoś inny dowozu worka karmy pod drzwi. Wybiera sklep, który pokazuje, co ma.",
+    musi: [
+      [
+        "Marki na stanie",
+        "Karmy dla psów, kotów, gryzoni i ptaków. Lista marek, które sprowadzasz.",
+      ],
+      [
+        "Akwarystyka i zwierzęta",
+        "Ryby, rośliny, terraria. Co jest teraz w sklepie.",
+      ],
+      [
+        "Zamówienie z odbiorem",
+        "Klient zamawia karmę, Ty odkładasz worek. Odbiór tego samego dnia.",
+      ],
+      [
+        "Dowóz karmy",
+        "Obszar, minimalne zamówienie i dni dowozu. Stali klienci to lubią.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy sklep zoologiczny potrzebuje strony, skoro są duże sklepy online?",
+        a: "Ludzie szukają karmy „na już” blisko domu. Strona z markami, godzinami i odbiorem tego samego dnia daje Ci przewagę nad wysyłką na jutro.",
+      },
+      {
+        q: "Czy strona może zastąpić sklep internetowy?",
+        a: "Na start tak. Formularz zamówienia z odbiorem i dowozem wystarcza, a sklep z płatnościami dodamy, gdy zamówień będzie dużo.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Sklep Zoologiczny Azorek",
+        k: "inne",
+        c: "#15803d",
+        o: ["4,8", 176],
+      },
+      { n: "Zoo Sklep Mruczek", k: "inne", c: "#a16207", o: ["4,9", 92] },
+      { n: "Sklep Zoologiczny Arka", k: "inne", c: "#0369a1", o: ["4,7", 81] },
+      {
+        n: "Akwarystyka i Zoologia Neon",
+        k: "inne",
+        c: "#0f766e",
+        o: ["4,9", 58],
+      },
+    ],
+  },
+  {
+    slug: "wulkanizacji",
+    dla: "wulkanizacji",
+    krotko: "Wulkanizacja",
+    tytul: "Strona internetowa dla wulkanizacji od 1 050 zł netto w 2 dni",
+    opis: "Strona wulkanizacji: cennik wymiany opon za komplet, przechowalnia, naprawa, zapis na godzinę bez kolejki w sezonie. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "W sezonie każdy kierowca szuka wulkanizacji naraz. Wybiera tę, gdzie widzi cenę za komplet i może zapisać się na godzinę, zamiast stać w kolejce.",
+    musi: [
+      [
+        "Cennik za komplet",
+        "Osobowe, SUV, dostawcze. Wymiana, wyważanie, felgi aluminiowe.",
+      ],
+      [
+        "Zapis na godzinę",
+        "Wolne terminy w kalendarzu. W październiku telefon dzwoni bez przerwy.",
+      ],
+      [
+        "Przechowalnia opon",
+        "Cena za sezon i zasady. Klient wraca do Ciebie co pół roku.",
+      ],
+      [
+        "Naprawa i sprzedaż",
+        "Łatanie, prostowanie felg, nowe opony na zamówienie.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy wulkanizacja potrzebuje strony?",
+        a: "Kierowcy szukają „wulkanizacja” z dzielnicą tuż przed sezonem. Strona z ceną za komplet i zapisem na godzinę zabiera ich, zanim zadzwonią do konkurencji.",
+      },
+      {
+        q: "Czy zapis online nie zrobi bałaganu w kolejce?",
+        a: "Nie. Ustawiasz, ile stanowisk i godzin oddajesz na zapisy, a resztę obsługujesz na bieżąco.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Wulkanizacja Opon Kowalski",
+        k: "auto",
+        c: "#334155",
+        o: ["4,8", 231],
+      },
+      { n: "Wulkanizacja Felga", k: "auto", c: "#b91c1c", o: ["4,7", 143] },
+      {
+        n: "Wulkanizacja i Opony Kółko",
+        k: "auto",
+        c: "#0369a1",
+        o: ["4,9", 96],
+      },
+      {
+        n: "Wulkanizacja 24h Szybki Serwis",
+        k: "auto",
+        c: "#a16207",
+        o: ["4,6", 78],
+      },
+    ],
+  },
+  {
+    slug: "tapicera",
+    dla: "tapicera",
+    krotko: "Tapicer",
+    tytul: "Strona internetowa dla tapicera od 1 050 zł netto w 2 dni",
+    opis: "Strona tapicera: renowacje mebli przed i po, tapicerka samochodowa, cennik od, wzorniki tkanin i wycena ze zdjęcia. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Ktoś ma fotel po babci, kanapę z rozdartym obiciem albo fotele w aucie do odnowienia. Chce zobaczyć Twoje realizacje i wiedzieć, ile to mniej więcej kosztuje.",
+    musi: [
+      [
+        "Przed i po",
+        "Zdjęcia odnowionych mebli. To one przekonują najbardziej.",
+      ],
+      [
+        "Cennik od",
+        "Krzesło, fotel, narożnik, tapicerka samochodowa. Cena od za usługę.",
+      ],
+      [
+        "Tkaniny",
+        "Rodzaje i kolory tkanin, z którymi pracujesz. Klient wybiera wcześniej.",
+      ],
+      [
+        "Wycena ze zdjęcia",
+        "Klient wysyła zdjęcie mebla, Ty odpisujesz z ceną i terminem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy tapicer potrzebuje strony?",
+        a: "Ludzie szukają „tapicer” z miastem i wybierają tego, którego realizacje widzą. Strona ze zdjęciami przed i po robi to lepiej niż ogłoszenie.",
+      },
+      {
+        q: "Czy wycena ze zdjęcia ma sens?",
+        a: "Tak. Ze zdjęcia podajesz widełki ceny, a klient przyjeżdża już zdecydowany. Mniej oglądania mebli na darmo.",
+      },
+    ],
+    przyklady: [
+      { n: "Tapicerstwo Kowalski", k: "inne", c: "#7c2d12", o: ["4,9", 104] },
+      { n: "Renowacja Mebli Fotel", k: "budowa", c: "#a16207", o: ["5,0", 67] },
+      { n: "Tapicer Meblowy Nowak", k: "budowa", c: "#334155", o: ["4,8", 53] },
+      {
+        n: "Tapicerka Samochodowa Skóra",
+        k: "auto",
+        c: "#b91c1c",
+        o: ["4,9", 41],
+      },
+    ],
+  },
+  {
+    slug: "serwisu-rowerowego",
+    dla: "serwisu rowerowego",
+    krotko: "Serwis rowerowy",
+    tytul:
+      "Strona internetowa dla serwisu rowerowego od 1 050 zł netto w 2 dni",
+    opis: "Strona serwisu rowerowego: cennik przeglądów i napraw, zapis na termin, rowery elektryczne, sprzedaż i wypożyczalnia. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Wiosną każdy rowerzysta chce przeglądu na już. Szuka serwisu blisko, z ceną przeglądu i terminem w tym tygodniu, a nie za trzy.",
+    musi: [
+      [
+        "Cennik przeglądów",
+        "Przegląd podstawowy i pełny, centrowanie koła, hamulce, napęd.",
+      ],
+      [
+        "Zapis na termin",
+        "Wolne dni w kalendarzu. Klient wie, kiedy przywieźć rower.",
+      ],
+      [
+        "Rowery elektryczne",
+        "Czy serwisujecie silniki i baterie. Coraz więcej osób o to pyta.",
+      ],
+      [
+        "Sprzedaż i wypożyczalnia",
+        "Rowery, części i akcesoria. Wynajem na dzień i weekend.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy serwis rowerowy potrzebuje strony?",
+        a: "W sezonie ludzie szukają „serwis rowerowy” z dzielnicą i dzwonią do pierwszego z cennikiem. Strona z zapisem na termin zbiera ich, zanim zaczną dzwonić.",
+      },
+      {
+        q: "Czy mogę pokazać, jak długo czeka się na naprawę?",
+        a: "Tak. Na stronie podajesz najbliższy wolny termin i zmieniasz go w kilka sekund.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Serwis Rowerowy Szprycha",
+        k: "auto",
+        c: "#15803d",
+        o: ["4,9", 167],
+      },
+      { n: "Rowery i Serwis Pedał", k: "auto", c: "#0369a1", o: ["4,8", 109] },
+      {
+        n: "Serwis Rowerowy Kołowrotek",
+        k: "auto",
+        c: "#b91c1c",
+        o: ["4,9", 72],
+      },
+      { n: "Bike Serwis Nowak", k: "auto", c: "#334155", o: ["4,7", 58] },
+    ],
+  },
+  {
+    slug: "szkoly-plywania",
+    dla: "szkoły pływania",
+    krotko: "Szkoła pływania",
+    tytul: "Strona internetowa dla szkoły pływania od 1 050 zł netto w 2 dni",
+    opis: "Strona szkoły pływania: grupy według wieku i poziomu, baseny i godziny, cennik za semestr i zapis dziecka online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Rodzic szuka nauki pływania dla dziecka na basenie blisko domu, w godzinach po szkole. Chce wiedzieć, ile kosztuje semestr i czy jest wolne miejsce w grupie.",
+    musi: [
+      [
+        "Grupy i poziomy",
+        "Maluchy, dzieci, dorośli. Wiek, poziom i liczba osób w grupie.",
+      ],
+      [
+        "Baseny i godziny",
+        "Na których basenach prowadzicie zajęcia i w jakie dni.",
+      ],
+      [
+        "Cennik",
+        "Za semestr, za pakiet i lekcje indywidualne. Bez dzwonienia.",
+      ],
+      [
+        "Zapis dziecka",
+        "Formularz z wiekiem, poziomem i basenem. Wolne miejsca w grupach.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy szkoła pływania potrzebuje strony, skoro zapisy idą przez Facebooka?",
+        a: "Rodzice szukają w Google „nauka pływania dla dzieci” z miastem. Strona z grupami, cennikiem i zapisem przyjmuje zgłoszenia bez wiadomości w nocy.",
+      },
+      {
+        q: "Czy zapis online sprawdzi się przy kilku basenach?",
+        a: "Tak. Rodzic wybiera basen i godzinę, a zgłoszenie trafia do Ciebie z kompletem danych.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Szkoła Pływania Delfinek",
+        k: "inne",
+        c: "#0369a1",
+        o: ["4,9", 188],
+      },
+      { n: "Szkoła Pływania Fala", k: "inne", c: "#0f766e", o: ["4,8", 121] },
+      { n: "Akademia Pływania Rekin", k: "inne", c: "#4338ca", o: ["5,0", 84] },
+      { n: "Nauka Pływania Żabka", k: "inne", c: "#15803d", o: ["4,9", 62] },
+    ],
+  },
 ];
