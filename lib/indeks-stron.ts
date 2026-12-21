@@ -628,6 +628,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona pracowni protetycznej: prace dla gabinetów, korony i mosty, protezy, CAD/CAM, terminy wykonania, odbiór i zlecenie online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-domu-opieki",
+    "tytul": "Strona internetowa dla domu opieki od 1 050 zł netto w 2 dni",
+    "opis": "Strona domu opieki dla seniorów: pokoje i zdjęcia, opieka i rehabilitacja, cennik pobytu, wolne miejsca, odwiedziny i kontakt dla rodziny. 1 050 zł netto."
+  },
+  {
+    "url": "/strona-internetowa-dla-drukarni",
+    "tytul": "Strona internetowa dla drukarni od 1 050 zł netto w 2 dni",
+    "opis": "Strona drukarni: oferta druku, kalkulator ceny nakładu, przesyłanie plików, terminy realizacji, wysyłka i zamówienie online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-wypozyczalni-kajakow",
+    "tytul": "Strona internetowa dla wypożyczalni kajaków od 1 050 zł netto",
+    "opis": "Strona wypożyczalni kajaków: trasy spływów z mapą i czasem, cennik, transport, wolne kajaki w kalendarzu i rezerwacja online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-zegarmistrza",
+    "tytul": "Strona internetowa dla zegarmistrza od 1 050 zł netto w 2 dni",
+    "opis": "Strona zegarmistrza: naprawa i serwis zegarków, wymiana baterii, renowacja zegarów, cennik, czas naprawy i wycena po zdjęciu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-toru-kartingowego",
+    "tytul": "Strona internetowa dla toru kartingowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona toru kartingowego: cennik przejazdów, rezerwacja toru, urodziny, imprezy firmowe, grand prix, wyniki czasów i vouchery. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-strzelnicy",
+    "tytul": "Strona internetowa dla strzelnicy od 1 050 zł netto w 2 dni",
+    "opis": "Strona strzelnicy: pakiety strzeleckie, cennik, rezerwacja stanowiska, kursy na patent i pozwolenie, imprezy firmowe i vouchery. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-food-trucka",
+    "tytul": "Strona internetowa dla food trucka od 1 050 zł netto w 2 dni",
+    "opis": "Strona food trucka: menu z cenami, gdzie stoimy dziś i w weekend, wynajem na wesela, eventy i firmy, zdjęcia dań i zapytanie. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pasieki",
+    "tytul": "Strona internetowa dla pasieki od 1 050 zł netto w 2 dni",
+    "opis": "Strona pasieki: rodzaje miodu z cenami, zamówienie z wysyłką, odbiór w pasiece, produkty pszczele, zestawy na prezent i historia pasieki. 1 050 zł netto."
+  },
+  {
+    "url": "/strona-internetowa-dla-detektywa",
+    "tytul": "Strona internetowa dla detektywa od 1 050 zł netto w 2 dni",
+    "opis": "Strona detektywa: usługi dla osób i firm, licencja, zasady poufności, sposób wyceny, bezpieczny kontakt i dyskretny formularz. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-ogrodzeniowej",
+    "tytul": "Strona internetowa dla firmy ogrodzeniowej od 1 050 zł netto",
+    "opis": "Strona firmy ogrodzeniowej: ogrodzenia panelowe, bramy i furtki, cena za metr, realizacje ze zdjęciami, montaż i wycena po wymiarach. 1 050 zł netto."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-krakow",
     "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
