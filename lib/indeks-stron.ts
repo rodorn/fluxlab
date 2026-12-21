@@ -13,6 +13,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Tworzymy strony WWW, automatyzujemy CRM i obsługę leadów, wyciągamy dane z różnych źródeł. Stała cena, mierzalne efekty, pierwsze wdrożenia w 2-4 dni."
   },
   {
+    "url": "/strona-internetowa-dla-malej-firmy",
+    "tytul": "Strona internetowa dla małej firmy za 1 050 zł netto w 2 dni",
+    "opis": "Strona dla małej firmy do 5 podstron: projekt pod telefon, teksty, formularz, Google i hosting w cenie. 1 050 zł netto, gotowa w 2 dni, cena stała."
+  },
+  {
     "url": "/strona-internetowa-dla-kancelarii",
     "tytul": "Strona internetowa dla kancelarii od 1 050 zł netto w 2 dni",
     "opis": "Strona kancelarii adwokackiej lub radcowskiej: specjalizacje, zespół, formularz i umówienie konsultacji. Treść w granicach kodeksu etyki. 1 050 zł netto, 2 dni."

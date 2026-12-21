@@ -16,6 +16,51 @@ export const hrefBranzy = (slug: string) => `/strona-internetowa-dla-${slug}`;
 
 export const STRONY_BRANZOWE: StronaBranzowa[] = [
   {
+    slug: "malej-firmy",
+    dla: "małej firmy",
+    krotko: "Mała firma",
+    tytul: "Strona internetowa dla małej firmy za 1 050 zł netto w 2 dni",
+    opis: "Strona dla małej firmy do 5 podstron: projekt pod telefon, teksty, formularz, Google i hosting w cenie. 1 050 zł netto, gotowa w 2 dni, cena stała.",
+    wstep:
+      "Mała firma nie potrzebuje rozbudowanego serwisu, tylko strony, która w kilka sekund mówi, co robisz, gdzie i za ile, i zbiera zapytania. Taką stronę robimy w 2 dni za stałą cenę.",
+    musi: [
+      [
+        "Oferta i ceny od",
+        "Usługi opisane językiem klienta, z ceną od. Klient, który zna widełki, częściej pisze.",
+      ],
+      [
+        "Kontakt bez szukania",
+        "Telefon do kliknięcia, formularz na dole każdej podstrony, mapa i godziny.",
+      ],
+      [
+        "Opinie i realizacje",
+        "Oceny z Google, zdjęcia prac, logo klientów. To odróżnia Cię od firm bez strony.",
+      ],
+      [
+        "Podstawy pod Google",
+        "Tytuły i opisy stron, szybkie ładowanie, mapa strony zgłoszona w Search Console, dane firmy zgodne z wizytówką.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy mała firma potrzebuje strony, skoro ma Facebooka i wizytówkę Google?",
+        a: "Wizytówka i Facebook pokazują adres i posty. Strona odpowiada na pytania klienta, pokazuje ceny i zbiera zapytania, a w Google wychodzi na frazy, na które wizytówka się nie pokaże.",
+      },
+      {
+        q: "Co jeśli nie mam tekstów i zdjęć?",
+        a: "Teksty piszemy my po krótkiej rozmowie albo na podstawie wizytówki Google. Zdjęcia bierzemy z Twojego profilu, z banku zdjęć albo przygotowujemy grafiki.",
+      },
+    ],
+    przyklady: [
+      { n: "Remonty Nowak", k: "budowa", c: "#c2410c", o: ["4,8", 212] },
+      { n: "Fizjo Wola", k: "zdrowie", c: "#0f766e", o: ["4,9", 127] },
+      { n: "Salon Bella", k: "uroda", c: "#be185d", o: ["5,0", 64] },
+      { n: "Biuro Rachunkowe Lis", k: "biuro", c: "#1d4ed8", o: ["4,7", 38] },
+      { n: "Auto Serwis Kowal", k: "auto", c: "#dc2626", o: ["4,8", 173] },
+      { n: "Pizzeria Roma", k: "gastro", c: "#b45309", o: ["4,6", 531] },
+    ],
+  },
+  {
     slug: "kancelarii",
     dla: "kancelarii",
     krotko: "Kancelaria",

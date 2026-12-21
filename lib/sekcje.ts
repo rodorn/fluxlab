@@ -49,6 +49,7 @@ export const SEKCJE: Sekcja[] = [
       {
         nazwa: "Strony dla branż",
         strony: [
+          s("/strona-internetowa-dla-malej-firmy", "Strona internetowa dla małej firmy"),
           s("/strona-internetowa-dla-kancelarii", "Strona internetowa dla kancelarii"),
           s("/strona-internetowa-dla-restauracji", "Strona internetowa dla restauracji"),
           s("/strona-internetowa-dla-firmy-budowlanej", "Strona internetowa dla firmy budowlanej"),
