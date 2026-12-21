@@ -602,7 +602,7 @@ function Makieta({
             className="absolute inset-0"
             style={{
               background: ciemny
-                ? `linear-gradient(180deg, ${tlo}cc 0%, transparent 35%, transparent 55%, ${tlo} 100%)`
+                ? `linear-gradient(180deg, ${tlo}cc 0%, transparent 35%, transparent 55%, ${tlo} 94%)`
                 : `linear-gradient(180deg, transparent 45%, ${kolor}55)`,
             }}
           />
