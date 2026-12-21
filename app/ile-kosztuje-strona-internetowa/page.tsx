@@ -113,6 +113,13 @@ export default function IleKosztujeStronaPage() {
               >
                 strony internetowe dla firm
               </Link>
+              . Potrzebujesz jednej strony pod reklamę? Zobacz{" "}
+              <Link
+                href="/landing-page-na-zamowienie"
+                className="text-accent underline underline-offset-2"
+              >
+                landing page na zamówienie od 490 zł
+              </Link>
               .
             </p>
           </div>
