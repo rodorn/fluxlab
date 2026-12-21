@@ -1131,7 +1131,8 @@ function skanujMakiete(rama: HTMLElement, klucz: string): Wezel[] {
         tekst: "",
       });
   }
-  return wynik;
+  const waga = { k: 0, i: 1, t: 2 };
+  return wynik.sort((a, b) => waga[a.typ] - waga[b.typ]);
 }
 
 function Rentgen({
@@ -1227,7 +1228,7 @@ function Rentgen({
         {wezly.map((n, i) => (
           <div
             key={i}
-            className="absolute overflow-hidden rounded-[3px]"
+            className={`absolute overflow-hidden rounded-[3px] text-[10px] leading-[13px] ${n.typ === "i" ? "flex flex-col items-center justify-center text-center" : ""}`}
             style={{
               left: n.x,
               top: n.y,
@@ -1235,29 +1236,64 @@ function Rentgen({
               height: n.h,
               border:
                 n.typ === "k"
-                  ? "1px dashed rgba(148,163,184,.35)"
-                  : `1px solid ${kolor}aa`,
+                  ? "1px dashed rgba(148,163,184,.3)"
+                  : `1px solid ${kolor}b3`,
               background:
                 n.typ === "t"
-                  ? `linear-gradient(${kolor}2e, ${kolor}2e), #0b1020`
+                  ? `linear-gradient(${kolor}33, ${kolor}33), #0b1020`
                   : n.typ === "i"
-                    ? "repeating-linear-gradient(45deg, rgba(148,163,184,.1) 0 6px, transparent 6px 12px), #0b1020"
+                    ? "repeating-linear-gradient(45deg, rgba(148,163,184,.06) 0 8px, transparent 8px 16px), #0b1020"
                     : undefined,
             }}
           >
-            <code className="block whitespace-pre-wrap break-all px-1 py-px text-[10px] leading-[13px]">
-              <span style={{ color: znacznik }}>&lt;{n.tag}</span>
-              {n.atr && <span style={{ color: "#86efac" }}> {n.atr}</span>}
-              <span style={{ color: znacznik }}>
-                {n.typ === "i" ? " />" : ">"}
-              </span>
-              {n.typ === "t" && (
-                <>
-                  <span style={{ color: "#f1f5f9" }}>{n.tekst}</span>
-                  <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
-                </>
-              )}
-            </code>
+            {n.typ === "k" ? (
+              <code
+                className="absolute left-1 top-0 -translate-y-px rounded-b-[3px] bg-[#0b1020] px-1 text-[9px]"
+                style={{ color: "rgba(125,211,252,.7)" }}
+              >
+                &lt;{n.tag}&gt;
+              </code>
+            ) : n.typ === "i" ? (
+              <code className="px-2">
+                <span style={{ color: znacznik }}>&lt;{n.tag}</span>
+                {n.atr && (
+                  <span className="block" style={{ color: "#86efac" }}>
+                    {n.atr}
+                  </span>
+                )}
+                <span style={{ color: znacznik }}>/&gt;</span>
+                {n.w > 60 && n.h > 50 && (
+                  <span className="mt-1 block text-[9px] text-slate-400">
+                    {Math.round(n.w)} × {Math.round(n.h)} px
+                  </span>
+                )}
+              </code>
+            ) : (
+              <code className="block px-1 py-px">
+                <span className="block truncate" style={{ color: znacznik }}>
+                  &lt;{n.tag}
+                  {n.atr && n.h >= 26 && (
+                    <span style={{ color: "#86efac" }}> {n.atr}</span>
+                  )}
+                  &gt;
+                  {n.h < 26 && (
+                    <span style={{ color: "#f1f5f9" }}>
+                      {n.tekst}
+                      <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
+                    </span>
+                  )}
+                </span>
+                {n.h >= 26 && (
+                  <span
+                    className="block break-words"
+                    style={{ color: "#f1f5f9" }}
+                  >
+                    {n.tekst}
+                    <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
+                  </span>
+                )}
+              </code>
+            )}
           </div>
         ))}
       </div>
