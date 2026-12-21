@@ -328,6 +328,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona pizzerii: menu z cenami, zamówienia z dowozem bez prowizji portali, czas dostawy, godziny otwarcia i strefy dowozu. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-slusarza",
+    "tytul": "Strona internetowa dla ślusarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona ślusarza: awaryjne otwieranie drzwi 24h, wymiana zamków, cennik z dojazdem i duży przycisk telefonu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-okiennej",
+    "tytul": "Strona internetowa dla firmy okiennej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy okiennej: okna PCV i drewniane, drzwi, rolety, cena z montażem, realizacje i darmowy pomiar. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-serwisu-komputerowego",
+    "tytul": "Strona internetowa dla serwisu komputerowego od 1 050 zł w 2 dni",
+    "opis": "Strona serwisu komputerowego: naprawa laptopów i telefonów, cennik usług, odzyskiwanie danych, status naprawy i zgłoszenie online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-komisu-samochodowego",
+    "tytul": "Strona internetowa dla komisu samochodowego od 1 050 zł w 2 dni",
+    "opis": "Strona komisu samochodowego: auta na sprzedaż ze zdjęciami i ceną, raty i leasing, skup aut i jazda próbna. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-biura-tlumaczen",
+    "tytul": "Strona internetowa dla biura tłumaczeń od 1 050 zł netto w 2 dni",
+    "opis": "Strona biura tłumaczeń: tłumaczenia przysięgłe i zwykłe, cennik za stronę, wycena z pliku online i termin realizacji. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-jubilera",
+    "tytul": "Strona internetowa dla jubilera od 1 050 zł netto w 2 dni",
+    "opis": "Strona jubilera: obrączki i pierścionki zaręczynowe, biżuteria na zamówienie, naprawa i grawer, cennik i umówienie wizyty. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-stylistki-rzes",
+    "tytul": "Strona internetowa dla stylistki rzęs od 1 050 zł netto w 2 dni",
+    "opis": "Strona stylistki rzęs: przedłużanie i lifting rzęs, laminacja brwi, cennik z czasem zabiegu, galeria i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-podologa",
+    "tytul": "Strona internetowa dla podologa od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu podologicznego: wrastające paznokcie, pękające pięty, grzybica, cennik zabiegów i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-studia-jogi",
+    "tytul": "Strona internetowa dla studia jogi od 1 050 zł netto w 2 dni",
+    "opis": "Strona studia jogi: grafik zajęć, karnety, joga dla początkujących, pilates, nauczyciele i pierwsze zajęcia. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-dezynsekcyjnej",
+    "tytul": "Strona internetowa dla firmy dezynsekcyjnej od 1 050 zł w 2 dni",
+    "opis": "Strona firmy DDD: dezynsekcja, deratyzacja, pluskwy i karaluchy, cennik, szybki termin i umowy dla firm. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-warszawa",
     "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."

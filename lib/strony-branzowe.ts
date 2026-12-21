@@ -3263,4 +3263,517 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       { n: "Pizzeria Bella Nowak", k: "gastro", c: "#be123c", o: ["4,8", 96] },
     ],
   },
+  {
+    slug: "slusarza",
+    dla: "ślusarza",
+    krotko: "Ślusarz",
+    tytul: "Strona internetowa dla ślusarza od 1 050 zł netto w 2 dni",
+    opis: "Strona ślusarza: awaryjne otwieranie drzwi 24h, wymiana zamków, cennik z dojazdem i duży przycisk telefonu. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Do ślusarza dzwoni się z klatki schodowej, z telefonem w ręku i zatrzaśniętymi drzwiami. Wygrywa ten, kogo numer widać od razu i kto podaje cenę z dojazdem.",
+    musi: [
+      [
+        "Telefon na pierwszym ekranie",
+        "Duży przycisk „Zadzwoń”, widoczny na każdym ekranie telefonu.",
+      ],
+      [
+        "Cennik z dojazdem",
+        "Otwarcie drzwi, wymiana wkładki, montaż zamka. Cena w dzień i w nocy.",
+      ],
+      [
+        "Czas dojazdu",
+        "Dzielnice i miejscowości, do których dojeżdżasz, z czasem dojazdu.",
+      ],
+      [
+        "Zamki i zabezpieczenia",
+        "Wkładki, zamki dodatkowe, drzwi antywłamaniowe. Usługi poza awariami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro klienci szukają ślusarza w nocy w telefonie?",
+        a: "Właśnie dlatego. Strona na telefon z numerem na pierwszym ekranie i ceną z dojazdem wygrywa z firmami, które ceny nie podają.",
+      },
+      {
+        q: "Czy mogę mieć stronę dla kilku miast?",
+        a: "Tak. Każde miasto może mieć swoją podstronę z czasem dojazdu. Wyceniamy je jako dodatkowe podstrony.",
+      },
+    ],
+    przyklady: [
+      { n: "Ślusarz 24h Kowalski", k: "budowa", c: "#b45309", o: ["4,9", 187] },
+      {
+        n: "Pogotowie Zamkowe Nowak",
+        k: "budowa",
+        c: "#b91c1c",
+        o: ["4,8", 143],
+      },
+      {
+        n: "Usługi Ślusarskie Mazur",
+        k: "budowa",
+        c: "#334155",
+        o: ["4,9", 96],
+      },
+      { n: "Ślusarz Wiśniewski", k: "budowa", c: "#0f766e", o: ["4,8", 64] },
+    ],
+  },
+  {
+    slug: "firmy-okiennej",
+    dla: "firmy okiennej",
+    krotko: "Okna i drzwi",
+    tytul: "Strona internetowa dla firmy okiennej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy okiennej: okna PCV i drewniane, drzwi, rolety, cena z montażem, realizacje i darmowy pomiar. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Okna kupuje się raz na 20 lat i długo porównuje. Klient chce wiedzieć, jakie profile montujecie, ile to kosztuje z montażem i kiedy przyjedziecie na pomiar.",
+    musi: [
+      [
+        "Produkty z parametrami",
+        "Okna PCV, drewniane, aluminiowe, drzwi, rolety. Współczynnik Uw, profile, kolory.",
+      ],
+      [
+        "Cena z montażem",
+        "Orientacyjna cena okna standardowego z montażem i obróbką. Klient wie, czy mieści się w budżecie.",
+      ],
+      [
+        "Realizacje",
+        "Zdjęcia domów i mieszkań po wymianie okien, z miejscowością.",
+      ],
+      [
+        "Darmowy pomiar",
+        "Formularz z liczbą okien i adresem. Umawiasz pomiar bez telefonu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być konfigurator okien?",
+        a: "Prosty kalkulator ceny okna z wymiarami robimy w cenie strony. Pełny konfigurator z profilami wyceniamy osobno.",
+      },
+      {
+        q: "Czy strona pomoże konkurować z dużymi sieciami?",
+        a: "Tak. Lokalne realizacje, szybki pomiar i bezpośredni kontakt z montażystą to argumenty, których duże sieci nie mają.",
+      },
+    ],
+    przyklady: [
+      { n: "Okna i Drzwi Nowak", k: "budowa", c: "#1d4ed8", o: ["4,8", 176] },
+      { n: "Okna PCV Mazur", k: "budowa", c: "#0f766e", o: ["4,9", 121] },
+      { n: "Okna Kowalski Montaż", k: "budowa", c: "#334155", o: ["4,8", 87] },
+      {
+        n: "Okna i Rolety Wiśniewski",
+        k: "budowa",
+        c: "#b45309",
+        o: ["4,9", 64],
+      },
+    ],
+  },
+  {
+    slug: "serwisu-komputerowego",
+    dla: "serwisu komputerowego",
+    krotko: "Serwis komputerowy",
+    tytul: "Strona internetowa dla serwisu komputerowego od 1 050 zł w 2 dni",
+    opis: "Strona serwisu komputerowego: naprawa laptopów i telefonów, cennik usług, odzyskiwanie danych, status naprawy i zgłoszenie online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient serwisu ma zepsuty laptop albo telefon i chce wiedzieć trzy rzeczy: ile to kosztuje, jak długo potrwa i czy odzyska dane. Strona ma odpowiedzieć, zanim zadzwoni.",
+    musi: [
+      [
+        "Cennik usług",
+        "Czyszczenie, wymiana matrycy, baterii, dysku, instalacja systemu. Cena od i czas naprawy.",
+      ],
+      [
+        "Zgłoszenie naprawy",
+        "Formularz z modelem i opisem usterki. Wyceniasz przed przyjęciem sprzętu.",
+      ],
+      [
+        "Odzyskiwanie danych",
+        "Osobna podstrona. Usługa, której ludzie szukają w panice i za którą płacą najwięcej.",
+      ],
+      [
+        "Obsługa firm",
+        "Abonament IT dla małych biur, sieć, drukarki, kopie zapasowe.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy klient może sprawdzić status naprawy na stronie?",
+        a: "Tak, jako dodatek: klient wpisuje numer zlecenia i widzi status. Prosty formularz zgłoszenia jest w cenie strony.",
+      },
+      {
+        q: "Czy strona przyda się, skoro mam warsztat przy ulicy?",
+        a: "Tak. Ludzie szukają „naprawa laptopa” z nazwą miasta. Strona z cennikiem łapie te wyszukiwania.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Serwis Komputerowy Bajt",
+        k: "inne",
+        c: "#1d4ed8",
+        o: ["4,9", 214],
+      },
+      { n: "Naprawa Laptopów Nowak", k: "inne", c: "#0f766e", o: ["4,8", 132] },
+      {
+        n: "Serwis Laptopów i Telefonów Kowalski",
+        k: "inne",
+        c: "#334155",
+        o: ["4,9", 98],
+      },
+      {
+        n: "Pogotowie Komputerowe Mazur",
+        k: "inne",
+        c: "#b91c1c",
+        o: ["4,8", 71],
+      },
+    ],
+  },
+  {
+    slug: "komisu-samochodowego",
+    dla: "komisu samochodowego",
+    krotko: "Komis samochodowy",
+    tytul: "Strona internetowa dla komisu samochodowego od 1 050 zł w 2 dni",
+    opis: "Strona komisu samochodowego: auta na sprzedaż ze zdjęciami i ceną, raty i leasing, skup aut i jazda próbna. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kupujący auto używane najpierw ogląda ogłoszenie na portalu, a potem sprawdza komis w Google. Strona z historią aut, opiniami i jasnymi warunkami przekonuje go, żeby przyjechał.",
+    musi: [
+      [
+        "Auta na sprzedaż",
+        "Zdjęcia, rocznik, przebieg, cena. Lista z linkami do ogłoszeń, które już masz.",
+      ],
+      [
+        "Raty i leasing",
+        "Kalkulator raty i formularz wniosku. Klient wie, czy go stać, zanim przyjedzie.",
+      ],
+      [
+        "Skup aut",
+        "Formularz z marką, rocznikiem i zdjęciami. Wyceniasz auto bez oględzin.",
+      ],
+      [
+        "Gwarancja i historia",
+        "Raport z historii pojazdu, gwarancja, możliwość sprawdzenia auta w stacji kontroli.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona może pokazywać auta z Otomoto?",
+        a: "Tak. Podpinamy listę ogłoszeń, żeby nie wpisywać aut dwa razy. Wyceniamy to jako dodatek.",
+      },
+      {
+        q: "Czy na stronie może być kalkulator raty?",
+        a: "Tak. Prosty kalkulator raty robimy w cenie strony. Zrobiliśmy już podobny dla pośrednika kredytowego.",
+      },
+    ],
+    przyklady: [
+      { n: "Auto Komis Nowak", k: "auto", c: "#1d4ed8", o: ["4,7", 176] },
+      {
+        n: "Komis Samochodowy Mazur",
+        k: "auto",
+        c: "#b91c1c",
+        o: ["4,8", 121],
+      },
+      {
+        n: "Skup Aut Kowalski",
+        k: "auto",
+        c: "#0f766e",
+        o: ["4,8", 87],
+      },
+      { n: "Auta Używane Wiśniewski", k: "auto", c: "#334155", o: ["4,7", 64] },
+    ],
+  },
+  {
+    slug: "biura-tlumaczen",
+    dla: "biura tłumaczeń",
+    krotko: "Biuro tłumaczeń",
+    tytul: "Strona internetowa dla biura tłumaczeń od 1 050 zł netto w 2 dni",
+    opis: "Strona biura tłumaczeń: tłumaczenia przysięgłe i zwykłe, cennik za stronę, wycena z pliku online i termin realizacji. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient biura tłumaczeń ma dokument i termin w urzędzie. Chce wysłać skan, dostać cenę i wiedzieć, kiedy odbierze tłumaczenie. Strona ma to umożliwić w minutę.",
+    musi: [
+      [
+        "Wycena z pliku",
+        "Formularz z załącznikiem, językiem i terminem. Wyceniasz bez telefonu.",
+      ],
+      [
+        "Cennik za stronę",
+        "Tłumaczenie przysięgłe i zwykłe, tryb ekspresowy. Ceny za stronę rozliczeniową.",
+      ],
+      [
+        "Języki i dokumenty",
+        "Akty stanu cywilnego, dokumenty samochodowe, świadectwa, umowy.",
+      ],
+      [
+        "Odbiór i wysyłka",
+        "Odbiór osobisty, kurier, wersja elektroniczna z podpisem kwalifikowanym.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy klient może przesłać dokumenty przez stronę?",
+        a: "Tak. Formularz z załącznikiem jest w cenie strony. Pliki trafiają na Twoją skrzynkę.",
+      },
+      {
+        q: "Czy strona może być w kilku językach?",
+        a: "Tak. Wersje językowe dodajemy jako dodatek, co dla biura tłumaczeń ma szczególny sens.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Biuro Tłumaczeń Lingua",
+        k: "biuro",
+        c: "#1d4ed8",
+        o: ["4,9", 187],
+      },
+      {
+        n: "Tłumacz Przysięgły Nowak",
+        k: "biuro",
+        c: "#0f766e",
+        o: ["5,0", 96],
+      },
+      { n: "Tłumaczenia Mazur", k: "biuro", c: "#7c3aed", o: ["4,9", 71] },
+      {
+        n: "Biuro Tłumaczeń Przysięgłych Kowalska",
+        k: "biuro",
+        c: "#b45309",
+        o: ["4,8", 54],
+      },
+    ],
+  },
+  {
+    slug: "jubilera",
+    dla: "jubilera",
+    krotko: "Jubiler",
+    tytul: "Strona internetowa dla jubilera od 1 050 zł netto w 2 dni",
+    opis: "Strona jubilera: obrączki i pierścionki zaręczynowe, biżuteria na zamówienie, naprawa i grawer, cennik i umówienie wizyty. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Para szukająca obrączek ogląda zdjęcia przez kilka tygodni, zanim przyjdzie do pracowni. Strona ma pokazać Wasze prace, przedział cen i zaprosić na spokojną wizytę.",
+    musi: [
+      [
+        "Obrączki i pierścionki",
+        "Zdjęcia modeli, próba złota, cena od za parę.",
+      ],
+      [
+        "Biżuteria na zamówienie",
+        "Jak wygląda projekt: rozmowa, rysunek, wykonanie, termin.",
+      ],
+      [
+        "Naprawa i grawer",
+        "Zmiana rozmiaru, lutowanie, czyszczenie, grawer. Cennik usług.",
+      ],
+      [
+        "Umówienie wizyty",
+        "Formularz z terminem. Para przychodzi na wizytę, a nie na przypadkowe oglądanie.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy mogę sprzedawać biżuterię przez stronę?",
+        a: "Tak, ale sklep z płatnościami to osobna wycena. Strona za 1 050 zł pokazuje kolekcję i zbiera zapytania.",
+      },
+      {
+        q: "Czy strona przyda się pracowni złotniczej bez sklepu przy ulicy?",
+        a: "Tak. Pracownia bez witryny żyje z poleceń i Google. Strona z pracami zamienia to szukanie w wizyty.",
+      },
+    ],
+    przyklady: [
+      { n: "Jubiler Nowak", k: "inne", c: "#b45309", o: ["4,9", 143] },
+      {
+        n: "Pracownia Złotnicza Mazur",
+        k: "inne",
+        c: "#a16207",
+        o: ["5,0", 96],
+      },
+      { n: "Biżuteria Kowalski", k: "inne", c: "#7c3aed", o: ["4,9", 71] },
+      {
+        n: "Jubiler i Zegarmistrz Wiśniewski",
+        k: "inne",
+        c: "#334155",
+        o: ["4,8", 54],
+      },
+    ],
+  },
+  {
+    slug: "stylistki-rzes",
+    dla: "stylistki rzęs",
+    krotko: "Stylistka rzęs",
+    tytul: "Strona internetowa dla stylistki rzęs od 1 050 zł netto w 2 dni",
+    opis: "Strona stylistki rzęs: przedłużanie i lifting rzęs, laminacja brwi, cennik z czasem zabiegu, galeria i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klientka wybiera stylistkę rzęs po zdjęciach efektów, a potem szuka ceny i wolnego terminu. Strona ma pokazać prace i pozwolić zapisać się wieczorem, bez pisania na Instagramie.",
+    musi: [
+      [
+        "Galeria efektów",
+        "1:1, objętościowe, mega volume, lifting. Zdjęcia z nazwą metody.",
+      ],
+      [
+        "Cennik z czasem",
+        "Założenie, uzupełnienie po 2 i 3 tygodniach, lifting, laminacja brwi.",
+      ],
+      ["Zapis online", "Przycisk Booksy albo formularz z wyborem zabiegu."],
+      [
+        "Jak dbać o rzęsy",
+        "Krótka instrukcja po zabiegu. Mniej pytań w wiadomościach.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro klientki piszą na Instagramie?",
+        a: "Strona zbiera klientki z Google, które szukają stylistki w okolicy. Cena i terminy na stronie oszczędzają Ci odpisywania na te same pytania.",
+      },
+      {
+        q: "Czy mogę mieć stronę, jeśli pracuję w wynajętym gabinecie?",
+        a: "Tak. Podajemy adres gabinetu, mapę i godziny, w których przyjmujesz.",
+      },
+    ],
+    przyklady: [
+      { n: "Lash Studio Ola", k: "uroda", c: "#be185d", o: ["5,0", 176] },
+      { n: "Rzęsy i Brwi Kowalska", k: "uroda", c: "#7c3aed", o: ["4,9", 132] },
+      { n: "Stylizacja Rzęs Mazur", k: "uroda", c: "#db2777", o: ["4,9", 87] },
+      {
+        n: "Studio Rzęs i Brwi Nowak",
+        k: "uroda",
+        c: "#b45309",
+        o: ["5,0", 64],
+      },
+    ],
+  },
+  {
+    slug: "podologa",
+    dla: "podologa",
+    krotko: "Podolog",
+    tytul: "Strona internetowa dla podologa od 1 050 zł netto w 2 dni",
+    opis: "Strona gabinetu podologicznego: wrastające paznokcie, pękające pięty, grzybica, cennik zabiegów i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Do podologa trafia się z bólem: wrastający paznokieć, odcisk, pękające pięty. Pacjent chce wiedzieć, czy mu pomożesz, ile to kosztuje i kiedy jest wolny termin.",
+    musi: [
+      [
+        "Problemy i zabiegi",
+        "Wrastające paznokcie, klamry, odciski, pękające pięty, stopa cukrzycowa. Każdy z opisem.",
+      ],
+      ["Cennik", "Konsultacja, zabieg, założenie klamry. Ceny od."],
+      ["Wolne terminy", "Zapis online. Ból nie czeka do poniedziałku."],
+      [
+        "Pierwsza wizyta",
+        "Jak się przygotować i jak wygląda wizyta. Pacjent przychodzi spokojniejszy.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy podolog potrzebuje strony?",
+        a: "Tak. Pacjenci wpisują w Google problem, na przykład „wrastający paznokieć” z nazwą miasta. Strona z opisem zabiegów łapie te wyszukiwania.",
+      },
+      {
+        q: "Czy mogę pokazać zdjęcia przed i po?",
+        a: "Tak, za zgodą pacjentów i bez danych, które pozwalają ich rozpoznać.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Gabinet Podologiczny Nowak",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["5,0", 143],
+      },
+      { n: "Podolog Mazur", k: "zdrowie", c: "#0369a1", o: ["4,9", 96] },
+      {
+        n: "Zdrowe Stopy Kowalska",
+        k: "zdrowie",
+        c: "#15803d",
+        o: ["4,9", 71],
+      },
+      { n: "Podologia Wiśniewska", k: "zdrowie", c: "#7c3aed", o: ["5,0", 54] },
+    ],
+  },
+  {
+    slug: "studia-jogi",
+    dla: "studia jogi",
+    krotko: "Studio jogi",
+    tytul: "Strona internetowa dla studia jogi od 1 050 zł netto w 2 dni",
+    opis: "Strona studia jogi: grafik zajęć, karnety, joga dla początkujących, pilates, nauczyciele i pierwsze zajęcia. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Ktoś, kto chce zacząć jogę, boi się, że nie da rady. Szuka zajęć dla początkujących blisko domu, w godzinach po pracy. Strona ma go uspokoić i zaprosić na pierwsze zajęcia.",
+    musi: [
+      [
+        "Grafik zajęć",
+        "Dni, godziny, poziom i styl: hatha, vinyasa, joga dla kręgosłupa, pilates.",
+      ],
+      [
+        "Dla początkujących",
+        "Co zabrać, jak wyglądają pierwsze zajęcia, czy trzeba być rozciągniętym.",
+      ],
+      ["Karnety", "Wejście jednorazowe, karnet 4 i 8 wejść, open, Multisport."],
+      [
+        "Nauczyciele",
+        "Zdjęcia, styl i doświadczenie każdej osoby prowadzącej.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy mogę mieć zapisy na zajęcia przez stronę?",
+        a: "Tak. Podpinamy system zapisów, którego już używasz, albo prosty formularz.",
+      },
+      {
+        q: "Czy strona przyda się, skoro mam Facebooka?",
+        a: "Facebook trafia do tych, którzy już Cię znają. Strona trafia do ludzi, którzy wpisują w Google „joga” z nazwą dzielnicy.",
+      },
+    ],
+    przyklady: [
+      { n: "Studio Jogi Lotos", k: "inne", c: "#0f766e", o: ["5,0", 143] },
+      { n: "Joga z Anią", k: "inne", c: "#7c3aed", o: ["4,9", 87] },
+      { n: "Yoga Space Kowalska", k: "inne", c: "#b45309", o: ["5,0", 71] },
+      { n: "Pilates i Joga Mazur", k: "inne", c: "#be185d", o: ["4,9", 54] },
+    ],
+  },
+  {
+    slug: "firmy-dezynsekcyjnej",
+    dla: "firmy dezynsekcyjnej",
+    krotko: "Dezynsekcja",
+    tytul: "Strona internetowa dla firmy dezynsekcyjnej od 1 050 zł w 2 dni",
+    opis: "Strona firmy DDD: dezynsekcja, deratyzacja, pluskwy i karaluchy, cennik, szybki termin i umowy dla firm. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kto ma pluskwy albo myszy, szuka pomocy natychmiast i dyskretnie. Strona ma podać szybki termin, cenę i zapewnić, że auto firmy nie będzie oklejone logo.",
+    musi: [
+      [
+        "Szkodniki",
+        "Pluskwy, karaluchy, mrówki, gryzonie, osy. Każdy z opisem zabiegu i liczbą wizyt.",
+      ],
+      [
+        "Cennik",
+        "Mieszkanie, dom, lokal. Cena za zabieg i gwarancja skuteczności.",
+      ],
+      [
+        "Szybki termin",
+        "Najbliższy wolny termin i przycisk „Zadzwoń”. W tej branży liczy się każdy dzień.",
+      ],
+      [
+        "Umowy dla firm",
+        "Deratyzacja w restauracjach i magazynach, dokumentacja pod sanepid.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro mam umowy z firmami?",
+        a: "Tak. Umowy dają stały przychód, a strona zbiera klientów indywidualnych, którzy płacą od razu i polecają dalej.",
+      },
+      {
+        q: "Czy na stronie mogą być ceny?",
+        a: "Tak, jako ceny od. Klient wie, czego się spodziewać, a dokładną cenę podajesz po rozmowie.",
+      },
+    ],
+    przyklady: [
+      { n: "Dezynsekcja Nowak", k: "inne", c: "#15803d", o: ["4,9", 132] },
+      {
+        n: "Deratyzacja i Dezynsekcja Kowalski",
+        k: "inne",
+        c: "#334155",
+        o: ["4,8", 96],
+      },
+      {
+        n: "Usuwanie Szkodników Wiśniewski",
+        k: "inne",
+        c: "#b45309",
+        o: ["4,9", 71],
+      },
+      {
+        n: "Pogromca Szkodników Mazur",
+        k: "inne",
+        c: "#b91c1c",
+        o: ["4,8", 54],
+      },
+    ],
+  },
 ];

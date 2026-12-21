@@ -83,7 +83,7 @@ const BRANZE: Record<string, Branza> = {
     opisy: ["Od 60 zł", "Od 180 zł", "Od 90 zł"],
     uklad: "luk",
     slowa:
-      /salon|fryz|beauty|kosmet|uroda|paznok|barber|spa\b|makija|brwi|rzęs|rzes|tatua|manicur|pedicur|nails?\b/i,
+      /salon|fryz|beauty|kosmet|uroda|paznok|barber|(?<!car ?)spa\b|makija|brwi|rzęs|rzes|tatua|manicur|pedicur|nails?\b|lash|\bbrow\b/i,
   },
   biuro: {
     etykieta: "Biuro, kancelaria",
@@ -158,7 +158,8 @@ const BRANZE: Record<string, Branza> = {
       ["1 200", "aut rocznie"],
       ["12 mies.", "gwarancji"],
     ],
-    slowa: /warszt|mechan|auto|samoch|opon|wulkan|serwis|lakier|motocyk/i,
+    slowa:
+      /warszt|mechan|auto|samoch|opon|wulkan|(?<!office\s)serwis(?!\s*(komput|laptop|telefon|agd|rtv))|lakier|motocyk/i,
   },
   inne: {
     etykieta: "Inna",
@@ -176,6 +177,234 @@ const BRANZE: Record<string, Branza> = {
 
 /** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
+  {
+    k: "budowa",
+    slowa: /ślusar|slusar|\bzamk|awaryjne otwier/i,
+    z: {
+      foto: "o-slusarz",
+      etykieta: "Ślusarz 24h",
+      haslo: "Otwieramy drzwi w 30 minut, także w nocy",
+      pod: "Cena z dojazdem podana od razu, bez niespodzianek przy drzwiach.",
+      uslugi: ["Otwieranie drzwi", "Wymiana zamków", "Montaż wkładek"],
+      przycisk: "Zadzwoń teraz",
+      zapytanie: ["Tomek", "Zatrzasnąłem drzwi na Mokotowie, ile za otwarcie?"],
+      widget: ["Dojazd", ["teraz 25 min", "w nocy 35 min", "całą dobę"]],
+      opisy: ["Od 150 zł", "Od 120 zł", "Od 90 zł"],
+      liczby: [
+        ["24/7", "całą dobę"],
+        ["30 min", "średni dojazd"],
+        ["4,9", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "budowa",
+    slowa: /\bokn|okien|drzwi|rolet|żaluzj|zaluzj|moskit/i,
+    z: {
+      foto: "o-okna",
+      etykieta: "Okna i drzwi",
+      haslo: "Ciepłe okna z montażem w 4 tygodnie",
+      pod: "Okna PCV i drewniane z ceną z montażem, realizacje z okolicy i darmowy pomiar.",
+      uslugi: ["Okna PCV", "Drzwi zewnętrzne", "Rolety"],
+      przycisk: "Umów pomiar",
+      zapytanie: ["Agnieszka", "Wymiana 6 okien w domu, kiedy pomiar?"],
+      widget: ["Wolne pomiary", ["pon 16:00", "śr 10:00", "sob 9:00"]],
+      opisy: ["Od 950 zł", "Od 3 200 zł", "Od 450 zł"],
+      liczby: [
+        ["2 400+", "okien zamontowanych"],
+        ["0 zł", "pomiar"],
+        ["5 lat", "gwarancji"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /komput|laptop|\bpc\b|telefon[óo]w|smartfon|serwis it|informaty/i,
+    z: {
+      foto: "o-komputer",
+      etykieta: "Serwis komputerowy",
+      haslo: "Naprawa laptopa w 48 godzin",
+      pod: "Cennik napraw, odzyskiwanie danych i zgłoszenie naprawy przez formularz.",
+      uslugi: ["Naprawa laptopów", "Odzyskiwanie danych", "Wymiana ekranu"],
+      przycisk: "Zgłoś naprawę",
+      zapytanie: [
+        "Paweł",
+        "Laptop nie włącza się po zalaniu, da się uratować dane?",
+      ],
+      widget: [
+        "Status naprawy",
+        ["diagnoza 24 h", "naprawa 48 h", "odbiór dziś"],
+      ],
+      opisy: ["Od 120 zł", "Od 300 zł", "Od 250 zł"],
+      liczby: [
+        ["6 000+", "napraw"],
+        ["0 zł", "diagnoza przy naprawie"],
+        ["48 h", "średni czas"],
+      ],
+    },
+  },
+  {
+    k: "auto",
+    slowa: /komis|używan|uzywan|skup aut|skup samoch/i,
+    z: {
+      foto: "o-komis",
+      etykieta: "Komis samochodowy",
+      haslo: "Sprawdzone auta z historią i gwarancją",
+      pod: "Auta na sprzedaż ze zdjęciami i ceną, raty, leasing i skup aut za gotówkę.",
+      uslugi: ["Auta na sprzedaż", "Raty i leasing", "Skup aut"],
+      przycisk: "Umów jazdę próbną",
+      zapytanie: [
+        "Michał",
+        "Golf 2018 z ogłoszenia, mogę przyjechać w sobotę?",
+      ],
+      widget: ["Jazdy próbne", ["dziś 17:00", "pt 12:00", "sob 10:00"]],
+      opisy: ["Od 18 900 zł", "Rata od 590 zł", "Wycena w 1 h"],
+      liczby: [
+        ["40+", "aut na placu"],
+        ["12 mies.", "gwarancji"],
+        ["4,8", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "biuro",
+    slowa: /tłumacz|tlumacz|przysięg|przysieg|translat/i,
+    z: {
+      foto: "o-tlumacz",
+      etykieta: "Biuro tłumaczeń",
+      haslo: "Tłumaczenie przysięgłe w 24 godziny",
+      pod: "Wycena z przesłanego pliku, cennik za stronę i wysyłka tłumaczenia kurierem.",
+      uslugi: [
+        "Tłumaczenia przysięgłe",
+        "Tłumaczenia zwykłe",
+        "Tryb ekspresowy",
+      ],
+      przycisk: "Wyceń tłumaczenie",
+      zapytanie: ["Natalia", "Akt urodzenia na niemiecki, na kiedy i ile?"],
+      widget: [
+        "Termin realizacji",
+        ["ekspres 24 h", "standard 3 dni", "kurier jutro"],
+      ],
+      opisy: ["Od 55 zł/str.", "Od 40 zł/str.", "+50%"],
+      liczby: [
+        ["12", "języków"],
+        ["15 000+", "stron"],
+        ["24 h", "tryb ekspres"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /jubil|złotni|zlotni|biżuter|bizuter|pierścion|obrączk|zegarmistrz/i,
+    z: {
+      foto: "o-jubiler",
+      etykieta: "Jubiler",
+      haslo: "Obrączki na wymiar, wykonane w naszej pracowni",
+      pod: "Obrączki i pierścionki z ceną, biżuteria na zamówienie, naprawa i grawer.",
+      uslugi: ["Obrączki", "Pierścionki zaręczynowe", "Naprawa i grawer"],
+      przycisk: "Umów wizytę",
+      zapytanie: [
+        "Karolina",
+        "Szukamy obrączek na czerwiec, możemy przyjść w sobotę?",
+      ],
+      widget: ["Wolne wizyty", ["czw 17:00", "pt 15:30", "sob 11:00"]],
+      opisy: ["Od 1 900 zł/para", "Od 1 400 zł", "Od 60 zł"],
+      liczby: [
+        ["30 lat", "w zawodzie"],
+        ["Grawer", "gratis"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "uroda",
+    slowa: /rzęs|rzes|lash|\bbrow\b/i,
+    z: {
+      foto: "o-rzesy",
+      etykieta: "Stylistka rzęs",
+      haslo: "Rzęsy, które wyglądają naturalnie przez 3 tygodnie",
+      pod: "Galeria efektów, cennik z czasem zabiegu i zapis online wieczorem.",
+      uslugi: ["Przedłużanie 1:1", "Objętościowe", "Lifting rzęs"],
+      przycisk: "Zapisz się",
+      zapytanie: [
+        "Ola",
+        "Uzupełnienie rzęs po 3 tygodniach, jest coś w piątek?",
+      ],
+      widget: ["Wolne terminy", ["jutro 18:00", "pt 10:30", "sob 9:00"]],
+      opisy: ["Od 160 zł", "Od 200 zł", "Od 140 zł"],
+      liczby: [
+        ["5 000+", "stylizacji"],
+        ["5,0", "ocena Google"],
+        ["Online", "zapis 24/7"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /podolog|stóp|stop[ay]\b|wrastaj/i,
+    z: {
+      foto: "o-podolog",
+      etykieta: "Gabinet podologiczny",
+      haslo: "Wrastający paznokieć bez bólu i bez skalpela",
+      pod: "Problemy stóp z opisem zabiegu, cennik i najbliższe wolne terminy.",
+      uslugi: ["Wrastające paznokcie", "Pękające pięty", "Odciski"],
+      przycisk: "Umów wizytę",
+      zapytanie: [
+        "Halina",
+        "Boli wrastający paznokieć, macie coś w tym tygodniu?",
+      ],
+      widget: ["Wolne terminy", ["jutro 15:00", "czw 9:30", "sob 11:00"]],
+      opisy: ["Od 150 zł", "Od 120 zł", "Od 100 zł"],
+      liczby: [
+        ["7 000+", "zabiegów"],
+        ["Klamry", "bez operacji"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /\bjog[aiy]|\byoga|pilates|medytac/i,
+    z: {
+      foto: "o-joga",
+      etykieta: "Studio jogi",
+      haslo: "Pierwsze zajęcia za darmo, nie musisz być rozciągnięty",
+      pod: "Grafik zajęć z poziomem, karnety i krótki przewodnik dla początkujących.",
+      uslugi: ["Joga dla początkujących", "Vinyasa", "Pilates"],
+      przycisk: "Zapisz się na zajęcia",
+      zapytanie: ["Marta", "Nigdy nie ćwiczyłam jogi, które zajęcia wybrać?"],
+      widget: ["Najbliższe zajęcia", ["dziś 18:30", "śr 7:00", "sob 10:00"]],
+      opisy: ["0 zł pierwsze", "Karnet 8 wejść 280 zł", "Multisport"],
+      liczby: [
+        ["30", "zajęć w tygodniu"],
+        ["6", "nauczycieli"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /dezynsek|deratyz|dezynfek|szkodnik|\bddd\b|pluskw|karaluch/i,
+    z: {
+      foto: "o-dezynsekcja",
+      etykieta: "Dezynsekcja",
+      haslo: "Pluskwy i karaluchy znikają po dwóch wizytach",
+      pod: "Szkodniki z opisem zabiegu, cennik z gwarancją i dyskretny przyjazd w 24 godziny.",
+      uslugi: ["Pluskwy", "Karaluchy i prusaki", "Deratyzacja"],
+      przycisk: "Zamów zabieg",
+      zapytanie: [
+        "Kamil",
+        "Pluskwy w mieszkaniu 50 m², kiedy możecie przyjechać?",
+      ],
+      widget: ["Najbliższy termin", ["jutro 8:00", "jutro 14:00", "pt 9:00"]],
+      opisy: ["Od 450 zł", "Od 350 zł", "Od 300 zł"],
+      liczby: [
+        ["24 h", "przyjazd"],
+        ["Gwarancja", "skuteczności"],
+        ["Auto", "bez logo"],
+      ],
+    },
+  },
   {
     k: "inne",
     slowa: /korepet|matemat|matur|egzamin|tutor/i,
