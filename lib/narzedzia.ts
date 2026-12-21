@@ -495,6 +495,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Koszt założenia działalności 2027",
+    description:
+      "JDG albo spółka z o.o.: rejestracja, ZUS z ulgą na start, księgowa, KSeF, strona i domena. Ile na start, co miesiąc i za pierwszy rok.",
+    href: "/narzedzia/koszt-zalozenia-dzialalnosci",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",

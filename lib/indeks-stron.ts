@@ -613,6 +613,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "ZUS od ulgi na start po duży ZUS, zdrowotna, podatek i koszty firmy miesiąc po miesiącu przez 5 lat, z kwotą na rękę."
   },
   {
+    "url": "/narzedzia/koszt-zalozenia-dzialalnosci",
+    "tytul": "Koszt założenia działalności gospodarczej 2027: kalkulator",
+    "opis": "Ile kosztuje założenie JDG albo spółki z o.o.: rejestracja, ZUS z ulgą na start, księgowa, KSeF, strona i domena. Na start, co miesiąc i za pierwszy rok."
+  },
+  {
     "url": "/sprawdzenie-nip",
     "tytul": "Sprawdzenie NIP w 10 s: status VAT, bez logowania",
     "opis": "NIP sprawdzisz w 10 s, bez logowania: status VAT w wykazie Ministerstwa Finansów i rachunki firmy. Przykład działa jednym kliknięciem."

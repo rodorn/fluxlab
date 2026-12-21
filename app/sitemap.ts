@@ -746,6 +746,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/narzedzia/koszt-zalozenia-dzialalnosci`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/narzedzia/kalkulator-pit`,
       changeFrequency: "monthly" as const,
       priority: 0.9,
