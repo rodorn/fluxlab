@@ -134,6 +134,14 @@ export default function Ksef2027Page() {
             </p>
             <p className="mt-2">
               <Link
+                href="/strefa-wiedzy/program-do-faktur-przed-ksef-2027"
+                className="font-semibold text-accent hover:underline"
+              >
+                Pięć rzeczy do sprawdzenia w programie do faktur
+              </Link>
+            </p>
+            <p className="mt-2">
+              <Link
                 href="/numer-ksef"
                 className="font-semibold text-accent hover:underline"
               >

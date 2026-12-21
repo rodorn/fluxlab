@@ -329,6 +329,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/limit-10-tys-poza-ksef", "Limit 10 tys. zł poza KSeF"),
           s("/strefa-wiedzy/certyfikat-ksef", "Certyfikat KSeF"),
           s("/strefa-wiedzy/upo-w-ksef", "UPO w KSeF"),
+          s("/strefa-wiedzy/program-do-faktur-przed-ksef-2027", "Program do faktur przed KSeF 2027"),
           s("/strefa-wiedzy/ocr-a-ksef", "OCR a KSeF"),
           s("/strefa-wiedzy/faktura-wewnetrzna-ksef", "Faktura wewnętrzna a KSeF"),
           s("/strefa-wiedzy/faktura-vat-rr-ksef", "Faktura VAT RR w KSeF"),

@@ -25,7 +25,7 @@ Zasady dla każdego wpisu:
   (częściowy duplikat stron /strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026, /strefa-wiedzy/ryczalt-czy-liniowy i /strefa-wiedzy/skala-czy-liniowy-jdg, zmień kąt na: sam termin i procedura zmiany formy na 2027, bez porównania form, z linkiem do tych trzech stron)
 - [x] 21.12 | CRM (pominięty, bramka CRM; w poniedziałek temat 28.12 przesunięty na 21.12, szkic cykl/z16-artykul-2026-12-21.txt) | Zamknięcie roku w CRM: porządek w lejku i dane do raportu rocznego w jeden dzień. Link: /automatyzacja-raportowania.
   (bramka CRM 11.11: jeśli 21.12 nadal obowiązuje, pomiń i weź następny temat)
-- [ ] 28.12 | KSeF | Pięć rzeczy do sprawdzenia w programie do faktur przed 1 stycznia 2027 (skrót z listy kontrolnej, nie kopia). Link: /ksef-2027, /strefa-wiedzy/numeracja-faktur-ksef-2027.
+- [x] 28.12 | KSeF | Pięć rzeczy do sprawdzenia w programie do faktur przed 1 stycznia 2027 (skrót z listy kontrolnej, nie kopia). Link: /ksef-2027, /strefa-wiedzy/numeracja-faktur-ksef-2027.
   (strona /ksef-2027 i /strefa-wiedzy/numeracja-faktur-ksef-2027 istnieją; wpis jest skrótem, więc zmień kąt na: pięć rzeczy do sprawdzenia w programie, których nie ma w liście na /ksef-2027, po przeczytaniu obu stron; bez nich weź następny temat)
 - [ ] 04.01 | KSeF | Sankcje KSeF: co obowiązuje od 2027, a co przesunięto (stan projektu ustawy z dnia pisania). Link: /ksef-2027.
 - [ ] 11.01 | raporty | Raport sprzedaży za 2026 z CRM: pięć liczb, które warto policzyć na start roku. Link: /raportowanie-z-pipedrive.

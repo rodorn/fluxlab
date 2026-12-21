@@ -387,6 +387,12 @@ export const categories: Category[] = [
           "Urzędowe poświadczenie odbioru to dowód przyjęcia faktury, nie jej numer.",
       },
       {
+        href: "/strefa-wiedzy/program-do-faktur-przed-ksef-2027",
+        title: "Program do faktur przed KSeF 2027",
+        description:
+          "Pięć rzeczy, które zależą od programu: wersja z KSeF 2.0, logowanie, uprawnienia, dokumenty i UPO.",
+      },
+      {
         href: "/strefa-wiedzy/certyfikat-ksef",
         title: "Certyfikat KSeF",
         description:

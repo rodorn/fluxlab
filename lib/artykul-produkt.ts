@@ -27,6 +27,7 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
   "proforma-ksef": KSEF_WYSTAW,
   "samofakturowanie-ksef": KSEF_WYSTAW,
   "upo-w-ksef": KSEF_WYSTAW,
+  "program-do-faktur-przed-ksef-2027": KSEF_WYSTAW,
   "zalacznik-do-faktury-ksef": KSEF_WYSTAW,
   "zaw-fa-ksef": KSEF_WYSTAW,
   "limit-10-tys-poza-ksef": KSEF_WYSTAW,
