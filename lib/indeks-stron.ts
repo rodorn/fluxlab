@@ -378,6 +378,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona firmy DDD: dezynsekcja, deratyzacja, pluskwy i karaluchy, cennik, szybki termin i umowy dla firm. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-wedding-plannera",
+    "tytul": "Strona internetowa dla wedding plannera od 1 050 zł netto w 2 dni",
+    "opis": "Strona wedding plannera: pakiety organizacji ślubu z ceną, realizacje wesel, opinie par i formularz z datą ślubu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-dj",
+    "tytul": "Strona internetowa dla DJ od 1 050 zł netto w 2 dni",
+    "opis": "Strona DJ i wodzireja: oprawa muzyczna wesel i imprez, nagrania z sal, pakiety z ceną i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-biura-podrozy",
+    "tytul": "Strona internetowa dla biura podróży od 1 050 zł netto w 2 dni",
+    "opis": "Strona biura podróży: wycieczki z terminami i ceną, wyjazdy dla grup i szkół, zapytanie o ofertę i licencja organizatora. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-ochroniarskiej",
+    "tytul": "Strona internetowa dla firmy ochroniarskiej od 1 050 zł w 2 dni",
+    "opis": "Strona agencji ochrony: ochrona fizyczna, monitoring i alarmy, ochrona imprez, koncesja MSWiA i zapytanie o wycenę. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-osteopaty",
+    "tytul": "Strona internetowa dla osteopaty od 1 050 zł netto w 2 dni",
+    "opis": "Strona osteopaty: z czym przyjść, jak wygląda wizyta, osteopatia niemowląt, cennik i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-serwisu-agd",
+    "tytul": "Strona internetowa dla serwisu AGD od 1 050 zł netto w 2 dni",
+    "opis": "Strona serwisu AGD: naprawa pralek, lodówek i zmywarek u klienta, cennik z dojazdem, marki i zgłoszenie usterki online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-kamerzysty",
+    "tytul": "Strona internetowa dla kamerzysty od 1 050 zł netto w 2 dni",
+    "opis": "Strona kamerzysty: filmy ślubne i reklamowe, showreel, pakiety z ceną, dron i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-zlobka",
+    "tytul": "Strona internetowa dla żłobka od 1 050 zł netto w 2 dni",
+    "opis": "Strona żłobka: plan dnia, opiekunki, czesne z dofinansowaniem, jadłospis, zdjęcia sal i zapisy na wolne miejsca. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-hotelu-dla-psow",
+    "tytul": "Strona internetowa dla hotelu dla psów od 1 050 zł netto w 2 dni",
+    "opis": "Strona hotelu dla psów: kojce i wybieg, cennik za dobę, zdjęcia pobytów, wymagane szczepienia i rezerwacja terminu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-escape-roomu",
+    "tytul": "Strona internetowa dla escape roomu od 1 050 zł netto w 2 dni",
+    "opis": "Strona escape roomu: pokoje z poziomem trudności, cennik za grupę, rezerwacja terminu online, urodziny i integracje firmowe. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-warszawa",
     "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."

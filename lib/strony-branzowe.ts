@@ -3776,4 +3776,482 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
     ],
   },
+  {
+    slug: "wedding-plannera",
+    dla: "wedding plannera",
+    krotko: "Wedding planner",
+    tytul: "Strona internetowa dla wedding plannera od 1 050 zł netto w 2 dni",
+    opis: "Strona wedding plannera: pakiety organizacji ślubu z ceną, realizacje wesel, opinie par i formularz z datą ślubu. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Para szuka wedding plannera rok przed ślubem i porównuje kilka osób. Wybiera tę, której wesela jej się podobają i która jasno mówi, co robi i ile to kosztuje.",
+    musi: [
+      [
+        "Pakiety z ceną",
+        "Koordynacja w dniu ślubu, organizacja częściowa i pełna. Co zawiera każdy pakiet.",
+      ],
+      [
+        "Realizacje",
+        "Zdjęcia wesel z miejscem i stylem: rustykalne, glamour, w plenerze.",
+      ],
+      [
+        "Opinie par",
+        "Krótkie historie z imionami i datą ślubu. Para czyta je przed rozmową.",
+      ],
+      [
+        "Formularz z datą",
+        "Data, liczba gości, region. Od razu wiesz, czy termin jest wolny.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy wedding planner potrzebuje strony, skoro ma Instagram?",
+        a: "Instagram pokazuje zdjęcia, ale para szuka w Google „wedding planner” z nazwą miasta. Strona z pakietami i opiniami zamienia to szukanie w rozmowę.",
+      },
+      {
+        q: "Czy mogę pokazać ceny, skoro każde wesele jest inne?",
+        a: "Tak, jako ceny od dla każdego pakietu. Para wie, czy mieści się w budżecie, a szczegóły ustalacie na spotkaniu.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Wedding Planner Anna Nowak",
+        k: "inne",
+        c: "#be185d",
+        o: ["5,0", 87],
+      },
+      { n: "Śluby z Klasą Kowalska", k: "inne", c: "#a16207", o: ["5,0", 64] },
+      { n: "Wedding Story Mazur", k: "inne", c: "#7c3aed", o: ["4,9", 54] },
+      {
+        n: "Konsultantka Ślubna Wiśniewska",
+        k: "inne",
+        c: "#0f766e",
+        o: ["5,0", 41],
+      },
+    ],
+  },
+  {
+    slug: "dj",
+    dla: "DJ",
+    krotko: "DJ",
+    tytul: "Strona internetowa dla DJ od 1 050 zł netto w 2 dni",
+    opis: "Strona DJ i wodzireja: oprawa muzyczna wesel i imprez, nagrania z sal, pakiety z ceną i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Para wybiera DJ-a po tym, jak brzmi i jak prowadzi zabawę. Chce zobaczyć nagranie z wesela, poznać cenę i od razu sprawdzić, czy sobota w czerwcu jest wolna.",
+    musi: [
+      [
+        "Nagrania z imprez",
+        "Krótkie filmy z sal: pierwszy taniec, oczepiny, parkiet o północy.",
+      ],
+      [
+        "Pakiety z ceną",
+        "Wesele, osiemnastka, impreza firmowa. Co w cenie: nagłośnienie, światło, ciężki dym.",
+      ],
+      [
+        "Sprawdzenie daty",
+        "Formularz z datą i miejscem. Wolne terminy w sezonie znikają najszybciej.",
+      ],
+      ["Opinie i sale", "Sale, w których grałeś, i opinie par z datą wesela."],
+    ],
+    faq: [
+      {
+        q: "Czy DJ potrzebuje strony, skoro ma profil na portalu ślubnym?",
+        a: "Na portalu stoisz obok konkurencji. Własna strona z nagraniami i ceną to miejsce, do którego kierujesz pary z polecenia i z Google.",
+      },
+      {
+        q: "Czy mogę mieć na stronie playlistę do wyboru?",
+        a: "Tak. Para zaznacza utwory, które chce usłyszeć, i wysyła listę razem z zapytaniem. Wyceniamy to jako dodatek.",
+      },
+    ],
+    przyklady: [
+      { n: "DJ Marek Nowak", k: "inne", c: "#7c3aed", o: ["5,0", 143] },
+      { n: "Wodzirej i DJ Kowalski", k: "inne", c: "#b91c1c", o: ["4,9", 96] },
+      { n: "Oprawa Muzyczna Mazur", k: "inne", c: "#1d4ed8", o: ["5,0", 71] },
+      { n: "DJ Tomasz Party", k: "inne", c: "#be185d", o: ["4,9", 54] },
+    ],
+  },
+  {
+    slug: "biura-podrozy",
+    dla: "biura podróży",
+    krotko: "Biuro podróży",
+    tytul: "Strona internetowa dla biura podróży od 1 050 zł netto w 2 dni",
+    opis: "Strona biura podróży: wycieczki z terminami i ceną, wyjazdy dla grup i szkół, zapytanie o ofertę i licencja organizatora. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient porównuje biuro podróży z dużymi portalami. Wygrywasz tym, czego one nie mają: własnymi wycieczkami, opieką pilota, wyjazdami dla grup i rozmową z człowiekiem.",
+    musi: [
+      [
+        "Wycieczki z terminami",
+        "Kierunek, termin, cena za osobę i co w cenie. Lista, którą sam aktualizujesz.",
+      ],
+      [
+        "Wyjazdy dla grup",
+        "Szkoły, firmy, parafie, kluby seniora. Formularz z liczbą osób i terminem.",
+      ],
+      [
+        "Bezpieczeństwo",
+        "Wpis do rejestru organizatorów turystyki, gwarancja, ubezpieczenie.",
+      ],
+      [
+        "Zapytanie o ofertę",
+        "Klient opisuje wymarzony wyjazd, a Ty odpisujesz z propozycją.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być wyszukiwarka wycieczek?",
+        a: "Prostą listę wycieczek z filtrami robimy w cenie strony. Integrację z systemem rezerwacyjnym wyceniamy osobno.",
+      },
+      {
+        q: "Czy biuro podróży wygra w Google z dużymi portalami?",
+        a: "Na ogólne frazy trudno. Na wyjazdy dla grup, szkoły i Twoje miasto tak, bo tam duże portale nie mają oferty.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Biuro Podróży Słoneczne",
+        k: "biuro",
+        c: "#0369a1",
+        o: ["4,8", 176],
+      },
+      { n: "Travel Nowak", k: "biuro", c: "#0f766e", o: ["4,9", 96] },
+      {
+        n: "Wycieczki Szkolne Mazur",
+        k: "biuro",
+        c: "#b45309",
+        o: ["4,9", 71],
+      },
+      {
+        n: "Biuro Turystyczne Kowalski",
+        k: "biuro",
+        c: "#1d4ed8",
+        o: ["4,8", 54],
+      },
+    ],
+  },
+  {
+    slug: "firmy-ochroniarskiej",
+    dla: "firmy ochroniarskiej",
+    krotko: "Ochrona",
+    tytul: "Strona internetowa dla firmy ochroniarskiej od 1 050 zł w 2 dni",
+    opis: "Strona agencji ochrony: ochrona fizyczna, monitoring i alarmy, ochrona imprez, koncesja MSWiA i zapytanie o wycenę. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Firmę ochroniarską wybiera zarządca, właściciel sklepu albo organizator imprezy. Sprawdza koncesję, doświadczenie i czas reakcji. Strona ma to pokazać, zanim zadzwoni do konkurencji.",
+    musi: [
+      [
+        "Usługi",
+        "Ochrona fizyczna, monitoring, systemy alarmowe, ochrona imprez, konwój.",
+      ],
+      [
+        "Koncesja i ubezpieczenie",
+        "Numer koncesji MSWiA, polisa OC, licencje pracowników.",
+      ],
+      ["Czas reakcji", "Obszar działania i czas dojazdu grupy interwencyjnej."],
+      [
+        "Zapytanie o wycenę",
+        "Obiekt, godziny, liczba posterunków. Wyceniasz bez wizyty.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy firma ochroniarska potrzebuje strony, skoro klientów zdobywa w przetargach?",
+        a: "Tak. Zamawiający sprawdza firmę w Google przed podpisaniem umowy. Strona z koncesją i referencjami buduje zaufanie, a do tego zbiera mniejsze zlecenia.",
+      },
+      {
+        q: "Czy mogę pokazać klientów?",
+        a: "Tak, za ich zgodą: logotypy, referencje albo rodzaje obiektów bez nazw.",
+      },
+    ],
+    przyklady: [
+      { n: "Agencja Ochrony Tarcza", k: "inne", c: "#334155", o: ["4,8", 87] },
+      {
+        n: "Ochrona Kowalski Security",
+        k: "inne",
+        c: "#1d4ed8",
+        o: ["4,7", 64],
+      },
+      {
+        n: "Monitoring i Ochrona Mazur",
+        k: "inne",
+        c: "#b91c1c",
+        o: ["4,8", 54],
+      },
+      { n: "Grupa Ochrony Nowak", k: "inne", c: "#0f766e", o: ["4,8", 41] },
+    ],
+  },
+  {
+    slug: "osteopaty",
+    dla: "osteopaty",
+    krotko: "Osteopata",
+    tytul: "Strona internetowa dla osteopaty od 1 050 zł netto w 2 dni",
+    opis: "Strona osteopaty: z czym przyjść, jak wygląda wizyta, osteopatia niemowląt, cennik i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Wielu pacjentów nie wie, czym osteopata różni się od fizjoterapeuty. Strona ma wyjaśnić to prosto, pokazać, z czym przyjść, i dać wolny termin.",
+    musi: [
+      [
+        "Z czym przyjść",
+        "Ból kręgosłupa, głowy, stawu, napięcia po ciąży, kolki niemowląt.",
+      ],
+      [
+        "Jak wygląda wizyta",
+        "Wywiad, badanie, terapia. Ile trwa i ile wizyt zwykle trzeba.",
+      ],
+      ["Cennik", "Pierwsza wizyta, kolejna, osteopatia dziecięca."],
+      [
+        "Zapis online",
+        "Wolne terminy w kalendarzu. Pacjent zapisuje się wieczorem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona pomoże wytłumaczyć, czym jest osteopatia?",
+        a: "Tak. Krótki opis z przykładami dolegliwości działa lepiej niż definicja. Pacjent rozpoznaje swój problem i się zapisuje.",
+      },
+      {
+        q: "Czy mogę mieć stronę, jeśli przyjmuję w dwóch gabinetach?",
+        a: "Tak. Każdy gabinet dostaje adres, mapę i swoje godziny.",
+      },
+    ],
+    przyklady: [
+      { n: "Osteopata Kowalski", k: "zdrowie", c: "#0f766e", o: ["5,0", 132] },
+      {
+        n: "Gabinet Osteopatii Nowak",
+        k: "zdrowie",
+        c: "#0369a1",
+        o: ["4,9", 87],
+      },
+      { n: "Osteopatia Mazur", k: "zdrowie", c: "#15803d", o: ["5,0", 64] },
+      {
+        n: "Terapia Manualna Wiśniewska",
+        k: "zdrowie",
+        c: "#7c3aed",
+        o: ["4,9", 54],
+      },
+    ],
+  },
+  {
+    slug: "serwisu-agd",
+    dla: "serwisu AGD",
+    krotko: "Serwis AGD",
+    tytul: "Strona internetowa dla serwisu AGD od 1 050 zł netto w 2 dni",
+    opis: "Strona serwisu AGD: naprawa pralek, lodówek i zmywarek u klienta, cennik z dojazdem, marki i zgłoszenie usterki online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kiedy pralka przestaje wirować, klient szuka serwisu w telefonie i dzwoni do pierwszego, który poda cenę dojazdu i termin. Strona ma być tym pierwszym.",
+    musi: [
+      ["Cennik z dojazdem", "Dojazd i diagnoza, typowe naprawy z ceną od."],
+      [
+        "Sprzęt i marki",
+        "Pralki, lodówki, zmywarki, piekarniki, płyty. Marki, które naprawiasz.",
+      ],
+      [
+        "Zgłoszenie usterki",
+        "Formularz z modelem, objawem i zdjęciem tabliczki znamionowej.",
+      ],
+      [
+        "Obszar dojazdu",
+        "Miasta i dzielnice, w które dojeżdżasz, i najbliższy termin.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy klient może zgłosić usterkę przez stronę?",
+        a: "Tak. Formularz z modelem i opisem jest w cenie. Zgłoszenie trafia od razu na Twój telefon.",
+      },
+      {
+        q: "Czy strona przyda się, skoro mam umowę z producentem?",
+        a: "Tak. Klienci po gwarancji szukają serwisu w Google. Strona z cennikiem łapie te zlecenia.",
+      },
+    ],
+    przyklady: [
+      { n: "Serwis AGD Nowak", k: "inne", c: "#1d4ed8", o: ["4,8", 187] },
+      {
+        n: "Naprawa Pralek Kowalski",
+        k: "inne",
+        c: "#0f766e",
+        o: ["4,9", 121],
+      },
+      { n: "Serwis AGD i RTV Mazur", k: "inne", c: "#334155", o: ["4,8", 87] },
+      {
+        n: "Naprawa Lodówek Wiśniewski",
+        k: "inne",
+        c: "#0369a1",
+        o: ["4,8", 64],
+      },
+    ],
+  },
+  {
+    slug: "kamerzysty",
+    dla: "kamerzysty",
+    krotko: "Kamerzysta",
+    tytul: "Strona internetowa dla kamerzysty od 1 050 zł netto w 2 dni",
+    opis: "Strona kamerzysty: filmy ślubne i reklamowe, showreel, pakiety z ceną, dron i sprawdzenie wolnej daty. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kamerzystę wybiera się po filmach. Para albo firma chce zobaczyć showreel, poznać pakiety i sprawdzić, czy termin jest wolny. Strona ma to zrobić bez czekania na odpowiedź.",
+    musi: [
+      [
+        "Showreel",
+        "Najlepsze ujęcia na pierwszym ekranie. Film, który odtwarza się od razu.",
+      ],
+      [
+        "Pakiety z ceną",
+        "Film ślubny, teledysk, reklama, wydarzenie firmowe. Co w cenie i czas montażu.",
+      ],
+      ["Dron i sprzęt", "Ujęcia z drona z uprawnieniami, kamery, dźwięk."],
+      [
+        "Wolna data",
+        "Formularz z datą i miejscem. Sezon ślubny rezerwuje się rok wcześniej.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona nie spowolni się przez filmy?",
+        a: "Nie. Filmy ładujemy z YouTube albo Vimeo dopiero po kliknięciu, a na początku pokazujemy lekki podgląd.",
+      },
+      {
+        q: "Czy mogę mieć osobne strony dla ślubów i dla firm?",
+        a: "Tak. To dwie różne grupy klientów i dobrze, żeby każda trafiała na swoją podstronę.",
+      },
+    ],
+    przyklady: [
+      { n: "Kamerzysta Nowak", k: "inne", c: "#334155", o: ["5,0", 96] },
+      { n: "Filmowanie Ślubów Mazur", k: "inne", c: "#be185d", o: ["5,0", 71] },
+      { n: "Video Studio Kowalski", k: "inne", c: "#1d4ed8", o: ["4,9", 64] },
+      {
+        n: "Wideofilmowanie Wiśniewski",
+        k: "inne",
+        c: "#b45309",
+        o: ["4,9", 54],
+      },
+    ],
+  },
+  {
+    slug: "zlobka",
+    dla: "żłobka",
+    krotko: "Żłobek",
+    tytul: "Strona internetowa dla żłobka od 1 050 zł netto w 2 dni",
+    opis: "Strona żłobka: plan dnia, opiekunki, czesne z dofinansowaniem, jadłospis, zdjęcia sal i zapisy na wolne miejsca. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Rodzice szukają żłobka kilka miesięcy przed powrotem do pracy. Chcą zobaczyć sale, poznać opiekunki, policzyć czesne po dofinansowaniu i zapisać dziecko na wolne miejsce.",
+    musi: [
+      [
+        "Czesne i dofinansowanie",
+        "Opłata miesięczna, wyżywienie i ile zostaje po dofinansowaniu.",
+      ],
+      ["Plan dnia", "Godziny posiłków, drzemki, zabawy i spaceru."],
+      [
+        "Opiekunki",
+        "Zdjęcia, kwalifikacje i doświadczenie. Rodzic wie, komu zostawia dziecko.",
+      ],
+      [
+        "Zapisy",
+        "Formularz z datą urodzenia i datą rozpoczęcia. Lista wolnych miejsc.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być jadłospis?",
+        a: "Tak. Jadłospis na tydzień dodajesz sam, bez programisty.",
+      },
+      {
+        q: "Czy strona żłobka musi spełniać jakieś wymogi?",
+        a: "Żłobek niepubliczny podaje na stronie dane z rejestru i regulamin. Przygotujemy dla nich miejsce.",
+      },
+    ],
+    przyklady: [
+      { n: "Żłobek Pod Chmurką", k: "inne", c: "#0369a1", o: ["5,0", 64] },
+      { n: "Klub Malucha Słonko", k: "inne", c: "#b45309", o: ["4,9", 54] },
+      { n: "Żłobek Kowalska", k: "inne", c: "#15803d", o: ["5,0", 41] },
+      {
+        n: "Niepubliczny Żłobek Misie",
+        k: "inne",
+        c: "#be185d",
+        o: ["4,9", 36],
+      },
+    ],
+  },
+  {
+    slug: "hotelu-dla-psow",
+    dla: "hotelu dla psów",
+    krotko: "Hotel dla psów",
+    tytul: "Strona internetowa dla hotelu dla psów od 1 050 zł netto w 2 dni",
+    opis: "Strona hotelu dla psów: kojce i wybieg, cennik za dobę, zdjęcia pobytów, wymagane szczepienia i rezerwacja terminu. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Właściciel psa przed urlopem szuka miejsca, w którym pies będzie bezpieczny. Chce zobaczyć warunki, poznać cenę za dobę i zarezerwować termin, zanim zabraknie miejsc.",
+    musi: [
+      [
+        "Warunki",
+        "Kojce, wybieg, ogrzewanie, opieka całodobowa. Zdjęcia zamiast obietnic.",
+      ],
+      [
+        "Cennik za dobę",
+        "Mały, średni, duży pies, karma, spacery, zniżka dla drugiego psa.",
+      ],
+      [
+        "Wymagania",
+        "Szczepienia, odrobaczenie, co zabrać. Mniej pytań przez telefon.",
+      ],
+      [
+        "Rezerwacja",
+        "Daty przyjazdu i wyjazdu, rasa i wiek psa. Terminy wakacyjne znikają szybko.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy właściciel może dostać zdjęcia psa w czasie pobytu?",
+        a: "Tak. Na stronie opisujemy, jak wysyłasz zdjęcia i filmy. To jeden z głównych powodów, dla których wybiera się konkretny hotel.",
+      },
+      {
+        q: "Czy strona przyda się, skoro wakacje mam zajęte?",
+        a: "Tak. Strona zbiera rezerwacje na ferie, święta i weekendy, a także stałych klientów na cały rok.",
+      },
+    ],
+    przyklady: [
+      { n: "Hotel dla Psów Azor", k: "inne", c: "#15803d", o: ["5,0", 96] },
+      { n: "Psi Hotel Łapa", k: "inne", c: "#b45309", o: ["4,9", 71] },
+      {
+        n: "Pensjonat dla Zwierząt Kowalska",
+        k: "inne",
+        c: "#0f766e",
+        o: ["5,0", 54],
+      },
+      {
+        n: "Psiakowo Opieka nad Psami",
+        k: "inne",
+        c: "#7c3aed",
+        o: ["4,9", 41],
+      },
+    ],
+  },
+  {
+    slug: "escape-roomu",
+    dla: "escape roomu",
+    krotko: "Escape room",
+    tytul: "Strona internetowa dla escape roomu od 1 050 zł netto w 2 dni",
+    opis: "Strona escape roomu: pokoje z poziomem trudności, cennik za grupę, rezerwacja terminu online, urodziny i integracje firmowe. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Grupa znajomych wybiera escape room wieczorem w telefonie. Porównuje fabuły, poziom trudności i cenę, a potem rezerwuje termin bez dzwonienia. Strona ma przejść tę drogę w minutę.",
+    musi: [
+      [
+        "Pokoje",
+        "Fabuła, poziom trudności, liczba graczy, czas gry. Zdjęcie bez zdradzania zagadek.",
+      ],
+      ["Cennik za grupę", "Cena dla 2, 4 i 6 osób, weekend i dni robocze."],
+      ["Rezerwacja online", "Kalendarz wolnych godzin przy każdym pokoju."],
+      ["Urodziny i firmy", "Pakiety z tortem, integracje firmowe, faktura."],
+    ],
+    faq: [
+      {
+        q: "Czy mogę podpiąć system rezerwacji, którego już używam?",
+        a: "Tak. Osadzamy kalendarz z Twojego systemu, żeby rezerwacje nie dublowały się.",
+      },
+      {
+        q: "Czy strona pomoże zdobyć grupy firmowe?",
+        a: "Tak. Osobna podstrona z ofertą dla firm łapie wyszukiwania „integracja firmowa” z nazwą miasta.",
+      },
+    ],
+    przyklady: [
+      { n: "Escape Room Zagadka", k: "inne", c: "#7c3aed", o: ["4,9", 213] },
+      { n: "Escape Room Klucz", k: "inne", c: "#b45309", o: ["4,8", 143] },
+      { n: "Pokój Zagadek Labirynt", k: "inne", c: "#b91c1c", o: ["4,9", 96] },
+      { n: "Escape Room Tajemnica", k: "inne", c: "#334155", o: ["4,8", 71] },
+    ],
+  },
 ];

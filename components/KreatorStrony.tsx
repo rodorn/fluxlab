@@ -178,6 +178,237 @@ const BRANZE: Record<string, Branza> = {
 /** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   {
+    k: "inne",
+    slowa: /kamerzyst|filmowan|wideofilm|video|wideo|teledysk/i,
+    z: {
+      foto: "o-kamerzysta",
+      etykieta: "Kamerzysta",
+      haslo: "Film, do którego wracacie co rocznicę",
+      pod: "Showreel na pierwszym ekranie, pakiety z ceną, ujęcia z drona i wolne daty.",
+      uslugi: ["Film ślubny", "Film reklamowy", "Ujęcia z drona"],
+      przycisk: "Sprawdź datę",
+      zapytanie: ["Julia", "Ślub 14 czerwca pod Krakowem, jest jeszcze wolne?"],
+      widget: ["Wolne daty 2027", ["12 czerwca", "3 lipca", "28 sierpnia"]],
+      opisy: ["Od 3 900 zł", "Od 2 500 zł", "Od 600 zł"],
+      liczby: [
+        ["180+", "filmów"],
+        ["Dron", "z uprawnieniami"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa:
+      /^(?!.*(foto|film|video|wideo)).*(wedding|ślubn|slubn|śluby\b|sluby\b|organizac\w* (ślub|slub|wesel))/i,
+    z: {
+      foto: "o-wedding",
+      etykieta: "Wedding planner",
+      haslo: "Wy cieszycie się dniem ślubu, my pilnujemy reszty",
+      pod: "Pakiety organizacji z ceną, realizacje wesel i formularz z datą ślubu.",
+      uslugi: ["Pełna organizacja", "Koordynacja w dniu ślubu", "Dekoracje"],
+      przycisk: "Sprawdź termin",
+      zapytanie: [
+        "Kasia",
+        "Ślub we wrześniu 2027, 120 gości, macie wolny termin?",
+      ],
+      widget: [
+        "Wolne terminy 2027",
+        ["5 czerwca", "21 sierpnia", "11 września"],
+      ],
+      opisy: ["Od 9 000 zł", "Od 3 500 zł", "Od 2 000 zł"],
+      liczby: [
+        ["150+", "wesel"],
+        ["1 osoba", "kontakt do końca"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /\bdj\b|didżej|didzej|wodzirej|oprawa muzycz/i,
+    z: {
+      foto: "o-dj",
+      etykieta: "DJ i wodzirej",
+      haslo: "Parkiet pełny od pierwszego tańca do rana",
+      pod: "Nagrania z sal, pakiety z ceną i sprawdzenie, czy Wasza data jest wolna.",
+      uslugi: ["Wesela", "Osiemnastki", "Imprezy firmowe"],
+      przycisk: "Sprawdź datę",
+      zapytanie: ["Bartek", "Wesele 19 czerwca w Dworku pod Lipami, gracie?"],
+      widget: ["Wolne soboty", ["12 czerwca", "10 lipca", "4 września"]],
+      opisy: ["Od 3 500 zł", "Od 1 800 zł", "Od 2 500 zł"],
+      liczby: [
+        ["400+", "imprez"],
+        ["Światło", "i ciężki dym"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "biuro",
+    slowa: /podróż|podroz|wycieczk|\btravel|(?<!agro)turystycz|wczas|\btour/i,
+    z: {
+      foto: "o-podroze",
+      etykieta: "Biuro podróży",
+      haslo: "Wyjazd zaplanowany przez ludzi, a nie przez algorytm",
+      pod: "Wycieczki z terminem i ceną, wyjazdy dla grup i szkół, licencja organizatora.",
+      uslugi: ["Wycieczki objazdowe", "Wyjazdy dla grup", "Wycieczki szkolne"],
+      przycisk: "Zapytaj o wyjazd",
+      zapytanie: [
+        "Renata",
+        "Wycieczka dla 40 seniorów do Włoch w maju, ile za osobę?",
+      ],
+      widget: [
+        "Najbliższe wyjazdy",
+        ["Rzym 12.04", "Chorwacja 20.06", "Bałkany 5.07"],
+      ],
+      opisy: ["Od 2 490 zł", "Wycena w 24 h", "Od 890 zł"],
+      liczby: [
+        ["20 lat", "na rynku"],
+        ["Gwarancja", "w rejestrze"],
+        ["4,8", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /ochron|security|monitoring|\balarm|konwoj|konwój/i,
+    z: {
+      foto: "o-ochrona",
+      etykieta: "Agencja ochrony",
+      haslo: "Grupa interwencyjna na miejscu w 10 minut",
+      pod: "Ochrona fizyczna, monitoring i alarmy, koncesja MSWiA i wycena bez wizyty.",
+      uslugi: ["Ochrona fizyczna", "Monitoring", "Ochrona imprez"],
+      przycisk: "Poproś o wycenę",
+      zapytanie: [
+        "Robert",
+        "Ochrona magazynu nocą, 2 posterunki, ile miesięcznie?",
+      ],
+      widget: [
+        "Czas reakcji",
+        ["centrum 8 min", "przedmieścia 12 min", "24/7"],
+      ],
+      opisy: ["Od 28 zł/h", "Od 99 zł/mies.", "Wycena w 24 h"],
+      liczby: [
+        ["Koncesja", "MSWiA"],
+        ["120", "obiektów"],
+        ["10 min", "reakcja"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /osteopat|terapi\w* manualn|chiroprakt/i,
+    z: {
+      foto: "o-osteopata",
+      etykieta: "Osteopata",
+      haslo: "Ból kręgosłupa, z którym nie musisz żyć",
+      pod: "Z czym przyjść, jak wygląda wizyta, cennik i wolne terminy online.",
+      uslugi: ["Ból kręgosłupa", "Bóle głowy", "Osteopatia niemowląt"],
+      przycisk: "Umów wizytę",
+      zapytanie: [
+        "Piotr",
+        "Od tygodnia boli mnie odcinek lędźwiowy, macie coś szybko?",
+      ],
+      widget: ["Wolne terminy", ["jutro 8:30", "czw 17:00", "pt 12:00"]],
+      opisy: ["Od 250 zł", "Od 220 zł", "Od 200 zł"],
+      liczby: [
+        ["6 000+", "wizyt"],
+        ["60 min", "pierwsza wizyta"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa:
+      /\bagd\b|\brtv\b|pralk|pralek|lodówk|lodowk|lodówek|lodowek|zmywar|piekarnik/i,
+    z: {
+      foto: "o-agd",
+      etykieta: "Serwis AGD",
+      haslo: "Pralka naprawiona u Ciebie w domu, nawet jutro",
+      pod: "Cennik z dojazdem, marki, które naprawiamy, i zgłoszenie usterki online.",
+      uslugi: ["Pralki", "Lodówki", "Zmywarki"],
+      przycisk: "Zgłoś usterkę",
+      zapytanie: [
+        "Iwona",
+        "Pralka Bosch nie odpompowuje wody, kiedy możecie przyjechać?",
+      ],
+      widget: ["Najbliższy dojazd", ["jutro 9:00", "jutro 15:00", "śr 11:00"]],
+      opisy: ["Od 150 zł", "Od 180 zł", "Od 160 zł"],
+      liczby: [
+        ["9 000+", "napraw"],
+        ["Dojazd", "+ diagnoza 99 zł"],
+        ["4,8", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /żłob|zlob|klub malucha/i,
+    z: {
+      foto: "o-zlobek",
+      etykieta: "Żłobek",
+      haslo: "Spokojny start dziecka i spokojny powrót do pracy",
+      pod: "Czesne po dofinansowaniu, plan dnia, opiekunki i zapisy na wolne miejsca.",
+      uslugi: ["Opieka 7:00–17:00", "Własna kuchnia", "Zajęcia sensoryczne"],
+      przycisk: "Zapisz dziecko",
+      zapytanie: ["Ania", "Synek ma 14 miesięcy, jest miejsce od marca?"],
+      widget: ["Wolne miejsca", ["od lutego 2", "od marca 3", "od września 8"]],
+      opisy: ["1 900 zł/mies.", "Wyżywienie 15 zł/dzień", "W cenie"],
+      liczby: [
+        ["5", "opiekunek"],
+        ["1:5", "opiekunka na dzieci"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa:
+      /hotel dla ps|psi hotel|dla zwierz|psiakowo|opieka nad ps|pet ?hotel|hotelik dla/i,
+    z: {
+      foto: "o-hotelpsy",
+      etykieta: "Hotel dla psów",
+      haslo: "Pies na wakacjach, kiedy Ty jesteś na urlopie",
+      pod: "Kojce i wybieg na zdjęciach, cennik za dobę, wymagania i rezerwacja terminu.",
+      uslugi: [
+        "Pobyt z wybiegiem",
+        "Spacery indywidualne",
+        "Zdjęcia codziennie",
+      ],
+      przycisk: "Zarezerwuj pobyt",
+      zapytanie: ["Kuba", "Labrador, 10 dni w lipcu, jest jeszcze miejsce?"],
+      widget: ["Wolne miejsca", ["ferie 4", "lipiec 2", "sierpień 3"]],
+      opisy: ["Od 60 zł/doba", "Od 20 zł", "Gratis"],
+      liczby: [
+        ["3 000+", "psich gości"],
+        ["1 ha", "wybiegu"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /escape|pokój zagad|pokoj zagad|zagadek/i,
+    z: {
+      foto: "o-escape",
+      etykieta: "Escape room",
+      haslo: "60 minut, zamknięte drzwi i zagadka do rozwiązania",
+      pod: "Pokoje z poziomem trudności, cennik za grupę i rezerwacja godziny online.",
+      uslugi: ["Laboratorium", "Klątwa faraona", "Napad na bank"],
+      przycisk: "Zarezerwuj pokój",
+      zapytanie: ["Szymon", "Urodziny, 6 osób, sobota wieczorem, coś wolnego?"],
+      widget: ["Wolne godziny", ["dziś 19:30", "sob 18:00", "sob 21:00"]],
+      opisy: ["Od 160 zł/grupa", "Od 180 zł/grupa", "Od 200 zł/grupa"],
+      liczby: [
+        ["3", "pokoje"],
+        ["25 000+", "graczy"],
+        ["4,9", "ocena Google"],
+      ],
+    },
+  },
+  {
     k: "budowa",
     slowa: /ślusar|slusar|\bzamk|awaryjne otwier/i,
     z: {
