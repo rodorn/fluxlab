@@ -37,6 +37,20 @@ const BRANZE: Record<string, Branza> = {
     slowa:
       /fizjo|gabinet|dent|stomat|lekarz|klinik|przychodni|psycholog|rehab|zdrow|medy|ortod|weteryn/i,
   },
+  ogrod: {
+    etykieta: "Ogrody",
+    haslo: "Ogród, który cieszy od pierwszej wiosny",
+    pod: "Projekt, zakładanie i pielęgnacja. Wycena po zdjęciach działki w 48 godzin.",
+    uslugi: ["Projekt ogrodu", "Trawnik z rolki", "Nawadnianie"],
+    przycisk: "Wyceń ogród",
+    kolor: "#4d7c0f",
+    zapytanie: ["Joanna", "Działka 600 m², chcemy trawnik i żywopłot. Ile?"],
+    widget: ["Wizyta na działce", ["pon 9:00", "śr 15:00", "sob 10:00"]],
+    opisy: ["Od 900\u00a0zł", "Od 30\u00a0zł/m²", "Od 3\u00a0500\u00a0zł"],
+    uklad: "luk",
+    slowa:
+      /ogród|ogrod|zieleń|zielen|trawnik|sad\b|kwiat|florys|szkółk|szkolk|arborys|drzew/i,
+  },
   budowa: {
     etykieta: "Remonty",
     haslo: "Remont z terminem i ceną z góry",
@@ -54,7 +68,7 @@ const BRANZE: Record<string, Branza> = {
       ["5 lat", "gwarancji"],
     ],
     slowa:
-      /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|ogrod|okna|okien|stolar|posadz|malar|klimat/i,
+      /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|okna|okien|stolar|posadz|malar|klimat/i,
   },
   uroda: {
     etykieta: "Uroda",
@@ -108,6 +122,25 @@ const BRANZE: Record<string, Branza> = {
     slowa:
       /restaur|kawiar|pizz|bistro|\bbar\b|cater|gastro|pierog|kuchni|cukier|piekar|sushi|kebab|burger/i,
   },
+  detailing: {
+    etykieta: "Detailing",
+    haslo: "Lakier jak z salonu, termin bez czekania",
+    pod: "Pakiety z ceną od razu, zdjęcia efektów i wolne terminy na ten tydzień.",
+    uslugi: ["Korekta lakieru", "Powłoka ceramiczna", "Pranie wnętrza"],
+    przycisk: "Wybierz pakiet",
+    kolor: "#0e7490",
+    zapytanie: ["Tomek", "Ceramika na BMW 3, ile trwa i ile kosztuje?"],
+    widget: ["Wolne stanowisko", ["czw 8:00", "pt 12:00", "sob 9:00"]],
+    opisy: ["1 albo 2 etapy", "Do 5 lat ochrony", "Ozonowanie gratis"],
+    uklad: "pelny",
+    liczby: [
+      ["640", "aut po detailingu"],
+      ["5 lat", "trwałość powłoki"],
+      ["24 h", "na odbiór"],
+    ],
+    slowa:
+      /detail|ceramik|powłok|powlok|myjni|polerow|folia|ppf|car ?spa|wosk/i,
+  },
   auto: {
     etykieta: "Warsztat",
     haslo: "Naprawa z terminem, nie „jakoś w tygodniu”",
@@ -124,8 +157,7 @@ const BRANZE: Record<string, Branza> = {
       ["1 200", "aut rocznie"],
       ["12 mies.", "gwarancji"],
     ],
-    slowa:
-      /warszt|mechan|auto|samoch|opon|wulkan|serwis|detail|lakier|myjni|motocyk/i,
+    slowa: /warszt|mechan|auto|samoch|opon|wulkan|serwis|lakier|motocyk/i,
   },
   inne: {
     etykieta: "Inna",
@@ -160,11 +192,11 @@ const DEMO: Demo[] = [
   { n: "Wulkanizacja Opona24", k: "auto", c: "#ea580c", o: ["4,6", 158] },
   { n: "Fotograf Nowicki", k: "inne", c: "#4f46e5", o: ["4,9", 73] },
   { n: "Weterynarz Azor", k: "zdrowie", c: "#16a34a", o: ["4,9", 141] },
-  { n: "Ogrody Zielińscy", k: "budowa", c: "#4d7c0f", o: ["4,8", 57] },
+  { n: "Ogrody Zielińscy", k: "ogrod", c: "#4d7c0f", o: ["4,8", 57] },
   { n: "Kosmetyka Ewa", k: "uroda", c: "#9333ea", o: ["4,8", 119] },
   { n: "Biuro Podatkowe Sowa", k: "biuro", c: "#0d9488", o: ["4,8", 47] },
   { n: "Cukiernia Róża", k: "gastro", c: "#be123c", o: ["4,9", 402] },
-  { n: "Detailing Garaż 7", k: "auto", c: "#0e7490", o: ["5,0", 88] },
+  { n: "Detailing Garaż 7", k: "detailing", c: "#0e7490", o: ["5,0", 88] },
 ];
 
 const KOLORY = [
@@ -1024,7 +1056,7 @@ type Wezel = {
 };
 
 const PROMIEN = 130;
-const MASKA = `radial-gradient(circle ${PROMIEN}px at var(--rx,-999px) var(--ry,-999px), #000 70%, transparent 100%)`;
+const MASKA = "radial-gradient(closest-side, #000 70%, transparent 100%)";
 
 function tekstWlasny(el: Element) {
   let t = "";
@@ -1056,7 +1088,7 @@ function skanujMakiete(rama: HTMLElement, klucz: string): Wezel[] {
   const wynik: Wezel[] = [];
   let naglowki = 0;
   for (const el of m.querySelectorAll<HTMLElement>("*")) {
-    if (wynik.length >= 90) break;
+    if (wynik.length >= 260) break;
     const tag = el.tagName.toLowerCase();
     if (tag !== "svg" && el.closest("svg")) continue;
     const r = el.getBoundingClientRect();
@@ -1135,6 +1167,21 @@ function skanujMakiete(rama: HTMLElement, klucz: string): Wezel[] {
   return wynik.sort((a, b) => waga[a.typ] - waga[b.typ]);
 }
 
+function opisWezla(n: Wezel) {
+  if (n.typ === "i")
+    return n.tag === "Image"
+      ? `<Image> WebP ${Math.round(n.w)}×${Math.round(n.h)}, wczytane od razu`
+      : "<svg> ikona wektorowa, ostra na każdym ekranie";
+  if (n.typ === "k")
+    return n.tag === "section"
+      ? "<section> sekcja strony"
+      : "<div> blok układu";
+  if (n.tag === "h1") return "<h1> nagłówek, który czyta Google";
+  if (n.tag === "h2") return "<h2> śródtytuł dla Google";
+  if (n.tag === "a") return "<a> przycisk prowadzi do kontaktu";
+  return `<${n.tag}> tekst widoczny dla Google`;
+}
+
 function Rentgen({
   kolor,
   klucz,
@@ -1144,18 +1191,23 @@ function Rentgen({
   klucz: string;
   wersja: string;
 }) {
+  const okno = useRef<HTMLDivElement>(null);
   const warstwa = useRef<HTMLDivElement>(null);
-  const soczewka = useRef<HTMLDivElement>(null);
+  const obwod = useRef<HTMLDivElement>(null);
+  const etykieta = useRef<HTMLSpanElement>(null);
   const [wezly, setWezly] = useState<Wezel[]>([]);
   const [wlaczony, setWlaczony] = useState(false);
   const stan = useRef({ nad: false, klucz });
   stan.current.klucz = klucz;
+  const lista = useRef<Wezel[]>([]);
+  lista.current = wezly;
 
   useEffect(() => {
+    const o = okno.current;
     const w = warstwa.current;
-    const s = soczewka.current;
-    const rama = w?.parentElement;
-    if (!w || !s || !rama) return;
+    const s = obwod.current;
+    const rama = o?.parentElement;
+    if (!o || !w || !s || !rama) return;
     if (
       !matchMedia("(hover: hover) and (pointer: fine)").matches ||
       matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -1164,29 +1216,45 @@ function Rentgen({
     let raf = 0;
     let cx = 0;
     let cy = 0;
+    let cykl = 0;
     const przesun = () => {
       raf = 0;
       const r = rama.getBoundingClientRect();
       const x = cx - r.left;
       const y = cy - r.top;
-      w.style.setProperty("--rx", `${x}px`);
-      w.style.setProperty("--ry", `${y}px`);
-      s.style.transform = `translate3d(${x - PROMIEN}px,${y - PROMIEN}px,0)`;
+      const t = `translate3d(${x - PROMIEN}px,${y - PROMIEN}px,0)`;
+      o.style.transform = t;
+      s.style.transform = t;
+      w.style.transform = `translate3d(${PROMIEN - x}px,${PROMIEN - y}px,0)`;
+      const e = etykieta.current;
+      if (!e) return;
+      let traf: Wezel | undefined;
+      for (const n of lista.current)
+        if (x >= n.x && x <= n.x + n.w && y >= n.y && y <= n.y + n.h) traf = n;
+      const opis = traf ? opisWezla(traf) : "";
+      if (e.textContent !== opis) e.textContent = opis;
+      e.style.opacity = opis ? "1" : "0";
     };
     const ruch = (e: PointerEvent) => {
       cx = e.clientX;
       cy = e.clientY;
       if (!raf) raf = requestAnimationFrame(przesun);
     };
+    const skanuj = () => setWezly(skanujMakiete(rama, stan.current.klucz));
     const wejscie = (e: PointerEvent) => {
       if (e.pointerType !== "mouse") return;
       stan.current.nad = true;
+      w.style.width = `${rama.clientWidth}px`;
+      w.style.height = `${rama.clientHeight}px`;
       ruch(e);
-      setWezly(skanujMakiete(rama, stan.current.klucz));
+      skanuj();
       setWlaczony(true);
+      clearInterval(cykl);
+      cykl = window.setInterval(skanuj, 1200);
     };
     const wyjscie = () => {
       stan.current.nad = false;
+      clearInterval(cykl);
       setWlaczony(false);
     };
     rama.addEventListener("pointerenter", wejscie);
@@ -1194,6 +1262,7 @@ function Rentgen({
     rama.addEventListener("pointerleave", wyjscie);
     return () => {
       cancelAnimationFrame(raf);
+      clearInterval(cykl);
       rama.removeEventListener("pointerenter", wejscie);
       rama.removeEventListener("pointermove", ruch);
       rama.removeEventListener("pointerleave", wyjscie);
@@ -1202,7 +1271,7 @@ function Rentgen({
 
   useEffect(() => {
     if (!stan.current.nad) return;
-    const rama = warstwa.current?.parentElement;
+    const rama = okno.current?.parentElement;
     if (!rama) return;
     const t = setTimeout(() => setWezly(skanujMakiete(rama, klucz)), 450);
     return () => clearTimeout(t);
@@ -1212,108 +1281,128 @@ function Rentgen({
   return (
     <>
       <div
-        ref={warstwa}
+        ref={okno}
         aria-hidden
-        className="pointer-events-none absolute inset-0 z-20 overflow-hidden font-mono transition-opacity duration-300"
+        className="pointer-events-none absolute left-0 top-0 z-20 overflow-hidden rounded-full transition-opacity duration-300"
         style={{
+          width: PROMIEN * 2,
+          height: PROMIEN * 2,
           opacity: wlaczony ? 1 : 0,
-          backgroundColor: "rgba(8,11,22,.95)",
-          backgroundImage:
-            "linear-gradient(rgba(148,163,184,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.07) 1px, transparent 1px)",
-          backgroundSize: "16px 16px",
+          willChange: "transform",
           maskImage: MASKA,
           WebkitMaskImage: MASKA,
         }}
       >
-        {wezly.map((n, i) => (
-          <div
-            key={i}
-            className={`absolute overflow-hidden rounded-[3px] text-[10px] leading-[13px] ${n.typ === "i" ? "flex flex-col items-center justify-center text-center" : ""}`}
-            style={{
-              left: n.x,
-              top: n.y,
-              width: n.w,
-              height: n.h,
-              border:
-                n.typ === "k"
-                  ? "1px dashed rgba(148,163,184,.3)"
-                  : `1px solid ${kolor}b3`,
-              background:
-                n.typ === "t"
-                  ? `linear-gradient(${kolor}33, ${kolor}33), #0b1020`
-                  : n.typ === "i"
-                    ? "repeating-linear-gradient(45deg, rgba(148,163,184,.06) 0 8px, transparent 8px 16px), #0b1020"
-                    : undefined,
-            }}
-          >
-            {n.typ === "k" ? (
-              <code
-                className="absolute left-1 top-0 -translate-y-px rounded-b-[3px] bg-[#0b1020] px-1 text-[9px]"
-                style={{ color: "rgba(125,211,252,.7)" }}
+        <div
+          ref={warstwa}
+          className="absolute left-0 top-0 font-mono"
+          style={{
+            willChange: "transform",
+            backgroundColor: "rgba(8,11,22,.95)",
+            backgroundImage:
+              "linear-gradient(rgba(148,163,184,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.07) 1px, transparent 1px)",
+            backgroundSize: "16px 16px",
+          }}
+        >
+          {wezly.map((n, i) => {
+            const pelny = n.h >= 26 && n.w >= 150;
+            return (
+              <div
+                key={i}
+                className={`absolute overflow-hidden rounded-[3px] text-[10px] leading-[13px] ${n.typ === "i" ? "flex flex-col items-center justify-center text-center" : ""}`}
+                style={{
+                  left: n.x,
+                  top: n.y,
+                  width: n.w,
+                  height: n.h,
+                  border:
+                    n.typ === "k"
+                      ? "1px dashed rgba(148,163,184,.3)"
+                      : `1px solid ${kolor}b3`,
+                  background:
+                    n.typ === "t"
+                      ? `linear-gradient(${kolor}33, ${kolor}33), #0b1020`
+                      : n.typ === "i"
+                        ? "repeating-linear-gradient(45deg, rgba(148,163,184,.06) 0 8px, transparent 8px 16px), #0b1020"
+                        : undefined,
+                }}
               >
-                &lt;{n.tag}&gt;
-              </code>
-            ) : n.typ === "i" ? (
-              <code className="px-2">
-                <span style={{ color: znacznik }}>&lt;{n.tag}</span>
-                {n.atr && (
-                  <span className="block" style={{ color: "#86efac" }}>
-                    {n.atr}
-                  </span>
-                )}
-                <span style={{ color: znacznik }}>/&gt;</span>
-                {n.w > 60 && n.h > 50 && (
-                  <span className="mt-1 block text-[9px] text-slate-400">
-                    {Math.round(n.w)} × {Math.round(n.h)} px
-                  </span>
-                )}
-              </code>
-            ) : (
-              <code className="block px-1 py-px">
-                <span className="block truncate" style={{ color: znacznik }}>
-                  &lt;{n.tag}
-                  {n.atr && n.h >= 26 && (
-                    <span style={{ color: "#86efac" }}> {n.atr}</span>
-                  )}
-                  &gt;
-                  {n.h < 26 && (
-                    <span style={{ color: "#f1f5f9" }}>
+                {n.typ === "k" ? (
+                  <code
+                    className="absolute left-1 top-0 -translate-y-px rounded-b-[3px] bg-[#0b1020] px-1 text-[9px]"
+                    style={{ color: "rgba(125,211,252,.7)" }}
+                  >
+                    &lt;{n.tag}&gt;
+                  </code>
+                ) : n.typ === "i" ? (
+                  <code className="px-2">
+                    <span style={{ color: znacznik }}>&lt;{n.tag}</span>
+                    {n.atr && n.w > 120 && (
+                      <span className="block" style={{ color: "#86efac" }}>
+                        {n.atr}
+                      </span>
+                    )}
+                    <span style={{ color: znacznik }}>/&gt;</span>
+                    {n.w > 60 && n.h > 50 && (
+                      <span className="mt-1 block text-[9px] text-slate-400">
+                        {Math.round(n.w)} × {Math.round(n.h)} px
+                      </span>
+                    )}
+                  </code>
+                ) : pelny ? (
+                  <code className="block px-1 py-px">
+                    <span
+                      className="block truncate"
+                      style={{ color: znacznik }}
+                    >
+                      &lt;{n.tag}
+                      {n.atr && (
+                        <span style={{ color: "#86efac" }}> {n.atr}</span>
+                      )}
+                      &gt;
+                    </span>
+                    <span
+                      className="block break-words"
+                      style={{ color: "#f1f5f9" }}
+                    >
                       {n.tekst}
                       <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
                     </span>
-                  )}
-                </span>
-                {n.h >= 26 && (
-                  <span
-                    className="block break-words"
-                    style={{ color: "#f1f5f9" }}
-                  >
-                    {n.tekst}
-                    <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
-                  </span>
+                  </code>
+                ) : (
+                  <code className="flex h-full items-center px-1">
+                    <span
+                      className="block truncate"
+                      style={{ color: znacznik }}
+                    >
+                      &lt;{n.tag}&gt;
+                      <span style={{ color: "#f1f5f9" }}>{n.tekst}</span>
+                      &lt;/{n.tag}&gt;
+                    </span>
+                  </code>
                 )}
-              </code>
-            )}
-          </div>
-        ))}
+              </div>
+            );
+          })}
+        </div>
       </div>
       <div
-        ref={soczewka}
+        ref={obwod}
         aria-hidden
         className="pointer-events-none absolute left-0 top-0 z-20 rounded-full transition-opacity duration-300"
         style={{
           width: PROMIEN * 2,
           height: PROMIEN * 2,
           opacity: wlaczony ? 1 : 0,
+          willChange: "transform",
           boxShadow: `inset 0 0 0 1px ${kolor}aa, inset 0 0 36px ${kolor}55, 0 0 48px -8px ${kolor}aa`,
         }}
       >
         <span
-          className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold text-white"
-          style={{ background: kolor }}
-        >
-          &lt;/&gt; kod strony
-        </span>
+          ref={etykieta}
+          className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold text-white transition-opacity"
+          style={{ background: kolor, opacity: 0 }}
+        />
       </div>
     </>
   );
@@ -1595,27 +1684,29 @@ export default function KreatorStrony() {
             {v.etykieta}
           </button>
         ))}
-        <span
-          className="ml-1 flex items-center gap-1.5"
-          role="group"
-          aria-label="Kolor strony"
-        >
-          {KOLORY.map((k) => (
-            <button
-              key={k}
-              type="button"
-              aria-label={`Kolor ${k}`}
-              aria-pressed={akcent === k}
-              onClick={() => {
-                stopDemo();
-                setKolor(k);
-                raz("kreator_kolor");
-              }}
-              className={`h-6 w-6 rounded-full border-2 transition ${akcent === k ? "scale-110 border-gray-900 dark:border-white" : "border-white dark:border-white/20"}`}
-              style={{ background: k }}
-            />
-          ))}
-        </span>
+        {!demo && nazwa.trim() && (
+          <span
+            className="kreator-paleta ml-1 flex items-center gap-1.5"
+            role="group"
+            aria-label="Kolor strony"
+          >
+            {KOLORY.map((k) => (
+              <button
+                key={k}
+                type="button"
+                aria-label={`Kolor ${k}`}
+                aria-pressed={akcent === k}
+                onClick={() => {
+                  stopDemo();
+                  setKolor(k);
+                  raz("kreator_kolor");
+                }}
+                className={`h-6 w-6 rounded-full border-2 transition ${akcent === k ? "scale-110 border-gray-900 dark:border-white" : "border-white dark:border-white/20"}`}
+                style={{ background: k }}
+              />
+            ))}
+          </span>
+        )}
       </div>
 
       <p
