@@ -15612,3 +15612,10 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z18-gsc-2026-12-21.txt, plan-ruchu.md Z18 [x]; bez zmian w kodzie, bez commita.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z19 (05:40, zamknięcie doby i ocena kanałów).
+
+## Strategia dobowa 2026-12-21
+**Wynik doby:** 769 odsłon, 393 osoby wg raportu (433 zdarzeń to otwarcia maili, skanery); pomiar ludzi: 54 sesje, 35 bez odsyłacza, Google 5, Bing 2, Facebook ok. 6. 7 dni: 698 sesji ludzi, Google 175, google-ads 46 (zatrzymany), b2b 39, Facebook 41, Bing 20. Lejek 7 dni: 10 form_start, 0 zapytań; narzędzia 0 w dobie. Plan 20.12: 17 z 18 (Z19 niewykonane, przechodzi jako Z1). GSC wg Z17/Z18: kalkulator ZUS 2,0 klik./dobę, indeks 310 / 431.
+**Kanały:** Google jedyny rosnący (ok. 25 sesji/dobę); outreach wstrzymany (0 odpowiedzi na 73 maile); X, google-ads, Threads, LinkedIn bez zadań.
+**Trzy najważniejsze zadania dziś:** Z2 artykuł z kalendarza (KSeF, pięć rzeczy przed 1.01.2027) z Z3 indeksowaniem; Z5 linkowanie do 6 stron „zeskanowana, niezindeksowana"; Z10 formularz kontaktu (0 wysłań przy 10 rozpoczętych).
+**Plan:** 18 zadań w cykl/plan-ruchu.md.
+**Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy. Rekomendacja: nie; 73 maile od 19.11 dały 0 odpowiedzi i 0 zapytań, a godziny cyklu dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.
