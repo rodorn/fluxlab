@@ -708,6 +708,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strony internetowe dla firm w Katowicach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
   },
   {
+    "url": "/projektowanie-stron-internetowych-szczecin",
+    "tytul": "Projektowanie stron internetowych w Szczecinie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Szczecinie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-bydgoszcz",
+    "tytul": "Projektowanie stron internetowych w Bydgoszczy od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Bydgoszczy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-lublin",
+    "tytul": "Projektowanie stron internetowych w Lublinie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Lublinie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-bialystok",
+    "tytul": "Projektowanie stron internetowych w Białymstoku od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Białymstoku: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-gdynia",
+    "tytul": "Projektowanie stron internetowych w Gdyni od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Gdyni: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-rzeszow",
+    "tytul": "Projektowanie stron internetowych w Rzeszowie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Rzeszowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-torun",
+    "tytul": "Projektowanie stron internetowych w Toruniu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Toruniu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-kielce",
+    "tytul": "Projektowanie stron internetowych w Kielcach od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Kielcach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-olsztyn",
+    "tytul": "Projektowanie stron internetowych w Olsztynie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Olsztynie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-opole",
+    "tytul": "Projektowanie stron internetowych w Opolu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Opolu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-warszawa",
     "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
