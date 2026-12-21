@@ -278,6 +278,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona gabinetu masażu: rodzaje masażu z ceną i czasem, wolne terminy, vouchery na prezent i zapis online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-barbera",
+    "tytul": "Strona internetowa dla barbera od 1 050 zł netto w 2 dni",
+    "opis": "Strona barbera: cennik strzyżenia i brody, wolne terminy, zapis online przez Booksy, zdjęcia fryzur i opinie z Google. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-salonu-paznokci",
+    "tytul": "Strona internetowa dla salonu paznokci od 1 050 zł netto w 2 dni",
+    "opis": "Strona salonu paznokci: cennik manicure i pedicure, galeria stylizacji, wolne terminy i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-gabinetu-medycyny-estetycznej",
+    "tytul": "Strona internetowa dla gabinetu medycyny estetycznej od 1 050 zł w 2 dni",
+    "opis": "Strona gabinetu medycyny estetycznej: zabiegi z opisem i ceną, lekarz z prawem wykonywania zawodu, konsultacja online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-cateringowej",
+    "tytul": "Strona internetowa dla firmy cateringowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy cateringowej: menu na przyjęcia i firmowe eventy, cena za osobę, kalkulator zamówienia i szybka wycena. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-agroturystyki",
+    "tytul": "Strona internetowa dla agroturystyki od 1 050 zł netto w 2 dni",
+    "opis": "Strona agroturystyki: pokoje i domki ze zdjęciami, cena za noc, atrakcje okolicy i rezerwacja bez prowizji portali. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-wypozyczalni-samochodow",
+    "tytul": "Strona internetowa dla wypożyczalni samochodów od 1 050 zł w 2 dni",
+    "opis": "Strona wypożyczalni samochodów: flota z ceną za dobę, warunki najmu, kaucja, podstawienie auta i rezerwacja online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-myjni-samochodowej",
+    "tytul": "Strona internetowa dla myjni samochodowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona myjni samochodowej: cennik mycia ręcznego i pakietów, czyszczenie wnętrza, wolne godziny i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-korepetytora",
+    "tytul": "Strona internetowa dla korepetytora od 1 050 zł netto w 2 dni",
+    "opis": "Strona korepetytora: przedmioty i poziomy, cena za lekcję, wyniki uczniów, wolne godziny i zapis na lekcję próbną. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szkoly-muzycznej",
+    "tytul": "Strona internetowa dla szkoły muzycznej od 1 050 zł netto w 2 dni",
+    "opis": "Strona szkoły muzycznej: lekcje gry na pianinie, gitarze i perkusji, śpiew, cennik, nauczyciele i zapis na lekcję próbną. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pizzerii",
+    "tytul": "Strona internetowa dla pizzerii od 1 050 zł netto w 2 dni",
+    "opis": "Strona pizzerii: menu z cenami, zamówienia z dowozem bez prowizji portali, czas dostawy, godziny otwarcia i strefy dowozu. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-warszawa",
     "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."

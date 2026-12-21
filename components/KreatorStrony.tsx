@@ -83,7 +83,7 @@ const BRANZE: Record<string, Branza> = {
     opisy: ["Od 60 zł", "Od 180 zł", "Od 90 zł"],
     uklad: "luk",
     slowa:
-      /salon|fryz|beauty|kosmet|uroda|paznok|barber|spa\b|makija|brwi|rzęs|rzes|tatua/i,
+      /salon|fryz|beauty|kosmet|uroda|paznok|barber|spa\b|makija|brwi|rzęs|rzes|tatua|manicur|pedicur|nails?\b/i,
   },
   biuro: {
     etykieta: "Biuro, kancelaria",
@@ -140,7 +140,7 @@ const BRANZE: Record<string, Branza> = {
       ["24 h", "na odbiór"],
     ],
     slowa:
-      /detail|ceramik|powłok|powlok|myjni|polerow|folia|ppf|car ?spa|wosk/i,
+      /detail|ceramik|powłok|powlok|myjni|polerow|folia|ppf|car ?spa|wosk|car ?wash/i,
   },
   auto: {
     etykieta: "Warsztat",
@@ -176,6 +176,46 @@ const BRANZE: Record<string, Branza> = {
 
 /** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
+  {
+    k: "inne",
+    slowa: /korepet|matemat|matur|egzamin|tutor/i,
+    z: {
+      foto: "o-korepetycje",
+      etykieta: "Korepetycje",
+      haslo: "Matura i egzamin ósmoklasisty bez stresu",
+      pod: "Przedmioty i poziomy, cena za lekcję, wyniki uczniów i lekcja próbna.",
+      uslugi: ["Matematyka", "Fizyka", "Matura rozszerzona"],
+      przycisk: "Umów lekcję próbną",
+      zapytanie: ["Beata", "Syn w 8 klasie, matematyka 2 razy w tygodniu?"],
+      widget: ["Wolne godziny", ["pon 17:00", "śr 18:30", "sob 10:00"]],
+      opisy: ["Od 90 zł/60 min", "Od 90 zł/60 min", "Od 120 zł/60 min"],
+      liczby: [
+        ["140+", "uczniów"],
+        ["82%", "średni wynik z matury"],
+        ["Online", "albo u mnie"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /muzycz|muzyk|pianin|fortepian|gitar|wokal|perkus|skrzyp/i,
+    z: {
+      foto: "o-muzyka",
+      etykieta: "Szkoła muzyczna",
+      haslo: "Pierwszy utwór już po miesiącu",
+      pod: "Instrumenty, nauczyciele, cennik i zapis na darmową lekcję próbną.",
+      uslugi: ["Pianino", "Gitara", "Śpiew"],
+      przycisk: "Zapisz na lekcję próbną",
+      zapytanie: ["Marta", "Córka 7 lat, pianino we wtorki po 16?"],
+      widget: ["Wolne miejsca", ["wt 16:00", "czw 17:15", "sob 11:00"]],
+      opisy: ["Od 90 zł/45 min", "Od 80 zł/45 min", "Od 90 zł/45 min"],
+      liczby: [
+        ["300+", "uczniów"],
+        ["12", "nauczycieli"],
+        ["2", "koncerty w roku"],
+      ],
+    },
+  },
   {
     k: "inne",
     slowa: /tańc|tanc|taniec|dance|balet|salsa|zumba/i,
@@ -285,6 +325,26 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
         ["6:30–17:30", "godziny"],
         ["18", "dzieci w grupie"],
         ["12 lat", "doświadczenia"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /agrotury|siedlisk|gospodarstw|zagrod|na wsi/i,
+    z: {
+      foto: "o-agro",
+      etykieta: "Agroturystyka",
+      haslo: "Cisza, las i domowe śniadania",
+      pod: "Pokoje i domki ze zdjęciami, cena za noc i rezerwacja bez prowizji portali.",
+      uslugi: ["Pokoje", "Domki", "Okolica"],
+      przycisk: "Sprawdź termin",
+      zapytanie: ["Kasia", "2 dorosłych i dziecko, 3 noce w lipcu?"],
+      widget: ["Wolne terminy", ["10–13 lip", "17–20 lip", "24–27 lip"]],
+      opisy: ["Od 180 zł/noc", "Od 390 zł/noc", "Jezioro 300 m"],
+      liczby: [
+        ["4 000+", "gości"],
+        ["0%", "prowizji"],
+        ["9,6", "ocena gości"],
       ],
     },
   },
@@ -638,6 +698,26 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   },
   {
     k: "gastro",
+    slowa: /cater|garmaż|garmaz/i,
+    z: {
+      foto: "o-catering",
+      etykieta: "Catering",
+      haslo: "Catering na przyjęcie, wycena jeszcze dziś",
+      pod: "Menu z ceną za osobę, zamówienie z liczbą gości i dowóz na miejsce.",
+      uslugi: ["Komunie i chrzciny", "Eventy firmowe", "Stypy"],
+      przycisk: "Wyceń przyjęcie",
+      zapytanie: ["Agnieszka", "Komunia 30 osób, 16 maja, ile to wyjdzie?"],
+      widget: ["Wolne terminy", ["sob 9.05", "nd 10.05", "sob 16.05"]],
+      opisy: ["Od 89 zł/os.", "Od 65 zł/os.", "Od 59 zł/os."],
+      liczby: [
+        ["1 200+", "przyjęć"],
+        ["30 km", "dowozu gratis"],
+        ["24 h", "na wycenę"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
     slowa: /pizz/i,
     z: {
       foto: "o-pizza",
@@ -708,6 +788,29 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
         ["Burger klasyk", "34 zł"],
         ["Frytki belgijskie", "14 zł"],
         ["Lemoniada", "12 zł"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /estetycz|botoks|botox|kwas hialur|mezoterap/i,
+    z: {
+      foto: "o-estetyka",
+      etykieta: "Medycyna estetyczna",
+      haslo: "Naturalny efekt, zabiegi wykonuje lekarz",
+      pod: "Zabiegi z opisem i ceną, kwalifikacje lekarza, konsultacja online.",
+      uslugi: ["Kwas hialuronowy", "Toksyna botulinowa", "Mezoterapia"],
+      przycisk: "Umów konsultację",
+      zapytanie: [
+        "Monika",
+        "Konsultacja przed zabiegiem, macie termin w czwartek?",
+      ],
+      widget: ["Wolne konsultacje", ["czw 16:00", "pt 11:30", "sob 10:00"]],
+      opisy: ["Od 900 zł", "Od 700 zł", "Od 450 zł"],
+      liczby: [
+        ["8 000+", "zabiegów"],
+        ["Lekarz", "z prawem wykonywania zawodu"],
+        ["15 min", "konsultacji"],
       ],
     },
   },
@@ -859,6 +962,26 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   },
   {
     k: "uroda",
+    slowa: /paznok|manicur|pedicur|nails?\b|hybryd/i,
+    z: {
+      foto: "o-paznokcie",
+      etykieta: "Paznokcie",
+      haslo: "Paznokcie na 3 tygodnie, termin jeszcze w tym tygodniu",
+      pod: "Galeria stylizacji, cennik manicure i pedicure, zapis online o każdej porze.",
+      uslugi: ["Manicure hybrydowy", "Żel", "Pedicure"],
+      przycisk: "Zarezerwuj termin",
+      zapytanie: ["Natalia", "Hybryda z frenchem w piątek po 16?"],
+      widget: ["Wolne terminy", ["jutro 15:00", "pt 17:30", "sob 9:00"]],
+      opisy: ["Od 110 zł", "Od 160 zł", "Od 140 zł"],
+      liczby: [
+        ["14 000+", "stylizacji"],
+        ["4,9", "ocena Google"],
+        ["3 tyg.", "trwałości"],
+      ],
+    },
+  },
+  {
+    k: "uroda",
     slowa: /barber/i,
     z: {
       foto: "o-barber",
@@ -879,6 +1002,50 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
       uslugi: ["Mały wzór", "Rękaw", "Konsultacja"],
       zapytanie: ["Ola", "Mały wzór na nadgarstek, ile i kiedy?"],
       opisy: ["Od 300 zł", "Od 2 000 zł", "Bezpłatna"],
+    },
+  },
+  {
+    k: "auto",
+    slowa:
+      /wypożycz|wypozycz|wynaj[eę]m (aut|samoch)|rent ?a ?car|autorent|car ?rent/i,
+    z: {
+      foto: "o-wypozyczalnia",
+      etykieta: "Wypożyczalnia",
+      haslo: "Auto na dziś, z podstawieniem pod drzwi",
+      pod: "Flota z ceną za dobę, jasne warunki najmu i rezerwacja w 3 minuty.",
+      uslugi: ["Osobowe", "SUV", "Dostawcze"],
+      przycisk: "Zarezerwuj auto",
+      zapytanie: ["Tomek", "Kombi na tydzień od piątku, z lotniska?"],
+      widget: [
+        "Dostępne dziś",
+        ["Skoda Octavia", "Toyota RAV4", "Renault Master"],
+      ],
+      opisy: ["Od 129 zł/doba", "Od 199 zł/doba", "Od 219 zł/doba"],
+      liczby: [
+        ["40", "aut we flocie"],
+        ["24/7", "podstawienie"],
+        ["0 zł", "limitu km w kraju"],
+      ],
+    },
+  },
+  {
+    k: "detailing",
+    slowa: /myjni|car ?wash/i,
+    z: {
+      foto: "o-myjnia",
+      etykieta: "Myjnia",
+      haslo: "Ręczne mycie bez stania w kolejce",
+      pod: "Cennik pakietów, czyszczenie wnętrza i zapis na konkretną godzinę.",
+      uslugi: ["Mycie zewnętrzne", "Wnętrze", "Pakiet pełny"],
+      przycisk: "Zapisz się na mycie",
+      zapytanie: ["Michał", "Pakiet pełny dla SUV-a jutro po 15?"],
+      widget: ["Wolne godziny dziś", ["12:30", "15:00", "17:30"]],
+      opisy: ["Od 50 zł", "Od 90 zł", "Od 160 zł"],
+      liczby: [
+        ["25 000+", "umytych aut"],
+        ["45 min", "pakiet pełny"],
+        ["4,8", "ocena Google"],
+      ],
     },
   },
   {

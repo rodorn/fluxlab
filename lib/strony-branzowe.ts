@@ -2744,4 +2744,523 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
     ],
   },
+  {
+    slug: "barbera",
+    dla: "barbera",
+    krotko: "Barber",
+    tytul: "Strona internetowa dla barbera od 1 050 zł netto w 2 dni",
+    opis: "Strona barbera: cennik strzyżenia i brody, wolne terminy, zapis online przez Booksy, zdjęcia fryzur i opinie z Google. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient barbera chce trzech rzeczy: zobaczyć Twoje cięcia, poznać cenę i zapisać się na wieczór bez dzwonienia. Strona ma to dać w minutę.",
+    musi: [
+      [
+        "Cennik usług",
+        "Strzyżenie, broda, combo, golenie brzytwą. Cena i czas przy każdej usłudze.",
+      ],
+      [
+        "Zapis online",
+        "Przycisk Booksy albo formularz. Klient umawia się o 23, gdy salon jest zamknięty.",
+      ],
+      [
+        "Galeria cięć",
+        "Fade, crop, broda. Zdjęcia robią w tej branży więcej niż opisy.",
+      ],
+      [
+        "Barberzy",
+        "Zdjęcie i specjalizacja każdego barbera. Klient wybiera, do kogo idzie.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro mam Instagram i Booksy?",
+        a: "Instagram pokazuje cięcia, Booksy daje kalendarz, a strona zbiera ludzi, którzy wpisują w Google „barber” z nazwą miasta. Podpinamy oba.",
+      },
+      {
+        q: "Czy mogę mieć stronę po angielsku?",
+        a: "Tak. Wersję angielską dla klientów z zagranicy dodajemy jako dodatek.",
+      },
+    ],
+    przyklady: [
+      { n: "Barber Shop Brzytwa", k: "uroda", c: "#1f2937", o: ["4,9", 312] },
+      { n: "Barbershop Kowalski", k: "uroda", c: "#b45309", o: ["4,9", 187] },
+      {
+        n: "Old School Barber Mazur",
+        k: "uroda",
+        c: "#7f1d1d",
+        o: ["5,0", 143],
+      },
+      { n: "Barber Nowak", k: "uroda", c: "#0f766e", o: ["4,8", 96] },
+    ],
+  },
+  {
+    slug: "salonu-paznokci",
+    dla: "salonu paznokci",
+    krotko: "Salon paznokci",
+    tytul: "Strona internetowa dla salonu paznokci od 1 050 zł netto w 2 dni",
+    opis: "Strona salonu paznokci: cennik manicure i pedicure, galeria stylizacji, wolne terminy i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klientka wybiera stylistkę po zdjęciach paznokci, a potem szuka wolnego terminu i ceny. Strona ma pokazać prace i pozwolić zapisać się od razu.",
+    musi: [
+      [
+        "Galeria stylizacji",
+        "Hybryda, żel, french, zdobienia. Zdjęcia z ceną i czasem wykonania.",
+      ],
+      [
+        "Cennik",
+        "Manicure, pedicure, uzupełnienie, zdjęcie hybrydy. Bez pisania z pytaniem o cenę.",
+      ],
+      [
+        "Wolne terminy",
+        "Zapis online albo przycisk Booksy, także wieczorem i w weekend.",
+      ],
+      [
+        "Opinie",
+        "Oceny z Google na stronie. Nowa klientka szuka potwierdzenia, że warto.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro klientki piszą na Instagramie?",
+        a: "Strona zbiera klientki z Google, które jeszcze Cię nie obserwują. Odpowiada na pytanie o cenę i termin, więc mniej czasu tracisz na wiadomości.",
+      },
+      {
+        q: "Czy mogę sprzedawać vouchery?",
+        a: "Tak, voucher na manicure jako prezent dodajemy jako dodatek do strony.",
+      },
+    ],
+    przyklady: [
+      { n: "Salon Paznokci Perła", k: "uroda", c: "#be185d", o: ["4,9", 214] },
+      { n: "Nails Studio Perfect", k: "uroda", c: "#7c3aed", o: ["5,0", 156] },
+      { n: "Manicure Studio Ola", k: "uroda", c: "#db2777", o: ["4,9", 98] },
+      {
+        n: "Stylizacja Paznokci Kowalska",
+        k: "uroda",
+        c: "#b45309",
+        o: ["4,8", 71],
+      },
+    ],
+  },
+  {
+    slug: "gabinetu-medycyny-estetycznej",
+    dla: "gabinetu medycyny estetycznej",
+    krotko: "Medycyna estetyczna",
+    tytul:
+      "Strona internetowa dla gabinetu medycyny estetycznej od 1 050 zł w 2 dni",
+    opis: "Strona gabinetu medycyny estetycznej: zabiegi z opisem i ceną, lekarz z prawem wykonywania zawodu, konsultacja online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Pacjentka medycyny estetycznej długo porównuje gabinety. Szuka lekarza, któremu zaufa, jasnych cen i odpowiedzi na pytanie, jak wygląda zabieg i powrót do formy.",
+    musi: [
+      [
+        "Zabiegi z ceną",
+        "Kwas hialuronowy, toksyna botulinowa, mezoterapia, laser. Każdy z opisem, czasem i ceną od.",
+      ],
+      [
+        "Lekarz i kwalifikacje",
+        "Kto wykonuje zabiegi, numer prawa wykonywania zawodu, szkolenia. To buduje zaufanie bardziej niż zdjęcia.",
+      ],
+      [
+        "Przygotowanie i przeciwwskazania",
+        "Co zrobić przed zabiegiem i po nim. Mniej pytań w wiadomościach.",
+      ],
+      [
+        "Konsultacja online",
+        "Formularz z wyborem zabiegu i terminu. Pacjentka umawia się bez telefonu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie mogą być zdjęcia przed i po?",
+        a: "Prawo ogranicza reklamę zabiegów wykonywanych przez lekarzy. Stronę piszemy informacyjnie: opis zabiegu, cena, kwalifikacje, bez obietnic efektu.",
+      },
+      {
+        q: "Czy strona przyda się, skoro mam Booksy?",
+        a: "Booksy daje kalendarz, a strona daje widoczność w Google i miejsce na opis zabiegów. Przycisk Booksy podpinamy na stronie.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Medycyna Estetyczna Nowak",
+        k: "zdrowie",
+        c: "#be185d",
+        o: ["4,9", 176],
+      },
+      {
+        n: "Klinika Estetyczna Aura",
+        k: "zdrowie",
+        c: "#7c3aed",
+        o: ["5,0", 132],
+      },
+      {
+        n: "Gabinet Medycyny Estetycznej Lux",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["4,9", 94],
+      },
+      {
+        n: "Dr Mazur Medycyna Estetyczna",
+        k: "zdrowie",
+        c: "#b45309",
+        o: ["4,8", 67],
+      },
+    ],
+  },
+  {
+    slug: "firmy-cateringowej",
+    dla: "firmy cateringowej",
+    krotko: "Catering",
+    tytul:
+      "Strona internetowa dla firmy cateringowej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy cateringowej: menu na przyjęcia i firmowe eventy, cena za osobę, kalkulator zamówienia i szybka wycena. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kto zamawia catering, ma termin i liczbę gości. Chce zobaczyć menu, cenę za osobę i dostać wycenę jeszcze dziś. Strona ma to umożliwić bez wymiany pięciu maili.",
+    musi: [
+      [
+        "Menu z ceną za osobę",
+        "Zestawy na komunię, chrzest, stypę i event firmowy. Klient od razu liczy budżet.",
+      ],
+      [
+        "Zamówienie z liczbą gości",
+        "Formularz z datą, liczbą osób i rodzajem przyjęcia. Wyceniasz bez telefonu.",
+      ],
+      [
+        "Zdjęcia potraw",
+        "Prawdziwe zdjęcia stołów z Waszych realizacji. Catering sprzedaje się oczami.",
+      ],
+      [
+        "Obszar dowozu",
+        "Miasta i gminy, do których dowozicie, z kosztem dojazdu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być kalkulator zamówienia?",
+        a: "Tak. Klient wybiera zestaw i liczbę osób, a strona pokazuje cenę. Prosty kalkulator robimy w cenie strony.",
+      },
+      {
+        q: "Czy mogę zmieniać menu sezonowo?",
+        a: "Zmiany po starcie robimy my. Wysyłasz nowe menu, a my aktualizujemy stronę.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Catering Smaczne Chwile",
+        k: "gastro",
+        c: "#b45309",
+        o: ["4,9", 143],
+      },
+      { n: "Catering Kowalscy", k: "gastro", c: "#15803d", o: ["4,8", 98] },
+      {
+        n: "Catering Imprezowy Mazur",
+        k: "gastro",
+        c: "#be123c",
+        o: ["4,9", 76],
+      },
+      { n: "Smaki Catering", k: "gastro", c: "#0f766e", o: ["4,8", 54] },
+    ],
+  },
+  {
+    slug: "agroturystyki",
+    dla: "agroturystyki",
+    krotko: "Agroturystyka",
+    tytul: "Strona internetowa dla agroturystyki od 1 050 zł netto w 2 dni",
+    opis: "Strona agroturystyki: pokoje i domki ze zdjęciami, cena za noc, atrakcje okolicy i rezerwacja bez prowizji portali. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Goście znajdują agroturystykę na portalu, a potem szukają jej w Google, żeby zarezerwować taniej i bezpośrednio. Strona zatrzymuje tę rezerwację u Ciebie, bez prowizji.",
+    musi: [
+      [
+        "Pokoje i domki",
+        "Zdjęcia, liczba miejsc, wyposażenie i cena za noc. Gość widzi, co dostaje.",
+      ],
+      [
+        "Rezerwacja bezpośrednia",
+        "Formularz z datami i liczbą osób. Bez 15–18% prowizji portalu.",
+      ],
+      [
+        "Okolica i atrakcje",
+        "Jezioro, szlaki, zwierzęta w gospodarstwie, domowe jedzenie. To, po co się do Was jedzie.",
+      ],
+      ["Dojazd", "Mapa i opis drogi. Na wsi nawigacja potrafi zawieść."],
+    ],
+    faq: [
+      {
+        q: "Czy strona zastąpi Booking?",
+        a: "Nie musi. Portal daje nowych gości, strona daje rezerwacje bezpośrednie od tych, którzy już Was znaleźli albo wracają.",
+      },
+      {
+        q: "Czy na stronie mogą być wolne terminy?",
+        a: "Tak. Podpinamy kalendarz, którego już używasz, albo prosty formularz zapytania o termin.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Agroturystyka Pod Lipami",
+        k: "inne",
+        c: "#15803d",
+        o: ["4,9", 187],
+      },
+      {
+        n: "Agroturystyka U Kowalskich",
+        k: "inne",
+        c: "#b45309",
+        o: ["4,9", 132],
+      },
+      { n: "Siedlisko Nad Stawem", k: "inne", c: "#0369a1", o: ["5,0", 87] },
+      {
+        n: "Gospodarstwo Agroturystyczne Mazur",
+        k: "inne",
+        c: "#4d7c0f",
+        o: ["4,8", 64],
+      },
+    ],
+  },
+  {
+    slug: "wypozyczalni-samochodow",
+    dla: "wypożyczalni samochodów",
+    krotko: "Wypożyczalnia aut",
+    tytul: "Strona internetowa dla wypożyczalni samochodów od 1 050 zł w 2 dni",
+    opis: "Strona wypożyczalni samochodów: flota z ceną za dobę, warunki najmu, kaucja, podstawienie auta i rezerwacja online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient wypożyczalni porównuje cenę za dobę, kaucję i warunki. Wybiera firmę, która podaje je od razu i pozwala zarezerwować auto w kilka minut.",
+    musi: [
+      [
+        "Flota z cenami",
+        "Każde auto ze zdjęciem, skrzynią, liczbą miejsc i ceną za dobę, tydzień i miesiąc.",
+      ],
+      [
+        "Warunki najmu",
+        "Kaucja, limit kilometrów, ubezpieczenie, wiek kierowcy. Bez gwiazdek i niespodzianek.",
+      ],
+      [
+        "Rezerwacja online",
+        "Daty, auto, miejsce odbioru. Klient rezerwuje wieczorem, Ty potwierdzasz rano.",
+      ],
+      [
+        "Podstawienie auta",
+        "Lotnisko, dworzec, adres klienta, z ceną dojazdu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona może mieć kalendarz dostępności aut?",
+        a: "Tak. Prosty formularz robimy w cenie strony, a system rezerwacji z kalendarzem floty wyceniamy osobno.",
+      },
+      {
+        q: "Czy mogę wynajmować auta zastępcze z OC sprawcy?",
+        a: "Tak, to osobna podstrona z opisem, jak to działa. Dobrze zbiera zapytania z Google.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Wypożyczalnia Samochodów Nowak",
+        k: "auto",
+        c: "#1d4ed8",
+        o: ["4,9", 176],
+      },
+      { n: "Rent a Car Mazur", k: "auto", c: "#b91c1c", o: ["4,8", 121] },
+      { n: "Wynajem Aut Kowalski", k: "auto", c: "#0f766e", o: ["4,9", 87] },
+      { n: "AutoRent Wiśniewski", k: "auto", c: "#334155", o: ["4,7", 64] },
+    ],
+  },
+  {
+    slug: "myjni-samochodowej",
+    dla: "myjni samochodowej",
+    krotko: "Myjnia",
+    tytul:
+      "Strona internetowa dla myjni samochodowej od 1 050 zł netto w 2 dni",
+    opis: "Strona myjni samochodowej: cennik mycia ręcznego i pakietów, czyszczenie wnętrza, wolne godziny i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Na myjnię ręczną nikt nie chce czekać w kolejce. Klient szuka ceny pakietu i wolnej godziny. Strona ma podać jedno i drugie, i pozwolić się zapisać.",
+    musi: [
+      [
+        "Cennik pakietów",
+        "Mycie zewnętrzne, wnętrze, pakiet pełny, osobno dla auta osobowego, SUV-a i busa.",
+      ],
+      [
+        "Zapis na godzinę",
+        "Wolne godziny i zapis online. Klient przyjeżdża na swoją godzinę, a nie czeka w kolejce.",
+      ],
+      [
+        "Czyszczenie wnętrza",
+        "Pranie tapicerki, ozonowanie, skóra. Usługi z wyższą marżą na osobnej podstronie.",
+      ],
+      ["Dojazd i godziny", "Mapa, godziny otwarcia, informacja o kolejce."],
+    ],
+    faq: [
+      {
+        q: "Czy myjnia potrzebuje strony?",
+        a: "Tak. Ludzie szukają „myjnia ręczna” z nazwą miasta albo dzielnicy. Strona z cennikiem i zapisem łapie te wyszukiwania.",
+      },
+      {
+        q: "Czy mogę sprzedawać karnety na mycie?",
+        a: "Tak, karnet albo voucher z płatnością online dodajemy jako dodatek do strony.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Myjnia Ręczna Bąbel",
+        k: "detailing",
+        c: "#0284c7",
+        o: ["4,8", 187],
+      },
+      {
+        n: "Myjnia Samochodowa Lśnienie",
+        k: "detailing",
+        c: "#1d4ed8",
+        o: ["4,9", 132],
+      },
+      { n: "Car Wash Nowak", k: "detailing", c: "#0f766e", o: ["4,7", 96] },
+      {
+        n: "Myjnia Parowa Kowalski",
+        k: "detailing",
+        c: "#334155",
+        o: ["4,9", 58],
+      },
+    ],
+  },
+  {
+    slug: "korepetytora",
+    dla: "korepetytora",
+    krotko: "Korepetycje",
+    tytul: "Strona internetowa dla korepetytora od 1 050 zł netto w 2 dni",
+    opis: "Strona korepetytora: przedmioty i poziomy, cena za lekcję, wyniki uczniów, wolne godziny i zapis na lekcję próbną. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Korepetytora szuka zwykle rodzic przed egzaminem ósmoklasisty albo maturą. Chce wiedzieć, czego uczysz, ile to kosztuje, jakie masz wyniki i czy masz wolny termin.",
+    musi: [
+      [
+        "Przedmioty i poziomy",
+        "Matematyka, fizyka, angielski. Szkoła podstawowa, liceum, matura rozszerzona.",
+      ],
+      [
+        "Cena za lekcję",
+        "Cena za 60 i 90 minut, online i stacjonarnie, pakiety lekcji.",
+      ],
+      [
+        "Wyniki uczniów",
+        "Średnie wyniki z matury, przyjęcia do wybranych liceów. Rodzica przekonują liczby.",
+      ],
+      [
+        "Lekcja próbna",
+        "Formularz z klasą, przedmiotem i celem. Pierwszy krok bez zobowiązań.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy korepetytor potrzebuje strony, skoro mam ogłoszenia?",
+        a: "Ogłoszenie znika w tłumie innych. Strona z wynikami uczniów i opiniami pozwala brać wyższą stawkę.",
+      },
+      {
+        q: "Czy na stronie mogą być wolne godziny?",
+        a: "Tak. Pokazujemy wolne godziny w tygodniu, które aktualizujemy na Twoją prośbę, albo podpinamy kalendarz.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Korepetycje Matematyka Nowak",
+        k: "inne",
+        c: "#1d4ed8",
+        o: ["5,0", 87],
+      },
+      {
+        n: "Korepetycje z Fizyki Kowalski",
+        k: "inne",
+        c: "#7c3aed",
+        o: ["4,9", 64],
+      },
+      { n: "Matura Plus Mazur", k: "inne", c: "#0f766e", o: ["4,9", 53] },
+      {
+        n: "Korepetycje Językowe Wiśniewska",
+        k: "inne",
+        c: "#b45309",
+        o: ["5,0", 41],
+      },
+    ],
+  },
+  {
+    slug: "szkoly-muzycznej",
+    dla: "szkoły muzycznej",
+    krotko: "Szkoła muzyczna",
+    tytul: "Strona internetowa dla szkoły muzycznej od 1 050 zł netto w 2 dni",
+    opis: "Strona szkoły muzycznej: lekcje gry na pianinie, gitarze i perkusji, śpiew, cennik, nauczyciele i zapis na lekcję próbną. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Do prywatnej szkoły muzycznej zapisuje rodzic z dzieckiem albo dorosły, który zawsze chciał grać. Obaj szukają instrumentu, ceny i dnia, który pasuje.",
+    musi: [
+      [
+        "Instrumenty",
+        "Pianino, gitara, perkusja, skrzypce, śpiew. Każdy z opisem lekcji i wiekiem ucznia.",
+      ],
+      [
+        "Cennik i pakiety",
+        "Lekcja 30 i 45 minut, karnet miesięczny, lekcje w parze.",
+      ],
+      [
+        "Nauczyciele",
+        "Zdjęcie, wykształcenie, instrument. Rodzic chce wiedzieć, kto uczy dziecko.",
+      ],
+      ["Lekcja próbna", "Formularz z instrumentem, wiekiem i dniem tygodnia."],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie mogą być nagrania uczniów?",
+        a: "Tak, z YouTube albo z koncertów, za zgodą rodziców. Nic nie przekonuje lepiej niż dziecko grające po roku nauki.",
+      },
+      {
+        q: "Czy mogę zmieniać grafik i nauczycieli?",
+        a: "Zmiany po starcie robimy my. Wysyłasz nowe dane, a my aktualizujemy stronę.",
+      },
+    ],
+    przyklady: [
+      { n: "Szkoła Muzyczna Forte", k: "inne", c: "#7c3aed", o: ["4,9", 132] },
+      { n: "Ognisko Muzyczne Nuta", k: "inne", c: "#b45309", o: ["4,9", 87] },
+      { n: "Akademia Muzyki Allegro", k: "inne", c: "#be185d", o: ["5,0", 64] },
+      { n: "Lekcje Gitary Kowalski", k: "inne", c: "#0f766e", o: ["4,9", 41] },
+    ],
+  },
+  {
+    slug: "pizzerii",
+    dla: "pizzerii",
+    krotko: "Pizzeria",
+    tytul: "Strona internetowa dla pizzerii od 1 050 zł netto w 2 dni",
+    opis: "Strona pizzerii: menu z cenami, zamówienia z dowozem bez prowizji portali, czas dostawy, godziny otwarcia i strefy dowozu. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Pizzeria płaci portalom do zamówień nawet 30% od każdej pizzy. Stały klient chętnie zamówi bezpośrednio, jeśli znajdzie Twoją stronę z menu i telefonem szybciej niż aplikację.",
+    musi: [
+      [
+        "Menu z cenami",
+        "Pizze z rozmiarami i cenami, dodatki, zestawy. Czytelne na telefonie.",
+      ],
+      [
+        "Zamówienie bezpośrednie",
+        "Duży przycisk „Zadzwoń” albo formularz zamówienia. Bez prowizji od każdej pizzy.",
+      ],
+      [
+        "Strefy i czas dowozu",
+        "Ulice i osiedla, minimalne zamówienie, koszt dowozu, czas dostawy.",
+      ],
+      [
+        "Godziny i lunch",
+        "Godziny otwarcia, zestawy lunchowe, oferta na imprezy.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona zastąpi Pyszne.pl?",
+        a: "Nie musi. Portal daje nowych klientów, a strona przejmuje stałych, od których nie płacisz prowizji.",
+      },
+      {
+        q: "Czy mogę przyjmować zamówienia z płatnością online?",
+        a: "Tak. Prosty formularz robimy w cenie strony, zamówienia z płatnością online wyceniamy osobno.",
+      },
+    ],
+    przyklady: [
+      { n: "Pizzeria Da Mario", k: "gastro", c: "#b91c1c", o: ["4,8", 312] },
+      {
+        n: "Pizzeria Napoli Kowalski",
+        k: "gastro",
+        c: "#15803d",
+        o: ["4,7", 187],
+      },
+      { n: "Pizza Forno", k: "gastro", c: "#c2410c", o: ["4,9", 143] },
+      { n: "Pizzeria Bella Nowak", k: "gastro", c: "#be123c", o: ["4,8", 96] },
+    ],
+  },
 ];
