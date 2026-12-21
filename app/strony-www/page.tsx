@@ -299,6 +299,25 @@ export default function StronyWww() {
               <Link href="/projektowanie-stron-internetowych-warszawa" className="font-semibold text-accent underline underline-offset-2">
                 Strony pod frazy z Twojej dzielnicy
               </Link>
+              . Inne miasta:{" "}
+              <Link href="/projektowanie-stron-internetowych-krakow" className="font-semibold text-accent underline underline-offset-2">
+                Kraków
+              </Link>,{" "}
+              <Link href="/projektowanie-stron-internetowych-wroclaw" className="font-semibold text-accent underline underline-offset-2">
+                Wrocław
+              </Link>,{" "}
+              <Link href="/projektowanie-stron-internetowych-poznan" className="font-semibold text-accent underline underline-offset-2">
+                Poznań
+              </Link>,{" "}
+              <Link href="/projektowanie-stron-internetowych-gdansk" className="font-semibold text-accent underline underline-offset-2">
+                Gdańsk
+              </Link>,{" "}
+              <Link href="/projektowanie-stron-internetowych-lodz" className="font-semibold text-accent underline underline-offset-2">
+                Łódź
+              </Link>,{" "}
+              <Link href="/projektowanie-stron-internetowych-katowice" className="font-semibold text-accent underline underline-offset-2">
+                Katowice
+              </Link>
               .
             </p>
           </div>

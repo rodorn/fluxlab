@@ -428,6 +428,36 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona escape roomu: pokoje z poziomem trudności, cennik za grupę, rezerwacja terminu online, urodziny i integracje firmowe. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/projektowanie-stron-internetowych-krakow",
+    "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-wroclaw",
+    "tytul": "Projektowanie stron internetowych we Wrocławiu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm we Wrocławiu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-poznan",
+    "tytul": "Projektowanie stron internetowych w Poznaniu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Poznaniu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-gdansk",
+    "tytul": "Projektowanie stron internetowych w Gdańsku od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Gdańsku: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-lodz",
+    "tytul": "Projektowanie stron internetowych w Łodzi od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Łodzi: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-katowice",
+    "tytul": "Projektowanie stron internetowych w Katowicach od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Katowicach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-warszawa",
     "tytul": "Projektowanie stron internetowych w Warszawie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm z Warszawy: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."

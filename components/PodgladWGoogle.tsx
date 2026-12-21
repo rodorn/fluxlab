@@ -32,20 +32,32 @@ const ascii = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-export default function PodgladWGoogle() {
+export default function PodgladWGoogle({
+  miasto = "Warszawa",
+  wMiescie = "W Warszawie",
+  dzielnice = DZIELNICE,
+  przyklad = "„fryzjer mokotów”, „mechanik bemowo”",
+  zdarzenie = "warszawa_podglad",
+}: {
+  miasto?: string;
+  wMiescie?: string;
+  dzielnice?: [string, string][];
+  przyklad?: string;
+  zdarzenie?: string;
+}) {
   const [branza, setBranza] = useState("Fryzjer");
   const [d, setD] = useState(0);
   const ruszyl = useRef(false);
   const ruch = () => {
     if (ruszyl.current) return;
     ruszyl.current = true;
-    zglosZdarzenie("warszawa_podglad");
+    zglosZdarzenie(zdarzenie);
   };
 
   const b = branza.trim() || "Twoja usługa";
-  const [nazwa, loc] = DZIELNICE[d];
+  const [nazwa, loc] = dzielnice[d];
   const domena = `${ascii(b) || "twoja-firma"}-${ascii(nazwa)}.pl`;
-  const tytul = `${b} ${nazwa}, Warszawa: cennik i zapis online`;
+  const tytul = `${b} ${nazwa}, ${miasto}: cennik i zapis online`;
   const opis = `${b} ${loc}: cennik, wolne terminy i zapis online. Dojazd, godziny otwarcia i opinie klientów z okolicy. Zadzwoń albo napisz.`;
 
   return (
@@ -56,9 +68,9 @@ export default function PodgladWGoogle() {
           Tak Twoja firma może wyglądać w Google
         </h2>
         <p className="mt-3 max-w-2xl text-gray-600 dark:text-gray-300">
-          W Warszawie ludzie szukają usług razem z dzielnicą: „fryzjer mokotów”,
-          „mechanik bemowo”. Wpisz swoją branżę i wybierz dzielnicę. Tytuł i
-          opis pod taką frazę piszemy dla każdej podstrony.
+          {wMiescie} ludzie szukają usług razem z dzielnicą: {przyklad}. Wpisz
+          swoją branżę i wybierz dzielnicę. Tytuł i opis pod taką frazę piszemy
+          dla każdej podstrony.
         </p>
 
         <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.2fr]">
@@ -80,7 +92,7 @@ export default function PodgladWGoogle() {
               Dzielnica
             </p>
             <div className="mt-2 flex flex-wrap gap-2">
-              {DZIELNICE.map(([n], i) => (
+              {dzielnice.map(([n], i) => (
                 <button
                   key={n}
                   type="button"
