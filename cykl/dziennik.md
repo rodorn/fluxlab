@@ -15650,3 +15650,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 (indeksowanie, od 08:40) w następnym cyklu.
 
+
+## 2026-12-21 11:20
+**Kanał:** widoczność w wyszukiwarce (plan ruchu Z3, Z4, Z5), pomocniczo KSeF.
+**Co zrobione:** Z4 odczyt GSC (7 zapytań na poz. 11-30 z >=20 wyświetleniami, plik cykl/z4-gsc-2026-12-21.txt) i Z5: 6 linków wewnętrznych do stron „zeskanowana, niezindeksowana". Z3 częściowo: GSC odrzuciło prośbę o zindeksowanie nowego artykułu (limit dnia), IndexNow poszedł w Z2.
+**Ruch:** kolejne liczby w raporcie zbiorczym; tydzień: 3689 sesji, 7 rozpoczęło formularz, 0 wysłało zapytanie.
+**Dowód:** commit 5e7e570e; 6 linków sprawdzonych na produkcji (200); najbliżej strony 1: /strefa-wiedzy/ocr-a-ksef poz. 11,0.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 „Poproś o zindeksowanie" dla /strefa-wiedzy/program-do-faktur-przed-ksef-2027 po odnowieniu limitu (jutro, Z17); Z6 (od 11:40) na bazie z4-gsc-2026-12-21.txt: ocr-a-ksef i asystent-ai-na-stronie.

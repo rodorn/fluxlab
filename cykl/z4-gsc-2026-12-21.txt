@@ -1,0 +1,11 @@
+Z4 GSC 21.12.2026, okres 22.11-19.12 (28 dni), zapytania bez „flux”, poz. 11-30, >=20 wyświetleń. Znaleziono 7 (kryteria dają mniej niż 10).
+zapytanie | wyświetlenia | pozycja | strona
+asystent ai dla firmy | 64 | 25,7 | /asystent-ai-na-stronie (to zapytanie ma 92 wyśw. na stronie, poz. 27,4)
+automatyzacja raportowania | 44 | 19,9 | /automatyzacja-raportowania (poz. 21,0, 69 wyśw.)
+ocr a ksef | 34 | 24,4 | /strefa-wiedzy/ocr-a-ksef (poz. 11,0, 24 wyśw.)
+webhook | 29 | 11,6 | /strefa-wiedzy/webhook-co-to-jest
+landing page | 29 | 23,7 | /strefa-wiedzy/jak-zrobic-landing-page
+ksef ocr | 27 | 19,9 | /strefa-wiedzy/ocr-a-ksef (poz. 10,9) i /automatyzacja-dla-biur-rachunkowych (poz. 61)
+crm dla firm leasingowych | 25 | 14,3 | /automatyzacja-crm-leasing (poz. 3,5 na stronie, 47 wyśw.)
+Wejście do Z6: /strefa-wiedzy/ocr-a-ksef (najbliżej strony 1, poz. 11) i /asystent-ai-na-stronie.
+Nowy artykuł program-do-faktur-przed-ksef-2027: poza indeksem (GSC: nie znajduje się w Google), 0 wyświetleń.
