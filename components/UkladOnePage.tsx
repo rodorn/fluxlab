@@ -18,7 +18,7 @@ const SEKCJE: Sekcja[] = [
 ];
 
 const LIMIT = 7;
-const EKRAN = 560;
+const EKRAN = 120;
 
 function Wnetrze({ k, nazwa }: { k: string; nazwa: string }) {
   const linia = "h-1.5 rounded-full bg-gray-200 dark:bg-gray-700";
@@ -227,10 +227,9 @@ export default function UkladOnePage() {
                 </dd>
               </div>
               <div className="rounded-2xl bg-white p-4 dark:bg-gray-900">
-                <dt className="text-xs text-gray-500">Długość</dt>
+                <dt className="text-xs text-gray-500">Ekrany telefonu</dt>
                 <dd className="mt-1 text-2xl font-bold tabular-nums text-gray-900 dark:text-white">
                   {String(ekrany).replace(".", ",")}
-                  <span className="text-sm font-semibold"> ekranu</span>
                 </dd>
               </div>
               <div className="rounded-2xl bg-white p-4 dark:bg-gray-900">
@@ -246,7 +245,7 @@ export default function UkladOnePage() {
               className="mt-4 max-w-lg text-sm text-gray-700 dark:text-gray-300"
             >
               {zaDuzo
-                ? `${wybrane.length} sekcji to za dużo na jedną stronę: klient przewija ${String(ekrany).replace(".", ",")} ekranu, zanim dojdzie do kontaktu. Lepiej rozbić to na 5 podstron za 1 050 zł, wtedy każda usługa ma własny adres i własne frazy w Google.`
+                ? `${wybrane.length} sekcji to za dużo na jedną stronę: klient przewija ponad ${Math.floor(ekrany)} ekranów telefonu, zanim dojdzie do kontaktu. Lepiej rozbić to na 5 podstron za 1 050 zł, wtedy każda usługa ma własny adres i własne frazy w Google.`
                 : `One page do ${LIMIT} sekcji za 490 zł netto, gotowa w 2 dni robocze. Dodaj jeszcze ${LIMIT - wybrane.length} ${LIMIT - wybrane.length === 1 ? "sekcję" : "sekcje"} bez dopłaty.`}
             </p>
           </div>
