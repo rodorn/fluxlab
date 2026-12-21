@@ -1,34 +1,3 @@
-=== 2026-11-15 22:43:00 start
-Zrobiłem Z12 z planu, czyli bilans dnia. Nic nie poszło w świat: to zadanie pomiarowe, a w niedzielę nie ma wysyłek. Następne zadanie, Z13, ma termin „nie wcześniej niż 16.11 00:40”, więc na tym cyklu skończyłem.
-
-| Kanał (po odsiewie) | 14/15.11 | 15/16.11 |
-|---|---|---|
-| Ludzie | 51 | 54 |
-| google-ads: sesje, odsłony na sesję, form_start | 5, 1,0, 0 | 12, 1,17, 0 |
-| chatgpt | 2 | 6 |
-| Google (organic) | 5 | 3 |
-| Facebook | 4 | 2 |
-| Uruchomienia narzędzi | 3 | 0 |
-| form_start / lead_* | 2 / 0 | 2 / 0 |
-
-- **Raport ruchu za ostatnią dobę:** 209 odsłon, 141 osób, o 6% mniej niż średnia. Przez 7 dni było 969 sesji, z tego 8 rozpoczętych formularzy i 1 wysłane zapytanie.
-- **Google Ads:** 12 sesji, ale nadal żadnego rozpoczętego formularza.
-- **ChatGPT:** 6 sesji, najlepsza doba w tygodniu.
-- **Pobrania:** 29 plików, po 4-5 z każdego z 7 PDF-ów. Taki równy rozkład wygląda na jeden automat, a nie na ludzi.
-- **Wejścia ze Stripe:** dwie sesje na `/zakup/dziekujemy` (Chrome na Linuksie, 10:18 i 10:24) to najpewniej test zakupu, nie klient.
-- **Maile na poniedziałek 16.11:** 44 gotowe i niewysłane, rozpisane na 4 partie w `~/Projekty/mail-audyt/partie-wp-2026-11-16.txt`.
-- **Z7:** dalej `[!]`. Wysyłkę wstrzymał budżet („wstrzymaj”), a 3 kandydatów z Z6 czeka w pliku.
-- **Zoho:** jedno „Wypisz mnie” od barto28@op.pl. Zajmie się nim Z13.
-
-Search Console jest nadal wylogowany i wymaga Twojego logowania: https://search.google.com/search-console w profilu `~/.config/chrome-google`.
-
-Bilans jest w `cykl/dziennik.md` (wpis 15.11 22:50), a wynik dopisałem przy Z12 w `cykl/plan-ruchu.md`.
-=== 2026-11-15 22:44:33 koniec, kod 0
-=== 2026-11-16 00:43:00 start
-Zrobiłem Z13 z planu 15.11, czyli sprawdzenie nocnych odpowiedzi na outreach. Ten cykl nic nie wysłał ani nie opublikował.
-
-| Pomiar | Wynik |
-|---|---|
 | Resend, 12 maili partii 1 wordpress | 9 doręczonych, 3 odbite (dental-practice.pl, medicavision.pl, magnolianailbar.pl, te same co wcześniej) |
 | Odpowiedzi w Zoho od 14.11 10:00 | 0, w tym 0 pytań o wycenę |
 | Wejścia z kampanii wordpress od 14.11 10:00 | 0 z 323 sesji |
@@ -1999,3 +1968,34 @@ Raportu ruchu `raport_ruchu.py` nie uruchamiałem. W dzienniku są liczby z Z1 0
 === 2026-12-20 18:43:59 koniec, kod 0
 === 2026-12-20 20:43:00 start
 === 2026-12-20 22:43:00 start
+=== 2026-12-21 00:43:00 start
+=== 2026-12-21 02:43:00 start
+=== 2026-12-21 04:43:01 start
+=== 2026-12-21 06:43:00 start
+Cykl 21.12 06:43: zrobione zadanie Z1 z planu, czyli pomiar kanałów. Nic nie wdrożono, nie było commita.
+
+Ostatnia doba to według raportu 779 odsłon i 397 osób. Prawie wszystko to skanery poczty (445 wejść z b2b-email i 443 otwarcia maili). Po odsianiu botów zostało 54 sesji ludzi.
+
+| kanał | doba | 7 dni |
+|---|---|---|
+| Google | 5 | 175 |
+| Bing | 2 | 20 |
+| Facebook | 6 | 43 |
+| YouTube | 0 | 8 |
+| AI | 0 | 4 |
+| b2b | 1 | 39 |
+| bez odsyłacza | 35 | 363 |
+
+Lejek formularzy w 7 dni: 7 rozpoczęć, 0 wysłanych zapytań. Uruchomień narzędzi w dobie: 0.
+
+W planie Z1 mówi o wpisie do propozycji dla kanału z 0 przez 3 doby. Żaden kanał z tabeli tego nie spełnia, bo YouTube i AI mają ruch w tygodniu. Z doby na dobę nie sprawdzałem, bo pomiar daje tylko doby i 7 dni. Zostaje X z 0 w tygodniu, ale plan nie ma dla niego zadań.
+
+W `cykl/plan-ruchu.md` Z1 jest oznaczone `[x]`. Wpis z tabelą jest w `cykl/dziennik.md`.
+
+Z2 (artykuł KSeF) ma godzinę 07:40, a Z3 (indeksowanie) 08:40. Czekają na kolejne cykle.
+
+Dla Pawła: nic.
+=== 2026-12-21 06:43:36 koniec, kod 0
+=== 2026-12-21 08:43:00 start
+=== 2026-12-21 10:43:00 start
+=== 2026-12-21 12:43:00 start

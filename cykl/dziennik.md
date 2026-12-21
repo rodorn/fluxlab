@@ -15658,3 +15658,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** commit 5e7e570e; 6 linków sprawdzonych na produkcji (200); najbliżej strony 1: /strefa-wiedzy/ocr-a-ksef poz. 11,0.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z3 „Poproś o zindeksowanie" dla /strefa-wiedzy/program-do-faktur-przed-ksef-2027 po odnowieniu limitu (jutro, Z17); Z6 (od 11:40) na bazie z4-gsc-2026-12-21.txt: ocr-a-ksef i asystent-ai-na-stronie.
+
+## 2026-12-21 12:50
+**Kanał:** widoczność w wyszukiwarce (plan ruchu Z6).
+**Co zrobione:** krótsze title i description dla /asystent-ai-na-stronie (title 62→52, opis 152→137 znaków) i opis /strefa-wiedzy/ocr-a-ksef (132→129, fraza „KSeF OCR” z przodu); treść stron bez zmian.
+**Ruch:** ostatnia doba 1356 odsłon, 639 osób (spadek 9% wobec średniej); tydzień 10126 odsłon, 3699 osób; YouTube 0 sesji w dobie, LinkedIn 0.
+**Dowód:** commit 306b2561, curl z produkcji pokazuje nowe metadane, IndexNow wysłany. Lokalny build nadal pada (symlink node_modules), spojnosc/jakosc nie przeszły lokalnie, Vercel zbudował.
+**Dla Pawła:** nic.
+**Zostało otwarte:** kolejne „- [ ]” w planie; pomiar pozycji obu stron po 28 dniach (ok. 18.01).
