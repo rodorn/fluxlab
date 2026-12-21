@@ -23,6 +23,7 @@ export const SEKCJE: Sekcja[] = [
         hub: "/strony-www",
         strony: [
           s("/strony-www", "Strony internetowe"),
+          s("/landing-page-na-zamowienie", "Landing page na zamówienie"),
           s("/ile-kosztuje-strona-internetowa", "Ile kosztuje strona internetowa"),
           s("/landing-z-platnoscia", "Landing z płatnością"),
           s("/strona-po-wlamaniu", "Ratunek po włamaniu na stronę"),
