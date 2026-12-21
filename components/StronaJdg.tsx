@@ -210,9 +210,7 @@ const FORMY = [
 ] as const;
 
 const zl = (x: number) =>
-  `${Math.round(x)
-    .toLocaleString("pl-PL")
-    .replace(/\u00a0/g, " ")} zł`;
+  `${String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, " ")} zł`;
 
 function Liczba({ v }: { v: number }) {
   const [p, setP] = useState(v);
@@ -417,14 +415,14 @@ export default function StronaJdg() {
                   <p className="mt-2 text-[11px] opacity-90">
                     {d.miasto ? `${d.miasto} i okolice` : "Twoja okolica"}
                   </p>
-                  <div className="mt-4 flex gap-2">
+                  <div className="mt-4 flex items-center gap-2">
                     <span
-                      className="rounded-full bg-white px-3 py-1.5 text-[11px] font-bold"
+                      className="whitespace-nowrap rounded-full bg-white px-3 py-1.5 text-[11px] font-bold leading-none"
                       style={{ color: branza.kolor }}
                     >
                       Zadzwoń
                     </span>
-                    <span className="rounded-full border border-white/70 px-3 py-1.5 text-[11px] font-bold">
+                    <span className="whitespace-nowrap rounded-full border border-white/70 px-3 py-1.5 text-[11px] font-bold leading-none">
                       Bezpłatna wycena
                     </span>
                   </div>
@@ -595,11 +593,11 @@ export default function StronaJdg() {
                       ? "(VAT odliczasz)"
                       : "z VAT (zwolniony z VAT)"}
                   </dt>
-                  <dd className="font-semibold">{zl(wydatek)}</dd>
+                  <dd className="whitespace-nowrap font-semibold">{zl(wydatek)}</dd>
                 </div>
                 <div className="flex justify-between gap-3">
                   <dt>Mniej podatku i składki ({f.opis})</dt>
-                  <dd className="font-semibold text-emerald-700 dark:text-emerald-400">
+                  <dd className="whitespace-nowrap font-semibold text-emerald-700 dark:text-emerald-400">
                     −{zl(ulga)}
                   </dd>
                 </div>
