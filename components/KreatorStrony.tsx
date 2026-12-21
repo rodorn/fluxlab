@@ -328,8 +328,12 @@ function Makieta({
         >
           <span className="font-medium">{n}</span>
           <i
-            className="flex-1 border-b border-dotted"
-            style={{ borderColor: ciemny ? "#a8a29e" : `${kolor}66` }}
+            className="h-[2px] flex-1"
+            style={{
+              backgroundImage: `radial-gradient(circle at 1px 1px, ${ciemny ? "#a8a29e" : `${kolor}88`} 1px, transparent 1.3px)`,
+              backgroundSize: "5px 2px",
+              backgroundRepeat: "repeat-x",
+            }}
           />
           <span className="font-semibold" style={{ color: kolor }}>
             {c}
