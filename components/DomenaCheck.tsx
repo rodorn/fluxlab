@@ -20,6 +20,137 @@ interface Wynik {
   dniDoKonca?: number | null;
   wygladaNaWykonawce?: boolean;
   komentarz?: string;
+  strona?: { ip: string; dostawca: string | null; siec: string | null; kraj: string | null } | null;
+  poczta?: { dostawca: string | null; serwery: string[] } | null;
+  certyfikat?: {
+    wystawca: string | null;
+    wazneDo: string | null;
+    dni: number | null;
+    poprawny: boolean;
+    blad: string | null;
+  } | null;
+}
+
+function Kafel({
+  etykieta,
+  wartosc,
+  szczegol,
+  uwaga,
+  i,
+}: {
+  etykieta: string;
+  wartosc: string;
+  szczegol?: string | null;
+  uwaga?: boolean;
+  i: number;
+}) {
+  return (
+    <div
+      style={{ animationDelay: `${i * 90}ms` }}
+      className={`animate-fade-up min-w-0 rounded-lg border p-3 ${
+        uwaga
+          ? "border-red-400/70 bg-red-50 dark:bg-red-950/30"
+          : "border-gray-200 bg-white/80 dark:border-gray-700 dark:bg-gray-950/50"
+      }`}
+    >
+      <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+        {etykieta}
+      </p>
+      <p
+        className={`mt-1 truncate text-base font-bold ${
+          uwaga ? "text-red-700 dark:text-red-400" : "text-gray-900 dark:text-white"
+        }`}
+        title={wartosc}
+      >
+        {wartosc}
+      </p>
+      {szczegol && (
+        <p className="mt-0.5 break-all text-xs text-gray-500 dark:text-gray-400">{szczegol}</p>
+      )}
+    </div>
+  );
+}
+
+function MapaAdresu({ w }: { w: Wynik }) {
+  const c = w.certyfikat;
+  const certZly = !!c && (!c.poprawny || (c.dni !== null && c.dni < 14));
+  const brakCert = c === null || c === undefined;
+  const miejsca = [
+    w.rejestrator ? ["domena", w.rejestrator] : null,
+    w.strona?.dostawca ? ["strona", w.strona.dostawca] : null,
+    w.poczta?.dostawca ? ["poczta", w.poczta.dostawca] : null,
+  ].filter(Boolean) as [string, string][];
+  const firmy = Array.from(new Set(miejsca.map(([, f]) => f)));
+  if (!w.strona && !w.poczta && brakCert && !w.rejestrator) return null;
+  return (
+    <div className="mt-5">
+      <p className="text-sm font-semibold text-gray-900 dark:text-white">
+        Gdzie co jest
+      </p>
+      <div className="mt-2 grid grid-cols-2 gap-2">
+        <Kafel
+          i={0}
+          etykieta="Domena wykupiona u"
+          wartosc={w.rejestrator || (w.status === "OK" ? "brak danych" : "rejestr poza .pl")}
+          szczegol={w.dostawcaDns ? `DNS: ${w.dostawcaDns}` : null}
+        />
+        <Kafel
+          i={1}
+          etykieta="Strona stoi na"
+          wartosc={w.strona?.dostawca || "nie odpowiada"}
+          szczegol={w.strona ? `IP ${w.strona.ip}${w.strona.kraj ? `, ${w.strona.kraj}` : ""}` : "brak adresu IP"}
+          uwaga={!w.strona}
+        />
+        <Kafel
+          i={2}
+          etykieta="Pocztę obsługuje"
+          wartosc={w.poczta ? w.poczta.dostawca || "brak poczty" : "brak danych"}
+          szczegol={w.poczta?.serwery[0] || null}
+        />
+        <Kafel
+          i={3}
+          etykieta="Certyfikat SSL"
+          wartosc={
+            brakCert
+              ? "brak HTTPS"
+              : c.dni !== null && c.dni < 0
+                ? "wygasł"
+                : !c.poprawny
+                  ? "nieprawidłowy"
+                  : c.wystawca || "jest"
+          }
+          szczegol={
+            c?.wazneDo
+              ? `ważny do ${c.wazneDo}${c.dni !== null && c.dni >= 0 ? ` (${c.dni} dni)` : ""}`
+              : null
+          }
+          uwaga={brakCert || certZly}
+        />
+      </div>
+      {firmy.length > 1 && (
+        <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+          Adres firmy jest w {firmy.length} różnych miejscach: {firmy.join(", ")}.
+          To lista firm, z którymi rozmawiasz przy awarii, przeniesieniu albo
+          zmianie wykonawcy, i każda ma osobne konto i osobny termin płatności.
+        </p>
+      )}
+      {(brakCert || certZly) && (
+        <p className="mt-2 text-sm text-red-700 dark:text-red-400">
+          {brakCert
+            ? "Strona nie odpowiada po HTTPS, więc przeglądarka pokaże ostrzeżenie albo nic. "
+            : c && c.dni !== null && c.dni < 0
+              ? "Certyfikat wygasł, więc przeglądarka blokuje stronę ostrzeżeniem. "
+              : c && !c.poprawny
+              ? "Przeglądarka pokaże ostrzeżenie o niebezpiecznym połączeniu. "
+              : "Certyfikat zaraz wygaśnie, a wtedy przeglądarka zablokuje stronę. "}
+          <a href="/naprawa-https" className="underline underline-offset-2">
+            Sprawdź HTTPS dokładnie
+          </a>
+          .
+        </p>
+      )}
+    </div>
+  );
 }
 
 const MOTYW: Record<string, { ramka: string; tlo: string; tekst: string; etykieta: string }> = {
@@ -108,6 +239,9 @@ export default function DomenaCheck() {
             `Zarejestrowana: ${wynik.zarejestrowana || "brak danych"}`,
             `Rejestrator: ${wynik.rejestrator || "brak danych"}`,
             `Serwery DNS: ${(wynik.serwery || []).join(", ") || "brak"}`,
+            `Strona: ${wynik.strona?.dostawca || "brak"} (${wynik.strona?.ip || "-"})`,
+            `Poczta: ${wynik.poczta?.dostawca || "brak"}`,
+            `SSL: ${wynik.certyfikat ? `${wynik.certyfikat.wystawca}, do ${wynik.certyfikat.wazneDo}${wynik.certyfikat.poprawny ? "" : ", nieprawidłowy"}` : "brak"}`,
           ].join("\n"),
         }),
       });
@@ -135,7 +269,8 @@ export default function DomenaCheck() {
         W rejestrze domen wpisany jest jeden podmiot i to on decyduje o adresie,
         stronie i całej poczcie firmowej. Bywa, że jest nim firma, która kiedyś
         robiła stronę, a nie sama firma. Sprawdzamy to w publicznym rejestrze,
-        razem z operatorem domeny, serwerami DNS i datą wygaśnięcia.
+        razem z operatorem domeny, datą wygaśnięcia, hostingiem strony,
+        dostawcą poczty i certyfikatem SSL.
       </p>
       <Przyklady
         pozycje={[
@@ -177,6 +312,7 @@ export default function DomenaCheck() {
             {wynik.naglowek}
           </p>
           <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">{wynik.opis}</p>
+          {wynik.status === "INNA_KONCOWKA" && <MapaAdresu w={wynik} />}
         </div>
       )}
 
@@ -209,12 +345,6 @@ export default function DomenaCheck() {
                 {wynik.zarejestrowana || "brak danych"}
               </dd>
             </div>
-            <div className="flex gap-2">
-              <dt className="text-gray-500 dark:text-gray-400">Operator:</dt>
-              <dd className="font-medium text-gray-900 dark:text-white">
-                {wynik.rejestrator || "brak danych"}
-              </dd>
-            </div>
             {wynik.dostawcaDns && (
               <div className="flex gap-2 sm:col-span-2">
                 <dt className="shrink-0 text-gray-500 dark:text-gray-400">Serwery DNS:</dt>
@@ -227,6 +357,8 @@ export default function DomenaCheck() {
               </div>
             )}
           </dl>
+
+          <MapaAdresu w={wynik} />
 
           {wynik.rejestrator && (
             <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">

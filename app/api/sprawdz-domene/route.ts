@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { promises as dns } from "node:dns";
+import tls from "node:tls";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -108,6 +110,201 @@ function dataZdarzenia(
   return z ? z.eventDate.slice(0, 10) : null;
 }
 
+
+// Te same slowa szukamy w nazwie sieci IP, nazwie wlasciciela adresu i w
+// odwrotnym DNS, bo kazdy hosting podpisuje sie inaczej.
+const HOSTINGI: [string, string][] = [
+  ["vercel", "Vercel"],
+  ["cloudflare", "Cloudflare"],
+  ["netlify", "Netlify"],
+  ["home.pl", "home.pl"],
+  ["homepl", "home.pl"],
+  ["nazwa.pl", "nazwa.pl"],
+  ["nazwapl", "nazwa.pl"],
+  ["cyberfolks", "cyber_Folks"],
+  ["cyber_folks", "cyber_Folks"],
+  ["cyber-folks", "cyber_Folks"],
+  ["linuxpl", "cyber_Folks"],
+  ["ovh", "OVHcloud"],
+  ["hostinger", "Hostinger"],
+  ["dhosting", "dhosting.pl"],
+  ["zenbox", "Zenbox"],
+  ["lh.pl", "LH.pl"],
+  ["lhpl", "LH.pl"],
+  ["mydevil", "MyDevil"],
+  ["seohost", "SEOHOST"],
+  ["hekko", "Hekko"],
+  ["atthost", "AtThost"],
+  ["atman", "Atman"],
+  ["hetzner", "Hetzner"],
+  ["digitalocean", "DigitalOcean"],
+  ["amazon", "Amazon AWS"],
+  ["aws", "Amazon AWS"],
+  ["google", "Google Cloud"],
+  ["microsoft", "Microsoft Azure"],
+  ["azure", "Microsoft Azure"],
+  ["wix", "Wix"],
+  ["shopify", "Shopify"],
+  ["squarespace", "Squarespace"],
+  ["webflow", "Webflow"],
+  ["github", "GitHub Pages"],
+  ["fastly", "Fastly"],
+  ["akamai", "Akamai"],
+  ["iq.pl", "IQ PL"],
+  ["kylos", "Kylos"],
+  ["webd", "Webd"],
+];
+
+const POCZTY: [string, string][] = [
+  ["google.com", "Google Workspace"],
+  ["googlemail", "Google Workspace"],
+  ["outlook.com", "Microsoft 365"],
+  ["zoho", "Zoho Mail"],
+  ["home.pl", "home.pl"],
+  ["nazwa.pl", "nazwa.pl"],
+  ["ovh", "OVHcloud"],
+  ["cyberfolks", "cyber_Folks"],
+  ["cyber-folks", "cyber_Folks"],
+  ["linuxpl", "cyber_Folks"],
+  ["hostinger", "Hostinger"],
+  ["zenbox", "Zenbox"],
+  ["dhosting", "dhosting.pl"],
+  ["lh.pl", "LH.pl"],
+  ["mydevil", "MyDevil"],
+  ["seohost", "SEOHOST"],
+  ["atthost", "AtThost"],
+  ["hekko", "Hekko"],
+  ["icloud", "iCloud"],
+  ["yandex", "Yandex"],
+  ["protonmail", "Proton Mail"],
+  ["trendmicro", "filtr Trend Micro"],
+  ["mimecast", "filtr Mimecast"],
+  ["pphosted", "filtr Proofpoint"],
+  ["barracuda", "filtr Barracuda"],
+  ["iq.pl", "IQ PL"],
+];
+
+function dopasuj(tekst: string, lista: [string, string][]): string | null {
+  const t = tekst.toLowerCase();
+  return lista.find(([k]) => t.includes(k))?.[1] || null;
+}
+
+function zTimeoutem<T>(p: Promise<T>, ms: number): Promise<T> {
+  return Promise.race([
+    p,
+    new Promise<T>((_, rej) => setTimeout(() => rej(new Error("timeout")), ms)),
+  ]);
+}
+
+interface Strona {
+  ip: string;
+  dostawca: string | null;
+  siec: string | null;
+  kraj: string | null;
+}
+
+async function gdzieStrona(domena: string): Promise<Strona | null> {
+  let ip: string | undefined;
+  try {
+    ip = (await zTimeoutem(dns.resolve4(domena), 4000))[0];
+  } catch {
+    try {
+      ip = (await zTimeoutem(dns.resolve4(`www.${domena}`), 4000))[0];
+    } catch {
+      return null;
+    }
+  }
+  if (!ip) return null;
+  const [rdap, ptr] = await Promise.allSettled([
+    fetch(`https://rdap.org/ip/${ip}`, {
+      headers: UA,
+      signal: AbortSignal.timeout(6000),
+    }).then((r) => (r.ok ? r.json() : null)),
+    zTimeoutem(dns.reverse(ip), 3000),
+  ]);
+  const d = rdap.status === "fulfilled" ? (rdap.value as Record<string, unknown> | null) : null;
+  const siec = d ? String(d.name || "") || null : null;
+  const fn = d ? nazwaAbonenta(d) : null;
+  const wlasciciel = fn && !/-mnt$/i.test(fn) ? fn : null;
+  const odwrotny = ptr.status === "fulfilled" ? ptr.value.join(" ") : "";
+  const dostawca =
+    dopasuj(`${siec || ""} ${wlasciciel || ""} ${odwrotny}`, HOSTINGI) ||
+    wlasciciel ||
+    siec;
+  return { ip, dostawca, siec, kraj: d ? (d.country as string) || null : null };
+}
+
+interface Poczta {
+  dostawca: string | null;
+  serwery: string[];
+}
+
+async function gdziePoczta(domena: string): Promise<Poczta | null> {
+  try {
+    const mx = (await zTimeoutem(dns.resolveMx(domena), 4000))
+      .sort((a, b) => a.priority - b.priority)
+      .map((m) => m.exchange.toLowerCase())
+      .filter(Boolean);
+    if (!mx.length) return { dostawca: null, serwery: [] };
+    return {
+      dostawca:
+        dopasuj(mx.join(" "), POCZTY) || mx[0].split(".").slice(-2).join("."),
+      serwery: mx.slice(0, 3),
+    };
+  } catch (e) {
+    const kod = (e as { code?: string }).code;
+    return kod === "ENODATA" || kod === "ENOTFOUND" ? { dostawca: null, serwery: [] } : null;
+  }
+}
+
+interface Certyfikat {
+  wystawca: string | null;
+  wazneDo: string | null;
+  dni: number | null;
+  poprawny: boolean;
+  blad: string | null;
+}
+
+function sprawdzCertyfikat(domena: string): Promise<Certyfikat | null> {
+  return new Promise((resolve) => {
+    const gniazdo = tls.connect({
+      host: domena,
+      port: 443,
+      servername: domena,
+      rejectUnauthorized: false,
+      timeout: 5000,
+    });
+    const koniec = (w: Certyfikat | null) => {
+      gniazdo.destroy();
+      resolve(w);
+    };
+    gniazdo.once("secureConnect", () => {
+      const c = gniazdo.getPeerCertificate();
+      if (!c || !c.valid_to) return koniec(null);
+      const wazne = new Date(c.valid_to);
+      const issuer = c.issuer as unknown as Record<string, string | undefined> | undefined;
+      koniec({
+        wystawca: issuer?.O || issuer?.CN || null,
+        wazneDo: wazne.toISOString().slice(0, 10),
+        dni: Math.floor((wazne.getTime() - Date.now()) / 86_400_000),
+        poprawny: gniazdo.authorized,
+        blad: gniazdo.authorized ? null : String(gniazdo.authorizationError || ""),
+      });
+    });
+    gniazdo.once("timeout", () => koniec(null));
+    gniazdo.once("error", () => koniec(null));
+  });
+}
+
+async function infrastruktura(domena: string) {
+  const [strona, poczta, certyfikat] = await Promise.all([
+    gdzieStrona(domena).catch(() => null),
+    gdziePoczta(domena).catch(() => null),
+    sprawdzCertyfikat(domena).catch(() => null),
+  ]);
+  return { strona, poczta, certyfikat };
+}
+
 export async function POST(request: Request) {
   let domena = "";
   try {
@@ -122,13 +319,15 @@ export async function POST(request: Request) {
       { status: 400 },
     );
   }
+  const infra = infrastruktura(domena);
   if (!/\.(pl|com\.pl|net\.pl|org\.pl|edu\.pl|waw\.pl|info\.pl|biz\.pl)$/.test(domena)) {
     return NextResponse.json({
       status: "INNA_KONCOWKA",
       domena,
+      ...(await infra),
       naglowek: "Na razie sprawdzamy tylko domeny polskie",
       opis:
-        "Rejestr, z którego korzystamy, obejmuje domeny z końcówką pl. Dla innych końcówek sprawdzimy to ręcznie, jeśli napiszesz.",
+        "Abonenta sprawdzamy w rejestrze domen z końcówką pl. Poniżej to, co widać dla każdej domeny: gdzie stoi strona, kto obsługuje pocztę i jaki jest certyfikat.",
     });
   }
 
@@ -205,6 +404,7 @@ export async function POST(request: Request) {
   return NextResponse.json({
     status: "OK",
     domena,
+    ...(await infra),
     werdykt,
     naglowek,
     abonent,
