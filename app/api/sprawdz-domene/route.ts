@@ -13,8 +13,6 @@ const UA = {
 const WYKONAWCA = [
   "informatyc",
   "informatyk",
-  "it ",
-  " it",
   "serwis",
   "software",
   "studio",
@@ -27,6 +25,36 @@ const WYKONAWCA = [
   "computer",
   "komputer",
   "system",
+];
+
+// Slowo musi zaczynac sie od rdzenia, zeby "ONET SA" nie wygladal na agencje
+// przez "net"; samo "it" tylko jako osobne slowo.
+const WYKONAWCA_RE = new RegExp(
+  `(^|[^a-ząćęłńóśźż])(${WYKONAWCA.join("|")})|(^|\\W)it(\\W|$)`,
+);
+
+// Serwery nazw zdradzaja, gdzie stoi strefa domeny, czyli zwykle hosting.
+const DOSTAWCY_DNS: [string, string][] = [
+  ["home.pl", "home.pl"],
+  ["nazwa.pl", "nazwa.pl"],
+  ["cyberfolks", "cyber_Folks"],
+  ["linuxpl", "cyber_Folks"],
+  ["ovh", "OVHcloud"],
+  ["cloudflare", "Cloudflare"],
+  ["hostinger", "Hostinger"],
+  ["dhosting", "dhosting.pl"],
+  ["zenbox", "Zenbox"],
+  ["lh.pl", "LH.pl"],
+  ["mydevil", "MyDevil"],
+  ["webd", "Webd"],
+  ["seohost", "SEOHOST"],
+  ["hekko", "Hekko"],
+  ["atthost", "AtThost"],
+  ["googledomains", "Google"],
+  ["awsdns", "Amazon AWS"],
+  ["azure-dns", "Microsoft Azure"],
+  ["wix", "Wix"],
+  ["vercel", "Vercel"],
 ];
 
 function czystaDomena(raw: string): string {
@@ -51,6 +79,23 @@ function nazwaAbonenta(dane: Record<string, unknown>): string | null {
   const vcard = (abonent.vcardArray as [string, Vcard[]])?.[1] || [];
   const fn = vcard.find((p) => p[0] === "fn");
   return fn ? String(fn[3]) : null;
+}
+
+function nazwaRejestratora(dane: Record<string, unknown>): string | null {
+  const encje = (dane.entities as Array<Record<string, unknown>>) || [];
+  const r = encje.find((e) => ((e.roles as string[]) || []).includes("registrar"));
+  const vcard = (r?.vcardArray as [string, Vcard[]])?.[1] || [];
+  const fn = vcard.find((p) => p[0] === "fn");
+  return fn ? String(fn[3]) : null;
+}
+
+function serweryNazw(dane: Record<string, unknown>): string[] {
+  const ns = (dane.nameservers as Array<{ ldhName?: string }>) || [];
+  return ns
+    .map((n) => (n.ldhName || "").toLowerCase())
+    .filter(Boolean)
+    .sort()
+    .slice(0, 4);
 }
 
 function dataZdarzenia(
@@ -135,13 +180,18 @@ export async function POST(request: Request) {
   const abonent = nazwaAbonenta(dane);
   const wygasa = dataZdarzenia(dane, "expiration");
   const zarejestrowana = dataZdarzenia(dane, "registration");
+  const rejestrator = nazwaRejestratora(dane);
+  const serwery = serweryNazw(dane);
+  const dostawcaDns =
+    DOSTAWCY_DNS.find(([klucz]) => serwery.some((n) => n.includes(klucz)))?.[1] ||
+    (serwery[0] ? serwery[0].split(".").slice(-2).join(".") : null);
 
   const dniDoKonca = wygasa
     ? Math.ceil((new Date(wygasa).getTime() - Date.now()) / 86_400_000)
     : null;
 
   const maly = (abonent || "").toLowerCase();
-  const wyglada = WYKONAWCA.some((w) => maly.includes(w));
+  const wyglada = WYKONAWCA_RE.test(maly);
 
   const pilne = dniDoKonca !== null && dniDoKonca <= 60;
   const werdykt = pilne ? "CZERWONY" : wyglada ? "ZOLTY" : "ZIELONY";
@@ -160,6 +210,9 @@ export async function POST(request: Request) {
     abonent,
     wygasa,
     zarejestrowana,
+    rejestrator,
+    serwery,
+    dostawcaDns,
     dniDoKonca,
     wygladaNaWykonawce: wyglada,
     // Nie przesadzamy, czy to blad. Umowa powiernicza albo wykonawca bedacy
@@ -170,6 +223,6 @@ export async function POST(request: Request) {
         ? "To jest termin, po którym domena przestaje działać razem ze stroną i całą pocztą firmową. Sprawdź, czy ktokolwiek pilnuje tego odnowienia i czy przypomnienia trafiają na adres, który ktoś czyta."
         : wyglada
           ? "Nazwa abonenta wygląda na firmę informatyczną albo agencję, a nie na firmę korzystającą z tej domeny. Jeśli to Twoja domena, a nazwa nie jest Twoja, warto ustalić, czy tak miało być. Bywa, że to świadome rozwiązanie z umową, ale częściej to pozostałość po wykonawcy strony."
-          : "Abonentem wygląda na firmę korzystającą z domeny, czyli tak jak być powinno.",
+          : "Abonent wygląda na firmę korzystającą z domeny, czyli tak, jak być powinno.",
   });
 }

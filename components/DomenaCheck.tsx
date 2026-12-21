@@ -14,6 +14,9 @@ interface Wynik {
   abonent?: string | null;
   wygasa?: string | null;
   zarejestrowana?: string | null;
+  rejestrator?: string | null;
+  serwery?: string[];
+  dostawcaDns?: string | null;
   dniDoKonca?: number | null;
   wygladaNaWykonawce?: boolean;
   komentarz?: string;
@@ -103,6 +106,8 @@ export default function DomenaCheck() {
             `Abonent w rejestrze: ${wynik.abonent || "ukryty"}`,
             `Wygasa: ${wynik.wygasa || "brak danych"} (za ${wynik.dniDoKonca} dni)`,
             `Zarejestrowana: ${wynik.zarejestrowana || "brak danych"}`,
+            `Rejestrator: ${wynik.rejestrator || "brak danych"}`,
+            `Serwery DNS: ${(wynik.serwery || []).join(", ") || "brak"}`,
           ].join("\n"),
         }),
       });
@@ -124,13 +129,13 @@ export default function DomenaCheck() {
   return (
     <div className="rounded-2xl border border-gray-200/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-900/50 p-6 md:p-8">
       <h2 className="text-xl font-bold text-gray-900 dark:text-white">
-        Sprawdź, kto jest właścicielem Twojej domeny
+        Sprawdź, do kogo należy domena i gdzie jest wykupiona
       </h2>
       <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
         W rejestrze domen wpisany jest jeden podmiot i to on decyduje o adresie,
         stronie i całej poczcie firmowej. Bywa, że jest nim firma, która kiedyś
         robiła stronę, a nie sama firma. Sprawdzamy to w publicznym rejestrze,
-        razem z datą wygaśnięcia.
+        razem z operatorem domeny, serwerami DNS i datą wygaśnięcia.
       </p>
       <Przyklady
         pozycje={[
@@ -204,7 +209,33 @@ export default function DomenaCheck() {
                 {wynik.zarejestrowana || "brak danych"}
               </dd>
             </div>
+            <div className="flex gap-2">
+              <dt className="text-gray-500 dark:text-gray-400">Operator:</dt>
+              <dd className="font-medium text-gray-900 dark:text-white">
+                {wynik.rejestrator || "brak danych"}
+              </dd>
+            </div>
+            {wynik.dostawcaDns && (
+              <div className="flex gap-2 sm:col-span-2">
+                <dt className="shrink-0 text-gray-500 dark:text-gray-400">Serwery DNS:</dt>
+                <dd className="min-w-0 font-medium text-gray-900 dark:text-white">
+                  {wynik.dostawcaDns}
+                  <span className="block break-all text-xs font-normal text-gray-500 dark:text-gray-400">
+                    {(wynik.serwery || []).join(", ")}
+                  </span>
+                </dd>
+              </div>
+            )}
           </dl>
+
+          {wynik.rejestrator && (
+            <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+              Domena jest wykupiona u operatora {wynik.rejestrator}: tam płaci się
+              za odnowienie i tam abonent dostaje kod do przeniesienia.
+              {wynik.dostawcaDns &&
+                ` Serwery DNS wskazują ${wynik.dostawcaDns}, czyli zwykle miejsce, gdzie ustawia się stronę i pocztę.`}
+            </p>
+          )}
 
           <p className="mt-4 rounded-lg bg-white/70 dark:bg-gray-950/50 p-3 text-sm text-gray-800 dark:text-gray-200">
             {wynik.komentarz}
