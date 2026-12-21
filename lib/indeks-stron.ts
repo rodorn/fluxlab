@@ -228,6 +228,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona groomera i psiego fryzjera: cennik strzyżenia wg rasy, zdjęcia pupili po wizycie, wolne terminy i zapis online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-doradcy-kredytowego",
+    "tytul": "Strona internetowa dla doradcy kredytowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona doradcy kredytowego: kredyty hipoteczne i gotówkowe, kalkulator raty, opinie klientów i umówienie rozmowy. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-fotowoltaicznej",
+    "tytul": "Strona internetowa dla firmy fotowoltaicznej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy fotowoltaicznej: kalkulator oszczędności, realizacje z mocą instalacji, dotacje i darmowy audyt dachu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-klimatyzacyjnej",
+    "tytul": "Strona internetowa dla firmy klimatyzacyjnej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy klimatyzacyjnej: montaż i serwis klimatyzacji, cennik z urządzeniem, wolne terminy montażu i wycena online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-brukarskiej",
+    "tytul": "Strona internetowa dla firmy brukarskiej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy brukarskiej: podjazdy, tarasy i chodniki, cena za m², realizacje przed i po oraz wycena ze zdjęć. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-geodety",
+    "tytul": "Strona internetowa dla geodety od 1 050 zł netto w 2 dni",
+    "opis": "Strona geodety: mapy do celów projektowych, tyczenie budynków, podziały działek, cennik i termin wykonania. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-domu-pogrzebowego",
+    "tytul": "Strona internetowa dla domu pogrzebowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona domu pogrzebowego: telefon całodobowy, co zrobić krok po kroku, cennik usług, zasiłek pogrzebowy i nekrologi. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szkoly-tanca",
+    "tytul": "Strona internetowa dla szkoły tańca od 1 050 zł netto w 2 dni",
+    "opis": "Strona szkoły tańca: grafik zajęć, kursy dla par i dzieci, pierwszy taniec, cennik karnetów i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-silowni",
+    "tytul": "Strona internetowa dla siłowni od 1 050 zł netto w 2 dni",
+    "opis": "Strona siłowni i klubu fitness: cennik karnetów, grafik zajęć grupowych, trenerzy, godziny otwarcia i wejście próbne. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-optyka",
+    "tytul": "Strona internetowa dla optyka od 1 050 zł netto w 2 dni",
+    "opis": "Strona optyka: badanie wzroku z zapisem online, oprawki i soczewki, cennik okularów, godziny otwarcia i dojazd. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-gabinetu-masazu",
+    "tytul": "Strona internetowa dla gabinetu masażu od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu masażu: rodzaje masażu z ceną i czasem, wolne terminy, vouchery na prezent i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/strona-internetowa-w-2-dni",
     "tytul": "Strona internetowa w 2 dni za 1 050 zł netto",
     "opis": "Strona firmowa do 5 podstron gotowa w 2 dni robocze: projekt pod telefon, teksty, formularz i hosting w cenie. 1 050 zł netto, cena stała."

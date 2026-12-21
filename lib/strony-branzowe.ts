@@ -2233,4 +2233,515 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       { n: "Groomer Pod Łapą", k: "uroda", c: "#ea580c", o: ["4,9", 71] },
     ],
   },
+  {
+    slug: "doradcy-kredytowego",
+    dla: "doradcy kredytowego",
+    krotko: "Doradca kredytowy",
+    tytul:
+      "Strona internetowa dla doradcy kredytowego od 1 050 zł netto w 2 dni",
+    opis: "Strona doradcy kredytowego: kredyty hipoteczne i gotówkowe, kalkulator raty, opinie klientów i umówienie rozmowy. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient szuka doradcy, gdy bank odmówił albo gdy nie chce sam porównywać ofert. Strona ma pokazać, z jakimi przypadkami sobie radzisz, ile to kosztuje klienta i jak szybko oddzwonisz.",
+    musi: [
+      [
+        "Rodzaje kredytów",
+        "Hipoteczny, gotówkowy, konsolidacyjny, firmowy. Każdy z krótkim opisem, dla kogo jest.",
+      ],
+      [
+        "Kalkulator raty",
+        "Kwota, okres, rata. Klient sprawdza swoje liczby i zostawia numer, żeby poznać prawdziwą ofertę.",
+      ],
+      [
+        "Opinie i przypadki",
+        "Kredyt po odmowie w banku, dochód z zagranicy, działalność od roku. Konkretne historie budują zaufanie.",
+      ],
+      [
+        "Szybki kontakt",
+        "Formularz z kwotą i celem kredytu, przycisk „Zadzwoń” i informacja, kiedy oddzwonisz.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro pracuję z poleceń?",
+        a: "Polecony klient i tak sprawdza Cię w Google. Strona z opiniami i jasną ofertą zamienia to sprawdzenie w telefon.",
+      },
+      {
+        q: "Czy na stronie może być kalkulator kredytu?",
+        a: "Tak. Kalkulator raty to jeden z elementów, które robimy w cenie strony. Zrobiliśmy go już dla pośrednika kredytowego FINREAL.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Doradca Kredytowy Nowak",
+        k: "biuro",
+        c: "#1d4ed8",
+        o: ["4,9", 143],
+      },
+      {
+        n: "Kredyty Hipoteczne Lewandowski",
+        k: "biuro",
+        c: "#0f766e",
+        o: ["4,8", 96],
+      },
+      {
+        n: "Ekspert Kredytowy Mazur",
+        k: "biuro",
+        c: "#7c3aed",
+        o: ["5,0", 71],
+      },
+      {
+        n: "Doradztwo Kredytowe Zając",
+        k: "biuro",
+        c: "#b45309",
+        o: ["4,9", 58],
+      },
+    ],
+  },
+  {
+    slug: "firmy-fotowoltaicznej",
+    dla: "firmy fotowoltaicznej",
+    krotko: "Fotowoltaika",
+    tytul:
+      "Strona internetowa dla firmy fotowoltaicznej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy fotowoltaicznej: kalkulator oszczędności, realizacje z mocą instalacji, dotacje i darmowy audyt dachu. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient fotowoltaiki liczy: ile zapłaci, ile zaoszczędzi i po ilu latach instalacja się zwróci. Strona ma mu to policzyć i pokazać, że montujecie porządnie.",
+    musi: [
+      [
+        "Kalkulator oszczędności",
+        "Rachunek za prąd, moc instalacji, zwrot w latach. Klient wpisuje swoje liczby i zostawia kontakt.",
+      ],
+      [
+        "Realizacje z liczbami",
+        "Zdjęcia dachów z mocą w kWp, liczbą paneli i miejscowością. Klient widzi domy podobne do swojego.",
+      ],
+      [
+        "Dotacje i finansowanie",
+        "Aktualne programy, raty, leasing dla firm. Jedno miejsce zamiast szukania po urzędach.",
+      ],
+      [
+        "Pompy ciepła i magazyny",
+        "Kolejne usługi na osobnych podstronach, każda z własnym zapytaniem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona pomoże wyróżnić się na tle dużych firm?",
+        a: "Tak. Lokalne realizacje, prawdziwe zdjęcia ekipy i szybka odpowiedź robią więcej niż ogólne hasła dużych sieci.",
+      },
+      {
+        q: "Czy kalkulator oszczędności jest w cenie?",
+        a: "Prosty kalkulator zwrotu robimy w cenie strony. Rozbudowany, z danymi z rachunków, wyceniamy osobno.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Fotowoltaika Słoneczny Dach",
+        k: "budowa",
+        c: "#ca8a04",
+        o: ["4,9", 187],
+      },
+      {
+        n: "Instalacje Fotowoltaiczne Nowak",
+        k: "budowa",
+        c: "#15803d",
+        o: ["4,8", 124],
+      },
+      { n: "SolarTech Energia", k: "budowa", c: "#0369a1", o: ["4,9", 93] },
+      {
+        n: "Fotowoltaika i Pompy Ciepła Mazur",
+        k: "budowa",
+        c: "#c2410c",
+        o: ["4,7", 68],
+      },
+    ],
+  },
+  {
+    slug: "firmy-klimatyzacyjnej",
+    dla: "firmy klimatyzacyjnej",
+    krotko: "Klimatyzacja",
+    tytul:
+      "Strona internetowa dla firmy klimatyzacyjnej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy klimatyzacyjnej: montaż i serwis klimatyzacji, cennik z urządzeniem, wolne terminy montażu i wycena online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klimatyzację kupuje się w upale, w pośpiechu. Wygrywa firma, która od razu pokazuje cenę montażu z urządzeniem i najbliższy wolny termin.",
+    musi: [
+      [
+        "Cennik z urządzeniem",
+        "Klimatyzator do pokoju 25 m² z montażem za konkretną kwotę. Klient nie musi dzwonić po cenę.",
+      ],
+      [
+        "Wolne terminy montażu",
+        "Najbliższe daty. Latem to najważniejsza informacja na stronie.",
+      ],
+      [
+        "Serwis i przeglądy",
+        "Coroczny przegląd, odgrzybianie, naprawy. Usługa, która wraca co roku.",
+      ],
+      [
+        "Wycena ze zdjęć",
+        "Formularz z metrażem i zdjęciem ściany. Wyceniasz bez wizji lokalnej.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy warto mieć stronę, skoro latem i tak mam pełen grafik?",
+        a: "Strona zbiera klientów na serwis i montaże poza sezonem, kiedy grafik jest pusty.",
+      },
+      {
+        q: "Czy mogę pokazać marki urządzeń, które montuję?",
+        a: "Tak, z modelami, mocą i ceną z montażem. Klient porównuje i wybiera bez dzwonienia.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Klimatyzacja Chłodny Dom",
+        k: "budowa",
+        c: "#0284c7",
+        o: ["4,9", 156],
+      },
+      {
+        n: "KlimaTech Klimatyzacje",
+        k: "budowa",
+        c: "#0f766e",
+        o: ["4,8", 112],
+      },
+      {
+        n: "Klimatyzacja i Rekuperacja Wiśniewski",
+        k: "budowa",
+        c: "#1d4ed8",
+        o: ["4,9", 87],
+      },
+      { n: "Klimatyzacje Polar", k: "budowa", c: "#4338ca", o: ["4,7", 64] },
+    ],
+  },
+  {
+    slug: "firmy-brukarskiej",
+    dla: "firmy brukarskiej",
+    krotko: "Brukarstwo",
+    tytul: "Strona internetowa dla firmy brukarskiej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy brukarskiej: podjazdy, tarasy i chodniki, cena za m², realizacje przed i po oraz wycena ze zdjęć. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Brukarza wybiera się po zdjęciach. Klient chce zobaczyć podjazd podobny do swojego, poznać cenę za metr i wolny termin na wiosnę.",
+    musi: [
+      [
+        "Realizacje przed i po",
+        "Zdjęcia podjazdów, tarasów i chodników z metrażem i rodzajem kostki.",
+      ],
+      [
+        "Cena za m²",
+        "Widełki z podbudową i bez. Klient wie, czy mieści się w budżecie.",
+      ],
+      [
+        "Wolne terminy",
+        "Sezon jest krótki. Najbliższy wolny termin to mocny powód, żeby zadzwonić teraz.",
+      ],
+      [
+        "Wycena ze zdjęć",
+        "Formularz z metrażem i zdjęciem terenu. Oszczędzasz dojazd na oględziny.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro zlecenia mam z polecenia?",
+        a: "Polecony klient też sprawdza Cię w internecie. Galeria realizacji przekonuje go szybciej niż rozmowa.",
+      },
+      {
+        q: "Czy mogę dodawać nowe realizacje?",
+        a: "Zmiany po starcie robimy my. Wysyłasz zdjęcia, a my dodajemy je do galerii.",
+      },
+    ],
+    przyklady: [
+      { n: "Brukarstwo Nowak", k: "budowa", c: "#57534e", o: ["4,9", 98] },
+      { n: "Kostka Brukowa Mazur", k: "budowa", c: "#b45309", o: ["4,8", 76] },
+      { n: "Bruk-Dom Wiśniewski", k: "budowa", c: "#334155", o: ["4,9", 61] },
+      {
+        n: "Usługi Brukarskie Zając",
+        k: "budowa",
+        c: "#15803d",
+        o: ["4,7", 44],
+      },
+    ],
+  },
+  {
+    slug: "geodety",
+    dla: "geodety",
+    krotko: "Geodeta",
+    tytul: "Strona internetowa dla geodety od 1 050 zł netto w 2 dni",
+    opis: "Strona geodety: mapy do celów projektowych, tyczenie budynków, podziały działek, cennik i termin wykonania. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Do geodety trafia się, bo wymaga tego urząd albo projektant. Klient chce wiedzieć, ile to kosztuje, jak długo potrwa i czy obsługujesz jego gminę.",
+    musi: [
+      [
+        "Usługi po ludzku",
+        "Mapa do celów projektowych, tyczenie, inwentaryzacja, podział działki. Każda z wyjaśnieniem, kiedy jest potrzebna.",
+      ],
+      [
+        "Cennik i terminy",
+        "Orientacyjne ceny i czas wykonania. Inwestor planuje budowę pod Twój termin.",
+      ],
+      [
+        "Obszar działania",
+        "Powiaty i gminy, które obsługujesz, z dojazdem w cenie.",
+      ],
+      [
+        "Zlecenie online",
+        "Formularz z numerem działki i rodzajem usługi. Wyceniasz bez telefonu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy geodeta potrzebuje strony?",
+        a: "Tak. Inwestorzy szukają geodety w Google z nazwą miasta. Strona z cennikiem i terminem zdobywa te zlecenia.",
+      },
+      {
+        q: "Czy na stronie może być mapa obsługiwanego terenu?",
+        a: "Tak, z listą gmin i powiatów. Klient od razu widzi, czy do niego dojedziesz.",
+      },
+    ],
+    przyklady: [
+      { n: "Geodeta Mazur", k: "biuro", c: "#0f766e", o: ["4,9", 67] },
+      {
+        n: "Usługi Geodezyjne Kowalski",
+        k: "biuro",
+        c: "#1d4ed8",
+        o: ["4,8", 52],
+      },
+      { n: "Biuro Geodezyjne Nowak", k: "biuro", c: "#b45309", o: ["5,0", 38] },
+      { n: "Geodezja Wiśniewski", k: "biuro", c: "#334155", o: ["4,9", 29] },
+    ],
+  },
+  {
+    slug: "domu-pogrzebowego",
+    dla: "domu pogrzebowego",
+    krotko: "Dom pogrzebowy",
+    tytul: "Strona internetowa dla domu pogrzebowego od 1 050 zł netto w 2 dni",
+    opis: "Strona domu pogrzebowego: telefon całodobowy, co zrobić krok po kroku, cennik usług, zasiłek pogrzebowy i nekrologi. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Rodzina szuka zakładu pogrzebowego w najtrudniejszym momencie. Strona ma dać spokój: numer całodobowy, jasne kroki i ceny bez niedomówień.",
+    musi: [
+      [
+        "Telefon całodobowy",
+        "Duży, widoczny numer na każdym ekranie. Rodzina dzwoni o każdej porze.",
+      ],
+      [
+        "Co zrobić krok po kroku",
+        "Akt zgonu, zasiłek z ZUS, cmentarz, ceremonia. Prosta lista zdejmuje z rodziny ciężar.",
+      ],
+      [
+        "Cennik usług",
+        "Pakiety z ceną, w tym rozliczenie z zasiłku pogrzebowego. Bez niespodzianek.",
+      ],
+      [
+        "Nekrologi",
+        "Informacje o uroczystościach z datą i miejscem, które rodzina może udostępnić bliskim.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona może być stonowana i taktowna?",
+        a: "Tak. Spokojne kolory, bez nachalnych haseł. Projektujemy ją z myślą o rodzinie w żałobie.",
+      },
+      {
+        q: "Czy na stronie mogą być nekrologi?",
+        a: "Tak, jako lista uroczystości z datą, godziną i miejscem. Dodajemy je na Twoją prośbę.",
+      },
+    ],
+    przyklady: [
+      { n: "Dom Pogrzebowy Spokój", k: "inne", c: "#334155", o: ["4,9", 112] },
+      {
+        n: "Zakład Pogrzebowy Kowalski",
+        k: "inne",
+        c: "#44403c",
+        o: ["4,8", 87],
+      },
+      { n: "Usługi Pogrzebowe Anioł", k: "inne", c: "#475569", o: ["5,0", 64] },
+      { n: "Dom Pogrzebowy Memoria", k: "inne", c: "#3f3f46", o: ["4,9", 53] },
+    ],
+  },
+  {
+    slug: "szkoly-tanca",
+    dla: "szkoły tańca",
+    krotko: "Szkoła tańca",
+    tytul: "Strona internetowa dla szkoły tańca od 1 050 zł netto w 2 dni",
+    opis: "Strona szkoły tańca: grafik zajęć, kursy dla par i dzieci, pierwszy taniec, cennik karnetów i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Do szkoły tańca zapisuje się para przed weselem, rodzic z dzieckiem albo ktoś, kto chce zacząć od zera. Każdy szuka swojej grupy, dnia i ceny.",
+    musi: [
+      [
+        "Grafik zajęć",
+        "Dni, godziny i poziomy. Klient od razu widzi, która grupa mu pasuje.",
+      ],
+      [
+        "Pierwszy taniec",
+        "Osobna podstrona dla par młodych: pakiety lekcji, choreografia, termin przed weselem.",
+      ],
+      [
+        "Cennik karnetów",
+        "Karnet miesięczny, wejście jednorazowe, lekcje indywidualne.",
+      ],
+      ["Zapis online", "Formularz z wyborem grupy albo darmowa lekcja próbna."],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro mam profil na Facebooku?",
+        a: "Facebook pokazuje zdjęcia z zajęć, a strona zbiera zapisy i trafia do ludzi, którzy wpisują w Google „szkoła tańca” z nazwą miasta.",
+      },
+      {
+        q: "Czy mogę zmieniać grafik zajęć?",
+        a: "Zmiany po starcie robimy my. Wysyłasz nowy grafik, a my aktualizujemy stronę.",
+      },
+    ],
+    przyklady: [
+      { n: "Szkoła Tańca Rytm", k: "inne", c: "#be185d", o: ["4,9", 176] },
+      { n: "Studio Tańca Pasja", k: "inne", c: "#7c3aed", o: ["4,9", 132] },
+      { n: "Dance Studio Flow", k: "inne", c: "#0f766e", o: ["5,0", 89] },
+      {
+        n: "Szkoła Tańca Towarzyskiego Walc",
+        k: "inne",
+        c: "#b45309",
+        o: ["4,8", 71],
+      },
+    ],
+  },
+  {
+    slug: "silowni",
+    dla: "siłowni",
+    krotko: "Siłownia",
+    tytul: "Strona internetowa dla siłowni od 1 050 zł netto w 2 dni",
+    opis: "Strona siłowni i klubu fitness: cennik karnetów, grafik zajęć grupowych, trenerzy, godziny otwarcia i wejście próbne. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Ktoś, kto szuka siłowni, porównuje trzy rzeczy: cenę karnetu, godziny otwarcia i odległość. Strona ma odpowiedzieć na nie od razu i zaprosić na wejście próbne.",
+    musi: [
+      [
+        "Cennik karnetów",
+        "Open, poranny, studencki, Multisport i Medicover. Klient widzi swoją cenę.",
+      ],
+      ["Grafik zajęć", "Zajęcia grupowe z godzinami i instruktorami."],
+      ["Trenerzy", "Zdjęcia, specjalizacje i cena treningu personalnego."],
+      [
+        "Wejście próbne",
+        "Formularz albo kod na pierwszy darmowy trening. Najprostszy sposób, żeby ktoś przyszedł.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się małej siłowni?",
+        a: "Tak. Lokalna siłownia wygrywa bliskością i atmosferą, a strona z cennikiem i zdjęciami pokazuje to osobom z okolicy.",
+      },
+      {
+        q: "Czy mogę mieć zapisy na zajęcia przez stronę?",
+        a: "Tak, przez formularz albo podpięty system zapisów, którego już używasz.",
+      },
+    ],
+    przyklady: [
+      { n: "Siłownia Atlas", k: "inne", c: "#b91c1c", o: ["4,8", 214] },
+      { n: "Fitness Klub Energia", k: "inne", c: "#ea580c", o: ["4,7", 167] },
+      { n: "Power Gym Nowak", k: "inne", c: "#1f2937", o: ["4,9", 121] },
+      {
+        n: "Siłownia i Fitness Forma",
+        k: "inne",
+        c: "#0f766e",
+        o: ["4,8", 98],
+      },
+    ],
+  },
+  {
+    slug: "optyka",
+    dla: "optyka",
+    krotko: "Optyk",
+    tytul: "Strona internetowa dla optyka od 1 050 zł netto w 2 dni",
+    opis: "Strona optyka: badanie wzroku z zapisem online, oprawki i soczewki, cennik okularów, godziny otwarcia i dojazd. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient optyka szuka terminu badania wzroku i okularów w rozsądnej cenie, blisko domu. Strona ma pokazać wolny termin, cenę i to, że doradzicie przy wyborze oprawek.",
+    musi: [
+      [
+        "Zapis na badanie wzroku",
+        "Wolne terminy i zapis online. Najczęstszy powód wizyty u optyka.",
+      ],
+      [
+        "Oprawki i soczewki",
+        "Marki, przedziały cen, soczewki progresywne i kontaktowe.",
+      ],
+      [
+        "Cennik okularów",
+        "Pakiety z oprawką i szkłami. Klient wie, ile zapłaci, zanim przyjdzie.",
+      ],
+      ["Godziny i dojazd", "Mapa, parking, godziny otwarcia w soboty."],
+    ],
+    faq: [
+      {
+        q: "Czy optyk potrzebuje strony, skoro klienci przychodzą z ulicy?",
+        a: "Coraz więcej osób szuka optyka w Google przed wizytą. Strona z zapisem na badanie zamienia to szukanie w wizytę.",
+      },
+      {
+        q: "Czy mogę pokazać promocje na okulary?",
+        a: "Tak, na stronie głównej albo osobnej podstronie. Zmieniamy je na Twoją prośbę.",
+      },
+    ],
+    przyklady: [
+      { n: "Optyk Nowak", k: "zdrowie", c: "#0369a1", o: ["4,9", 143] },
+      {
+        n: "Okulary i Soczewki Kowalski",
+        k: "zdrowie",
+        c: "#7c3aed",
+        o: ["4,8", 98],
+      },
+      { n: "Optyk Okularnik", k: "zdrowie", c: "#0f766e", o: ["4,9", 76] },
+      { n: "Optyka Wzroku Mazur", k: "zdrowie", c: "#b45309", o: ["4,8", 54] },
+    ],
+  },
+  {
+    slug: "gabinetu-masazu",
+    dla: "gabinetu masażu",
+    krotko: "Gabinet masażu",
+    tytul: "Strona internetowa dla gabinetu masażu od 1 050 zł netto w 2 dni",
+    opis: "Strona gabinetu masażu: rodzaje masażu z ceną i czasem, wolne terminy, vouchery na prezent i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Na masaż umawia się ktoś zmęczony bólem pleców albo ktoś, kto szuka prezentu. Jeden chce wolny termin, drugi voucher. Strona ma obsłużyć obu.",
+    musi: [
+      [
+        "Rodzaje masażu",
+        "Klasyczny, relaksacyjny, sportowy, tajski. Każdy z ceną, czasem i opisem, dla kogo jest.",
+      ],
+      [
+        "Wolne terminy",
+        "Zapis online albo przycisk Booksy. Klient umawia się wieczorem, gdy gabinet jest zamknięty.",
+      ],
+      [
+        "Vouchery na prezent",
+        "Bon do kupienia i wydrukowania. Świetny dodatkowy przychód przed świętami.",
+      ],
+      [
+        "Opinie",
+        "Oceny z Google na stronie. Na masaż idzie się do kogoś, komu się ufa.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy mogę sprzedawać vouchery przez stronę?",
+        a: "Tak, z płatnością online i bonem PDF do wydruku. Wyceniamy to jako dodatek do strony.",
+      },
+      {
+        q: "Czy strona przyda się, skoro mam Booksy?",
+        a: "Booksy daje kalendarz, a strona daje widoczność w Google, opis usług i vouchery. Przycisk Booksy podpinamy na stronie.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Gabinet Masażu Relaks",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["5,0", 187],
+      },
+      { n: "Masaż Tajski Lotos", k: "zdrowie", c: "#b45309", o: ["4,9", 143] },
+      { n: "Studio Masażu Dotyk", k: "zdrowie", c: "#7c3aed", o: ["4,9", 96] },
+      {
+        n: "Masaże Klasyczne Nowak",
+        k: "zdrowie",
+        c: "#0369a1",
+        o: ["4,8", 61],
+      },
+    ],
+  },
 ];
