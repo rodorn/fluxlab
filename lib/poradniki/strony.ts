@@ -445,8 +445,8 @@ export const poradnikiStrony: Poradnik[] = [
     oferta: {
       tytul: "Landing page na zamówienie od 490 zł netto",
       tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Cena stała, bez wyceny.",
-      href: "/strony-www#cennik",
-      przycisk: "Zobacz cennik",
+      href: "/landing-page-na-zamowienie",
+      przycisk: "Zobacz ofertę",
     },
   },
   {

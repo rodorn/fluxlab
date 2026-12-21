@@ -26,6 +26,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/landing-page-na-zamowienie`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/ile-kosztuje-strona-internetowa`,
       changeFrequency: "monthly" as const,
       priority: 0.9,

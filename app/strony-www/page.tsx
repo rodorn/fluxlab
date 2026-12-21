@@ -124,7 +124,10 @@ export default function StronyWww() {
               </p>
               <KreatorStrony />
               <p data-poza-reklama="" className="mt-3 text-sm text-gray-600 dark:text-gray-300">
-                Landing od 490 zł, sklep w 7 dni.{" "}
+                <Link href="/landing-page-na-zamowienie" className="font-semibold text-accent underline underline-offset-2">
+                  Landing od 490 zł
+                </Link>
+                , sklep w 7 dni.{" "}
                 <a href="#kup-strone" className="font-semibold text-accent underline underline-offset-2">
                   Kup od razu
                 </a>{" "}
