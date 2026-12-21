@@ -25,6 +25,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strony-www", "Strony internetowe"),
           s("/landing-page-na-zamowienie", "Landing page na zamówienie"),
           s("/ile-kosztuje-strona-internetowa", "Ile kosztuje strona internetowa"),
+          s("/ile-kosztuje-sklep-internetowy", "Ile kosztuje sklep internetowy"),
           s("/landing-z-platnoscia", "Landing z płatnością"),
           s("/strona-po-wlamaniu", "Ratunek po włamaniu na stronę"),
           s("/mail-firmowy", "Mail firmowy"),

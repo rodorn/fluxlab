@@ -638,6 +638,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Policz marżę i zysk na zamówieniu w sklepie internetowym po VAT, prowizji Allegro, wysyłce, zwrotach i reklamie. Cena minimalna, narzut i próg ROAS."
   },
   {
+    "url": "/ile-kosztuje-sklep-internetowy",
+    "tytul": "Ile kosztuje sklep internetowy w 2026: kalkulator 3 lat",
+    "opis": "Koszt sklepu internetowego na abonamencie, na WooCommerce u freelancera, w agencji i w Fluxlab: start, utrzymanie, Twój czas i suma za 3 lata."
+  },
+  {
     "url": "/narzedzia/wyszukiwarka-pkd",
     "tytul": "Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie",
     "opis": "Znajdź kod PKD 2025 po tym, czym się zajmujesz, albo po starym kodzie PKD 2007. Opis każdego kodu, odpowiedniki i lista do wniosku CEIDG."

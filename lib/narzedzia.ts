@@ -544,6 +544,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Ile kosztuje sklep internetowy",
+    description:
+      "Koszt startu, abonamentu, utrzymania i Twojego czasu przez 3 lata: abonament, WooCommerce u freelancera, agencja i sklep w 7 dni.",
+    href: "/ile-kosztuje-sklep-internetowy",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",

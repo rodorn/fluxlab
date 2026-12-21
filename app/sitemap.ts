@@ -36,6 +36,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/ile-kosztuje-sklep-internetowy`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/wlasny-crm`,
       changeFrequency: "monthly" as const,
       priority: 0.95,
