@@ -106,6 +106,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strona-internetowa-dla-fizjoterapeuty", "Strona internetowa dla fizjoterapeuty"),
           s("/strona-internetowa-dla-biura-rachunkowego", "Strona internetowa dla biura rachunkowego"),
           s("/strona-internetowa-dla-fotografa", "Strona internetowa dla fotografa"),
+          s("/strona-internetowa-z-galeria-zdjec", "Strona z galerią zdjęć"),
           s("/strona-internetowa-dla-weterynarza", "Strona internetowa dla weterynarza"),
           s("/strona-internetowa-dla-psychologa", "Strona internetowa dla psychologa"),
           s("/strona-internetowa-dla-firmy-sprzatajacej", "Strona internetowa dla firmy sprzątającej"),

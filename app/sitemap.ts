@@ -997,6 +997,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/strona-internetowa-z-galeria-zdjec`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/profil-firmy-google`,
       changeFrequency: "monthly" as const,
       priority: 0.7,

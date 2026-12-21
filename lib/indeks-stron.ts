@@ -713,6 +713,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Wpisz NIP i zobacz podgląd strony swojej firmy z danymi z rejestru. Policzymy też, ile strona kosztuje naprawdę po VAT, PIT i składce zdrowotnej."
   },
   {
+    "url": "/strona-internetowa-z-galeria-zdjec",
+    "tytul": "Strona internetowa z galerią zdjęć, szybka na telefonie",
+    "opis": "Wybierz swoje zdjęcia i zobacz galerię na telefonie oraz ile ważą po zmniejszeniu. Strona z galerią do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/strona-one-page",
     "tytul": "Strona one page dla firmy od 490 zł netto",
     "opis": "Jedna strona z menu, które przewija do sekcji: usługi, cennik, opinie, kontakt z mapą. Projekt pod telefon i teksty w cenie. Od 490 zł netto, w 2 dni."
