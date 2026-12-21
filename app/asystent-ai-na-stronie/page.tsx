@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Asystent AI na stronę firmy, wdrożenie od 790 zł | Fluxlab",
+  title: "Asystent AI dla firmy na stronę, wdrożenie od 790 zł | Fluxlab",
   description:
     "Asystent AI na stronę odpowiada z Twojego cennika i regulaminu, nie tylko z listy FAQ. Wdrożenie od 790 zł, opieka 190 zł miesięcznie, audyt bota 69 zł.",
   alternates: { canonical: "/asystent-ai-na-stronie" },
@@ -29,7 +29,7 @@ export default function Page() {
       slug="asystent-ai-na-stronie"
       breadcrumb="Asystent AI na stronie"
       typ="usluga"
-      h1="Asystent AI na stronie"
+      h1="Asystent AI dla firmy na stronie"
       lead="Asystent AI dla firmy odpowiada z Twojego cennika i regulaminu, także spoza FAQ. Wdrożenie od 790 zł, opieka 190 zł miesięcznie."
       ctaLabel="Zapytaj o asystenta"
       ctaNote="Odpisujemy codziennie w godz. 11–24"
