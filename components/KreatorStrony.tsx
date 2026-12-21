@@ -626,7 +626,7 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
       haslo: "Laweta w 30 minut, całą dobę",
       pod: "Dzwonisz albo wysyłasz lokalizację jednym przyciskiem. Cenę znasz przed przyjazdem.",
       uslugi: ["Holowanie", "Odpalanie", "Transport aut"],
-      przycisk: "Zadzwoń teraz",
+      przycisk: "Wyślij lokalizację",
       zapytanie: ["Marek", "Stoję na S8 przy zjeździe na Radzymin, ile?"],
       widget: ["Dojazd teraz", ["Miasto 25 min", "S8 35 min", "A2 40 min"]],
       opisy: ["Od 150 zł", "Od 80 zł", "Do 3,5 t"],
