@@ -27,12 +27,12 @@ export const metadata: Metadata = {
 
 const faq = [
   {
-    q: "Ile wynosi duży ZUS w 2026 roku?",
-    a: "Bez chorobowej 1 788,29 zł składek społecznych miesięcznie, z chorobową 1 926,76 zł. Do tego dochodzi składka zdrowotna, która zależy od formy opodatkowania i dochodu.",
+    q: "Ile wynosi duży ZUS w 2027 roku?",
+    a: "Bez chorobowej 1 904,66 zł składek społecznych miesięcznie, z chorobową 2 052,15 zł. Do tego dochodzi składka zdrowotna, która zależy od formy opodatkowania i dochodu.",
   },
   {
     q: "Jak liczy się składkę zdrowotną na skali i liniowym?",
-    a: "Na skali 9%, na liniowym 4,9% dochodu pomniejszonego o zapłacone składki społeczne. Składka w 2026 roku nie może być niższa niż 9% minimalnego wynagrodzenia, czyli 432,54 zł.",
+    a: "Na skali 9%, na liniowym 4,9% dochodu pomniejszonego o zapłacone składki społeczne. Składka w 2027 roku nie może być niższa niż 9% minimalnego wynagrodzenia, czyli 445,50 zł (w styczniu 432,54 zł).",
   },
   {
     q: "Ile płaci się zdrowotnej na ryczałcie?",
