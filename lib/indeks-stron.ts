@@ -528,6 +528,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona animatora: pakiety urodzin z ceną, zabawy według wieku, imprezy w przedszkolu i na weselach, wolne terminy. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-firmy-szkoleniowej",
+    "tytul": "Strona internetowa dla firmy szkoleniowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy szkoleniowej: katalog szkoleń z terminami i ceną, szkolenia zamknięte dla firm, trenerzy, opinie i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pracowni-ceramiki",
+    "tytul": "Strona internetowa dla pracowni ceramiki od 1 050 zł netto w 2 dni",
+    "opis": "Strona pracowni ceramiki: warsztaty na kole i lepienie, terminy z wolnymi miejscami, vouchery, imprezy firmowe i sklep z ceramiką. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-sali-zabaw",
+    "tytul": "Strona internetowa dla sali zabaw od 1 050 zł netto w 2 dni",
+    "opis": "Strona sali zabaw: cennik wejść, pakiety urodzinowe z rezerwacją, godziny otwarcia, atrakcje i kawiarnia dla rodziców. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-wypozyczalni-kamperow",
+    "tytul": "Strona internetowa dla wypożyczalni kamperów od 1 050 zł netto w 2 dni",
+    "opis": "Strona wypożyczalni kamperów: flota ze zdjęciami, cena za dobę w sezonie, kalendarz dostępności, kaucja i rezerwacja online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-hostelu",
+    "tytul": "Strona internetowa dla hostelu od 1 050 zł netto w 2 dni",
+    "opis": "Strona hostelu: pokoje i łóżka ze zdjęciami i ceną, rezerwacja bezpośrednio bez prowizji, lokalizacja, zasady i grupy. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-studia-pilates",
+    "tytul": "Strona internetowa dla studia pilates od 1 050 zł netto w 2 dni",
+    "opis": "Strona studia pilates: grafik zajęć na reformerach i macie, karnety z ceną, zajęcia dla początkujących, instruktorzy i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-fotobudki",
+    "tytul": "Strona internetowa dla fotobudki od 1 050 zł netto w 2 dni",
+    "opis": "Strona fotobudki: pakiety na wesela i eventy z ceną, wydruki i gadżety, przykładowe zdjęcia gości, wolne daty i rezerwacja. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-eventowej",
+    "tytul": "Strona internetowa dla firmy eventowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy eventowej: realizacje imprez firmowych, integracje, konferencje i pikniki, budżety od, zapytanie z liczbą gości. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-klubu-sportowego",
+    "tytul": "Strona internetowa dla klubu sportowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona klubu sportowego: grupy według rocznika, treningi i miejsca, składki, trenerzy, aktualności i zapis dziecka online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-sklepu-meblowego",
+    "tytul": "Strona internetowa dla sklepu meblowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona sklepu meblowego: kolekcje z cenami, meble na stanie i na zamówienie, salon z godzinami, transport i wniesienie. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-krakow",
     "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
