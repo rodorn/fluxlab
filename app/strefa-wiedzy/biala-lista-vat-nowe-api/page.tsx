@@ -11,13 +11,6 @@ export default function Page() {
     <ArtykulWideo
       d={d}
       wstawka={<TesterBialejListy />}
-      formularz={{
-        formId: "biala_lista_naprawa",
-        naglowek:
-          "Program albo skrypt przestał sprawdzać białą listę? Przepniemy go na nowe API od 250 zł netto",
-        opis: "Co nie działa? np. własny skrypt w PHP, Comarch, n8n *",
-        przycisk: "Wyślij, odpiszemy z ceną",
-      }}
       kartaKoniec={{
         tytul: "Sprawdzaj kontrahentów, zanim zapłacisz fakturę",
         tekst:
@@ -27,8 +20,7 @@ export default function Page() {
         kup: "kontrola-faktur",
       }}
       ramka={{
-        tytul:
-          "Nie chcesz pilnować API? Sprawdzamy kontrahentów za Ciebie, 29 zł/mies. netto",
+        tytul: "Nie chcesz pilnować API? Sprawdzamy kontrahentów za Ciebie, 29 zł/mies. netto",
         tekst:
           "Bez kodu, limitów zapytań i zmian adresów. Codziennie sprawdzamy Twoich kontrahentów na białej liście VAT i piszemy, gdy któryś zmieni status albo rachunek.",
         href: "/monitoring-kontrahentow",
