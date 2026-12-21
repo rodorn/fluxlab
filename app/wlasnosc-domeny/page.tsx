@@ -61,6 +61,7 @@ export default function Page() {
           features: [
             "nazwa abonenta z rejestru",
             "data wygaśnięcia i ile dni zostało",
+            "operator, hosting strony, poczta i SSL",
             "komentarz, czy to wygląda normalnie",
           ],
         },
