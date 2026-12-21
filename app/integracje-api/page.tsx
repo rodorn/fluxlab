@@ -44,7 +44,14 @@ const useCases = [
     </Link>
     : statusy, klienci, zamówienia.
   </>,
-  "Bazy danych i raporty z jednego przepływu danych.",
+  <>
+    Bazy danych i raporty z jednego przepływu danych. Gdy API odpowiada błędem,
+    zajrzyj do{" "}
+    <Link href="/strefa-wiedzy/bledy-api-401-403-429" className="text-accent hover:underline">
+      opisu kodów 401, 403 i 429
+    </Link>
+    .
+  </>,
 ];
 
 const faq = [

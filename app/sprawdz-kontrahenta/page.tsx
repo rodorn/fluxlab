@@ -145,8 +145,8 @@ export default function SprawdzKontrahentaPage() {
           </div>
 
           <p className="mt-8 max-w-3xl text-sm text-gray-600 dark:text-gray-400">
-            Przed najmem lokalu sprawdź tu wynajmującego, a konkurencję w
-            okolicy pokaże{" "}
+            Przed najmem lokalu sprawdź tu wynajmującego, upadłość kontrahenta zgłosi{" "}
+            <Link href="/alert-msig" className="font-medium text-accent underline underline-offset-2">alert MSiG</Link>, a konkurencję w okolicy pokaże{" "}
             <Link
               href="/analiza-lokalizacji"
               className="font-medium text-accent underline underline-offset-2"

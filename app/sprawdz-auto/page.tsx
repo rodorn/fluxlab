@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -107,7 +108,7 @@ export default function SprawdzAutoPage() {
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-300">
               Wklejasz link z Otomoto lub OLX. Sprawdzamy cenę i dane oferty,
-              a ty dostajesz argumenty do negocjacji przed oględzinami.
+              a ty dostajesz argumenty do negocjacji przed oględzinami. Nowe oferty zgłosi <Link href="/alert-nowych-ogloszen-auta" className="text-accent hover:underline">alert z Otomoto</Link>.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <a href="#zamow" className="btn-primary">

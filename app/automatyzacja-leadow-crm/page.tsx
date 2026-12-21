@@ -265,6 +265,10 @@ export default function AutomatyzacjaLeadowCRM() {
                         >
                           automatyczne follow-upy
                         </Link>
+                        . Stan CRM sprawdzisz w{" "}
+                        <Link href="/audyt-crm" className="text-accent hover:underline">
+                          audycie CRM
+                        </Link>
                         . W leasingu:{" "}
                         <Link
                           href="/automatyzacja-crm-leasing"

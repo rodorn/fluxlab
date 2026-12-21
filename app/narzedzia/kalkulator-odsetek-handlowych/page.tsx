@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -66,7 +67,7 @@ export default function KalkulatorOdsetekPage() {
           <div className="mt-16 max-w-3xl mx-auto">
             <h2 className="h2-sekcji">Jak liczymy</h2>
             <p className="mt-3 text-gray-600 dark:text-gray-300">
-              Stopę referencyjną bierzemy z tabel NBP i dzielimy opóźnienie na okresy, w których obowiązywała ta sama stopa. Odsetki ustawowe to stopa referencyjna plus 5,5 punktu (art. 481 Kodeksu cywilnego), maksymalne to ich dwukrotność, a handlowe to stopa z pierwszego dnia półrocza plus 10 punktów (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych). Rok liczymy jako 365 dni, wynik zaokrąglamy do grosza.
+              Stopę referencyjną bierzemy z tabel NBP (jej zmianę zgłasza <Link href="/alert-stop-procentowych" className="text-accent hover:underline">alert stóp NBP</Link>) i dzielimy opóźnienie na okresy, w których obowiązywała ta sama stopa. Odsetki ustawowe to stopa referencyjna plus 5,5 punktu (art. 481 Kodeksu cywilnego), maksymalne to ich dwukrotność, a handlowe to stopa z pierwszego dnia półrocza plus 10 punktów (ustawa o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych). Rok liczymy jako 365 dni, wynik zaokrąglamy do grosza.
             </p>
           </div>
 
