@@ -13,12 +13,29 @@ const dane = (slug: string) => {
   return { m, w, href, tytul, opis };
 };
 
+export const MIASTA_W_INDEKSIE = new Set([
+  "krakow",
+  "wroclaw",
+  "lodz",
+  "poznan",
+  "gdansk",
+  "szczecin",
+  "bydgoszcz",
+  "lublin",
+  "bialystok",
+  "katowice",
+  "gdynia",
+]);
+
 export function metaMiasta(slug: string): Metadata {
   const { m, href, tytul, opis } = dane(slug);
   return {
     title: tytul,
     description: opis,
     alternates: { canonical: href },
+    ...(MIASTA_W_INDEKSIE.has(slug)
+      ? {}
+      : { robots: { index: false, follow: true } }),
     openGraph: {
       title: tytul,
       description: opis,
