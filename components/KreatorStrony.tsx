@@ -590,16 +590,21 @@ function Makieta({
         {pasek}
         <div
           key={foto}
-          className={`kreator-foto relative overflow-hidden bg-slate-200 ${ksztalt}`}
+          className={`kreator-foto relative overflow-hidden ${ciemny ? "" : "bg-slate-200"} ${ksztalt}`}
           style={
             u === "skos"
-              ? { clipPath: "polygon(0 0,100% 0,100% 82%,0 100%)" }
-              : undefined
+              ? {
+                  clipPath: "polygon(0 0,100% 0,100% 82%,0 100%)",
+                  background: tlo,
+                }
+              : ciemny
+                ? { background: tlo }
+                : undefined
           }
         >
           {zdj()}
           <div
-            className="absolute inset-0"
+            className="absolute inset-x-0 -bottom-px top-0"
             style={{
               background: ciemny
                 ? `linear-gradient(180deg, ${tlo}cc 0%, transparent 35%, transparent 55%, ${tlo} 94%)`

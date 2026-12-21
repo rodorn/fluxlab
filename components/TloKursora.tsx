@@ -260,8 +260,9 @@ export default function TloKursora() {
       const pkt: { x: number; y: number; w: number }[] = [];
       const i0 = Math.floor((mysz.cx - R) / KROK) - 1;
       const i1 = Math.ceil((mysz.cx + R) / KROK) + 1;
-      const j0 = Math.floor((mysz.cy - R) / KROK) - 1;
-      const j1 = Math.ceil((mysz.cy + R) / KROK) + 1;
+      const sy = scrollY;
+      const j0 = Math.floor((mysz.cy + sy - R) / KROK) - 1;
+      const j1 = Math.ceil((mysz.cy + sy + R) / KROK) + 1;
       for (let i = i0; i <= i1; i++) {
         for (let j = j0; j <= j1; j++) {
           const a = los(i, j, 1) * Math.PI * 2;
@@ -270,7 +271,8 @@ export default function TloKursora() {
             (i + 0.15 + los(i, j, 3) * 0.7) * KROK + Math.cos(czas * f + a) * 6;
           const y =
             (j + 0.15 + los(i, j, 4) * 0.7) * KROK +
-            Math.sin(czas * f * 0.8 + a) * 6;
+            Math.sin(czas * f * 0.8 + a) * 6 -
+            sy;
           const d = Math.hypot(x - mysz.cx, y - mysz.cy);
           if (d > R || wKarcie(x, y, 6)) continue;
           const blask = 0.75 + 0.25 * Math.sin(czas * (1.3 + f * 2) + a * 3);
@@ -360,11 +362,18 @@ export default function TloKursora() {
       cv.style.opacity = "0";
       cb.style.opacity = "0";
     };
+    const onScroll = () => {
+      if (mysz.x < -1e3) return;
+      ostatni = performance.now();
+      if (!klatka) klatka = requestAnimationFrame(rysuj);
+    };
     window.addEventListener("pointermove", onMove, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     document.documentElement.addEventListener("pointerleave", onLeave);
     return () => {
       cancelAnimationFrame(klatka);
       window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("scroll", onScroll);
       document.documentElement.removeEventListener("pointerleave", onLeave);
     };
   }, []);
