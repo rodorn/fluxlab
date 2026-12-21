@@ -326,7 +326,7 @@ export default function KosztyJdg() {
                   onMouseEnter={() => setWybrany(i)}
                   aria-pressed={wybrany === i}
                   className="group relative flex h-full flex-col justify-end outline-none"
-                  style={{ flexGrow: et.miesiace, flexBasis: 0 }}
+                  style={{ flexGrow: et.miesiace, flexBasis: 0, minWidth: "3rem" }}
                 >
                   <span
                     className="block w-full rounded-t-md transition-[height,opacity] duration-500 ease-out"
@@ -348,7 +348,7 @@ export default function KosztyJdg() {
               <span
                 key={i}
                 className="truncate text-center"
-                style={{ flexGrow: et.miesiace, flexBasis: 0 }}
+                style={{ flexGrow: et.miesiace, flexBasis: 0, minWidth: "3rem" }}
               >
                 {et.miesiace} mies.
               </span>
