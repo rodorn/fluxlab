@@ -578,6 +578,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona sklepu meblowego: kolekcje z cenami, meble na stanie i na zamówienie, salon z godzinami, transport i wniesienie. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-fundacji",
+    "tytul": "Strona internetowa dla fundacji od 1 050 zł netto w 2 dni",
+    "opis": "Strona fundacji: cele i projekty, wpłaty online, 1,5% podatku z KRS, sprawozdania, wolontariat i kontakt dla mediów. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-stowarzyszenia",
+    "tytul": "Strona internetowa dla stowarzyszenia od 1 050 zł netto w 2 dni",
+    "opis": "Strona stowarzyszenia: działalność i wydarzenia, deklaracja członkowska, składki online, zarząd, statut i aktualności. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-parafii",
+    "tytul": "Strona internetowa dla parafii od 1 050 zł netto w 2 dni",
+    "opis": "Strona parafii: porządek mszy, ogłoszenia duszpasterskie, intencje, kancelaria, sakramenty, wspólnoty i ofiara online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-artysty",
+    "tytul": "Strona internetowa dla artysty od 1 050 zł netto w 2 dni",
+    "opis": "Strona artysty: portfolio prac w dużych zdjęciach, sprzedaż obrazów i grafik, zamówienia, wystawy, biografia i kontakt dla galerii. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-produkcyjnej",
+    "tytul": "Strona internetowa dla firmy produkcyjnej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy produkcyjnej: oferta i możliwości produkcji, park maszynowy, certyfikaty, realizacje, zapytanie ofertowe z rysunkiem. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-malarza",
+    "tytul": "Strona internetowa dla malarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona malarza pokojowego: malowanie mieszkań i elewacji, cennik za m², zdjęcia przed i po, wolne terminy i wycena po zdjęciu. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-apteki",
+    "tytul": "Strona internetowa dla apteki od 1 050 zł netto w 2 dni",
+    "opis": "Strona apteki: godziny i dyżury, rezerwacja leku, e-recepta, usługi farmaceutyczne, szczepienia i promocje miesiąca. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-warsztatu-motocyklowego",
+    "tytul": "Strona internetowa dla warsztatu motocyklowego od 1 050 zł netto",
+    "opis": "Strona warsztatu motocyklowego: serwis przed sezonem, naprawy, opony, przechowywanie zimowe, marki i zapis na termin. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-przychodni",
+    "tytul": "Strona internetowa dla przychodni od 1 050 zł netto w 2 dni",
+    "opis": "Strona przychodni: lekarze i specjalizacje, grafik przyjęć, rejestracja online, NFZ i prywatnie, cennik badań i deklaracja POZ. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pracowni-protetycznej",
+    "tytul": "Strona internetowa dla pracowni protetycznej od 1 050 zł netto",
+    "opis": "Strona pracowni protetycznej: prace dla gabinetów, korony i mosty, protezy, CAD/CAM, terminy wykonania, odbiór i zlecenie online. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-krakow",
     "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
