@@ -11,7 +11,7 @@ const HREF = "/narzedzia/generator-polityki-prywatnosci";
 const TYTUL =
   "Generator polityki prywatności RODO za darmo, ze skanem strony | Fluxlab";
 const OPIS =
-  "Wpisz adres strony: wykryjemy Analytics, Piksel Meta, filmy, czat i płatności i ułożymy politykę prywatności z cookies, podstawami prawnymi i okresami przechowywania.";
+  "Wpisz adres strony: wykryjemy Analytics, Piksel Meta, czat i płatności i ułożymy politykę prywatności RODO z cookies, podstawami prawnymi i okresami.";
 
 export const metadata: Metadata = {
   title: TYTUL,
