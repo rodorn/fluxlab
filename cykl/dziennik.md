@@ -15604,3 +15604,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** cykl/z17-gsc-2026-12-21.txt, plan-ruchu.md Z17 oznaczone [x]; bez zmian w kodzie, bez commita.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z18 (03:40, indeks i mapy GSC), Z19 (05:40, zamknięcie doby); kalkulator ZUS ponownie ocenić 22-23.12.
+
+## 2026-12-21 04:50
+**Kanał:** brak nowego kanału, zadanie planu Z18 (pomiar indeksu i map GSC).
+**Co zrobione:** Z18 wykonane: GSC Indeksowanie stron 310 zindeksowanych / 431 niezindeksowanych (14.12: 288 / 449, +22 / -18); mapa sitemap.xml odczytana 20.12, 360 wykrytych adresów (było 358). Z tego 241 stron to nadal „zeskanowana lub wykryta, niezindeksowana" (183 + 58).
+**Ruch:** z raportu o 04:43 (zapisany w dzienniku 02:43): doba ok. 739 odsłon / 388 osób, Google 22, Bing 16, Facebook 13; narzędzia 0 uruchomień; formularze 0 wysłanych.
+**Dowód:** cykl/z18-gsc-2026-12-21.txt, plan-ruchu.md Z18 [x]; bez zmian w kodzie, bez commita.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z19 (05:40, zamknięcie doby i ocena kanałów).

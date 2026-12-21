@@ -1,0 +1,5 @@
+Z18, GSC 21.12.2026 04:50 (sc-domain:fluxlab.pl)
+Indeksowanie stron (mapa sitemap.xml, aktualizacja GSC 18.12): zindeksowano 310, niezindeksowano 431 (8 przyczyn). 14.12 było 288 / 449: +22 zindeksowanych, -18 niezindeksowanych.
+Przyczyny: zeskanowana, jeszcze niezindeksowana 183; wykryta, niezindeksowana 58; alternatywna z kanonicznym 92; przekierowanie 76; 404 14; noindex 3; robots.txt 1; inny 4xx 4.
+Mapy witryn: sitemap.xml, przesłano 22.11, ostatni odczyt 20.12, Sukces, wykryte strony 360 (14.12: 358).
+Ocena Z4: indeks urósł o 22 stron w tygodniu (w górnej granicy oczekiwanych 0-3 z prośb, reszta naturalnie); „wykryta" zeskanowana-niezindeksowana nadal 241 (183+58), wąskie gardło bez zmian.
