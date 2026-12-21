@@ -79,7 +79,7 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
     musi: [
       [
         "Menu jako tekst, nie PDF",
-        "Menu w PDF źle czyta się na telefonie, a Google go nie rozumie. Robimy menu na stronie, które zmieniasz sam.",
+        "Menu w PDF źle czyta się na telefonie, a Google go nie rozumie. Robimy menu jako tekst na stronie, czytelne na telefonie i dla Google.",
       ],
       [
         "Alergeny przy daniach",
@@ -101,7 +101,7 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
       {
         q: "Czy mogę sam zmieniać menu i ceny?",
-        a: "Tak. Menu edytujesz w prostym arkuszu albo panelu, bez programisty. Zmiana pojawia się na stronie od razu.",
+        a: "W stronie za 1 050 zł zmiany menu robimy my, zwykle tego samego dnia. Jeśli chcesz zmieniać menu sam, wybierz stronę z panelem edycji za 3 900 zł.",
       },
     ],
     przyklady: [
@@ -145,11 +145,11 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
     faq: [
       {
         q: "Co powinna mieć strona firmy budowlanej?",
-        a: "Zakres usług, realizacje ze zdjęciami, obszar działania, opinie i formularz wyceny. Do 5 podstron wystarczy na start, galerię realizacji dokładasz później sam.",
+        a: "Zakres usług, realizacje ze zdjęciami, obszar działania, opinie i formularz wyceny. Na start wystarczy do 5 podstron.",
       },
       {
         q: "Czy dodam nowe realizacje sam?",
-        a: "Tak. Zdjęcia i opis nowej realizacji dodajesz z telefonu, prosto z budowy.",
+        a: "W stronie z panelem edycji (3 900 zł) tak, prosto z telefonu. W stronie za 1 050 zł przesyłasz nam zdjęcia, a my je dodajemy.",
       },
     ],
     przyklady: [
@@ -242,7 +242,7 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
       {
         q: "Czy mogę dodawać zdjęcia z Instagrama?",
-        a: "Tak. Zdjęcia dodajesz sam albo pokazujemy na stronie ostatnie posty z Instagrama.",
+        a: "Tak. Wybierasz zdjęcia z Instagrama, a my układamy z nich galerię. Na stronie jest też link do Twojego profilu.",
       },
     ],
     przyklady: [
@@ -285,7 +285,7 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
       {
         q: "Ile podstron potrzebuje salon kosmetyczny?",
-        a: "Na start wystarczy 5: strona główna, zabiegi, cennik, o nas i kontakt. Zabiegi z osobnymi opisami dodajesz później.",
+        a: "Na start wystarczy 5: strona główna, zabiegi, cennik, o nas i kontakt. Opisy kolejnych zabiegów można dodać później.",
       },
     ],
     przyklady: [
@@ -482,7 +482,7 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
       {
         q: "Czy mogę sam dodawać nowe sesje?",
-        a: "Tak. Nową sesję wrzucasz jako folder zdjęć, a strona sama robi z niej galerię.",
+        a: "W stronie z panelem edycji (3 900 zł) tak. W stronie za 1 050 zł przesyłasz nam folder zdjęć, a my dodajemy nową galerię.",
       },
     ],
     przyklady: [
