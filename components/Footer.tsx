@@ -234,7 +234,7 @@ export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
                 rel="noopener"
                 className="inline-block min-h-6 leading-6 hover:text-accent transition-colors"
               >
-                <span aria-hidden="true" className="mr-1.5 inline-block h-2 w-2 rounded-full bg-emerald-500 align-middle" />
+                <span aria-hidden="true" className="mr-2 inline-block h-2 w-2 rounded-full bg-green-500 align-middle" />
                 Lighthouse na telefonie: 100 / 100 / 100 / 100, pomiar{" "}
                 {new Date(lighthouse.data).toLocaleDateString("pl-PL")}
               </a>
