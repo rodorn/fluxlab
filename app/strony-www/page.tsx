@@ -282,6 +282,17 @@ export default function StronyWww() {
                 </li>
               ))}
             </ul>
+            <p className="mt-5 text-sm text-gray-600 dark:text-gray-300">
+              Masz już stronę?{" "}
+              <Link href="/przebudowa-strony-internetowej" className="font-semibold text-accent underline underline-offset-2">
+                Przebudowa starej strony
+              </Link>
+              . Potrzebujesz jej na już?{" "}
+              <Link href="/strona-internetowa-w-2-dni" className="font-semibold text-accent underline underline-offset-2">
+                Strona w 2 dni
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

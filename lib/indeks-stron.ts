@@ -228,6 +228,16 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona groomera i psiego fryzjera: cennik strzyżenia wg rasy, zdjęcia pupili po wizycie, wolne terminy i zapis online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-w-2-dni",
+    "tytul": "Strona internetowa w 2 dni za 1 050 zł netto",
+    "opis": "Strona firmowa do 5 podstron gotowa w 2 dni robocze: projekt pod telefon, teksty, formularz i hosting w cenie. 1 050 zł netto, cena stała."
+  },
+  {
+    "url": "/przebudowa-strony-internetowej",
+    "tytul": "Przebudowa strony internetowej za 1 050 zł netto w 2 dni",
+    "opis": "Przebudowa starej strony firmy: nowy projekt pod telefon, przeniesione treści i przekierowania 301 bez utraty pozycji w Google. 1 050 zł netto."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."
