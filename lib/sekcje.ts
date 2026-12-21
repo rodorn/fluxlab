@@ -65,6 +65,7 @@ export const SEKCJE: Sekcja[] = [
           s("/ocena-leada-ai", "Ocena leada przez AI"),
           s("/odpowiedz-na-leada", "Odpowiedź na leada w minutę"),
           s("/skaner-domen", "Skaner domen"),
+          s("/czy-domena-jest-wolna", "Czy domena jest wolna"),
         ],
       },
       {

@@ -291,7 +291,12 @@ export default function DomenaCheck() {
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
         Dane pochodzą z publicznego rejestru domen. Przy osobach fizycznych
         rejestr ukrywa nazwę i wtedy nie da się tego ustalić z zewnątrz. To
-        sprawdzenie stanu rejestru, nie ocena prawna umów z wykonawcą.
+        sprawdzenie stanu rejestru, nie ocena prawna umów z wykonawcą. Szukasz
+        nowego adresu?{" "}
+        <a href="/czy-domena-jest-wolna" className="underline underline-offset-2 hover:text-accent">
+          Sprawdź, czy domena jest wolna
+        </a>
+        .
       </p>
     </div>
   );

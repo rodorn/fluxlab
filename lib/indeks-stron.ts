@@ -703,6 +703,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strony internetowe dla firm w Łodzi: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
   },
   {
+    "url": "/czy-domena-jest-wolna",
+    "tytul": "Czy domena jest wolna? Sprawdź .pl, .com.pl, .eu i .com naraz",
+    "opis": "Wpisz nazwę i zobacz od razu, które końcówki są wolne. Przy zajętej .pl podajemy z rejestru datę wygaśnięcia i operatora. Za darmo, bez rejestracji."
+  },
+  {
     "url": "/strona-one-page",
     "tytul": "Strona one page dla firmy od 490 zł netto",
     "opis": "Jedna strona z menu, które przewija do sekcji: usługi, cennik, opinie, kontakt z mapą. Projekt pod telefon i teksty w cenie. Od 490 zł netto, w 2 dni."
