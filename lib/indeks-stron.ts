@@ -628,6 +628,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Regulamin sklepu ze zwrotami, reklamacją niezgodności z umową, Omnibus i wzorem formularza odstąpienia, bez platformy ODR. Skan obecnego regulaminu."
   },
   {
+    "url": "/narzedzia/czy-sklep-musi-miec-kase-fiskalna",
+    "tytul": "Czy sklep internetowy musi mieć kasę fiskalną? Test 2026",
+    "opis": "Sprawdź, czy Twój sklep internetowy potrzebuje kasy fiskalnej: płatność online, pobranie, odbiór osobisty, limit 20 000 zł i towary bez zwolnienia."
+  },
+  {
     "url": "/narzedzia/wyszukiwarka-pkd",
     "tytul": "Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie",
     "opis": "Znajdź kod PKD 2025 po tym, czym się zajmujesz, albo po starym kodzie PKD 2007. Opis każdego kodu, odpowiedniki i lista do wniosku CEIDG."

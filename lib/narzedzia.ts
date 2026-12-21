@@ -530,6 +530,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "tarcza",
   },
   {
+    title: "Czy sklep musi mieć kasę fiskalną",
+    description:
+      "Płatność online, pobranie czy odbiór osobisty: sprawdź, czy sklep potrzebuje kasy, policz limit 20 000 zł i datę, od której kasa będzie obowiązkowa.",
+    href: "/narzedzia/czy-sklep-musi-miec-kase-fiskalna",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",
