@@ -505,7 +505,7 @@ export default function KalkulatorKosztuSklepu() {
                     <span
                       className={`h-2.5 w-2.5 shrink-0 rounded-full ${d.kolor}`}
                     />
-                    <span className="truncate">{d.nazwa}</span>
+                    <span>{d.nazwa}</span>
                   </p>
                   <p className="shrink-0 text-sm font-semibold tabular-nums text-gray-900 dark:text-white">
                     {okolo(d.trzyLata, d.sumaOd)}
