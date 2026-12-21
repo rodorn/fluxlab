@@ -27,7 +27,8 @@ async function mow(tekst: string) {
       voice: "coral",
       input: tekst,
       instructions:
-        "Mów po polsku, ciepło i naturalnie, w spokojnym tempie, jak życzliwa konsultantka.",
+        "Mów po polsku, ciepło i naturalnie, w żywym, naturalnym tempie rozmowy, bez przeciągania, jak życzliwa konsultantka.",
+      speed: 1.15,
       response_format: "mp3",
     }),
   });

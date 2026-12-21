@@ -279,6 +279,8 @@ export default function GlosCzat() {
       const a = glosnik.current ?? new Audio();
       glosnik.current = a;
       a.src = url;
+      a.defaultPlaybackRate = 1.15;
+      a.playbackRate = 1.15;
       await new Promise<void>((ok) => {
         a.onended = () => ok();
         a.onerror = () => ok();
