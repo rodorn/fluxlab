@@ -756,6 +756,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/narzedzia/generator-nazwy-firmy`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/narzedzia/kalkulator-pit`,
       changeFrequency: "monthly" as const,
       priority: 0.9,

@@ -509,6 +509,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "lupa",
   },
   {
+    title: "Generator nazwy firmy",
+    description:
+      "Nazwy firmy dla Twojej branży z podglądem logo i sprawdzoną od razu domeną .pl. Do JDG i spółki z o.o.",
+    href: "/narzedzia/generator-nazwy-firmy",
+    ikona: "lista",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",
