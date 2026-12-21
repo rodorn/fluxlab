@@ -178,6 +178,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona przedszkola i żłobka: grupy, plan dnia, zajęcia, jadłospis, czesne i zapisy na nowy rok. 1 050 zł netto, gotowa w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-dietetyka",
+    "tytul": "Strona internetowa dla dietetyka od 1 050 zł netto w 2 dni",
+    "opis": "Strona dietetyka: pakiety konsultacji z ceną, efekty pacjentów, wizyty online i zapis na pierwszą konsultację. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-logopedy",
+    "tytul": "Strona internetowa dla logopedy od 1 050 zł netto w 2 dni",
+    "opis": "Strona logopedy: terapia dzieci i dorosłych, diagnoza, cennik zajęć, zapis na pierwszą wizytę i zajęcia online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szkoly-jazdy",
+    "tytul": "Strona internetowa dla szkoły jazdy od 1 050 zł netto w 2 dni",
+    "opis": "Strona szkoły jazdy: kurs prawa jazdy kat. B z ceną, terminy kursów, zdawalność, jazdy doszkalające i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-sali-weselnej",
+    "tytul": "Strona internetowa dla sali weselnej od 1 050 zł netto w 2 dni",
+    "opis": "Strona sali weselnej: sala i ogród na zdjęciach, menu z ceną za osobę, wolne terminy, noclegi i umówienie oglądania. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pomocy-drogowej",
+    "tytul": "Strona internetowa dla pomocy drogowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona pomocy drogowej i lawety: telefon 24h na górze ekranu, obszar dojazdu, cennik holowania i wysyłka lokalizacji. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-dekarza",
+    "tytul": "Strona internetowa dla dekarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona dekarza: pokrycia dachowe, naprawy po wichurze, rynny, realizacje ze zdjęciami i wycena dachu ze zdjęć. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-remontowej",
+    "tytul": "Strona internetowa dla firmy remontowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy remontowej: remonty mieszkań i łazienek, ceny za m², zdjęcia przed i po, termin rozpoczęcia i wycena online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-stolarza",
+    "tytul": "Strona internetowa dla stolarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona stolarza i producenta mebli na wymiar: kuchnie, szafy, realizacje, ceny od, czas realizacji i projekt po pomiarze. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-transportowej",
+    "tytul": "Strona internetowa dla firmy transportowej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy transportowej: flota, kierunki, transport krajowy i międzynarodowy, certyfikaty, zapytanie o fracht i praca dla kierowców. 1 050 zł netto."
+  },
+  {
+    "url": "/strona-internetowa-dla-groomera",
+    "tytul": "Strona internetowa dla groomera od 1 050 zł netto w 2 dni",
+    "opis": "Strona groomera i psiego fryzjera: cennik strzyżenia wg rasy, zdjęcia pupili po wizycie, wolne terminy i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."

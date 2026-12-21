@@ -178,6 +178,25 @@ const BRANZE: Record<string, Branza> = {
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   {
     k: "inne",
+    slowa: /jazd|\bosk\b/i,
+    z: {
+      foto: "o-szkolajazdy",
+      haslo: "Prawo jazdy za pierwszym razem",
+      pod: "Najbliższy kurs, cena z teorią i jazdami, zapis online w minutę.",
+      uslugi: ["Kurs kat. B", "Jazdy doszkalające", "Raty"],
+      przycisk: "Zapisz się na kurs",
+      zapytanie: ["Ola", "Kiedy startuje najbliższy kurs kat. B?"],
+      widget: ["Najbliższe kursy", ["7.01", "14.01", "21.01"]],
+      opisy: ["Od 3 200 zł", "Od 120 zł/h", "0% bez zaświadczeń"],
+      liczby: [
+        ["86%", "zdawalność"],
+        ["9", "instruktorów"],
+        ["2 400+", "kursantów"],
+      ],
+    },
+  },
+  {
+    k: "inne",
     slowa: /przedszkol|żłob|zlob|klub malucha/i,
     z: {
       foto: "o-przedszkole",
@@ -255,6 +274,47 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
         ["85", "projektów"],
         ["6 tyg.", "projekt wnętrza"],
         ["15 lat", "praktyki"],
+      ],
+    },
+  },
+  {
+    k: "budowa",
+    slowa: /dekar|dach|pokryc/i,
+    z: {
+      foto: "o-dekarz",
+      haslo: "Dach szczelny na lata, wycena ze zdjęć",
+      pod: "Nowe pokrycia, naprawy po wichurze, rynny. Wycena w 24 godziny po zdjęciach.",
+      uslugi: ["Pokrycia", "Naprawy", "Rynny"],
+      przycisk: "Wyceń dach",
+      zapytanie: ["Paweł", "Wiatr zerwał kilka dachówek, kiedy możecie?"],
+      widget: [
+        "Najbliższy termin",
+        ["naprawa: 2 dni", "rynny: 5 dni", "dach: marzec"],
+      ],
+      opisy: ["Dachówka, blacha", "Po wichurze", "Stal i PVC"],
+      liczby: [
+        ["340+", "dachów"],
+        ["10 lat", "gwarancji"],
+        ["24 h", "na wycenę"],
+      ],
+    },
+  },
+  {
+    k: "budowa",
+    slowa: /stolar|mebl|na wymiar/i,
+    z: {
+      foto: "o-stolarz",
+      haslo: "Meble na wymiar, które pasują co do milimetra",
+      pod: "Pomiar, projekt 3D, produkcja we własnym warsztacie i montaż w 6 tygodni.",
+      uslugi: ["Kuchnie", "Szafy", "Garderoby"],
+      przycisk: "Umów pomiar",
+      zapytanie: ["Agnieszka", "Kuchnia 3,2 m w L, ile to kosztuje?"],
+      widget: ["Wolne pomiary", ["pn 16:00", "śr 10:00", "sob 9:00"]],
+      opisy: ["Od 2 400 zł/mb", "Od 3 800 zł", "Projekt 3D gratis"],
+      liczby: [
+        ["6 tyg.", "realizacji"],
+        ["600+", "kuchni"],
+        ["5 lat", "gwarancji"],
       ],
     },
   },
@@ -352,6 +412,28 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   },
   {
     k: "gastro",
+    slowa: /wesel|bankiet|przyjęć|przyjec|dworek/i,
+    z: {
+      foto: "o-salaweselna",
+      haslo: "Wesele, które goście wspominają latami",
+      pod: "Wolne soboty, menu z ceną za osobę i umówienie oglądania sali online.",
+      uslugi: ["Sala", "Menu", "Noclegi"],
+      przycisk: "Sprawdź termin",
+      zapytanie: [
+        "Natalia i Kuba",
+        "Czy 12.09.2027 jest wolny? Ok. 120 gości.",
+      ],
+      widget: ["Wolne soboty 2027", ["5.06", "28.08", "18.09"]],
+      opisy: ["Do 180 gości", "Od 290 zł/os.", "Ogród i plener"],
+      liczby: [
+        ["180", "miejsc"],
+        ["420+", "wesel"],
+        ["30", "pokoi"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
     slowa: /pizz/i,
     z: {
       foto: "o-pizza",
@@ -422,6 +504,47 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   },
   {
     k: "zdrowie",
+    slowa: /dietet|dieto|żywieni|zywieni/i,
+    z: {
+      foto: "o-dietetyk",
+      haslo: "Dieta, którą da się utrzymać",
+      pod: "Konsultacja w gabinecie albo online, jadłospis w 5 dni i kontrola co 2 tygodnie.",
+      uslugi: ["Konsultacja", "Jadłospis", "Pakiet 3 mies."],
+      przycisk: "Umów konsultację",
+      zapytanie: [
+        "Karolina",
+        "Insulinooporność, czy jest termin online w środę?",
+      ],
+      widget: ["Wolne konsultacje", ["pon 17:00", "śr 9:30", "pt 12:00"]],
+      opisy: ["Od 180 zł", "Na 14 dni", "Od 490 zł"],
+      liczby: [
+        ["-7 kg", "średnio w 3 mies."],
+        ["1 200+", "pacjentów"],
+        ["5,0", "ocena Google"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /logoped/i,
+    z: {
+      foto: "o-logopeda",
+      haslo: "Dziecko mówi wyraźnie, rodzic wie, co ćwiczyć",
+      pod: "Diagnoza, terapia dzieci i dorosłych, ćwiczenia do domu po każdych zajęciach.",
+      uslugi: ["Diagnoza", "Terapia", "Online"],
+      przycisk: "Zapisz dziecko",
+      zapytanie: ["Magda", "Syn ma 4 lata i sepleni, kiedy diagnoza?"],
+      widget: ["Wolne terminy", ["wt 15:30", "czw 16:15", "sob 10:00"]],
+      opisy: ["Od 150 zł", "30 lub 45 min", "Ćwiczenia PDF"],
+      liczby: [
+        ["2,5+", "lat i starsi"],
+        ["800+", "dzieci"],
+        ["10 lat", "praktyki"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
     slowa: /dent|stomat|ortod|uśmiech|usmiech/i,
     z: {
       foto: "o-dentysta",
@@ -456,6 +579,25 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   },
   {
     k: "uroda",
+    slowa: /groom|psi fryz|psów|psow|piesk|psiak/i,
+    z: {
+      foto: "o-groomer",
+      haslo: "Pupil pachnący i ostrzyżony jak z wystawy",
+      pod: "Cennik według rasy i wagi, zdjęcie psa po wizycie, zapis bez dzwonienia.",
+      uslugi: ["Kąpiel", "Strzyżenie", "Trymowanie"],
+      przycisk: "Umów pupila",
+      zapytanie: ["Ewa", "Maltańczyk, strzyżenie i kąpiel w sobotę?"],
+      widget: ["Wolne terminy", ["pt 11:00", "sob 9:00", "sob 13:30"]],
+      opisy: ["Od 80 zł", "Od 120 zł", "Od 150 zł"],
+      liczby: [
+        ["3 500+", "psów"],
+        ["5,0", "ocena Google"],
+        ["1:1", "bez klatek"],
+      ],
+    },
+  },
+  {
+    k: "uroda",
     slowa: /barber/i,
     z: {
       foto: "o-barber",
@@ -474,6 +616,25 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
       uslugi: ["Mały wzór", "Rękaw", "Konsultacja"],
       zapytanie: ["Ola", "Mały wzór na nadgarstek, ile i kiedy?"],
       opisy: ["Od 300 zł", "Od 2 000 zł", "Bezpłatna"],
+    },
+  },
+  {
+    k: "auto",
+    slowa: /pomoc drog|holow|lawet/i,
+    z: {
+      foto: "o-pomocdrogowa",
+      haslo: "Laweta w 30 minut, całą dobę",
+      pod: "Dzwonisz albo wysyłasz lokalizację jednym przyciskiem. Cenę znasz przed przyjazdem.",
+      uslugi: ["Holowanie", "Odpalanie", "Transport aut"],
+      przycisk: "Zadzwoń teraz",
+      zapytanie: ["Marek", "Stoję na S8 przy zjeździe na Radzymin, ile?"],
+      widget: ["Dojazd teraz", ["Miasto 25 min", "S8 35 min", "A2 40 min"]],
+      opisy: ["Od 150 zł", "Od 80 zł", "Do 3,5 t"],
+      liczby: [
+        ["24/7", "dyżur"],
+        ["30 min", "średni dojazd"],
+        ["4 900+", "holowań"],
+      ],
     },
   },
   {
@@ -542,6 +703,26 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
       zapytanie: ["Kasia", "Mieszkanie 54 m² po remoncie, kiedy możecie?"],
       widget: ["Wolne ekipy", ["jutro 8:00", "czw 12:00", "sob 9:00"]],
       opisy: ["Od 6\u00a0zł/m²", "Po godzinach", "Z myciem okien"],
+    },
+  },
+  {
+    k: "inne",
+    slowa:
+      /spedyc|logist|transport (krajow|międzynar|miedzynar|ciężar|ciezar|chłod|chlod)|firma transportowa|\btir\b|chłodni|chlodni/i,
+    z: {
+      foto: "o-transport",
+      haslo: "Ładunek dojedzie na czas, z OCP i GPS",
+      pod: "Transport krajowy i do UE, chłodnie i plandeki. Wycena frachtu w godzinę.",
+      uslugi: ["Krajowy", "UE", "Chłodnie"],
+      przycisk: "Wyceń fracht",
+      zapytanie: ["Tomasz", "33 palety, Poznań–Lyon, załadunek wtorek?"],
+      widget: ["Wolne auta", ["jutro: 2", "środa: 4", "piątek: 3"]],
+      opisy: ["24 auta", "OCP 500 tys. €", "Śledzenie GPS"],
+      liczby: [
+        ["24", "auta"],
+        ["18", "krajów"],
+        ["15 lat", "na rynku"],
+      ],
     },
   },
   {

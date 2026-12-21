@@ -1687,4 +1687,550 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
     ],
   },
+  {
+    slug: "dietetyka",
+    dla: "dietetyka",
+    krotko: "Dietetyk",
+    tytul: "Strona internetowa dla dietetyka od 1 050 zł netto w 2 dni",
+    opis: "Strona dietetyka: pakiety konsultacji z ceną, efekty pacjentów, wizyty online i zapis na pierwszą konsultację. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Do dietetyka idzie się z konkretnym celem: schudnąć, ustawić dietę przy insulinooporności, przygotować się do zawodów. Strona ma pokazać, że prowadzisz takie przypadki, ile to kosztuje i jak się zapisać.",
+    musi: [
+      [
+        "Pakiety z ceną",
+        "Pierwsza konsultacja, pakiet miesięczny, jadłospis. Pacjent porównuje ceny, zanim napisze.",
+      ],
+      [
+        "Z czym pracujesz",
+        "Insulinooporność, Hashimoto, sport, dzieci, ciąża. Pacjent szuka specjalisty od swojego problemu.",
+      ],
+      [
+        "Wizyty online",
+        "Jak wygląda konsultacja przez wideo i jak dostaje się jadłospis. Poszerza zasięg poza miasto.",
+      ],
+      [
+        "Zapis na konsultację",
+        "Kalendarz albo formularz z celem i terminem. Bez czekania na odpowiedź na Instagramie.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy mogę pokazać metamorfozy pacjentów?",
+        a: "Tak, za ich pisemną zgodą. Lepiej działają liczby i krótkie opisy niż zdjęcia przed i po.",
+      },
+      {
+        q: "Czy strona może sprzedawać jadłospisy do pobrania?",
+        a: "Tak, przyciskiem płatności przy każdym jadłospisie. Pełny sklep z kontami klientów wyceniamy osobno.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Dietetyk Anna Kowalczyk",
+        k: "zdrowie",
+        c: "#16a34a",
+        o: ["5,0", 134],
+      },
+      {
+        n: "Poradnia Dietetyczna Zdrowa Miska",
+        k: "zdrowie",
+        c: "#65a30d",
+        o: ["4,9", 88],
+      },
+      {
+        n: "Dietetyk Sportowy Fit Plan",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["4,9", 61],
+      },
+      {
+        n: "Gabinet Dietetyki Kliniczne",
+        k: "zdrowie",
+        c: "#0284c7",
+        o: ["4,8", 47],
+      },
+    ],
+  },
+  {
+    slug: "logopedy",
+    dla: "logopedy",
+    krotko: "Logopeda",
+    tytul: "Strona internetowa dla logopedy od 1 050 zł netto w 2 dni",
+    opis: "Strona logopedy: terapia dzieci i dorosłych, diagnoza, cennik zajęć, zapis na pierwszą wizytę i zajęcia online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Rodzic szuka logopedy, gdy przedszkole albo pediatra zwróci uwagę na mowę dziecka. Chce wiedzieć, od jakiego wieku przyjmujesz, ile trwa diagnoza i kiedy jest wolny termin.",
+    musi: [
+      [
+        "Z czym przychodzą",
+        "Seplenienie, opóźniony rozwój mowy, jąkanie, terapia dorosłych po udarze. Rodzic rozpoznaje swój problem.",
+      ],
+      [
+        "Diagnoza i terapia",
+        "Jak wygląda pierwsza wizyta, ile trwa terapia, co rodzic robi w domu.",
+      ],
+      [
+        "Cennik",
+        "Diagnoza, zajęcia 30 i 45 minut, zajęcia online. Podane z góry.",
+      ],
+      [
+        "Zapis",
+        "Formularz z wiekiem dziecka i problemem albo telefon. Odpowiadasz między zajęciami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy rodzice szukają logopedy w Google?",
+        a: "Tak, wpisują „logopeda” z nazwą dzielnicy albo miasta. Strona z tymi słowami i wizytówką Google trafia do takich wyników.",
+      },
+      {
+        q: "Czy na stronie mogą być ćwiczenia do pobrania?",
+        a: "Tak, jako pliki PDF. To powód, żeby rodzice wracali na stronę i polecali ją innym.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Gabinet Logopedyczny Mówię",
+        k: "zdrowie",
+        c: "#7c3aed",
+        o: ["5,0", 76],
+      },
+      { n: "Logopeda Kasia Nowak", k: "zdrowie", c: "#db2777", o: ["5,0", 42] },
+      {
+        n: "Centrum Logopedyczne Gaduła",
+        k: "zdrowie",
+        c: "#ea580c",
+        o: ["4,9", 91],
+      },
+      {
+        n: "Neurologopeda Wiśniewska",
+        k: "zdrowie",
+        c: "#0284c7",
+        o: ["4,9", 38],
+      },
+    ],
+  },
+  {
+    slug: "szkoly-jazdy",
+    dla: "szkoły jazdy",
+    krotko: "Szkoła jazdy",
+    tytul: "Strona internetowa dla szkoły jazdy od 1 050 zł netto w 2 dni",
+    opis: "Strona szkoły jazdy: kurs prawa jazdy kat. B z ceną, terminy kursów, zdawalność, jazdy doszkalające i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Kursant wybiera szkołę jazdy po cenie, terminie najbliższego kursu i opiniach. Najczęściej szuka z telefonu, więc te trzy rzeczy muszą być widoczne bez przewijania.",
+    musi: [
+      [
+        "Cena kursu",
+        "Kategoria B, raty, jazdy doszkalające. Cena z teorią i bez, żeby nie było pytań.",
+      ],
+      [
+        "Najbliższe kursy",
+        "Daty startu teorii i godziny. Kursant zapisuje się tam, gdzie zaczyna najwcześniej.",
+      ],
+      [
+        "Instruktorzy i auta",
+        "Zdjęcia aut egzaminacyjnych i instruktorów. Kursant chce wiedzieć, czym będzie jeździł.",
+      ],
+      [
+        "Zapis online",
+        "Formularz z kategorią i terminem albo zapis na konkretny kurs.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona pomoże konkurować z dużymi ośrodkami?",
+        a: "Tak, jeśli pokazuje to, czego duże ośrodki nie mówią: najbliższy termin, imiona instruktorów i cenę bez gwiazdek.",
+      },
+      {
+        q: "Czy mogę zmieniać terminy kursów co miesiąc?",
+        a: "Wysyłasz nam daty, wpisujemy je w ramach opieki. Samodzielną edycję daje strona z panelem od 3 900 zł.",
+      },
+    ],
+    przyklady: [
+      { n: "Szkoła Jazdy Start", k: "inne", c: "#dc2626", o: ["4,9", 412] },
+      { n: "OSK Zielone Światło", k: "inne", c: "#16a34a", o: ["4,8", 238] },
+      {
+        n: "Szkoła Jazdy Kierownica",
+        k: "inne",
+        c: "#2563eb",
+        o: ["4,9", 176],
+      },
+      { n: "Nauka Jazdy u Marka", k: "inne", c: "#ea580c", o: ["5,0", 94] },
+    ],
+  },
+  {
+    slug: "sali-weselnej",
+    dla: "sali weselnej",
+    krotko: "Sala weselna",
+    tytul: "Strona internetowa dla sali weselnej od 1 050 zł netto w 2 dni",
+    opis: "Strona sali weselnej: sala i ogród na zdjęciach, menu z ceną za osobę, wolne terminy, noclegi i umówienie oglądania. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Para wybiera salę rok wcześniej i porównuje kilka miejsc. Zanim przyjedzie obejrzeć, chce znać wolne soboty, cenę za osobę i liczbę miejsc.",
+    musi: [
+      [
+        "Sala na zdjęciach",
+        "Sala nakryta na wesele, ogród, parkiet, plener do zdjęć. Para ocenia klimat.",
+      ],
+      [
+        "Menu i cena za osobę",
+        "Pakiety menu z ceną. Bez tego para dzwoni tylko po to, żeby zapytać o cenę.",
+      ],
+      [
+        "Wolne terminy",
+        "Wolne soboty w najbliższym sezonie. Najczęstsze pytanie od par.",
+      ],
+      [
+        "Umówienie oglądania",
+        "Formularz z datą wesela i liczbą gości. Przyjeżdżają tylko pary z pasującym terminem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy pokazywać ceny menu na stronie?",
+        a: "Tak, przynajmniej od ile. Pary porównują sale po cenie za osobę i odrzucają te, które jej nie podają.",
+      },
+      {
+        q: "Czy strona obsłuży też komunie i imprezy firmowe?",
+        a: "Tak, każde wydarzenie może mieć osobną sekcję z menu, bo pary i firmy szukają innymi słowami.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Sala Bankietowa Pod Dębem",
+        k: "gastro",
+        c: "#92400e",
+        o: ["4,9", 321],
+      },
+      {
+        n: "Dworek Weselny Lipowy",
+        k: "gastro",
+        c: "#3f6212",
+        o: ["4,8", 287],
+      },
+      {
+        n: "Sala Weselna Kryształowa",
+        k: "gastro",
+        c: "#7c3aed",
+        o: ["4,7", 198],
+      },
+      {
+        n: "Folwark Wesela i Przyjęcia",
+        k: "gastro",
+        c: "#b45309",
+        o: ["4,9", 164],
+      },
+    ],
+  },
+  {
+    slug: "pomocy-drogowej",
+    dla: "pomocy drogowej",
+    krotko: "Pomoc drogowa",
+    tytul: "Strona internetowa dla pomocy drogowej od 1 050 zł netto w 2 dni",
+    opis: "Strona pomocy drogowej i lawety: telefon 24h na górze ekranu, obszar dojazdu, cennik holowania i wysyłka lokalizacji. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient pomocy drogowej stoi na poboczu z telefonem w ręku. Strona ma mu dać numer w pierwszej sekundzie, a potem potwierdzić obszar i cenę holowania.",
+    musi: [
+      [
+        "Telefon na całym ekranie",
+        "Duży przycisk „Zadzwoń” przyklejony do dołu ekranu telefonu. Żadnego szukania numeru.",
+      ],
+      [
+        "Obszar i czas dojazdu",
+        "Miasto, trasy i autostrady, które obsługujesz, i ile trwa dojazd.",
+      ],
+      [
+        "Cennik holowania",
+        "Cena za dojazd i kilometr, auta do 3,5 t i dostawcze. Klient wie, ile zapłaci.",
+      ],
+      [
+        "Wysyłka lokalizacji",
+        "Przycisk, który wysyła współrzędne SMS-em albo WhatsAppem. Kierowca nie musi tłumaczyć, gdzie stoi.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona ma sens, skoro klienci dzwonią z Google Maps?",
+        a: "Ma. Część osób szuka „laweta” z nazwą drogi albo miasta i wybiera wynik z ceną. Strona wzmacnia też wizytówkę Google.",
+      },
+      {
+        q: "Czy mogę mieć osobne strony dla kilku miast?",
+        a: "Tak, w ramach 5 podstron każde miasto może mieć swoją. To częsty sposób na wyniki w kilku lokalizacjach.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Pomoc Drogowa 24h Holmax",
+        k: "auto",
+        c: "#ea580c",
+        o: ["4,9", 318],
+      },
+      { n: "Laweta Kowalski", k: "auto", c: "#dc2626", o: ["4,8", 204] },
+      { n: "Autoholowanie Express", k: "auto", c: "#ca8a04", o: ["4,9", 167] },
+      { n: "Pomoc Drogowa A2", k: "auto", c: "#1d4ed8", o: ["4,7", 112] },
+    ],
+  },
+  {
+    slug: "dekarza",
+    dla: "dekarza",
+    krotko: "Dekarz",
+    tytul: "Strona internetowa dla dekarza od 1 050 zł netto w 2 dni",
+    opis: "Strona dekarza: pokrycia dachowe, naprawy po wichurze, rynny, realizacje ze zdjęciami i wycena dachu ze zdjęć. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Dekarza szuka się po wichurze, przy przecieku albo przy budowie domu. Klient chce zobaczyć dachy, które zrobiłeś, i szybko dostać wycenę.",
+    musi: [
+      [
+        "Realizacje",
+        "Zdjęcia dachów z rodzajem pokrycia, metrażem i czasem pracy. Najlepszy dowód jakości.",
+      ],
+      [
+        "Zakres usług",
+        "Nowe pokrycia, wymiana dachu, naprawy po wichurze, rynny, okna dachowe, obróbki.",
+      ],
+      [
+        "Wycena ze zdjęć",
+        "Klient wysyła zdjęcia i wymiary. Wyceniasz wstępnie bez jechania na każdy dach.",
+      ],
+      [
+        "Terminy",
+        "Najbliższy wolny termin i obszar, w którym pracujesz. Ludzie pytają o to najpierw.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy wystarczy profil na Facebooku?",
+        a: "Profil pokazuje zdjęcia, ale w Google wygrywa strona z frazą „dekarz” i nazwą miasta. Klient po wichurze szuka tam, nie na Facebooku.",
+      },
+      {
+        q: "Czy dodacie zdjęcia z moich realizacji?",
+        a: "Tak. Przesyłasz zdjęcia z telefonu, wybieramy najlepsze i opisujemy je rodzajem pokrycia i miejscowością.",
+      },
+    ],
+    przyklady: [
+      { n: "Dekarstwo Nowak", k: "budowa", c: "#7f1d1d", o: ["4,9", 143] },
+      {
+        n: "Usługi Dekarskie Dach-Bud",
+        k: "budowa",
+        c: "#334155",
+        o: ["4,8", 96],
+      },
+      { n: "Dekarz Mazur", k: "budowa", c: "#b45309", o: ["4,9", 71] },
+      {
+        n: "Pokrycia Dachowe Kowalczyk",
+        k: "budowa",
+        c: "#1e3a8a",
+        o: ["4,7", 58],
+      },
+    ],
+  },
+  {
+    slug: "firmy-remontowej",
+    dla: "firmy remontowej",
+    krotko: "Firma remontowa",
+    tytul: "Strona internetowa dla firmy remontowej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy remontowej: remonty mieszkań i łazienek, ceny za m², zdjęcia przed i po, termin rozpoczęcia i wycena online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Klient remontujący mieszkanie boi się dwóch rzeczy: ekipy, która nie przyjdzie, i ceny, która urośnie. Strona ma pokazać skończone remonty, ceny za m² i termin rozpoczęcia.",
+    musi: [
+      [
+        "Przed i po",
+        "Zdjęcia mieszkań i łazienek z opisem zakresu i czasu. Klient widzi, co dostanie.",
+      ],
+      [
+        "Ceny za m²",
+        "Malowanie, gładzie, płytki, łazienka pod klucz. Widełki oszczędzają Ci jazdy na wyceny bez szans.",
+      ],
+      [
+        "Jak pracujecie",
+        "Umowa, harmonogram, zakup materiałów, sprzątanie po pracy. To odpowiedź na strach przed ekipą.",
+      ],
+      [
+        "Termin i wycena",
+        "Najbliższy wolny termin i formularz z metrażem i zdjęciami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czym różni się strona firmy remontowej od budowlanej?",
+        a: "Klient remontu szuka łazienek, płytek i mieszkań, a nie domów od podstaw. Strona mówi jego językiem i pokazuje takie realizacje.",
+      },
+      {
+        q: "Czy podacie ceny za m², skoro każdy remont jest inny?",
+        a: "Podajemy widełki „od do”. Klient wie, czego się spodziewać, a dokładną cenę dajesz po oględzinach.",
+      },
+    ],
+    przyklady: [
+      { n: "Remonty Kowalski", k: "budowa", c: "#b45309", o: ["4,9", 187] },
+      {
+        n: "Ekipa Remontowa Fachowcy",
+        k: "budowa",
+        c: "#0f766e",
+        o: ["4,8", 132],
+      },
+      {
+        n: "Remonty Łazienek Mazur",
+        k: "budowa",
+        c: "#0369a1",
+        o: ["4,9", 98],
+      },
+      {
+        n: "Wykończenia Mieszkań Dom",
+        k: "budowa",
+        c: "#57534e",
+        o: ["4,8", 76],
+      },
+    ],
+  },
+  {
+    slug: "stolarza",
+    dla: "stolarza",
+    krotko: "Stolarz",
+    tytul: "Strona internetowa dla stolarza od 1 050 zł netto w 2 dni",
+    opis: "Strona stolarza i producenta mebli na wymiar: kuchnie, szafy, realizacje, ceny od, czas realizacji i projekt po pomiarze. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Meble na wymiar kupuje się raz na lata i po obejrzeniu wielu realizacji. Strona ma pokazać Twoje kuchnie i szafy, cenę od i ile czeka się na montaż.",
+    musi: [
+      [
+        "Galeria realizacji",
+        "Kuchnie, szafy, garderoby, schody. Każda z materiałem i miastem.",
+      ],
+      [
+        "Ceny od",
+        "Kuchnia za metr bieżący, szafa wnękowa, garderoba. Klient wie, czy to jego budżet.",
+      ],
+      [
+        "Jak to wygląda",
+        "Pomiar, projekt, akceptacja, produkcja, montaż. Ile trwa każdy etap.",
+      ],
+      [
+        "Zapytanie z wymiarami",
+        "Formularz ze szkicem lub zdjęciem pomieszczenia i wymiarami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona pomoże dostać klientów spoza polecenia?",
+        a: "Tak. Ludzie szukają „meble na wymiar” z nazwą miasta i wybierają wykonawcę po zdjęciach. Strona z galerią i miastem trafia do tych wyników.",
+      },
+      {
+        q: "Czy mogę dodawać nowe realizacje?",
+        a: "Przesyłasz zdjęcia, dodajemy je w ramach opieki. Samodzielne dodawanie daje strona z panelem od 3 900 zł.",
+      },
+    ],
+    przyklady: [
+      { n: "Stolarstwo Kowalczyk", k: "budowa", c: "#92400e", o: ["5,0", 86] },
+      { n: "Meble na Wymiar Dąb", k: "budowa", c: "#78350f", o: ["4,9", 132] },
+      {
+        n: "Pracownia Stolarska Wióry",
+        k: "budowa",
+        c: "#a16207",
+        o: ["4,9", 54],
+      },
+      { n: "Meble Kuchenne Nowak", k: "budowa", c: "#57534e", o: ["4,8", 119] },
+    ],
+  },
+  {
+    slug: "firmy-transportowej",
+    dla: "firmy transportowej",
+    krotko: "Firma transportowa",
+    tytul:
+      "Strona internetowa dla firmy transportowej od 1 050 zł netto w 2 dni",
+    opis: "Strona firmy transportowej: flota, kierunki, transport krajowy i międzynarodowy, certyfikaty, zapytanie o fracht i praca dla kierowców. 1 050 zł netto.",
+    wstep:
+      "Firmę transportową sprawdzają dwie grupy: spedytorzy i nadawcy przed zleceniem oraz kierowcy przed pracą. Strona ma obu dać to, czego szukają, w minutę.",
+    musi: [
+      [
+        "Flota i kierunki",
+        "Liczba i typy aut, naczepy, chłodnie, kraje i trasy, które obsługujesz.",
+      ],
+      [
+        "Dokumenty",
+        "Licencja, OCP przewoźnika, certyfikaty. Spedytor sprawdza je przed pierwszym zleceniem.",
+      ],
+      [
+        "Zapytanie o fracht",
+        "Formularz: skąd, dokąd, waga, palety, termin. Wyceniasz bez telefonu.",
+      ],
+      [
+        "Praca dla kierowców",
+        "Warunki, system pracy, auta. Strona to też Twoje ogłoszenie rekrutacyjne.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona jest potrzebna, skoro zlecenia przychodzą z giełd?",
+        a: "Giełda daje zlecenia jednorazowe. Strona buduje stałych klientów, którzy wolą zlecać bezpośrednio, i pomaga rekrutować kierowców.",
+      },
+      {
+        q: "Czy strona może być po polsku, angielsku i niemiecku?",
+        a: "Tak, wersje językowe liczymy jako kolejne podstrony albo wyceniamy osobno przy większej stronie.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Trans-Pol Transport Krajowy",
+        k: "inne",
+        c: "#1d4ed8",
+        o: ["4,7", 64],
+      },
+      { n: "Logistyka Nowak", k: "inne", c: "#0f766e", o: ["4,8", 41] },
+      {
+        n: "Spedycja i Transport Mazur",
+        k: "inne",
+        c: "#b91c1c",
+        o: ["4,6", 37],
+      },
+      {
+        n: "Firma Transportowa Kowalczyk",
+        k: "inne",
+        c: "#334155",
+        o: ["4,8", 52],
+      },
+    ],
+  },
+  {
+    slug: "groomera",
+    dla: "groomera",
+    krotko: "Groomer",
+    tytul: "Strona internetowa dla groomera od 1 050 zł netto w 2 dni",
+    opis: "Strona groomera i psiego fryzjera: cennik strzyżenia wg rasy, zdjęcia pupili po wizycie, wolne terminy i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Właściciel psa szuka groomera, który zna jego rasę i ma wolny termin. Zdjęcia psów po strzyżeniu i cennik według rasy robią więcej niż najlepszy opis.",
+    musi: [
+      [
+        "Cennik według rasy",
+        "Małe, średnie, duże psy, kąpiel, strzyżenie, trymowanie. Właściciel widzi cenę dla swojego psa.",
+      ],
+      [
+        "Zdjęcia pupili",
+        "Psy po wizycie, najlepiej z rasą. Właściciele uwielbiają je oglądać i udostępniać.",
+      ],
+      [
+        "Jak wygląda wizyta",
+        "Ile trwa, czy można zostać, jak postępujecie z lękliwym psem.",
+      ],
+      [
+        "Zapis",
+        "Formularz z rasą, wagą i usługą albo kalendarz z wolnymi terminami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona przyda się, skoro mam Instagram?",
+        a: "Instagram pokazuje psy, ale strona daje cennik, zapis i wynik w Google na „groomer” z nazwą miasta.",
+      },
+      {
+        q: "Czy mogę mieć zapisy przez Booksy na stronie?",
+        a: "Tak, podpinamy przycisk albo okno Booksy, którego już używasz.",
+      },
+    ],
+    przyklady: [
+      { n: "Groomer Puszek", k: "uroda", c: "#db2777", o: ["5,0", 187] },
+      { n: "Psi Fryzjer Kudłacz", k: "uroda", c: "#7c3aed", o: ["4,9", 143] },
+      {
+        n: "Salon Groomerski Merdaj",
+        k: "uroda",
+        c: "#0891b2",
+        o: ["5,0", 96],
+      },
+      { n: "Groomer Pod Łapą", k: "uroda", c: "#ea580c", o: ["4,9", 71] },
+    ],
+  },
 ];
