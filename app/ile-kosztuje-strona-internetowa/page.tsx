@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import KalkulatorKosztuStrony from "@/components/KalkulatorKosztuStrony";
 import KreatorStrony from "@/components/KreatorStrony";
+import { STRONY_BRANZOWE, hrefBranzy } from "@/lib/strony-branzowe";
 
 const HREF = "/ile-kosztuje-strona-internetowa";
 const TYTUL = "Ile kosztuje strona internetowa w 2026? Kalkulator | Fluxlab";
@@ -122,6 +123,21 @@ export default function IleKosztujeStronaPage() {
               </Link>
               .
             </p>
+            <p className="mt-8 text-sm font-semibold text-gray-900 dark:text-white">
+              Ceny stron dla branż
+            </p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {STRONY_BRANZOWE.map((x) => (
+                <li key={x.slug}>
+                  <Link
+                    href={hrefBranzy(x.slug)}
+                    className="inline-block rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-700 transition-colors hover:border-accent hover:text-accent dark:border-gray-700 dark:text-gray-300"
+                  >
+                    {x.krotko}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>
