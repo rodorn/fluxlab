@@ -516,6 +516,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "lista",
   },
   {
+    title: "Generator polityki prywatności",
+    description:
+      "Wpisz adres strony: wykryjemy Analytics, Piksel, czat i płatności i ułożymy politykę RODO z cookies. Kopiuj albo pobierz plik.",
+    href: "/narzedzia/generator-polityki-prywatnosci",
+    ikona: "tarcza",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",

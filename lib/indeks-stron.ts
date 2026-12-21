@@ -618,6 +618,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Nazwy firmy dla Twojej branży z podglądem logo i sprawdzoną domeną .pl. Do JDG i spółki z o.o., z zasadami nazewnictwa w CEIDG i KRS."
   },
   {
+    "url": "/narzedzia/generator-polityki-prywatnosci",
+    "tytul": "Generator polityki prywatności RODO ze skanem strony",
+    "opis": "Polityka prywatności i cookies z podstawami prawnymi i okresami przechowywania. Skan strony wykrywa Analytics, Piksel Meta, filmy, czat i płatności."
+  },
+  {
     "url": "/narzedzia/wyszukiwarka-pkd",
     "tytul": "Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie",
     "opis": "Znajdź kod PKD 2025 po tym, czym się zajmujesz, albo po starym kodzie PKD 2007. Opis każdego kodu, odpowiedniki i lista do wniosku CEIDG."
