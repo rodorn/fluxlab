@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Automatyzacja raportowania w firmie | Fluxlab",
+  title: "Jak zautomatyzować raportowanie w firmie: 6 kroków",
   description:
-    "Jak zautomatyzować raportowanie w firmie: dane z CRM, kampanii i arkuszy w jednym źródle, raport sprzedaży bez ręcznego sklejania.",
+    "6 kroków do raportu, który składa się sam: dane z CRM, kampanii i arkuszy w jednym miejscu, co poniedziałek na mailu, bez ręcznego sklejania w Excelu.",
   openGraph: {
-    title: "Automatyzacja raportowania w firmie | Fluxlab",
+    title: "Jak zautomatyzować raportowanie w firmie: 6 kroków",
     description:
-      "Jak zautomatyzować raportowanie w firmie: dane z CRM, kampanii i arkuszy w jednym źródle, raport sprzedaży bez ręcznego sklejania.",
+      "6 kroków do raportu, który składa się sam: dane z CRM, kampanii i arkuszy w jednym miejscu, co poniedziałek na mailu, bez ręcznego sklejania w Excelu.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -365,7 +365,7 @@ export default function AutomatyzacjaRaportowaniaArticle() {
             "@type": "Article",
             headline: "Jak zautomatyzować raportowanie w firmie",
             description:
-              "Jak zautomatyzować raportowanie w firmie: dane z CRM, kampanii i arkuszy w jednym źródle, raport sprzedaży bez ręcznego sklejania.",
+              "6 kroków do raportu, który składa się sam: dane z CRM, kampanii i arkuszy w jednym miejscu, co poniedziałek na mailu, bez ręcznego sklejania w Excelu.",
             datePublished: "2026-03-30",
             dateModified: dataZmiany("/strefa-wiedzy/jak-zautomatyzowac-raportowanie-w-firmie", "2026-03-30"),
             author: {
