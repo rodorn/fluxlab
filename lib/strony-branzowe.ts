@@ -1379,4 +1379,312 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       },
     ],
   },
+  {
+    slug: "hotelu",
+    dla: "hotelu",
+    krotko: "Hotel",
+    tytul: "Strona internetowa dla hotelu od 1 050 zł netto w 2 dni",
+    opis: "Strona hotelu: pokoje ze zdjęciami i ceną, zapytanie o termin bez prowizji Bookingu, konferencje, dojazd. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Gość znajduje hotel na Bookingu, a potem szuka go w Google, żeby sprawdzić, czy bezpośrednio będzie taniej. Strona ma mu to pokazać i przyjąć zapytanie, zanim wróci do portalu.",
+    musi: [
+      [
+        "Pokoje z ceną od",
+        "Zdjęcia każdego typu pokoju, metraż, łóżka i cena za noc. Bez tego gość wraca do portalu.",
+      ],
+      [
+        "Rezerwacja bezpośrednia",
+        "Formularz z datami i liczbą osób albo link do Twojego systemu rezerwacji. Bez 15–18% prowizji.",
+      ],
+      [
+        "Konferencje i wydarzenia",
+        "Sale, catering i pakiety dla firm. To zapytania warte więcej niż kilka nocy.",
+      ],
+      [
+        "Dojazd i parking",
+        "Mapa, odległość od centrum, lotniska i dworca, parking i ładowarka dla aut.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona zastąpi Booking?",
+        a: "Nie musi. Strona przejmuje gości, którzy i tak szukają hotelu po nazwie, a stali goście rezerwują bezpośrednio, bez prowizji.",
+      },
+      {
+        q: "Czy podepniecie mój system rezerwacji?",
+        a: "Tak. Dodajemy przycisk albo okno systemu, którego już używasz. Jeśli go nie masz, wystarczy formularz zapytania o termin.",
+      },
+    ],
+    przyklady: [
+      { n: "Hotel Pod Lipami", k: "inne", c: "#0f766e", o: ["4,7", 412] },
+      { n: "Hotel Panorama", k: "inne", c: "#1e3a8a", o: ["4,6", 389] },
+      { n: "Hotel Stary Młyn", k: "inne", c: "#92400e", o: ["4,8", 256] },
+      { n: "Hotel Nad Jeziorem", k: "inne", c: "#0369a1", o: ["4,7", 198] },
+    ],
+  },
+  {
+    slug: "pensjonatu",
+    dla: "pensjonatu",
+    krotko: "Pensjonat",
+    tytul: "Strona internetowa dla pensjonatu od 1 050 zł netto w 2 dni",
+    opis: "Strona pensjonatu i domków: pokoje, cennik sezonowy, wolne terminy, okolica i zapytanie o pobyt bez prowizji portali. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Mały pensjonat żyje z gości, którzy wracają i polecają go dalej. Strona daje im miejsce, gdzie sprawdzą termin i zarezerwują bez portalu.",
+    musi: [
+      [
+        "Cennik sezonowy",
+        "Ceny za noc w sezonie i poza nim, ferie, długie weekendy, minimalna liczba nocy.",
+      ],
+      [
+        "Pokoje i domki",
+        "Zdjęcia, liczba miejsc, kuchnia, łazienka, widok. Gość wybiera konkretny pokój.",
+      ],
+      [
+        "Okolica",
+        "Szlaki, wyciągi, jezioro, atrakcje dla dzieci i odległości. To powód przyjazdu.",
+      ],
+      [
+        "Zapytanie o termin",
+        "Daty, liczba osób, zwierzę. Odpowiadasz mailem albo telefonem, bez prowizji.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona ma sens, skoro goście przychodzą z Bookingu?",
+        a: "Ma. Gość z portalu po pobycie wraca do Ciebie przez stronę, a każda taka rezerwacja to kilkanaście procent więcej w kieszeni.",
+      },
+      {
+        q: "Czy mogę mieć stronę po polsku i po angielsku?",
+        a: "Tak, druga wersja językowa to osobna podstrona w ramach 5 podstron albo wycena dodatkowa przy większej stronie.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Pensjonat Pod Gubałówką",
+        k: "inne",
+        c: "#166534",
+        o: ["4,9", 287],
+      },
+      { n: "Domki nad Jeziorem", k: "inne", c: "#0369a1", o: ["4,8", 143] },
+      { n: "Willa Leśny Zakątek", k: "inne", c: "#3f6212", o: ["4,9", 96] },
+      { n: "Agroturystyka Pod Lasem", k: "inne", c: "#a16207", o: ["4,8", 74] },
+    ],
+  },
+  {
+    slug: "kwiaciarni",
+    dla: "kwiaciarni",
+    krotko: "Kwiaciarnia",
+    tytul: "Strona internetowa dla kwiaciarni od 1 050 zł netto w 2 dni",
+    opis: "Strona kwiaciarni: bukiety z ceną, zamówienie z dostawą tego samego dnia, florystyka ślubna i wieńce. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Kwiaty kupuje się na ostatnią chwilę: urodziny, rocznica, przeprosiny. Klient szuka „kwiaciarnia z dostawą” i zamawia tam, gdzie od razu widzi bukiet, cenę i godzinę dostawy.",
+    musi: [
+      [
+        "Bukiety z ceną",
+        "Kilka gotowych kompozycji w trzech rozmiarach. Klient wybiera szybciej, gdy widzi cenę.",
+      ],
+      [
+        "Dostawa i godziny",
+        "Obszar dostawy, cena dojazdu i do której godziny zamówienie dojedzie dziś.",
+      ],
+      [
+        "Śluby i wieńce",
+        "Osobne sekcje z galerią. Te zamówienia planuje się wcześniej i są warte najwięcej.",
+      ],
+      [
+        "Zamówienie z bilecikiem",
+        "Formularz: bukiet, adres, godzina, treść bilecika. Płatność przelewem albo przy odbiorze.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy to jest sklep internetowy?",
+        a: "Nie. To strona z bukietami i formularzem zamówienia, za 1 050 zł. Sklep z koszykiem i płatnościami online robimy od 9 900 zł.",
+      },
+      {
+        q: "Jak zmienię bukiety na Walentynki albo Dzień Matki?",
+        a: "Wysyłasz nam zdjęcia i ceny, podmieniamy w ramach opieki albo jednorazowej poprawki.",
+      },
+    ],
+    przyklady: [
+      { n: "Kwiaciarnia Róża", k: "ogrod", c: "#be185d", o: ["4,9", 318] },
+      {
+        n: "Pracownia Florystyczna Bukiet",
+        k: "ogrod",
+        c: "#9d174d",
+        o: ["4,8", 142],
+      },
+      { n: "Kwiaty u Ani", k: "ogrod", c: "#c2410c", o: ["4,9", 207] },
+      { n: "Kwiaciarnia Storczyk", k: "ogrod", c: "#7c3aed", o: ["4,7", 88] },
+    ],
+  },
+  {
+    slug: "architekta",
+    dla: "architekta",
+    krotko: "Architekt",
+    tytul: "Strona internetowa dla architekta od 1 050 zł netto w 2 dni",
+    opis: "Strona architekta i projektanta wnętrz: portfolio realizacji, etapy współpracy, cena za m² i zapytanie o projekt. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Architekta wybiera się po realizacjach i po tym, czy rozumie budżet klienta. Strona ma pokazać kilka projektów z opisem, sposób pracy i rząd wielkości ceny, zanim klient zadzwoni.",
+    musi: [
+      [
+        "Portfolio z opisem",
+        "Kilka realizacji: metraż, budżet, czas, zdjęcia przed i po albo wizualizacje.",
+      ],
+      [
+        "Etapy współpracy",
+        "Inwentaryzacja, koncepcja, projekt wykonawczy, nadzór. Klient wie, za co płaci.",
+      ],
+      [
+        "Cena za m²",
+        "Widełki za projekt domu i wnętrz. Odsiewa zapytania spoza budżetu.",
+      ],
+      [
+        "Zapytanie o projekt",
+        "Metraż, lokalizacja, termin i budżet. Rozmowę zaczynasz z konkretami.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy portfolio na Instagramie nie wystarczy?",
+        a: "Instagram pokazuje zdjęcia, ale nie mówi, ile kosztuje projekt i jak wygląda współpraca. Strona odpowiada na to i jest w Google pod frazą z miastem.",
+      },
+      {
+        q: "Ile realizacji pokazać?",
+        a: "Od 4 do 8, najlepiej z różnymi budżetami. Lepiej mniej i z opisem niż galeria bez kontekstu.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Pracownia Architektoniczna Forma",
+        k: "budowa",
+        c: "#334155",
+        o: ["5,0", 41],
+      },
+      { n: "Studio Wnętrz Linia", k: "budowa", c: "#78716c", o: ["4,9", 67] },
+      { n: "Architekt Nowicka", k: "budowa", c: "#0f766e", o: ["5,0", 29] },
+      {
+        n: "Architekci Dom i Wnętrze",
+        k: "budowa",
+        c: "#92400e",
+        o: ["4,8", 53],
+      },
+    ],
+  },
+  {
+    slug: "lekarza",
+    dla: "lekarza",
+    krotko: "Lekarz",
+    tytul: "Strona internetowa dla lekarza od 1 050 zł netto w 2 dni",
+    opis: "Strona gabinetu lekarskiego: lekarze, specjalizacje, cennik wizyt prywatnych, godziny przyjęć i zapis online. 1 050 zł netto, w 2 dni.",
+    wstep:
+      "Pacjent szuka lekarza z nazwą specjalizacji i miasta. Wybiera gabinet, w którym od razu widzi, kto przyjmuje, ile kosztuje wizyta i jak się zapisać.",
+    musi: [
+      [
+        "Lekarze i specjalizacje",
+        "Zdjęcie, specjalizacja, doświadczenie i czym się zajmuje. Pacjent wybiera osobę, nie gabinet.",
+      ],
+      [
+        "Cennik wizyt",
+        "Konsultacja, wizyta kontrolna, USG, zabiegi. Cena podana z góry.",
+      ],
+      [
+        "Zapis online",
+        "Link do Znanego Lekarza albo systemu gabinetu, telefon i godziny rejestracji.",
+      ],
+      [
+        "Dojazd i dostępność",
+        "Adres, parking, winda, wejście bez schodów i godziny przyjęć.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona jest potrzebna, jeśli mam profil na Znanym Lekarzu?",
+        a: "Tak. Strona jest Twoja, pokazuje cały gabinet i cennik, a zapis może dalej iść przez Znanego Lekarza, bez płacenia za wyróżnienie.",
+      },
+      {
+        q: "Co z RODO i danymi pacjentów?",
+        a: "Formularz zbiera tylko kontakt i termin. Dane medyczne zostają w systemie gabinetu, a polityka prywatności jest na stronie.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Gabinet Pediatryczny Zdrowy Maluch",
+        k: "zdrowie",
+        c: "#0284c7",
+        o: ["4,9", 276],
+      },
+      {
+        n: "Przychodnia Lekarska Medica",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["4,7", 341],
+      },
+      {
+        n: "Gabinet Kardiologiczny dr Lis",
+        k: "zdrowie",
+        c: "#b91c1c",
+        o: ["4,9", 118],
+      },
+      {
+        n: "Dermatolog dr Zielińska",
+        k: "zdrowie",
+        c: "#7c3aed",
+        o: ["4,8", 164],
+      },
+    ],
+  },
+  {
+    slug: "przedszkola",
+    dla: "przedszkola",
+    krotko: "Przedszkole",
+    tytul: "Strona internetowa dla przedszkola od 1 050 zł netto w 2 dni",
+    opis: "Strona przedszkola i żłobka: grupy, plan dnia, zajęcia, jadłospis, czesne i zapisy na nowy rok. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Rodzic wybiera przedszkole raz na kilka lat i porównuje kilka miejsc w okolicy. Strona ma mu pokazać ludzi, plan dnia, czesne i termin zapisów.",
+    musi: [
+      [
+        "Kadra",
+        "Zdjęcia i kwalifikacje wychowawców. Rodzic chce wiedzieć, kto będzie z dzieckiem.",
+      ],
+      [
+        "Plan dnia i zajęcia",
+        "Godziny, posiłki, drzemka, angielski, rytmika, wyjścia. Bez tego rodzic dzwoni z pytaniami.",
+      ],
+      [
+        "Czesne i co obejmuje",
+        "Opłata miesięczna, wyżywienie, zajęcia dodatkowe, dofinansowanie z gminy.",
+      ],
+      [
+        "Zapisy i dzień otwarty",
+        "Formularz zapisu albo zgłoszenie na dzień otwarty z wyborem terminu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy rodzice znajdą przedszkole w Google?",
+        a: "Tak, jeśli strona ma nazwę dzielnicy i frazy jak „przedszkole prywatne” albo „żłobek”. To główne źródło zapisów poza poleceniami.",
+      },
+      {
+        q: "Czy mogę wrzucać jadłospis i galerię co tydzień?",
+        a: "W wersji za 1 050 zł zmiany robimy my. Jeśli chcesz dodawać je sama, wybierz stronę z panelem edycji od 3 900 zł.",
+      },
+    ],
+    przyklady: [
+      { n: "Przedszkole Słoneczko", k: "inne", c: "#ea580c", o: ["4,9", 87] },
+      {
+        n: "Niepubliczne Przedszkole Kubuś",
+        k: "inne",
+        c: "#16a34a",
+        o: ["4,8", 64],
+      },
+      { n: "Żłobek Mali Odkrywcy", k: "inne", c: "#0284c7", o: ["5,0", 39] },
+      {
+        n: "Przedszkole Bajkowy Domek",
+        k: "inne",
+        c: "#db2777",
+        o: ["4,9", 52],
+      },
+    ],
+  },
 ];

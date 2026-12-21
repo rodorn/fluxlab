@@ -69,7 +69,7 @@ const BRANZE: Record<string, Branza> = {
       ["5 lat", "gwarancji"],
     ],
     slowa:
-      /bud|remont|dach|dekarz|instal|elektr|hydraul|wykończ|wykoncz|okna|okien|stolar|posadz|malar|klimat/i,
+      /bud|remont|dach|dekarz|instal|elektr|hydraul|architekt|wnętrz|wnetrz|wykończ|wykoncz|okna|okien|stolar|posadz|malar|klimat/i,
   },
   uroda: {
     etykieta: "Uroda",
@@ -176,6 +176,88 @@ const BRANZE: Record<string, Branza> = {
 
 /** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
+  {
+    k: "inne",
+    slowa: /przedszkol|żłob|zlob|klub malucha/i,
+    z: {
+      foto: "o-przedszkole",
+      haslo: "Przedszkole, w którym dziecko czuje się jak w domu",
+      pod: "Plan dnia, zajęcia dodatkowe, jadłospis i zapisy na nowy rok online.",
+      uslugi: ["Grupy", "Zajęcia dodatkowe", "Jadłospis"],
+      przycisk: "Zapisz dziecko",
+      zapytanie: ["Marta", "Czy są wolne miejsca dla 3-latka od września?"],
+      widget: ["Dzień otwarty", ["sob 10:00", "sob 12:00", "śr 16:00"]],
+      opisy: ["Do 18 dzieci w grupie", "Angielski i rytmika", "Własna kuchnia"],
+      liczby: [
+        ["6:30–17:30", "godziny"],
+        ["18", "dzieci w grupie"],
+        ["12 lat", "doświadczenia"],
+      ],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /pensjonat|hotel|nocleg|apartament|agrotury|domki|willa|zajazd/i,
+    z: {
+      foto: "o-pensjonat",
+      haslo: "Rezerwacja bezpośrednio, bez prowizji portali",
+      pod: "Pokoje ze zdjęciami i ceną za noc, wolne terminy i rezerwacja w 2 minuty.",
+      uslugi: ["Pokoje", "Okolica", "Cennik"],
+      przycisk: "Sprawdź termin",
+      zapytanie: [
+        "Kasia",
+        "Pokój dla 2 osób z dzieckiem, 14–17.02, jest wolny?",
+      ],
+      widget: ["Wolne pokoje", ["pt–nd", "ferie", "majówka"]],
+      opisy: ["Od 220\u00a0zł za noc", "Szlaki i wyciągi", "Śniadania w cenie"],
+      liczby: [
+        ["12", "pokoi"],
+        ["9,4", "ocena gości"],
+        ["0%", "prowizji"],
+      ],
+    },
+  },
+  {
+    k: "ogrod",
+    slowa: /kwiaciar|kwiat|florys|bukiet/i,
+    z: {
+      foto: "o-kwiaciarnia",
+      haslo: "Kwiaty z dostawą tego samego dnia",
+      pod: "Bukiety z ceną, zamówienie online, dostawa po mieście i bilecik z życzeniami.",
+      uslugi: ["Bukiety", "Śluby", "Wieńce"],
+      przycisk: "Zamów bukiet",
+      zapytanie: ["Tomek", "Bukiet na 18 urodziny na jutro 12:00, da się?"],
+      widget: ["Dostawa dziś", ["do 12:00", "do 16:00", "do 19:00"]],
+      opisy: ["Od 89\u00a0zł", "Florystyka ślubna", "Na zamówienie"],
+      liczby: [
+        ["3 h", "dostawa"],
+        ["40", "bukietów dziennie"],
+        ["4,9", "ocena"],
+      ],
+    },
+  },
+  {
+    k: "budowa",
+    slowa: /architekt|wnętrz|wnetrz/i,
+    z: {
+      foto: "o-architekt",
+      haslo: "Projekt domu i wnętrz od koncepcji do odbioru",
+      pod: "Realizacje z opisem, etapy współpracy i cena za metr podana od razu.",
+      uslugi: ["Projekty domów", "Wnętrza", "Nadzór"],
+      przycisk: "Umów konsultację",
+      zapytanie: [
+        "Anna",
+        "Dom 140 m² na działce pod Warszawą, ile kosztuje projekt?",
+      ],
+      widget: ["Konsultacja", ["pon 10:00", "śr 14:00", "pt 11:00"]],
+      opisy: ["Od 150\u00a0zł/m²", "Od 120\u00a0zł/m²", "Na budowie"],
+      liczby: [
+        ["85", "projektów"],
+        ["6 tyg.", "projekt wnętrza"],
+        ["15 lat", "praktyki"],
+      ],
+    },
+  },
   {
     k: "budowa",
     slowa: /hydraul|kanaliz|wod-kan/i,
@@ -474,6 +556,21 @@ const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
       zapytanie: ["Tomasz", "Kawalerka z 3. piętra bez windy, sobota?"],
       widget: ["Wolne auta", ["pt 8:00", "sob 7:00", "pon 9:00"]],
       opisy: ["Od 600\u00a0zł", "Po godzinach", "Z wnoszeniem"],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa:
+      /lekarz|lekarsk|internist|pediatr|ginekolog|kardiolog|dermatolog|okulist|medyc/i,
+    z: {
+      foto: "o-lekarz",
+      haslo: "Wizyta u lekarza bez dzwonienia na rejestrację",
+      pod: "Lekarze, godziny przyjęć, cennik wizyt prywatnych i zapis online.",
+      uslugi: ["Lekarze", "Cennik", "Badania"],
+      przycisk: "Umów wizytę",
+      zapytanie: ["Ola", "Czy jest wolny termin do pediatry jutro rano?"],
+      widget: ["Wolne terminy, jutro", ["8:15", "11:30", "17:45"]],
+      opisy: ["Od 180\u00a0zł", "Bez skierowania", "E-recepta"],
     },
   },
 ];

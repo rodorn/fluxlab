@@ -148,6 +148,36 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona elektryka: instalacje, rozdzielnice, pomiary z protokołem, uprawnienia SEP, cennik i wycena ze zdjęć. Telefon do kliknięcia. 1 050 zł netto, 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-hotelu",
+    "tytul": "Strona internetowa dla hotelu od 1 050 zł netto w 2 dni",
+    "opis": "Strona hotelu: pokoje ze zdjęciami i ceną, zapytanie o termin bez prowizji Bookingu, konferencje, dojazd. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-pensjonatu",
+    "tytul": "Strona internetowa dla pensjonatu od 1 050 zł netto w 2 dni",
+    "opis": "Strona pensjonatu i domków: pokoje, cennik sezonowy, wolne terminy, okolica i zapytanie o pobyt bez prowizji portali. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-kwiaciarni",
+    "tytul": "Strona internetowa dla kwiaciarni od 1 050 zł netto w 2 dni",
+    "opis": "Strona kwiaciarni: bukiety z ceną, zamówienie z dostawą tego samego dnia, florystyka ślubna i wieńce. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-architekta",
+    "tytul": "Strona internetowa dla architekta od 1 050 zł netto w 2 dni",
+    "opis": "Strona architekta i projektanta wnętrz: portfolio realizacji, etapy współpracy, cena za m² i zapytanie o projekt. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-lekarza",
+    "tytul": "Strona internetowa dla lekarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu lekarskiego: lekarze, specjalizacje, cennik wizyt prywatnych, godziny przyjęć i zapis online. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-przedszkola",
+    "tytul": "Strona internetowa dla przedszkola od 1 050 zł netto w 2 dni",
+    "opis": "Strona przedszkola i żłobka: grupy, plan dnia, zajęcia, jadłospis, czesne i zapisy na nowy rok. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."
