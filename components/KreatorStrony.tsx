@@ -177,6 +177,47 @@ const BRANZE: Record<string, Branza> = {
 /** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
 const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
   {
+    k: "budowa",
+    slowa: /hydraul|kanaliz|wod-kan/i,
+    z: {
+      foto: "o-hydraulik",
+      haslo: "Hydraulik z dojazdem tego samego dnia",
+      pod: "Awarie, wymiana instalacji i biały montaż. Cena za usługę podana przed przyjazdem.",
+      uslugi: ["Awarie", "Instalacje wod-kan", "Biały montaż"],
+      przycisk: "Wezwij hydraulika",
+      zapytanie: ["Ewa", "Cieknie syfon pod umywalką, dacie radę dziś?"],
+      widget: ["Wolne dziś", ["12:00", "15:30", "18:00"]],
+      opisy: ["W 2 godziny", "Od 2\u00a0500\u00a0zł", "Od 150\u00a0zł"],
+      liczby: [
+        ["2 h", "dojazd"],
+        ["1 400", "zleceń"],
+        ["2 lata", "gwarancji"],
+      ],
+    },
+  },
+  {
+    k: "budowa",
+    slowa: /elektr|fotowolt/i,
+    z: {
+      foto: "o-elektryk",
+      haslo: "Elektryk z uprawnieniami SEP i ceną z góry",
+      pod: "Instalacje w domach i mieszkaniach, rozdzielnice, pomiary z protokołem.",
+      uslugi: ["Instalacje", "Rozdzielnice", "Pomiary"],
+      przycisk: "Zamów elektryka",
+      zapytanie: [
+        "Piotr",
+        "Wybija bezpiecznik w kuchni, kiedy możecie przyjechać?",
+      ],
+      widget: ["Wolne terminy", ["wt 8:00", "czw 12:00", "pt 16:00"]],
+      opisy: ["Pod klucz", "Z protokołem", "Wymiana w 1 dzień"],
+      liczby: [
+        ["SEP", "uprawnienia"],
+        ["600", "instalacji"],
+        ["24 h", "na wycenę"],
+      ],
+    },
+  },
+  {
     k: "biuro",
     slowa: /kancel|prawn|adwok|radc|notar/i,
     z: {

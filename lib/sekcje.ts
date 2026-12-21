@@ -69,6 +69,12 @@ export const SEKCJE: Sekcja[] = [
           s("/strona-internetowa-dla-trenera-personalnego", "Strona internetowa dla trenera personalnego"),
           s("/strona-internetowa-dla-firmy-przeprowadzkowej", "Strona internetowa dla firmy przeprowadzkowej"),
           s("/strona-internetowa-dla-studia-tatuazu", "Strona internetowa dla studia tatuażu"),
+          s("/strona-internetowa-dla-kawiarni", "Strona internetowa dla kawiarni"),
+          s("/strona-internetowa-dla-cukierni", "Strona internetowa dla cukierni"),
+          s("/strona-internetowa-dla-notariusza", "Strona internetowa dla notariusza"),
+          s("/strona-internetowa-dla-studia-detailingu", "Strona internetowa dla studia detailingu"),
+          s("/strona-internetowa-dla-hydraulika", "Strona internetowa dla hydraulika"),
+          s("/strona-internetowa-dla-elektryka", "Strona internetowa dla elektryka"),
         ],
       },
       {

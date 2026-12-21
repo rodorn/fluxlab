@@ -1011,4 +1011,327 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       { n: "Tatuaż Igła i Tusz", k: "uroda", c: "#1e3a8a", o: ["4,8", 66] },
     ],
   },
+  {
+    slug: "kawiarni",
+    dla: "kawiarni",
+    krotko: "Kawiarnia",
+    tytul: "Strona internetowa dla kawiarni od 1 050 zł netto w 2 dni",
+    opis: "Strona kawiarni: menu z cenami, godziny otwarcia, zdjęcia wnętrza, zamówienia tortów i wydarzenia. Szybka na telefonie. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Do kawiarni ludzie trafiają z mapy w telefonie, często idąc ulicą. Strona ma w 3 sekundy pokazać wnętrze, menu z cenami i godziny, bo decyzja zapada przy następnym skrzyżowaniu.",
+    musi: [
+      [
+        "Menu z cenami",
+        "Kawa, ciasta, śniadania. Tekst, nie zdjęcie karty w PDF, bo Google go czyta, a telefon szybko ładuje.",
+      ],
+      [
+        "Zdjęcia wnętrza",
+        "Stoliki, światło, ogródek. Ludzie wybierają kawiarnię na spotkanie albo do pracy po klimacie.",
+      ],
+      [
+        "Godziny i dojazd",
+        "Aktualne godziny, mapa, informacja o wi-fi, gniazdkach i miejscu dla psa.",
+      ],
+      [
+        "Zamówienia i wydarzenia",
+        "Torty na zamówienie, rezerwacja sali, koncerty i degustacje. Formularz zamiast telefonu w godzinach szczytu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy kawiarnia potrzebuje strony, skoro ma profil w Google?",
+        a: "Profil pokazuje adres i opinie. Strona daje menu, zamówienia tortów i rezerwacje sali, a do tego pozycję w Google na „kawiarnia” i nazwę dzielnicy.",
+      },
+      {
+        q: "Kto zmienia menu na stronie?",
+        a: "W wersji za 1 050 zł zmiany wprowadzamy my: wysyłasz nowe menu, a my je podmieniamy. Samodzielną edycję daje wersja z panelem za 3 900 zł.",
+      },
+    ],
+    przyklady: [
+      { n: "Kawiarnia Ziarno", k: "gastro", c: "#78350f", o: ["4,8", 214] },
+      { n: "Cafe Lumen", k: "gastro", c: "#a16207", o: ["4,7", 163] },
+      { n: "Kawiarnia pod Zegarem", k: "gastro", c: "#9f1239", o: ["4,9", 97] },
+      { n: "Kawa i Książka", k: "gastro", c: "#365314", o: ["4,8", 76] },
+    ],
+  },
+  {
+    slug: "cukierni",
+    dla: "cukierni",
+    krotko: "Cukiernia",
+    tytul: "Strona internetowa dla cukierni od 1 050 zł netto w 2 dni",
+    opis: "Strona cukierni: torty na zamówienie z formularzem, galeria, cennik za kilogram, terminy odbioru i oferta na wesela. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Tort na urodziny, komunię albo wesele zamawia się z wyprzedzeniem i po zdjęciach. Strona z galerią tortów i formularzem zamówienia przyjmuje zamówienia, gdy Ty stoisz przy blacie.",
+    musi: [
+      [
+        "Galeria tortów",
+        "Podzielona na okazje: urodziny, komunia, wesele, firmowe. Klient pokazuje, który mu się podoba.",
+      ],
+      [
+        "Formularz zamówienia",
+        "Liczba osób, smak, data odbioru, zdjęcie inspiracji. Zamówienie przychodzi kompletne.",
+      ],
+      [
+        "Cennik",
+        "Cena za kilogram albo za porcję i dopłaty za dekoracje. Mniej pytań „ile to kosztuje”.",
+      ],
+      [
+        "Terminy",
+        "Z jakim wyprzedzeniem przyjmujesz zamówienia i kiedy są wolne terminy na wesela.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy klient może zamówić tort przez stronę?",
+        a: "Tak. Formularz zbiera smak, liczbę porcji, datę odbioru i zdjęcie inspiracji. Przedpłatę online można dodać jako dodatek.",
+      },
+      {
+        q: "Czy strona cukierni może sprzedawać wypieki z dostawą?",
+        a: "Prosty sklep z odbiorem osobistym albo dostawą to osobna wycena. Na start wystarcza formularz zamówienia, który dostajesz mailem.",
+      },
+    ],
+    przyklady: [
+      { n: "Cukiernia Słodki Kąt", k: "gastro", c: "#be185d", o: ["4,9", 187] },
+      { n: "Pracownia Tortów Bez", k: "gastro", c: "#9d174d", o: ["5,0", 64] },
+      {
+        n: "Piekarnia i Cukiernia Kłos",
+        k: "gastro",
+        c: "#a16207",
+        o: ["4,8", 241],
+      },
+      { n: "Torty Ani", k: "gastro", c: "#7c3aed", o: ["4,9", 53] },
+    ],
+  },
+  {
+    slug: "notariusza",
+    dla: "notariusza",
+    krotko: "Notariusz",
+    tytul: "Strona internetowa dla notariusza od 1 050 zł netto w 2 dni",
+    opis: "Strona kancelarii notarialnej: czynności, wykaz dokumentów do aktu, taksa, godziny i rejestracja terminu. 1 050 zł netto, gotowa w 2 dni, hosting w cenie.",
+    wstep:
+      "Klient notariusza ma jedno pytanie: jakie dokumenty przynieść. Strona, która odpowiada na to dla każdej czynności, oszczędza telefony i przekładane terminy.",
+    musi: [
+      [
+        "Dokumenty do każdej czynności",
+        "Sprzedaż mieszkania, darowizna, testament, pełnomocnictwo. Lista do wydruku przed wizytą.",
+      ],
+      [
+        "Taksa notarialna",
+        "Informacja, od czego zależy wynagrodzenie notariusza i jakie są stawki maksymalne z rozporządzenia.",
+      ],
+      [
+        "Rejestracja terminu",
+        "Formularz z rodzajem czynności i danymi nieruchomości. Kancelaria przygotowuje projekt aktu wcześniej.",
+      ],
+      [
+        "Godziny i dojazd",
+        "Także informacja o czynnościach poza kancelarią, na przykład w szpitalu albo w domu klienta.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy notariusz może mieć stronę internetową?",
+        a: "Tak, jeśli ma charakter informacyjny: czynności, dokumenty, taksa, kontakt. Treści piszemy bez sformułowań reklamowych, zgodnie z zasadami etyki zawodowej.",
+      },
+      {
+        q: "Czy klient może przesłać dokumenty przez stronę?",
+        a: "Tak, formularz przyjmuje skany, na przykład odpis księgi wieczystej. Dane osobowe przechodzą szyfrowanym połączeniem i trafiają tylko na Twoją skrzynkę.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Kancelaria Notarialna Grabowska",
+        k: "biuro",
+        c: "#1e3a8a",
+        o: ["4,9", 58],
+      },
+      {
+        n: "Notariusz Piotr Malinowski",
+        k: "biuro",
+        c: "#7f1d1d",
+        o: ["5,0", 37],
+      },
+      {
+        n: "Kancelaria Notarialna Rynek",
+        k: "biuro",
+        c: "#44403c",
+        o: ["4,8", 92],
+      },
+      {
+        n: "Notariusz Kowalska i Wspólnicy",
+        k: "biuro",
+        c: "#0f766e",
+        o: ["4,9", 41],
+      },
+    ],
+  },
+  {
+    slug: "studia-detailingu",
+    dla: "studia detailingu",
+    krotko: "Detailing",
+    tytul: "Strona internetowa dla studia detailingu od 1 050 zł netto",
+    opis: "Strona studia detailingu: pakiety z cenami, korekta lakieru, powłoki ceramiczne i PPF, zdjęcia efektów i rezerwacja terminu. 1 050 zł netto, 2 dni.",
+    wstep:
+      "Klient detailingu porównuje zdjęcia efektów i ceny pakietów. Studio, które pokazuje jedno i drugie od razu, dostaje rezerwację, a reszta pytania „ile za ceramikę do golfa”.",
+    musi: [
+      [
+        "Pakiety z ceną",
+        "Mycie, korekta jedno- i wieloetapowa, ceramika, PPF. Ceny od, zależnie od wielkości auta.",
+      ],
+      [
+        "Efekty",
+        "Zdjęcia przed i po w dobrym świetle, z marką auta i zakresem prac.",
+      ],
+      [
+        "Wolne terminy",
+        "Korekta z ceramiką zajmuje kilka dni. Klient widzi, kiedy może zostawić auto.",
+      ],
+      [
+        "Formularz z autem",
+        "Marka, model, rok, stan lakieru, zdjęcia. Wycena bez oglądania auta na miejscu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie mogą być ceny zależne od wielkości auta?",
+        a: "Tak. Klient wybiera klasę auta i pakiet, a cena zmienia się od razu. Stawki ustawiasz Ty.",
+      },
+      {
+        q: "Czy klient może zarezerwować termin online?",
+        a: "Tak, jako dodatek z kalendarzem. Na start wystarcza formularz z autem i proponowaną datą, który dostajesz mailem.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Detailing Studio Lustro",
+        k: "detailing",
+        c: "#0f172a",
+        o: ["5,0", 118],
+      },
+      { n: "Car Spa Połysk", k: "detailing", c: "#1d4ed8", o: ["4,9", 76] },
+      {
+        n: "Ceramika i Folia PPF Garage",
+        k: "detailing",
+        c: "#b91c1c",
+        o: ["4,9", 54],
+      },
+      {
+        n: "Myjnia Ręczna i Detailing Kropla",
+        k: "detailing",
+        c: "#0e7490",
+        o: ["4,8", 203],
+      },
+    ],
+  },
+  {
+    slug: "hydraulika",
+    dla: "hydraulika",
+    krotko: "Hydraulik",
+    tytul: "Strona internetowa dla hydraulika od 1 050 zł netto w 2 dni",
+    opis: "Strona hydraulika: awarie z dojazdem, instalacje wod-kan, biały montaż, cennik usług i obszar działania. Telefon do kliknięcia. 1 050 zł netto, 2 dni.",
+    wstep:
+      "Do hydraulika dzwoni się, gdy coś cieknie. Klient wpisuje „hydraulik” i nazwę miasta, otwiera pierwsze wyniki na telefonie i dzwoni tam, gdzie od razu widzi numer i dojazd dziś.",
+    musi: [
+      [
+        "Telefon na górze",
+        "Duży przycisk „Zadzwoń”, widoczny bez przewijania. Przy awarii nikt nie szuka formularza.",
+      ],
+      [
+        "Obszar i czas dojazdu",
+        "Dzielnice i miejscowości, w których pracujesz, i ile trwa dojazd.",
+      ],
+      [
+        "Cennik usług",
+        "Wymiana baterii, udrożnienie odpływu, podłączenie pralki. Ceny od uspokajają klienta.",
+      ],
+      [
+        "Większe zlecenia",
+        "Wymiana instalacji, łazienka, ogrzewanie podłogowe. Formularz ze zdjęciami do wyceny.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy hydraulikowi potrzebna jest strona, skoro klienci dzwonią z polecenia?",
+        a: "Polecenia dają stałych klientów. Strona daje nowych: ludzi, którzy przy awarii szukają hydraulika w Google i dzwonią do pierwszego, który ma numer i ceny.",
+      },
+      {
+        q: "Czy strona może pokazywać, że dziś mam wolny termin?",
+        a: "Tak, jako dodatek: przełącznik „przyjmuję dziś zlecenia” zmieniasz z telefonu, a strona pokazuje go klientom.",
+      },
+    ],
+    przyklady: [
+      { n: "Hydraulik Kowalczyk", k: "budowa", c: "#1d4ed8", o: ["4,9", 167] },
+      {
+        n: "Usługi Hydrauliczne Kran",
+        k: "budowa",
+        c: "#0e7490",
+        o: ["4,8", 94],
+      },
+      {
+        n: "Instalacje Wod-Kan Nowicki",
+        k: "budowa",
+        c: "#c2410c",
+        o: ["4,7", 58],
+      },
+      {
+        n: "Hydraulik 24h Pogotowie",
+        k: "budowa",
+        c: "#b91c1c",
+        o: ["4,8", 231],
+      },
+    ],
+  },
+  {
+    slug: "elektryka",
+    dla: "elektryka",
+    krotko: "Elektryk",
+    tytul: "Strona internetowa dla elektryka od 1 050 zł netto w 2 dni",
+    opis: "Strona elektryka: instalacje, rozdzielnice, pomiary z protokołem, uprawnienia SEP, cennik i wycena ze zdjęć. Telefon do kliknięcia. 1 050 zł netto, 2 dni.",
+    wstep:
+      "Elektryka szuka się w dwóch sytuacjach: awaria albo remont. W obu klient chce zobaczyć uprawnienia, obszar działania i numer do kliknięcia.",
+    musi: [
+      [
+        "Uprawnienia",
+        "Świadectwo kwalifikacyjne SEP (E i D), ubezpieczenie OC. Klient remontujący mieszkanie o to pyta.",
+      ],
+      [
+        "Usługi z ceną od",
+        "Wymiana gniazdek, rozdzielnicy, instalacji w mieszkaniu, pomiary elektryczne z protokołem.",
+      ],
+      [
+        "Obszar działania",
+        "Miasta i dzielnice, w których pracujesz, i dopłata za dojazd poza nie.",
+      ],
+      [
+        "Wycena ze zdjęć",
+        "Klient wysyła zdjęcie rozdzielnicy albo rzut mieszkania. Wyceniasz bez dojazdu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Co powinno być na stronie elektryka?",
+        a: "Uprawnienia SEP, zakres usług z cenami od, obszar działania, zdjęcia realizacji i telefon widoczny od razu na telefonie.",
+      },
+      {
+        q: "Czy na stronie mogę osobno pokazać fotowoltaikę albo ładowarki do aut?",
+        a: "Tak. Każda usługa może mieć osobną sekcję albo podstronę, bo klienci szukają ich innymi frazami niż zwykłego elektryka.",
+      },
+    ],
+    przyklady: [
+      { n: "Elektryk Wiśniewski", k: "budowa", c: "#ca8a04", o: ["4,9", 112] },
+      {
+        n: "Usługi Elektryczne Iskra",
+        k: "budowa",
+        c: "#1d4ed8",
+        o: ["4,8", 76],
+      },
+      { n: "Elektro-Instal Mazur", k: "budowa", c: "#c2410c", o: ["4,7", 49] },
+      {
+        n: "Elektryk i Fotowoltaika Słońce",
+        k: "budowa",
+        c: "#15803d",
+        o: ["4,9", 64],
+      },
+    ],
+  },
 ];

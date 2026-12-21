@@ -113,6 +113,36 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona studia tatuażu: portfolio artystów i stylów, zapytanie z projektem i miejscem na ciele, zadatek, pielęgnacja. 1 050 zł netto, gotowa w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-kawiarni",
+    "tytul": "Strona internetowa dla kawiarni od 1 050 zł netto w 2 dni",
+    "opis": "Strona kawiarni: menu z cenami, godziny otwarcia, zdjęcia wnętrza, zamówienia tortów i wydarzenia. Szybka na telefonie. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-cukierni",
+    "tytul": "Strona internetowa dla cukierni od 1 050 zł netto w 2 dni",
+    "opis": "Strona cukierni: torty na zamówienie z formularzem, galeria, cennik za kilogram, terminy odbioru i oferta na wesela. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-notariusza",
+    "tytul": "Strona internetowa dla notariusza od 1 050 zł netto w 2 dni",
+    "opis": "Strona kancelarii notarialnej: czynności, wykaz dokumentów do aktu, taksa, godziny i rejestracja terminu. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
+    "url": "/strona-internetowa-dla-studia-detailingu",
+    "tytul": "Strona internetowa dla studia detailingu od 1 050 zł netto",
+    "opis": "Strona studia detailingu: pakiety z cenami, korekta lakieru, powłoki ceramiczne i PPF, zdjęcia efektów i rezerwacja terminu. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-hydraulika",
+    "tytul": "Strona internetowa dla hydraulika od 1 050 zł netto w 2 dni",
+    "opis": "Strona hydraulika: awarie z dojazdem, instalacje wod-kan, biały montaż, cennik usług i obszar działania. Telefon do kliknięcia. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-elektryka",
+    "tytul": "Strona internetowa dla elektryka od 1 050 zł netto w 2 dni",
+    "opis": "Strona elektryka: instalacje, rozdzielnice, pomiary z protokołem, uprawnienia SEP, cennik i wycena ze zdjęć. Telefon do kliknięcia. 1 050 zł netto, 2 dni."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."
