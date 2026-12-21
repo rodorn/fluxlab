@@ -638,6 +638,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Policz marżę i zysk na zamówieniu w sklepie internetowym po VAT, prowizji Allegro, wysyłce, zwrotach i reklamie. Cena minimalna, narzut i próg ROAS."
   },
   {
+    "url": "/narzedzia/kalkulator-progu-darmowej-dostawy",
+    "tytul": "Kalkulator progu darmowej dostawy: od ilu złotych?",
+    "opis": "Policz, od jakiej kwoty dać darmową dostawę w sklepie internetowym. Zysk z dobierania do koszyka, utracone opłaty za wysyłkę i próg, od którego się opłaca."
+  },
+  {
     "url": "/ile-kosztuje-sklep-internetowy",
     "tytul": "Ile kosztuje sklep internetowy w 2026: kalkulator 3 lat",
     "opis": "Koszt sklepu internetowego na abonamencie, na WooCommerce u freelancera, w agencji i w Fluxlab: start, utrzymanie, Twój czas i suma za 3 lata."

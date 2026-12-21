@@ -544,6 +544,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Kalkulator progu darmowej dostawy",
+    description:
+      "Od jakiej kwoty dać darmową wysyłkę: zysk z dobierania do koszyka, utracone opłaty, potrzebne nowe zamówienia i wykres zysku dla każdego progu.",
+    href: "/narzedzia/kalkulator-progu-darmowej-dostawy",
+    ikona: "kalkulator",
+  },
+  {
     title: "Ile kosztuje sklep internetowy",
     description:
       "Koszt startu, abonamentu, utrzymania i Twojego czasu przez 3 lata: abonament, WooCommerce u freelancera, agencja i sklep w 7 dni.",
