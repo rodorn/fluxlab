@@ -63,6 +63,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona fotografa z szybkim portfolio, pakietami sesji i cenami, wolnymi terminami i formularzem rezerwacji. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
   },
   {
+    "url": "/strona-internetowa-dla-weterynarza",
+    "tytul": "Strona internetowa dla weterynarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona przychodni weterynaryjnej: zakres leczenia, gatunki, dyżury, cennik szczepień i rejestracja wizyty. Działa na telefonie. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-psychologa",
+    "tytul": "Strona internetowa dla psychologa od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu psychologicznego: z czym pracujesz, kwalifikacje, cennik sesji, terapia online i zapis na pierwsze spotkanie. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-sprzatajacej",
+    "tytul": "Strona internetowa dla firmy sprzątającej od 1 050 zł netto",
+    "opis": "Strona firmy sprzątającej: usługi, cennik za metr, obszar działania, wycena online i stałe zlecenia dla biur. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-ogrodniczej",
+    "tytul": "Strona internetowa dla firmy ogrodniczej od 1 050 zł netto",
+    "opis": "Strona firmy ogrodniczej: projekty i realizacje ogrodów, zakładanie trawników, pielęgnacja w abonamencie, wycena ze zdjęć. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-biura-nieruchomosci",
+    "tytul": "Strona internetowa dla biura nieruchomości od 1 050 zł netto",
+    "opis": "Strona biura nieruchomości: oferty, wycena mieszkania, zespół agentów, formularz dla sprzedających. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
+    "url": "/strona-internetowa-dla-agenta-ubezpieczeniowego",
+    "tytul": "Strona internetowa dla agenta ubezpieczeniowego od 1 050 zł",
+    "opis": "Strona agenta lub multiagencji ubezpieczeniowej: ubezpieczenia, towarzystwa, wpis do rejestru KNF, formularz kalkulacji OC i polis. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szkoly-jezykowej",
+    "tytul": "Strona internetowa dla szkoły językowej od 1 050 zł netto",
+    "opis": "Strona szkoły językowej: kursy i poziomy, ceny semestru, test poziomujący online, lektorzy i zapisy. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
+    "url": "/strona-internetowa-dla-trenera-personalnego",
+    "tytul": "Strona internetowa dla trenera personalnego od 1 050 zł netto",
+    "opis": "Strona trenera personalnego: pakiety treningów i ceny, efekty podopiecznych, prowadzenie online, zapis na trening próbny. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-przeprowadzkowej",
+    "tytul": "Strona internetowa dla firmy przeprowadzkowej od 1 050 zł",
+    "opis": "Strona firmy przeprowadzkowej: wycena online (metraż, piętro, winda), flota, ubezpieczenie mienia, terminy i opinie. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-studia-tatuazu",
+    "tytul": "Strona internetowa dla studia tatuażu od 1 050 zł netto w 2 dni",
+    "opis": "Strona studia tatuażu: portfolio artystów i stylów, zapytanie z projektem i miejscem na ciele, zadatek, pielęgnacja. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."

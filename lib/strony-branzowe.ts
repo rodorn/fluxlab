@@ -497,4 +497,518 @@ export const STRONY_BRANZOWE: StronaBranzowa[] = [
       { n: "Foto Studio Migawka", k: "inne", c: "#be123c", o: ["4,9", 39] },
     ],
   },
+  {
+    slug: "weterynarza",
+    dla: "weterynarza",
+    krotko: "Weterynarz",
+    tytul: "Strona internetowa dla weterynarza od 1 050 zł netto w 2 dni",
+    opis: "Strona przychodni weterynaryjnej: zakres leczenia, gatunki, dyżury, cennik szczepień i rejestracja wizyty. Działa na telefonie. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Właściciel szuka weterynarza w dwóch sytuacjach: gdy planuje szczepienie i gdy zwierzę nagle choruje. W drugiej liczy się jedno: czy jesteś teraz otwarty i jak dojechać.",
+    musi: [
+      [
+        "Godziny i dyżury na górze",
+        "Czy przyjmujesz nagłe przypadki, do której jesteś otwarty, numer do kliknięcia. To pierwsze, czego szuka zdenerwowany właściciel.",
+      ],
+      [
+        "Gatunki i zakres",
+        "Psy i koty, króliki, gryzonie, gady. Chirurgia, USG, stomatologia. Właściciele zwierząt egzotycznych szukają tego wprost.",
+      ],
+      [
+        "Cennik podstawowych usług",
+        "Wizyta, szczepienie, kastracja, czipowanie. Ceny „od” oszczędzają telefony recepcji.",
+      ],
+      [
+        "Rejestracja wizyty",
+        "Formularz z gatunkiem, imieniem zwierzęcia i powodem wizyty. Recepcja oddzwania z terminem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Co powinna mieć strona przychodni weterynaryjnej?",
+        a: "Godziny i informację o nagłych przypadkach, zakres leczenia, gatunki, które przyjmujesz, lekarzy, cennik podstawowych usług i rejestrację wizyty.",
+      },
+      {
+        q: "Czy strona może przypominać o szczepieniach?",
+        a: "Tak, jako dodatek: właściciel zostawia datę szczepienia, a przed kolejnym dostaje SMS albo maila z linkiem do rejestracji.",
+      },
+    ],
+    przyklady: [
+      { n: "Weterynarz Azor", k: "zdrowie", c: "#16a34a", o: ["4,9", 141] },
+      {
+        n: "Przychodnia Weterynaryjna Łapa",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["4,8", 263],
+      },
+      {
+        n: "Gabinet Weterynaryjny Mruczek",
+        k: "zdrowie",
+        c: "#c2410c",
+        o: ["4,9", 88],
+      },
+      {
+        n: "Klinika dla Zwierząt Arka",
+        k: "zdrowie",
+        c: "#1d4ed8",
+        o: ["4,7", 319],
+      },
+    ],
+  },
+  {
+    slug: "psychologa",
+    dla: "psychologa",
+    krotko: "Psycholog",
+    tytul: "Strona internetowa dla psychologa od 1 050 zł netto w 2 dni",
+    opis: "Strona gabinetu psychologicznego: z czym pracujesz, kwalifikacje, cennik sesji, terapia online i zapis na pierwsze spotkanie. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Ktoś, kto szuka psychologa, często długo zbiera się do pierwszego kroku. Strona ma uspokoić: pokazać, kim jesteś, jak wygląda pierwsze spotkanie i ile kosztuje, bez telefonu.",
+    musi: [
+      [
+        "Z czym pracujesz",
+        "Lęk, depresja, kryzys, terapia par, dzieci i młodzież. Osobno opisane, prostym językiem.",
+      ],
+      [
+        "Kwalifikacje",
+        "Wykształcenie, nurt terapii, certyfikaty, superwizja. To odróżnia Cię od coachów i budzi zaufanie.",
+      ],
+      [
+        "Jak wygląda pierwsze spotkanie",
+        "Ile trwa, ile kosztuje, czy można online. Odpowiedź zmniejsza obawę przed zapisem.",
+      ],
+      [
+        "Dyskretny formularz",
+        "Bez pytań o diagnozę i szczegóły. Informacje o zdrowiu to dane szczególnie chronione (art. 9 RODO), więc formularz zbiera tylko kontakt i preferowany termin.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Co napisać na stronie psychologa?",
+        a: "Z czym pracujesz, w jakim nurcie, jakie masz kwalifikacje, jak wygląda pierwsze spotkanie i ile kosztuje sesja. Teksty przygotowujemy my na podstawie krótkiej rozmowy.",
+      },
+      {
+        q: "Czy strona może umawiać sesje online?",
+        a: "Tak. Klient wybiera termin i formę spotkania, a link do rozmowy dostaje mailem.",
+      },
+    ],
+    przyklady: [
+      { n: "Psycholog Anna Wrzos", k: "zdrowie", c: "#7c3aed", o: ["5,0", 34] },
+      {
+        n: "Gabinet Psychoterapii Spokój",
+        k: "zdrowie",
+        c: "#0f766e",
+        o: ["4,9", 57],
+      },
+      {
+        n: "Pracownia Psychologiczna Most",
+        k: "zdrowie",
+        c: "#9a3412",
+        o: ["5,0", 21],
+      },
+      {
+        n: "Terapia Par i Rodzin Bliżej",
+        k: "zdrowie",
+        c: "#be185d",
+        o: ["4,9", 46],
+      },
+    ],
+  },
+  {
+    slug: "firmy-sprzatajacej",
+    dla: "firmy sprzątającej",
+    krotko: "Firma sprzątająca",
+    tytul: "Strona internetowa dla firmy sprzątającej od 1 050 zł netto",
+    opis: "Strona firmy sprzątającej: usługi, cennik za metr, obszar działania, wycena online i stałe zlecenia dla biur. 1 050 zł netto, gotowa w 2 dni, hosting w cenie.",
+    wstep:
+      "Klient chce wiedzieć jedno: ile zapłaci i kiedy możecie przyjść. Strona, która policzy cenę od razu, dostaje zlecenie, zanim klient zadzwoni do konkurencji.",
+    musi: [
+      [
+        "Wycena od razu",
+        "Metraż, rodzaj sprzątania, okna, dodatki. Kalkulator pokazuje cenę, a klient zostawia kontakt.",
+      ],
+      [
+        "Rodzaje sprzątania",
+        "Mieszkania, biura, po remoncie, mycie okien, pranie tapicerki. Każda usługa to osobna fraza w Google.",
+      ],
+      [
+        "Obszar działania",
+        "Miasta i dzielnice, w których sprzątacie, i dopłata za dojazd poza nie.",
+      ],
+      [
+        "Zaufanie",
+        "Ubezpieczenie OC, stała ekipa, własne środki, opinie z Google.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być kalkulator ceny sprzątania?",
+        a: "Tak. Klient wpisuje metraż i wybiera usługi, widzi cenę i od razu wysyła zlecenie. Stawki ustawiasz Ty.",
+      },
+      {
+        q: "Czy strona pomoże zdobyć stałe zlecenia z biur?",
+        a: "Osobna podstrona dla firm z ofertą abonamentu i formularzem wyceny po metrażu biura pomaga, bo firmy szukają innych fraz niż klienci prywatni.",
+      },
+    ],
+    przyklady: [
+      { n: "Czysty Dom Ewa", k: "inne", c: "#0891b2", o: ["4,9", 132] },
+      { n: "Sprzątanie Błysk", k: "inne", c: "#2563eb", o: ["4,8", 87] },
+      { n: "Clean Office Serwis", k: "inne", c: "#0f766e", o: ["4,7", 54] },
+      {
+        n: "Sprzątanie po Remoncie Lux",
+        k: "inne",
+        c: "#7c3aed",
+        o: ["4,9", 41],
+      },
+    ],
+  },
+  {
+    slug: "firmy-ogrodniczej",
+    dla: "firmy ogrodniczej",
+    krotko: "Firma ogrodnicza",
+    tytul: "Strona internetowa dla firmy ogrodniczej od 1 050 zł netto",
+    opis: "Strona firmy ogrodniczej: projekty i realizacje ogrodów, zakładanie trawników, pielęgnacja w abonamencie, wycena ze zdjęć. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Klient zaczyna szukać firmy ogrodniczej zimą i wczesną wiosną, a zamawia u tej, której ogrody mu się podobają. Strona z dobrymi zdjęciami realizacji sprzedaje sezon z wyprzedzeniem.",
+    musi: [
+      [
+        "Realizacje ogrodów",
+        "Zdjęcia przed i po, metraż, czas prac. Najlepiej z tej samej okolicy, w której pracujesz.",
+      ],
+      [
+        "Usługi sezonowe",
+        "Projekt, trawnik z rolki, nawadnianie, pielęgnacja. Osobno, bo każda ma inny termin i cenę.",
+      ],
+      [
+        "Pielęgnacja w abonamencie",
+        "Stała opieka nad ogrodem od wiosny do jesieni. Stały przychód zamiast pojedynczych zleceń.",
+      ],
+      [
+        "Wycena ze zdjęć",
+        "Klient wysyła zdjęcia działki i wymiary. Dostajesz zapytanie, które wycenisz bez dojazdu.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Kiedy najlepiej zrobić stronę firmy ogrodniczej?",
+        a: "Przed sezonem, zimą. Google potrzebuje kilku tygodni, żeby pokazać nową stronę, a klienci planują ogród od lutego.",
+      },
+      {
+        q: "Czy klient może przesłać zdjęcia działki?",
+        a: "Tak. Formularz przyjmuje zdjęcia i wymiary, a zgłoszenie przychodzi na Twojego maila.",
+      },
+    ],
+    przyklady: [
+      { n: "Ogrody Zielińscy", k: "ogrod", c: "#4d7c0f", o: ["4,8", 57] },
+      { n: "Zieleń i Kamień Studio", k: "ogrod", c: "#15803d", o: ["4,9", 38] },
+      {
+        n: "Trawniki z Rolki Bujak",
+        k: "ogrod",
+        c: "#65a30d",
+        o: ["4,7", 112],
+      },
+      { n: "Pracownia Ogrodów Liść", k: "ogrod", c: "#166534", o: ["5,0", 29] },
+    ],
+  },
+  {
+    slug: "biura-nieruchomosci",
+    dla: "biura nieruchomości",
+    krotko: "Biuro nieruchomości",
+    tytul: "Strona internetowa dla biura nieruchomości od 1 050 zł netto",
+    opis: "Strona biura nieruchomości: oferty, wycena mieszkania, zespół agentów, formularz dla sprzedających. 1 050 zł netto, gotowa w 2 dni, hosting w cenie.",
+    wstep:
+      "Kupujący szukają ofert na portalach. Twoja strona ma przyciągnąć sprzedających: pokazać, jak sprzedajesz, ile to trwa i dlaczego warto podpisać umowę z Tobą.",
+    musi: [
+      [
+        "Formularz dla sprzedających",
+        "Adres, metraż, stan. Bezpłatna wycena mieszkania to najlepszy sposób na nowe umowy pośrednictwa.",
+      ],
+      [
+        "Oferty",
+        "Aktualne nieruchomości ze zdjęciami. Można je pobierać z programu, w którym już je prowadzisz.",
+      ],
+      [
+        "Wyniki",
+        "Sprzedane nieruchomości, średni czas sprzedaży, różnica między ceną ofertową a transakcyjną.",
+      ],
+      [
+        "Zespół i OC",
+        "Agenci ze zdjęciem i telefonem oraz informacja o obowiązkowym ubezpieczeniu OC pośrednika.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy oferty na stronie mogą aktualizować się same?",
+        a: "Tak, jeśli Twój program do nieruchomości udostępnia eksport ofert. Podpinamy go jako dodatek, wtedy nowa oferta pojawia się na stronie bez przepisywania.",
+      },
+      {
+        q: "Po co biuru strona, skoro oferty są na portalach?",
+        a: "Na portalach klient widzi mieszkanie, nie Ciebie. Strona zbiera sprzedających, którzy szukają pośrednika w swojej okolicy, i buduje markę biura.",
+      },
+    ],
+    przyklady: [
+      { n: "Nieruchomości Dom i Ty", k: "biuro", c: "#1e3a8a", o: ["4,8", 92] },
+      {
+        n: "Biuro Nieruchomości Klucz",
+        k: "biuro",
+        c: "#b45309",
+        o: ["4,9", 67],
+      },
+      { n: "Nieruchomości Wiślane", k: "biuro", c: "#0f766e", o: ["4,7", 143] },
+      {
+        n: "Agencja Nieruchomości Atrium",
+        k: "biuro",
+        c: "#44403c",
+        o: ["4,8", 51],
+      },
+    ],
+  },
+  {
+    slug: "agenta-ubezpieczeniowego",
+    dla: "agenta ubezpieczeniowego",
+    krotko: "Agent ubezpieczeniowy",
+    tytul: "Strona internetowa dla agenta ubezpieczeniowego od 1 050 zł",
+    opis: "Strona agenta lub multiagencji ubezpieczeniowej: ubezpieczenia, towarzystwa, wpis do rejestru KNF, formularz kalkulacji OC i polis. 1 050 zł netto, 2 dni.",
+    wstep:
+      "Klient porównuje ceny OC w porównywarce, ale polisę na dom, życie czy firmę woli kupić od człowieka. Strona ma pokazać, że jesteś konkretną osobą z uprawnieniami, i zebrać dane do kalkulacji.",
+    musi: [
+      [
+        "Wpis do rejestru",
+        "Numer wpisu do rejestru agentów ubezpieczeniowych prowadzonego przez KNF. Klient może go sprawdzić sam.",
+      ],
+      [
+        "Towarzystwa, z którymi pracujesz",
+        "Lista ubezpieczycieli, których reprezentujesz. Multiagencja może pokazać, że porównuje oferty.",
+      ],
+      [
+        "Formularz do kalkulacji",
+        "Dane auta i data końca polisy albo metraż domu. Dostajesz komplet informacji do wyceny.",
+      ],
+      [
+        "Przypomnienie o końcu polisy",
+        "Klient zostawia datę, a przed końcem polisy dostaje przypomnienie z prośbą o kontakt.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy agent ubezpieczeniowy może mieć własną stronę?",
+        a: "Tak. Warto podać numer wpisu do rejestru agentów i towarzystwa, które reprezentujesz. Przy agencie jednego towarzystwa sprawdź też zasady używania jego logo.",
+      },
+      {
+        q: "Czy strona może przypominać klientom o końcu polisy?",
+        a: "Tak, jako dodatek: przypomnienie idzie SMS-em albo mailem kilka tygodni przed końcem polisy.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Ubezpieczenia Kowalczyk",
+        k: "biuro",
+        c: "#1d4ed8",
+        o: ["4,9", 76],
+      },
+      {
+        n: "Multiagencja Ubezpieczeniowa Tarcza",
+        k: "biuro",
+        c: "#0f766e",
+        o: ["4,8", 134],
+      },
+      {
+        n: "Agent Ubezpieczeniowy Marek Sowa",
+        k: "biuro",
+        c: "#9a3412",
+        o: ["5,0", 42],
+      },
+      {
+        n: "Ubezpieczenia Bezpieczny Dom",
+        k: "biuro",
+        c: "#15803d",
+        o: ["4,8", 58],
+      },
+    ],
+  },
+  {
+    slug: "szkoly-jezykowej",
+    dla: "szkoły językowej",
+    krotko: "Szkoła językowa",
+    tytul: "Strona internetowa dla szkoły językowej od 1 050 zł netto",
+    opis: "Strona szkoły językowej: kursy i poziomy, ceny semestru, test poziomujący online, lektorzy i zapisy. 1 050 zł netto, gotowa w 2 dni, hosting w cenie.",
+    wstep:
+      "Zapisy w szkołach językowych to dwa szczyty: koniec sierpnia i styczeń. Strona ma wtedy szybko odpowiedzieć, jaki kurs, na jakim poziomie, kiedy start i ile kosztuje.",
+    musi: [
+      [
+        "Kursy z poziomem i ceną",
+        "Język, poziom, liczba osób w grupie, dni i godziny, cena za semestr.",
+      ],
+      [
+        "Test poziomujący",
+        "Krótki test online, po którym kandydat zostawia kontakt. Dostajesz zapis z poziomem.",
+      ],
+      [
+        "Lektorzy",
+        "Zdjęcie, języki, doświadczenie. Rodzice i dorośli chcą wiedzieć, kto uczy.",
+      ],
+      [
+        "Zapisy",
+        "Formularz z wyborem grupy albo lekcji indywidualnych, także online.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie szkoły może być test poziomujący?",
+        a: "Tak, jako dodatek. Kandydat rozwiązuje kilkanaście pytań, widzi swój poziom i od razu zapisuje się do grupy.",
+      },
+      {
+        q: "Kiedy zrobić stronę szkoły językowej?",
+        a: "Najpóźniej 6 tygodni przed zapisami, czyli w lipcu przed wrześniem albo w listopadzie przed styczniem. Google potrzebuje czasu, żeby pokazać nową stronę.",
+      },
+    ],
+    przyklady: [
+      { n: "Szkoła Językowa Lingo", k: "inne", c: "#2563eb", o: ["4,9", 118] },
+      { n: "Szkoła Językowa Babel", k: "inne", c: "#b91c1c", o: ["4,8", 76] },
+      { n: "Akademia Językowa Most", k: "inne", c: "#0f766e", o: ["4,9", 64] },
+      {
+        n: "Kursy Angielskiego Speak",
+        k: "inne",
+        c: "#7c3aed",
+        o: ["5,0", 39],
+      },
+    ],
+  },
+  {
+    slug: "trenera-personalnego",
+    dla: "trenera personalnego",
+    krotko: "Trener personalny",
+    tytul: "Strona internetowa dla trenera personalnego od 1 050 zł netto",
+    opis: "Strona trenera personalnego: pakiety treningów i ceny, efekty podopiecznych, prowadzenie online, zapis na trening próbny. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Ludzie szukają trenera po Nowym Roku i przed latem. Wybierają tego, kto pokazuje efekty, jasno podaje ceny i pozwala zapisać się na pierwszy trening bez pisania na Instagramie.",
+    musi: [
+      [
+        "Pakiety i ceny",
+        "Pojedynczy trening, pakiet 10, prowadzenie online. Z ceną, a nie „napisz po cenę”.",
+      ],
+      ["Efekty podopiecznych", "Metamorfozy i opinie, za zgodą podopiecznych."],
+      [
+        "Gdzie trenujesz",
+        "Siłownia, dojazd do klienta, trening online. Klient szuka trenera blisko siebie.",
+      ],
+      [
+        "Trening próbny",
+        "Formularz z celem i dostępnymi godzinami. Najprostszy pierwszy krok dla nowej osoby.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Po co trenerowi strona, skoro ma Instagram?",
+        a: "Instagram pokazuje Cię obserwującym. Strona przyciąga ludzi, którzy wpisują w Google „trener personalny” i nazwę miasta, i daje im jasny cennik i zapis.",
+      },
+      {
+        q: "Czy na stronie mogę sprzedawać plany treningowe?",
+        a: "Tak, jako dodatek z płatnością online. Klient płaci, a plan w PDF przychodzi mu na maila.",
+      },
+    ],
+    przyklady: [
+      {
+        n: "Trener Personalny Kuba Mocny",
+        k: "inne",
+        c: "#dc2626",
+        o: ["5,0", 64],
+      },
+      { n: "Fit Studio Joga", k: "inne", c: "#7c3aed", o: ["4,9", 87] },
+      { n: "Trening z Anią Fitness", k: "inne", c: "#db2777", o: ["5,0", 52] },
+      { n: "Crossfit Box Stal", k: "inne", c: "#18181b", o: ["4,8", 143] },
+    ],
+  },
+  {
+    slug: "firmy-przeprowadzkowej",
+    dla: "firmy przeprowadzkowej",
+    krotko: "Przeprowadzki",
+    tytul: "Strona internetowa dla firmy przeprowadzkowej od 1 050 zł",
+    opis: "Strona firmy przeprowadzkowej: wycena online (metraż, piętro, winda), flota, ubezpieczenie mienia, terminy i opinie. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Przeprowadzkę zamawia się raz na kilka lat, więc klient nie zna cen i boi się o swoje rzeczy. Strona ma podać cenę od razu i pokazać, że meble dojadą całe.",
+    musi: [
+      [
+        "Wycena online",
+        "Metraż, piętro, winda, odległość, pakowanie. Klient widzi cenę orientacyjną i rezerwuje termin.",
+      ],
+      [
+        "Ubezpieczenie mienia",
+        "Na jaką kwotę i co obejmuje. To najczęstsze pytanie przed zleceniem.",
+      ],
+      ["Flota i ekipa", "Zdjęcia aut z wymiarami paki i ekipy przy pracy."],
+      [
+        "Kalendarz terminów",
+        "Końce miesięcy i soboty znikają szybko. Pokaż, że warto rezerwować wcześniej.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy na stronie może być kalkulator ceny przeprowadzki?",
+        a: "Tak. Klient podaje metraż, piętra i odległość, widzi cenę orientacyjną i zostawia kontakt. Stawki ustawiasz Ty.",
+      },
+      {
+        q: "Czy klient może przesłać zdjęcia mebli?",
+        a: "Tak. Zdjęcia pomagają dobrać auto i ekipę, a Ty wyceniasz bez oględzin.",
+      },
+    ],
+    przyklady: [
+      { n: "Przeprowadzki Tur", k: "inne", c: "#c2410c", o: ["4,8", 176] },
+      {
+        n: "Transport i Przeprowadzki Max",
+        k: "inne",
+        c: "#1d4ed8",
+        o: ["4,7", 98],
+      },
+      {
+        n: "Przeprowadzki Bez Stresu",
+        k: "inne",
+        c: "#15803d",
+        o: ["4,9", 143],
+      },
+      { n: "Przewóz Mebli Kowalski", k: "inne", c: "#334155", o: ["4,8", 61] },
+    ],
+  },
+  {
+    slug: "studia-tatuazu",
+    dla: "studia tatuażu",
+    krotko: "Studio tatuażu",
+    tytul: "Strona internetowa dla studia tatuażu od 1 050 zł netto w 2 dni",
+    opis: "Strona studia tatuażu: portfolio artystów i stylów, zapytanie z projektem i miejscem na ciele, zadatek, pielęgnacja. 1 050 zł netto, gotowa w 2 dni.",
+    wstep:
+      "Klient wybiera tatuatora po stylu, nie po adresie. Strona ma pokazać portfolio każdego artysty i przyjąć zapytanie z projektem, rozmiarem i miejscem na ciele.",
+    musi: [
+      [
+        "Portfolio według artystów",
+        "Każdy tatuator ze swoim stylem i galerią. Klient trafia od razu do właściwej osoby.",
+      ],
+      [
+        "Zapytanie z projektem",
+        "Opis, zdjęcia inspiracji, rozmiar, miejsce na ciele. Wycena bez wymiany kilkunastu wiadomości.",
+      ],
+      [
+        "Zadatek i zasady",
+        "Ile wynosi zadatek, kiedy przepada, jak przełożyć termin. Mniej nieodwołanych wizyt.",
+      ],
+      [
+        "Pielęgnacja",
+        "Instrukcja po wizycie, do której odsyłasz klientów zamiast pisać ją za każdym razem.",
+      ],
+    ],
+    faq: [
+      {
+        q: "Czy strona studia może pobierać zadatek?",
+        a: "Tak, jako dodatek z płatnością online. Klient wpłaca zadatek przy rezerwacji, a termin potwierdza się sam.",
+      },
+      {
+        q: "Po co studiu strona, skoro ma Instagram?",
+        a: "Instagram pokazuje prace, ale zapytania giną w wiadomościach. Strona zbiera je w jednym formacie z projektem, rozmiarem i miejscem na ciele.",
+      },
+    ],
+    przyklady: [
+      { n: "Black Ink Tattoo", k: "uroda", c: "#18181b", o: ["4,9", 214] },
+      { n: "Studio Tatuażu Kruk", k: "uroda", c: "#7f1d1d", o: ["5,0", 132] },
+      { n: "Tattoo Atelier Linia", k: "uroda", c: "#3f3f46", o: ["4,9", 87] },
+      { n: "Tatuaż Igła i Tusz", k: "uroda", c: "#1e3a8a", o: ["4,8", 66] },
+    ],
+  },
 ];
