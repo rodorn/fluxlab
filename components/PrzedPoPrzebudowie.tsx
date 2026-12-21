@@ -51,7 +51,7 @@ export default function PrzedPoPrzebudowie() {
           obs.disconnect();
         }
       },
-      { threshold: 0.3 },
+      { threshold: 0.1 },
     );
     obs.observe(el);
     return () => obs.disconnect();
@@ -70,7 +70,7 @@ export default function PrzedPoPrzebudowie() {
               const max = Math.max(p.przed, p.po);
               const zmiana =
                 p.lepiej === "wiecej"
-                  ? `+${Math.round(((p.po - p.przed) / p.przed) * 100)}%`
+                  ? `+${p.po - p.przed} pkt`
                   : `${Math.round(p.przed / p.po)}× mniej`;
               return (
                 <div key={p.t}>

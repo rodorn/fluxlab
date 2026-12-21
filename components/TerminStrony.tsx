@@ -106,13 +106,27 @@ export default function TerminStrony() {
               key={p.t}
               className="relative rounded-xl border border-gray-200 bg-white/80 p-5 dark:border-gray-700 dark:bg-gray-900/60"
             >
-              <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-accent">
-                <span className="grid h-6 w-6 place-items-center rounded-full bg-accent text-[11px] text-white">
+              <span className="flex items-center gap-2.5 text-sm">
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-xs font-bold text-white">
                   {i + 1}
                 </span>
-                {t
-                  ? `${(p.dzien === 1 ? t.start : t.koniec).toLocaleDateString("pl-PL", { weekday: "short", day: "numeric", month: "numeric" })}, ${p.godz}`
-                  : `Dzień ${p.dzien}, ${p.godz}`}
+                <span className="leading-tight">
+                  <span className="block font-bold text-accent">
+                    {t
+                      ? (p.dzien === 1 ? t.start : t.koniec).toLocaleDateString(
+                          "pl-PL",
+                          {
+                            weekday: "short",
+                            day: "numeric",
+                            month: "numeric",
+                          },
+                        )
+                      : `Dzień ${p.dzien}`}
+                  </span>
+                  <span className="block text-xs text-gray-500 dark:text-gray-400">
+                    {p.godz}
+                  </span>
+                </span>
               </span>
               <h3 className="mt-3 font-semibold text-gray-900 dark:text-white">
                 {p.t}
