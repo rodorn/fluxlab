@@ -254,6 +254,12 @@ export const categories: Category[] = [
       "Dlaczego firmowe maile trafiają do spamu i jak zabezpieczyć domenę przed podszyciem.",
     articles: [
       {
+        href: "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",
+        title: "Jak zabezpieczyć firmę przed włamaniem",
+        description:
+          "Przejęta poczta, podmieniony numer konta, okup za dane. Sześć tanich ruchów na jeden weekend, od największego efektu. Dane CERT Polska za 2025.",
+      },
+      {
         href: "/strefa-wiedzy/maile-trafiaja-do-spamu",
         title: "Dlaczego firmowe maile trafiają do spamu",
         description:
@@ -577,6 +583,12 @@ export const categories: Category[] = [
     description:
       "Filmy FluxLab w formie artykułów: KSeF 2027, e-Doręczenia, automatyzacja obsługi, statystyki ofert, CRM i lejek ważony dla pośrednika. Film i pełny tekst na jednej stronie.",
     articles: [
+      {
+        href: "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",
+        title: "Zabezpieczenie firmy: 6 ruchów",
+        description:
+          "Przejęta poczta, podmieniony numer konta, okup za dane. Sześć tanich ruchów na jeden weekend, od największego efektu. Dane CERT Polska za 2025.",
+      },
       {
         href: "/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow",
         title: "Forma opodatkowania 2027: 6 ruchów",

@@ -1,0 +1,139 @@
+{
+  "slug": "jak-zabezpieczyc-firme-przed-wlamaniem",
+  "tytulStrony": "Jak zabezpieczyć firmę przed włamaniem: 6 ruchów",
+  "h1": "Jak zabezpieczyć firmę przed włamaniem: 6 tanich ruchów od największego efektu",
+  "tytulKrotki": "Zabezpieczenie firmy: 6 ruchów",
+  "opis": "Przejęta poczta, podmieniony numer konta, okup za dane. Sześć tanich ruchów na jeden weekend, od największego efektu. Dane CERT Polska za 2025.",
+  "lead": "Włamanie do małej firmy rzadko zaczyna się od hakera. Zaczyna się od zwykłego maila. Na przykładzie firmy z 12 osobami pokazujemy tydzień, który kosztuje prawie 80 tys. zł, i sześć ruchów, które zamykają tę drogę. Zrobisz je w jeden weekend. Zacznij od [audytu poczty](/audyt-poczty), bo od skrzynki zaczyna się większość takich historii.",
+  "youtubeId": "P-sFlsfg4UI",
+  "dlugosc": 633,
+  "opublikowano": "2026-12-21T21:00:00+01:00",
+  "kategoria": {
+    "nazwa": "Poczta",
+    "slug": "poczta"
+  },
+  "sekcje": [
+    {
+      "h2": "Tydzień, który kosztuje 79 800 zł",
+      "od": 35,
+      "akapity": [
+        "Ewa sprzedaje i montuje okna, ma 12 osób i ok. 200 tys. zł przychodu miesięcznie. Postać i kwoty są wymyślone, schemat jest prawdziwy. W poniedziałek księgowa wpisuje hasło na fałszywej stronie poczty. W środę ktoś w jej skrzynce podmienia numer konta na prawdziwej fakturze dostawcy, a Ewa zatwierdza przelew, bo mail przyszedł od zaufanej osoby. Tydzień później serwer plików jest zaszyfrowany razem z kopią, która stała na tym samym dysku.",
+        "CERT Polska zarejestrował w 2025 roku 260 783 incydenty, z czego 97,1% to oszustwa komputerowe, czyli ludzie, którzy dali się nabrać. Ataków szyfrujących z żądaniem okupu było 179."
+      ],
+      "tabela": {
+        "naglowki": ["Pozycja", "Kwota"],
+        "wiersze": [
+          ["Przelew na podmieniony numer", "41 800 zł"],
+          ["Trzy dni przestoju, 12 osób", "ok. 30 000 zł"],
+          ["Serwis po ataku", "8 000 zł"],
+          ["Razem", "79 800 zł"]
+        ]
+      }
+    },
+    {
+      "h2": "Ruch 1: drugi składnik logowania",
+      "od": 136,
+      "akapity": [
+        "Według CERT Polska, gdy dało się ustalić wejście w atakach szyfrujących, najczęściej był nim zdalny dostęp chroniony samym hasłem. Drugi składnik zatrzymuje włamanie nawet wtedy, gdy hasło wyciekło.",
+        "Kod z aplikacji w telefonie to dobry początek, SMS też jest lepszy niż samo hasło. Najmocniejszy jest klucz sprzętowy na USB: dwa na osobę, jeden w szufladzie. Kod wpisujesz tylko na stronie, którą otworzyłeś sam, nigdy pod dyktando przez telefon."
+      ],
+      "lista": [
+        "Poczta, bank firmowy, panel strony: w tej kolejności.",
+        "Najpierw Ty i księgowa, reszta zespołu do piątku.",
+        "Kwadrans na osobę."
+      ]
+    },
+    {
+      "h2": "Ruch 2: telefon przed zmianą numeru konta",
+      "od": 199,
+      "akapity": [
+        "Ten ruch ratuje przelew nawet po przejęciu poczty. FBI policzyło w 2025 roku 24 768 zgłoszeń takich oszustw w USA i ponad 3 mld dolarów strat.",
+        "Każdy nowy numer konta potwierdzasz telefonem na numer z umowy albo z własnych kontaktów, nigdy ze stopki maila, bo włamywacz podmienia też stopkę. Nowy numer wchodzi do systemu po telefonie i dwóch podpisach. Ta sama zasada działa, gdy dzwoni „bank” i prosi o instalację programu do zdalnej pomocy: rozłącz się i zadzwoń sam na numer z karty."
+      ]
+    },
+    {
+      "h2": "Ruch 3: menedżer haseł",
+      "od": 279,
+      "akapity": [
+        "Jedno hasło w trzech miejscach oznacza, że wyciek z jednego serwisu otwiera pozostałe. Menedżer haseł dla firm trzyma długie, losowe i różne hasła, pozwala dzielić dostęp do wspólnych kont, a odchodzący pracownik nie wynosi ich w głowie.",
+        "Hasło główne ma być długie i chronione drugim składnikiem, a nie zapisane na karteczce przy monitorze. Darmowa usługa Moje CERT powiadamia właściciela domeny o wyciekach haseł z jego domeny."
+      ]
+    },
+    {
+      "h2": "Ruch 4: kopie zapasowe, jedna odłączona od sieci",
+      "od": 343,
+      "akapity": [
+        "CERT Polska opisuje atakujących, którzy najpierw szukają serwerów z kopiami i je wymazują, a dopiero potem żądają okupu. Kopia na tym samym dysku albo w folderze synchronizowanym bez historii wersji ginie razem z danymi.",
+        "Zasada 3-2-1: trzy kopie, na dwóch różnych nośnikach, jedna poza biurem i odłączona od sieci. Raz na kwartał przywróć z kopii losowy plik. Kopia, której nie sprawdziłeś, to tylko nadzieja."
+      ],
+      "lista": [
+        "Kopia automatyczna w chmurze, z historią wersji.",
+        "Drugi dysk w biurze, odłączany po kopii.",
+        "Trzeci dysk w domu, wymieniany raz w tygodniu."
+      ]
+    },
+    {
+      "h2": "Ruch 5: aktualizacje, konta byłych pracowników i uprawnienia",
+      "od": 420,
+      "akapity": [
+        "Aktualizacje łatają dziury, które ktoś już opisał i wykorzystuje. Włącz automatyczne w komputerach, telefonach i na stronie. Na WordPressie liczą się wtyczki: według Patchstack 91% nowych luk z 2025 roku siedziało właśnie w nich.",
+        "W dniu odejścia pracownika zamykasz jego pocztę, systemy i zdalny dostęp, tak jak odbierasz klucze do biura. Każdy dostaje tyle dostępu, ile wymaga jego praca, a konto administratora służy tylko do instalowania. Raz na kwartał kwadrans: przy każdym koncie nazwisko właściciela, konto bez właściciela zamykasz."
+      ]
+    },
+    {
+      "h2": "Ruch 6: szyfrowanie laptopa i telefonu",
+      "od": 491,
+      "akapity": [
+        "Zgubiony laptop z otwartym dyskiem to dane klientów dla każdego, kto go znajdzie. Szyfrowanie włączasz w ustawieniach systemu w kwadrans: BitLocker albo szyfrowanie urządzenia w Windowsie, FileVault na Macu. Do tego blokada ekranu i zdalne wymazanie telefonu.",
+        "Jeśli na zgubionym sprzęcie były dane osób, RODO daje 72 godziny na zgłoszenie naruszenia do UODO, chyba że ryzyko dla tych osób jest mało prawdopodobne. Zaszyfrowany dysk często zmienia tę ocenę. Klucz odzyskiwania zapisz w menedżerze haseł i w szufladzie."
+      ]
+    },
+    {
+      "h2": "Pierwsza godzina po incydencie i plan na weekend",
+      "od": 553,
+      "akapity": [
+        "Gdy mimo wszystko się stanie, liczy się pierwsza godzina. Żaden zestaw nie daje stu procent ochrony, ale te sześć ruchów zmniejsza szanse ataku i skraca skutki."
+      ],
+      "lista": [
+        "Zadzwoń do banku i poproś o próbę wstrzymania przelewu.",
+        "Odłącz zaatakowane komputery od sieci.",
+        "Zgłoś sprawę policji i do CERT Polska na incydent.cert.pl.",
+        "Gdy wyciekły dane osób, pamiętaj o 72 godzinach na zgłoszenie do UODO."
+      ],
+      "linki": [
+        {
+          "tekst": "Podszywanie się pod firmowy adres e-mail",
+          "href": "/strefa-wiedzy/podszywanie-sie-pod-firmowy-email"
+        },
+        {
+          "tekst": "Bezpieczny odbiór plików od klientów",
+          "href": "/bezpieczny-odbior-plikow"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Od czego zacząć zabezpieczanie małej firmy?",
+      "a": "Od drugiego składnika logowania na poczcie i w banku firmowym. To kwadrans na osobę, a większość włamań zaczyna się od przejętej skrzynki."
+    },
+    {
+      "q": "Jak nie dać się oszukać na podmieniony numer konta?",
+      "a": "Każdy nowy numer konta potwierdź telefonem na numer z umowy albo z własnych kontaktów, nie ze stopki maila. Wpisz to w procedurę płatności."
+    },
+    {
+      "q": "Co zrobić, gdy przelew poszedł na fałszywe konto?",
+      "a": "Od razu zadzwoń do banku i poproś o próbę wstrzymania przelewu, potem zgłoś sprawę policji i do CERT Polska. Szanse maleją z każdą godziną."
+    },
+    {
+      "q": "Ile kosztuje zabezpieczenie firmy tymi sześcioma ruchami?",
+      "a": "Weekend pracy, kilkaset złotych jednorazowo na klucze i dyski oraz drobna opłata miesięczna za menedżer haseł."
+    }
+  ],
+  "cta": {
+    "naglowek": "Sprawdź, czy ktoś może podszyć się pod Twoją pocztę",
+    "opis": "Audyt poczty firmowej sprawdza SPF, DKIM i DMARC Twojej domeny.",
+    "etykieta": "Sprawdź pocztę",
+    "href": "/audyt-poczty"
+  }
+}

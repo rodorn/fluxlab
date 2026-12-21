@@ -1178,6 +1178,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Formy opodatkowania JDG, składka zdrowotna, mały ZUS Plus i VAT, porównania i kalkulacje na 2026 rok."
   },
   {
+    "url": "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",
+    "tytul": "Jak zabezpieczyć firmę przed włamaniem: 6 ruchów",
+    "opis": "Przejęta poczta, podmieniony numer konta, okup za dane. Sześć tanich ruchów na jeden weekend, od największego efektu. Dane CERT Polska za 2025."
+  },
+  {
     "url": "/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow",
     "tytul": "Forma opodatkowania 2027: 6 legalnych ruchów",
     "opis": "Skala, liniowy czy ryczałt w 2027: sześć legalnych ruchów na przykładzie JDG z 288 tys. zł przychodu. Różnica do 19,5 tys. zł rocznie. Stan na 19.12.2026."
