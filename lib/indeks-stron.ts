@@ -708,6 +708,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Wpisz nazwę i zobacz od razu, które końcówki są wolne. Przy zajętej .pl podajemy z rejestru datę wygaśnięcia i operatora. Za darmo, bez rejestracji."
   },
   {
+    "url": "/strona-internetowa-dla-jednoosobowej-dzialalnosci",
+    "tytul": "Strona internetowa dla jednoosobowej działalności od 490 zł",
+    "opis": "Wpisz NIP i zobacz podgląd strony swojej firmy z danymi z rejestru. Policzymy też, ile strona kosztuje naprawdę po VAT, PIT i składce zdrowotnej."
+  },
+  {
     "url": "/strona-one-page",
     "tytul": "Strona one page dla firmy od 490 zł netto",
     "opis": "Jedna strona z menu, które przewija do sekcji: usługi, cennik, opinie, kontakt z mapą. Projekt pod telefon i teksty w cenie. Od 490 zł netto, w 2 dni."
