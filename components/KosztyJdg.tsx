@@ -180,9 +180,9 @@ export default function KosztyJdg() {
         onInput={ruch}
         onClick={ruch}
       >
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-2 items-end gap-3">
           <label className="text-sm text-gray-700 dark:text-gray-300">
-            Przychód miesięcznie (netto)
+            Przychód netto / mies.
             <input
               className={`${pole} mt-1`}
               inputMode="decimal"
@@ -191,7 +191,7 @@ export default function KosztyJdg() {
             />
           </label>
           <label className="text-sm text-gray-700 dark:text-gray-300">
-            Koszty firmy miesięcznie
+            Koszty firmy / mies.
             <input
               className={`${pole} mt-1`}
               inputMode="decimal"
