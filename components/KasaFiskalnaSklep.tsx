@@ -113,9 +113,7 @@ const MIES_W = [
 ];
 
 const zl = (v: number) =>
-  `${Math.round(v)
-    .toLocaleString("pl-PL")
-    .replace(/\u00a0/g, " ")} zł`;
+  `${Math.round(v).toLocaleString("pl-PL").replace(/\s/g, "\u00a0")}\u00a0zł`;
 const liczba = (s: string) => Number(s.replace(/[^\d]/g, "")) || 0;
 const dniRoku = (r: number) => (r % 4 === 0 ? 366 : 365);
 const dniOd = (r: number, m: number) =>
@@ -161,7 +159,7 @@ function licz(d: {
         .join(", ")
         .replace(/^./, (c) =>
           c.toUpperCase(),
-        )}: tych towarów nie zwalnia ani płatność online, ani obrót poniżej 20 000 zł. Kasa obejmuje wtedy całą sprzedaż osobom prywatnym, nie tylko te towary.`,
+        )}: tych towarów nie zwalnia ani płatność online, ani obrót poniżej 20 000 zł. Kasa obejmuje wtedy całą sprzedaż osobom prywatnym, nie tylko te towary.`,
       podstawa: "§ 4 ust. 1 i § 5 ust. 2 rozporządzenia MF z 17.12.2024",
       powodGotowki: false,
     };
@@ -187,7 +185,7 @@ function licz(d: {
   const czesc: Omit<Wynik, "podstawa"> = {
     werdykt: "czesc",
     tytul: `Kasa potrzebna do zamówień z ${co}`,
-    opis: `Zamówienia wysłane i opłacone online dalej sprzedajesz bez kasy. Zwolnienie z limitem 20 000 zł już Ci nie przysługuje, więc każde zamówienie z ${co} musi przejść przez kasę.`,
+    opis: `Zamówienia wysłane i opłacone online dalej sprzedajesz bez kasy. Zwolnienie z limitem 20 000 zł już Ci nie przysługuje, więc każde zamówienie z ${co} musi przejść przez kasę.`,
     powodGotowki: true,
   };
 
@@ -215,8 +213,8 @@ function licz(d: {
     return {
       ...czesc,
       opis: d.mialKase
-        ? `Kto raz stracił zwolnienie albo prowadził kasę, nie wraca do zwolnienia z limitem 20 000 zł. Każde zamówienie z ${co} przechodzi przez kasę, wysyłki opłacone online nie.`
-        : `Sprzedaż osobom prywatnym w ${d.rok - 1} r. (${zl(d.zeszly)}) przekroczyła 20 000 zł, więc zwolnienie z limitu nie przysługuje od 1 stycznia ${d.rok} r. Każde zamówienie z ${co} przechodzi przez kasę, wysyłki opłacone online nie.`,
+        ? `Kto raz stracił zwolnienie albo prowadził kasę, nie wraca do zwolnienia z limitem 20 000 zł. Każde zamówienie z ${co} przechodzi przez kasę, wysyłki opłacone online nie.`
+        : `Sprzedaż osobom prywatnym w ${d.rok - 1} r. (${zl(d.zeszly)}) przekroczyła 20 000 zł, więc zwolnienie z limitu nie przysługuje od 1 stycznia ${d.rok} r. Każde zamówienie z ${co} przechodzi przez kasę, wysyłki opłacone online nie.`,
       podstawa:
         "§ 3 ust. 1 pkt 1 i ust. 2 pkt 1 oraz poz. 41 załącznika do rozporządzenia MF z 17.12.2024",
       dalej: d.rok >= 2027 ? koniec : undefined,
@@ -241,7 +239,7 @@ function licz(d: {
     return {
       werdykt: "do",
       tytul: `Bez kasy do końca ${MIES_D[Math.min(m, 13) - 2]}, kasa od ${od} r.`,
-      opis: `Przy ${zl(d.miesiecznie)} miesięcznie sprzedaż osobom prywatnym przekroczy 20 000 zł ${MIES_W[przekr.m - 1]}. Zwolnienie wygasa po dwóch kolejnych miesiącach, więc od ${od} r. zamówienia z ${co} przechodzą przez kasę. Do limitu liczy się cała sprzedaż osobom prywatnym, także opłacona online, bez VAT.`,
+      opis: `Przy ${zl(d.miesiecznie)} miesięcznie sprzedaż osobom prywatnym przekroczy 20 000 zł ${MIES_W[przekr.m - 1]}. Zwolnienie wygasa po dwóch kolejnych miesiącach, więc od ${od} r. zamówienia z ${co} przechodzą przez kasę. Do limitu liczy się cała sprzedaż osobom prywatnym, także opłacona online, bez VAT.`,
       podstawa:
         "§ 3 ust. 1 pkt 1 i § 5 ust. 1 pkt 1 rozporządzenia MF z 17.12.2024",
       powodGotowki: true,
@@ -499,7 +497,7 @@ export default function KasaFiskalnaSklep() {
           <div>
             <Pytanie nr={4}>Ile sprzedajesz osobom prywatnym?</Pytanie>
             <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
-              Kwoty bez VAT. Do limitu 20 000 zł liczy się cała sprzedaż osobom
+              Kwoty bez VAT. Do limitu 20 000 zł liczy się cała sprzedaż osobom
               prywatnym, także opłacona online.
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-1.5">

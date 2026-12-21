@@ -11,7 +11,7 @@ const HREF = "/narzedzia/czy-sklep-musi-miec-kase-fiskalna";
 const TYTUL =
   "Czy sklep internetowy musi mieć kasę fiskalną? Test 2026 | Fluxlab";
 const OPIS =
-  "Sprawdź, czy Twój sklep internetowy potrzebuje kasy fiskalnej: płatność online, pobranie, odbiór osobisty, limit 20 000 zł i towary bez zwolnienia.";
+  "Sprawdź, czy Twój sklep internetowy potrzebuje kasy fiskalnej: płatność online, pobranie, odbiór osobisty, limit 20 000 zł i towary bez zwolnienia.";
 
 export const metadata: Metadata = {
   title: TYTUL,
@@ -36,15 +36,15 @@ export const metadata: Metadata = {
 const faq = [
   {
     q: "Czy sklep internetowy musi mieć kasę fiskalną?",
-    a: "Nie, jeśli wysyłasz towar pocztą lub kurierem, a kupujący płaci w całości przez bank, pocztę lub SKOK, i z ewidencji widać, kto i za co zapłacił (poz. 41 załącznika do rozporządzenia MF z 17.12.2024). Kasa jest potrzebna przy towarach z § 4, np. elektronice, perfumach i alkoholu, oraz przy gotówce i odbiorze osobistym po przekroczeniu 20 000 zł.",
+    a: "Nie, jeśli wysyłasz towar pocztą lub kurierem, a kupujący płaci w całości przez bank, pocztę lub SKOK, i z ewidencji widać, kto i za co zapłacił (poz. 41 załącznika do rozporządzenia MF z 17.12.2024). Kasa jest potrzebna przy towarach z § 4, np. elektronice, perfumach i alkoholu, oraz przy gotówce i odbiorze osobistym po przekroczeniu 20 000 zł.",
   },
   {
     q: "Czy płatność za pobraniem wymaga kasy fiskalnej?",
     a: "To sporne. Kupujący płaci kurierowi, a zwolnienie wymaga zapłaty przez bank, pocztę lub SKOK. Część interpretacji uznaje pobranie przez operatora pocztowego za zwolnione, część nie. Bezpieczniej liczyć je jak gotówkę albo zastąpić BLIK-iem i szybkim przelewem.",
   },
   {
-    q: "Jak liczyć limit 20 000 zł, gdy otwierasz sklep w trakcie roku?",
-    a: "Proporcjonalnie do dni działalności. Start 1 lipca 2026 r. daje limit 20 000 zł × 184/365, czyli 10 082 zł. Liczysz sprzedaż osobom prywatnym bez VAT, także opłaconą online. Po przekroczeniu kasa jest potrzebna od pierwszego dnia trzeciego miesiąca.",
+    q: "Jak liczyć limit 20 000 zł, gdy otwierasz sklep w trakcie roku?",
+    a: "Proporcjonalnie do dni działalności. Start 1 lipca 2026 r. daje limit 20 000 zł × 184/365, czyli 10 082 zł. Liczysz sprzedaż osobom prywatnym bez VAT, także opłaconą online. Po przekroczeniu kasa jest potrzebna od pierwszego dnia trzeciego miesiąca.",
   },
   {
     q: "Do kiedy obowiązują zwolnienia z kasy fiskalnej?",
