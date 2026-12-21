@@ -134,6 +134,7 @@ export const SEKCJE: Sekcja[] = [
           s("/narzedzia/generator-polityki-prywatnosci", "Generator polityki prywatności"),
           s("/narzedzia/generator-regulaminu-sklepu", "Generator regulaminu sklepu"),
           s("/narzedzia/czy-sklep-musi-miec-kase-fiskalna", "Czy sklep musi mieć kasę fiskalną"),
+          s("/narzedzia/kalkulator-marzy-sklepu-internetowego", "Kalkulator marży sklepu"),
           s("/pilnowanie-konkurentow", "Pilnowanie zmian u konkurentów"),
           s("/artykul-z-filmu-youtube", "Artykuł z filmu YouTube co tydzień"),
           s("/raport-google-analytics", "Raport Google Analytics prostym językiem"),

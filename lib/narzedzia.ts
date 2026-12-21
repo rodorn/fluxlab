@@ -537,6 +537,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Kalkulator marży sklepu internetowego",
+    description:
+      "Zysk na zamówieniu po VAT, prowizji, wysyłce, zwrotach i reklamie. Marża, narzut, cena minimalna, próg ROAS i porównanie własnego sklepu z Allegro.",
+    href: "/narzedzia/kalkulator-marzy-sklepu-internetowego",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",
