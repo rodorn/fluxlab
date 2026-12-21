@@ -478,6 +478,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona szkoły pływania: grupy według wieku i poziomu, baseny i godziny, cennik za semestr i zapis dziecka online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/strona-internetowa-dla-coacha",
+    "tytul": "Strona internetowa dla coacha od 1 050 zł netto w 2 dni",
+    "opis": "Strona coacha: z czym pracujesz, jak wygląda proces, pakiety sesji z ceną, opinie klientów i zapis na bezpłatną rozmowę. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-glazurnika",
+    "tytul": "Strona internetowa dla glazurnika od 1 050 zł netto w 2 dni",
+    "opis": "Strona glazurnika: łazienki i kuchnie przed i po, cena za metr, wielki format, wolne terminy i wycena ze zdjęć. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-studia-nagran",
+    "tytul": "Strona internetowa dla studia nagrań od 1 050 zł netto w 2 dni",
+    "opis": "Strona studia nagrań: próbki brzmienia, sprzęt i pomieszczenia, cennik za godzinę, miks i mastering, rezerwacja sesji. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-szewca",
+    "tytul": "Strona internetowa dla szewca od 1 050 zł netto w 2 dni",
+    "opis": "Strona szewca: cennik napraw butów, fleki, zelówki, zamki, renowacja skóry, czas naprawy i godziny otwarcia. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-lakiernika",
+    "tytul": "Strona internetowa dla lakiernika samochodowego od 1 050 zł netto w 2 dni",
+    "opis": "Strona lakiernika: naprawy blacharsko-lakiernicze przed i po, cena za element, szkody z OC i AC, wycena ze zdjęć. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-kominiarza",
+    "tytul": "Strona internetowa dla kominiarza od 1 050 zł netto w 2 dni",
+    "opis": "Strona kominiarza: przegląd przewodów kominowych z protokołem, czyszczenie, odbiór do gazu, cennik i zapis na termin. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-salonu-sukien-slubnych",
+    "tytul": "Strona internetowa dla salonu sukien ślubnych od 1 050 zł netto w 2 dni",
+    "opis": "Strona salonu sukien ślubnych: kolekcje i projektanci, ceny od, zapis na przymiarkę, poprawki krawieckie. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-behawiorysty",
+    "tytul": "Strona internetowa dla behawiorysty od 1 050 zł netto w 2 dni",
+    "opis": "Strona behawiorysty: z jakimi problemami pracujesz, konsultacja domowa i online, cennik, kurs szczeniaka i zapis. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-makijazystki",
+    "tytul": "Strona internetowa dla makijażystki od 1 050 zł netto w 2 dni",
+    "opis": "Strona makijażystki: portfolio makijaży ślubnych i wieczorowych, cennik, dojazd do klientki, próbny makijaż i wolne daty. 1 050 zł netto, w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-animatora-dla-dzieci",
+    "tytul": "Strona internetowa dla animatora dla dzieci od 1 050 zł netto w 2 dni",
+    "opis": "Strona animatora: pakiety urodzin z ceną, zabawy według wieku, imprezy w przedszkolu i na weselach, wolne terminy. 1 050 zł netto, w 2 dni."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-krakow",
     "tytul": "Projektowanie stron internetowych w Krakowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Krakowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
