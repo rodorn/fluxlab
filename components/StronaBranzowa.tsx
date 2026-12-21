@@ -33,6 +33,34 @@ const kroki = [
   ],
 ];
 
+const slowa = (x: (typeof STRONY_BRANZOWE)[number]) =>
+  new Set(
+    [x.dla, x.wstep, ...x.musi.flat(), ...x.faq.map((f) => f.q + " " + f.a)]
+      .join(" ")
+      .toLowerCase()
+      .match(/\p{L}{6,}/gu)
+      ?.map((w) => w.slice(0, 6)) ?? [],
+  );
+
+const czestosc = new Map<string, number>();
+const SLOWA = new Map(STRONY_BRANZOWE.map((x) => [x.slug, slowa(x)]));
+for (const z of SLOWA.values())
+  for (const w of z) czestosc.set(w, (czestosc.get(w) ?? 0) + 1);
+
+const pokrewne = (slug: string) => {
+  const moje = SLOWA.get(slug)!;
+  return STRONY_BRANZOWE.filter((x) => x.slug !== slug && x.slug !== "malej-firmy")
+    .map((x) => {
+      let w = 0;
+      for (const s of SLOWA.get(x.slug)!)
+        if (moje.has(s)) w += 1 / Math.log(1 + czestosc.get(s)!);
+      return { x, w };
+    })
+    .sort((a, b) => b.w - a.w)
+    .slice(0, 8)
+    .map((a) => a.x);
+};
+
 const daj = (slug: string) => {
   const s = STRONY_BRANZOWE.find((x) => x.slug === slug);
   if (!s) throw new Error(slug);
@@ -61,7 +89,7 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
   const s = daj(slug);
   const href = hrefBranzy(slug);
   const faq = [...s.faq, ...wspolneFaq];
-  const inne = STRONY_BRANZOWE.filter((x) => x.slug !== slug);
+  const inne = pokrewne(slug);
   return (
     <>
       <Header />
@@ -209,7 +237,7 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
               ))}
             </dl>
             <p className="mt-10 text-sm font-semibold text-gray-900 dark:text-white">
-              Strony dla innych branż
+              Strony dla podobnych branż
             </p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {inne.map((x) => (
@@ -222,6 +250,14 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/strony-www#branze"
+                  className="inline-block px-3 py-1.5 text-sm font-semibold text-accent hover:underline"
+                >
+                  Wszystkie branże ({STRONY_BRANZOWE.length}) →
+                </Link>
+              </li>
             </ul>
           </div>
         </section>
