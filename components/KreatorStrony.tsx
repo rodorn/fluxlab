@@ -444,9 +444,9 @@ function dopasuj(klucz: string, nazwa: string): Branza {
 }
 
 type Ocena = [string, number];
-type Demo = { n: string; k: string; c: string; o: Ocena };
+export type Demo = { n: string; k: string; c: string; o: Ocena };
 
-const DEMO: Demo[] = [
+const WZORY: Demo[] = [
   { n: "Fizjo Wola", k: "zdrowie", c: "#0f766e", o: ["4,9", 127] },
   { n: "Remonty Nowak", k: "budowa", c: "#c2410c", o: ["4,8", 212] },
   { n: "Salon Bella", k: "uroda", c: "#be185d", o: ["5,0", 64] },
@@ -491,13 +491,15 @@ const REALIZACJE: Realizacja[] = [
 
 type Pozycja = { n: string; demo: number; real: number | null };
 
-const KOLEJKA: Pozycja[] = DEMO.flatMap((d, i) => {
-  const p: Pozycja[] = [{ n: d.n, demo: i, real: null }];
-  const j = (i - 1) / 2;
-  if (i % 2 === 1 && j < REALIZACJE.length)
-    p.push({ n: REALIZACJE[j].n, demo: i, real: j });
-  return p;
-});
+function kolejka(lista: Demo[]): Pozycja[] {
+  return lista.flatMap((d, i) => {
+    const p: Pozycja[] = [{ n: d.n, demo: i, real: null }];
+    const j = (i - 1) / 2;
+    if (i % 2 === 1 && j < REALIZACJE.length)
+      p.push({ n: REALIZACJE[j].n, demo: i, real: j });
+    return p;
+  });
+}
 
 const WYS_REAL = { k: 1800, t: 1385 };
 
@@ -1748,11 +1750,16 @@ function Rentgen({
 
 const ROZMIAR_FOTO = "(max-width: 599px) 330px, 740px";
 
-export default function KreatorStrony() {
-  preload("/kreator/zdrowie.webp", {
+export default function KreatorStrony({
+  przyklady,
+}: { przyklady?: Demo[] } = {}) {
+  const DEMO = przyklady ?? WZORY;
+  const [KOLEJKA] = useState(() => kolejka(DEMO));
+  const fp = dopasuj(DEMO[0].k, DEMO[0].n).foto ?? DEMO[0].k;
+  preload(`/kreator/${fp}.webp`, {
     as: "image",
     fetchPriority: "high",
-    imageSrcSet: "/kreator/zdrowie-m.webp 600w, /kreator/zdrowie.webp 1100w",
+    imageSrcSet: `/kreator/${fp}-m.webp 600w, /kreator/${fp}.webp 1100w`,
     imageSizes: ROZMIAR_FOTO,
   });
   const router = useRouter();

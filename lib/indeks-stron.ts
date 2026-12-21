@@ -13,6 +13,56 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Tworzymy strony WWW, automatyzujemy CRM i obsługę leadów, wyciągamy dane z różnych źródeł. Stała cena, mierzalne efekty, pierwsze wdrożenia w 2-4 dni."
   },
   {
+    "url": "/strona-internetowa-dla-kancelarii",
+    "tytul": "Strona internetowa dla kancelarii od 1 050 zł netto w 2 dni",
+    "opis": "Strona kancelarii adwokackiej lub radcowskiej: specjalizacje, zespół, formularz i umówienie konsultacji. Treść w granicach kodeksu etyki. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-restauracji",
+    "tytul": "Strona internetowa dla restauracji od 1 050 zł netto w 2 dni",
+    "opis": "Strona restauracji z menu, alergenami, godzinami, mapą i rezerwacją stolika. Działa na telefonie, hosting w cenie. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-firmy-budowlanej",
+    "tytul": "Strona internetowa dla firmy budowlanej od 1 050 zł netto w 2 dni",
+    "opis": "Strona firmy budowlanej lub remontowej: realizacje ze zdjęciami, zakres usług, obszar działania i formularz wyceny ze zdjęciami. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-warsztatu-samochodowego",
+    "tytul": "Strona internetowa dla warsztatu samochodowego od 1 050 zł netto",
+    "opis": "Strona warsztatu samochodowego: usługi i ceny orientacyjne, rezerwacja terminu, godziny, dojazd. Działa na telefonie, hosting w cenie. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-fryzjera",
+    "tytul": "Strona internetowa dla fryzjera i barbera od 1 050 zł netto",
+    "opis": "Strona salonu fryzjerskiego lub barbera: cennik usług, zdjęcia fryzur, zespół i rezerwacja wizyty, także przez Booksy. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-salonu-kosmetycznego",
+    "tytul": "Strona internetowa dla salonu kosmetycznego od 1 050 zł netto",
+    "opis": "Strona salonu kosmetycznego lub beauty: zabiegi z opisem i ceną, efekty, zespół, rezerwacja online i bony podarunkowe. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-dentysty",
+    "tytul": "Strona internetowa dla dentysty od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu stomatologicznego: zakres leczenia, lekarze, cennik, rejestracja wizyty. Treść informacyjna, zgodna z zakazem reklamy. 1 050 zł netto, 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-fizjoterapeuty",
+    "tytul": "Strona internetowa dla fizjoterapeuty od 1 050 zł netto w 2 dni",
+    "opis": "Strona gabinetu fizjoterapii: z czym pomagasz, metody, cennik wizyt i zapis na termin. Rzeczowa treść bez cech reklamy. 1 050 zł netto, gotowa w 2 dni."
+  },
+  {
+    "url": "/strona-internetowa-dla-biura-rachunkowego",
+    "tytul": "Strona internetowa dla biura rachunkowego od 1 050 zł netto",
+    "opis": "Strona biura rachunkowego: zakres usług, cennik abonamentu, ubezpieczenie OC, formularz wyceny księgowości. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
+    "url": "/strona-internetowa-dla-fotografa",
+    "tytul": "Strona internetowa dla fotografa od 1 050 zł netto w 2 dni",
+    "opis": "Strona fotografa z szybkim portfolio, pakietami sesji i cenami, wolnymi terminami i formularzem rezerwacji. 1 050 zł netto, gotowa w 2 dni, hosting w cenie."
+  },
+  {
     "url": "/strony-www",
     "tytul": "Tworzenie stron WWW i poprawki w obecnych",
     "opis": "Nowa strona albo poprawki w obecnej. Szybko, mobilnie, z AI w treści, obrazach i kodzie. Hosting w cenie wdrożenia. Strona w 2 dni, firmowa w 5, sklep w 7."

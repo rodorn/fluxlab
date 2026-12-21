@@ -47,6 +47,21 @@ export const SEKCJE: Sekcja[] = [
         ],
       },
       {
+        nazwa: "Strony dla branż",
+        strony: [
+          s("/strona-internetowa-dla-kancelarii", "Strona internetowa dla kancelarii"),
+          s("/strona-internetowa-dla-restauracji", "Strona internetowa dla restauracji"),
+          s("/strona-internetowa-dla-firmy-budowlanej", "Strona internetowa dla firmy budowlanej"),
+          s("/strona-internetowa-dla-warsztatu-samochodowego", "Strona internetowa dla warsztatu samochodowego"),
+          s("/strona-internetowa-dla-fryzjera", "Strona internetowa dla fryzjera"),
+          s("/strona-internetowa-dla-salonu-kosmetycznego", "Strona internetowa dla salonu kosmetycznego"),
+          s("/strona-internetowa-dla-dentysty", "Strona internetowa dla dentysty"),
+          s("/strona-internetowa-dla-fizjoterapeuty", "Strona internetowa dla fizjoterapeuty"),
+          s("/strona-internetowa-dla-biura-rachunkowego", "Strona internetowa dla biura rachunkowego"),
+          s("/strona-internetowa-dla-fotografa", "Strona internetowa dla fotografa"),
+        ],
+      },
+      {
         nazwa: "Automatyzacja procesów",
         hub: "/automatyzacja-leadow-crm",
         strony: [

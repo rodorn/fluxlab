@@ -15,6 +15,7 @@ import MakietaStrony from "@/components/MakietaStrony";
 import WyscigStron from "@/components/WyscigStron";
 import TabelaCennika from "@/components/TabelaCennika";
 import DlaZakupow from "@/components/DlaZakupow";
+import { STRONY_BRANZOWE, hrefBranzy } from "@/lib/strony-branzowe";
 
 export const metadata: Metadata = {
   title: "Strony WWW i poprawki w obecnych od 490 zł | Fluxlab",
@@ -264,6 +265,24 @@ export default function StronyWww() {
                       ))}
                     </div>
                   </div>
+        </section>
+
+        <section data-poza-reklama="" className="container-wide pb-12">
+          <div className="mx-auto max-w-3xl text-center">
+            <h2 className="h2-sekcji">Strony dla branż</h2>
+            <ul className="mt-5 flex flex-wrap justify-center gap-2">
+              {STRONY_BRANZOWE.map((x) => (
+                <li key={x.slug}>
+                  <Link
+                    href={hrefBranzy(x.slug)}
+                    className="inline-block rounded-full border border-gray-200 px-3 py-1.5 text-sm text-gray-700 transition-colors hover:border-accent hover:text-accent dark:border-gray-700 dark:text-gray-300"
+                  >
+                    {x.krotko}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </section>
 
         <DlaZakupow className="container-wide pb-12" />
