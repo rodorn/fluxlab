@@ -768,8 +768,8 @@ ${html}
   };
 
   return (
-    <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-      <div className="space-y-6">
+    <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <div className="min-w-0 space-y-6">
         <div className="rounded-2xl border border-accent/30 bg-accent/5 p-4">
           <label className="block text-sm font-medium text-gray-900 dark:text-white">
             Adres Twojej strony
@@ -974,7 +974,7 @@ ${html}
         </fieldset>
       </div>
 
-      <div className="lg:sticky lg:top-24 lg:self-start">
+      <div className="min-w-0 lg:sticky lg:top-24 lg:self-start">
         <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-2xl shadow-gray-900/10 dark:border-gray-800">
           <div className="flex flex-wrap items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-gray-800 dark:bg-gray-900">
             <span className="mr-auto text-xs text-gray-500">
@@ -1006,7 +1006,7 @@ ${html}
           </div>
           <div
             ref={podglad}
-            className="max-h-[75vh] overflow-auto bg-white p-5 text-sm leading-relaxed text-gray-800 dark:bg-gray-950 dark:text-gray-200 [&_h1]:text-2xl [&_h1]:font-bold [&_h1]:text-gray-900 dark:[&_h1]:text-white [&_h2]:mt-6 [&_h2]:text-base [&_h2]:font-bold [&_h2]:text-gray-900 dark:[&_h2]:text-white [&_h3]:mt-4 [&_h3]:font-semibold [&_li]:ml-5 [&_li]:list-disc [&_p]:mt-2 [&_table]:mt-2 [&_table]:w-full [&_table]:text-xs [&_td]:border [&_td]:border-gray-200 [&_td]:p-2 [&_td]:align-top dark:[&_td]:border-gray-800 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:p-2 [&_th]:text-left dark:[&_th]:border-gray-800 dark:[&_th]:bg-gray-900 [&_ul]:mt-2"
+            className="bez-szeryfu max-h-[75vh] overflow-auto bg-white p-5 text-sm leading-relaxed text-gray-800 dark:bg-gray-950 dark:text-gray-200 [&_h1]:text-2xl [&_h1]:font-bold [&_h1]:text-gray-900 dark:[&_h1]:text-white [&_h2]:mt-6 [&_h2]:text-base [&_h2]:font-bold [&_h2]:text-gray-900 dark:[&_h2]:text-white [&_h3]:mt-4 [&_h3]:font-semibold [&_li]:ml-5 [&_li]:list-disc [&_p]:mt-2 [&_table]:mt-2 [&_table]:w-full [&_table]:text-xs [&_td]:border [&_td]:border-gray-200 [&_td]:p-2 [&_td]:align-top dark:[&_td]:border-gray-800 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:p-2 [&_th]:text-left dark:[&_th]:border-gray-800 dark:[&_th]:bg-gray-900 [&_ul]:mt-2"
             dangerouslySetInnerHTML={{ __html: html }}
           />
         </div>
