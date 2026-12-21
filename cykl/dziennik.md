@@ -15596,3 +15596,11 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Dowód:** brak zmian w kodzie, bez commita.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z17 (02:40), Z18 (03:40), Z19 (05:40).
+
+## 2026-12-21 02:43
+**Kanał:** brak nowego kanału, zadanie planu Z17 (pomiar GSC dla KSeF/ZUS jako magnes).
+**Co zrobione:** Z17 wykonane: dane GSC do 19.12 dla białej listy VAT, kalkulatora ZUS i dwóch zapytań, porównanie ze średnią 11-17.12; kalkulator ZUS 2 klik/dobę 18-19.12 (średnia 0,43), pozycja 6,9-7,4 (było ok. 10,3), „kalkulator mały zus plus 2027” poz. 1,2-2,2; biała lista 19.12 tylko 17 wyśw. po szczycie 14-16.12 (news o zmianie API). Ocena zmian 18.12: kierunek dobry, dwa dni to za mało na pewność.
+**Ruch:** raport_ruchu: doba 739 odsłon / 388 osób (surowo, z b2b-email 433), Google 22, Bing 16, Facebook 13, Gmail 24; 7 dni 10270 odsłon / 3761 osób; narzędzia 0 uruchomień w dobie; formularze 7 dni: 7 rozpoczętych, 0 wysłanych. Lokalny pomiar-kanalow nie jest pod ręką jako polecenie (lh-pomiar), pominięty.
+**Dowód:** cykl/z17-gsc-2026-12-21.txt, plan-ruchu.md Z17 oznaczone [x]; bez zmian w kodzie, bez commita.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 (03:40, indeks i mapy GSC), Z19 (05:40, zamknięcie doby); kalkulator ZUS ponownie ocenić 22-23.12.
