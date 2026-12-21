@@ -3,9 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const zl = (n: number) =>
-  `${Math.round(n)
-    .toLocaleString("pl-PL")
-    .replace(/\u00a0/g, " ")} zł`;
+  `${String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0")}\u00a0zł`;
 
 const KREATOR_MIES = 60;
 const KREATOR_H = 20;
