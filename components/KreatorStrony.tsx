@@ -598,7 +598,12 @@ function Makieta({
                   background: tlo,
                 }
               : ciemny
-                ? { background: tlo }
+                ? {
+                    background: tlo,
+                    maskImage: "linear-gradient(180deg,#000 62%,transparent 97%)",
+                    WebkitMaskImage:
+                      "linear-gradient(180deg,#000 62%,transparent 97%)",
+                  }
                 : undefined
           }
         >
