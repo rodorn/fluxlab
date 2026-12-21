@@ -57,7 +57,7 @@ function Kafel({
         {etykieta}
       </p>
       <p
-        className={`mt-1 truncate text-base font-bold ${
+        className={`mt-1 break-words text-base font-bold leading-snug ${
           uwaga ? "text-red-700 dark:text-red-400" : "text-gray-900 dark:text-white"
         }`}
         title={wartosc}
