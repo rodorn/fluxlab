@@ -16,6 +16,9 @@ type Branza = {
   zapytanie: [string, string];
   widget: [string, [string, string, string]];
   opisy: [string, string, string];
+  uklad: "split" | "pelny" | "luk" | "lewy" | "menu" | "skos" | "srodek";
+  liczby?: [string, string][];
+  cennik?: [string, string][];
   slowa?: RegExp;
 };
 
@@ -30,6 +33,7 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Anna", "Czy jest wolny termin w piątek po 16?"],
     widget: ["Wolne terminy, jutro", ["9:30", "12:00", "16:15"]],
     opisy: ["Pierwsza wizyta", "Plan leczenia", "Po urazie"],
+    uklad: "split",
     slowa:
       /fizjo|gabinet|dent|stomat|lekarz|klinik|przychodni|psycholog|rehab|zdrow|medy|ortod|weteryn/i,
   },
@@ -43,6 +47,8 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Marek", "Ile za łazienkę 6 m²? Zdjęcia w załączniku."],
     widget: ["Wycena w 24 h", ["Łazienka", "Kuchnia", "Całość"]],
     opisy: ["Pod klucz", "Od projektu", "Z gwarancją"],
+    uklad: "pelny",
+    liczby: [["14 lat", "na rynku"], ["380", "remontów"], ["5 lat", "gwarancji"]],
     slowa:
       /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|ogrod|okna|okien|stolar|posadz|malar|klimat/i,
   },
@@ -56,6 +62,7 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Kasia", "Koloryzacja w sobotę rano, da się?"],
     widget: ["Wolne dziś", ["11:00", "13:30", "17:45"]],
     opisy: ["Od 60 zł", "Od 180 zł", "Od 90 zł"],
+    uklad: "luk",
     slowa:
       /salon|fryz|beauty|kosmet|uroda|paznok|barber|spa\b|makija|brwi|rzęs|rzes|tatua/i,
   },
@@ -69,6 +76,8 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Firma Nowak", "Szukamy księgowej od stycznia, JDG z VAT."],
     widget: ["Konsultacja online", ["pon 10", "wt 14", "śr 9"]],
     opisy: ["JDG i spółki", "Od 1 osoby", "Podatki, ZUS"],
+    uklad: "lewy",
+    liczby: [["24 h", "odpowiedź"], ["210", "firm w obsłudze"], ["15 lat", "doświadczenia"]],
     slowa:
       /kancel|biur|rachun|księg|ksieg|prawn|adwok|radc|notar|doradz|podat|ubezpiecz|nieruchom/i,
   },
@@ -82,6 +91,8 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Rezerwacja", "Stolik dla 6 osób, sobota 19:00."],
     widget: ["Stolik na dziś", ["18:00", "19:30", "20:45"]],
     opisy: ["Zmienia się co dzień", "Firmy i imprezy", "Bez dzwonienia"],
+    uklad: "menu",
+    cennik: [["Pizza Margherita", "32 zł"], ["Pierogi z mięsem", "29 zł"], ["Tiramisu domowe", "19 zł"]],
     slowa:
       /restaur|kawiar|pizz|bistro|\bbar\b|cater|gastro|pierog|kuchni|cukier|piekar|sushi|kebab|burger/i,
   },
@@ -95,6 +106,8 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Piotr", "Stuki przy hamowaniu, kiedy mogę podjechać?"],
     widget: ["Wolne terminy serwisu", ["jutro 8", "jutro 13", "pt 9:30"]],
     opisy: ["Wycena przed", "Komputerowa", "Wymiana, hotel"],
+    uklad: "skos",
+    liczby: [["8 h", "średnia naprawa"], ["1 200", "aut rocznie"], ["12 mies.", "gwarancji"]],
     slowa:
       /warszt|mechan|auto|samoch|opon|wulkan|serwis|detail|lakier|myjni|motocyk/i,
   },
@@ -108,6 +121,7 @@ const BRANZE: Record<string, Branza> = {
     zapytanie: ["Nowy klient", "Prosimy o ofertę na przyszły tydzień."],
     widget: ["Bezpłatna wycena", ["Dziś", "Jutro", "Ten tydzień"]],
     opisy: ["Ceny od razu", "Zdjęcia prac", "Z Google"],
+    uklad: "srodek",
   },
 };
 
@@ -143,6 +157,7 @@ const SZER_KOMP = 960;
 const WYS_KOMP = 560;
 const SZER_TEL = 360;
 const WYS_TEL = 600;
+const WYS_TEL_POD = 780;
 
 const useIzoLayout =
   typeof window === "undefined" ? useEffect : useLayoutEffect;
@@ -171,22 +186,57 @@ function Ikona({ d, kolor, r }: { d: string; kolor: string; r: number }) {
   );
 }
 
+const SERIF = "'Instrument Serif', Georgia, serif";
+
 function Makieta({
   nazwa,
   klucz,
   b,
   kolor,
   tel,
+  dlugi = false,
 }: {
   nazwa: string;
   klucz: string;
   b: Branza;
   kolor: string;
   tel: boolean;
+  dlugi?: boolean;
 }) {
   const firma = nazwa.trim() || "Twoja Firma";
   const inicjal = firma[0]?.toUpperCase() ?? "T";
   const foto = `/kreator/${klucz}.webp`;
+  const u = b.uklad;
+  const ciemny = u === "pelny" || u === "menu" || u === "skos";
+  const serif = u === "luk" || u === "menu";
+  const kanty = u === "pelny" || u === "skos";
+  const tlo =
+    u === "pelny"
+      ? "#0c0a09"
+      : u === "menu"
+        ? "#1c1410"
+        : u === "skos"
+          ? "#0b0f14"
+          : u === "luk"
+            ? "#fbf6f1"
+            : u === "lewy"
+              ? "#f8fafc"
+              : "#fff";
+  const etykieta = b.etykieta === "Inna" ? "Twoja branża" : b.etykieta;
+  const zdj = (pozycja = "65% 50%") => (
+    <img
+      src={foto}
+      srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`}
+      sizes={ROZMIAR_FOTO}
+      width={1100}
+      height={733}
+      decoding="sync"
+      alt=""
+      className="h-full w-full object-cover"
+      style={{ objectPosition: pozycja }}
+      fetchPriority="high"
+    />
+  );
 
   const ocena = (
     <span className="flex items-center gap-2.5">
@@ -199,11 +249,18 @@ function Makieta({
       <span className="leading-tight">
         <span
           className="block"
-          style={{ color: "#f59e0b", letterSpacing: 1.5, fontSize: tel ? 11 : 13 }}
+          style={{
+            color: "#f59e0b",
+            letterSpacing: 1.5,
+            fontSize: tel ? 11 : 13,
+          }}
         >
           ★★★★★
         </span>
-        <span className="block text-slate-500" style={{ fontSize: tel ? 10 : 12 }}>
+        <span
+          className="block text-slate-500"
+          style={{ fontSize: tel ? 10 : 12 }}
+        >
           127 opinii w Google
         </span>
       </span>
@@ -212,14 +269,21 @@ function Makieta({
 
   const widget = (
     <div
-      className={`rounded-2xl border border-white/70 bg-white/95 shadow-2xl backdrop-blur ${tel ? "p-3.5" : "p-4"}`}
-      style={{ boxShadow: `0 24px 48px -20px ${kolor}66, 0 8px 20px -12px rgba(15,23,42,.25)` }}
+      className={`border shadow-2xl backdrop-blur ${kanty ? "rounded-md" : "rounded-2xl"} ${ciemny ? "border-white/15 bg-white/10 text-white" : "border-white/70 bg-white/95"} ${tel ? "p-3.5" : "p-4"}`}
+      style={{
+        boxShadow: ciemny
+          ? "0 24px 48px -20px rgba(0,0,0,.6)"
+          : `0 24px 48px -20px ${kolor}66, 0 8px 20px -12px rgba(15,23,42,.25)`,
+      }}
     >
       <div className="flex items-center justify-between">
         <span className="font-semibold" style={{ fontSize: tel ? 13 : 14 }}>
           {b.widget[0]}
         </span>
-        <span className="flex items-center gap-1.5 text-emerald-600" style={{ fontSize: tel ? 10 : 11 }}>
+        <span
+          className={`flex items-center gap-1.5 ${ciemny ? "text-emerald-400" : "text-emerald-600"}`}
+          style={{ fontSize: tel ? 10 : 11 }}
+        >
           <i className="block h-1.5 w-1.5 rounded-full bg-emerald-500" />
           na żywo
         </span>
@@ -228,22 +292,163 @@ function Makieta({
         {b.widget[1].map((o, i) => (
           <span
             key={o}
-            className="rounded-lg border px-1 py-2 text-center font-semibold"
+            className={`border px-1 py-2 text-center font-semibold ${kanty ? "rounded" : "rounded-lg"}`}
             style={{
               fontSize: tel ? 12 : 13,
-              background: i === 0 ? kolor : "#fff",
-              color: i === 0 ? "#fff" : "#334155",
-              borderColor: i === 0 ? kolor : "#e2e8f0",
+              background:
+                i === 0 ? kolor : ciemny ? "rgba(255,255,255,.06)" : "#fff",
+              color:
+                i === 0 ? "#fff" : ciemny ? "rgba(255,255,255,.85)" : "#334155",
+              borderColor:
+                i === 0 ? kolor : ciemny ? "rgba(255,255,255,.15)" : "#e2e8f0",
             }}
           >
             {o}
           </span>
         ))}
       </div>
-      <p className="mt-2.5 text-slate-500" style={{ fontSize: tel ? 10.5 : 11.5 }}>
+      <p
+        className={ciemny ? "mt-2.5 text-white/55" : "mt-2.5 text-slate-500"}
+        style={{ fontSize: tel ? 10.5 : 11.5 }}
+      >
         Potwierdzenie SMS od razu, bez dzwonienia
       </p>
     </div>
+  );
+
+  const cennik = (
+    <div className={ciemny ? "text-stone-900" : ""}>
+      {(
+        b.cennik ?? b.uslugi.map((x, i) => [x, b.opisy[i]] as [string, string])
+      ).map(([n, c]) => (
+        <div
+          key={n}
+          className="flex items-baseline gap-2 py-1.5"
+          style={{ fontSize: tel ? 13.5 : 14.5 }}
+        >
+          <span className="font-medium">{n}</span>
+          <i
+            className="flex-1 border-b border-dotted"
+            style={{ borderColor: ciemny ? "#a8a29e" : `${kolor}66` }}
+          />
+          <span className="font-semibold" style={{ color: kolor }}>
+            {c}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+
+  const liczby = (
+    <div className={`flex ${ciemny ? "text-white" : ""}`}>
+      {(b.liczby ?? []).map(([a, o], i) => (
+        <div
+          key={o}
+          className={`flex-1 ${i ? (ciemny ? "border-l border-white/15 pl-5" : "border-l border-slate-200 pl-5") : ""}`}
+        >
+          <span
+            className={`block tracking-tight ${u === "lewy" ? "font-semibold" : "font-black"} ${u === "skos" ? "italic" : ""}`}
+            style={{
+              fontSize: tel ? 20 : 26,
+              color: u === "lewy" ? kolor : undefined,
+            }}
+          >
+            {a}
+          </span>
+          <span
+            className={`block uppercase tracking-wider ${ciemny ? "text-white/55" : "text-slate-500"}`}
+            style={{ fontSize: tel ? 9.5 : 11 }}
+          >
+            {o}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+
+  const przyciski = (wiekszy: boolean) => (
+    <div
+      className={`flex items-center gap-3 ${u === "srodek" ? "justify-center" : ""}`}
+    >
+      <span
+        className={`${kanty ? "rounded-md" : "rounded-full"} font-semibold text-white ${u === "pelny" || u === "skos" ? "uppercase tracking-wide" : ""}`}
+        style={{
+          background: kolor,
+          boxShadow: `0 14px 28px -12px ${kolor}`,
+          fontSize: wiekszy ? 15 : 14,
+          padding: wiekszy ? "12px 24px" : "10px 20px",
+        }}
+      >
+        {b.przycisk}
+      </span>
+      <span
+        className={`${kanty ? "rounded-md" : "rounded-full"} border font-semibold ${ciemny ? "border-white/35 text-white" : "border-slate-300 text-slate-700"}`}
+        style={{
+          fontSize: wiekszy ? 15 : 14,
+          padding: wiekszy ? "12px 20px" : "10px 16px",
+        }}
+      >
+        Zadzwoń
+      </span>
+    </div>
+  );
+
+  const naglowek = (
+    <p
+      className={`kreator-w kreator-w2 text-balance ${serif ? "font-normal italic leading-[0.98]" : u === "pelny" || u === "skos" ? `font-black uppercase leading-[0.98] tracking-tight ${u === "skos" ? "italic" : ""}` : u === "lewy" ? "font-semibold leading-[1.1] tracking-tight" : "font-bold leading-[1.05] tracking-tight"} ${ciemny ? (u === "menu" ? "text-[#fdf6e3]" : "text-white") : ""}`}
+      style={{
+        fontFamily: serif ? SERIF : undefined,
+        fontSize: tel
+          ? serif
+            ? 36
+            : u === "pelny" || u === "skos"
+              ? 27
+              : 26
+          : serif
+            ? 60
+            : u === "pelny"
+              ? 46
+              : u === "skos"
+                ? 44
+                : u === "lewy"
+                  ? 38
+                  : u === "srodek"
+                    ? 48
+                    : 42,
+      }}
+    >
+      {b.haslo}
+    </p>
+  );
+
+  const nadtytul = (
+    <p
+      className={`kreator-w kreator-w1 flex items-center gap-2.5 font-semibold uppercase tracking-[0.16em] ${u === "srodek" || (tel && u === "luk") ? "justify-center" : ""}`}
+      style={{ color: kolor, fontSize: tel ? 10.5 : 12 }}
+    >
+      {kanty && (
+        <i className="block h-[3px] w-7" style={{ background: kolor }} />
+      )}
+      {u === "srodek" ? (
+        <span
+          className="rounded-full border bg-white px-3 py-1"
+          style={{ borderColor: `${kolor}33` }}
+        >
+          {etykieta}
+        </span>
+      ) : (
+        etykieta
+      )}
+    </p>
+  );
+
+  const pod = (
+    <p
+      className={`kreator-w kreator-w3 ${ciemny ? (u === "menu" ? "text-amber-50/70" : "text-white/70") : "text-slate-600"} ${u === "srodek" ? "mx-auto max-w-[560px] text-center" : ""}`}
+      style={{ fontSize: tel ? 14 : 16, lineHeight: 1.55 }}
+    >
+      {b.pod}
+    </p>
   );
 
   const zapytanie = (
@@ -266,173 +471,473 @@ function Makieta({
     </div>
   );
 
-  return (
-    <div
-      className="kreator-makieta relative h-full w-full overflow-hidden bg-white text-left"
-      style={{ fontFamily: "inherit", color: "#0f172a" }}
-    >
-      <div
-        className="pointer-events-none absolute -left-24 -top-24 h-[420px] w-[420px] rounded-full"
-        style={{ background: `radial-gradient(closest-side, ${kolor}1f, transparent)` }}
-      />
-      <div
-        className={`relative z-10 flex items-center justify-between ${tel ? "px-5 py-3.5" : "px-9 py-4"}`}
+  const logo =
+    u === "luk" || u === "menu" ? (
+      <span
+        className={`max-w-[16ch] truncate italic ${u === "menu" ? "text-[#fdf6e3]" : ""}`}
+        style={{ fontFamily: SERIF, fontSize: tel ? 22 : 26 }}
       >
-        <div className="flex items-center gap-2.5">
+        {firma}
+      </span>
+    ) : (
+      <div className="flex items-center gap-2.5">
+        <span
+          className={`grid place-items-center font-bold text-white ${kanty ? "rounded-md" : "rounded-xl"}`}
+          style={{
+            background: `linear-gradient(135deg, ${kolor}, ${kolor}b3)`,
+            width: tel ? 30 : 36,
+            height: tel ? 30 : 36,
+            fontSize: tel ? 15 : 17,
+          }}
+        >
+          {inicjal}
+        </span>
+        <span
+          className={`max-w-[16ch] truncate font-semibold tracking-tight ${ciemny ? "text-white" : ""} ${u === "skos" ? "font-black uppercase italic" : u === "pelny" ? "font-black uppercase" : ""}`}
+          style={{ fontSize: tel ? 16 : 18 }}
+        >
+          {firma}
+        </span>
+      </div>
+    );
+
+  const pasek = (
+    <div
+      className={`relative z-10 flex items-center justify-between ${tel ? "px-5 py-3.5" : "px-9 py-4"} ${u === "lewy" ? "border-b border-slate-200 bg-white" : ""}`}
+    >
+      {logo}
+      {tel ? (
+        <span className="flex flex-col gap-1">
+          {[5, 5, 3.5].map((w, i) => (
+            <i
+              key={i}
+              className={`block h-0.5 rounded ${i === 2 ? "self-end" : ""} ${ciemny ? "bg-white" : "bg-slate-800"}`}
+              style={{ width: w * 4 }}
+            />
+          ))}
+        </span>
+      ) : (
+        <div
+          className={`flex items-center gap-6 text-[14px] ${ciemny ? "text-white/75" : "text-slate-600"}`}
+        >
+          <span>{u === "menu" ? "Menu" : b.uslugi[0]}</span>
+          <span>{u === "menu" ? "Dowóz" : "Cennik"}</span>
+          <span>Opinie</span>
+          <span>Kontakt</span>
           <span
-            className="grid place-items-center rounded-xl font-bold text-white"
-            style={{
-              background: `linear-gradient(135deg, ${kolor}, ${kolor}b3)`,
-              width: tel ? 30 : 36,
-              height: tel ? 30 : 36,
-              fontSize: tel ? 15 : 17,
-            }}
+            className={`${kanty ? "rounded-md" : "rounded-full"} px-4 py-2 font-semibold text-white`}
+            style={{ background: kolor }}
           >
-            {inicjal}
-          </span>
-          <span
-            className="max-w-[16ch] truncate font-semibold tracking-tight"
-            style={{ fontSize: tel ? 16 : 18 }}
-          >
-            {firma}
+            {b.przycisk}
           </span>
         </div>
-        {tel ? (
-          <span className="flex flex-col gap-1">
-            <i className="block h-0.5 w-5 rounded bg-slate-800" />
-            <i className="block h-0.5 w-5 rounded bg-slate-800" />
-            <i className="block h-0.5 w-3.5 self-end rounded bg-slate-800" />
-          </span>
-        ) : (
-          <div className="flex items-center gap-6 text-[14px] text-slate-600">
-            <span>{b.uslugi[0]}</span>
-            <span>Cennik</span>
-            <span>Opinie</span>
-            <span>Kontakt</span>
-            <span
-              className="rounded-full px-4 py-2 font-semibold text-white"
-              style={{ background: kolor }}
-            >
-              {b.przycisk}
-            </span>
-          </div>
-        )}
-      </div>
+      )}
+    </div>
+  );
 
-      {tel ? (
-        <>
-          <div
-            key={foto}
-            className="kreator-foto relative mx-4 h-[200px] overflow-hidden rounded-3xl bg-slate-200"
+  const uslugiKarty = (
+    <div className="grid gap-2.5">
+      {b.uslugi.map((x, i) => (
+        <div
+          key={x}
+          className={`flex items-center gap-3 border p-3 ${kanty ? "rounded-md" : "rounded-2xl"} ${ciemny ? "border-white/10 bg-white/5 text-white" : "border-slate-200 bg-white"}`}
+        >
+          <span
+            className="grid h-9 w-9 shrink-0 place-items-center rounded-xl"
+            style={{ background: `${kolor}${ciemny ? "33" : "14"}` }}
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} decoding="sync" alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
-            <div
-              className="absolute inset-0"
-              style={{ background: `linear-gradient(180deg, transparent 45%, ${kolor}55)` }}
-            />
+            <Ikona d={IKONY[i]} kolor={ciemny ? "#fff" : kolor} r={18} />
+          </span>
+          <span className="min-w-0">
+            <span className="block truncate text-[14px] font-semibold">
+              {x}
+            </span>
+            <span
+              className={`block text-[12px] ${ciemny ? "text-white/55" : "text-slate-500"}`}
+            >
+              {b.opisy[i]}
+            </span>
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+
+  if (tel) {
+    const ksztalt =
+      u === "luk"
+        ? "mx-12 h-[230px] rounded-t-full"
+        : u === "pelny" || u === "menu"
+          ? "-mt-[58px] h-[262px]"
+          : u === "skos"
+            ? "mx-4 h-[200px] rounded-md"
+            : u === "lewy"
+              ? "mx-4 h-[190px] rounded-xl"
+              : "mx-4 h-[200px] rounded-3xl";
+    return (
+      <div
+        className="kreator-makieta relative h-full w-full overflow-hidden text-left"
+        style={{ fontFamily: "inherit", color: "#0f172a", background: tlo }}
+      >
+        {!ciemny && (
+          <div
+            className="pointer-events-none absolute -left-24 -top-24 h-[420px] w-[420px] rounded-full"
+            style={{
+              background: `radial-gradient(closest-side, ${kolor}1f, transparent)`,
+            }}
+          />
+        )}
+        {pasek}
+        <div
+          key={foto}
+          className={`kreator-foto relative overflow-hidden bg-slate-200 ${ksztalt}`}
+          style={
+            u === "skos"
+              ? { clipPath: "polygon(0 0,100% 0,100% 82%,0 100%)" }
+              : undefined
+          }
+        >
+          {zdj()}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: ciemny
+                ? `linear-gradient(180deg, ${tlo}cc 0%, transparent 35%, transparent 55%, ${tlo} 100%)`
+                : `linear-gradient(180deg, transparent 45%, ${kolor}55)`,
+            }}
+          />
+          {!ciemny && u !== "luk" && (
             <span className="absolute bottom-3 left-3 rounded-2xl bg-white/95 px-3 py-2 shadow-lg">
               {ocena}
             </span>
+          )}
+        </div>
+        <div
+          key={b.haslo}
+          className={`relative px-5 ${u === "pelny" || u === "menu" ? "-mt-6" : "pt-5"} ${u === "srodek" || u === "luk" ? "text-center" : ""}`}
+        >
+          {nadtytul}
+          <div className="mt-2">{naglowek}</div>
+          <div
+            className={`kreator-w kreator-w3 mt-4 ${u === "luk" || u === "srodek" ? "[&>div]:justify-center" : ""}`}
+          >
+            {przyciski(false)}
           </div>
-          <div key={b.haslo} className="relative px-5 pt-5">
-            <p
-              className="kreator-w kreator-w1 font-semibold uppercase tracking-[0.16em]"
-              style={{ color: kolor, fontSize: 10.5 }}
-            >
-              {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
-            </p>
-            <p
-              className="kreator-w kreator-w2 mt-2 text-balance font-bold leading-[1.08] tracking-tight"
-              style={{ fontSize: 26 }}
-            >
-              {b.haslo}
-            </p>
-            <div className="kreator-w kreator-w3 mt-4 flex items-center gap-2.5">
-              <span
-                className="rounded-full px-5 py-2.5 text-[14px] font-semibold text-white"
-                style={{ background: kolor, boxShadow: `0 10px 22px -10px ${kolor}` }}
+          <div className="kreator-w kreator-w4 mt-4 text-left">
+            {u === "luk" || u === "menu" ? (
+              <div
+                className={
+                  u === "menu" ? "rounded-sm bg-[#fdf8ef] px-4 py-2" : ""
+                }
               >
-                {b.przycisk}
-              </span>
-              <span className="rounded-full border border-slate-300 px-4 py-2.5 text-[14px] font-semibold text-slate-700">
-                Zadzwoń
-              </span>
-            </div>
-            <div className="kreator-w kreator-w4 mt-4">{widget}</div>
+                {cennik}
+              </div>
+            ) : (
+              widget
+            )}
           </div>
-        </>
-      ) : (
-        <>
+          {dlugi && (
+            <div className="kreator-w kreator-w5 mt-4 text-left">
+              {u === "luk" || u === "menu" ? (
+                widget
+              ) : b.liczby ? (
+                <div className="py-2">{liczby}</div>
+              ) : null}
+              <div className="mt-4">{uslugiKarty}</div>
+            </div>
+          )}
+        </div>
+        {zapytanie}
+      </div>
+    );
+  }
+
+  let tresc: React.ReactNode;
+  if (u === "pelny") {
+    tresc = (
+      <>
+        <div key={foto} className="kreator-foto absolute inset-0 bg-stone-800">
+          {zdj("60% 50%")}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(90deg, rgba(12,10,9,.95) 0%, rgba(12,10,9,.85) 40%, rgba(12,10,9,.3) 72%, rgba(12,10,9,.15))",
+            }}
+          />
+        </div>
+        <div key={b.haslo} className="relative z-10 w-[56%] pl-9 pt-8">
+          {nadtytul}
+          <div className="mt-4">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-7">{przyciski(true)}</div>
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-0 left-0 z-10 w-[56%] border-t border-white/15 py-5 pl-9 pr-6">
+          {liczby}
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-7 right-7 z-10 w-[290px]">
+          {widget}
+        </div>
+      </>
+    );
+  } else if (u === "luk") {
+    tresc = (
+      <>
+        <div
+          className="pointer-events-none absolute right-0 top-0 h-full w-[48%]"
+          style={{ background: `${kolor}0f` }}
+        />
+        <div
+          key={foto}
+          className="kreator-foto absolute bottom-0 right-16 top-[84px] w-[320px] overflow-hidden rounded-t-full bg-slate-200"
+        >
+          {zdj("60% 40%")}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: `linear-gradient(180deg, transparent 55%, ${kolor}55)`,
+            }}
+          />
+          <span className="kreator-w kreator-w3 absolute inset-x-0 bottom-5 mx-auto w-fit rounded-full bg-white/95 px-4 py-2 shadow-lg">
+            {ocena}
+          </span>
+        </div>
+        <div key={b.haslo} className="relative w-[54%] pl-12 pt-8">
+          {nadtytul}
+          <div className="mt-3">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-6">{przyciski(true)}</div>
+          <div className="kreator-w kreator-w5 mt-6 w-[360px]">{cennik}</div>
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-6 right-[300px] z-10 w-[250px]">
+          {widget}
+        </div>
+      </>
+    );
+  } else if (u === "lewy") {
+    tresc = (
+      <>
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{
+            backgroundImage:
+              "linear-gradient(#e2e8f0 1px, transparent 1px), linear-gradient(90deg, #e2e8f0 1px, transparent 1px)",
+            backgroundSize: "40px 40px",
+            opacity: 0.5,
+          }}
+        />
+        <div
+          className="absolute bottom-6 left-6 top-[100px] w-[37%] rounded-xl"
+          style={{ background: kolor, opacity: 0.14 }}
+        />
+        <div
+          key={foto}
+          className="kreator-foto absolute bottom-10 left-10 top-[88px] w-[37%] overflow-hidden rounded-xl bg-slate-200 shadow-xl"
+        >
+          {zdj("55% 50%")}
+        </div>
+        <div className="kreator-w kreator-w3 absolute left-[30%] top-[110px] z-10 rounded-xl bg-white px-4 py-3 shadow-xl">
+          {ocena}
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-16 left-16 z-10 w-[280px]">
+          {widget}
+        </div>
+        <div key={b.haslo} className="absolute left-[47%] right-10 top-[108px]">
+          {nadtytul}
+          <div className="mt-3">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-6">{przyciski(true)}</div>
+          <div className="kreator-w kreator-w5 mt-8 border-t border-slate-200 pt-5">
+            {liczby}
+          </div>
+        </div>
+      </>
+    );
+  } else if (u === "menu") {
+    tresc = (
+      <>
+        <div
+          key={foto}
+          className="kreator-foto absolute bottom-0 right-0 top-0 w-[64%] bg-stone-800"
+        >
+          {zdj("50% 50%")}
+          <div
+            className="absolute inset-0"
+            style={{
+              background: `linear-gradient(90deg, ${tlo} 0%, ${tlo}b3 25%, transparent 60%), linear-gradient(180deg, ${tlo}aa, transparent 25%)`,
+            }}
+          />
+        </div>
+        <div key={b.haslo} className="relative z-10 w-[52%] pl-10 pt-9">
+          {nadtytul}
+          <div className="mt-3">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-7">{przyciski(true)}</div>
+          <div className="kreator-w kreator-w5 mt-7 flex items-center gap-2 text-[13px] text-amber-50/70">
+            <span style={{ color: "#f59e0b" }}>★★★★★</span> 4,9 · 127 opinii w
+            Google
+          </div>
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-8 right-8 z-10 w-[300px] rounded-sm bg-[#fdf8ef] px-5 py-4 shadow-2xl">
+          <div className="flex items-baseline justify-between">
+            <span
+              className="italic text-stone-900"
+              style={{ fontFamily: SERIF, fontSize: 26 }}
+            >
+              Menu dnia
+            </span>
+            <span className="text-[11px] uppercase tracking-wider text-stone-500">
+              dziś
+            </span>
+          </div>
+          <div className="mt-1">{cennik}</div>
+        </div>
+      </>
+    );
+  } else if (u === "skos") {
+    tresc = (
+      <>
+        <div
+          className="absolute bottom-0 right-0 top-0 w-[60%]"
+          style={{
+            background: kolor,
+            clipPath: "polygon(20% 0, 23% 0, 3% 100%, 0 100%)",
+          }}
+        />
+        <div
+          key={foto}
+          className="kreator-foto absolute bottom-0 right-0 top-0 w-[57%] bg-slate-800"
+          style={{ clipPath: "polygon(22% 0,100% 0,100% 100%,0 100%)" }}
+        >
+          {zdj("60% 50%")}
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(11,15,20,.7), transparent 30%, transparent 60%, rgba(11,15,20,.6))",
+            }}
+          />
+        </div>
+        <div key={b.haslo} className="relative z-10 w-[50%] pl-9 pt-8">
+          {nadtytul}
+          <div className="mt-4">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-7">{przyciski(true)}</div>
+          <div className="kreator-w kreator-w5 mt-9">{liczby}</div>
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-7 right-7 z-10 w-[290px]">
+          {widget}
+        </div>
+      </>
+    );
+  } else if (u === "srodek") {
+    tresc = (
+      <>
+        <div
+          className="pointer-events-none absolute inset-0"
+          style={{
+            background: `radial-gradient(60% 50% at 20% 10%, ${kolor}22, transparent), radial-gradient(50% 50% at 85% 20%, ${kolor}14, transparent)`,
+          }}
+        />
+        <div key={b.haslo} className="relative px-24 pt-6 text-center">
+          {nadtytul}
+          <div className="mt-4">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-6">{przyciski(true)}</div>
+        </div>
+        <div className="kreator-w kreator-w5 absolute inset-x-9 bottom-0 grid h-[176px] grid-cols-3 gap-4">
+          <div className="rounded-t-2xl border border-b-0 border-slate-200 bg-white p-4">
+            {b.uslugi.map((x, i) => (
+              <div key={x} className="flex items-center gap-2.5 py-1.5">
+                <Ikona d={IKONY[i]} kolor={kolor} r={18} />
+                <span className="text-[14px] font-semibold">{x}</span>
+                <span className="ml-auto text-[12px] text-slate-500">
+                  {b.opisy[i]}
+                </span>
+              </div>
+            ))}
+          </div>
           <div
             key={foto}
-            className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
+            className="kreator-foto relative overflow-hidden rounded-t-2xl bg-slate-200"
           >
-            <img src={foto} srcSet={`/kreator/${klucz}-m.webp 600w, ${foto} 1100w`} sizes={ROZMIAR_FOTO} width={1100} height={733} decoding="sync" alt="" className="h-full w-full object-cover object-[65%_50%]" fetchPriority="high" />
-            <div
-              className="absolute inset-0"
-              style={{ background: `linear-gradient(200deg, transparent 40%, ${kolor}66)` }}
-            />
+            {zdj("50% 40%")}
+            <span className="absolute bottom-3 left-3 rounded-xl bg-white/95 px-3 py-2 shadow-lg">
+              {ocena}
+            </span>
           </div>
+          <div>{widget}</div>
+        </div>
+      </>
+    );
+  } else {
+    tresc = (
+      <>
+        <div
+          key={foto}
+          className="kreator-foto absolute bottom-0 right-0 top-[68px] w-[45%] overflow-hidden rounded-tl-[40px] bg-slate-200"
+        >
+          {zdj()}
           <div
-            className="kreator-w kreator-w3 absolute left-[49%] top-[300px] z-10 rounded-2xl bg-white px-4 py-3 shadow-xl"
-          >
-            {ocena}
+            className="absolute inset-0"
+            style={{
+              background: `linear-gradient(200deg, transparent 40%, ${kolor}66)`,
+            }}
+          />
+        </div>
+        <div className="kreator-w kreator-w3 absolute left-[49%] top-[300px] z-10 rounded-2xl bg-white px-4 py-3 shadow-xl">
+          {ocena}
+        </div>
+        <div className="kreator-w kreator-w5 absolute bottom-7 left-[50%] z-10 w-[300px]">
+          {widget}
+        </div>
+        <div key={b.haslo} className="relative w-[52%] pl-9 pr-6 pt-9">
+          {nadtytul}
+          <div className="mt-3">{naglowek}</div>
+          <div className="mt-4">{pod}</div>
+          <div className="kreator-w kreator-w4 mt-6">{przyciski(true)}</div>
+          <div className="kreator-w kreator-w5 mt-8 grid grid-cols-3 gap-3 border-t border-slate-200 pt-5">
+            {b.uslugi.map((x, i) => (
+              <div key={x} className="min-w-0">
+                <span
+                  className="grid h-9 w-9 place-items-center rounded-xl"
+                  style={{ background: `${kolor}14` }}
+                >
+                  <Ikona d={IKONY[i]} kolor={kolor} r={19} />
+                </span>
+                <span className="mt-2 block truncate text-[14px] font-semibold">
+                  {x}
+                </span>
+                <span className="block text-[12px] text-slate-500">
+                  {b.opisy[i]}
+                </span>
+              </div>
+            ))}
           </div>
-          <div className="kreator-w kreator-w5 absolute bottom-7 left-[50%] z-10 w-[300px]">
-            {widget}
-          </div>
-          <div key={b.haslo} className="relative w-[52%] pl-9 pr-6 pt-9">
-            <p
-              className="kreator-w kreator-w1 font-semibold uppercase tracking-[0.16em]"
-              style={{ color: kolor, fontSize: 12 }}
-            >
-              {b.etykieta === "Inna" ? "Twoja branża" : b.etykieta}
-            </p>
-            <p
-              className="kreator-w kreator-w2 mt-3 text-balance font-bold leading-[1.05] tracking-tight"
-              style={{ fontSize: 42 }}
-            >
-              {b.haslo}
-            </p>
-            <p
-              className="kreator-w kreator-w3 mt-4 text-slate-600"
-              style={{ fontSize: 16, lineHeight: 1.55 }}
-            >
-              {b.pod}
-            </p>
-            <div className="kreator-w kreator-w4 mt-6 flex items-center gap-3">
-              <span
-                className="rounded-full px-6 py-3 text-[15px] font-semibold text-white"
-                style={{ background: kolor, boxShadow: `0 14px 28px -12px ${kolor}` }}
-              >
-                {b.przycisk}
-              </span>
-              <span className="rounded-full border border-slate-300 px-5 py-3 text-[15px] font-semibold text-slate-700">
-                Zadzwoń
-              </span>
-            </div>
-            <div className="kreator-w kreator-w5 mt-8 grid grid-cols-3 gap-3 border-t border-slate-200 pt-5">
-              {b.uslugi.map((u, i) => (
-                <div key={u} className="min-w-0">
-                  <span
-                    className="grid h-9 w-9 place-items-center rounded-xl"
-                    style={{ background: `${kolor}14` }}
-                  >
-                    <Ikona d={IKONY[i]} kolor={kolor} r={19} />
-                  </span>
-                  <span className="mt-2 block truncate text-[14px] font-semibold">{u}</span>
-                  <span className="block text-[12px] text-slate-500">{b.opisy[i]}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </>
+        </div>
+      </>
+    );
+  }
+
+  return (
+    <div
+      className="kreator-makieta relative h-full w-full overflow-hidden text-left"
+      style={{ fontFamily: "inherit", color: "#0f172a", background: tlo }}
+    >
+      {u === "split" && (
+        <div
+          className="pointer-events-none absolute -left-24 -top-24 h-[420px] w-[420px] rounded-full"
+          style={{
+            background: `radial-gradient(closest-side, ${kolor}1f, transparent)`,
+          }}
+        />
       )}
+      {pasek}
+      {tresc}
       {zapytanie}
     </div>
   );
 }
-
 const ROZMIAR_FOTO = "(max-width: 599px) 330px, 740px";
 
 export default function KreatorStrony() {
@@ -851,17 +1356,17 @@ export default function KreatorStrony() {
                 style={{ background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%), #f8fafc` }}
               >
                 {(() => {
-                  const s2 = (WYS_KOMP * skala - 40) / (WYS_TEL + 24);
+                  const s2 = (WYS_KOMP * skala - 32) / (WYS_TEL_POD + 24);
                   return (
                     <div
                       className="kreator-w overflow-hidden rounded-[44px] border-[12px] border-gray-900 bg-gray-900 shadow-[0_30px_60px_-20px_rgba(15,23,42,0.55)]"
-                      style={{ width: (SZER_TEL + 24) * s2, height: (WYS_TEL + 24) * s2, borderWidth: 12 * s2, borderRadius: 44 * s2 }}
+                      style={{ width: (SZER_TEL + 24) * s2, height: (WYS_TEL_POD + 24) * s2, borderWidth: 12 * s2, borderRadius: 56 * s2 }}
                     >
                       <div
                         className="origin-top-left overflow-hidden"
-                        style={{ width: SZER_TEL, height: WYS_TEL, transform: `scale(${s2})`, borderRadius: 32 }}
+                        style={{ width: SZER_TEL, height: WYS_TEL_POD, transform: `scale(${s2})`, borderRadius: 44 }}
                       >
-                        <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
+                        <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel dlugi />
                       </div>
                     </div>
                   );
