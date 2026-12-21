@@ -68,7 +68,7 @@ const BRANZE: Record<string, Branza> = {
       ["5 lat", "gwarancji"],
     ],
     slowa:
-      /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|okna|okien|stolar|posadz|malar|klimat/i,
+      /bud|remont|dach|dekarz|instal|elektr|hydraul|wykończ|wykoncz|okna|okien|stolar|posadz|malar|klimat/i,
   },
   uroda: {
     etykieta: "Uroda",
@@ -172,6 +172,256 @@ const BRANZE: Record<string, Branza> = {
     uklad: "srodek",
   },
 };
+
+/** Odmiany w obrębie branży, rozpoznane po nazwie firmy. */
+const ODMIANY: { k: string; slowa: RegExp; z: Partial<Branza> }[] = [
+  {
+    k: "biuro",
+    slowa: /kancel|prawn|adwok|radc|notar/i,
+    z: {
+      haslo: "Pomoc prawna bez czekania na termin",
+      pod: "Pierwsza konsultacja online w 48 godzin, koszt sprawy znasz przed startem.",
+      uslugi: ["Prawo rodzinne", "Umowy i spory", "Windykacja"],
+      zapytanie: ["Ewa", "Rozwód z podziałem majątku, kiedy konsultacja?"],
+      opisy: ["Rozwody, alimenty", "Firmy i osoby", "Od wezwania"],
+      liczby: [
+        ["48 h", "do konsultacji"],
+        ["480", "spraw rocznie"],
+        ["15 lat", "praktyki"],
+      ],
+    },
+  },
+  {
+    k: "biuro",
+    slowa: /nieruchom/i,
+    z: {
+      haslo: "Mieszkania z ceną, metrażem i planem od razu",
+      pod: "Oferty ze zdjęciami i rzutami, prezentacja umówiona online.",
+      uslugi: ["Sprzedaż", "Wynajem", "Wycena"],
+      zapytanie: ["Ola", "3 pokoje na Mokotowie do 900 tys., coś jest?"],
+      opisy: ["Bez prowizji kupującego", "Najem z umową", "W 3 dni"],
+      liczby: [
+        ["120", "ofert"],
+        ["14 dni", "średnia sprzedaż"],
+        ["9 lat", "na rynku"],
+      ],
+    },
+  },
+  {
+    k: "biuro",
+    slowa: /ubezpiecz/i,
+    z: {
+      haslo: "Porównanie polis w 15 minut",
+      pod: "OC, dom i firma: oferty kilku towarzystw obok siebie, bez wizyty w biurze.",
+      uslugi: ["OC i AC", "Dom i mieszkanie", "Firma"],
+      zapytanie: ["Kamil", "OC się kończy 15.01, porównacie oferty?"],
+      opisy: ["12 towarzystw", "Od 300\u00a0zł rocznie", "OC zawodowe"],
+      liczby: [
+        ["15 min", "porównanie"],
+        ["12", "towarzystw"],
+        ["2 300", "polis rocznie"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
+    slowa: /pizz/i,
+    z: {
+      haslo: "Pizza z pieca, dowóz w 35 minut",
+      cennik: [
+        ["Margherita", "32 zł"],
+        ["Diavola", "38 zł"],
+        ["Quattro formaggi", "41 zł"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
+    slowa: /sushi/i,
+    z: {
+      haslo: "Sushi na dowóz i na miejscu",
+      cennik: [
+        ["Zestaw 24 szt.", "89 zł"],
+        ["Futomaki łosoś", "36 zł"],
+        ["Nigiri tuńczyk", "18 zł"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
+    slowa: /cukier|piekar|cukr|tort/i,
+    z: {
+      haslo: "Torty na zamówienie, odbiór o wybranej godzinie",
+      pod: "Zamówisz online z dwudniowym wyprzedzeniem, płacisz przy odbiorze.",
+      uslugi: ["Torty", "Ciasta", "Słodki stół"],
+      przycisk: "Zamów tort",
+      zapytanie: ["Magda", "Tort na 20 osób na sobotę, czekoladowy?"],
+      widget: ["Odbiór tortu", ["pt 16:00", "sob 10:00", "sob 14:00"]],
+      cennik: [
+        ["Tort czekoladowy", "od 180 zł"],
+        ["Sernik baskijski", "79 zł"],
+        ["Tarta z owocami", "65 zł"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
+    slowa: /kawiar|kaw[ay]\b|cafe|caf[eé]/i,
+    z: {
+      haslo: "Kawa, śniadania i stolik bez kolejki",
+      cennik: [
+        ["Flat white", "16 zł"],
+        ["Śniadanie dnia", "34 zł"],
+        ["Sernik", "18 zł"],
+      ],
+    },
+  },
+  {
+    k: "gastro",
+    slowa: /kebab|burger/i,
+    z: {
+      haslo: "Zamów online, odbierz bez czekania",
+      cennik: [
+        ["Burger klasyk", "34 zł"],
+        ["Frytki belgijskie", "14 zł"],
+        ["Lemoniada", "12 zł"],
+      ],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /dent|stomat|ortod|uśmiech|usmiech/i,
+    z: {
+      haslo: "Leczenie bez bólu i bez czekania",
+      uslugi: ["Przegląd", "Leczenie", "Higienizacja"],
+      zapytanie: ["Marta", "Boli ząb, czy jest termin jeszcze dziś?"],
+      opisy: ["Od 150\u00a0zł", "Ze znieczuleniem", "Od 300\u00a0zł"],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /weteryn|\bvet\b|zwierz/i,
+    z: {
+      haslo: "Wizyta dla pupila bez stania w kolejce",
+      uslugi: ["Szczepienia", "Konsultacja", "Zabiegi"],
+      zapytanie: ["Ania", "Kot nie je od wczoraj, kiedy mogę przyjść?"],
+      opisy: ["Psy i koty", "Od 120\u00a0zł", "Z narkozą"],
+    },
+  },
+  {
+    k: "zdrowie",
+    slowa: /psycholog|terap|psychiatr/i,
+    z: {
+      haslo: "Pierwsza rozmowa w tym tygodniu",
+      pod: "Spotkania w gabinecie albo online, przypomnienie SMS dzień wcześniej.",
+      uslugi: ["Konsultacja", "Terapia", "Online"],
+      zapytanie: ["Michał", "Czy jest termin online w czwartek wieczorem?"],
+      opisy: ["50 minut", "Indywidualna, par", "Z całej Polski"],
+    },
+  },
+  {
+    k: "uroda",
+    slowa: /barber/i,
+    z: {
+      haslo: "Strzyżenie i broda bez czekania",
+      uslugi: ["Strzyżenie", "Broda", "Combo"],
+      zapytanie: ["Kuba", "Strzyżenie z brodą jutro po 18?"],
+      opisy: ["Od 70 zł", "Od 50 zł", "Od 110 zł"],
+    },
+  },
+  {
+    k: "uroda",
+    slowa: /tatua|tattoo|\bink\b/i,
+    z: {
+      haslo: "Wzór, wycena i sesja bez telefonu",
+      uslugi: ["Mały wzór", "Rękaw", "Konsultacja"],
+      zapytanie: ["Ola", "Mały wzór na nadgarstek, ile i kiedy?"],
+      opisy: ["Od 300 zł", "Od 2 000 zł", "Bezpłatna"],
+    },
+  },
+  {
+    k: "auto",
+    slowa: /opon|wulkan/i,
+    z: {
+      haslo: "Wymiana opon bez stania w kolejce",
+      uslugi: ["Wymiana opon", "Wyważanie", "Hotel opon"],
+      zapytanie: ["Bartek", "Zmiana na zimowe w sobotę, jest miejsce?"],
+      opisy: ["Od 120\u00a0zł", "Z wymianą", "Od 150\u00a0zł/sezon"],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /foto|fotograf|film|wideo|video/i,
+    z: {
+      haslo: "Zdjęcia, które sprzedają, z terminem od ręki",
+      pod: "Portfolio, pakiety z ceną i wolne terminy sesji na jednej stronie.",
+      uslugi: ["Sesje", "Śluby", "Dla firm"],
+      przycisk: "Zarezerwuj sesję",
+      zapytanie: ["Natalia", "Sesja rodzinna w plenerze w maju, wolne?"],
+      widget: ["Wolne terminy sesji", ["sob 10:00", "nd 16:00", "pt 18:00"]],
+      opisy: ["Od 450\u00a0zł", "Od 3\u00a0900\u00a0zł", "Produkt i ludzie"],
+    },
+  },
+  {
+    k: "inne",
+    slowa:
+      /jog|fitness|trener|siłown|silown|pilates|crossfit|taniec|tańc|tanc/i,
+    z: {
+      haslo: "Zajęcia z zapisem online i karnetem w telefonie",
+      pod: "Grafik na cały tydzień, pierwsze wejście za darmo, płatność kartą.",
+      uslugi: ["Grafik zajęć", "Karnety", "Trening osobisty"],
+      przycisk: "Zapisz się",
+      zapytanie: ["Iga", "Czy są jeszcze miejsca na wtorek 18:00?"],
+      widget: ["Wolne miejsca dziś", ["7:00", "12:15", "18:00"]],
+      opisy: ["7 dni w tygodniu", "Od 149\u00a0zł", "Od 120\u00a0zł"],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /szkoł|szkol|kurs|korepet|język|jezyk|akadem|nauk/i,
+    z: {
+      haslo: "Zapisy na kurs bez telefonów i maili",
+      pod: "Grupy, poziomy i terminy w jednym miejscu, test poziomujący online.",
+      uslugi: ["Kursy grupowe", "Indywidualnie", "Dla firm"],
+      przycisk: "Zapisz się",
+      zapytanie: ["Paweł", "Angielski B1 wieczorami, kiedy start?"],
+      widget: ["Najbliższe grupy", ["pon 18:00", "śr 17:30", "sob 10:00"]],
+      opisy: ["Do 8 osób", "Online albo na miejscu", "Z fakturą"],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /sprząt|sprzat|czyst|clean/i,
+    z: {
+      haslo: "Sprzątanie z ceną od razu, bez oględzin",
+      pod: "Wpisz metraż, wybierz termin, zapłać po usłudze.",
+      uslugi: ["Mieszkania", "Biura", "Po remoncie"],
+      przycisk: "Wyceń sprzątanie",
+      zapytanie: ["Kasia", "Mieszkanie 54 m² po remoncie, kiedy możecie?"],
+      widget: ["Wolne ekipy", ["jutro 8:00", "czw 12:00", "sob 9:00"]],
+      opisy: ["Od 6\u00a0zł/m²", "Po godzinach", "Z myciem okien"],
+    },
+  },
+  {
+    k: "inne",
+    slowa: /transport|przeprowadz|kurier|przewóz|przewoz/i,
+    z: {
+      haslo: "Przeprowadzka z ceną przed przyjazdem",
+      pod: "Wycena po liście rzeczy, ubezpieczenie ładunku i SMS z godziną przyjazdu.",
+      uslugi: ["Mieszkania", "Firmy", "Transport mebli"],
+      przycisk: "Wyceń przeprowadzkę",
+      zapytanie: ["Tomasz", "Kawalerka z 3. piętra bez windy, sobota?"],
+      widget: ["Wolne auta", ["pt 8:00", "sob 7:00", "pon 9:00"]],
+      opisy: ["Od 600\u00a0zł", "Po godzinach", "Z wnoszeniem"],
+    },
+  },
+];
+
+function dopasuj(klucz: string, nazwa: string): Branza {
+  const b = BRANZE[klucz];
+  const o = ODMIANY.find((x) => x.k === klucz && x.slowa.test(nazwa));
+  return o ? { ...b, ...o.z } : b;
+}
 
 type Ocena = [string, number];
 type Demo = { n: string; k: string; c: string; o: Ocena };
@@ -1613,7 +1863,7 @@ export default function KreatorStrony() {
     return () => ro.disconnect();
   }, []);
 
-  const b = BRANZE[branza];
+  const b = dopasuj(branza, demo ? DEMO[demoI].n : nazwa);
   const real = demo && realI !== null ? REALIZACJE[realI] : null;
   const akcent = kolor ?? (real ? real.c : demo ? DEMO[demoI].c : b.kolor);
   const ocenaF = demo ? DEMO[demoI].o : ocenaZ(nazwa || "Twoja Firma");
@@ -1624,7 +1874,10 @@ export default function KreatorStrony() {
     setNazwa(v);
     raz("kreator_nazwa");
     if (!reczna) {
-      const w = wykryj(v);
+      const w =
+        wykryj(v) ??
+        ODMIANY.find((o) => o.slowa.test(v))?.k ??
+        (v.trim().length >= 4 ? "inne" : null);
       if (w && w !== branza) setBranza(w);
     }
   }
