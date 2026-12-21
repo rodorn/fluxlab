@@ -724,6 +724,12 @@ function wybor(lista: Propozycja[], styl: Styl, ile: number) {
   const wynik: Propozycja[] = [];
   for (const p of lista) {
     if (styl !== "wszystkie" && !p.style.includes(styl)) continue;
+    if (
+      p.slug.length > 16 &&
+      !p.style.includes("osobiste") &&
+      !p.style.includes("lokalne")
+    )
+      continue;
     const n = uzyte.get(p.r) ?? 0;
     if (n >= (styl === "wszystkie" ? 1 : 2)) continue;
     uzyte.set(p.r, n + 1);
@@ -792,6 +798,16 @@ export default function GeneratorNazwy() {
   const [ulubione, setUlubione] = useState<string[]>([]);
   const [skopiowane, setSkopiowane] = useState<string | null>(null);
   const start = useRef(false);
+  const makieta = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!wybrana) return;
+    const el = makieta.current;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < 80 || r.top > window.innerHeight * 0.6)
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [wybrana]);
 
   useEffect(() => {
     try {
@@ -1222,7 +1238,10 @@ export default function GeneratorNazwy() {
         )}
 
         {wybrana && (
-          <div className="mt-6 animate-[fade-up_.4s_ease-out]">
+          <div
+            ref={makieta}
+            className="mt-6 scroll-mt-24 animate-[fade-up_.4s_ease-out]"
+          >
             <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-2xl shadow-gray-900/10 dark:border-gray-800">
               <div className="flex items-center gap-2 border-b border-gray-200 bg-gray-50 px-3 py-2 dark:border-gray-800 dark:bg-gray-900">
                 <span className="flex gap-1.5" aria-hidden>
