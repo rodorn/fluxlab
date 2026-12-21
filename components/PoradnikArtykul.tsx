@@ -35,14 +35,14 @@ function Tresc({ s }: { s: Sekcja }) {
   return (
     <>
       {s.p.map((t, i) => (
-        <p key={i} className="mt-4 leading-relaxed text-gray-700 dark:text-gray-300">
+        <p key={i} className="mt-4 leading-relaxed text-gray-700 [overflow-wrap:anywhere] dark:text-gray-300">
           {t}
         </p>
       ))}
       {s.lista && (
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-gray-700 marker:text-accent dark:text-gray-300">
           {s.lista.map((t, i) => (
-            <li key={i}>{t}</li>
+            <li key={i} className="[overflow-wrap:anywhere]">{t}</li>
           ))}
         </ul>
       )}
@@ -51,7 +51,7 @@ function Tresc({ s }: { s: Sekcja }) {
           {s.kroki.map((t, i) => (
             <li key={i} className="flex gap-3 leading-relaxed text-gray-700 dark:text-gray-300">
               <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs font-bold text-accent">{i + 1}</span>
-              <span>{t}</span>
+              <span className="min-w-0 [overflow-wrap:anywhere]">{t}</span>
             </li>
           ))}
         </ol>
