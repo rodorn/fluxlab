@@ -291,6 +291,10 @@ export default function StronyWww() {
               <Link href="/strona-internetowa-w-2-dni" className="font-semibold text-accent underline underline-offset-2">
                 Strona w 2 dni
               </Link>
+              . Liczysz każdą złotówkę?{" "}
+              <Link href="/tania-strona-internetowa" className="font-semibold text-accent underline underline-offset-2">
+                Ile naprawdę kosztuje tania strona
+              </Link>
               .
             </p>
           </div>

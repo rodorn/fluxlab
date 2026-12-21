@@ -278,6 +278,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strona gabinetu masażu: rodzaje masażu z ceną i czasem, wolne terminy, vouchery na prezent i zapis online. 1 050 zł netto, w 2 dni."
   },
   {
+    "url": "/tania-strona-internetowa",
+    "tytul": "Tania strona internetowa za 1 050 zł netto",
+    "opis": "Strona firmowa do 5 podstron w 2 dni: projekt pod telefon, teksty, formularz, hosting w cenie wdrożenia. 1 050 zł netto bez ukrytych kosztów."
+  },
+  {
     "url": "/strona-internetowa-w-2-dni",
     "tytul": "Strona internetowa w 2 dni za 1 050 zł netto",
     "opis": "Strona firmowa do 5 podstron gotowa w 2 dni robocze: projekt pod telefon, teksty, formularz i hosting w cenie. 1 050 zł netto, cena stała."
