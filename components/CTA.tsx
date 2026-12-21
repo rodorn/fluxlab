@@ -56,7 +56,10 @@ function CTAFormularz() {
         />
         <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-gray-600 dark:text-gray-400">
           Wolisz zadzwonić? Odbieramy w godzinach pracy:{" "}
-          <a href="tel:+48665466565" className="font-semibold text-accent hover:underline">
+          <a
+            href="tel:+48665466565"
+            className="font-semibold text-accent hover:underline"
+          >
             665 466 565
           </a>
           , ten sam numer na{" "}
@@ -67,6 +70,13 @@ function CTAFormularz() {
             className="font-semibold text-accent hover:underline"
           >
             WhatsApp
+          </a>
+          , albo napisz na{" "}
+          <a
+            href="mailto:pawel@fluxlab.pl"
+            className="font-semibold text-accent hover:underline"
+          >
+            pawel@fluxlab.pl
           </a>
         </p>
       </div>
