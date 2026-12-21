@@ -718,6 +718,46 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Strony internetowe dla firm w Katowicach: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
   },
   {
+    "url": "/projektowanie-stron-internetowych-elblag",
+    "tytul": "Projektowanie stron internetowych w Elblągu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Elblągu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-walbrzych",
+    "tytul": "Projektowanie stron internetowych w Wałbrzychu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Wałbrzychu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-tarnow",
+    "tytul": "Projektowanie stron internetowych w Tarnowie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Tarnowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-koszalin",
+    "tytul": "Projektowanie stron internetowych w Koszalinie od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Koszalinie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-zabrze",
+    "tytul": "Projektowanie stron internetowych w Zabrzu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Zabrzu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-bytom",
+    "tytul": "Projektowanie stron internetowych w Bytomiu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Bytomiu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-kalisz",
+    "tytul": "Projektowanie stron internetowych w Kaliszu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Kaliszu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
+    "url": "/projektowanie-stron-internetowych-nowy-sacz",
+    "tytul": "Projektowanie stron internetowych w Nowym Sączu od 1 050 zł netto",
+    "opis": "Strony internetowe dla firm w Nowym Sączu: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
+  },
+  {
     "url": "/projektowanie-stron-internetowych-czestochowa",
     "tytul": "Projektowanie stron internetowych w Częstochowie od 1 050 zł netto",
     "opis": "Strony internetowe dla firm w Częstochowie: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto."
