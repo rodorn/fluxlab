@@ -248,7 +248,7 @@ function ZrzutRealizacji({
   return (
     <div
       key={r.d}
-      className="kreator-w absolute inset-0 overflow-hidden bg-white"
+      className="kreator-w absolute inset-0 z-[15] overflow-hidden bg-white"
       style={{ height: wys }}
     >
       <img
