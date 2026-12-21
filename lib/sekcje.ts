@@ -132,6 +132,7 @@ export const SEKCJE: Sekcja[] = [
           s("/pilnowanie-dns", "Pilnowanie rekordów DNS"),
           s("/kontrola-banera-cookies", "Kontrola banera cookies i Consent Mode v2"),
           s("/narzedzia/generator-polityki-prywatnosci", "Generator polityki prywatności"),
+          s("/narzedzia/generator-regulaminu-sklepu", "Generator regulaminu sklepu"),
           s("/pilnowanie-konkurentow", "Pilnowanie zmian u konkurentów"),
           s("/artykul-z-filmu-youtube", "Artykuł z filmu YouTube co tydzień"),
           s("/raport-google-analytics", "Raport Google Analytics prostym językiem"),

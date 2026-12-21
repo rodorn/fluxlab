@@ -523,6 +523,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "tarcza",
   },
   {
+    title: "Generator regulaminu sklepu internetowego",
+    description:
+      "Regulamin sklepu według przepisów z 2026 r.: zwroty, niezgodność z umową, Omnibus, bez ODR. Sprawdzimy też Twój obecny regulamin.",
+    href: "/narzedzia/generator-regulaminu-sklepu",
+    ikona: "tarcza",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",

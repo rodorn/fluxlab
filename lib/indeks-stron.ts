@@ -623,6 +623,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Polityka prywatności i cookies z podstawami prawnymi i okresami przechowywania. Skan strony wykrywa Analytics, Piksel Meta, filmy, czat i płatności."
   },
   {
+    "url": "/narzedzia/generator-regulaminu-sklepu",
+    "tytul": "Generator regulaminu sklepu internetowego 2026",
+    "opis": "Regulamin sklepu ze zwrotami, reklamacją niezgodności z umową, Omnibus i wzorem formularza odstąpienia, bez platformy ODR. Skan obecnego regulaminu."
+  },
+  {
     "url": "/narzedzia/wyszukiwarka-pkd",
     "tytul": "Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie",
     "opis": "Znajdź kod PKD 2025 po tym, czym się zajmujesz, albo po starym kodzie PKD 2007. Opis każdego kodu, odpowiedniki i lista do wniosku CEIDG."

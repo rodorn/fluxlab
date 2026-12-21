@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { USLUGI } from "@/lib/cookies-uslugi";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -578,7 +578,8 @@ export default function GeneratorPolityki() {
   const [skopiowano, setSkopiowano] = useState("");
   const podglad = useRef<HTMLDivElement>(null);
   const start = useRef(false);
-  const [data] = useState(dzis);
+  const [data, setData] = useState("");
+  useEffect(() => setData(dzis()), []);
 
   function ruszyl() {
     if (start.current) return;
