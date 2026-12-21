@@ -10,6 +10,7 @@ import {
   type WariantSkali,
 } from "@/lib/podatki/stawki";
 import { liczEtat, liczJdg } from "@/lib/podatki/pit";
+import { zglosZdarzenie } from "@/lib/zdarzenie";
 import type { Forma, Wariant } from "@/lib/podatki/zus";
 
 const pole =
@@ -468,6 +469,23 @@ export default function KalkulatorPit() {
                 komunikatu GUS za IV kwartał.
               </p>
             )}
+            <div className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 dark:bg-accent/10">
+              <p className="text-sm font-semibold text-gray-900 dark:text-white">
+                Zostaje {zl(jdg.naRekeMies)} miesięcznie. Więcej zostanie, gdy
+                klienci sami do Ciebie trafią.
+              </p>
+              <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+                Strona firmowa do 5 podstron, gotowa w 2 dni: 1 050 zł netto,
+                w kosztach firmy.
+              </p>
+              <a
+                href="/strony-www?utm_source=narzedzie&utm_campaign=kalkulator-pit"
+                onClick={() => zglosZdarzenie("klik_po_wyniku")}
+                className="btn-primary mt-3 inline-block text-sm"
+              >
+                Zobacz, jak wyglądałaby Twoja strona
+              </a>
+            </div>
           </>
         ) : (
           <>
