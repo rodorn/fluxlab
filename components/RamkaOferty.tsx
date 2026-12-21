@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useRef } from "react";
 import KupOnline from "@/components/KupOnline";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -22,8 +23,24 @@ export default function RamkaOferty({
   kup?: string;
   demo?: string;
 }) {
+  const ref = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver(
+      ([w]) => {
+        if (!w.isIntersecting) return;
+        zglosZdarzenie("widok_ramki");
+        io.disconnect();
+      },
+      { threshold: 0.6 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
   return (
     <aside
+      ref={ref}
       aria-label="Oferta"
       className="not-prose my-10 rounded-2xl border border-accent/30 bg-accent/5 p-5 sm:flex sm:items-center sm:justify-between sm:gap-6 sm:p-6 dark:bg-accent/10"
     >
