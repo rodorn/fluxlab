@@ -265,7 +265,8 @@ html.dark {
     }
 
     /* Krótkie teksty w kartach/linkach zostają do lewej */
-    .prose-justify a p {
+    .prose-justify a p,
+    .prose-justify .not-prose p {
       text-align: left;
     }
   }
