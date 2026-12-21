@@ -15619,3 +15619,34 @@ Doba do 2026-12-16 08:14 minęła bez zmian w cyklu: brak nowych wpisów od osta
 **Trzy najważniejsze zadania dziś:** Z2 artykuł z kalendarza (KSeF, pięć rzeczy przed 1.01.2027) z Z3 indeksowaniem; Z5 linkowanie do 6 stron „zeskanowana, niezindeksowana"; Z10 formularz kontaktu (0 wysłań przy 10 rozpoczętych).
 **Plan:** 18 zadań w cykl/plan-ruchu.md.
 **Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy. Rekomendacja: nie; 73 maile od 19.11 dały 0 odpowiedzi i 0 zapytań, a godziny cyklu dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.
+
+## 2026-12-21 06:43
+**Kanał:** pomiar (plan Z1, zamknięcie doby 20.12).
+**Co zrobione:** zadanie Z1 z planu: tabela kanałów z `pomiar-kanalow.py` i `raport_ruchu.py`. Z2 i Z3 mają godziny 07:40 i 08:40, więc czekają na kolejne cykle.
+**Ruch:** raport: 779 odsłon, 397 osób w dobie (445 wejść b2b-email i 443 otwarcia maili to skanery poczty). Pomiar ludzi:
+
+| kanał | doba | 7 dni |
+|---|---|---|
+| Google | 5 | 175 (+46 google-ads, zatrzymany) |
+| Bing | 2 | 20 |
+| Facebook (www, m, lm, l) | 6 | 43 |
+| YouTube | 0 | 8 |
+| AI (chatgpt, gemini) | 0 | 4 |
+| b2b | 1 | 39 |
+| bez odsyłacza | 35 | 363 |
+
+Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narzędzia: 0 uruchomień w dobie. Do propozycji: YouTube i AI mają 0 w dobie, ale mają ruch w 7 dniach, więc nie spełniają „0 przez 3 doby" w tym pomiarze; X 0 w tygodniu (bez zadań w planie).
+**Dowód:** cykl/plan-ruchu.md Z1 [x]; bez zmian w kodzie, bez commita.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z2 (artykuł KSeF, od 07:40), Z3 (indeksowanie, od 08:40).
+
+<!-- WYSLANO 2026-12-21 07:05 -->
+
+## 2026-12-21 08:50
+**Kanał:** KSeF jako magnes + widoczność w asystentach AI (plan Z2).
+**Co zrobione:** artykuł „Program do faktur przed 1 stycznia 2027: pięć rzeczy do sprawdzenia” (wersja z KSeF 2.0, logowanie, uprawnienia, rodzaje dokumentów, numer KSeF i UPO przy fakturze), kąt spoza listy na /ksef-2027; wpis w categories, sekcje, artykul-produkt, link z /ksef-2027; kalendarz 28.12 odhaczony.
+**Ruch:** raport: 908 odsłon, 468 osób w dobie (b2b-email 556 i com.google.android.gm 33 to głównie skanery poczty); Google 48, Bing 21, Facebook 13.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/program-do-faktur-przed-ksef-2027 (200, canonical ok), commit ce09f28a, IndexNow 4 adresy (Naver 200; 2 z 3 punktów przyjęło). Lokalny build nie działa (symlink node_modules, znane), spojnosc.mjs bez uwag dla nowej strony (204 uwagi dotyczą starych plików), jakosc.mjs niemożliwe bez buildu; Vercel zbudował stronę.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z3 (indeksowanie, od 08:40) w następnym cyklu.
+
