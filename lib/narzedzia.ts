@@ -488,6 +488,13 @@ export const businessTools: Narzedzie[] = [
     ikona: "kalkulator",
   },
   {
+    title: "Koszty prowadzenia JDG 2027",
+    description:
+      "Ile kosztuje firma przez pierwsze 5 lat: ulga na start, preferencyjny, Mały ZUS Plus i duży ZUS z zdrowotną, podatkiem i kwotą na rękę.",
+    href: "/narzedzia/koszty-prowadzenia-jdg",
+    ikona: "kalkulator",
+  },
+  {
     title: "Kalkulator PIT 2026 i 2027",
     description:
       "Podatek z działalności i z etatu: skala, liniowy, ryczałt, zaliczki, zeznanie roczne, wspólne rozliczenie i kwota na rękę.",
