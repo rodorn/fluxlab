@@ -91,7 +91,7 @@ function zRozmowy(k: Karta, sek: number) {
     if (sek >= 2 + i * 3) {
       const [z, w] = dopowiedz(k, p);
       wartosci[p] = w;
-      zdanie = z;
+      zdanie = sek <= 4 + i * 3 ? z : "";
       ostatnie = p;
     } else wartosci[p] = "";
   });
@@ -626,14 +626,18 @@ export default function ScenaLeada() {
                           );
                         })}
                       </dl>
-                      {r.zdanie && (
+                      {r.zdanie ? (
                         <p key={r.zdanie} className="scena-wjazd mt-2 shrink-0 rounded-lg bg-gray-100 px-2 py-1 text-[11px] italic leading-snug text-gray-700 dark:bg-white/10 dark:text-white/80">
                           Klient: „{r.zdanie}”
                         </p>
+                      ) : (
+                        <p
+                          key={r.gotowe ? "krok" : "czeka"}
+                          className="scena-wjazd bez-paska mt-2 min-h-0 overflow-y-auto [mask-image:linear-gradient(to_bottom,black_82%,transparent)] text-[11px] leading-snug text-gray-700 dark:text-white/80"
+                        >
+                          {r.gotowe ? karta.nastepny_krok : "Uzupełniam kartę w trakcie rozmowy…"}
+                        </p>
                       )}
-                      <p className="bez-paska mt-2 min-h-0 overflow-y-auto [mask-image:linear-gradient(to_bottom,black_82%,transparent)] text-[11px] leading-snug text-gray-700 dark:text-white/80">
-                        {r.gotowe ? karta.nastepny_krok : "Uzupełniam kartę w trakcie rozmowy…"}
-                      </p>
                     </>
                   );
                 })()}
