@@ -751,7 +751,7 @@ function Logo({
     .map((w) => w.charAt(0).toUpperCase())
     .join("");
   const ksztalt = ["rounded-full", "rounded-lg", "rounded-none rotate-45"][
-    (h >> 3) % 3
+    (h >>> 3) % 3
   ];
   return (
     <span className="inline-flex min-w-0 items-center gap-2.5">
