@@ -80,9 +80,14 @@ function czyKarta(el: HTMLElement): Karta | null {
   const st = getComputedStyle(el);
   const tlo = st.backgroundColor.match(/[\d.]+/g);
   const alfa = tlo ? (tlo.length > 3 ? parseFloat(tlo[3]) : 1) : 0;
-  const ramka = parseFloat(st.borderTopWidth) > 0 && st.borderTopStyle !== "none";
+  const ramka =
+    parseFloat(st.borderTopWidth) > 0 && st.borderTopStyle !== "none";
   if (!ramka && alfa < 0.02 && st.backgroundImage === "none") return null;
-  if (st.position === "fixed" || el.closest("header, nav, footer, [role=dialog]")) return null;
+  if (
+    st.position === "fixed" ||
+    el.closest("header, nav, footer, [role=dialog], [data-bez-blasku]")
+  )
+    return null;
   return { el, r: parseFloat(st.borderTopLeftRadius) || 0 };
 }
 
@@ -163,7 +168,10 @@ export default function TloKursora() {
     const wKarcie = (x: number, y: number, m: number) =>
       prostokaty.some(
         (k) =>
-          x > k.left - m && x < k.right + m && y > k.top - m && y < k.bottom + m,
+          x > k.left - m &&
+          x < k.right + m &&
+          y > k.top - m &&
+          y < k.bottom + m,
       );
 
     let odczyt = 0;
@@ -213,7 +221,13 @@ export default function TloKursora() {
         const x = k.left - bx;
         const y = k.top - by;
         cbx.beginPath();
-        cbx.roundRect(x + 0.75, y + 0.75, k.width - 1.5, k.height - 1.5, Math.max(0, r - 0.75));
+        cbx.roundRect(
+          x + 0.75,
+          y + 0.75,
+          k.width - 1.5,
+          k.height - 1.5,
+          Math.max(0, r - 0.75),
+        );
         const wn = cbx.createRadialGradient(gx, gy, 0, gx, gy, RB);
         wn.addColorStop(0, `rgb(${kolor} / ${0.13 * b * sila * 1.8})`);
         wn.addColorStop(1, `rgb(${kolor} / 0)`);

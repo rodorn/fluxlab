@@ -48,7 +48,11 @@ const BRANZE: Record<string, Branza> = {
     widget: ["Wycena w 24 h", ["Łazienka", "Kuchnia", "Całość"]],
     opisy: ["Pod klucz", "Od projektu", "Z gwarancją"],
     uklad: "pelny",
-    liczby: [["14 lat", "na rynku"], ["380", "remontów"], ["5 lat", "gwarancji"]],
+    liczby: [
+      ["14 lat", "na rynku"],
+      ["380", "remontów"],
+      ["5 lat", "gwarancji"],
+    ],
     slowa:
       /bud|remont|dach|instal|elektr|hydraul|wykończ|wykoncz|ogrod|okna|okien|stolar|posadz|malar|klimat/i,
   },
@@ -77,7 +81,11 @@ const BRANZE: Record<string, Branza> = {
     widget: ["Konsultacja online", ["pon 10", "wt 14", "śr 9"]],
     opisy: ["JDG i spółki", "Od 1 osoby", "Podatki, ZUS"],
     uklad: "lewy",
-    liczby: [["24 h", "odpowiedź"], ["210", "firm w obsłudze"], ["15 lat", "doświadczenia"]],
+    liczby: [
+      ["24 h", "odpowiedź"],
+      ["210", "firm w obsłudze"],
+      ["15 lat", "doświadczenia"],
+    ],
     slowa:
       /kancel|biur|rachun|księg|ksieg|prawn|adwok|radc|notar|doradz|podat|ubezpiecz|nieruchom/i,
   },
@@ -92,7 +100,11 @@ const BRANZE: Record<string, Branza> = {
     widget: ["Stolik na dziś", ["18:00", "19:30", "20:45"]],
     opisy: ["Zmienia się co dzień", "Firmy i imprezy", "Bez dzwonienia"],
     uklad: "menu",
-    cennik: [["Pizza Margherita", "32 zł"], ["Pierogi z mięsem", "29 zł"], ["Tiramisu domowe", "19 zł"]],
+    cennik: [
+      ["Pizza Margherita", "32 zł"],
+      ["Pierogi z mięsem", "29 zł"],
+      ["Tiramisu domowe", "19 zł"],
+    ],
     slowa:
       /restaur|kawiar|pizz|bistro|\bbar\b|cater|gastro|pierog|kuchni|cukier|piekar|sushi|kebab|burger/i,
   },
@@ -107,7 +119,11 @@ const BRANZE: Record<string, Branza> = {
     widget: ["Wolne terminy serwisu", ["jutro 8", "jutro 13", "pt 9:30"]],
     opisy: ["Wycena przed", "Komputerowa", "Wymiana, hotel"],
     uklad: "skos",
-    liczby: [["8 h", "średnia naprawa"], ["1 200", "aut rocznie"], ["12 mies.", "gwarancji"]],
+    liczby: [
+      ["8 h", "średnia naprawa"],
+      ["1 200", "aut rocznie"],
+      ["12 mies.", "gwarancji"],
+    ],
     slowa:
       /warszt|mechan|auto|samoch|opon|wulkan|serwis|detail|lakier|myjni|motocyk/i,
   },
@@ -125,16 +141,57 @@ const BRANZE: Record<string, Branza> = {
   },
 };
 
-const DEMO = [
-  "Fizjo Wola",
-  "Remonty Nowak",
-  "Salon Bella",
-  "Biuro Rachunkowe Lis",
-  "Pizzeria Roma",
-  "Auto Serwis Kowal",
+type Ocena = [string, number];
+type Demo = { n: string; k: string; c: string; o: Ocena };
+
+const DEMO: Demo[] = [
+  { n: "Fizjo Wola", k: "zdrowie", c: "#0f766e", o: ["4,9", 127] },
+  { n: "Remonty Nowak", k: "budowa", c: "#c2410c", o: ["4,8", 212] },
+  { n: "Salon Bella", k: "uroda", c: "#be185d", o: ["5,0", 64] },
+  { n: "Biuro Rachunkowe Lis", k: "biuro", c: "#1d4ed8", o: ["4,7", 38] },
+  { n: "Pizzeria Roma", k: "gastro", c: "#b45309", o: ["4,6", 531] },
+  { n: "Auto Serwis Kowal", k: "auto", c: "#dc2626", o: ["4,8", 173] },
+  { n: "Studio Jogi Lotos", k: "inne", c: "#6d28d9", o: ["5,0", 41] },
+  { n: "Stomatologia Uśmiech", k: "zdrowie", c: "#0284c7", o: ["4,9", 248] },
+  { n: "Dekarz Mazur", k: "budowa", c: "#a16207", o: ["4,7", 29] },
+  { n: "Barber Kruk", k: "uroda", c: "#27272a", o: ["4,9", 312] },
+  { n: "Kancelaria Wrona", k: "biuro", c: "#7f1d1d", o: ["5,0", 23] },
+  { n: "Bistro Pod Lipą", k: "gastro", c: "#15803d", o: ["4,7", 96] },
+  { n: "Wulkanizacja Opona24", k: "auto", c: "#ea580c", o: ["4,6", 158] },
+  { n: "Fotograf Nowicki", k: "inne", c: "#4f46e5", o: ["4,9", 73] },
+  { n: "Weterynarz Azor", k: "zdrowie", c: "#16a34a", o: ["4,9", 141] },
+  { n: "Ogrody Zielińscy", k: "budowa", c: "#4d7c0f", o: ["4,8", 57] },
+  { n: "Kosmetyka Ewa", k: "uroda", c: "#9333ea", o: ["4,8", 119] },
+  { n: "Biuro Podatkowe Sowa", k: "biuro", c: "#0d9488", o: ["4,8", 47] },
+  { n: "Cukiernia Róża", k: "gastro", c: "#be123c", o: ["4,9", 402] },
+  { n: "Detailing Garaż 7", k: "auto", c: "#0e7490", o: ["5,0", 88] },
 ];
 
-const KOLORY = ["#111827", "#1d4ed8", "#0f766e", "#be185d", "#c2410c"];
+const KOLORY = [
+  "#111827",
+  "#1d4ed8",
+  "#0f766e",
+  "#be185d",
+  "#c2410c",
+  "#7c3aed",
+  "#16a34a",
+  "#0891b2",
+  "#ca8a04",
+];
+
+function ocenaZ(nazwa: string): Ocena {
+  let h = 7;
+  for (const z of nazwa.trim().toLowerCase())
+    h = (h * 31 + z.charCodeAt(0)) >>> 0;
+  const o = [4.6, 4.7, 4.8, 4.8, 4.9, 4.9, 5][h % 7];
+  return [o.toFixed(1).replace(".", ","), 12 + ((h >>> 3) % 240)];
+}
+
+function opinii(n: number) {
+  const d = n % 10;
+  const s = n % 100;
+  return d >= 2 && d <= 4 && (s < 12 || s > 14) ? "opinie" : "opinii";
+}
 
 function adresZ(nazwa: string): string {
   const s = nazwa
@@ -194,6 +251,7 @@ function Makieta({
   b,
   kolor,
   tel,
+  ocenaF,
   dlugi = false,
 }: {
   nazwa: string;
@@ -201,6 +259,7 @@ function Makieta({
   b: Branza;
   kolor: string;
   tel: boolean;
+  ocenaF: Ocena;
   dlugi?: boolean;
 }) {
   const firma = nazwa.trim() || "Twoja Firma";
@@ -244,7 +303,7 @@ function Makieta({
         className="font-bold tracking-tight"
         style={{ fontSize: tel ? 18 : 26 }}
       >
-        4,9
+        {ocenaF[0]}
       </span>
       <span className="leading-tight">
         <span
@@ -261,7 +320,7 @@ function Makieta({
           className="block text-slate-500"
           style={{ fontSize: tel ? 10 : 12 }}
         >
-          127 opinii w Google
+          {ocenaF[1]} {opinii(ocenaF[1])} w Google
         </span>
       </span>
     </span>
@@ -604,7 +663,8 @@ function Makieta({
               : ciemny
                 ? {
                     background: tlo,
-                    maskImage: "linear-gradient(180deg,#000 62%,transparent 97%)",
+                    maskImage:
+                      "linear-gradient(180deg,#000 62%,transparent 97%)",
                     WebkitMaskImage:
                       "linear-gradient(180deg,#000 62%,transparent 97%)",
                   }
@@ -788,8 +848,8 @@ function Makieta({
           <div className="mt-4">{pod}</div>
           <div className="kreator-w kreator-w4 mt-7">{przyciski(true)}</div>
           <div className="kreator-w kreator-w5 mt-7 flex items-center gap-2 text-[13px] text-amber-50/70">
-            <span style={{ color: "#f59e0b" }}>★★★★★</span> 4,9 · 127 opinii w
-            Google
+            <span style={{ color: "#f59e0b" }}>★★★★★</span> {ocenaF[0]} ·{" "}
+            {ocenaF[1]} {opinii(ocenaF[1])} w Google
           </div>
         </div>
         <div className="kreator-w kreator-w5 absolute bottom-8 right-8 z-10 w-[300px] rounded-sm bg-[#fdf8ef] px-5 py-4 shadow-2xl">
@@ -952,6 +1012,277 @@ function Makieta({
     </div>
   );
 }
+type Wezel = {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  tag: string;
+  atr: string;
+  tekst: string;
+  typ: "t" | "k" | "i";
+};
+
+const PROMIEN = 130;
+const MASKA = `radial-gradient(circle ${PROMIEN}px at var(--rx,-999px) var(--ry,-999px), #000 70%, transparent 100%)`;
+
+function tekstWlasny(el: Element) {
+  let t = "";
+  for (const n of el.childNodes) if (n.nodeType === 3) t += n.textContent;
+  return t.replace(/\s+/g, " ").trim();
+}
+
+function klasy(el: Element) {
+  const c = el.getAttribute("class") ?? "";
+  return c
+    .split(/\s+/)
+    .filter((k) => k && !k.startsWith("kreator"))
+    .slice(0, 4)
+    .join(" ");
+}
+
+function skanujMakiete(rama: HTMLElement, klucz: string): Wezel[] {
+  const makiety = [
+    ...rama.querySelectorAll<HTMLElement>(".kreator-makieta"),
+  ].filter((m) => m.getClientRects().length > 0);
+  const m = makiety[makiety.length - 1];
+  if (!m) return [];
+  const r0 = rama.getBoundingClientRect();
+  const kl = (m.parentElement ?? m).getBoundingClientRect();
+  const lewo = Math.max(r0.left, kl.left);
+  const gora = Math.max(r0.top, kl.top);
+  const prawo = Math.min(r0.right, kl.right);
+  const dol = Math.min(r0.bottom, kl.bottom);
+  const wynik: Wezel[] = [];
+  let naglowki = 0;
+  for (const el of m.querySelectorAll<HTMLElement>("*")) {
+    if (wynik.length >= 90) break;
+    const tag = el.tagName.toLowerCase();
+    if (tag !== "svg" && el.closest("svg")) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width < 10 || r.height < 8) continue;
+    if (r.right < lewo || r.left > prawo || r.bottom < gora || r.top > dol)
+      continue;
+    const st = getComputedStyle(el);
+    if (st.visibility === "hidden" || st.opacity === "0") continue;
+    const poz = {
+      x: r.left - r0.left,
+      y: r.top - r0.top,
+      w: r.width,
+      h: r.height,
+    };
+    if (tag === "img") {
+      wynik.push({
+        ...poz,
+        typ: "i",
+        tag: "Image",
+        atr: `src="/${klucz}.webp" fill priority`,
+        tekst: "",
+      });
+      continue;
+    }
+    if (tag === "svg") {
+      if (r.width >= 16)
+        wynik.push({ ...poz, typ: "i", tag: "Icon", atr: "", tekst: "" });
+      continue;
+    }
+    const t = tekstWlasny(el);
+    const tlo =
+      st.backgroundColor !== "rgba(0, 0, 0, 0)" &&
+      st.backgroundColor !== "transparent";
+    const cls = klasy(el);
+    if (t) {
+      const duzy = parseFloat(st.fontSize) >= 24;
+      const przycisk =
+        tlo && parseFloat(st.borderTopLeftRadius) > 0 && t.length < 30;
+      const nt = duzy
+        ? naglowki++
+          ? "h2"
+          : "h1"
+        : przycisk
+          ? "a"
+          : st.display === "inline"
+            ? "span"
+            : "p";
+      const atr = [
+        nt === "a" ? 'href="#kontakt"' : "",
+        cls ? `className="${cls}"` : "",
+        el.style.background || el.style.color
+          ? `style={{ ${el.style.background ? "background" : "color"}: kolor }}`
+          : "",
+      ]
+        .filter(Boolean)
+        .join(" ");
+      wynik.push({ ...poz, typ: "t", tag: nt, atr, tekst: t.slice(0, 80) });
+      continue;
+    }
+    const ramka =
+      parseFloat(st.borderTopWidth) > 0 && st.borderTopStyle !== "none";
+    if (
+      r.width >= 50 &&
+      r.height >= 24 &&
+      (tlo || ramka || st.backgroundImage !== "none" || st.boxShadow !== "none")
+    )
+      wynik.push({
+        ...poz,
+        typ: "k",
+        tag: r.width > (prawo - lewo) * 0.8 ? "section" : "div",
+        atr: cls ? `className="${cls}"` : "",
+        tekst: "",
+      });
+  }
+  return wynik;
+}
+
+function Rentgen({
+  kolor,
+  klucz,
+  wersja,
+}: {
+  kolor: string;
+  klucz: string;
+  wersja: string;
+}) {
+  const warstwa = useRef<HTMLDivElement>(null);
+  const soczewka = useRef<HTMLDivElement>(null);
+  const [wezly, setWezly] = useState<Wezel[]>([]);
+  const [wlaczony, setWlaczony] = useState(false);
+  const stan = useRef({ nad: false, klucz });
+  stan.current.klucz = klucz;
+
+  useEffect(() => {
+    const w = warstwa.current;
+    const s = soczewka.current;
+    const rama = w?.parentElement;
+    if (!w || !s || !rama) return;
+    if (
+      !matchMedia("(hover: hover) and (pointer: fine)").matches ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    let raf = 0;
+    let cx = 0;
+    let cy = 0;
+    const przesun = () => {
+      raf = 0;
+      const r = rama.getBoundingClientRect();
+      const x = cx - r.left;
+      const y = cy - r.top;
+      w.style.setProperty("--rx", `${x}px`);
+      w.style.setProperty("--ry", `${y}px`);
+      s.style.transform = `translate3d(${x - PROMIEN}px,${y - PROMIEN}px,0)`;
+    };
+    const ruch = (e: PointerEvent) => {
+      cx = e.clientX;
+      cy = e.clientY;
+      if (!raf) raf = requestAnimationFrame(przesun);
+    };
+    const wejscie = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse") return;
+      stan.current.nad = true;
+      ruch(e);
+      setWezly(skanujMakiete(rama, stan.current.klucz));
+      setWlaczony(true);
+    };
+    const wyjscie = () => {
+      stan.current.nad = false;
+      setWlaczony(false);
+    };
+    rama.addEventListener("pointerenter", wejscie);
+    rama.addEventListener("pointermove", ruch, { passive: true });
+    rama.addEventListener("pointerleave", wyjscie);
+    return () => {
+      cancelAnimationFrame(raf);
+      rama.removeEventListener("pointerenter", wejscie);
+      rama.removeEventListener("pointermove", ruch);
+      rama.removeEventListener("pointerleave", wyjscie);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!stan.current.nad) return;
+    const rama = warstwa.current?.parentElement;
+    if (!rama) return;
+    const t = setTimeout(() => setWezly(skanujMakiete(rama, klucz)), 450);
+    return () => clearTimeout(t);
+  }, [wersja, klucz]);
+
+  const znacznik = "#7dd3fc";
+  return (
+    <>
+      <div
+        ref={warstwa}
+        aria-hidden
+        className="pointer-events-none absolute inset-0 z-20 overflow-hidden font-mono transition-opacity duration-300"
+        style={{
+          opacity: wlaczony ? 1 : 0,
+          backgroundColor: "rgba(8,11,22,.95)",
+          backgroundImage:
+            "linear-gradient(rgba(148,163,184,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.07) 1px, transparent 1px)",
+          backgroundSize: "16px 16px",
+          maskImage: MASKA,
+          WebkitMaskImage: MASKA,
+        }}
+      >
+        {wezly.map((n, i) => (
+          <div
+            key={i}
+            className="absolute overflow-hidden rounded-[3px]"
+            style={{
+              left: n.x,
+              top: n.y,
+              width: n.w,
+              height: n.h,
+              border:
+                n.typ === "k"
+                  ? "1px dashed rgba(148,163,184,.35)"
+                  : `1px solid ${kolor}aa`,
+              background:
+                n.typ === "t"
+                  ? `linear-gradient(${kolor}2e, ${kolor}2e), #0b1020`
+                  : n.typ === "i"
+                    ? "repeating-linear-gradient(45deg, rgba(148,163,184,.1) 0 6px, transparent 6px 12px), #0b1020"
+                    : undefined,
+            }}
+          >
+            <code className="block whitespace-pre-wrap break-all px-1 py-px text-[10px] leading-[13px]">
+              <span style={{ color: znacznik }}>&lt;{n.tag}</span>
+              {n.atr && <span style={{ color: "#86efac" }}> {n.atr}</span>}
+              <span style={{ color: znacznik }}>
+                {n.typ === "i" ? " />" : ">"}
+              </span>
+              {n.typ === "t" && (
+                <>
+                  <span style={{ color: "#f1f5f9" }}>{n.tekst}</span>
+                  <span style={{ color: znacznik }}>&lt;/{n.tag}&gt;</span>
+                </>
+              )}
+            </code>
+          </div>
+        ))}
+      </div>
+      <div
+        ref={soczewka}
+        aria-hidden
+        className="pointer-events-none absolute left-0 top-0 z-20 rounded-full transition-opacity duration-300"
+        style={{
+          width: PROMIEN * 2,
+          height: PROMIEN * 2,
+          opacity: wlaczony ? 1 : 0,
+          boxShadow: `inset 0 0 0 1px ${kolor}aa, inset 0 0 36px ${kolor}55, 0 0 48px -8px ${kolor}aa`,
+        }}
+      >
+        <span
+          className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-2 py-0.5 font-mono text-[10px] font-semibold text-white"
+          style={{ background: kolor }}
+        >
+          &lt;/&gt; kod strony
+        </span>
+      </div>
+    </>
+  );
+}
+
 const ROZMIAR_FOTO = "(max-width: 599px) 330px, 740px";
 
 export default function KreatorStrony() {
@@ -962,8 +1293,9 @@ export default function KreatorStrony() {
     imageSizes: ROZMIAR_FOTO,
   });
   const router = useRouter();
-  const [nazwa, setNazwa] = useState(DEMO[0]);
-  const [branza, setBranza] = useState(() => wykryj(DEMO[0]) ?? "inne");
+  const [nazwa, setNazwa] = useState(DEMO[0].n);
+  const [branza, setBranza] = useState(DEMO[0].k);
+  const [demoI, setDemoI] = useState(0);
   const [reczna, setReczna] = useState(false);
   const [kolor, setKolor] = useState<string | null>(null);
   const [skala, setSkala] = useState(0);
@@ -983,20 +1315,21 @@ export default function KreatorStrony() {
     if (!el) return;
     let t: ReturnType<typeof setTimeout> | undefined;
     let i = 0;
-    let n = DEMO[0].length;
+    let n = DEMO[0].n.length;
     let faza: "pisze" | "stoi" | "kasuje" = "stoi";
     let pierwszy = true;
     const wolno = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const ustaw = (v: string) => {
-      setNazwa(v);
-      const w = wykryj(v);
-      if (w) setBranza(w);
+    const pokaz = (d: Demo, j: number) => {
+      setBranza(d.k);
+      setDemoI(j);
     };
     const krok = () => {
       if (!demoRef.current) return;
-      const cel = DEMO[i];
+      const d = DEMO[i];
+      const cel = d.n;
       if (wolno) {
-        ustaw(cel);
+        setNazwa(cel);
+        pokaz(d, i);
         i = (i + 1) % DEMO.length;
         t = setTimeout(krok, 4000);
         return;
@@ -1004,10 +1337,7 @@ export default function KreatorStrony() {
       if (faza === "pisze") {
         n++;
         setNazwa(cel.slice(0, n));
-        if (n === 1) {
-          const w = wykryj(cel);
-          if (w) setBranza(w);
-        }
+        if (n === 1) pokaz(d, i);
         if (n >= cel.length) faza = "stoi";
         t = setTimeout(krok, n >= cel.length ? 2800 : 55 + Math.random() * 70);
       } else if (faza === "stoi") {
@@ -1035,7 +1365,8 @@ export default function KreatorStrony() {
     );
     io.observe(el);
     const wstepne = setTimeout(() => {
-      for (const k of Object.keys(BRANZE)) new Image().src = `/kreator/${k}${innerWidth < 600 ? "-m" : ""}.webp`;
+      for (const k of Object.keys(BRANZE))
+        new Image().src = `/kreator/${k}${innerWidth < 600 ? "-m" : ""}.webp`;
     }, 1500);
     return () => {
       clearTimeout(wstepne);
@@ -1075,7 +1406,8 @@ export default function KreatorStrony() {
   }, []);
 
   const b = BRANZE[branza];
-  const akcent = kolor ?? b.kolor;
+  const akcent = kolor ?? (demo ? DEMO[demoI].c : b.kolor);
+  const ocenaF = demo ? DEMO[demoI].o : ocenaZ(nazwa || "Twoja Firma");
   const szer = tel ? SZER_TEL : SZER_KOMP;
   const wys = tel ? WYS_TEL : WYS_KOMP;
 
@@ -1112,8 +1444,7 @@ export default function KreatorStrony() {
       imie: "",
       email: maEmail ? kontakt : "",
       company: firma,
-      problemType:
-        "Strona do 5 podstron, 1 050 zł (kreator)",
+      problemType: "Strona do 5 podstron, 1 050 zł (kreator)",
       problemScale: "nie-wiemy",
       message: `Kreator strony: firma „${firma || "nie podano"}”, branża: ${demo ? "nie wybrano (demo)" : b.etykieta}, kolor ${akcent}, adres ${adresZ(firma)}. Chce taką stronę za 1 050 zł.`,
       contactPref: maEmail ? "email" : "phone",
@@ -1284,6 +1615,7 @@ export default function KreatorStrony() {
           }}
         />
         <div
+          data-bez-blasku=""
           className="kreator-ramka overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.45)] dark:border-white/15 kreator-cien"
           style={{ ["--kreator-glow" as string]: `${akcent}cc` }}
         >
@@ -1318,7 +1650,11 @@ export default function KreatorStrony() {
               >
                 {[
                   [false, "Komputer", "M3 5h18v11H3zM8 20h8M12 16v4"],
-                  [true, "Telefon", "M8 2.5h8A1.5 1.5 0 0 1 17.5 4v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5ZM11 18.5h2"],
+                  [
+                    true,
+                    "Telefon",
+                    "M8 2.5h8A1.5 1.5 0 0 1 17.5 4v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5ZM11 18.5h2",
+                  ],
                 ].map(([v, et, d]) => (
                   <button
                     key={et as string}
@@ -1331,7 +1667,17 @@ export default function KreatorStrony() {
                     }}
                     className={`grid h-6 w-7 place-items-center rounded-md transition ${podglTel === v ? "bg-gray-900 text-white dark:bg-white dark:text-gray-900" : "text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"}`}
                   >
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden
+                    >
                       <path d={d as string} />
                     </svg>
                   </button>
@@ -1354,39 +1700,86 @@ export default function KreatorStrony() {
             />
             <div
               className="kreator-vt absolute left-0 top-0 origin-top-left"
-              style={{ width: SZER_TEL, height: WYS_TEL, transform: "scale(var(--ks,0.95))" }}
+              style={{
+                width: SZER_TEL,
+                height: WYS_TEL,
+                transform: "scale(var(--ks,0.95))",
+              }}
             >
-              <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel />
+              <Makieta
+                nazwa={nazwa}
+                klucz={branza}
+                b={b}
+                kolor={akcent}
+                ocenaF={ocenaF}
+                tel
+              />
             </div>
             <div
               className="kreator-vk absolute left-0 top-0 origin-top-left"
-              style={{ width: SZER_KOMP, height: WYS_KOMP, transform: "scale(var(--ks,1))" }}
+              style={{
+                width: SZER_KOMP,
+                height: WYS_KOMP,
+                transform: "scale(var(--ks,1))",
+              }}
             >
-              <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel={false} />
+              <Makieta
+                nazwa={nazwa}
+                klucz={branza}
+                b={b}
+                kolor={akcent}
+                ocenaF={ocenaF}
+                tel={false}
+              />
             </div>
             {skala > 0 && !tel && podglTel && (
               <div
                 className="absolute inset-0 grid place-items-center"
-                style={{ background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%), #f8fafc` }}
+                style={{
+                  background: `radial-gradient(70% 90% at 50% 60%, ${akcent}26, #f8fafc 70%), #f8fafc`,
+                }}
               >
                 {(() => {
                   const s2 = (WYS_KOMP * skala - 32) / (WYS_TEL_POD + 24);
                   return (
                     <div
                       className="kreator-w overflow-hidden rounded-[44px] border-[12px] border-gray-900 bg-gray-900 shadow-[0_30px_60px_-20px_rgba(15,23,42,0.55)]"
-                      style={{ width: (SZER_TEL + 24) * s2, height: (WYS_TEL_POD + 24) * s2, borderWidth: 12 * s2, borderRadius: 56 * s2 }}
+                      style={{
+                        width: (SZER_TEL + 24) * s2,
+                        height: (WYS_TEL_POD + 24) * s2,
+                        borderWidth: 12 * s2,
+                        borderRadius: 56 * s2,
+                      }}
                     >
                       <div
                         className="origin-top-left overflow-hidden"
-                        style={{ width: SZER_TEL, height: WYS_TEL_POD, transform: `scale(${s2})`, borderRadius: 44 }}
+                        style={{
+                          width: SZER_TEL,
+                          height: WYS_TEL_POD,
+                          transform: `scale(${s2})`,
+                          borderRadius: 44,
+                        }}
                       >
-                        <Makieta nazwa={nazwa} klucz={branza} b={b} kolor={akcent} tel dlugi />
+                        <Makieta
+                          nazwa={nazwa}
+                          klucz={branza}
+                          b={b}
+                          kolor={akcent}
+                          ocenaF={ocenaF}
+                          tel
+                          dlugi
+                        />
                       </div>
                     </div>
                   );
                 })()}
               </div>
             )}
+            <Rentgen
+              kolor={akcent}
+              klucz={branza}
+              wersja={`${nazwa}|${branza}|${akcent}|${podglTel}|${skala}`}
+            />
           </div>
         </div>
         <div
@@ -1396,7 +1789,9 @@ export default function KreatorStrony() {
         <div
           aria-hidden
           className="pointer-events-none absolute inset-x-[10%] -bottom-16 -z-10 hidden h-28 rounded-[50%] opacity-70 blur-2xl transition-colors duration-700 dark:block"
-          style={{ background: `radial-gradient(50% 50% at 50% 50%, ${akcent}88, transparent 70%)` }}
+          style={{
+            background: `radial-gradient(50% 50% at 50% 50%, ${akcent}88, transparent 70%)`,
+          }}
         />
       </div>
 
