@@ -62,6 +62,42 @@ const POLA: [keyof Karta, string][] = [
   ["termin", "Termin"],
 ];
 
+/** Co klient mówi w rozmowie o polach, których nie było w zapytaniu. */
+const DOPOWIEDZI: Record<string, [string, (k: Karta) => string][]> = {
+  miasto: [["Jestem z Krakowa.", () => "Kraków"]],
+  budzet: [
+    ["Na księgowość mam do 500 zł miesięcznie.", (k) => (/księgow/i.test(k.temat) ? "do 500 zł/mies." : "")],
+    ["Budżet ustalę po wycenie, proszę o widełki.", () => "po wycenie"],
+  ],
+  termin: [["Zależy mi, żeby ruszyć w tym miesiącu.", () => "w tym miesiącu"]],
+  branza: [["Prowadzę małą firmę usługową.", () => "usługi"]],
+};
+
+function dopowiedz(k: Karta, pole: keyof Karta): [string, string] {
+  for (const [zdanie, wartosc] of DOPOWIEDZI[pole] ?? []) {
+    const w = wartosc(k);
+    if (w) return [zdanie, w];
+  }
+  return ["", String(k[pole])];
+}
+
+/** Pola uzupełniane w rozmowie: brakujące wypełniają się co 3 s od 2. sekundy. */
+function zRozmowy(k: Karta, sek: number) {
+  const brak = POLA.filter(([p]) => k[p] === "nie podano").map(([p]) => p);
+  const wartosci: Partial<Record<keyof Karta, string>> = {};
+  let zdanie = "";
+  let ostatnie: keyof Karta | null = null;
+  brak.forEach((p, i) => {
+    if (sek >= 2 + i * 3) {
+      const [z, w] = dopowiedz(k, p);
+      wartosci[p] = w;
+      zdanie = z;
+      ostatnie = p;
+    } else wartosci[p] = "";
+  });
+  return { wartosci, zdanie, ostatnie, gotowe: brak.length === 0 || sek >= 2 + (brak.length - 1) * 3 };
+}
+
 function sekundy(ms: number) {
   return (ms / 1000).toFixed(2).replace(".", ",");
 }
@@ -564,15 +600,43 @@ export default function ScenaLeada() {
                   </span>
                 </p>
                 <p className="mt-1 text-sm font-semibold text-gray-900 dark:text-white">{karta.temat}</p>
-                <dl className="mt-2 shrink-0 space-y-1 text-[11px] text-gray-700 dark:text-white/80">
-                  {POLA.map(([k, nazwa]) => (
-                    <div key={k} className="flex justify-between gap-2">
-                      <dt className="text-gray-500 dark:text-white/50">{nazwa}</dt>
-                      <dd className="text-right font-medium">{String(karta[k])}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <p className="bez-paska mt-2 min-h-0 overflow-y-auto [mask-image:linear-gradient(to_bottom,black_82%,transparent)] text-[11px] leading-snug text-gray-700 dark:text-white/80">{karta.nastepny_krok}</p>
+                {(() => {
+                  const r = zRozmowy(karta, sekRozmowy);
+                  return (
+                    <>
+                      <dl className="mt-2 shrink-0 space-y-1 text-[11px] text-gray-700 dark:text-white/80">
+                        {POLA.map(([k, nazwa]) => {
+                          const w = r.wartosci[k];
+                          return (
+                            <div key={k} className="flex justify-between gap-2">
+                              <dt className="text-gray-500 dark:text-white/50">{nazwa}</dt>
+                              {w === undefined ? (
+                                <dd className="text-right font-medium">{String(karta[k])}</dd>
+                              ) : w === "" ? (
+                                <dd className="animate-pulse text-right text-gray-400 dark:text-white/40">pytam…</dd>
+                              ) : (
+                                <dd
+                                  key={w}
+                                  className={`scena-wjazd text-right font-medium ${r.ostatnie === k ? "text-green-600 dark:text-green-400" : ""}`}
+                                >
+                                  {w}
+                                </dd>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </dl>
+                      {r.zdanie && (
+                        <p key={r.zdanie} className="scena-wjazd mt-2 shrink-0 rounded-lg bg-gray-100 px-2 py-1 text-[11px] italic leading-snug text-gray-700 dark:bg-white/10 dark:text-white/80">
+                          Klient: „{r.zdanie}”
+                        </p>
+                      )}
+                      <p className="bez-paska mt-2 min-h-0 overflow-y-auto [mask-image:linear-gradient(to_bottom,black_82%,transparent)] text-[11px] leading-snug text-gray-700 dark:text-white/80">
+                        {r.gotowe ? karta.nastepny_krok : "Uzupełniam kartę w trakcie rozmowy…"}
+                      </p>
+                    </>
+                  );
+                })()}
                 <button
                   type="button"
                   onClick={() => setRozmowa(false)}
