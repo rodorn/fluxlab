@@ -87,8 +87,8 @@ export const MENU: PozycjaMenu[] = [
       },
     ],
     kafel: {
-      tytul: "Strona z opieką od 300\u00a0zł/mies.",
-      opis: "Landing page od 490 zł, poprawki od 150 zł.",
+      tytul: "Strona firmowa w 2 dni za 1\u00a0050\u00a0zł",
+      opis: "Do 5 podstron, hosting w cenie, cena stała. Landing page od 490 zł.",
       href: "/strony-www",
       cta: "Zobacz ofertę",
     },
