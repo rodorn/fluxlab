@@ -56,6 +56,25 @@ export const MENU: PozycjaMenu[] = [
         ],
       },
       {
+        tytul: "Strony dla branż",
+        linki: [
+          ...(
+            [
+              ["restauracji", "Restauracja"],
+              ["firmy-budowlanej", "Firma budowlana"],
+              ["warsztatu-samochodowego", "Warsztat samochodowy"],
+              ["salonu-kosmetycznego", "Salon kosmetyczny"],
+              ["dentysty", "Dentysta"],
+              ["kancelarii", "Kancelaria"],
+            ] as const
+          ).map(([slug, nazwa]) => ({
+            ...l(`/strona-internetowa-dla-${slug}`),
+            nazwa,
+          })),
+          { href: "/strony-www#branze", nazwa: "Wszystkie branże" },
+        ],
+      },
+      {
         tytul: "Sprawdź swoją stronę",
         linki: [
           l("/audyt-strony"),
@@ -333,7 +352,8 @@ export const OPIS_MENU: Record<string, string> = {
   "/ankieta-nps": "Wynik NPS od klientów, 29 zł/mies.",
   "/rezerwacje-online": "Klienci sami wybierają termin, 39 zł/mies.",
   "/zamowienia-publiczne-bzp": "Nowe przetargi z BZP co rano, 49 zł/mies.",
-  "/czat-ai-na-strone": "Czat odpowiada klientom z Twoich informacji, 99 zł/mies.",
+  "/czat-ai-na-strone":
+    "Czat odpowiada klientom z Twoich informacji, 99 zł/mies.",
   "/kalkulator-wyceny": "Kalkulator cen na Twojej stronie, 49 zł/mies.",
   "/baner-cookies": "Lekki baner zgód z Consent Mode v2, 29 zł/mies.",
   "/widget-opinii": "Klikalne opinie z Google, Facebooka i innych, 39 zł/mies.",
@@ -390,7 +410,8 @@ export const OPIS_MENU: Record<string, string> = {
   "/slownik": "KSeF, DMARC, webhook po ludzku",
   "/czas-reakcji-na-leada": "Dlaczego liczy się 15 minut",
   "/crm-jako-system-pracy": "CRM, który zespół lubi",
-  "/strefa-wiedzy/automatyzacja-vs-zatrudnienie": "Kalkulator: automat czy etat",
+  "/strefa-wiedzy/automatyzacja-vs-zatrudnienie":
+    "Kalkulator: automat czy etat",
   "/realizacje": "Strony i wdrożenia przed i po",
   "/case-study": "Gotowe przepływy krok po kroku",
   "/jak-pracuje": "Od zapytania do wdrożenia",

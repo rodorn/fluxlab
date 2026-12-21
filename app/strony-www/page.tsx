@@ -267,7 +267,7 @@ export default function StronyWww() {
                   </div>
         </section>
 
-        <section data-poza-reklama="" className="container-wide pb-12">
+        <section id="branze" data-poza-reklama="" className="container-wide scroll-mt-24 pb-12">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="h2-sekcji">Strony dla branż</h2>
             <ul className="mt-5 flex flex-wrap justify-center gap-2">
