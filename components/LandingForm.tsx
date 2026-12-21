@@ -120,6 +120,7 @@ export default function LandingForm({
     el?.setAttribute("aria-invalid", "true");
     el?.focus();
     setErrorMsg(tekst);
+    zglosZdarzenie("form_blad_pole");
   }
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -187,12 +188,14 @@ export default function LandingForm({
         error?: string;
       } | null;
       setLoading(false);
+      zglosZdarzenie("form_blad_serwer");
       setErrorMsg(
         payload?.error ??
           "Coś poszło nie tak. Spróbuj ponownie lub napisz bezpośrednio na pawel@fluxlab.pl.",
       );
     } catch {
       setLoading(false);
+      zglosZdarzenie("form_blad_siec");
       setErrorMsg(
         "Problem z połączeniem. Spróbuj ponownie lub napisz na pawel@fluxlab.pl.",
       );
