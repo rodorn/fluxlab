@@ -203,6 +203,13 @@ export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
             <Link href="/strony-www#branze" prefetch={false} className={LINK}>
               strony dla branż
             </Link>
+            <Link
+              href="/landing-page-na-zamowienie"
+              prefetch={false}
+              className={LINK}
+            >
+              landing page od 490 zł
+            </Link>
           </p>
 
           {/* Dół stopki jak u Tesli: jedna oś, drobne pozycje w rzędzie. */}

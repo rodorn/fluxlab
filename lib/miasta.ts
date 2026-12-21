@@ -277,7 +277,7 @@ export const MIASTA: Miasto[] = [
     ],
     przyklad: "„fryzjer czechów”, „mechanik felin”",
     wstep:
-      "Robimy strony dla lubelskich firm: salonów na Czechowie, warsztatów na Felinie, gabinetów na Czubach, kawiarni na Starym Mieście. Projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz, który zbiera zapytania. Do 5 podstron w 2 dni robocze.",
+      "Fluxlab ma siedzibę w Lublinie, przy ul. Żołnierskiej. Robimy strony dla lubelskich firm: salonów na Czechowie, warsztatów na Felinie, gabinetów na Czubach, kawiarni na Starym Mieście. Projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz, który zbiera zapytania. Do 5 podstron w 2 dni robocze.",
     okolice: "Świdnik, Lubartów, Łęczna, Niemce",
     agencje: "Lubelskie agencje biorą zwykle 2,5-5 tys. zł za stronę firmową.",
     zdarzenie: "lublin_podglad",
