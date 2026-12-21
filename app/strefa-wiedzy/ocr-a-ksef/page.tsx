@@ -9,12 +9,12 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Czy OCR faktur jest potrzebny po KSeF? Dla faktur z KSeF nie, to gotowy plik XML. Zostaje przy fakturach zagranicznych i paragonach.";
+  "KSeF OCR: czy OCR faktur jest potrzebny? Dla faktur z KSeF nie, to gotowy XML. Zostaje przy fakturach zagranicznych i paragonach.";
 
 export const metadata: Metadata = {
   title: "OCR a KSeF: czy OCR faktur jest jeszcze potrzebny? | Fluxlab",
   description:
-    "Czy OCR faktur jest potrzebny po KSeF? Dla faktur z KSeF nie, to gotowy plik XML. Zostaje przy fakturach zagranicznych i paragonach.",
+    "KSeF OCR: czy OCR faktur jest potrzebny? Dla faktur z KSeF nie, to gotowy XML. Zostaje przy fakturach zagranicznych i paragonach.",
   openGraph: {
     title: "OCR a KSeF: czy OCR faktur jest jeszcze potrzebny? | Fluxlab",
     description: OPIS,

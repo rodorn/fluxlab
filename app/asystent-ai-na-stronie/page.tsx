@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
-  title: "Asystent AI dla firmy na stronę, wdrożenie od 790 zł | Fluxlab",
+  title: "Asystent AI dla firmy: wdrożenie od 790 zł | Fluxlab",
   description:
-    "Asystent AI na stronę odpowiada z Twojego cennika i regulaminu, nie tylko z listy FAQ. Wdrożenie od 790 zł, opieka 190 zł miesięcznie, audyt bota 69 zł.",
+    "Asystent AI dla firmy odpowiada z Twojego cennika i regulaminu, nie z listy FAQ. Wdrożenie od 790 zł, opieka 190 zł/mc, audyt bota 69 zł.",
   alternates: { canonical: "/asystent-ai-na-stronie" },
   openGraph: {
     title: "Asystent AI dla firmy na stronę: co robi, ile kosztuje",
