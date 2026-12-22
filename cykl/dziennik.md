@@ -15762,3 +15762,12 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** b35bd164, be9a9699; cykl/z6-gsc-zeskanowane-2026-12-22.txt. Raport „Strony” w GSC jest nieświeży (18.12): 3 z 4 adresów z listy „zeskanowana” są już w indeksie, więc status sprawdzać przez „Zbadaj adres”.
 **Dla Pawła:**
 **Zostało otwarte:** od Z9.
+
+## 2026-12-22 12:55
+**Kanał:** brak z czterech (plan ruchu Z9-Z15: konwersja, indeksacja, temat na Facebooka).
+**Co zrobione:** Z9-Z15: formularz kontaktowy zaczyna etykietę od e-maila, dwie krótsze odpowiedzi FAQ na /automatyzacja-leadow-crm, IndexNow 9 adresów, temat posta przekazany do FL_SoMe.
+**Ruch:** ostatnia doba 1543 odsłony, 690 osób (pomiar z 11:13; w tym b2b-email 888, Google 143, b2b 83, Bing 35, Facebook 35).
+**Dowód:** 5fb89f70, 4bc4f8bf, https://fluxlab.pl/kontakt, https://fluxlab.pl/automatyzacja-leadow-crm.
+**Lejek formularza 7 dni (sesje z form_start):** / 3, /strony-www 1, /n8n 1, /audyt-strony 1, /audyt-kurierski 1; wysłanych 0. Które pole dotknięto, pomiar nie zapisuje.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18 (GSC i pomiar doby, potrzebują danych z nocy).
