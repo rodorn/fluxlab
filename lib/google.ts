@@ -83,6 +83,26 @@ export async function wymienKod(kod: string) {
   };
 }
 
+export function adresTozsamosci(t: string) {
+  const p = new URLSearchParams({
+    client_id: process.env.GOOGLE_CLIENT_ID ?? "",
+    redirect_uri: REDIRECT,
+    response_type: "code",
+    prompt: "select_account",
+    scope: "openid email profile",
+    state: stan(t, "lead"),
+  });
+  return `https://accounts.google.com/o/oauth2/v2/auth?${p}`;
+}
+
+export async function tozsamoscZKodu(kod: string) {
+  const { ok, j } = await tokenPost({ grant_type: "authorization_code", code: kod, redirect_uri: REDIRECT });
+  if (!ok) throw new Error(`google token: ${j.error ?? "błąd"}`);
+  const c = JSON.parse(Buffer.from(String(j.id_token).split(".")[1], "base64url").toString());
+  if (!c.email || c.email_verified === false) throw new Error("google: e-mail niepotwierdzony");
+  return { dostawca: "google", id: String(c.sub), email: String(c.email), imie: String(c.name ?? ""), zdjecie: String(c.picture ?? "") };
+}
+
 export class OdwolanyDostep extends Error {}
 
 export async function tokenDostepu(refresh: string) {

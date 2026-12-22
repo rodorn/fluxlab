@@ -1,17 +1,32 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 
-import { ZAKRESY, odczytajStan, wymienKod, zaszyfruj } from "@/lib/google";
+import { ZAKRESY, odczytajStan, tozsamoscZKodu, wymienKod, zaszyfruj } from "@/lib/google";
+import { przetworz, zatwierdzTozsamosc } from "@/lib/leady/rdzen";
 import { oznacz } from "@/lib/automaty/zamowienia";
 import { stripe } from "@/lib/stripe";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 const wroc = (k: string) => NextResponse.redirect(`https://fluxlab.pl/polacz-google?blad=${k}`);
 
 export async function GET(req: Request) {
   const q = new URL(req.url).searchParams;
   const st = odczytajStan(q.get("state") ?? "");
+  if (st?.produkt === "lead") {
+    const wynik = (k: string) => NextResponse.redirect(`https://fluxlab.pl/leady/weryfikacja?${k}`);
+    if (q.get("error") || !q.get("code")) return wynik("blad=odmowa");
+    try {
+      const z = await zatwierdzTozsamosc(st.sesja, await tozsamoscZKodu(q.get("code")!));
+      if (!z) return wynik("blad=wygaslo");
+      after(() => przetworz(z.token, z.id));
+      return wynik("ok=1");
+    } catch (e) {
+      console.error("[lead-weryfikacja]", e instanceof Error ? e.message : e);
+      return wynik("blad=1");
+    }
+  }
   if (q.get("error") || !q.get("code") || !st) return wroc(q.get("error") === "access_denied" ? "odmowa" : "1");
   try {
     const t = await wymienKod(q.get("code")!);

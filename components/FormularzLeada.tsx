@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import BramaTozsamosci from "@/components/BramaTozsamosci";
 
 const POLE =
   "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm text-gray-900 outline-none focus:border-gray-900";
@@ -8,6 +9,7 @@ const POLE =
 export default function FormularzLeada({ token }: { token: string }) {
   const [stan, setStan] = useState<"idle" | "trwa" | "ok" | "blad">("idle");
   const [blad, setBlad] = useState("");
+  const [brama, setBrama] = useState("");
 
   async function wyslij(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -20,6 +22,11 @@ export default function FormularzLeada({ token }: { token: string }) {
         body: JSON.stringify(dane),
       });
       const d = await r.json().catch(() => ({}));
+      if (d?.weryfikacja) {
+        setBrama(d.weryfikacja);
+        setStan("idle");
+        return;
+      }
       if (!r.ok) {
         setBlad(d?.error || "Nie udało się wysłać zgłoszenia.");
         setStan("blad");
@@ -38,6 +45,8 @@ export default function FormularzLeada({ token }: { token: string }) {
         Dziękujemy, zgłoszenie dotarło. Odezwiemy się najszybciej, jak to możliwe.
       </p>
     );
+
+  if (brama) return <BramaTozsamosci adres={brama} />;
 
   return (
     <form onSubmit={wyslij} className="grid gap-3 text-gray-900">

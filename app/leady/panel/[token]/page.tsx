@@ -33,7 +33,7 @@ export default async function Page({ params }: { params: Promise<{ token: string
                 Usługa jest wyłączona, bo subskrypcja została anulowana. Zgłoszenia nie są już przyjmowane.
               </p>
             )}
-            <PanelLeadow panel={token} token={d.token} produkty={d.produkty} leady={d.leady} ankiety={d.ankiety} opinie={d.opinie} rezerwacje={d.rezerwacje} bzp={d.bzp} ustawienia={d.ustawienia} google={google} zgody={d.zgody} />
+            <PanelLeadow panel={token} token={d.token} produkty={d.produkty} leady={d.leady} ankiety={d.ankiety} opinie={d.opinie} rezerwacje={d.rezerwacje} bzp={d.bzp} ustawienia={d.ustawienia} google={google} zgody={d.zgody} blokady={d.blokady} />
           </div>
         </div>
       </main>

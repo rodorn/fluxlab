@@ -12,6 +12,8 @@ export interface LeadWiersz {
   firma: { nazwa?: string | null; adres?: string | null; krs?: string | null; branza?: string; blad?: string } | null;
   ocena: { kategoria?: string; punkty?: number; streszczenie?: string; nastepny_krok?: string } | null;
   status: string;
+  meta?: { ip: string; ua: string };
+  weryfikacja?: { dostawca: string; id: string; email: string; imie: string; zdjecie: string; powod: string };
 }
 
 export interface AnkietaWiersz {
@@ -67,7 +69,9 @@ export default function PanelLeadow({
   bzp,
   ustawienia,
  google,
-  zgody,}: {
+  zgody,
+  blokady = [],
+}: {
   panel: string;
   token: string;
   produkty: string[];
@@ -79,8 +83,10 @@ export default function PanelLeadow({
   ustawienia: Record<string, string>;
   google?: GoogleOcena | null;
   zgody?: { razem: number; wiersze: ZgodaWiersz[] } | null;
+  blokady?: string[];
 }) {
   const [ust, setUst] = useState(ustawienia);
+  const [zablok, setZablok] = useState(blokady);
   const [stan, setStan] = useState<"" | "zapis" | "ok" | "blad">("");
   const [blad, setBlad] = useState("");
   const odpowiedz = produkty.includes("lead-odpowiedz");
@@ -100,6 +106,17 @@ export default function PanelLeadow({
   const kryt = ankiety.filter((a) => a.ocena <= 6).length;
   const wynikNps = ankiety.length ? Math.round(((prom - kryt) / ankiety.length) * 100) : null;
   const adresAnkiety = `https://fluxlab.pl/ankieta/${token}`;
+
+  async function przelaczIp(l: LeadWiersz) {
+    if (!l.meta?.ip) return;
+    const wlacz = !zablok.includes(l.meta.ip);
+    const r = await fetch(`/api/lead-ustawienia/${panel}`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ blokuj_ip: l.id, wlacz }),
+    });
+    if (r.ok) setZablok((b) => (wlacz ? [...b, l.meta!.ip] : b.filter((x) => x !== l.meta!.ip)));
+  }
 
   async function zapisz(e: React.FormEvent) {
     e.preventDefault();
@@ -366,6 +383,16 @@ export default function PanelLeadow({
                   </p>
                   <p className="text-xs text-gray-500">{new Date(l.czas).toLocaleString("pl-PL", { dateStyle: "short", timeStyle: "short", timeZone: "Europe/Warsaw" })}</p>
                 </div>
+                {l.weryfikacja && (
+                  <div className="mt-2 flex items-center gap-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-200">
+                    {l.weryfikacja.zdjecie && <img src={l.weryfikacja.zdjecie} alt="" width={28} height={28} referrerPolicy="no-referrer" className="h-7 w-7 rounded-full" />}
+                    <span>
+                      <b>Zgłoszenie oznaczone przez filtr ({l.weryfikacja.powod}) + tożsamość potwierdzona</b>
+                      <br />
+                      {[l.weryfikacja.imie, l.weryfikacja.email, l.weryfikacja.dostawca === "google" ? "konto Google" : "Facebook"].filter(Boolean).join(" · ")}
+                    </span>
+                  </div>
+                )}
                 {l.ocena?.kategoria && (
                   <p className={`mt-1 font-semibold ${KOLOR[l.ocena.kategoria] ?? ""}`}>
                     Lead {l.ocena.kategoria}, {l.ocena.punkty}/10
@@ -380,6 +407,17 @@ export default function PanelLeadow({
                   <p className="mt-2 text-xs text-gray-500">
                     {[l.firma.adres, l.firma.krs && `KRS ${l.firma.krs}`, l.firma.branza].filter(Boolean).join(" · ")}
                   </p>
+                )}
+                {l.meta?.ip && (
+                  <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-gray-500">
+                    <span className="break-all">
+                      IP {l.meta.ip}
+                      {zablok.includes(l.meta.ip) && " (zablokowane)"} · {l.meta.ua}
+                    </span>
+                    <button type="button" onClick={() => przelaczIp(l)} className="rounded border border-gray-300 px-2 py-0.5 hover:border-accent dark:border-gray-700">
+                      {zablok.includes(l.meta.ip) ? "Odblokuj IP" : "Zablokuj IP"}
+                    </button>
+                  </div>
                 )}
               </li>
             ))}

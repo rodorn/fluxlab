@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import BramaTozsamosci from "@/components/BramaTozsamosci";
 import { zl, type Pozycja } from "@/lib/leady/wycena";
 
 const POLE = "w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2.5 text-sm text-gray-900 outline-none focus:border-gray-900";
@@ -9,6 +10,7 @@ export default function KalkulatorWyceny({ token, firma, pozycje, demo = false }
   const [wybrane, setWybrane] = useState<number[]>([]);
   const [stan, setStan] = useState<"" | "trwa" | "ok" | "blad">("");
   const [blad, setBlad] = useState("");
+  const [brama, setBrama] = useState("");
   const suma = wybrane.reduce((s, i) => s + pozycje[i].cena, 0);
   const opis = wybrane.map((i) => `${pozycje[i].nazwa} (${zl(pozycje[i].cena)})`).join(", ");
 
@@ -29,7 +31,10 @@ export default function KalkulatorWyceny({ token, firma, pozycje, demo = false }
       }),
     }).catch(() => null);
     const d = await r?.json().catch(() => ({}));
-    if (r?.ok) setStan("ok");
+    if (d?.weryfikacja) {
+      setBrama(d.weryfikacja);
+      setStan("");
+    } else if (r?.ok) setStan("ok");
     else {
       setBlad(d?.error || "Nie udało się wysłać. Spróbuj za chwilę.");
       setStan("blad");
@@ -42,6 +47,8 @@ export default function KalkulatorWyceny({ token, firma, pozycje, demo = false }
         Dziękujemy. Wycena na {zl(suma)} netto trafiła do firmy {firma || "naszej firmy"}, odezwiemy się najszybciej, jak to możliwe.
       </p>
     );
+
+  if (brama) return <BramaTozsamosci adres={brama} />;
 
   return (
     <form onSubmit={wyslij} className="grid gap-4 text-gray-900">

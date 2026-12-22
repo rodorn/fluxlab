@@ -7,6 +7,7 @@ import { parsujRez, dniZeSlotami, etykieta, terazWarszawa } from "@/lib/leady/re
 import { odpowiedzCzatu, type Wiadomosc } from "@/lib/leady/czat";
 import { kryteria, bladKryteriow, pobierz as bzpPobierz, dopasuj as bzpDopasuj } from "@/lib/leady/bzp";
 import { parsujWycene } from "@/lib/leady/wycena";
+import { moderuj } from "@/lib/leady/moderacja";
 import { oczysc as oczyscWidget, parsuj as parsujWidget, ocenaGoogle } from "@/lib/opinie-widget";
 import { PRODUKTY, mailKarta, mailNps, mailRezerwacjaGosc, mailRezerwacjaKlient, mailOpinia, mailDoLeada, mailPowitalny, mailPrzeprosiny, mailBzp, wyslij } from "@/lib/leady/poczta";
 
@@ -14,7 +15,14 @@ export type Klient = {
   email: string; nazwa: string; produkty: string[]; subskrypcje: Record<string, string>;
   aktywny: boolean; ustawienia: Record<string, string>; wylaczono?: string; cookiesWylaczono?: string;
 };
-export type Zgloszenie = { pola: Record<string, string>; firma: Firma | null; ocena: Ocena | null; status: string };
+export type Meta = { ip: string; ua: string };
+export type Tozsamosc = { dostawca: string; id: string; email: string; imie: string; zdjecie: string };
+export type Zgloszenie = {
+  pola: Record<string, string>; firma: Firma | null; ocena: Ocena | null; status: string;
+  meta?: Meta; weryfikacja?: Tozsamosc & { powod: string };
+};
+type Oczekujace = { pola: Record<string, string>; meta: Meta; powod: string };
+const WERYFIKACJA_MS = 2 * 3600 * 1000;
 
 const db = dane("leady");
 const LIMIT_DOBA = 100;
@@ -26,7 +34,11 @@ const RETENCJA_DNI = 365;
 const PO_REZYGNACJI_DNI = 30;
 const tajny = (n: number) => randomBytes(n).toString("base64url");
 
-export async function przyjmij(token: string, wej: Record<string, unknown>): Promise<{ kod: number; blad?: string; id?: string }> {
+export async function przyjmij(
+  token: string,
+  wej: Record<string, unknown>,
+  meta: Meta = { ip: "", ua: "" },
+): Promise<{ kod: number; blad?: string; id?: string; weryfikacja?: string }> {
   const k = await db.pobierz<Klient>("klienci", token);
   if (!k || !k.dane.aktywny) return { kod: 404, blad: "Nieznany albo wyłączony formularz." };
   if ((await db.licz("zgloszenia", { klucz: token, od: new Date().toISOString().slice(0, 10) })) >= LIMIT_DOBA)
@@ -41,8 +53,40 @@ export async function przyjmij(token: string, wej: Record<string, unknown>): Pro
   }
   if (!pola.email && !pola.telefon) return { kod: 400, blad: "Podaj e-mail albo telefon." };
   if (pola.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(pola.email)) return { kod: 400, blad: "Adres e-mail wygląda na błędny." };
-  const z: Zgloszenie = { pola, firma: null, ocena: null, status: "nowy" };
+  if (meta.ip && (await db.pobierz("blokady_ip", `${token}~${meta.ip}`))) return { kod: 202 };
+  const m = await moderuj(pola);
+  if (m.niezgodny) {
+    const t = tajny(24);
+    await db.dodaj("oczekujace", { id: t, klucz: token, dane: { pola, meta, powod: m.powod } satisfies Oczekujace });
+    return { kod: 403, blad: "Aby wysłać, potwierdź tożsamość.", weryfikacja: `https://fluxlab.pl/api/lead-weryfikacja/${t}` };
+  }
+  const z: Zgloszenie = { pola, firma: null, ocena: null, status: "nowy", meta };
   return { kod: 202, id: await db.dodaj("zgloszenia", { klucz: token, dane: z }) };
+}
+
+export async function oczekujeWeryfikacji(t: string) {
+  const o = await db.pobierz<Oczekujace>("oczekujace", t);
+  return !!o && Date.now() - Date.parse(o.utworzono) < WERYFIKACJA_MS;
+}
+
+export async function zatwierdzTozsamosc(t: string, kto: Tozsamosc): Promise<{ token: string; id: string } | null> {
+  const o = await db.pobierz<Oczekujace>("oczekujace", t);
+  if (!o || !o.klucz || Date.now() - Date.parse(o.utworzono) >= WERYFIKACJA_MS) return null;
+  const z: Zgloszenie = { pola: o.dane.pola, firma: null, ocena: null, status: "nowy", meta: o.dane.meta, weryfikacja: { ...kto, powod: o.dane.powod } };
+  const id = await db.dodaj("zgloszenia", { klucz: o.klucz, dane: z });
+  await db.usun("oczekujace", t);
+  return { token: o.klucz, id };
+}
+
+export async function blokujIp(p: string, id: string, wlacz: boolean): Promise<{ kod: number; blad?: string }> {
+  const [k] = await db.lista<Klient>("klienci", { klucz: p, limit: 1 });
+  if (!k) return { kod: 404, blad: "Nie ma takiego panelu." };
+  const z = await db.pobierz<Zgloszenie>("zgloszenia", id);
+  const ip = z?.klucz === k.id ? z.dane.meta?.ip : "";
+  if (!ip) return { kod: 400, blad: "To zgłoszenie nie ma zapisanego adresu IP." };
+  if (wlacz) await db.ustaw("blokady_ip", `${k.id}~${ip}`, { klucz: k.id, dane: { ip, zgloszenie: id } });
+  else await db.usun("blokady_ip", `${k.id}~${ip}`);
+  return { kod: 200 };
 }
 
 export async function przetworz(token: string, id: string) {
@@ -72,7 +116,7 @@ export async function przetworz(token: string, id: string) {
     }
     const nazwaFirmy = (z.firma && !z.firma.blad && z.firma.nazwa) || z.pola.firma || z.pola.imie || z.pola.email || "zgłoszenie";
     const panel = (await db.pobierz<Klient>("klienci", token))!.klucz!;
-    await wyslij({ do: k.dane.email, temat: `Nowy lead: ${nazwaFirmy}${z.ocena ? ` (${z.ocena.kategoria})` : ""}`, html: mailKarta(panel, z.pola, z.firma, z.ocena) });
+    await wyslij({ do: k.dane.email, temat: `${z.weryfikacja ? "Zgłoszenie oznaczone przez filtr, tożsamość potwierdzona" : "Nowy lead"}: ${nazwaFirmy}${z.ocena ? ` (${z.ocena.kategoria})` : ""}`, html: mailKarta(panel, z.pola, z.firma, z.ocena) });
   } catch (e) {
     console.error("przetworz", id, e);
     z.status = "błąd";
@@ -245,7 +289,8 @@ export async function panel(p: string) {
     .filter((r) => r.slot >= terazWarszawa().data);
   const bzp = (await db.lista<{ nr: string; tytul: string; org: string; miasto: string; termin: string; url: string }>("bzp", { klucz: k.id, limit: 50, kolejnosc: "desc" })).map((d) => d.dane);
   const zgody = k.dane.produkty.includes("lead-cookies") ? await zgodyCookiesPanel(p, 20) : null;
-  return { token: k.id, aktywny: k.dane.aktywny, produkty: k.dane.produkty, ustawienia: k.dane.ustawienia, leady, ankiety, opinie, rezerwacje, bzp, zgody };
+  const blokady = (await db.lista<{ ip: string }>("blokady_ip", { klucz: k.id, limit: 500 })).map((d) => d.dane.ip);
+  return { token: k.id, aktywny: k.dane.aktywny, produkty: k.dane.produkty, ustawienia: k.dane.ustawienia, leady, ankiety, opinie, rezerwacje, bzp, zgody, blokady };
 }
 
 export async function zapiszUstawienia(p: string, wej: Record<string, unknown>): Promise<{ kod: number; blad?: string }> {
@@ -397,6 +442,7 @@ export async function sprzatanie() {
       }
       if (d.cookiesWylaczono && !d.produkty.includes("lead-cookies") && teraz - Date.parse(d.cookiesWylaczono) > PO_REZYGNACJI_DNI * 86400000) {
         await db.usunKlucz(k.id, "zgody_cookies");
+      await db.usunKlucz(k.id, "blokady_ip");
         await db.ustaw("klienci", k.id, { klucz: k.klucz ?? undefined, dane: { ...d, cookiesWylaczono: undefined } });
         raport.push(`${d.email}: usunięto archiwum zgód cookies po rezygnacji`);
       }
@@ -417,6 +463,7 @@ export async function sprzatanie() {
   await db.usunPrzed("zgloszenia", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
   await db.usunPrzed("rezerwacje", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());
   await db.usunPrzed("czat", new Date(teraz - 30 * 86400000).toISOString());
+  await db.usunPrzed("oczekujace", new Date(teraz - 86400000).toISOString());
   await db.usunPrzed("zgody_cookies", new Date(teraz - 3 * 365 * 86400000).toISOString());
   await db.usunPrzed("bzp", new Date(teraz - 60 * 86400000).toISOString());
   await db.usunPrzed("opinie", new Date(teraz - RETENCJA_DNI * 86400000).toISOString());

@@ -19,8 +19,13 @@ export async function POST(req: Request, ctx: { params: Promise<{ token: string 
   const ct = req.headers.get("content-type") ?? "";
   const wej = ct.includes("json") ? await req.json().catch(() => null) : Object.fromEntries(await req.formData().catch(() => new FormData()));
   if (!wej || typeof wej !== "object") return NextResponse.json({ error: "Nieprawidłowe dane." }, { status: 400, headers: CORS });
-  const w = await przyjmij(token, wej as Record<string, unknown>);
+  const meta = {
+    ip: req.headers.get("x-forwarded-for")?.split(",")[0].trim().slice(0, 64) ?? "",
+    ua: (req.headers.get("user-agent") ?? "").slice(0, 300),
+  };
+  const w = await przyjmij(token, wej as Record<string, unknown>, meta);
+  if (w.weryfikacja) return NextResponse.json({ error: `${w.blad} Zaloguj się: ${w.weryfikacja}`, weryfikacja: w.weryfikacja }, { status: w.kod, headers: CORS });
   if (w.blad) return NextResponse.json({ error: w.blad }, { status: w.kod, headers: CORS });
-  after(() => przetworz(token, w.id!));
+  if (w.id) after(() => przetworz(token, w.id!));
   return NextResponse.json({ ok: true }, { status: 202, headers: CORS });
 }
