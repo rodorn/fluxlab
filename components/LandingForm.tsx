@@ -280,7 +280,7 @@ export default function LandingForm({
 
         <div>
           <label htmlFor={`${formId}-kontakt`} className={etykietaClass}>
-            Telefon albo e-mail <span aria-hidden="true">*</span>
+            E-mail albo telefon <span aria-hidden="true">*</span>
           </label>
           <input
             id={`${formId}-kontakt`}
@@ -290,7 +290,7 @@ export default function LandingForm({
             autoComplete="email"
             required
             maxLength={120}
-            placeholder="np. 600 100 200 albo jan@firma.pl"
+            placeholder="np. jan@firma.pl albo 600 100 200"
             className={inputClass}
           />
         </div>
