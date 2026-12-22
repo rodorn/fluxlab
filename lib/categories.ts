@@ -584,6 +584,12 @@ export const categories: Category[] = [
       "Filmy FluxLab w formie artykułów: KSeF 2027, e-Doręczenia, automatyzacja obsługi, statystyki ofert, CRM i lejek ważony dla pośrednika. Film i pełny tekst na jednej stronie.",
     articles: [
       {
+        href: "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat",
+        title: "WordPress w 2027: rachunek na 5 lat",
+        description:
+          "WordPress, kreator, strona w kodzie czy wizytówka z AI? Liczymy koszt strony na 5 lat na przykładzie gabinetu i pokazujemy, kiedy która droga wygrywa.",
+      },
+      {
         href: "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",
         title: "Zabezpieczenie firmy: 6 ruchów",
         description:

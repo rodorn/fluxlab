@@ -1,0 +1,171 @@
+{
+  "slug": "wordpress-w-2027-koszt-strony-na-5-lat",
+  "tytulStrony": "WordPress w 2027: koszt strony na 5 lat, 6 ruchów",
+  "h1": "WordPress w 2027: martwy czy najlepszy wybór na lata? Rachunek strony na 5 lat",
+  "tytulKrotki": "WordPress w 2027: rachunek na 5 lat",
+  "opis": "WordPress, kreator, strona w kodzie czy wizytówka z AI? Liczymy koszt strony na 5 lat na przykładzie gabinetu i pokazujemy, kiedy która droga wygrywa.",
+  "lead": "Słyszysz, że WordPress jest martwy, a działa na nim ponad 37% stron świata. Na przykładzie gabinetu fizjoterapii liczymy koszt strony na pięć lat w czterech wariantach: WordPress, kreator, strona pisana w kodzie i wizytówka zrobiona z pomocą sztucznej inteligencji. Jeśli masz już stronę na WordPressie, zacznij od [skanu wtyczek](/skan-wtyczek-wordpress), bo to one są najczęstszą furtką.",
+  "youtubeId": "dAB8mvUIzTY",
+  "dlugosc": 622,
+  "opublikowano": "2026-12-22T11:00:00+01:00",
+  "sekcje": [
+    {
+      "h2": "Anna i strona na pięć lat",
+      "od": 29,
+      "akapity": [
+        "Anna prowadzi gabinet fizjoterapii: dwie osoby, osiem podstron, formularz rejestracji i blog. Chce mieć stronę przez pięć lat, a budżet na start ma skromny. Anna i kwoty są wymyślone, rachunek działa naprawdę. Ceny sprawdź u dostawców.",
+        "Ma cztery drogi i jedno pytanie: co opłaci się przez pięć lat. Ma też trzy wymagania, do których wracamy w każdym ruchu: edycja, stabilność i bezpieczeństwo."
+      ],
+      "lista": [
+        "Recepcjonistka sama zmienia godziny otwarcia.",
+        "Pacjenci zapisują się przez formularz.",
+        "Strona działa spokojnie, gdy Anna jest na urlopie."
+      ]
+    },
+    {
+      "h2": "Ruch 1: policz pięć lat zamiast jednego roku",
+      "od": 77,
+      "akapity": [
+        "Cena wdrożenia to dopiero początek. Dochodzą hosting, domena, wtyczki, opieka i odświeżenie wyglądu. Ludzie porównują oferty z pierwszego roku, a potem dziwią się rachunkom w trzecim.",
+        "Pierwszy rok to 8 340 zł, każdy kolejny około 2 340 zł. Razem z odświeżeniem wyglądu pięć lat wychodzi 19 700 zł, czyli niecałe 4 tys. zł rocznie. Z tą liczbą porównujemy resztę dróg."
+      ],
+      "tabela": {
+        "naglowki": ["WordPress u Anny", "Kwota"],
+        "wiersze": [
+          ["Wdrożenie u freelancera (3 tygodnie)", "6 000 zł"],
+          ["Hosting", "ok. 40 zł/mies."],
+          ["Domena", "60 zł/rok"],
+          ["Płatne wtyczki (formularze, kopie)", "600 zł/rok"],
+          ["Opieka: aktualizacje, kopie, pilnowanie", "100 zł/mies."],
+          ["Odświeżenie wyglądu w 3. roku", "2 000 zł"],
+          ["Razem przez 5 lat", "19 700 zł"]
+        ]
+      }
+    },
+    {
+      "h2": "Ruch 2: WordPress na lata, bo stabilny, edytowalny i Twój",
+      "od": 140,
+      "akapity": [
+        "Stabilność: WordPress działa od 2003 roku i według W3Techs stoi na ponad 37% wszystkich stron. Rdzeń dostaje trzy duże wydania rocznie. Wersja 7.2 wyszła 8 grudnia, a na 2027 zaproponowano kwiecień, lipiec i listopad. Ten rytm można wpisać w kalendarz. Uczciwie: strona to rdzeń, motyw i wtyczki, a jedna zapomniana wtyczka psuje całość, więc stabilność wymaga uwagi raz w miesiącu.",
+        "Edycja: recepcjonistka zmienia godziny otwarcia sama, w dwie minuty. Na stronie pisanej w kodzie ta sama zmiana to osobne zlecenie.",
+        "Własność: WordPress ma otwartą licencję GPL, treści i baza leżą na Twoim koncie hostingowym. Gdy wykonawca odejdzie, kolejny otworzy ten sam panel. Na lata to największa przewaga."
+      ]
+    },
+    {
+      "h2": "Ruch 3: zamknij trzy furtki",
+      "od": 220,
+      "akapity": [
+        "Raport Patchstack za 2025 rok: 11 300 nowych luk w ekosystemie WordPressa. 91% dotyczyło wtyczek, 9% motywów, a w samym rdzeniu zgłoszono sześć luk, wszystkie o niskim priorytecie. Ataki na nową lukę ruszają w ciągu godzin. Ryzyko siedzi w dodatkach, które sam dokładasz, więc wysoka cena wtyczki to jeszcze mało: liczy się aktywny autor i świeża aktualizacja."
+      ],
+      "lista": [
+        "Wtyczki: każdą kolejną waż. Anna zostaje przy sześciu, każda z aktywnym autorem i świeżym wydaniem. Niepotrzebne kasuje, bo skasowana wtyczka przestaje być furtką.",
+        "Aktualizacje: wydanie bezpieczeństwa z 18 listopada naprawiało kilka luk i zalecano je od razu. Włącz aktualizacje w tle i pilnuj PHP w wersji 8.3 lub nowszej.",
+        "Kopie zapasowe: kopia liczy się dopiero, gdy ją odtworzysz. Anna raz na kwartał odtwarza stronę na próbnym adresie, to godzina pracy. Kopię trzymaj poza serwerem strony."
+      ],
+      "linki": [
+        {
+          "tekst": "Skan wtyczek WordPress",
+          "href": "/skan-wtyczek-wordpress"
+        },
+        { "tekst": "Kopia zapasowa WordPressa", "href": "/kopia-wordpressa" }
+      ]
+    },
+    {
+      "h2": "Ruch 4: kiedy kreator albo strona pisana w kodzie",
+      "od": 319,
+      "akapity": [
+        "Kreator wygrywa, gdy strona ma żyć rok, budżet jest mały, a opiekuna technicznego trudno znaleźć. U Anny: wdrożenie 1 500 zł, abonament 90 zł miesięcznie, formularz rejestracji 40 zł miesięcznie, domena 60 zł rocznie. Przez pięć lat 9 600 zł. Ale kreator to dzierżawa: strona działa, dopóki płacisz i dopóki platforma trzyma ofertę. Przed zakupem sprawdź eksport treści. Anna dolicza 3 000 zł na ewentualną przeprowadzkę.",
+        "Strona pisana w kodzie wygrywa szybkością i swobodą funkcji, ma też mało miejsc do ataku. Tekst zmienia jednak tylko programista, a kolejny wykonawca musi najpierw przeczytać kod. Przykładowa wycena: 12 000 zł i sześć tygodni, hosting 240 zł rocznie, dziesięć zmian rocznie po 150 zł. W pięć lat około 21 000 zł."
+      ]
+    },
+    {
+      "h2": "Ruch 5: wizytówkę zrób z pomocą sztucznej inteligencji",
+      "od": 399,
+      "akapity": [
+        "Dajesz opis, dostajesz gotową stronę w kilka godzin. Dla jednej strony z kontaktem i ofertą to świetne rozwiązanie: narzędzie, domena i hosting kosztują około 2 000 zł przez pięć lat.",
+        "Droga kończy się przy ośmiu podstronach i formularzu, który zapisuje dane pacjentów. Wtedy dochodzą aktualizacje bibliotek, zabezpieczenie formularza i ochrona danych, a każda zmiana godzin wraca do osoby, która rozumie wygenerowany kod. Uczciwy podział: wizytówka jednostronicowa to AI albo kreator, serwis z podstronami i formularzami na lata to WordPress. Możesz zacząć od wizytówki i przejść dalej, gdy firma urośnie. Treści trzymaj w osobnym dokumencie."
+      ]
+    },
+    {
+      "h2": "Ruch 6: zostań właścicielem swojej strony",
+      "od": 464,
+      "akapity": [
+        "Wykonawca, który zna stronę najlepiej, może zmienić pracę. Dlatego Anna przejmuje konto domeny, konto hostingu i konto administratora, a do tego jedną stronę dokumentacji: gdzie leży strona, kto ma hasła, co robić przy awarii. To godzina pracy na początku i kwadrans co kwartał. Wykonawca trzymający wszystko u siebie to Twoje ryzyko."
+      ],
+      "lista": [
+        "Domena i hosting na Twoją firmę. Wykonawca dostaje dostęp, własność zostaje u Ciebie.",
+        "Spis wtyczek z wersjami i datami licencji.",
+        "Kopia zapasowa na dysku, do którego masz dostęp Ty."
+      ],
+      "linki": [
+        {
+          "tekst": "Sprawdź, do kogo należy Twoja domena",
+          "href": "/wlasnosc-domeny"
+        }
+      ]
+    },
+    {
+      "h2": "Rachunek Anny na 5 lat i decyzja",
+      "od": 521,
+      "akapity": [
+        "Z pełnych serwisów najtańszy jest kreator, dopóki Anna zostaje na platformie. Anna wybiera jednak WordPressa, bo chce strony na pięć lat i dłużej, chce sama edytować treści i chce, żeby kolejny wykonawca otworzył ten sam panel. Płaci za to 7 do 10 tys. zł więcej niż za kreator: to cena własności i swobody. Gdyby strona miała żyć rok, wzięłaby kreator; przy jednej wizytówce AI; przy dowolnych funkcjach stronę w kodzie.",
+        "Zacznij od jednej rzeczy: zapisz, ile Twoja strona kosztuje w pięć lat. Jutro rano, w pięć minut, wypisz wtyczki na swojej stronie i datę ostatniej aktualizacji każdej. Stan na 21.12.2026, plany wydań mogą się zmienić."
+      ],
+      "tabela": {
+        "naglowki": ["Droga", "Koszt w 5 lat", "Kiedy wygrywa"],
+        "wiersze": [
+          [
+            "Strona pisana w kodzie",
+            "ok. 21 000 zł",
+            "dowolne funkcje, szybkość"
+          ],
+          ["WordPress", "19 700 zł", "serwis na lata, własna edycja"],
+          [
+            "Kreator",
+            "9 600 zł (12 600 zł z przeprowadzką)",
+            "strona na rok, mały budżet"
+          ],
+          ["Wizytówka z AI", "ok. 2 000 zł", "jedna strona z kontaktem"]
+        ]
+      },
+      "linki": [
+        {
+          "tekst": "Ile kosztuje strona internetowa",
+          "href": "/ile-kosztuje-strona-internetowa"
+        },
+        {
+          "tekst": "WordPress, Wix czy Next.js dla małej firmy",
+          "href": "/strefa-wiedzy/strona-dla-malej-firmy-wordpress-wix-czy-nextjs"
+        },
+        {
+          "tekst": "Naprawa strony na WordPressie",
+          "href": "/naprawa-wordpress"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Czy WordPress w 2027 to nadal dobry wybór?",
+      "a": "Tak, dla serwisu z kilkoma podstronami, formularzem i własną edycją treści na lata. Rdzeń jest stabilny i dostaje trzy duże wydania rocznie, a ryzyko leży głównie we wtyczkach."
+    },
+    {
+      "q": "Ile kosztuje strona na WordPressie przez 5 lat?",
+      "a": "W przykładzie gabinetu z ośmioma podstronami 19 700 zł: wdrożenie 6 000 zł, hosting, domena, płatne wtyczki, opieka 100 zł miesięcznie i odświeżenie wyglądu w trzecim roku."
+    },
+    {
+      "q": "Czy WordPress jest bezpieczny?",
+      "a": "Rdzeń tak: w 2025 roku zgłoszono w nim sześć luk o niskim priorytecie. 91% luk dotyczy wtyczek, więc trzymaj ich mało, aktualizuj od razu i regularnie odtwarzaj kopię."
+    },
+    {
+      "q": "Kiedy lepszy jest kreator stron niż WordPress?",
+      "a": "Gdy strona ma żyć około roku, budżet jest mały i nie masz opiekuna technicznego. Pamiętaj, że kreator to dzierżawa: przy zmianie platformy stronę często budujesz od nowa."
+    }
+  ],
+  "cta": {
+    "naglowek": "Sprawdź, czy wtyczki na Twojej stronie nie są furtką",
+    "opis": "Skan wtyczek WordPress pokazuje ich wersje, nowsze wydania i dodatki porzucone przez autorów.",
+    "etykieta": "Skanuj wtyczki",
+    "href": "/skan-wtyczek-wordpress"
+  }
+}

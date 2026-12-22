@@ -2078,6 +2078,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Formy opodatkowania JDG, składka zdrowotna, mały ZUS Plus i VAT, porównania i kalkulacje na 2026 rok."
   },
   {
+    "url": "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat",
+    "tytul": "WordPress w 2027: koszt strony na 5 lat, 6 ruchów",
+    "opis": "WordPress, kreator, strona w kodzie czy wizytówka z AI? Liczymy koszt strony na 5 lat na przykładzie gabinetu i pokazujemy, kiedy która droga wygrywa."
+  },
+  {
     "url": "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",
     "tytul": "Jak zabezpieczyć firmę przed włamaniem: 6 ruchów",
     "opis": "Przejęta poczta, podmieniony numer konta, okup za dane. Sześć tanich ruchów na jeden weekend, od największego efektu. Dane CERT Polska za 2025."
