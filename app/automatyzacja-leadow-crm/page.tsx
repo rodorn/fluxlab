@@ -174,7 +174,7 @@ export default function AutomatyzacjaLeadowCRM() {
                   eventName="cta_click_landing_audit"
                   className="btn-primary"
                 >
-                  Diagnoza 0 zł, pierwszy krok od 900 zł w 5 dni
+                  Sprawdź, gdzie gubisz leady: diagnoza 0 zł
                 </TrackedCTA>
               </div>
               <FormularzKrotki formId="krotki_leadow" />

@@ -1,0 +1,6 @@
+Z4 CTA, `ruchy --dni 7`, 22.12 ok. 07:00 (943 wizyt z zapisem ruchów). Strony: odsłony / mediana s / bez kliknięcia / kliknięcia w ofertę / doszło do 50% strony
+/strefa-wiedzy/biala-lista-vat-nowe-api | 139 | 384 | 71 | ok. 3 | 28% (treści nie ruszamy)
+/narzedzia | 48 | 31 | 39 | ok. 1 | 15%
+/automatyzacja-leadow-crm | 27 | 35 | 18 | 0 w przycisk hero | 11% (same komputery, 0 telefonów: część może być botami)
+Wejście do Z5: /automatyzacja-leadow-crm.
+Stan „przed” (7 dni): 27 odsłon, przycisk hero „Diagnoza 0 zł, pierwszy krok od 900 zł w 5 dni” 0 w 8 najczęstszych kliknięciach; najczęściej etapy DrogaLeada (Follow-up 7, Pierwszy kontakt 6, Przypisanie handlowca 4).
