@@ -33,7 +33,7 @@ export default function Page() {
       breadcrumb="Audyt kurierski"
       eyebrow="Koszty wysyłki"
       h1="Prawie połowa ceny bazowej to dopłata, której nikt nie sprawdza"
-      lead="Dopłata paliwowa dochodzi do 45% ceny bazowej i zmienia się co dwa tygodnie. Przy kilkuset paczkach nikt nie sprawdza każdej linii faktury, więc robimy to za Ciebie."
+      lead="Dopłatę paliwową sprawdzisz, dzieląc ją przez cenę bazową przesyłki: procent ma być równy stawce przewoźnika z dnia nadania dla tego progu wagi. Jedną pozycję sprawdzisz za darmo."
       ctaLabel="Zamawiam audyt faktur"
       ctaNote="Pierwsza faktura sprawdzona za darmo"
       powiazane={[
