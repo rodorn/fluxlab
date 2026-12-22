@@ -15744,3 +15744,13 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** commity d1ea9380 i 45af2533, https://fluxlab.pl/strefa-wiedzy/e-doreczenia-w-firmie, https://fluxlab.pl/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem, https://fluxlab.pl/automatyzacja-leadow-crm; IndexNow 2 z 3.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z1 (Bing po resecie limitu), Z6-Z18. spojnosc.mjs zgłasza 1626 rozjazdów w repo, nieprzejrzane w tym przebiegu; lokalny build niemożliwy, sprawdzone na produkcji.
+
+<!-- WYSLANO 2026-12-22 07:06 -->
+
+## 2026-12-22 09:07
+**Kanał:** brak z czterech (plan ruchu Z1: zgłoszenia w Bing).
+**Co zrobione:** 30 adresów (artykuł KSeF, strony zmienione od 20.12, bez miast) ustawionych do wysłania w Bing 23.12 o 00:10; dziś limit 0, bo 100 adresów poszło o 01:03.
+**Ruch:** ostatnia doba 1693 odsłony, 767 osób; b2b-email 991 (głównie otwarcia maili), google 143, b2b 99, bing 44, facebook 22. Formularze 7 dni: 6 rozpoczętych, 0 wysłanych.
+**Dowód:** cykl/bing-z1-2026-12-22.txt, timer użytkownika fluxlab-bing-z1.timer (NEXT 23.12 00:10); próba 09:02: „Quota left 0”.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z6 od 12:40 i dalsze; wynik Bing sprawdzić po 00:10 (`journalctl --user -u fluxlab-bing-z1`).
