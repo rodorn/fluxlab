@@ -210,6 +210,33 @@ export default function PolitykaPrywatnosci() {
                           , w tym z wymogami Limited Use.
                         </p>
                       </section>
+                      <section
+                        id="logowanie-formularz"
+                        className="scroll-mt-24"
+                      >
+                        <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+                          Logowanie przez Google lub Facebook w formularzach
+                        </h2>
+                        <p>
+                          Przy każdym zgłoszeniu z formularza zapisujemy adres
+                          IP i nazwę przeglądarki, żeby blokować nadużycia.
+                          Zgłoszenie z wulgaryzmami, groźbami albo spamem
+                          zostanie wysłane dopiero po zalogowaniu przez Google
+                          lub Facebook. Wtedy zapisujemy imię, adres e-mail,
+                          identyfikator konta i zdjęcie profilowe, wyłącznie
+                          jako potwierdzenie tożsamości nadawcy dla firmy, do
+                          której trafia zgłoszenie. Nie publikujemy niczego na
+                          koncie i nie używamy tych danych do reklam.
+                        </p>
+                        <p className="mt-2">
+                          Usunięcie danych: napisz na kontakt@fluxlab.com.pl z
+                          adresu, którym się logowałeś, albo podaj identyfikator
+                          konta. Usuniemy zgłoszenie i dane logowania w ciągu 30
+                          dni i potwierdzimy to mailem. Dostęp aplikacji cofasz
+                          też sam w ustawieniach konta Google lub Facebooka
+                          (Aplikacje i witryny).
+                        </p>
+                      </section>
 
                       {/* 3 */}
                       <section>
@@ -284,10 +311,9 @@ export default function PolitykaPrywatnosci() {
                           zgody skrypt Meta nie jest wczytywany.
                           {CLARITY_ID &&
                             " Microsoft Clarity ładuje się również wyłącznie po kliknięciu „Akceptuj”: zapisuje przebieg wizyty (kliknięcia, przewijanie, ruch kursora) i mapy cieplne, z ukrytą treścią wpisywaną w pola formularzy, żeby poprawiać czytelność Serwisu. Nie działa w panelu klienta."}{" "}
-                          Wybór można
-                          zmienić, czyszcząc dane strony w przeglądarce. Poza
-                          tym pliki cookie służą wyłącznie prawidłowemu
-                          działaniu Serwisu (pliki techniczne).
+                          Wybór można zmienić, czyszcząc dane strony w
+                          przeglądarce. Poza tym pliki cookie służą wyłącznie
+                          prawidłowemu działaniu Serwisu (pliki techniczne).
                         </p>
                       </section>
 
@@ -320,7 +346,9 @@ export default function PolitykaPrywatnosci() {
                           </li>
                           {CLARITY_ID && (
                             <li>
-                              <strong>Microsoft Ireland Operations Limited</strong>{" "}
+                              <strong>
+                                Microsoft Ireland Operations Limited
+                              </strong>{" "}
                               – Microsoft Clarity, wyłącznie po zgodzie w oknie
                               cookie (§4).
                             </li>
