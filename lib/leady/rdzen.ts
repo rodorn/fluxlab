@@ -33,6 +33,7 @@ const ZNACZNIK = "przyjete_lead";
 const RETENCJA_DNI = 365;
 const PO_REZYGNACJI_DNI = 30;
 const tajny = (n: number) => randomBytes(n).toString("base64url");
+const idBlokady = (token: string, ip: string) => `${token}_${ip.replace(/[^A-Za-z0-9.]/g, "-")}`;
 
 export async function przyjmij(
   token: string,
@@ -53,7 +54,7 @@ export async function przyjmij(
   }
   if (!pola.email && !pola.telefon) return { kod: 400, blad: "Podaj e-mail albo telefon." };
   if (pola.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(pola.email)) return { kod: 400, blad: "Adres e-mail wygląda na błędny." };
-  if (meta.ip && (await db.pobierz("blokady_ip", `${token}~${meta.ip}`))) return { kod: 202 };
+  if (meta.ip && (await db.pobierz("blokady_ip", idBlokady(token, meta.ip)))) return { kod: 202 };
   const m = await moderuj(pola);
   if (m.niezgodny) {
     const t = tajny(24);
@@ -84,8 +85,8 @@ export async function blokujIp(p: string, id: string, wlacz: boolean): Promise<{
   const z = await db.pobierz<Zgloszenie>("zgloszenia", id);
   const ip = z?.klucz === k.id ? z.dane.meta?.ip : "";
   if (!ip) return { kod: 400, blad: "To zgłoszenie nie ma zapisanego adresu IP." };
-  if (wlacz) await db.ustaw("blokady_ip", `${k.id}~${ip}`, { klucz: k.id, dane: { ip, zgloszenie: id } });
-  else await db.usun("blokady_ip", `${k.id}~${ip}`);
+  if (wlacz) await db.ustaw("blokady_ip", idBlokady(k.id, ip), { klucz: k.id, dane: { ip, zgloszenie: id } });
+  else await db.usun("blokady_ip", idBlokady(k.id, ip));
   return { kod: 200 };
 }
 
