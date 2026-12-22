@@ -1,8 +1,8 @@
 const PEWNE = [
   /k+u+r+w/,
   /ch+u+j|\bh+u+j/,
-  /p+i+e+r+d+o+l/,
-  /\bj+e+b|[aeiouyz](?<!\b(?:mo|two|swo))j+e+b/,
+  /p+i+e+r+d+[oa]+l/,
+  /\bj+e+b|[adeiouyz](?<!\b(?:mo|two|swo))j+e+b/,
   /p+i+z+d/,
   /\bc+w+e+l/,
   /s+k+u+r+w/,
