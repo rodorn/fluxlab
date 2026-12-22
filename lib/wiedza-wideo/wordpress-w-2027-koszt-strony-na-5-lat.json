@@ -5,8 +5,8 @@
   "tytulKrotki": "WordPress w 2027: czy warto?",
   "opis": "Czy WordPress jest stabilny, bezpieczny i łatwy w edycji? Sprawdzamy na liczbach i liczymy pięć dróg do strony gabinetu na 5 lat, od kreatora po kod z AI.",
   "lead": "Na LinkedInie czytasz, że WordPress jest stabilny, bezpieczny i łatwy w edycji. Sprawdzamy te trzy obietnice na liczbach, a potem liczymy pięć dróg do strony gabinetu fizjoterapii na pięć lat: WordPress, kreator, kod z panelem treści, kod z asystentem AI i wizytówkę od AI. Jeśli masz już stronę na WordPressie, zacznij od [skanu wtyczek](/skan-wtyczek-wordpress), bo to one są najczęstszą furtką.",
-  "youtubeId": "xPsBME_Chkg",
-  "dlugosc": 645,
+  "youtubeId": "2PRe9y67GLA",
+  "dlugosc": 654,
   "opublikowano": "2026-12-22T16:34:00+01:00",
   "sekcje": [
     {
@@ -68,7 +68,7 @@
         "Liczymy start, hosting, domenę, narzędzia i opiekę. To ceny przykładowe, rząd wielkości, więc sprawdź je u dostawców. Nowy wygląd, funkcje i Twój czas zostają poza rachunkiem. Opiekę WordPressa bierzemy z cenników, około 2 500 zł rocznie; dla kodu zakładamy 6 godzin po 200 zł, czyli 1 200 zł, dolny koniec rynkowych cen.",
         "WordPress: dojrzały panel, tysiące dodatków i łatwo o wykonawcę, ale wtyczki wymagają ciągłego łatania. Start 6 000 zł i trzy tygodnie, potem około 3 700 zł rocznie. Pilnując sama, Anna zeszłaby do 11 700 zł, ale wtedy w sobotę pilną łatkę wgrywa ona.",
         "Kreator, na przykład Wix: prosty panel, łatki załatwia platforma, ale mniej swobody i abonament na zawsze. Start 1 500 zł i tydzień. Wszystkie trzy warunki Anny spełnione. Kreator to wynajem: przy wyprowadzce zwykle budujesz od nowa, a z nową budową wychodzi 13 000 zł, z droższym planem 16 500 zł.",
-        "Kod z panelem treści: szybka strona i wygodna edycja, ale nowe funkcje robi programista. Start 12 000 zł i sześć tygodni, panel i hosting w darmowym planie od zera. W tym przykładzie o prawie jedną piątą taniej niż WordPress; z płatnym hostingiem prawie 26 000 zł. Kod z asystentem AI: zmiany w minuty, zamawiane zwykłym zdaniem, ale ktoś musi rozumieć kod i sprawdzać asystenta. Ma sens, gdy zmian jest dużo, a kod ma opiekuna. Wizytówka od AI jest bardzo tania, ale to jedna strona i za mały zakres na warunki Anny."
+        "Kod z panelem treści: szybka strona i wygodna edycja, ale nowe funkcje robi programista. Start 12 000 zł i sześć tygodni, panel i hosting w darmowym planie od zera. W tym przykładzie o prawie jedną piątą taniej niż WordPress; z płatnym hostingiem prawie 26 000 zł. Kod z asystentem AI: zmiany w minuty, zamawiane zwykłym zdaniem, ale ktoś musi rozumieć kod i sprawdzać asystenta. Z asystentem programista buduje szybciej: start 6 000 zł i trzy tygodnie, asystent około 1 200 zł rocznie, hosting 0 zł, bo darmowe plany Cloudflare Pages i Netlify obejmują firmy. Razem 19 900 zł, a 13 800 zł, gdy firma i tak płaci za asystenta. Ma sens, gdy zmian jest dużo, a kod ma opiekuna. Nasza strona działa właśnie tak; za hosting płacimy, bo u naszego dostawcy darmowy plan nie obejmuje firm. Wizytówka od AI jest bardzo tania, ale to jedna strona i za mały zakres na warunki Anny."
       ],
       "tabela": {
         "naglowki": ["Droga", "Start", "5 lat", "Warunki Anny"],
@@ -88,8 +88,8 @@
           ],
           [
             "Kod + asystent AI",
-            "12 000 zł",
-            "25 900 zł",
+            "6 000 zł",
+            "19 900 zł",
             "tak, ktoś sprawdza zmiany"
           ],
           ["Wizytówka od AI", "400 zł", "1 900 zł", "za mały zakres"]
@@ -98,7 +98,7 @@
     },
     {
       "h2": "Kiedy WordPress dalej wygrywa",
-      "od": 511,
+      "od": 520,
       "akapity": [
         "Sklep na WooCommerce wygrywa przy nietypowych zasadach i wielu połączeniach z innymi programami; mały, prosty sklep postawisz też na gotowej platformie. Podobnie z kursami: gotowa wtyczka daje lekcje w kilka dni. Gdyby Anna sprzedawała kursy ćwiczeń, rachunek mógłby się odwrócić. WordPress wygrywa też, gdy wielu redaktorów publikuje codziennie i zna już jego panel, a wykonawcę łatwo znaleźć w swoim mieście."
       ],
@@ -117,9 +117,9 @@
     },
     {
       "h2": "Werdykt dla Anny: kreator",
-      "od": 559,
+      "od": 568,
       "akapity": [
-        "W zaokrągleniu: kreator 7 tys. zł, kod z panelem 20 tys., WordPress z opieką 24,5 tys., kod z asystentem 26 tys. Dla Anny wybieramy kreator: recepcjonistka zmienia godziny, formularz działa, łatki robi platforma. Cena za to: Anna wynajmuje, zamiast posiadać.",
+        "W zaokrągleniu: kreator 7 tys. zł, kod z panelem i kod z asystentem po 20 tys., WordPress z opieką 24,5 tys., najwięcej. Dla Anny wybieramy kreator: recepcjonistka zmienia godziny, formularz działa, łatki robi platforma. Cena za to: Anna wynajmuje, zamiast posiadać.",
         "Jeśli strona ma być Twoja na własność, w tym przykładzie taniej wychodzi kod z panelem. Gdy opieka nad kodem przekroczy około 2 100 zł rocznie, wygrywa WordPress, więc poproś o obie wyceny. Przy każdej drodze kup domenę na swoją firmę i trzymaj hasła u siebie: wykonawca dostaje dostęp, a własność zostaje u Ciebie.",
         "Nasz wniosek: WordPress nadal jest największy, ale w 2026 roku stracił udział. W 2027 wybieraj go z konkretnego powodu: własne dodatki, sklep, kursy albo redakcja. Sama moda to za mało. Stan na 22.12.2026, ceny i darmowe progi potrafią się zmienić."
       ],
