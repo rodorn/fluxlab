@@ -15811,3 +15811,25 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** IndexNow: Yandex i Naver przyjęły 2 adresy, wspólny punkt 403.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18; Z1 wyśle timer fluxlab-bing-z1 o 00:10. Zdarzenia pole_*/wpis_* z 30 h: jeszcze żadnych (są tylko 2 form_start, /n8n i /, sprzed wdrożenia pomiaru), odczyt za 2-3 dni.
+
+## 2026-12-23 00:55
+**Kanał:** brak nowego, pomiar i indeksacja (Z16-Z18).
+**Co zrobione:** ocena GSC zmian dnia (utrzymać, dane kończą się 20.12, czyli przed zmianami), IndexNow dla 4 adresów po 19:40, zamknięcie doby; ponowne zgłoszenie 30 adresów do Bing ustawione na 01:15, bo o 00:10 limit był jeszcze 0.
+**Ruch (pomiar-kanalow.py, 00:47, ludzie):**
+
+| kanał | 24 h | 7 dni |
+|---|---|---|
+| razem sesje (22.12 06:15: 98 / 648) | 70 | 566 |
+| bez odsyłacza | 39 | 328 |
+| Google | 13 | 103 |
+| b2b | 5 | 48 |
+| Facebook (wszystkie domeny) | 1 | 44 |
+| Bing | 4 | 19 |
+| DuckDuckGo | 0 | 5 |
+| ChatGPT | 0 | 3 |
+| google-ads | 0 | 8 |
+
+Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
+**Dowód:** 4 adresy 200 z canonical, IndexNow 2/3; timer fluxlab-bing-z1b (23.12 01:15).
+**Dla Pawła:** nic.
+**Zostało otwarte:** wynik Bing: `journalctl --user -u fluxlab-bing-z1b`, liczba „Quota left” do dziennika (Z1). Propozycja na plan 23.12: GSC dla zmian z 22.12 ocenić dopiero, gdy dane obejmą co najmniej 23-29.12.
