@@ -15803,3 +15803,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** fa6cfa9a, Vercel success, /kontakt 200; lokalnie 6 fraz z „mojeb/twojeb/dwoje” przechodzi, 10 z 11 wulgarnych odrzucone („odjeb się” przechodziło też przed zmianą).
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18 (23.12, od 02:40); odczyt pole_*/wpis_* za 2-3 dni. Zgłoszenia 82 i 115 bez odpowiedzi mailowej, alarm do Pawła poszedł wcześniej.
+
+## 2026-12-22 22:45
+**Kanał:** brak z czterech (indeksacja po wieczornych zmianach).
+**Co zrobione:** /polityka-prywatnosci i artykuł o WordPressie 2027 (zmiany po 19:40) zgłoszone przez IndexNow; Z16-Z18 czekają na dane z nocy 23.12, więc zostają otwarte.
+**Ruch:** ostatnia doba 880 odsłon, 320 osób (-38% wobec średniej, z otwarciami maili): b2b-email 339, Google 156, b2b 46, Bing 45, Facebook 42; YouTube 3 sesje.
+**Dowód:** IndexNow: Yandex i Naver przyjęły 2 adresy, wspólny punkt 403.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18; Z1 wyśle timer fluxlab-bing-z1 o 00:10. Zdarzenia pole_*/wpis_* z 30 h: jeszcze żadnych (są tylko 2 form_start, /n8n i /, sprzed wdrożenia pomiaru), odczyt za 2-3 dni.
