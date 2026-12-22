@@ -294,6 +294,26 @@ Ceny energii na jutro, godzina po godzinie, na https://fluxlab.pl/ceny-energii-j
 - [Dobór samochodu](https://fluxlab.pl/dobor-samochodu): segment, nadwozie, napęd i moc dopasowane do realnych potrzeb.
 - [Ceny energii na jutro](https://fluxlab.pl/ceny-energii-jutro): najtańsze i najdroższe cztery godziny oraz godziny z ceną ujemną, z danych PSE.
 - [Pełna lista](https://fluxlab.pl/narzedzia)
+- [Czy sklep internetowy musi mieć kasę fiskalną? Test 2026](https://fluxlab.pl/narzedzia/czy-sklep-musi-miec-kase-fiskalna): Sprawdź, czy Twój sklep internetowy potrzebuje kasy fiskalnej: płatność online, pobranie, odbiór osobisty, limit 20 000 zł i towary bez zwolnienia.
+- [Etat, B2B czy outsourcing: kalkulator kosztu 2026](https://fluxlab.pl/narzedzia/etat-b2b-outsourcing): Porównaj roczny koszt programisty na etacie, B2B i outsourcingu: składki ZUS pracodawcy 2026, urlop, rekrutacja, sprzęt i wdrożenie.
+- [Generator dokumentów: umowy, NDA, checklisty](https://fluxlab.pl/narzedzia/generator-dokumentow): Wypełnij pola, a obok powstaje gotowy wzór umowy, NDA lub pełnomocnictwa.
+- [Generator nazwy firmy z wolną domeną .pl](https://fluxlab.pl/narzedzia/generator-nazwy-firmy): Wpisz, czym się zajmujesz, a dostaniesz nazwy firmy z podglądem logo i od razu sprawdzoną domeną .pl.
+- [Generator polityki prywatności RODO za darmo, ze skanem strony](https://fluxlab.pl/narzedzia/generator-polityki-prywatnosci): Wpisz adres strony: wykryjemy Analytics, Piksel Meta, czat i płatności i ułożymy politykę prywatności RODO z cookies, podstawami prawnymi i okresami.
+- [Generator promptu dla chatbota firmowego za darmo](https://fluxlab.pl/narzedzia/generator-promptu-chatbota): Wpisz dane firmy, a dostaniesz gotowy prompt systemowy dla czatu AI: rola, zasady, eskalacja, odmowy, RODO i przykłady.
+- [Kalkulator marży sklepu internetowego: zysk, narzut, ROAS](https://fluxlab.pl/narzedzia/kalkulator-marzy-sklepu-internetowego): Policz marżę i zysk na zamówieniu w sklepie internetowym po VAT, prowizji Allegro, wysyłce, zwrotach i reklamie.
+- [Kalkulator odsetek handlowych 2026 z notą](https://fluxlab.pl/narzedzia/kalkulator-odsetek-handlowych): Kalkulator odsetek za opóźnienie w transakcjach handlowych: kilka faktur naraz, stopy NBP z każdego półrocza, rekompensata 40/70/100 EUR i nota odsetkowa.
+- [Kalkulator PIT 2026 i 2027: JDG i etat, na rękę](https://fluxlab.pl/narzedzia/kalkulator-pit): PIT na 2026 i 2027 dla JDG (skala, liniowy, ryczałt) i etatu: zaliczki, zeznanie roczne, wspólne rozliczenie, kwota na rękę.
+- [Kalkulator progu darmowej dostawy: od ilu złotych?](https://fluxlab.pl/narzedzia/kalkulator-progu-darmowej-dostawy): Policz, od jakiej kwoty dać darmową dostawę w sklepie internetowym.
+- [Koszt obsługi zamówienia w sklepie: kalkulator](https://fluxlab.pl/narzedzia/koszt-obslugi-zamowienia): Policz, ile kosztuje obsługa jednego zamówienia w sklepie online: praca, opakowanie, płatność, kurier i zwroty, a potem ile oszczędza automatyzacja kroków.
+- [Koszt ręcznej pracy i zwrot z automatyzacji](https://fluxlab.pl/narzedzia/koszt-recznej-pracy): Policz, ile rocznie kosztuje ręczna praca, ile da automatyzacja, jaki będzie ROI i po ilu miesiącach zwróci się wdrożenie.
+- [Koszt założenia działalności gospodarczej 2027: kalkulator](https://fluxlab.pl/narzedzia/koszt-zalozenia-dzialalnosci): Ile kosztuje założenie firmy w 2027: wpis do CEIDG albo KRS, ZUS z ulgą na start, księgowa, KSeF, kasa, strona i domena.
+- [Koszty prowadzenia JDG 2027: kalkulator na 5 lat](https://fluxlab.pl/narzedzia/koszty-prowadzenia-jdg): Ile kosztuje prowadzenie jednoosobowej działalności w 2027: ZUS od ulgi na start po duży ZUS, zdrowotna, podatek i koszty, miesiąc po miesiącu przez 5 lat.
+- [Mapa procesów: co zautomatyzować najpierw](https://fluxlab.pl/narzedzia/mapa-procesow): Dodaj procesy firmy, a narzędzie oceni opłacalność i łatwość wdrożenia, ułoży je na macierzy i poda kolejność oraz oszczędność w godzinach i złotych.
+- [Narzędzia integratora: cron, JWT, JSON, HMAC](https://fluxlab.pl/narzedzia/narzedzia-integratora): Wyjaśnij wyrażenie cron, odczytaj token JWT, sprawdź JSON i podpis HMAC SHA-256 webhooka.
+- [Planer MVP: zakres, koszt i harmonogram za darmo](https://fluxlab.pl/narzedzia/planer-mvp): Wpisz funkcje z wartością i dniami, oznacz Must, Should, Could, Won't, a planer wyliczy zakres MVP w budżecie, harmonogram, widełki kosztu i ryzyka.
+- [Skala, liniowy czy ryczałt? Porównanie 2026 i 2027](https://fluxlab.pl/narzedzia/porownanie-form-opodatkowania): Porównaj skalę, liniowy i ryczałt obok siebie, rok 2026 i 2027: ZUS, zdrowotna, podatek i kwota na rękę.
+- [Porównywarka ofert IT: ukryte koszty i luki](https://fluxlab.pl/narzedzia/porownywarka-ofert-it): Wpisz lub wklej 2 do 4 ofert na system, stronę lub aplikację.
+- [Wyszukiwarka PKD 2025: kody PKD po opisie i starym kodzie](https://fluxlab.pl/narzedzia/wyszukiwarka-pkd): Wpisz, czym się zajmujesz, albo stary kod PKD 2007.
 
 ## Usługi z ceną podaną na stronie
 
@@ -311,6 +331,27 @@ Ceny energii na jutro, godzina po godzinie, na https://fluxlab.pl/ceny-energii-j
 - [ImportRadar](https://fluxlab.pl/import-radar): które auta z Niemiec opłaca się sprowadzić, marża netto po akcyzie i wszystkich kosztach. Analiza za darmo.
 - [Opieka nad wizytówką Google](https://fluxlab.pl/profil-firmy-google): uporządkowany Profil Firmy w Google, post co tydzień, odpowiedzi na opinie i miesięczny pomiar telefonów z Map. 349 zł netto miesięcznie, sprawdzenie obecnego wpisu 0 zł.
 - [Benchmarking konkurencji](https://fluxlab.pl/benchmarking-konkurencji): cykliczny raport o cenach, nowych usługach, social mediach, szybkości stron i opiniach Google konkurentów. Co miesiąc 39 zł, co tydzień 49 zł, codziennie 69 zł netto miesięcznie.
+- [Adresy do e-Doręczeń z listy firm, za darmo](https://fluxlab.pl/adresy-do-edoreczen): Wklej listę NIP, dostaniesz plik z adresami do e-Doręczeń wpisanymi do KRS.
+- [Darmowy audyt sklepu internetowego, raport w 3 minuty](https://fluxlab.pl/audyt-sklepu): Wpisz adres sklepu: rozpoznamy platformę, zmierzymy stronę główną, kategorię i produkt na telefonie, sprawdzimy cache, obrazy, schema produktu, koszyk, regulamin i płatności.
+- [Ceny mieszkań od deweloperów, mediana za m²](https://fluxlab.pl/ceny-mieszkan-deweloperzy): Mediany cen ofertowych mieszkań z jawnych danych deweloperów, miasto po mieście, z liczbą ofert, deweloperów i datą danych.
+- [Demo FluxCRM dla pośrednika kredytowego](https://fluxlab.pl/crm-dla-posrednikow-kredytowych): Demo FluxCRM dla pośrednika kredytowego: sprawa od zapytania do uruchomienia, orientacyjna zdolność, dokumenty z brakami, wnioski do banków i prowizje.
+- [Czarne listy spamowe: sprawdź domenę za darmo](https://fluxlab.pl/czarne-listy): Sprawdź, czy domena albo serwer poczty firmy są na listach spamowych.
+- [Czy domena jest wolna? Sprawdź .pl, .com.pl, .eu i .com naraz](https://fluxlab.pl/czy-domena-jest-wolna): Wpisz nazwę i zobacz od razu, które końcówki są wolne.
+- [FluxLab w skrócie: oferta, ceny i dane firmy](https://fluxlab.pl/dla-zespolu): Dla szefa, księgowości i działu zakupów: co robimy, ile kosztuje, jak wygląda współpraca, co gdy coś pójdzie nie tak, dane firmy.
+- [e-Doręczenia dla dużych firm: konektor pism](https://fluxlab.pl/e-doreczenia-dla-firm): Tysiące pism z adresu do e-Doręczeń nie muszą być klikane osobno.
+- [Ile kosztuje sklep internetowy w 2026? Kalkulator 3 lat](https://fluxlab.pl/ile-kosztuje-sklep-internetowy): Ile kosztuje sklep internetowy: abonament, WooCommerce u freelancera 8 000-20 000 zł, agencja od 20 000 zł.
+- [Ile kosztuje strona internetowa w 2026? Kalkulator](https://fluxlab.pl/ile-kosztuje-strona-internetowa): Ile kosztuje strona internetowa: freelancer 2 500-6 000 zł, agencja 6 000-14 000 zł za 5 podstron.
+- [Darmowe kody QR z licznikiem skanów](https://fluxlab.pl/kody-qr): Kod QR na ulotkę albo auto, który liczy skany.
+- [Landing page na zamówienie od 490 zł netto, gotowy w 2 dni](https://fluxlab.pl/landing-page-na-zamowienie): Projektowanie i tworzenie landing page dla firmy: projekt pod telefon, formularz podpięty do CRM, hosting w cenie.
+- [Naprawa WordPress: błąd krytyczny, biały ekran](https://fluxlab.pl/naprawa-wordpress): „W witrynie wystąpił błąd krytyczny” albo biały ekran?
+- [Opisy produktów do sklepu z pliku CSV, za darmo](https://fluxlab.pl/opisy-produktow-z-csv): Wgraj plik z nazwami i cechami produktów, a dostaniesz ten sam plik z opisem krótkim, długim i metatagami.
+- [Kalkulator PV z magazynem na stronie firmy OZE](https://fluxlab.pl/oze): Klient liczy instalację z magazynem energii na stronie firmy OZE, a firma dostaje gotowe zapytanie.
+- [Przebudowa strony internetowej za 1 050 zł netto w 2 dni](https://fluxlab.pl/przebudowa-strony-internetowej): Przebudowa starej strony firmy: nowy projekt pod telefon, przeniesione treści i przekierowania 301 bez utraty pozycji w Google. 1 050 zł netto, cena stała.
+- [Strona internetowa w 2 dni za 1 050 zł netto](https://fluxlab.pl/strona-internetowa-w-2-dni): Strona firmowa do 5 podstron gotowa w 2 dni robocze: projekt pod telefon, teksty, formularz i hosting w cenie. 1 050 zł netto, cena stała.
+- [Strona internetowa z galerią zdjęć, szybka na telefonie](https://fluxlab.pl/strona-internetowa-z-galeria-zdjec): Wybierz swoje zdjęcia i zobacz galerię na telefonie oraz ile ważą po zmniejszeniu.
+- [Strona one page dla firmy od 490 zł netto, w 2 dni](https://fluxlab.pl/strona-one-page): Jedna strona z menu, które przewija do sekcji: usługi, cennik, opinie, kontakt z mapą.
+- [9 sygnałów, że czas na automatyzację](https://fluxlab.pl/sygnaly-automatyzacji): Dziewięć pytań o ręczną pracę w firmie.
+- [Tania strona internetowa za 1 050 zł netto, bez szablonu](https://fluxlab.pl/tania-strona-internetowa): Strona firmowa do 5 podstron w 2 dni: projekt pod telefon, teksty, formularz, hosting w cenie wdrożenia. 1 050 zł netto bez ukrytych kosztów.
 
 ## Wszystkie produkty z ceną netto i adresem zakupu
 
