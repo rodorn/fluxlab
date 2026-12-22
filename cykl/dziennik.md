@@ -15736,3 +15736,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Plan:** 18 zadań (Z1-Z18). Outreach wstrzymany (0/73). Artykułu z kalendarza nie ma, bo poszedł 21.12.
 **Trzy najważniejsze na dziś:** Z1 (Bing i GSC: zgłoszenia po limicie dnia), Z2-Z3 (GSC, title i description 2 stron na poz. 4-15), Z4-Z5 (CTA na stronie, którą czytają, a nie klikają).
 **Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy (https://biuro.fluxlab.pl/decyzje/). Rekomendacja: nie; 0 odpowiedzi na 73 maile, godziny dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.
+
+## 2026-12-22 06:52
+**Kanał:** brak z czterech (plan ruchu Z1-Z5: wyszukiwarka i konwersja).
+**Co zrobione:** nowe title i description dwóch stron z niskim CTR (e-Doręczenia dla firm, Allegro API) i konkretny tekst przycisku na /automatyzacja-leadow-crm; zgłoszenia Bing (Z1) zablokowane limitem dnia.
+**Ruch:** ostatnia doba 1774 odsłony, 804 osoby; b2b-email 1066 (głównie otwarcia maili), google 173, b2b 98, bing 39, m.facebook 20.
+**Dowód:** commity d1ea9380 i 45af2533, https://fluxlab.pl/strefa-wiedzy/e-doreczenia-w-firmie, https://fluxlab.pl/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem, https://fluxlab.pl/automatyzacja-leadow-crm; IndexNow 2 z 3.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z1 (Bing po resecie limitu), Z6-Z18. spojnosc.mjs zgłasza 1626 rozjazdów w repo, nieprzejrzane w tym przebiegu; lokalny build niemożliwy, sprawdzone na produkcji.
