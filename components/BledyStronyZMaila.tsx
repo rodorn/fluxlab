@@ -57,6 +57,10 @@ async function sprawdz(domena: string): Promise<string[]> {
   }
 }
 
+const JEDNOLITEROWE = /(^|[\s(„])([aiouwzAIOUWZ]|\d+)[ ](?=\S)/g;
+const twarde = (t: string) =>
+  t.replace(JEDNOLITEROWE, "$1$2\u00a0").replace(JEDNOLITEROWE, "$1$2\u00a0");
+
 export default async function BledyStronyZMaila({
   domena,
   kody,
@@ -75,7 +79,7 @@ export default async function BledyStronyZMaila({
       </p>
       <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
         {lista.slice(0, 4).map((k) => (
-          <li key={k}>{OPISY[k]}</li>
+          <li key={k}>{twarde(OPISY[k])}</li>
         ))}
       </ul>
     </div>
