@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -104,7 +105,7 @@ const pricingPrinciples = [
   {
     title: "Stała cena za projekt",
     description:
-      "Nie rozliczamy się za godziny. Po audycie dostajesz jedną kwotę za całość.",
+      <>Nie rozliczamy się <Link href="/strefa-wiedzy/rozliczanie-godzin-programistow" className="text-accent hover:underline">za godziny</Link>. Po audycie dostajesz jedną kwotę za całość.</>,
   },
   {
     title: "Useme, potem faktura",
@@ -147,7 +148,7 @@ const DLA_KOGO = [
       "firma ma od kilku do kilkudziesięciu osób i ktoś codziennie przepisuje dane między systemami",
       "masz jeden konkretny proces do naprawy i chcesz znać cenę i termin przed startem",
       "używasz gotowych narzędzi (CRM, program księgowy, KSeF, arkusze) i chcesz, żeby wymieniały dane same",
-      "chcesz, żeby kod, dostępy i dokumentacja zostały u ciebie po zakończeniu",
+      <>chcesz, żeby <Link href="/strefa-wiedzy/prawa-autorskie-do-kodu" className="text-accent hover:underline">kod</Link>, <Link href="/strefa-wiedzy/onboarding-zewnetrznego-programisty" className="text-accent hover:underline">dostępy</Link> i dokumentacja zostały u ciebie po zakończeniu</>,
     ],
   },
   {
@@ -321,15 +322,15 @@ export default function JakPracuje() {
                           >
                             <h3 className="font-semibold text-gray-900 dark:text-white">{kol.tytul}</h3>
                             <ul className="mt-4 space-y-3">
-                              {kol.punkty.map((pkt) => (
-                                <li key={pkt} className="flex gap-2.5 text-sm text-gray-600 dark:text-gray-400">
+                              {kol.punkty.map((pkt, i) => (
+                                <li key={i} className="flex gap-2.5 text-sm text-gray-600 dark:text-gray-400">
                                   <span
                                     aria-hidden="true"
                                     className={`mt-0.5 shrink-0 font-semibold ${kol.tak ? "text-accent" : "text-gray-400"}`}
                                   >
                                     {kol.tak ? "✓" : "×"}
                                   </span>
-                                  {pkt}
+                                  <span>{pkt}</span>
                                 </li>
                               ))}
                             </ul>

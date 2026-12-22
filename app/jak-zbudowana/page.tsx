@@ -69,6 +69,10 @@ export default function JakZbudowana() {
             Zobacz też{" "}
             <a href="/zmiany" className="underline underline-offset-2 hover:text-accent">
               dziennik zmian
+            </a>{" "}
+            i jak pilnujemy{" "}
+            <a href="/strefa-wiedzy/panel-do-sesji-ai" className="underline underline-offset-2 hover:text-accent">
+              kilkunastu sesji AI naraz
             </a>
             .
           </p>
