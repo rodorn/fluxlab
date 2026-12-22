@@ -15779,3 +15779,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** ca7382c6, 1cf1a3e0, https://fluxlab.pl/llms.txt sprawdzony na produkcji; IndexNow 2 z 3.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18 planu (terminy z planu: 23.12 02:40, 03:40, 05:40, dane z nocy). Strefy wiedzy w llms.txt nadal tylko częściowo (indeks /strefa-wiedzy jest podlinkowany).
+
+## 2026-12-22 16:55
+**Kanał:** brak nowego, usuwanie przeszkody (formularz kontaktowy).
+**Co zrobione:** pomiar zapisuje, które pole formularza kontaktowego dostaje fokus (pole_<nazwa>) i wpis (wpis_<nazwa>), bez treści; w 7 dni sesje dochodziły do form_start, a wysłanych 0 i nie było widać, gdzie odpadają.
+**Ruch:** ostatnia doba ok. 1120 odsłon (odczyt 15:00, z otwarciami maili); ludzie wg pomiaru 11:13: Google 143, b2b 83, Bing 35, Facebook 35.
+**Dowód:** 7e581c4e, Vercel success, kod w paczce produkcyjnej, /kontakt na telefonie bez błędów konsoli.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18 (23.12, dane z nocy). Za 2-3 dni odczytać zdarzenia pole_*/wpis_* z ruch.sqlite i skrócić formularz tam, gdzie odpadają.
