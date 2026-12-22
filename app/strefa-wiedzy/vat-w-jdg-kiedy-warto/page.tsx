@@ -202,7 +202,7 @@ export default function VatWJdgArticle() {
                         VAT i PIT to osobne decyzje. Czynny VAT połączysz z
                         ryczałtem, liniowym i skalą. Ryczałtowiec nie odlicza
                         kosztów w PIT, ale VAT od zakupów odlicza. Więcej w
-                        artykule
+                        artykule{" "}
                         <Link
                           href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026"
                           className="text-accent hover:underline"

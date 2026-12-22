@@ -100,7 +100,7 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Sprawdź, czym program loguje się do KSeF. Obowiązujące
                 rozporządzenie wskazuje koniec ważności tokenów na 31 grudnia
-                2026, więc przygotuj 
+                2026, więc przygotuj{" "}
                 <Link
                   href="/strefa-wiedzy/certyfikat-ksef"
                   className="text-accent hover:underline"
@@ -115,7 +115,7 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Program wysyła faktury w imieniu firmy, więc ktoś musi nadać mu
                 uprawnienia w KSeF. Sprawdź, kto je ma i czy lista osób jest
-                aktualna, szczególnie po 
+                aktualna, szczególnie po{" "}
                 <Link
                   href="/strefa-wiedzy/faktury-z-ksef-po-zmianie-biura"
                   className="text-accent hover:underline"
@@ -129,14 +129,14 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
               <h2 className="mb-4 h2-sekcji">4. Rodzaje dokumentów</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Od 1 stycznia nie ma już wyjątku na rzadkie faktury. Sprawdź, czy
-                program obsłuży to, co wystawiasz: korekty, faktury 
+                program obsłuży to, co wystawiasz: korekty, faktury{" "}
                 <Link
                   href="/strefa-wiedzy/faktura-zaliczkowa-ksef"
                   className="text-accent hover:underline"
                 >
                   zaliczkowe
                 </Link>{" "}
-                i 
+                i{" "}
                 <Link
                   href="/strefa-wiedzy/zalacznik-do-faktury-ksef"
                   className="text-accent hover:underline"
@@ -149,7 +149,7 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
             <section>
               <h2 className="mb-4 h2-sekcji">5. Numer KSeF i UPO przy fakturze</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Program powinien zapisać przy każdej fakturze numer KSeF i 
+                Program powinien zapisać przy każdej fakturze numer KSeF i{" "}
                 <Link
                   href="/strefa-wiedzy/upo-w-ksef"
                   className="text-accent hover:underline"
