@@ -84,6 +84,22 @@ export default function PomiarFormularzy() {
     document.addEventListener("keydown", naKlawisz, true);
     document.addEventListener("input", naWpis, true);
     document.addEventListener("focusin", naFokus);
+    // Które pole formularza kontaktowego ktoś dotknął i w którym coś wpisał.
+    // Tylko nazwa pola, nigdy treść; każde raz.
+    const pola = new Set<string>();
+    const naPole = (e: Event) => {
+      if (!e.isTrusted) return;
+      const p = pole(e) as HTMLInputElement | null;
+      const form = p?.closest("form");
+      const nazwa = p?.name || p?.type;
+      if (!form || !kontaktowy(form) || !nazwa || nazwa === "website") return;
+      const zdarzenie = `${e.type === "input" ? "wpis" : "pole"}_${nazwa}`;
+      if (pola.has(zdarzenie)) return;
+      pola.add(zdarzenie);
+      zglosZdarzenie(zdarzenie.slice(0, 40));
+    };
+    document.addEventListener("focusin", naPole);
+    document.addEventListener("input", naPole, true);
     const naKlik = (e: MouseEvent) => {
       const a = (e.target as HTMLElement | null)?.closest?.("a");
       const href = a?.getAttribute("href") ?? "";
@@ -103,6 +119,8 @@ export default function PomiarFormularzy() {
     document.addEventListener("click", naKlik, true);
     document.addEventListener("click", naCta, true);
     return () => {
+      document.removeEventListener("focusin", naPole);
+      document.removeEventListener("input", naPole, true);
       document.removeEventListener("focusin", naFokus);
       document.removeEventListener("pointerdown", naDotyk, true);
       document.removeEventListener("pointerup", naPuszczenie, true);
