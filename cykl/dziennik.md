@@ -15787,3 +15787,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** 7e581c4e, Vercel success, kod w paczce produkcyjnej, /kontakt na telefonie bez błędów konsoli.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18 (23.12, dane z nocy). Za 2-3 dni odczytać zdarzenia pole_*/wpis_* z ruch.sqlite i skrócić formularz tam, gdzie odpadają.
+
+## 2026-12-22 18:46
+**Kanał:** widoczność w asystentach AI.
+**Co zrobione:** do llms.txt dopisane 33 poradniki ze strefy wiedzy (wszystkie z mapy witryny), których asystenci tam nie widzieli; Z16-Z18 czekają na dane z nocy 23.12.
+**Ruch:** ostatnia doba 954 odsłony, 380 osób (-33% wobec średniej, z otwarciami maili): b2b-email 415, Google 140, b2b 48, Bing 45, Facebook 33; YouTube 5 sesji, LinkedIn 2 w 7 dni.
+**Dowód:** 4b18593c, Vercel success, https://fluxlab.pl/llms.txt z sekcją „Pozostałe poradniki”; IndexNow Yandex i Naver przyjęły. Lokalny build nadal pada (dowiązanie node_modules), zmiana tylko w pliku tekstowym.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18 planu; odczyt pole_*/wpis_* za 2-3 dni.
