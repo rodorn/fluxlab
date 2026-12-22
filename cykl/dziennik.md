@@ -15754,3 +15754,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** cykl/bing-z1-2026-12-22.txt, timer użytkownika fluxlab-bing-z1.timer (NEXT 23.12 00:10); próba 09:02: „Quota left 0”.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z6 od 12:40 i dalsze; wynik Bing sprawdzić po 00:10 (`journalctl --user -u fluxlab-bing-z1`).
+
+## 2026-12-22 11:13
+**Kanał:** 2 (widoczność w Google i asystentach AI).
+**Co zrobione:** Z6-Z8: 4 linki do niezindeksowanych artykułów z /jak-pracuje i /jak-zbudowana, prośba o indeksację panel-do-sesji-ai, hasła „Certyfikat KSeF” i „Proforma” w słowniku.
+**Ruch:** ostatnia doba 1543 odsłony, 690 osób (w tym b2b-email 888, Google 143, b2b 83, Bing 35, Facebook 35).
+**Dowód:** b35bd164, be9a9699; cykl/z6-gsc-zeskanowane-2026-12-22.txt. Raport „Strony” w GSC jest nieświeży (18.12): 3 z 4 adresów z listy „zeskanowana” są już w indeksie, więc status sprawdzać przez „Zbadaj adres”.
+**Dla Pawła:**
+**Zostało otwarte:** od Z9.
