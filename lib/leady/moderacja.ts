@@ -2,7 +2,7 @@ const PEWNE = [
   /k+u+r+w/,
   /ch+u+j|\bh+u+j/,
   /p+i+e+r+d+o+l/,
-  /\bj+e+b|[aeiouyz]j+e+b|z+a+j+e+b|w+y+j+e+b|o+j+e+b|p+r+z+e+j+e+b/,
+  /\bj+e+b|[aeiouyz](?<!\b(?:mo|two|swo))j+e+b/,
   /p+i+z+d/,
   /\bc+w+e+l/,
   /s+k+u+r+w/,
