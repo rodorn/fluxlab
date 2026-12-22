@@ -79,12 +79,12 @@ const faq = [
   {
     question: "Jak zautomatyzować obsługę leadów w CRM?",
     answer:
-      "Lead z formularza, maila albo telefonu trafia sam do CRM, automat przypisuje go handlowcowi i zakłada zadanie z terminem follow-upu. Zacznij od listy czynności, które handlowcy robią ręcznie każdego dnia: przepisywanie leadów, statusy, przypomnienia, uzupełnianie pól. Pierwsze dwa, trzy scenariusze to zwykle tworzenie leada, przypisanie do osoby, przypomnienie o follow-upie i kontrola obowiązkowych pól.",
+      "Lead z formularza, maila albo telefonu trafia sam do CRM, do handlowca, z zadaniem i terminem follow-upu. Zacznij od tego, co handlowcy przepisują i pilnują ręcznie każdego dnia.",
   },
   {
     question: "Jak AI ocenia leady w CRM?",
     answer:
-      "AI czyta zapytanie i nadaje mu ocenę, a handlowiec dostaje gotowe zadanie. Działa to dobrze tylko na danych bez duplikatów i braków, dlatego najpierw porządkujemy pola i źródła. Niepewne sprawy trafiają do człowieka, nie do automatu.",
+      "AI czyta zapytanie, ocenia je i zakłada handlowcowi zadanie, a niepewne sprawy trafiają do człowieka. Najpierw porządkujemy pola i duplikaty, bo bez tego ocena zawodzi.",
   },
 ];
 
