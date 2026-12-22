@@ -15771,3 +15771,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Lejek formularza 7 dni (sesje z form_start):** / 3, /strony-www 1, /n8n 1, /audyt-strony 1, /audyt-kurierski 1; wysłanych 0. Które pole dotknięto, pomiar nie zapisuje.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18 (GSC i pomiar doby, potrzebują danych z nocy).
+
+## 2026-12-22 15:00
+**Kanał:** 2 (widoczność w asystentach AI).
+**Co zrobione:** llms.txt dostał 41 brakujących stron (20 narzędzi i 21 usług, m.in. cenniki strony i sklepu, e-Doręczenia, naprawa WordPressa) i stracił 6 produktów, które przekierowywały gdzie indziej.
+**Ruch:** ostatnia doba 1120 odsłon, 502 osoby (-22% wobec średniej; raport liczy też otwarcia maili, źródła ludzi wg pomiaru z 11:13: Google 143, b2b 83, Bing 35, Facebook 35).
+**Dowód:** ca7382c6, 1cf1a3e0, https://fluxlab.pl/llms.txt sprawdzony na produkcji; IndexNow 2 z 3.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18 planu (terminy z planu: 23.12 02:40, 03:40, 05:40, dane z nocy). Strefy wiedzy w llms.txt nadal tylko częściowo (indeks /strefa-wiedzy jest podlinkowany).
