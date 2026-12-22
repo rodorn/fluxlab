@@ -4565,7 +4565,11 @@ export default function KreatorStrony({
           type="text"
           value={nazwa}
           maxLength={40}
-          autoComplete="organization"
+          autoComplete="off"
+          data-bwignore="true"
+          data-1p-ignore="true"
+          data-lpignore="true"
+          data-form-type="other"
           onChange={(e) => zmienNazwe(e.target.value)}
           onFocus={(e) => {
             stopDemo();

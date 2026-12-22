@@ -351,7 +351,11 @@ export default function StronaJdg() {
         <input
           aria-label="NIP albo nazwa firmy"
           type="text"
-          autoComplete="organization"
+          autoComplete="off"
+          data-bwignore="true"
+          data-1p-ignore="true"
+          data-lpignore="true"
+          data-form-type="other"
           required
           value={wpis}
           onChange={(e) => setWpis(e.target.value)}
