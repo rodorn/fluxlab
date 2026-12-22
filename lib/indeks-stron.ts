@@ -2079,8 +2079,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat",
-    "tytul": "WordPress w 2027: koszt strony na 5 lat, 6 ruchów",
-    "opis": "WordPress, kreator, strona w kodzie czy wizytówka z AI? Liczymy koszt strony na 5 lat na przykładzie gabinetu i pokazujemy, kiedy która droga wygrywa."
+    "tytul": "WordPress w 2027: czy warto? 3 obietnice i rachunek na 5 lat",
+    "opis": "Czy WordPress jest stabilny, bezpieczny i łatwy w edycji? Sprawdzamy na liczbach i liczymy pięć dróg do strony gabinetu na 5 lat, od kreatora po kod z AI."
   },
   {
     "url": "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",

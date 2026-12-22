@@ -585,9 +585,9 @@ export const categories: Category[] = [
     articles: [
       {
         href: "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat",
-        title: "WordPress w 2027: rachunek na 5 lat",
+        title: "WordPress w 2027: czy warto?",
         description:
-          "WordPress, kreator, strona w kodzie czy wizytówka z AI? Liczymy koszt strony na 5 lat na przykładzie gabinetu i pokazujemy, kiedy która droga wygrywa.",
+          "Czy WordPress jest stabilny, bezpieczny i łatwy w edycji? Sprawdzamy na liczbach i liczymy pięć dróg do strony gabinetu na 5 lat, od kreatora po kod z AI.",
       },
       {
         href: "/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem",

@@ -462,7 +462,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy", "Strefa wiedzy"),
           s("/slownik", "Słownik pojęć"),
           s("/materialy", "Materiały do pobrania"),
-          s("/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat", "Wideo: WordPress w 2027, rachunek strony na 5 lat"),
+          s("/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat", "Wideo: WordPress w 2027, czy warto? Rachunek na 5 lat"),
           s("/strefa-wiedzy/jak-zabezpieczyc-firme-przed-wlamaniem", "Wideo: Zabezpieczenie firmy przed włamaniem, 6 ruchów"),
           s("/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow", "Wideo: Forma opodatkowania 2027, 6 ruchów"),
           s("/strefa-wiedzy/ksef-2027-w-malej-firmie", "Wideo: KSeF w małej firmie od 2027"),
