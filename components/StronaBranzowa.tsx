@@ -49,7 +49,9 @@ for (const z of SLOWA.values())
 
 const pokrewne = (slug: string) => {
   const moje = SLOWA.get(slug)!;
-  return STRONY_BRANZOWE.filter((x) => x.slug !== slug && x.slug !== "malej-firmy")
+  return STRONY_BRANZOWE.filter(
+    (x) => x.slug !== slug && x.slug !== "malej-firmy",
+  )
     .map((x) => {
       let w = 0;
       for (const s of SLOWA.get(x.slug)!)
@@ -203,6 +205,15 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
               </p>
             </Link>
           </div>
+          <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+            Prowadzisz jednoosobową działalność?{" "}
+            <Link
+              href="/strona-internetowa-dla-jednoosobowej-dzialalnosci"
+              className="font-semibold text-accent underline-offset-2 hover:underline"
+            >
+              Policz, ile strona kosztuje Cię po VAT, PIT i składce
+            </Link>
+          </p>
 
           <h2 className="h2-sekcji mt-14">Jak to wygląda</h2>
           <ol className="mt-6 grid gap-5 md:grid-cols-3">
