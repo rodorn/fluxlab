@@ -15795,3 +15795,11 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** 4b18593c, Vercel success, https://fluxlab.pl/llms.txt z sekcją „Pozostałe poradniki”; IndexNow Yandex i Naver przyjęły. Lokalny build nadal pada (dowiązanie node_modules), zmiana tylko w pliku tekstowym.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z16-Z18 planu; odczyt pole_*/wpis_* za 2-3 dni.
+
+## 2026-12-22 20:48
+**Kanał:** brak z czterech, usuwanie przeszkody (formularz leadów).
+**Co zrobione:** filtr wulgaryzmów z 20:36 odrzucał bez oceny AI każdy tekst z „mojebiuro.pl”, „mojebistro”, „twojebezpieczenstwo” i żądał logowania Google; wzorzec poprawiony, wulgaryzmy w próbie dalej łapane.
+**Ruch:** ostatnia doba 892 odsłony, 350 osób (z otwarciami maili): b2b-email 375, Google 140, b2b 46, Bing 45, Facebook 42; YouTube 5 sesji, Threads 8.
+**Dowód:** fa6cfa9a, Vercel success, /kontakt 200; lokalnie 6 fraz z „mojeb/twojeb/dwoje” przechodzi, 10 z 11 wulgarnych odrzucone („odjeb się” przechodziło też przed zmianą).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z16-Z18 (23.12, od 02:40); odczyt pole_*/wpis_* za 2-3 dni. Zgłoszenia 82 i 115 bez odpowiedzi mailowej, alarm do Pawła poszedł wcześniej.
