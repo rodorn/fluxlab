@@ -9,6 +9,18 @@ export interface Haslo {
    usluge. Kolejnosc alfabetyczna liczy strona, nie ta tablica. */
 export const SLOWNIK: Haslo[] = [
   {
+    haslo: "Certyfikat KSeF",
+    slug: "certyfikat-ksef",
+    opis: "Certyfikat z KSeF w dwóch typach: typ 1 służy do logowania, typ 2 podpisuje kod na fakturach w trybie offline. Ważny jest najwyżej 2 lata.",
+    link: { href: "/strefa-wiedzy/certyfikat-ksef", tekst: "Jak wyrobić certyfikat KSeF" },
+  },
+  {
+    haslo: "Proforma",
+    slug: "proforma",
+    opis: "Dokument z kwotą do zapłaty wysyłany przed sprzedażą, który nie jest fakturą i nie daje prawa do odliczenia VAT. Nie trafia do KSeF.",
+    link: { href: "/strefa-wiedzy/proforma-ksef", tekst: "Proforma a KSeF" },
+  },
+  {
     haslo: "KSeF",
     slug: "ksef",
     opis: "Krajowy System e-Faktur, rządowy system, przez który wystawia się i odbiera faktury. Obowiązuje firmy od 1 lutego albo 1 kwietnia 2026, a najmniejsze od 1 stycznia 2027.",

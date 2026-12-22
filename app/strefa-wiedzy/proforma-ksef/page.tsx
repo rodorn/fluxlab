@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import HasloSlownika from "@/components/HasloSlownika";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
@@ -75,7 +76,7 @@ export default function ProformaKsefArticle() {
               Proforma a KSeF: czy wystawiać ją w systemie
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Nie. Proforma zostaje poza KSeF także po 2027 roku. Do systemu
+              Nie. <HasloSlownika slug="proforma">Proforma</HasloSlownika> zostaje poza KSeF także po 2027 roku. Do systemu
               trafia dopiero faktura, którą wystawiasz po zapłacie.
             </p>
           </div>

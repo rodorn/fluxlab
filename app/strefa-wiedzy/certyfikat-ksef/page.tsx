@@ -104,7 +104,7 @@ export default function CertyfikatKsefArticle() {
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 W Aplikacji Podatnika KSeF albo przez API, po zalogowaniu
                 Profilem Zaufanym, podpisem kwalifikowanym lub pieczęcią spółki.
-                Certyfikat jest ważny najwyżej 2 lata, więc wpisz sobie datę
+                <HasloSlownika slug="certyfikat-ksef">Certyfikat</HasloSlownika> jest ważny najwyżej 2 lata, więc wpisz sobie datę
                 wymiany. Źródło:{" "}
                 <a
                   href="https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/certyfikaty-ksef/"
