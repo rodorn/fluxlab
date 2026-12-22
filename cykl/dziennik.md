@@ -15706,3 +15706,33 @@ Razem 54 sesji w dobie, 696 w 7 dni. Lejek 7 dni: 7 form_start, 0 zapytań. Narz
 **Dowód:** commit 61db3da3, produkcja zawiera mailto pod formularzem, IndexNow wysłany, telefon-test 0 błędów konsoli.
 **Dla Pawła:** nic.
 **Zostało otwarte:** Z11–Z14 (terminy minęły), Z15, Z16, Z17 (wt 02:40), Z18 (wt 05:40).
+
+## 2026-12-22 00:50
+**Kanał:** brak z czterech (plan ruchu Z16, zabezpieczenie indeksacji).
+**Co zrobione:** IndexNow dla zmian z doby (27 adresów z mapy) i test 200 plus canonical dla 206 adresów zmienionych od 21.12 06:00; błędów 0.
+**Ruch:** bez nowego odczytu; ostatni pomiar z Z9 (21.12): 91 sesji ludzi w 24 h, 47 bez odsyłacza.
+**Dowód:** Yandex 200, Naver 200, wspólny punkt IndexNow 403 (znany, klucz niezweryfikowany po stronie Bing); 206/206 adresów HTTP 200, canonical zgodny; bez zmian w repo.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17 (wt 02:40), Z18 (wt 05:40).
+
+## 2026-12-22 02:58
+**Kanał:** brak z czterech (plan ruchu Z17, odczyt GSC i ocena kalkulatora ZUS).
+**Co zrobione:** odczyt Search Console do 20.12 dla kalkulatora ZUS, frazy „kalkulator mały zus plus 2027", białej listy VAT i nowego artykułu KSeF; ocena zmian z 18.12: utrzymać.
+**Ruch:** ostatnia doba 1801 odsłon, 804 osoby; źródła: b2b-email 1073 (głównie otwarcia maili), google 173, b2b 98, bing 39, m.facebook 20. Z GSC: kalkulator ZUS 2 klik/dobę przy poz. 7,3 (przed zmianą 0,43 klik, poz. ok. 10,3), fraza „kalkulator mały zus plus 2027" poz. 1,7.
+**Dowód:** cykl/z17-gsc-2026-12-22.txt; artykuł program-do-faktur-przed-ksef-2027 ma w „Zbadaj adres" status „Adres URL znajduje się w Google", 0 wyświetleń (powstał 21.12); „Poproś o zindeksowanie" odrzucone przez limit dnia, niepotrzebne.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z18 (wt 05:40).
+
+## 2026-12-22 04:50
+**Kanał:** 2 (widoczność w asystentach AI, plan Z11 i kontrola mobilna Z12).
+**Co zrobione:** wstęp /audyt-kurierski (2 sesje z ChatGPT w tygodniu) odpowiada teraz wprost, jak sprawdzić dopłatę paliwową; naprawione sklejone przed linkami wyrazy w dwóch artykułach.
+**Ruch:** ostatnia doba 1782 odsłony, 802 osoby; b2b-email 1076 (głównie otwarcia maili), google 173, b2b 98, bing 39, m.facebook 20.
+**Dowód:** https://fluxlab.pl/audyt-kurierski (commit 377f535f), https://fluxlab.pl/strefa-wiedzy/program-do-faktur-przed-ksef-2027 (commit c38876cd), IndexNow przyjęły 2 z 3. Lokalny build niemożliwy (node_modules to dowiązanie), efekt sprawdzony na produkcji; spojnosc.mjs zgłasza rozjazdy, na /audyt-kurierski żadnego.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z13, Z14, Z15 (terminy minęły), Z18 (od 05:40).
+
+## Strategia dobowa 2026-12-22
+**Wynik doby:** `raport_ruchu.py`: 1783 odsłony, 807 osób (1077 to otwarcia maili); pomiar ludzi: 98 sesji w 24 h, 648 w 7 dni; Google 20/143, bez odsyłacza 52/360, Facebook ok. 8/44, Bing 4/21. Lejek 7 dni: 10 form_start, 0 wysłań. Zoho: 0 odpowiedzi na outreach. GSC do 20.12: kalkulator ZUS 2 klik./dobę, indeks 310 / 431. Plan 21.12: 15 z 18 wykonane.
+**Plan:** 18 zadań (Z1-Z18). Outreach wstrzymany (0/73). Artykułu z kalendarza nie ma, bo poszedł 21.12.
+**Trzy najważniejsze na dziś:** Z1 (Bing i GSC: zgłoszenia po limicie dnia), Z2-Z3 (GSC, title i description 2 stron na poz. 4-15), Z4-Z5 (CTA na stronie, którą czytają, a nie klikają).
+**Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy (https://biuro.fluxlab.pl/decyzje/). Rekomendacja: nie; 0 odpowiedzi na 73 maile, godziny dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.

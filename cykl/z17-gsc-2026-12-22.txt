@@ -1,0 +1,7 @@
+Z17, GSC 22.12.2026 02:55 (sc-domain:fluxlab.pl), dane do 20.12 (niedziela); format jak z17-gsc-2026-12-21.txt
+/strefa-wiedzy/biala-lista-vat-nowe-api (dzień: klik/wyśw./CTR/poz.): 14.12 34/921/3,7%/3,7; 15.12 42/1042/4%/3,7; 16.12 12/548/2,2%/4,6; 17.12 4/293/1,4%/4,5; 18.12 5/154/3,2%/4,9; 19.12 0/17/0%/7,2; 20.12 0/42/0%/5,1
+/narzedzia/kalkulator-zus: 11.12 0/33/0%/15,2; 14.12 2/41/4,9%/8,9; 15.12 0/46/0%/10,9; 16.12 1/30/3,3%/8,7; 17.12 0/44/0%/7,4; 18.12 2/73/2,7%/6,9; 19.12 2/23/8,7%/7,4; 20.12 2/37/5,4%/7,6
+„kalkulator mały zus plus 2027”: 17.12 0/11/7,6; 18.12 2/20/10%/2,3; 19.12 2/5/40%/1,2; 20.12 2/11/18,2%/1,7
+/strefa-wiedzy/program-do-faktur-przed-ksef-2027 (artykuł z 21.12): 0 wyświetleń w danych do 20.12 (adres powstał 21.12). „Zbadaj adres" 22.12 02:51: „Adres URL znajduje się w Google"; „Poproś o zindeksowanie": limit dnia.
+Średnia 11-17.12: kalkulator ZUS 0,43 klik, 32,9 wyśw., poz. ok. 10,3. Średnia 18-20.12: 2,0 klik/dobę, 44,3 wyśw., poz. 7,3.
+Ocena zmian z 18.12 po 3 dobach danych (dane GSC mają 2 doby opóźnienia): kalkulator ZUS utrzymuje 2 klik/dobę (4,7x średniej wcześniejszej) i pozycję 7-8, fraza „kalkulator mały zus plus 2027" stoi na poz. 1,2-2,3 (z 7-9). Decyzja: UTRZYMAĆ, bez dalszych zmian na stronie. Biała lista: popyt po szczycie 14-15.12 spadł do 17-42 wyśw./dobę przy poz. 5-7, nic do poprawy w treści.
