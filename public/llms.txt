@@ -375,7 +375,6 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Benchmarking konkurencji raz w miesiącu](https://fluxlab.pl/benchmarking-konkurencji): Benchmarking konkurencji raz w miesiącu 39 zł mies.; Benchmarking konkurencji raz w tygodniu 49 zł mies.; Benchmarking konkurencji codziennie 69 zł mies.
 - [Skaner domen: wyszukiwanie](https://fluxlab.pl/skaner-domen): Skaner domen: wyszukiwanie 29 zł; Skaner domen: pilnowanie do 20 domen 9 zł mies.
 - [SPF, DKIM i DMARC z instrukcją](https://fluxlab.pl/spf-dkim-dmarc): SPF, DKIM i DMARC z instrukcją 19 zł.
-- [Polityka haseł dla firmy](https://fluxlab.pl/polityka-hasel): Polityka haseł dla firmy 19 zł.
 - [Pilnowanie rekordów DNS jednej domeny](https://fluxlab.pl/pilnowanie-dns): Pilnowanie rekordów DNS jednej domeny 9 zł mies.
 - [Bezpieczny odbiór plików od klientów](https://fluxlab.pl/bezpieczny-odbior-plikow): Bezpieczny odbiór plików od klientów 19 zł mies.
 - [Polityka cookies ze skanu strony](https://fluxlab.pl/polityka-cookies): Polityka cookies ze skanu strony 49 zł.
@@ -387,7 +386,6 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Strona firmy z wizytówki Google](https://fluxlab.pl/strona-wizytowka): Strona firmy z wizytówki Google 99 zł; Utrzymanie strony z wizytówki Google 19 zł mies.
 - [Raport Google Analytics prostym językiem](https://fluxlab.pl/raport-google-analytics): Raport Google Analytics prostym językiem 29 zł mies.
 - [Raport Google Ads z alertem przepalania](https://fluxlab.pl/raport-google-ads): Raport Google Ads z alertem przepalania 49 zł mies.
-- [Czytelność i poprawność tekstów strony](https://fluxlab.pl/czytelnosc-tekstow): Czytelność i poprawność tekstów strony 19 zł.
 - [Monitoring wersji językowych](https://fluxlab.pl/kontrola-jezykow): Monitoring wersji językowych 99 zł mies.
 - [Skan przecen w sklepie](https://fluxlab.pl/rejestr-cen): Skan przecen w sklepie 49 zł; Rejestr cen 99 zł mies.
 - [Monitoring kart paliwowych](https://fluxlab.pl/kontrola-paliwa): Monitoring kart paliwowych 149 zł mies.
@@ -422,12 +420,9 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Ocena leada przez AI](https://fluxlab.pl/ocena-leada-ai): Ocena leada przez AI 29 zł mies.
 - [Dane firmy do leada z NIP](https://fluxlab.pl/dane-firmy-z-nip): Dane firmy do leada z NIP 19 zł mies.
 - [Audyt asystenta AI](https://fluxlab.pl/asystent-ai-na-stronie): Audyt asystenta AI 69 zł.
-- [Streszczenie umowy i ryzyk](https://fluxlab.pl/streszczenie-umowy): Streszczenie umowy i ryzyk 29 zł.
-- [Porównanie dwóch wersji umowy](https://fluxlab.pl/porownanie-umow): Porównanie dwóch wersji umowy 19 zł.
 - [Faktury PDF do Excela](https://fluxlab.pl/faktury-pdf-do-excela): Faktury PDF do Excela 49 zł mies.
 - [Tłumaczenie strony na angielski i niemiecki](https://fluxlab.pl/tlumaczenie-strony-en-de): Tłumaczenie strony na angielski i niemiecki 199 zł.
 - [Regulamin sklepu i polityka prywatności](https://fluxlab.pl/regulamin-sklepu-z-ankiety): Regulamin sklepu i polityka prywatności 99 zł.
-- [Wstępna odpowiedź podatkowa](https://fluxlab.pl/odpowiedz-podatkowa): Wstępna odpowiedź podatkowa 29 zł.
 - [Opieka nad stroną: 2 poprawki na kwartał, monitoring](https://fluxlab.pl/strony-www): Opieka nad stroną: 2 poprawki na kwartał, monitoring 300 zł mies.; Opieka nad stroną: 5 poprawek na kwartał, monitoring 600 zł mies.; Opieka nad stroną: 10 poprawek na kwartał, monitoring 1 280 zł mies.
 - [Formularz, CRM i mail: gotowy pakiet](https://fluxlab.pl/pakiet-formularz-crm-mail): Formularz, CRM i mail: gotowy pakiet 1 200 zł.
 - [Nabory dotacji OZE: alert o zmianach na stronach programów](https://fluxlab.pl/nabory-dotacji-oze): Nabory dotacji OZE: alert o zmianach na stronach programów 19 zł mies.
@@ -442,7 +437,6 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Paczka miesięczna faktur z KSeF dla biura rachunkowego](https://fluxlab.pl/paczka-miesieczna-dla-biura): Paczka miesięczna faktur z KSeF dla biura rachunkowego 19 zł mies.
 - [Alert zmian stóp NBP i WIRON](https://fluxlab.pl/alert-stop-procentowych): Alert zmian stóp NBP i WIRON 19 zł mies.
 - [Kalkulator raty i leasingu dla komisu](https://fluxlab.pl/kalkulator-raty-komis): Kalkulator raty i leasingu dla komisu 49 zł mies.
-- [Wycena auta z ogłoszeń](https://fluxlab.pl/wycena-auta-z-ogloszen): Wycena auta z ogłoszeń 19 zł.
 - [Alert nowych ogłoszeń auta](https://fluxlab.pl/alert-nowych-ogloszen-auta): Alert nowych ogłoszeń auta 19 zł mies.
 - [Dzienny mail z cenami paliw: hurt Orlenu i Twoje stacje](https://fluxlab.pl/paliwa-dla-floty): Dzienny mail z cenami paliw: hurt Orlenu i Twoje stacje 29 zł mies.
 - [Kalkulator zdolności kredytowej dla pośrednika](https://fluxlab.pl/kalkulator-zdolnosci-kredytowej): Kalkulator zdolności kredytowej dla pośrednika 49 zł mies.
