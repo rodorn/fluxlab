@@ -198,7 +198,7 @@ export default function ProduktyPage() {
               <p className="section-label mb-3">Cennik</p>
               <h1 className="h1-strony">Usługi ze stałą ceną</h1>
               <p className="hero-lead">
-                Na górze usługi w abonamencie, niżej prace jednorazowe. Każda
+                Od raportu za 19 zł po abonamenty i wdrożenia. Każda
                 pozycja ma podaną kwotę wejścia i konkretny efekt.
               </p>
               <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
@@ -331,24 +331,13 @@ export default function ProduktyPage() {
               Odbierz fakturę w grudniu i obniż podatek za 2026
             </h2>
             <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              Faktura na wydatek firmowy z datą do 31 grudnia trafia do kosztów
-              2026, więc zmniejsza dochód, od którego płacisz podatek (dotyczy
-              skali podatkowej i podatku liniowego, ryczałt kosztów nie
-              odlicza). Zamawiasz online, a fakturę VAT dostajesz po opłaceniu.
-              Od 1 stycznia 2027 przez KSeF muszą przechodzić także faktury z
-              kas i drobna sprzedaż do 10 tys. zł miesięcznie, więc integracja z
-              KSeF (od 1 900 zł netto) to wydatek, który i tak Cię czeka.
-              Pierwszy proces do zautomatyzowania zamówisz od 900 zł. Start
-              pracy ustalamy razem, także na styczeń.
+              Wydatek firmowy z fakturą do 31 grudnia trafia do kosztów 2026
+              (skala i liniowy, nie ryczałt). Zamawiasz online, fakturę VAT
+              dostajesz po opłaceniu, a start pracy ustalamy razem, także na
+              styczeń.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/ksef-integracja" className="btn-primary inline-flex">
-                Integracja z KSeF
-              </Link>
-              <Link
-                href="/ksef-integracja"
-                className="text-sm font-semibold text-accent hover:underline self-center"
-              >
                 Integracja z KSeF od 1 900 zł netto
               </Link>
             </div>
