@@ -544,6 +544,9 @@ if (LIVE) {
 const llms = read("public/llms.txt");
 const routySet = new Set(pages.map(routeOf));
 routySet.add("/");
+for (const plik of fs.readdirSync(path.join(ROOT, "lib/poradniki")))
+  for (const m of read(`lib/poradniki/${plik}`).matchAll(/\bslug:\s*"([^"]+)"/g))
+    routySet.add(`/strefa-wiedzy/${m[1]}`);
 for (const m of llms.matchAll(/https:\/\/fluxlab\.pl(\/[a-z0-9-/]*)(\.[a-z]+\b)?/g)) {
   const route = m[1].replace(/\/$/, "") || "/";
   if (m[2] ? !fs.existsSync(path.join(ROOT, "public", route + m[2])) : !routySet.has(route))
