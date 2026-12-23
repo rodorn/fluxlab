@@ -15939,3 +15939,15 @@ Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
 **Dowód:** `git log origin/main -1`, `systemctl --user list-timers 'fluxlab-bing*'`.
 **Dla Pawła:** nic.
 **Zostało otwarte:** `spojnosc.mjs` kończy się kodem 1 z powodu starych wartości spoza skali w komponentach (KreatorStrony, StronaJdg, UkladOnePage, WizytowkaPodglad), nie z powodu ostatnich zmian; po 00:10 journalctl --user -u fluxlab-bing-2412; GSC 29.12; plan na 24.12 od stratega.
+
+<!-- WYSLANO 2026-12-24 00:24 -->
+
+Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab-bing-2412b 24.12 09:15 (journalctl --user -u fluxlab-bing-2412b).
+
+## 2026-12-24 00:50
+**Kanał:** 2 (widoczność), przy okazji pierwsze wrażenie na cenniku.
+**Co zrobione:** /produkty (59 odsłon w 7 dni): blok grudniowy skrócony o ponad połowę, jeden przycisk KSeF zamiast dwóch linków do tego samego, wstęp nie podaje już złej kolejności sekcji; plan doby bez otwartych zadań.
+**Ruch:** 24 h: 77 sesji, 94 odsłony (ludzie, pomiar-kanalow.py); bez odsyłacza 45, Google 10, Facebook ok. 10, b2b 4, Bing 3, ChatGPT 2, Threads 2.
+**Dowód:** commit 29280065, https://fluxlab.pl/produkty sprawdzone na telefonie (0 błędów konsoli), IndexNow 1 adres przyjęty.
+**Dla Pawła:** nic.
+**Zostało otwarte:** 1.01.2027 usunąć z app/produkty/page.tsx blok „Do 31 grudnia” (id budzet-2026); Bing 9 adresów timer fluxlab-bing-2412b 24.12 09:15.
