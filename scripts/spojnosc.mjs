@@ -740,12 +740,23 @@ if (sankcjeDaty.size > 1) {
 // strona”, „sprawdź”, „Wyślij”). Formy „Wy” („Wasza”, „sprawdźcie”) wracały.
 {
   const ZAIMKI = /^(wasz|wasza|wasze|waszego|waszej|waszym|waszą|wasi|waszych|waszymi|wam|wami)$/i;
-  // Rzeczowniki i liczebniki na -cie, które nie są formą „Wy”.
-  const NIE_WY = new Set(
-    `wejście wejscie raporcie dokumencie kilkanaście kilkanascie audycie formacie zwrocie wsparcie spięcie spiecie kliknięcie klikniecie trakcie mieście flocie koszcie zużycie zuzycie schemacie ryczałcie rozstrzygnięcie przejście przejscie produkcie starcie poczcie liście liscie usunięcie pokrycie ofercie koncie karcie fragmencie zdjęcie wyjście wyjscie tekście tekscie szesnaście przesunięcie przesuniecie podejście osobiście naciśnięcie nacisniecie certyfikacie aucie abonamencie wykrycie segmencie rzeczywiście rozbicie przedpłacie programiście porcie otwarcie momencie fakcie asystencie zeszycie zejście zamknięcie wzroście wypłacie wszczęcie wpięcie użycie trzecie tarcie świecie sprzęcie skrócie przejęcie pominięcie pojęcie podszycie podpięcie piętnaście pietnascie pakiecie obrocie limicie kredycie korekcie kontrahencie kontakcie konflikcie kliencie istocie hoście efekcie dwanaście dopłacie budżecie asfalcie projekcie jedenaście jedenascie rabacie internecie obiekcie domenawejscie ocenspiecie gicie linkwtekscie zapłacie dacie hubspocie infakcie wpłacie warsztacie przewiniecie przewinięcie`.split(" "),
-  );
-  const WY = (w) =>
-    ZAIMKI.test(w) || (/cie$/i.test(w) && !NIE_WY.has(w.toLowerCase()));
+  // Sama końcówka -cie to za mało („etacie”, „czacie”, „Śródmieście”), więc
+  // łapiemy tylko końcówki czasownikowe i znane czasowniki.
+  const CZASOWNIK = [
+    /(ujecie|jcie|źcie|ńcie|wcie|bcie|szcie|czcie|rzcie)$/,
+    /(ali|ili|yli|eli)ście$/,
+    /^(ma|pomaga|ustala|wystawia|sprząta|usuwa|wraca|porówna|odpowiada|rozlicza|wycenia|czeka|szuka|dzwoni|prowadzi|sprzeda|wysyła|korzysta|działa|zamawia|wypełnia|zarządza|przyjmuje|obsługuje)cie$/,
+    /(robi|widzi|dzi|wozi|radzi|lubi|woli|płaci|mówi|tworzy|liczy|cieszy|zdąży|zobaczy|prosi)cie$/,
+    /^(chce|może|pomoże|będzie|wie|idzie|pisze|napisze|podpisze|odbierze|dowiezie|rozumie|znacie|dajecie)cie$|^(chcecie|możecie|pomożecie|będziecie|wiecie|piszecie|podpiszecie|odbierzecie|dowieziecie|rozumiecie|znacie|dajecie|jesteście|idziecie)$/,
+  ];
+  const NIE_WY = new Set(["koszcie", "poczcie", "specjaliście"]);
+  const WY = (w) => {
+    const m = w.toLowerCase();
+    return ZAIMKI.test(w) || (!NIE_WY.has(m) && CZASOWNIK.some((r) => r.test(m)));
+  };
+  // Pytanie klienta do nas w treści („Czy robicie sklepy?”).
+  const PYTANIE_KLIENTA =
+    /\bczy\s+(\p{L}+\s+){0,3}(robicie|pomagacie|gwarantujecie|zajmujecie|tworzycie|prowadzicie|wyceniacie|przyjmujecie|obsługujecie)[^?.!"]*\?/giu;
   const POMIN = [
     "app/api/",
     "lib/audyt-raport.ts",
@@ -778,6 +789,7 @@ if (sankcjeDaty.size > 1) {
           if (l.includes("// głos klienta")) return;
           const tekst = l
             .replace(CYTAT, "")
+            .replace(PYTANIE_KLIENTA, " ")
             .replace(/[\p{L}\w]+\s*[(:]/gu, " ")
             .replace(/\.[\p{L}\w]+/gu, " ")
             .replace(/\b(const|let|function|import|from)\s+[\p{L}\w{}, ]+/gu, " ");
