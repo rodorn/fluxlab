@@ -202,7 +202,8 @@ export default function TloKursora() {
         if (k.width < 60 || k.height < 32) continue;
         if (k.bottom < mysz.cy - RB || k.top > mysz.cy + RB) continue;
         if (k.right < mysz.cx - RB || k.left > mysz.cx + RB) continue;
-        if (k.width > innerWidth * 0.92) continue;
+        if (k.width > innerWidth * 0.92 && k.height > innerHeight * 0.6)
+          continue;
         const dx = Math.max(k.left - mysz.cx, 0, mysz.cx - k.right);
         const dy = Math.max(k.top - mysz.cy, 0, mysz.cy - k.bottom);
         const b = Math.max(0, 1 - Math.hypot(dx, dy) / R);
