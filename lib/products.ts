@@ -1615,7 +1615,7 @@ export const PRODUCTS: Product[] = [
     category: "www",
     name: "Rezerwacje online na stronę",
     tagline: "Klienci sami rezerwują termin, bez telefonów i maili",
-    desc: "Netto, miesięcznie. Ustawiasz dni, godziny i długość wizyty, wklejasz jeden kod na stronę, a klienci rezerwują sami, bez podwójnych rezerwacji. Potwierdzenia dostajecie mailem.",
+    desc: "Netto, miesięcznie. Ustawiasz dni, godziny i długość wizyty, wklejasz jeden kod na stronę, a klienci rezerwują sami, bez podwójnych rezerwacji. Potwierdzenia dostajesz mailem.",
     price: "39 zł/mies.",
     href: "/rezerwacje-online",
     grupa: "budowa",

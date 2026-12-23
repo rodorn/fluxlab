@@ -107,7 +107,7 @@ export default function Page() {
       ]}
       formId="tool_generator_promptu_chatbota"
       formHeading="Chcesz chatbota, który naprawdę obsłuży klientów?"
-      formIntro="Napisz, jakie pytania klientów powtarzają się najczęściej i na jakim kanale ich obsługujecie. Zaproponujemy zakres bota i sposób wdrożenia."
+      formIntro="Napisz, jakie pytania klientów powtarzają się najczęściej i na jakim kanale ich obsługujesz. Zaproponujemy zakres bota i sposób wdrożenia."
       submitLabel="Wyślij zapytanie"
       microCopy="Generator zostaje darmowy niezależnie od tego, czy odpiszesz."
       serviceName="Generator promptu dla chatbota firmowego"

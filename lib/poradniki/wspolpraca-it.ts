@@ -889,7 +889,7 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
             "Fragment przykładowego raportu. Suma tych wpisów to 11,5 godziny.",
         },
         lista: [
-          "wymagaj identyfikatora zadania z systemu, w którym ustalacie priorytety",
+          "wymagaj identyfikatora zadania z systemu, w którym ustalasz priorytety",
           "zaokrąglaj do 15 minut, a nie do pełnych godzin",
           "oddzielaj pracę nad nowymi funkcjami, poprawkami i spotkaniami",
           "przy dłuższych zadaniach wymagaj dostępu do wyniku (kod, wersja testowa), a nie samego opisu",
@@ -993,7 +993,7 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
       {
         h: "Co przygotować przed pierwszym dniem",
         p: [
-          "Najwięcej czasu przy starcie tracą zwykle nie na pisanie kodu, tylko na oczekiwanie: na dostęp do repozytorium, na hasło do środowiska testowego, na wyjaśnienie, gdzie jest dokumentacja. Każdy dzień zwłoki to opłacona, niewykorzystana godzina, jeśli rozliczacie czas.",
+          "Najwięcej czasu przy starcie tracą zwykle nie na pisanie kodu, tylko na oczekiwanie: na dostęp do repozytorium, na hasło do środowiska testowego, na wyjaśnienie, gdzie jest dokumentacja. Każdy dzień zwłoki to opłacona, niewykorzystana godzina, jeśli rozliczasz czas.",
           "Zrób listę kontrolną i sprawdź ją dzień przed startem. Programista powinien w pierwszej godzinie mieć wszystko, by uruchomić projekt lokalnie.",
         ],
         lista: [
@@ -1157,7 +1157,7 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
         h: "Dlaczego oferty różnią się nawet trzykrotnie",
         p: [
           "Trzy oferty na „system do obsługi zamówień” mogą kosztować 25, 45 i 80 tysięcy złotych. Zwykle nie dlatego, że jeden wykonawca zawyża, a drugi zaniża, tylko dlatego, że każdy wyobraził sobie inny produkt: z panelem administratora lub bez, z testami lub bez, z dokumentacją lub bez, z integracją lub ręcznym importem.",
-          "Dlatego pierwszy krok to jeden opis zakresu, który wysyłasz wszystkim. Im dokładniejszy brief, tym mniej zgadywania w wycenach. Pomaga lista funkcji, przykłady ekranów i wskazanie, czego nie robicie w tej wersji.",
+          "Dlatego pierwszy krok to jeden opis zakresu, który wysyłasz wszystkim. Im dokładniejszy brief, tym mniej zgadywania w wycenach. Pomaga lista funkcji, przykłady ekranów i wskazanie, czego nie ma w tej wersji.",
         ],
       },
       {

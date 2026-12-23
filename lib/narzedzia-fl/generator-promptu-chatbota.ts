@@ -176,8 +176,8 @@ export function ocena(d: Dane): { kontrole: Kontrola[]; procent: number } {
       punkty: ofertaDl >= 60 ? 15 : ofertaDl > 0 ? 7 : 0,
       uwaga:
         ofertaDl >= 60 ? "Zakres jest opisany."
-        : ofertaDl > 0 ? "Za krótki opis: dopisz, co sprzedajecie i w czym bot ma pomagać (min. 60 znaków)."
-        : "Brak opisu oferty: bot będzie zgadywał, czym się zajmujecie.",
+        : ofertaDl > 0 ? "Za krótki opis: dopisz, co sprzedajesz i w czym bot ma pomagać (min. 60 znaków)."
+        : "Brak opisu oferty: bot będzie zgadywał, czym się zajmujesz.",
       krytyczna: ofertaDl === 0,
     },
     {

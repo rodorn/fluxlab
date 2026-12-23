@@ -28,7 +28,7 @@ export default function Page() {
       breadcrumb="Koszt ręcznej pracy"
       eyebrow="Automatyzacja"
       h1="Ile kosztuje ręczna praca i kiedy zwróci się automatyzacja"
-      lead="Wpisujesz, ile razy w miesiącu robicie coś ręcznie i ile to trwa. Dostajesz koszt rocznie, oszczędność po automatyzacji, ROI i miesiąc, w którym wdrożenie się zwraca, razem z wykresem. Wszystkie założenia możesz zmienić."
+      lead="Wpisujesz, ile razy w miesiącu robisz coś ręcznie i ile to trwa. Dostajesz koszt rocznie, oszczędność po automatyzacji, ROI i miesiąc, w którym wdrożenie się zwraca, razem z wykresem. Wszystkie założenia możesz zmienić."
       ctaLabel="Policz koszt"
       ctaNote="Za darmo, bez rejestracji i bez maila"
       checks={[
@@ -105,7 +105,7 @@ export default function Page() {
       ]}
       formId="tool_koszt_recznej_pracy"
       formHeading="Chcesz sprawdzić to na swoim procesie?"
-      formIntro="Napisz, co robicie ręcznie, ile razy w miesiącu i w jakich programach. Odpowiemy, czy da się to zautomatyzować i ile mniej więcej kosztowałoby wdrożenie."
+      formIntro="Napisz, co robisz ręcznie, ile razy w miesiącu i w jakich programach. Odpowiemy, czy da się to zautomatyzować i ile mniej więcej kosztowałoby wdrożenie."
       submitLabel="Wyślij zapytanie"
       microCopy="Kalkulator zostaje darmowy niezależnie od tego, czy odpiszesz."
       serviceName="Kalkulator kosztu ręcznej pracy i zwrotu z automatyzacji"

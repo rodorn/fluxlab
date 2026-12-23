@@ -373,7 +373,7 @@ export default function GeneratorPromptuChatbota() {
 
           <div>
             <label className={ETYKIETA} htmlFor="pg-oferta">Oferta i zakres: w czym bot ma pomagać</label>
-            <textarea id="pg-oferta" className={`${POLE} min-h-[110px]`} rows={4} maxLength={1200} value={d.oferta} onChange={(e) => ustaw("oferta", e.target.value)} placeholder="Co sprzedajecie, komu, gdzie działacie, jakie sprawy bot ma załatwiać." />
+            <textarea id="pg-oferta" className={`${POLE} min-h-[110px]`} rows={4} maxLength={1200} value={d.oferta} onChange={(e) => ustaw("oferta", e.target.value)} placeholder="Co sprzedajesz, komu, gdzie działasz, jakie sprawy bot ma załatwiać." />
             <p className={PODPOWIEDZ}>{d.oferta.trim().length} z 1200 znaków. Im konkretniej, tym mniej zgadywania.</p>
           </div>
 

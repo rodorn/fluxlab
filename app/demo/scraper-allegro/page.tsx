@@ -14,7 +14,7 @@ const KROKI = [
   "Na start dostaję kod scrapera i Pana próbkę EAN. Najpierw odtwarzam błąd 403 na tej próbce, żeby wiedzieć, co dokładnie blokuje Allegro.",
   "Naprawiam istniejący kod, bez przepisywania na API: nagłówki i odcisk przeglądarki, tempo zapytań, ponowienia, a przy proxy rotacja adresów po 403.",
   "Odbiór wygląda jak ten test: ta sama próbka EAN, na Pana środowisku, z raportem błędów i wydajności. Kryterium ustalamy przed startem.",
-  "Pieniądze leżą w depozycie Useme i trafiają do mnie dopiero po Pana akceptacji wyniku.",
+  "Pieniądze leżą w depozycie Useme i trafiają do nas dopiero po Pana akceptacji wyniku.",
 ];
 
 export default function Page() {
