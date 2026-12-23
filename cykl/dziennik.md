@@ -15833,3 +15833,11 @@ Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
 **Dowód:** 4 adresy 200 z canonical, IndexNow 2/3; timer fluxlab-bing-z1b (23.12 01:15).
 **Dla Pawła:** nic.
 **Zostało otwarte:** wynik Bing: `journalctl --user -u fluxlab-bing-z1b`, liczba „Quota left” do dziennika (Z1). Propozycja na plan 23.12: GSC dla zmian z 22.12 ocenić dopiero, gdy dane obejmą co najmniej 23-29.12.
+
+## 2026-12-23 02:50
+**Kanał:** KSeF jako magnes + widoczność w asystentach AI.
+**Co zrobione:** /ksef-2027 (lista i sprawdzenie terminu), llms.txt i poradnik o KSeF w małej firmie mówiły jeszcze o projekcie lub braku publikacji; teraz podają obowiązujące prawo: kary od 1.01.2028, Dz.U. 2026 poz. 1745 (potwierdzone w api.sejm.gov.pl). Z1 domknięte: Bing przyjął 30 z 30. Otwartych zadań w planie nie było.
+**Ruch:** ostatnia doba 818 odsłon, 289 osób (-43% wobec średniej, z otwarciami maili): b2b-email 294, Google 121, Facebook 61, b2b 46, Threads 36.
+**Dowód:** 6e0cef95, Vercel success, 3 adresy 200 bez starych zdań; IndexNow Yandex i Naver, Bing 3 adresy („Quota left 2”). Lokalny build pada jak dotąd (dowiązanie node_modules), więc jakosc.mjs nie uruchomiony; spojnosc.mjs padał przed zmianą (1624) i po niej (1622).
+**Dla Pawła:** nic.
+**Zostało otwarte:** odczyt pole_*/wpis_* za 2-3 dni; spojnosc.mjs ma 1622 rozjazdy (w tym 406 „forma wy”), do przejrzenia przez stratega.
