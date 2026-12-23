@@ -139,7 +139,12 @@ export default function CzyFirmaMaAdresArticle() {
                 >
                   Adresy do e-Doręczeń z listy NIP
                 </Link>{" "}
-                sprawdzisz za darmo, do 50 firm naraz.
+                sprawdzisz za darmo, do 50 firm naraz. O upadłości kontrahenta
+                powiadomi{" "}
+                <Link href="/alert-msig" className="text-accent hover:underline">
+                  alert z MSiG
+                </Link>
+                .
               </p>
             </section>
             <section>

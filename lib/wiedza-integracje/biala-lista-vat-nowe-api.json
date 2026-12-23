@@ -88,6 +88,12 @@
       "akapity": [
         "Limity podane w komunikacie KAS: metodą „search” złożysz 100 zapytań dziennie, w każdym o najwyżej 30 podmiotów. Metodą „check” sprawdzisz 5 000 podmiotów, a API WL2 przyjmie 50 000 zapytań na dzień. Po wyczerpaniu limitu dostęp może zostać zablokowany do północy, także w wyszukiwarce na stronie wykazu.",
         "Firma, która sprawdza bardzo wielu kontrahentów, może zamiast API pobierać plik płaski. Ministerstwo publikuje go codziennie o północy na wykazpodatnikowvat.mf.gov.pl/plik-plaski. Zawiera zaszyfrowane pary NIP i numer rachunku, które sprawdzisz u siebie bez wysyłania zapytań."
+      ],
+      "linki": [
+        {
+          "tekst": "Błędy API 401, 403 i 429: co znaczą i co robić",
+          "href": "/strefa-wiedzy/bledy-api-401-403-429"
+        }
       ]
     },
     {
