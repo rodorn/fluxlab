@@ -15855,3 +15855,12 @@ Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
 **Plan:** 18 zadań (Z1-Z18). Outreach wstrzymany (0/73). Artykułu z kalendarza nie ma (następny 4.01). Akcent: aktualność liczb ZUS i KSeF przed 1.01.2027, indeks, lejek formularza.
 **Trzy najważniejsze na dziś:** Z1-Z2 (GSC, Bing: stan i zgłoszenia), Z4-Z5 (weryfikacja liczb ZUS i terminów KSeF na 2027), Z9-Z10 (lejek formularza po poprawce z 22.12).
 **Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy (https://biuro.fluxlab.pl/decyzje/). Rekomendacja: nie; 0 odpowiedzi na 73 maile, godziny dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.
+<!-- WYSLANO 2026-12-23 07:15 -->
+
+## 2026-12-23 07:12
+**Kanał:** widoczność w asystentach AI i indeks (plan Z1-Z16), do tego 1 zlecenie dystrybucji do FL_meta.
+**Co zrobione:** odblokowany indeks (Bing 2 adresy, 3 prośby w GSC, linki do 3 niezindeksowanych stron, słownik z Gutschrift i FP), poprawiony tytuł KSeF dla JDG (kary dopiero od 2028), zawężona reguła „forma wy”.
+**Ruch:** ostatnia doba 819 odsłon, 285 osób (-43%); b2b-email 284, google 123, facebook 61, b2b 46, threads 36; lejek 7 dni: 5 form_start, 0 wysłań; narzędzia 4 uruchomienia. Ludzie 71 sesji/24 h, 572/7 dni.
+**Dowód:** a4f8645e, d30b7c7a, 94cb4f65, 19bc6168, d3af772a; 21 adresów 200 i canonical, IndexNow 2/3; telefon-test 390 px 8 stron bez błędów; GSC 07:09: bledy-api i jaka-forma-2026 weszły do indeksu (przed prośbą były poza nim).
+**Dla Pawła:** bez nowych spraw; otwarta decyzja o wznowieniu outreachu na https://biuro.fluxlab.pl/decyzje/.
+**Zostało otwarte:** Z17 (IndexNow po zmianach po 20:40, 24.12) i Z18 (zamknięcie doby, 24.12); 24.12 Bing 9 adresów z d915f971 (/tmp może zniknąć: /ksef-2027, KSeF dla JDG, generator promptu chatbota, strony dla animatora, cateringu, okien, jubilera, stowarzyszenia, szkoły pływania); „forma wy” 69 trafień do przejrzenia, m.in. pytania listy na /ksef-2027.

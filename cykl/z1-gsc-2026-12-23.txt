@@ -1,0 +1,48 @@
+# GSC 28 dni (24.11-21.12), odczyt 23.12 06:50
+klikniecia 283, wyswietlenia 16 tys., CTR 1,8%, poz. 12,2
+Indeks: zindeksowane 310, nie 431 (bez zmian wobec 21.12); zeskanowane niezindeksowane 183, wykryte 58, 404: 14
+Mapa: sitemap.xml ostatnia aktualizacja 18.12
+
+## Zapytania poz. 4-15, >=15 wysw (bez fluxlab): zapytanie, klik, wysw, CTR, poz
+kalkulator mały zus plus 2027 | 7 | 247 | 2,8% | 7,2
+wl api mf gov pl | 1 | 154 | 0,6% | 7,1
+biała lista vat api | 1 | 39 | 2,6% | 7,7
+jak sprawdzić czy mam adres do e doręczeń | 1 | 21 | 4,8% | 8,0
+mały zus plus kalkulator 2027 | 1 | 18 | 5,6% | 8,1
+gutschrift | 0 | 160 | 0% | 6,6
+wl-api.mf.gov.pl | 0 | 119 | 0% | 6,0
+mały zus plus 2027 kalkulator | 0 | 49 | 0% | 8,0
+allegro api | 0 | 48 | 0% | 12,1
+gutschrift co to | 0 | 46 | 0% | 5,7
+webhook | 0 | 29 | 0% | 11,6
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego? | 0 | 26 | 0% | 5,9
+kalkulator mały zus plus | 0 | 24 | 0% | 11,5
+crm dla firm leasingowych | 0 | 24 | 0% | 13,9
+ksef błąd 440 | 0 | 22 | 0% | 7,4
+jak zautomatyzować raportowanie w firmie | 0 | 21 | 0% | 5,2
+"automatyzacja podatków" | 0 | 19 | 0% | 5,7
+mały zus plus kalkulator | 0 | 17 | 0% | 11,7
+systemy bilingowe | 0 | 15 | 0% | 5,9
+n8n ile kosztuje | 0 | 15 | 0% | 8,9
+biała lista api | 0 | 15 | 0% | 9,2
+jak sprawdzić firmę przed przelewem | 0 | 15 | 0% | 10,8
+kody błędów ksef | 0 | 15 | 0% | 13,6
+
+## Strony CTR<3%, poz 4-15, >=80 wysw
+https://fluxlab.pl/narzedzia/kalkulator-zus | 14 | 807 | 1,7% | 9,3
+https://fluxlab.pl/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen | 12 | 1 334 | 0,9% | 6,8
+https://fluxlab.pl/numer-ksef | 11 | 520 | 2,1% | 9,0
+https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef | 5 | 434 | 1,2% | 5,5
+https://fluxlab.pl/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 4 | 419 | 1% | 8,0
+https://fluxlab.pl/strefa-wiedzy/faktura-vat-rr-ksef | 3 | 257 | 1,2% | 7,5
+https://fluxlab.pl/strefa-wiedzy/e-doreczenia-w-firmie | 2 | 547 | 0,4% | 7,7
+https://fluxlab.pl/strefa-wiedzy/proforma-ksef | 2 | 192 | 1% | 5,2
+https://fluxlab.pl/strefa-wiedzy/blad-w-fakturze-ksef | 2 | 154 | 1,3% | 10,3
+https://fluxlab.pl/strefa-wiedzy/oznaczenia-jpk-ksef | 1 | 126 | 0,8% | 11,2
+https://fluxlab.pl/strefa-wiedzy/hubspot-vs-pipedrive | 1 | 80 | 1,3% | 9,1
+https://fluxlab.pl/strefa-wiedzy/numeracja-faktur-ksef-2027 | 0 | 308 | 0% | 6,0
+https://fluxlab.pl/strefa-wiedzy/faktura-wewnetrzna-ksef | 0 | 270 | 0% | 4,7
+https://fluxlab.pl/strefa-wiedzy/ksef-2027-w-malej-firmie | 0 | 150 | 0% | 8,0
+https://fluxlab.pl/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem | 0 | 149 | 0% | 12,1
+https://fluxlab.pl/strefa-wiedzy/webhook-co-to-jest | 0 | 127 | 0% | 12,8
+https://fluxlab.pl/strefa-wiedzy/ryczalt-czy-liniowy | 0 | 102 | 0% | 6,9
