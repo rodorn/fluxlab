@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
+import HasloSlownika from "@/components/HasloSlownika";
 
 const OPIS =
   "Gutschrift co to znaczy: samofaktura, którą klient z Niemiec wystawia za Ciebie. Do KSeF nie trafia; bez umowy o samofakturowanie wystawiasz fakturę sam.";
@@ -72,7 +73,7 @@ export default function GutschriftKsefArticle() {
               Gutschrift od klienta z Niemiec a KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Gutschrift to niemieckie rozliczenie, które klient wystawia za
+              <HasloSlownika slug="gutschrift">Gutschrift</HasloSlownika> to niemieckie rozliczenie, które klient wystawia za
               Ciebie. Nie trafia do KSeF, a bez umowy o samofakturowanie
               fakturę wystawiasz Ty.
             </p>

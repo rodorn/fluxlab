@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
+import HasloSlownika from "@/components/HasloSlownika";
 
 const OPIS =
   "Faktura do paragonu wystawiona w KSeF dostaje oznaczenie FP. Wyjaśniamy, po co ono jest, jak księgujesz taką fakturę i czemu nie podwaja sprzedaży ani VAT.";
@@ -73,7 +74,7 @@ export default function OznaczenieFpFakturaDoParagonuKsefArticle() {
               Oznaczenie FP: faktura do paragonu w KSeF
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Oznaczenie FP to znacznik w KSeF na fakturze wystawionej do
+              <HasloSlownika slug="oznaczenie-fp">Oznaczenie FP</HasloSlownika> to znacznik w KSeF na fakturze wystawionej do
               paragonu z kasy. Dzięki niemu sprzedaż nie liczy się dwa razy.
             </p>
           </div>

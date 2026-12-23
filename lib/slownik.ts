@@ -59,6 +59,18 @@ export const SLOWNIK: Haslo[] = [
     },
   },
   {
+    haslo: "Gutschrift",
+    slug: "gutschrift",
+    opis: "Niemieckie rozliczenie wystawiane przez klienta za dostawcę. Bez umowy o samofakturowanie nie jest Twoją fakturą i nie trafia do KSeF.",
+    link: { href: "/strefa-wiedzy/gutschrift-ksef", tekst: "Gutschrift a KSeF" },
+  },
+  {
+    haslo: "Oznaczenie FP",
+    slug: "oznaczenie-fp",
+    opis: "Znacznik faktury wystawionej do paragonu. Taka faktura nie podwaja sprzedaży ani VAT, bo są już w ewidencji z kasy.",
+    link: { href: "/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef", tekst: "Oznaczenie FP w KSeF" },
+  },
+  {
     haslo: "Samofakturowanie",
     slug: "samofakturowanie",
     opis: "Fakturę w imieniu sprzedawcy wystawia nabywca, na podstawie umowy między nimi. W KSeF wymaga nadania nabywcy uprawnienia przez sprzedawcę.",
