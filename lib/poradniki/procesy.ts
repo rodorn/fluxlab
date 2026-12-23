@@ -178,8 +178,6 @@ export const poradnikiProcesy: Poradnik[] = [
       {
         h: "Krok 1 i 2: wyznacz granice i zbierz kroki",
         p: [
-"Zwykle okazuje się, że każdy wie, jak działa jego fragment, a nikt nie zna całości. Zapytaj dwie osoby z tego samego działu, jak wygląda przyjęcie zamówienia, i usłyszysz dwie wersje, a automat wymaga jednej. Mapa nie musi być diagramem w specjalnym programie: tabela w arkuszu wystarczy, a diagram pomaga dopiero przy wielu rozgałęzieniach.",
-
           "Zacznij od trzech zdań: co uruchamia proces (zdarzenie startowe), co jest jego wynikiem (zdarzenie końcowe) i kto za niego odpowiada. Przykład: proces zaczyna się, gdy klient wypełni formularz wyceny, a kończy, gdy handlowiec dostaje w CRM kartę zapytania z kompletem danych. Właścicielem jest kierownik sprzedaży.",
           "Następnie wypisz kroki tak, jak są wykonywane dziś, nie tak, jak powinny być. Najlepiej obserwuj osobę przy pracy albo poproś, by przez kilka dni notowała, co robi. Opis z pamięci pomija drobne czynności: kopiowanie numeru telefonu, sprawdzanie duplikatu, dopisywanie notatki.",
         ],
