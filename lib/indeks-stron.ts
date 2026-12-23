@@ -2095,7 +2095,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/strefa-wiedzy/ksef-2027-w-malej-firmie",
     "tytul": "KSeF dla JDG od 2027: limit, kary, logowanie",
-    "opis": "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, kary do 100% VAT, logowanie, biuro rachunkowe i praca offline. Lista na koniec roku."
+    "opis": "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, logowanie, biuro rachunkowe i praca offline. Kary dopiero od 2028. Lista na koniec roku."
   },
   {
     "url": "/strefa-wiedzy/e-doreczenia-w-firmie",

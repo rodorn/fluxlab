@@ -605,7 +605,7 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/ksef-2027-w-malej-firmie",
         title: "KSeF w małej firmie od 2027",
         description:
-          "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, kary do 100% VAT, logowanie, biuro rachunkowe i praca offline. Lista na koniec roku.",
+          "KSeF dla JDG od 1 stycznia 2027: koniec limitu 10 tys. zł, logowanie, biuro rachunkowe i praca offline. Kary dopiero od 2028. Lista na koniec roku.",
       },
       {
         href: "/strefa-wiedzy/e-doreczenia-w-firmie",
