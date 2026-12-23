@@ -15864,3 +15864,78 @@ Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
 **Dowód:** a4f8645e, d30b7c7a, 94cb4f65, 19bc6168, d3af772a; 21 adresów 200 i canonical, IndexNow 2/3; telefon-test 390 px 8 stron bez błędów; GSC 07:09: bledy-api i jaka-forma-2026 weszły do indeksu (przed prośbą były poza nim).
 **Dla Pawła:** bez nowych spraw; otwarta decyzja o wznowieniu outreachu na https://biuro.fluxlab.pl/decyzje/.
 **Zostało otwarte:** Z17 (IndexNow po zmianach po 20:40, 24.12) i Z18 (zamknięcie doby, 24.12); 24.12 Bing 9 adresów z d915f971 (/tmp może zniknąć: /ksef-2027, KSeF dla JDG, generator promptu chatbota, strony dla animatora, cateringu, okien, jubilera, stowarzyszenia, szkoły pływania); „forma wy” 69 trafień do przejrzenia, m.in. pytania listy na /ksef-2027.
+
+## 2026-12-23 08:47
+**Kanał:** widoczność w asystentach AI i pierwsze wrażenie (otwarte Z17 i Z18 czekają na dane z nocy 24.12).
+**Co zrobione:** forma „ty” zamiast „Wy” na stronach branżowych i w poradniku o MVP (16 linii); ustawione zgłoszenie 9 adresów z d915f971 do Bing, bo dzisiejszy limit 100/100 jest zużyty.
+**Ruch:** ostatnia doba 823 odsłony, 287 osób (-43%); 5 form_start w 7 dni, żadna z tych sesji nie doszła do próby wysłania (brak zdarzeń po form_start), brama logowania działa tylko na wpisy blokowane.
+**Dowód:** d92e485e, Vercel success; spojnosc „forma wy” 69 -> 54 (reszta głównie cytaty pytań klientów); timer fluxlab-bing-d915 (24.12 01:15). Lokalny build pada jak dotąd, jakosc.mjs nie uruchomiony.
+**Dla Pawła:** nic nowego.
+**Zostało otwarte:** Z17, Z18; wynik Bing: journalctl --user -u fluxlab-bing-d915.
+
+## 2026-12-23 10:58
+**Kanał:** widoczność w asystentach AI.
+**Co zrobione:** llms.txt na produkcji obejmuje 64 brakujące poradniki ze strefy wiedzy (procesy, integracje, MVP, sklepy, chatboty, współpraca z IT i pozostałe).
+**Ruch:** ostatnia doba 860 odsłon, 303 osoby (-39% wobec średniej); b2b-email 297 (piksele maili), Google 139, b2b 63, Facebook 46, Bing 29; lejek 7 dni: 5 form_start, 0 wysłanych.
+**Dowód:** commit 784472ce, Vercel success, https://fluxlab.pl/llms.txt (154 różne adresy strefy wiedzy); spojnosc [llms.txt] 0 (kontrola zna teraz poradniki z lib/poradniki). Lokalny build pada jak dotąd, jakosc.mjs nie uruchomiony. 5 sesji z form_start: brak próby wysłania i brak błędu w zdarzeniach. 54 trafienia „forma wy”: cytaty i zwroty do dwóch stron, bez zmian.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17, Z18 (24.12).
+
+## 2026-12-23 12:45
+**Kanał:** brak publikacji, kontrola przeszkód w ruchu.
+**Co zrobione:** brak zmian na stronie, bo w planie zostały tylko Z17 i Z18 (24.12, wymagają zmian i danych, których jeszcze nie ma), a kontrola adresów z 14 dni spoza mapy witryny nie wykazała błędu do naprawy.
+**Ruch:** ostatnia doba 885 odsłon, 308 osób (z otwarciami maili); ludzie wg pomiar-kanalow.py: 75 sesji w 24 h (bez odsyłacza 34, Google 14, b2b 6, Bing 5, Facebook 5), 554 w 7 dni.
+**Dowód:** /ksef-integracja-erp, /naprawa-strony, /dziekuje, /embed/pv: 200; jedyny sprawdzony 404 to /audyt-bezpieczenstwa-poczty (1 wejście bez odsyłacza, brak takiego linku w kodzie).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17, Z18 (24.12).
+
+## 2026-12-23 14:45
+**Kanał:** brak publikacji, zamknięcie planu (Z17, Z18).
+**Co zrobione:** sprawdzone 200 dla stron zmienionych od nocy i zmierzone kanały; na stronie brak zmian, IndexNow nie miał nowych adresów.
+**Ruch:** pomiar-kanalow.py 14:44: 78 sesji w 24 h (06:15: 72), 546 w 7 dni (06:15: 572); raport_ruchu.py: ostatnia doba 849 odsłon, 292 osoby (z otwarciami maili).
+
+| Kanał | 24 h | 7 dni |
+|---|---|---|
+| bez odsyłacza | 37 | 320 |
+| Google | 14 | 90 |
+| b2b (maile) | 4 | 48 |
+| Facebook (wszystkie domeny) | 6 | 48 |
+| Bing | 5 | 19 |
+| Threads | 2 | 7 |
+| ChatGPT | 1 | 5 |
+
+**Dowód:** 12 adresów = 200; ~/.cache/fluxlab-indexnow/ostatnio 2026-12-23T07:47Z.
+**Dla Pawła:** nic.
+**Zostało otwarte:** plan na 24.12 bez wysyłek; propozycja: odczyt GSC dopiero 29.12, do tego czasu nie zmieniać świeżo poprawionych tytułów; do sprawdzenia lejek (5 form_start, 0 wysłań).
+
+## 2026-12-23 16:44
+**Kanał:** widoczność w wyszukiwarkach i asystentach (Bing).
+**Co zrobione:** plan doby wykonany w całości; 9 stron z d915f971 ustawionych do zgłoszenia w Bing 24.12 00:10 (dzienny limit 100 adresów na 23.12 wykorzystany); lejek odczytany z bazy: 5 sesji z form_start, bez nowych wniosków ponad Z9-Z10, strony bez zmian.
+**Ruch:** pomiar-kanalow.py 14:44: 78 sesji w 24 h, 546 w 7 dni; Google 14, bez odsyłacza 37, Facebook 6, Bing 5, b2b 4, Threads 2, ChatGPT 1.
+**Dowód:** cykl/bing-2026-12-24.txt, timer fluxlab-bing-2412.timer.
+**Dla Pawła:** nic.
+**Zostało otwarte:** po 00:10 sprawdzić `journalctl --user -u fluxlab-bing-2412`; odczyt GSC 29.12.
+
+## 2026-12-23 18:44
+**Kanał:** widoczność w wyszukiwarkach (Bing) i kontrola wejść z kampanii.
+**Co zrobione:** plan doby bez otwartych zadań (Z3 czeka na dane GSC); wyłączony zdublowany timer fluxlab-bing-d915 (te same 9 adresów co fluxlab-bing-2412, zużyłby 9 ze 100 zgłoszeń); sprawdzone na telefonie /audyt-poczty, /naprawa-strony, /narzedzia/kalkulator-zus (200, 0 błędów konsoli, szerokość 390 px); skan fluxlab.pl przez /api/audyt działa (100/100, 1,3 s). Klik w formularzu nie był testowany, bo telefon-test klika przed wpisaniem.
+**Ruch:** ostatnia doba 781 odsłon, 284 osoby (-41%); b2b-email 305, Google 113, Facebook 61+19, b2b 32.
+**Dowód:** systemctl --user list-timers 'fluxlab-bing*' pokazuje tylko fluxlab-bing-2412 (24.12 00:10).
+**Dla Pawła:** nic.
+**Zostało otwarte:** po 00:10 sprawdzić journalctl --user -u fluxlab-bing-2412; odczyt GSC 29.12.
+
+## 2026-12-23 20:50
+**Kanał:** żaden z czterech, usuwanie przeszkody (strona główna, komputer).
+**Co zrobione:** cztery kafle z liczbami w hero (2 dni, 1 050 zł, 1 dzień, 11–24) prowadzą do sekcji kontaktu; w zapisie ruchów z 7 dni były w nie martwe kliknięcia.
+**Ruch:** ostatnia doba 765 odsłon, 280 osób (-42%); b2b-email 302, Google 103, Facebook 60+19, b2b 32.
+**Dowód:** commit 47793ddc, Vercel success, https://fluxlab.pl/ 200 z linkami i kotwicą #kontakt, zrzuty komputer i telefon bez błędów. Samo kliknięcie nie było testowane.
+**Dla Pawła:** nic.
+**Zostało otwarte:** `spojnosc.mjs` kończy się kodem 1 (1270 rozjazdów, m.in. metadata 594, rama 393, sitemap 30; żaden w LiczbyHero.tsx), jakosc.mjs nie uruchomiony, bo lokalny build pada; po 00:10 journalctl fluxlab-bing-2412; GSC 29.12.
+
+## 2026-12-23 22:50
+**Kanał:** żaden z czterech, plan 23.12 wyczerpany (0 zadań „- [ ]"; Z3 jako „- [!]" bez zmian).
+**Co zrobione:** nic nowego nie poszło w świat; sprawdzono stan: origin/main = 47793ddc, https://fluxlab.pl/ zwraca 200, timer fluxlab-bing-2412 czeka na 24.12 00:10.
+**Ruch:** ostatnia doba 774 odsłony, 291 osób (-41% wobec średniej); z YouTube 3 sesje (17 w 7 dni), z LinkedIn 0 (2 w 7 dni). `pomiar-kanalow.py` nie istnieje w ~/Projekty/fluxlab-ruch, więc podział kanałów bez niego.
+**Dowód:** `git log origin/main -1`, `systemctl --user list-timers 'fluxlab-bing*'`.
+**Dla Pawła:** nic.
+**Zostało otwarte:** `spojnosc.mjs` kończy się kodem 1 z powodu starych wartości spoza skali w komponentach (KreatorStrony, StronaJdg, UkladOnePage, WizytowkaPodglad), nie z powodu ostatnich zmian; po 00:10 journalctl --user -u fluxlab-bing-2412; GSC 29.12; plan na 24.12 od stratega.
