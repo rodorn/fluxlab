@@ -317,8 +317,8 @@ export default function KsefCheck() {
                 </p>
                 <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
                   {wynik.dniDoSankcji > 0
-                    ? `Za ${wynik.dniDoSankcji} ${odmianaDni(wynik.dniDoSankcji)}, 1 stycznia 2027, kończą się naraz przepisy przejściowe: limit 10 tys. zł, faktury z kas i brak obowiązku numeru KSeF w przelewie. Same sankcje z art. 106ni miały zacząć obowiązywać tego samego dnia, ale Ministerstwo Finansów zapowiedziało 16 września 2026 przesunięcie ich na 1 stycznia 2028, a nowelizację ustawy o VAT (druk 3245) prezydent podpisał 16 grudnia 2026, wchodzi w życie 31 grudnia 2026. Brak automatycznej kary do tego czasu nie znaczy brak konsekwencji: urząd widzi w JPK_V7 znaczniki faktur poza KSeF i wzywa do wyjaśnienia.`
-                    : "Przepisy przejściowe się skończyły. Obowiązuje numer KSeF w przelewach. Same sankcje z art. 106ni mają zacząć obowiązywać dopiero od 1 stycznia 2028, zgodnie z nowelizacją ustawy o VAT podpisaną przez prezydenta 16 grudnia 2026 (druk 3245), ale urząd już teraz widzi w JPK_V7 znaczniki faktur poza KSeF i może wezwać do wyjaśnienia, zanim w ogóle dojdzie do kary."}
+                    ? `Za ${wynik.dniDoSankcji} ${odmianaDni(wynik.dniDoSankcji)}, 1 stycznia 2027, kończą się naraz przepisy przejściowe: limit 10 tys. zł, faktury z kas i brak obowiązku numeru KSeF w przelewie. Same kary z art. 106ni przesunięto na 1 stycznia 2028 (Dz.U. 2026 poz. 1745). Brak automatycznej kary do tego czasu nie znaczy brak konsekwencji: urząd widzi w JPK_V7 znaczniki faktur poza KSeF i wzywa do wyjaśnienia.`
+                    : "Przepisy przejściowe się skończyły. Obowiązuje numer KSeF w przelewach. Kary z art. 106ni obowiązują dopiero od 1 stycznia 2028 (Dz.U. 2026 poz. 1745), ale urząd już teraz widzi w JPK_V7 znaczniki faktur poza KSeF i może wezwać do wyjaśnienia, zanim w ogóle dojdzie do kary."}
                 </p>
               </div>
             </div>

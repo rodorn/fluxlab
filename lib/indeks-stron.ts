@@ -1204,8 +1204,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/ksef-2027",
-    "tytul": "KSeF 2027: czy termin przesunięto? Lista kontrolna",
-    "opis": "Projekt przesuwa kary KSeF, a nie obowiązek od 1 stycznia 2027. Sprawdź w kilka minut, czego brakuje w Twojej firmie, i wyślij wykaz braków księgowej."
+    "tytul": "KSeF od 1 stycznia 2027: lista kontrolna dla firm",
+    "opis": "1 stycznia 2027 kończą się przepisy przejściowe KSeF: znika limit 10 tys. zł, faktury z kas wchodzą do KSeF, a przelew ma zawierać numer KSeF."
   },
   {
     "url": "/numer-ksef",

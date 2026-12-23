@@ -50,9 +50,9 @@
       "od": 225,
       "akapity": [
         "Za fakturę wystawioną poza KSeF wbrew obowiązkowi naczelnik urzędu skarbowego może nałożyć karę do 100% VAT z tej faktury. Gdy faktura jest bez VAT, kara może wynieść do 18,7% kwoty należności.",
-        "Według obecnych przepisów kary mają wejść w życie 1 stycznia 2027 roku. Jest jednak projekt zmian. 20 października 2026 roku rząd skierował je do Sejmu (druk numer 3245), a 6 listopada Sejm uchwalił je bez poprawek. Ustawa zakłada, że kary zaczną obowiązywać dopiero od 1 stycznia 2028 roku.",
-        "Obowiązek wystawiania faktur w KSeF zostaje. Według uzasadnienia urząd najpierw przypomni o obowiązku, a potem może sprawdzić rzetelność rozliczeń VAT. Ustawą zajmie się teraz Senat, a potem prezydent, więc zapisy mogą się jeszcze zmienić. Sprawdź stan prawny w dniu, w którym podejmujesz decyzję.",
-        "Dla małej firmy ważne są dwa wnioski. Kara może dotyczyć każdej faktury wystawionej poza KSeF wbrew obowiązkowi, więc nie wystarczy wystawić poprawnie jedną. Termin wejścia kar może się zmienić, ale sam obowiązek zostaje, więc przygotowań nie warto odkładać."
+        "Kary za brak KSeF miały wejść 1 stycznia 2027 roku, ale przesunięto je na 1 stycznia 2028 roku: ustawa z 6 listopada 2026 (Dz.U. 2026 poz. 1745). Sam obowiązek wystawiania faktur w KSeF zostaje bez zmian.",
+        "Obowiązek wystawiania faktur w KSeF zostaje. Według uzasadnienia urząd najpierw przypomni o obowiązku, a potem może sprawdzić rzetelność rozliczeń VAT.",
+        "Dla małej firmy ważne są dwa wnioski. Kara może dotyczyć każdej faktury wystawionej poza KSeF wbrew obowiązkowi, więc nie wystarczy wystawić poprawnie jedną. Kary przesunięto, ale sam obowiązek zostaje, więc przygotowań nie warto odkładać."
       ]
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "q": "Czy kary za brak KSeF wejdą w 2027 roku?",
-      "a": "Według obecnych przepisów tak, od 1 stycznia 2027 roku. Sejm uchwalił jednak zmiany, według których kary zaczną obowiązywać od 1 stycznia 2028 roku. Ustawa trafi teraz do Senatu i prezydenta, więc sprawdź stan prawny w dniu decyzji."
+      "a": "Nie. Przesunięto je na 1 stycznia 2028 roku (Dz.U. 2026 poz. 1745). Obowiązek wystawiania faktur w KSeF nie jest przesunięty."
     }
   ],
   "cta": {

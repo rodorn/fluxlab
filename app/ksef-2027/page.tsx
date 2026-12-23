@@ -40,7 +40,7 @@ const faq = [
   },
   {
     q: "Czy kary za fakturę poza KSeF zaczną obowiązywać w 2027?",
-    a: "Nie, kary przesunięto na 1 stycznia 2028. Prezydent podpisał odpowiednią nowelizację ustawy o VAT (druk 3245) 16 grudnia 2026, a wejść w życie ma 31 grudnia 2026 (ustawa czeka jeszcze na ogłoszenie w Dzienniku Ustaw). Sam obowiązek wystawiania faktur w KSeF nie jest przesunięty.",
+    a: "Nie, kary przesunięto na 1 stycznia 2028. Zmianę wprowadza ustawa z 6 listopada 2026 (Dz.U. 2026 poz. 1745), która wchodzi w życie 31 grudnia 2026. Sam obowiązek wystawiania faktur w KSeF nie jest przesunięty.",
   },
   {
     q: "Czy tokeny KSeF wygasają z końcem 2026 roku?",

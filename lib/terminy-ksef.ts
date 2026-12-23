@@ -4,8 +4,7 @@
 /** Dzien, w ktorym koncza sie wszystkie przepisy przejsciowe naraz: limit
  *  10 tys. zl, faktury z kas rejestrujacych i brak obowiazku numeru KSeF w
  *  przelewach. Sankcje z art. 106ni mialy zaczac obowiazywac tego samego dnia,
- *  ale nowelizacja (druk 3245, podpis prezydenta 16.12.2026, wejscie w zycie 31.12.2026,
- *  jeszcze bez publikacji w Dz.U.) przesuwa je na 1.01.2028, patrz ListaKsef2027.tsx. */
+ *  ale nowelizacja (Dz.U. 2026 poz. 1745) przesuwa je na 1.01.2028, patrz ListaKsef2027.tsx. */
 export const KONIEC_PRZEJSCIOWYCH = "2027-01-01";
 
 export type Podatnik = {

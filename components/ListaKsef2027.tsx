@@ -94,7 +94,7 @@ const PUNKTY: Punkt[] = [
     pytanie:
       "Czy widzisz, która faktura została odrzucona albo jeszcze nie wysłana?",
     zmiana:
-      "Kary z art. 106ni ustawy o VAT, czyli do 100% kwoty VAT z faktury wystawionej poza KSeF albo do 18,7% kwoty należności przy fakturze bez VAT, miały zacząć obowiązywać 1 stycznia 2027. Ministerstwo Finansów zapowiedziało 16 września 2026, że przesunie je na 1 stycznia 2028, a nowelizację ustawy o VAT (druk 3245) prezydent podpisał 16 grudnia 2026. Wchodzi w życie 31 grudnia 2026, a w Dzienniku Ustaw nie była jeszcze ogłoszona. Sam obowiązek wystawiania faktur w KSeF nie jest zawieszony ani o jeden dzień, a brak automatycznej kary to nie brak konsekwencji: urząd widzi w JPK_V7 znaczniki faktur, które nie przeszły przez KSeF, i wzywa do wyjaśnienia, zanim w ogóle dojdzie do kary. Według założeń w 2027 urząd najpierw przypomina o obowiązku, a gdy firma nie zareaguje, sprawdza jej rozliczenia.",
+      "Kary z art. 106ni ustawy o VAT, czyli do 100% kwoty VAT z faktury wystawionej poza KSeF albo do 18,7% kwoty należności przy fakturze bez VAT, będą nakładane dopiero od 1 stycznia 2028 (ustawa z 6 listopada 2026, Dz.U. 2026 poz. 1745). Sam obowiązek wystawiania faktur w KSeF nie jest zawieszony ani o jeden dzień, a brak automatycznej kary to nie brak konsekwencji: urząd widzi w JPK_V7 znaczniki faktur, które nie przeszły przez KSeF, i wzywa do wyjaśnienia, zanim w ogóle dojdzie do kary. Według założeń w 2027 urząd najpierw przypomina o obowiązku, a gdy firma nie zareaguje, sprawdza jej rozliczenia.",
     zrobic:
       "Program albo integracja muszą pokazywać stan każdej faktury: przyjęta z numerem KSeF, odrzucona albo czekająca na wysłanie po trybie offline. Faktura odrzucona po cichu wygląda w systemie tak samo jak wystawiona.",
   },
@@ -157,7 +157,7 @@ export default function ListaKsef2027({
             Lista na 1 stycznia 2027: co musisz mieć domknięte
           </h2>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-            Kary mają zostać przesunięte na 2028 rok, ale obowiązki z tej listy
+            Kary przesunięto na 2028 rok, ale obowiązki z tej listy
             zaczynają się w styczniu 2027. Przy każdym pytaniu zaznacz, czy
             masz to załatwione, a na końcu dostaniesz wykaz braków dla
             księgowej.
