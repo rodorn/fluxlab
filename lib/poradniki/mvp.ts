@@ -492,7 +492,7 @@ export const poradnikiMvp: Poradnik[] = [
         h: "Role po twojej stronie podczas projektu",
         p: [
           "Wykonawca nie zastąpi decyzji, które należą do właściciela produktu. Z doświadczenia wynika, że projekty opóźniają się częściej przez brak osoby decyzyjnej po stronie zamawiającego niż przez trudności techniczne. Wyznacz je przed startem.",
-          "Ustal też, kto zastępuje właściciela produktu, gdy ten jest nieobecny, oraz w jakim czasie odpowiadacie na pytania wykonawcy (rozsądny cel to jeden do dwóch dni roboczych). Wykonawca czekający trzy dni na decyzję nie przestaje kosztować, a w rozliczeniu godzinowym zwykle płacisz za to, że zespół musi się potem wdrożyć w temat od nowa.",
+          "Ustal też, kto zastępuje właściciela produktu, gdy ten jest nieobecny, oraz w jakim czasie odpowiadasz na pytania wykonawcy (rozsądny cel to jeden do dwóch dni roboczych). Wykonawca czekający trzy dni na decyzję nie przestaje kosztować, a w rozliczeniu godzinowym zwykle płacisz za to, że zespół musi się potem wdrożyć w temat od nowa.",
         ],
         tabela: {
           naglowki: ["Rola", "Zadanie", "Czas w tygodniu (orientacyjnie)"],
