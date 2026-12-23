@@ -15841,3 +15841,17 @@ Wyjścia do grupy KSeF: 0 (24 h i 7 dni).
 **Dowód:** 6e0cef95, Vercel success, 3 adresy 200 bez starych zdań; IndexNow Yandex i Naver, Bing 3 adresy („Quota left 2”). Lokalny build pada jak dotąd (dowiązanie node_modules), więc jakosc.mjs nie uruchomiony; spojnosc.mjs padał przed zmianą (1624) i po niej (1622).
 **Dla Pawła:** nic.
 **Zostało otwarte:** odczyt pole_*/wpis_* za 2-3 dni; spojnosc.mjs ma 1622 rozjazdy (w tym 406 „forma wy”), do przejrzenia przez stratega.
+
+## 2026-12-23 04:55
+**Kanał:** żaden z czterech wprost, pierwsze wrażenie osoby z wejścia (w planie 22.12 nie ma otwartych zadań).
+**Co zrobione:** w miejscach, gdzie mówimy do klienta, „Wy” zamienione na „ty” (strony branżowe, /narzedzia/koszt-recznej-pracy, generator promptu chatbota, poradnik o współpracy IT, llms.txt, products.ts) i „do mnie” na „do nas” w demo scrapera.
+**Ruch:** ostatnia doba 830 odsłon, 289 osób (-42% wobec średniej, z otwarciami maili): b2b-email 290, Google 121, Facebook 61, b2b 46, Threads 36.
+**Dowód:** d915f971, Vercel success, narzędzie i llms.txt na produkcji z nową treścią; IndexNow Yandex i Naver (2 z 3 punktów). spojnosc.mjs 1622 → 1607; lokalny build pada jak dotąd, więc jakosc.mjs nie uruchomiony.
+**Dla Pawła:** nic.
+**Zostało otwarte:** dla stratega: reguła „forma wy” w spojnosc.mjs to głównie fałszywe alarmy (Śródmieście, etacie, czacie, pytania klienta „czy robicie”), przez co prawdziwe błędy giną; lejek 7 dni: 5 rozpoczętych formularzy, 0 wysłanych.
+
+## Strategia dobowa 2026-12-23
+**Wynik doby:** `pomiar-kanalow.py` 06:15: 72 sesje w 24 h (22.12: 98), 572 w 7 dni; Google 14/103, bez odsyłacza 36/330, Bing 4/19, Facebook ok. 3/41, Threads 2/6. `raport_ruchu.py`: 824 odsłony, 288 osób (290 to otwarcia maili). Lejek 7 dni: 5 form_start, 0 wysłań; narzędzia 4 uruchomienia w dobie. Zoho: 0 odpowiedzi na outreach. Plan 22.12: 18 z 18 wykonane; GSC nadal tylko do 20.12.
+**Plan:** 18 zadań (Z1-Z18). Outreach wstrzymany (0/73). Artykułu z kalendarza nie ma (następny 4.01). Akcent: aktualność liczb ZUS i KSeF przed 1.01.2027, indeks, lejek formularza.
+**Trzy najważniejsze na dziś:** Z1-Z2 (GSC, Bing: stan i zgłoszenia), Z4-Z5 (weryfikacja liczb ZUS i terminów KSeF na 2027), Z9-Z10 (lejek formularza po poprawce z 22.12).
+**Dla Pawła:** (1 min) decyzja: czy wznowić outreach mailowy (https://biuro.fluxlab.pl/decyzje/). Rekomendacja: nie; 0 odpowiedzi na 73 maile, godziny dają więcej w indeksie i konwersji. Bez decyzji outreach zostaje wstrzymany.
