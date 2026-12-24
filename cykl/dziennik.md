@@ -15959,3 +15959,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** commit c22a5bb0, https://fluxlab.pl/strefa-wiedzy/token-ksef 200, telefon 0 błędów; Bing 2 adresy przyjęte; GSC prośba przesłana 02:49; IndexNow: Yandex i Naver przyjęły, wspólny 403. Lokalny build i jakosc.mjs pominięte (Turbopack), Vercel success; spojnosc.mjs kończy się kodem 1 bez wskazania nowych plików.
 **Dla Pawła:** nic.
 **Zostało otwarte:** codziennie do 31.12 sprawdzać, czy nowelizacja o tokenach jest w DU: https://api.sejm.gov.pl/eli/acts/search?publisher=DU&year=2026&title=Krajowego%20Systemu%20e-Faktur (dziś tylko DU/2026/169); po ogłoszeniu od razu poprawić token-ksef, certyfikat-ksef i FAQ na /ksef-2027. Daty 30.11.2027 i 365 dni pochodzą z omówień projektu (net-serwis, ifirma), nie z tekstu urzędowego.
+
+## 2026-12-24 04:55
+**Kanał:** KSeF jako magnes (plan 23.12 bez otwartych zadań, Z3 nadal czeka na dane GSC).
+**Co zrobione:** link z /strefa-wiedzy/limit-10-tys-poza-ksef do nowej strony o tokenie KSeF, bez wydłużania tekstu. Sprawdzone dwa zgłoszenia „bez odpowiedzi” (id 82: oferta lunchów, id 115: wpis testowy), żadne nie jest od klienta.
+**Ruch:** pomiar-kanalow.py 04:47: 76 sesji, 91 odsłon w 24 h (ludzie); bez odsyłacza 48, Google 9, Facebook ok. 10 (wszystkie domeny), b2b 4, Bing 3, Threads 2, ChatGPT 1. raport_ruchu.py: 694 odsłony, 283 osoby (z otwarciami maili).
+**Dowód:** commit 39e2115e, Vercel success, 200 z linkiem w HTML, telefon 390 px i 0 błędów konsoli; IndexNow: Yandex i Naver przyjęły, wspólny 403. DU 2026: nowelizacji o tokenach brak (tylko DU/2026/169).
+**Dla Pawła:** nic.
+**Zostało otwarte:** scripts/spojnosc.mjs kończy się kodem 1 (ROZJAZDY: 1270, m.in. skala klas i brak Header/Footer w /demo), więc nie działa jako bramka przed commitem; DU sprawdzać codziennie do 31.12.
