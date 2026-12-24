@@ -15973,3 +15973,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Trzy najważniejsze zadania dziś:** Z2 sprawdzenie DU o tokenach KSeF (termin 31.12, 8:40 i 20:40), Z4/Z5 title i hasło „gutschrift” z popytu GSC, Z6/Z7 linki i indeksowanie 6 niezindeksowanych stron.
 **Plan:** 18 zadań (cykl/plan-ruchu.md), w tym 2 nocne (03:40, 05:40).
 **Dla Pawła:** nic nowego (decyzja o wznowieniu outreachu bez zmian; GSC stale pokazuje dane do 21.12, więc nie dało się odczytać nowej doby bez UI, odczyt w Z1).
+
+## 2026-12-24 07:00
+**Kanał:** widoczność w wyszukiwarkach i AI oraz KSeF jako magnes.
+**Co zrobione:** Poprawione tytuły i pierwsze zdania pod popyt z GSC (numer KSeF, e-Doręczenia, gutschrift, kalkulator ZUS, naprawa strony) i dodane 5 linków wewnętrznych do stron zeskanowanych bez indeksu; lokalny build nie działa, sprawdzone na produkcji.
+**Ruch:** ostatnia doba 687 odsłon / 278 osób (w tym otwarcia maili 295); źródła: b2b-email 302, google 66, facebook 54+23, b2b 33, Threads 6 sesji. Formularze 7 dni: 4 rozpoczęte, 0 wysłanych.
+**Dowód:** https://fluxlab.pl/numer-ksef, /narzedzia/kalkulator-zus, /naprawa-strony; commity faee66d2, 192f4bb5, 816baa3f, 86869581; IndexNow 9 adresów (Yandex i Naver 200).
+**Dla Pawła:**
+**Zostało otwarte:** Z3 (timer Bing 09:15), Z7 (GSC: czy-domena-jest-wolna i strona-one-page ponowić 25.12, limit dnia), Z17 i Z18 (25.12 rano); potwierdzenie od FL_SoMe w sprawie linku o tokenie KSeF; H1 strony o białej liście VAT mówi o 1.12 (strona z 22.12, nieruszana); po 1.01 blok „Do 31 grudnia” na /produkty i teksty w lib/terminy-ksef.ts.

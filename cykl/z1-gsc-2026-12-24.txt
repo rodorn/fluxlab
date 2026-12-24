@@ -1,0 +1,50 @@
+Z1, GSC odczyt 24.12.2026 06:44 (sc-domain:fluxlab.pl), 28 dni
+Skuteczność: 284 kliknięcia, 16,2 tys. wyświetleń, CTR 1,7%, pozycja 12,3 (23.12: 283 / 16 tys. / 1,8% / 12,2)
+Indeksowanie (aktualizacja 21.12): zindeksowane 440, niezindeksowane 637 (23.12: 310 / 431)
+ alternatywna z canonical 87, przekierowanie 77, noindex 31, 404 14, robots 1, zeskanowana bez indeksu 373, pozostałe (wykryta, 4xx, przekierowania) w tabeli GSC
+Mapa witryny: https://fluxlab.pl/sitemap.xml, przesłana 22.11, odczyt 23.12, Sukces, 527 adresów
+Zeskanowane bez indeksu (strony, bez _next): 99 w cykl/z6-gsc-zeskanowane-2026-12-24.txt
+
+Zapytania poz. 4-15, min. 15 wyśw., bez fluxlab (zapytanie | kliknięcia | wyświetlenia | pozycja)
+kalkulator mały zus plus 2027 | 10 | 257 | 6,9
+wl api mf gov pl | 1 | 159 | 7,1
+kalkulator mały zus plus | 1 | 53 | 10,7
+biała lista vat api | 1 | 39 | 7,7
+mały zus plus kalkulator 2027 | 1 | 28 | 8,4
+jak sprawdzić czy mam adres do e doręczeń | 1 | 21 | 8,0
+gutschrift | 0 | 162 | 6,6
+wl-api.mf.gov.pl | 0 | 119 | 6,0
+mały zus plus 2027 kalkulator | 0 | 55 | 8,0
+allegro api | 0 | 48 | 12,1
+gutschrift co to | 0 | 45 | 5,6
+webhook | 0 | 29 | 11,6
+jakie narzędzie do automatyzacji rozliczeń polecasz i dlaczego? | 0 | 26 | 5,5
+crm dla firm leasingowych | 0 | 24 | 13,9
+mały zus plus kalkulator | 0 | 22 | 11,5
+jak zautomatyzować raportowanie w firmie | 0 | 21 | 5,2
+ksef błąd 440 | 0 | 21 | 7,2
+"automatyzacja podatków" | 0 | 19 | 5,7
+ile kosztuje automatyzacja procesu sprzedażowego | 0 | 18 | 9,2
+n8n ile kosztuje | 0 | 15 | 8,9
+biała lista api | 0 | 15 | 9,2
+kalkulator maly zus plus | 0 | 15 | 9,3
+jak sprawdzić firmę przed przelewem | 0 | 15 | 10,8
+kalkulator zus plus | 0 | 15 | 11,0
+kody błędów ksef | 0 | 15 | 13,6
+
+Strony poz. 4-15, min. 100 wyśw., CTR < 3%
+https://fluxlab.pl/narzedzia/kalkulator-zus | 19 | 914 | 9,2 | CTR 2.1%
+https://fluxlab.pl/strefa-wiedzy/czy-firma-ma-adres-do-e-doreczen | 12 | 1 281 | 6,8 | CTR 0.9%
+https://fluxlab.pl/numer-ksef | 10 | 516 | 8,9 | CTR 1.9%
+https://fluxlab.pl/strefa-wiedzy/gutschrift-ksef | 6 | 442 | 5,4 | CTR 1.4%
+https://fluxlab.pl/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef | 4 | 378 | 9,1 | CTR 1.1%
+https://fluxlab.pl/strefa-wiedzy/faktura-vat-rr-ksef | 3 | 256 | 7,6 | CTR 1.2%
+https://fluxlab.pl/strefa-wiedzy/proforma-ksef | 3 | 198 | 5,2 | CTR 1.5%
+https://fluxlab.pl/strefa-wiedzy/blad-w-fakturze-ksef | 2 | 160 | 10,7 | CTR 1.2%
+https://fluxlab.pl/strefa-wiedzy/numeracja-faktur-ksef-2027 | 0 | 297 | 6,0 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/faktura-wewnetrzna-ksef | 0 | 267 | 4,6 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem | 0 | 152 | 12,1 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/ksef-2027-w-malej-firmie | 0 | 150 | 8,0 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/webhook-co-to-jest | 0 | 141 | 12,4 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/oznaczenia-jpk-ksef | 0 | 126 | 9,8 | CTR 0.0%
+https://fluxlab.pl/strefa-wiedzy/ryczalt-czy-liniowy | 0 | 107 | 6,9 | CTR 0.0%
