@@ -186,6 +186,8 @@ const PYTANIA_PRODUKTY = [
   },
 ];
 
+export const revalidate = 3600;
+
 export default function ProduktyPage() {
   return (
     <>
@@ -321,28 +323,30 @@ export default function ProduktyPage() {
           </div>
         </section>
 
-        <section className="container-wide pb-10" aria-labelledby="budzet-2026">
-          <div className="mx-auto max-w-4xl rounded-2xl bg-gray-50 p-6 dark:bg-white/5 md:p-8">
-            <p className="section-label mb-2">Do 31 grudnia</p>
-            <h2
-              id="budzet-2026"
-              className="text-xl font-bold text-gray-900 dark:text-white md:text-2xl"
-            >
-              Odbierz fakturę w grudniu i obniż podatek za 2026
-            </h2>
-            <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              Wydatek firmowy z fakturą do 31 grudnia trafia do kosztów 2026
-              (skala i liniowy, nie ryczałt). Zamawiasz online, fakturę VAT
-              dostajesz po opłaceniu, a start pracy ustalamy razem, także na
-              styczeń.
-            </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <Link href="/ksef-integracja" className="btn-primary inline-flex">
-                Integracja z KSeF od 1 900 zł netto
-              </Link>
+        {Date.now() < Date.parse("2027-01-01T00:00:00+01:00") && (
+          <section className="container-wide pb-10" aria-labelledby="budzet-2026">
+            <div className="mx-auto max-w-4xl rounded-2xl bg-gray-50 p-6 dark:bg-white/5 md:p-8">
+              <p className="section-label mb-2">Do 31 grudnia</p>
+              <h2
+                id="budzet-2026"
+                className="text-xl font-bold text-gray-900 dark:text-white md:text-2xl"
+              >
+                Odbierz fakturę w grudniu i obniż podatek za 2026
+              </h2>
+              <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+                Wydatek firmowy z fakturą do 31 grudnia trafia do kosztów 2026
+                (skala i liniowy, nie ryczałt). Zamawiasz online, fakturę VAT
+                dostajesz po opłaceniu, a start pracy ustalamy razem, także na
+                styczeń.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Link href="/ksef-integracja" className="btn-primary inline-flex">
+                  Integracja z KSeF od 1 900 zł netto
+                </Link>
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         <Abonamenty />
 

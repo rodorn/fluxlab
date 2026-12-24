@@ -62,7 +62,7 @@ const SPOSOBY: Sposob[] = [
     etykieta: "Kasa fiskalna i paragony z NIP",
     werdykt: "DO_DOMKNIECIA",
     odpowiedz:
-      "Do 31 grudnia 2026 możesz zostać przy kasie i nic nie robić. Warto natomiast wiedzieć, że to się kończy z dnia na dzień, razem z brakiem sankcji, więc grudzień 2026 będzie najgorszym możliwym momentem na wybieranie rozwiązania.",
+      "Faktury z kas i paragony z NIP do 450 zł mogą iść poza KSeF tylko do 31 grudnia 2026. Od 1 stycznia 2027 ten wyjątek znika, więc program z wysyłką do KSeF warto wybrać przed tą datą. Kary przesunięto na 2028, obowiązku nie.",
   },
   {
     klucz: "recznie",
