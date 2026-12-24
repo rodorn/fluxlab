@@ -93,6 +93,10 @@
         {
           "tekst": "Błędy API 401, 403 i 429: co znaczą i co robić",
           "href": "/strefa-wiedzy/bledy-api-401-403-429"
+        },
+        {
+          "tekst": "Panel do kilkunastu sesji AI: jak nad nimi zapanować",
+          "href": "/strefa-wiedzy/panel-do-sesji-ai"
         }
       ]
     },

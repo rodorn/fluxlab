@@ -273,6 +273,16 @@ export default function RyczaltCzyLiniowyArticle() {
                         </h3>
                         <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400">
                           <li>
+                            <Link href="/czy-domena-jest-wolna" className="text-accent hover:underline">
+                              Zakładasz firmę? Sprawdź, czy domena jest wolna
+                            </Link>
+                          </li>
+                          <li>
+                            <Link href="/strona-one-page" className="text-accent hover:underline">
+                              Strona one page dla nowej firmy
+                            </Link>
+                          </li>
+                          <li>
                             <Link
                               href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026"
                               className="text-accent hover:underline"

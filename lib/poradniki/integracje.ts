@@ -97,6 +97,7 @@ export const poradnikiIntegracje: Poradnik[] = [
       { href: "/strefa-wiedzy/api-rest-dla-no-code", tytul: "API REST dla osób z no-code" },
       { href: "/strefa-wiedzy/n8n-docker-instalacja", tytul: "n8n w Dockerze" },
       { href: "/n8n", tytul: "Automatyzacje w n8n" },
+      { href: "/audyt-crm", tytul: "Darmowy audyt CRM" },
     ],
     cta: { tytul: "Potrzebujesz integracji opartej na webhookach?", opis: "Zaprojektujemy odbiornik z podpisem, ponowieniami i alertami, żeby żadne zdarzenie nie zginęło.", href: "/automatyzacja-procesow-biznesowych", przycisk: "Zobacz automatyzację procesów" },
   },

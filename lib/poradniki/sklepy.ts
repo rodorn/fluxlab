@@ -160,6 +160,7 @@ export const poradnikiSklepy: Poradnik[] = [
         href: "/automatyzacja-dla-ecommerce",
         tytul: "Automatyzacja dla e-commerce",
       },
+      { href: "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat", tytul: "WordPress w 2027: koszt strony na 5 lat" },
     ],
     cta: {
       tytul: "Chcesz połączyć sklep z Allegro?",
