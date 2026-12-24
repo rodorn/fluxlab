@@ -137,11 +137,18 @@ export default function Limit10TysPozaKsefArticle() {
                 ))}
               </div>
               <p className="mt-6 text-gray-600 dark:text-gray-400 leading-relaxed">
-                Od 2027 numer KSeF trafia do tytułu przelewu, a nasze{" "}
+                Numer KSeF w przelewie?{" "}
                 <Link href="/numer-ksef" className="text-accent hover:underline">
-                  sprawdzenie numeru KSeF
-                </Link>{" "}
-                wyłapie literówkę.
+                  Sprawdź go
+                </Link>
+                . Program łączy się tokenem?{" "}
+                <Link
+                  href="/strefa-wiedzy/token-ksef"
+                  className="text-accent hover:underline"
+                >
+                  Zobacz, do kiedy jest ważny
+                </Link>
+                .
               </p>
             </section>
           </div>
