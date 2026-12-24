@@ -10,12 +10,12 @@ import NumerKsefCheck from "@/components/NumerKsefCheck";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 
 export const metadata: Metadata = {
-  title: "Numer KSeF faktury: sprawdź NIP i datę w 10 s | Fluxlab",
+  title: "Sprawdź numer KSeF faktury: NIP i data w 10 s",
   description:
-    "Wklej numer KSeF faktury i w 10 s zobacz NIP sprzedawcy, datę przyjęcia i sumę kontrolną. Bez logowania, liczymy w Twojej przeglądarce.",
+    "Wklej numer KSeF faktury i sprawdź w 10 s NIP sprzedawcy, datę przyjęcia i sumę kontrolną. Darmowe sprawdzenie faktury, bez logowania.",
   alternates: { canonical: "/numer-ksef" },
   openGraph: {
-    title: "Numer KSeF faktury: sprawdź NIP i datę w 10 s | Fluxlab",
+    title: "Sprawdź numer KSeF faktury: NIP i data w 10 s",
     images: ["/og?t=Sprawd%C5%BA%20numer%20KSeF%20faktury%3A%20NIP%2C%20data%20i%20suma%20%7C%20Fluxlab"],
     description:
       "Darmowe sprawdzenie numeru KSeF przed przelewem. Suma kontrolna, NIP sprzedawcy i data przyjęcia faktury, liczone w przeglądarce.",

@@ -11,14 +11,14 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Własny adres zobaczysz po zalogowaniu do e-Doręczeń, cudzy we wpisie CEIDG, odpisie KRS i wyszukiwarce urzędów na gov.pl. Co zrobić, gdy adresu nie ma.";
+  "Swój adres zobaczysz po zalogowaniu do e-Doręczeń, a cudzy w CEIDG, KRS i wyszukiwarce na gov.pl. Listę firm z NIP sprawdzisz za darmo.";
 
-const TYTUL = "Jak sprawdzić, czy mam adres do e-Doręczeń (i czy ma go kontrahent)";
+const TYTUL = "Jak sprawdzić, czy mam adres do e-Doręczeń";
 
 export const metadata: Metadata = {
-  title: "Jak sprawdzić, czy mam adres do e-Doręczeń (i czy ma go kontrahent)",
+  title: "Jak sprawdzić, czy mam adres do e-Doręczeń",
   description:
-    "Własny adres zobaczysz po zalogowaniu do e-Doręczeń, cudzy we wpisie CEIDG, odpisie KRS i wyszukiwarce urzędów na gov.pl. Co zrobić, gdy adresu nie ma.",
+    "Swój adres zobaczysz po zalogowaniu do e-Doręczeń, a cudzy w CEIDG, KRS i wyszukiwarce na gov.pl. Listę firm z NIP sprawdzisz za darmo.",
   openGraph: {
     title: TYTUL,
     description: OPIS,
