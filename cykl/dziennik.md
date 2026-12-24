@@ -15967,3 +15967,9 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** commit 39e2115e, Vercel success, 200 z linkiem w HTML, telefon 390 px i 0 błędów konsoli; IndexNow: Yandex i Naver przyjęły, wspólny 403. DU 2026: nowelizacji o tokenach brak (tylko DU/2026/169).
 **Dla Pawła:** nic.
 **Zostało otwarte:** scripts/spojnosc.mjs kończy się kodem 1 (ROZJAZDY: 1270, m.in. skala klas i brak Header/Footer w /demo), więc nie działa jako bramka przed commitem; DU sprawdzać codziennie do 31.12.
+
+## Strategia dobowa 2026-12-24
+**Wynik doby:** 76 sesji ludzi w 24 h (546 w 7 dni): bez odsyłacza 49, Google 9, Facebook 9, b2b 4, Bing 3. Lejek 7 dni: 4 form_start, 0 wysłań. Outreach wstrzymany (0/73). GSC (odczyt 23.12): 283 kliknięcia, 16 tys. wyświetleń, indeks 310 / 431.
+**Trzy najważniejsze zadania dziś:** Z2 sprawdzenie DU o tokenach KSeF (termin 31.12, 8:40 i 20:40), Z4/Z5 title i hasło „gutschrift” z popytu GSC, Z6/Z7 linki i indeksowanie 6 niezindeksowanych stron.
+**Plan:** 18 zadań (cykl/plan-ruchu.md), w tym 2 nocne (03:40, 05:40).
+**Dla Pawła:** nic nowego (decyzja o wznowieniu outreachu bez zmian; GSC stale pokazuje dane do 21.12, więc nie dało się odczytać nowej doby bez UI, odczyt w Z1).
