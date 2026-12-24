@@ -15951,3 +15951,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** commit 29280065, https://fluxlab.pl/produkty sprawdzone na telefonie (0 błędów konsoli), IndexNow 1 adres przyjęty.
 **Dla Pawła:** nic.
 **Zostało otwarte:** 1.01.2027 usunąć z app/produkty/page.tsx blok „Do 31 grudnia” (id budzet-2026); Bing 9 adresów timer fluxlab-bing-2412b 24.12 09:15.
+
+## 2026-12-24 02:52
+**Kanał:** KSeF jako magnes (plan 23.12 bez otwartych zadań).
+**Co zrobione:** nowa krótka strona /strefa-wiedzy/token-ksef przed terminem 31.12 (przepis DU 2025 poz. 1815 § 13 sprawdzony; nowelizacji brak w DU wg API Sejmu) i poprawiony błąd na /strefa-wiedzy/certyfikat-ksef („tokeny zostają bezterminowo”).
+**Ruch:** pomiar-kanalow.py 02:43: 79 sesji, 96 odsłon w 24 h (ludzie); bez odsyłacza 49, Google 9, Facebook 5, b2b 4, Bing 3.
+**Dowód:** commit c22a5bb0, https://fluxlab.pl/strefa-wiedzy/token-ksef 200, telefon 0 błędów; Bing 2 adresy przyjęte; GSC prośba przesłana 02:49; IndexNow: Yandex i Naver przyjęły, wspólny 403. Lokalny build i jakosc.mjs pominięte (Turbopack), Vercel success; spojnosc.mjs kończy się kodem 1 bez wskazania nowych plików.
+**Dla Pawła:** nic.
+**Zostało otwarte:** codziennie do 31.12 sprawdzać, czy nowelizacja o tokenach jest w DU: https://api.sejm.gov.pl/eli/acts/search?publisher=DU&year=2026&title=Krajowego%20Systemu%20e-Faktur (dziś tylko DU/2026/169); po ogłoszeniu od razu poprawić token-ksef, certyfikat-ksef i FAQ na /ksef-2027. Daty 30.11.2027 i 365 dni pochodzą z omówień projektu (net-serwis, ifirma), nie z tekstu urzędowego.
