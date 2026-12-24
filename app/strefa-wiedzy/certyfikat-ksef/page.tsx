@@ -46,7 +46,8 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   },
   {
     q: "Czy tokeny znikną z końcem 2026?",
-    a: "Nie. Ministerstwo Finansów zdecydowało, że tokeny zostają bezterminowo, a rozporządzenie zostanie znowelizowane.",
+    a: "Ministerstwo Finansów zapowiada, że zostaną, ale przepis nadal kończy je 31 grudnia 2026 r. Sprawdź, do kiedy działa token KSeF.",
+    linki: [{ fraza: "do kiedy działa token KSeF", href: "/strefa-wiedzy/token-ksef" }],
   },
 ];
 

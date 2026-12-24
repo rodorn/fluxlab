@@ -399,6 +399,12 @@ export const categories: Category[] = [
           "Pięć rzeczy, które zależą od programu: wersja z KSeF 2.0, logowanie, uprawnienia, dokumenty i UPO.",
       },
       {
+        href: "/strefa-wiedzy/token-ksef",
+        title: "Token KSeF: do kiedy ważny",
+        description:
+          "Przepis kończy tokeny 31.12.2026, nowelizacja czeka na ogłoszenie. Co zrobić przed końcem roku.",
+      },
+      {
         href: "/strefa-wiedzy/certyfikat-ksef",
         title: "Certyfikat KSeF",
         description:

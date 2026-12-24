@@ -10,6 +10,7 @@ const N8N = "n8n-przeplyw";
 export const ARTYKUL_PRODUKT: Record<string, string> = {
   "blad-w-fakturze-ksef": KSEF_WYSTAW,
   "certyfikat-ksef": KSEF_WYSTAW,
+  "token-ksef": KSEF_WYSTAW,
   "data-wystawienia-faktury-ksef": KSEF_WYSTAW,
   "faktura-dla-kontrahenta-zagranicznego-ksef": KSEF_WYSTAW,
   "faktura-dla-osoby-prywatnej-ksef": KSEF_WYSTAW,
