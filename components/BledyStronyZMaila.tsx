@@ -73,7 +73,7 @@ export default async function BledyStronyZMaila({
   );
   if (!lista.length) return null;
   return (
-    <div className="mx-auto mb-6 max-w-md rounded-2xl border border-amber-200 bg-amber-50 p-4 text-left dark:border-amber-900 dark:bg-amber-950/40">
+    <div className="mx-auto mb-6 max-w-md lg:mx-0 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-left dark:border-amber-900 dark:bg-amber-950/40">
       <p className="mb-2 text-sm font-semibold text-gray-900 dark:text-gray-100">
         Co znaleźliśmy na {domena}
       </p>

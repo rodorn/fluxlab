@@ -67,57 +67,68 @@ export default async function Page({
       <Header />
       <main className="pt-24 pb-16">
         <div className="container-wide">
-          {zMaila ? (
-            <section className="mx-auto max-w-2xl text-center">
-              <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
-                Wynik audytu{domena ? `: ${domena}` : ""}
-              </p>
-              <div
-                className={`mx-auto mb-6 grid gap-3 ${czas ? "max-w-md grid-cols-2" : "max-w-[14rem] grid-cols-1"}`}
-              >
-                <div className={`rounded-2xl border p-4 ${kolor}`}>
-                  <p className={`text-4xl font-bold ${kolorLiczby}`}>
-                    {wynik}/100
-                  </p>
-                  <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-                    PageSpeed na telefonie, dobry od 90
-                  </p>
-                </div>
-                {czas && (
-                  <div className="rounded-2xl border border-red-200 bg-red-50 p-4 dark:border-red-900 dark:bg-red-950/40">
-                    <p className="text-4xl font-bold text-red-700 dark:text-red-400">
-                      {czas} s
+          <div
+            className={
+              zMaila
+                ? "lg:mx-auto lg:grid lg:max-w-6xl lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:items-start lg:gap-12"
+                : ""
+            }
+          >
+            {zMaila ? (
+              <section className="mx-auto max-w-2xl text-center lg:mx-0 lg:text-left">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
+                  Wynik audytu{domena ? `: ${domena}` : ""}
+                </p>
+                <div
+                  className={`mx-auto mb-6 grid gap-3 lg:mx-0 ${czas ? "max-w-md grid-cols-2" : "max-w-[14rem] grid-cols-1"}`}
+                >
+                  <div className={`rounded-2xl border p-4 ${kolor}`}>
+                    <p className={`text-4xl font-bold ${kolorLiczby}`}>
+                      {wynik}/100
                     </p>
                     <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-                      do pokazania treści, Google zaleca 2,5 s
+                      PageSpeed na telefonie, dobry od 90
                     </p>
                   </div>
+                  {czas && (
+                    <div className="rounded-2xl border border-red-200 bg-red-50 p-4 dark:border-red-900 dark:bg-red-950/40">
+                      <p className="text-4xl font-bold text-red-700 dark:text-red-400">
+                        {czas} s
+                      </p>
+                      <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+                        do pokazania treści, Google zaleca 2,5 s
+                      </p>
+                    </div>
+                  )}
+                </div>
+                {domena && (
+                  <Suspense fallback={null}>
+                    <BledyStronyZMaila domena={domena} kody={kody} />
+                  </Suspense>
                 )}
-              </div>
-              {domena && (
-                <Suspense fallback={null}>
-                  <BledyStronyZMaila domena={domena} kody={kody} />
-                </Suspense>
-              )}
-              <h1 className="h1-strony mb-4">Naprawimy to od 250 zł netto</h1>
-              <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                Zostaw telefon albo e-mail. Odeślemy listę poprawek z ceną,
-                zanim cokolwiek zrobimy. Płacisz dopiero po akceptacji zakresu.
-              </p>
-            </section>
-          ) : (
-            <section className="mx-auto max-w-2xl text-center">
-              <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
-                Audyt strony
-              </p>
-              <h1 className="h1-strony mb-4">Bezpłatny audyt strony</h1>
-              <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                Pokażemy, co nie działa. Poprawki od 250 zł netto, tylko gdy
-                chcesz.
-              </p>
-            </section>
-          )}
-          <FormularzNaprawaStrony adres={domena} />
+                <h1 className="h1-strony mb-4">Naprawimy to od 250 zł netto</h1>
+                <p className="mb-8 text-lg lg:mb-0 leading-relaxed text-gray-700 dark:text-gray-300">
+                  Zostaw telefon albo e-mail. Odeślemy listę poprawek z ceną,
+                  zanim cokolwiek zrobimy. Płacisz dopiero po akceptacji
+                  zakresu.
+                </p>
+              </section>
+            ) : (
+              <section className="mx-auto max-w-2xl text-center">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-accent">
+                  Audyt strony
+                </p>
+                <h1 className="h1-strony mb-4">Bezpłatny audyt strony</h1>
+                <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+                  Pokażemy, co nie działa. Poprawki od 250 zł netto, tylko gdy
+                  chcesz.
+                </p>
+              </section>
+            )}
+            <div className={zMaila ? "lg:sticky lg:top-24" : ""}>
+              <FormularzNaprawaStrony adres={domena} />
+            </div>
+          </div>
 
           <section className="mx-auto mt-14 max-w-3xl">
             <h2 className="mb-6 text-center text-2xl font-bold">
