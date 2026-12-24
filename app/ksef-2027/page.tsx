@@ -44,7 +44,7 @@ const faq = [
   },
   {
     q: "Czy tokeny KSeF wygasają z końcem 2026 roku?",
-    a: "Ministerstwo zapowiedziało, że tokeny zostaną, ale obowiązujące rozporządzenie nadal wskazuje 31 grudnia 2026 r. Jeśli program łączy się z KSeF tokenem, warto już teraz wygenerować certyfikat KSeF jako zapas.",
+    a: "Nie. Rozporządzenie z 21 grudnia 2026 r. (Dz.U. 2026 poz. 1771) przedłużyło je: token wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r., a nowe tokeny są ważne do 365 dni. Certyfikat KSeF i tak przyda się jako zapas.",
   },
   {
     q: "Czy po przejściu na KSeF trzeba zmienić numerację faktur?",

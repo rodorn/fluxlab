@@ -10,12 +10,12 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Przepis pozwala logować się tokenem KSeF do 31 grudnia 2026 r. Projekt nowelizacji przedłuża to, ale nie został jeszcze ogłoszony. Co zrobić przed końcem roku.";
+  "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Od 1 stycznia nowe tokeny są ważne 90 dni albo do 365 dni. Rozporządzenie Dz.U. 2026 poz. 1771.";
 
 export const metadata: Metadata = {
   title: "Token KSeF: do kiedy jest ważny w 2027? | Fluxlab",
   description:
-    "Przepis pozwala logować się tokenem KSeF do 31 grudnia 2026 r. Projekt nowelizacji przedłuża to, ale nie został jeszcze ogłoszony. Co zrobić przed końcem roku.",
+    "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Od 1 stycznia nowe tokeny są ważne 90 dni albo do 365 dni. Rozporządzenie Dz.U. 2026 poz. 1771.",
   openGraph: {
     title: "Token KSeF: do kiedy jest ważny w 2027? | Fluxlab",
     description: OPIS,
@@ -41,8 +41,8 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
     a: "Tak, certyfikat typu 1 służy do logowania, także z programu. Sprawdź tylko u dostawcy, czy program go obsługuje.",
   },
   {
-    q: "Czy tokeny KSeF zostaną bezterminowo?",
-    a: "Nie zakładaj tego. Projekt nowelizacji daje tokenom sprzed 2027 roku czas najdłużej do 30 listopada 2027 r., a nowym najwyżej 365 dni.",
+    q: "Czy tokeny KSeF zostaną na stałe?",
+    a: "Tak, ale z terminem ważności. Od 1 stycznia 2027 r. token KSeF jest stałym sposobem logowania, ważnym najwyżej 365 dni. Gdy nie ustawisz okresu, działa 90 dni.",
   },
 ];
 
@@ -65,16 +65,16 @@ export default function TokenKsefArticle() {
               Token KSeF: do kiedy jest ważny
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Stan na 24 grudnia 2026: przepis pozwala logować się tokenem do{" "}
-              <HasloSlownika slug="ksef">KSeF</HasloSlownika> do 31 grudnia 2026 r.
-              Ministerstwo Finansów zapowiada, że tokeny zostaną, ale
-              rozporządzenie zmieniające nie zostało jeszcze ogłoszone. Źródło:{" "}
+              Token do{" "}
+              <HasloSlownika slug="ksef">KSeF</HasloSlownika> wygenerowany przed
+              1 stycznia 2027 r. działa do 30 listopada 2027 r. Nie musisz go
+              wymieniać na Nowy Rok. Źródło: rozporządzenie z 21 grudnia 2026 r.,{" "}
               <a
-                href="https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf"
+                href="https://dziennikustaw.gov.pl/D2026000177101.pdf"
                 className="text-accent hover:underline"
                 rel="noopener"
               >
-                Dz.U. 2025 poz. 1815, § 13
+                Dz.U. 2026 poz. 1771
               </a>
               .
             </p>
@@ -84,18 +84,24 @@ export default function TokenKsefArticle() {
         <div className="container-wide pb-20">
           <div className="max-w-3xl mx-auto space-y-10">
             <section>
-              <h2 className="mb-4 h2-sekcji">Co przewiduje projekt</h2>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Tokeny wygenerowane przed 2027 rokiem działałyby najdłużej do 30
-                listopada 2027 r., a nowe byłyby ważne najwyżej 365 dni. To
-                projekt, więc daty mogą się jeszcze zmienić.
-              </p>
+              <h2 className="mb-4 h2-sekcji">Terminy z rozporządzenia</h2>
+              <ul className="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-400 leading-relaxed">
+                <li>Token sprzed 1 stycznia 2027 r.: ważny do 30 listopada 2027 r.</li>
+                <li>
+                  Token starego typu wygenerowany od 1 stycznia do 30 września
+                  2027 r.: ważny 90 dni.
+                </li>
+                <li>
+                  Token KSeF w nowym brzmieniu przepisów: ważny tyle, ile ustawisz,
+                  najwyżej 365 dni; bez ustawienia 90 dni.
+                </li>
+              </ul>
             </section>
             <section>
-              <h2 className="mb-4 h2-sekcji">Co zrobić przed 31 grudnia</h2>
+              <h2 className="mb-4 h2-sekcji">Co zrobić teraz</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Spisz programy, które łączą się z KSeF tokenem, i przygotuj jako
-                zapas{" "}
+                Spisz programy, które łączą się z KSeF tokenem, i zapisz, kiedy
+                który token wygasa. Jako zapas przygotuj{" "}
                 <Link href="/strefa-wiedzy/certyfikat-ksef" className="text-accent hover:underline">
                   certyfikat KSeF
                 </Link>

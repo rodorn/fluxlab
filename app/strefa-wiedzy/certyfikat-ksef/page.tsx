@@ -46,7 +46,7 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   },
   {
     q: "Czy tokeny znikną z końcem 2026?",
-    a: "Ministerstwo Finansów zapowiada, że zostaną, ale przepis nadal kończy je 31 grudnia 2026 r. Sprawdź, do kiedy działa token KSeF.",
+    a: "Nie. Token sprzed 2027 roku działa do 30 listopada 2027 r., nowe są ważne do 365 dni (Dz.U. 2026 poz. 1771). Sprawdź, do kiedy działa token KSeF.",
     linki: [{ fraza: "do kiedy działa token KSeF", href: "/strefa-wiedzy/token-ksef" }],
   },
 ];

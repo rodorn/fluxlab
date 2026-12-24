@@ -98,9 +98,8 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
             <section>
               <h2 className="mb-4 h2-sekcji">2. Logowanie: token albo certyfikat</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Sprawdź, czym program loguje się do KSeF. Obowiązujące
-                rozporządzenie wskazuje koniec ważności tokenów na 31 grudnia
-                2026, więc przygotuj{" "}
+                Sprawdź, czym program loguje się do KSeF. Token sprzed 2027
+                roku działa do 30 listopada 2027 r., ale przygotuj{" "}
                 <Link
                   href="/strefa-wiedzy/certyfikat-ksef"
                   className="text-accent hover:underline"

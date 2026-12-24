@@ -402,7 +402,7 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/token-ksef",
         title: "Token KSeF: do kiedy ważny",
         description:
-          "Przepis kończy tokeny 31.12.2026, nowelizacja czeka na ogłoszenie. Co zrobić przed końcem roku.",
+          "Token sprzed 2027 roku działa do 30.11.2027, nowe są ważne do 365 dni. Terminy z rozporządzenia.",
       },
       {
         href: "/strefa-wiedzy/certyfikat-ksef",
