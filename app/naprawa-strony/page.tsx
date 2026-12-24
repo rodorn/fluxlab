@@ -112,9 +112,8 @@ export default async function Page({
               </p>
               <h1 className="h1-strony mb-4">Bezpłatny audyt strony</h1>
               <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                Sprawdzamy Twoją stronę za darmo i pokazujemy, co na niej nie
-                działa. Poprawki robimy tylko wtedy, gdy chcesz: od 250 zł
-                netto, a ostateczną cenę i zakres ustalamy z Tobą przed startem.
+                Pokażemy, co nie działa. Poprawki od 250 zł netto, tylko gdy
+                chcesz.
               </p>
             </section>
           )}
