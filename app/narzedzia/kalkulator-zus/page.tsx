@@ -55,7 +55,7 @@ export default function KalkulatorZusPage() {
             <p className="section-label mb-3">Narzędzie</p>
             <h1 className="h1-strony">Kalkulator ZUS 2026 i 2027</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Kalkulator liczy ZUS na 2026 i 2027, także Mały ZUS Plus, oraz zdrowotną według formy opodatkowania, miesięcznie i rocznie. Wybór formy opisuje <Link href="/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow" className="text-accent hover:underline">sześć ruchów na 2027</Link>, a liczby za ten rok <Link href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026" className="text-accent hover:underline">forma opodatkowania w 2026</Link>.
+              Mały ZUS Plus 2027: przy przychodzie za 2026 do 120 000 zł składki społeczne od 433,47 zł (z chorobową 469,85 zł) plus zdrowotna. Formę wybierzesz: <Link href="/strefa-wiedzy/forma-opodatkowania-2027-6-ruchow" className="text-accent hover:underline">sześć ruchów na 2027</Link> i <Link href="/strefa-wiedzy/jaka-forma-opodatkowania-jdg-2026" className="text-accent hover:underline">forma opodatkowania w 2026</Link>.
             </p>
           </div>
 
