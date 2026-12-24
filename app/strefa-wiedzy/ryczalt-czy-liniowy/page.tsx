@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import TaxCalculator from "@/app/kalkulator-podatkowy/TaxCalculator";
 
 export const metadata: Metadata = {
-  title: "Ryczałt czy liniowy 2026? Policz w kalkulatorze | Fluxlab",
+  title: "Ryczałt czy liniowy 2026/2027: kiedy która forma wygrywa | Fluxlab",
   description:
-    "Ryczałt czy liniowy dla JDG w 2026: wpisz przychód, a kalkulator pokaże podatek i zdrowotną w obu formach. Kiedy ryczałt wygrywa, kiedy przegrywa.",
+    "Próg to zwykle stawka ryczałtu 15% i koszty 30-40%. Formę na 2027 zmienisz do 22 lutego. Wpisz przychód i porównaj podatek w kalkulatorze (stawki 2026).",
   openGraph: {
-    title: "Ryczałt czy liniowy 2026? Policz w kalkulatorze | Fluxlab",
+    title: "Ryczałt czy liniowy 2026/2027: kiedy która forma wygrywa | Fluxlab",
     description:
-      "Ryczałt czy liniowy dla JDG w 2026: wpisz przychód, a kalkulator pokaże podatek i zdrowotną w obu formach. Kiedy ryczałt wygrywa, kiedy przegrywa.",
+      "Próg to zwykle stawka ryczałtu 15% i koszty 30-40%. Formę na 2027 zmienisz do 22 lutego. Wpisz przychód i porównaj podatek w kalkulatorze (stawki 2026).",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -75,8 +75,9 @@ export default function RyczaltCzyLiniowyArticle() {
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Ryczałt zwykle wygrywa przy niskich kosztach i stawce 8,5-12%,
-              liniowy 19% przy stawce ryczałtu od 15% i kosztach powyżej
-              30-40% przychodu. Różnica sięga kilku tysięcy złotych rocznie.
+              liniowy 19% przy ryczałcie od 15% i kosztach ponad 30-40%.
+              Formę na 2027 zmienisz do 22 lutego 2027, jeśli pierwszy
+              przychód masz w styczniu.
             </p>
             <div className="mt-8">
               <Link href="#kalkulator" className="btn-primary">
