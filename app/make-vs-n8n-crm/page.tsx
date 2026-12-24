@@ -80,7 +80,7 @@ const comparison = [
   {
     dim: "Cena (10 tys. wykonań / mies.)",
     make: "Pro ok. 16 USD plus dopłata za operacje, typowo 30 do 50 USD/mies.",
-    n8n: "n8n.cloud Pro ok. 60 EUR/mies. albo własny serwer od 25 zł/mies.",
+    n8n: "n8n.cloud Pro 50 EUR/mies. albo własny serwer od 25 zł/mies.",
   },
   {
     dim: "Hosting",

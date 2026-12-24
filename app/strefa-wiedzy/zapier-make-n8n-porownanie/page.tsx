@@ -106,9 +106,9 @@ export default function ZapierMakeN8nPorownanieArticle() {
                         </strong>
                       </p>
                       <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
-                        <li>Zapier Professional, ok. 19,99 USD/mies.</li>
+                        <li>Zapier Professional (5 000 tasków), 89 USD/mies.</li>
                         <li>Make Core, ok. 9 USD/mies.</li>
-                        <li>n8n.cloud Starter, ok. 24 EUR/mies.</li>
+                        <li>n8n.cloud Starter, 20 EUR/mies.</li>
                         <li>n8n self-hosted, ok. 25 zł/mies. za serwer</li>
                       </ul>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
@@ -117,9 +117,9 @@ export default function ZapierMakeN8nPorownanieArticle() {
                         </strong>
                       </p>
                       <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
-                        <li>Zapier Team, ok. 200 USD/mies.</li>
+                        <li>Zapier Professional (50 000 tasków), 289 USD/mies.</li>
                         <li>Make Pro, ok. 60-80 USD/mies.</li>
-                        <li>n8n.cloud Pro, ok. 60 EUR/mies.</li>
+                        <li>n8n.cloud Pro, 50 EUR/mies.</li>
                         <li>n8n self-hosted, ok. 325 zł z utrzymaniem</li>
                       </ul>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">

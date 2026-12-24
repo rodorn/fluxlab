@@ -9,13 +9,13 @@ import Tabs from "@/components/Tabs";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 export const metadata: Metadata = {
-  title: "Ile kosztuje n8n? Cennik 2026, porównanie z Zapier | Fluxlab",
+  title: "Ile kosztuje n8n? 0 zł u siebie, chmura od 20 EUR | Fluxlab",
   description:
-    "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
+    "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 20 EUR. Zapier od 19,99 USD za 750 tasków.",
   openGraph: {
-    title: "Ile kosztuje n8n? Cennik 2026, porównanie z Zapier | Fluxlab",
+    title: "Ile kosztuje n8n? 0 zł u siebie, chmura od 20 EUR | Fluxlab",
     description:
-      "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
+      "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 20 EUR. Zapier od 19,99 USD za 750 tasków.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -37,17 +37,17 @@ export default function N8nVsZapierArticle() {
     {
       question: "Czy n8n jest naprawdę darmowy?",
       answer:
-        "Wersja Community Edition jest bezpłatna do użytku wewnętrznego na własnym serwerze. Płatne są n8n.cloud (od ok. 24 EUR/mies.) i Enterprise Edition (SSO, role, log audytowy).",
+        "Wersja Community Edition jest bezpłatna do użytku wewnętrznego na własnym serwerze. Płatne są n8n.cloud (od 20 EUR/mies. przy płatności rocznej) i Enterprise Edition (SSO, role, log audytowy).",
     },
     {
       question: "Ile kosztuje n8n?",
       answer:
-        "Community Edition na własnym serwerze: ok. 25 zł/mies. za VPS, bez limitu wykonań. n8n.cloud od ok. 24 EUR/mies. Opieka u nas od 190 zł/mies.",
+        "Community Edition na własnym serwerze: ok. 25 zł/mies. za VPS, bez limitu wykonań. n8n.cloud od 20 EUR/mies. przy płatności rocznej. Opieka u nas od 190 zł/mies.",
     },
     {
       question: "Ile kosztuje Zapier?",
       answer:
-        "Plan Professional 19,99 USD/mies. za 750 tasków, Team 69 USD za 2 000. Przy 50 000 tasków miesięcznie to ok. 600-800 USD/mies.",
+        "Plan Professional 19,99 USD/mies. za 750 tasków, Team 69 USD za 2 000. Przy 50 000 tasków miesięcznie to 289 do 434 USD/mies.",
     },
     {
       question: "Czy łatwo migrować z Zapiera do n8n?",
@@ -110,7 +110,7 @@ export default function N8nVsZapierArticle() {
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         Zapier liczy taski: plan Professional za 19,99 USD/mies.
                         daje 750 tasków, Team za 69 USD/mies. daje 2 000. Przy
-                        50 000 tasków miesięcznie to ok. 600-800 USD/mies.
+                        50 000 tasków miesięcznie to 289 do 434 USD/mies.
                       </p>
                       <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
                         <li>
@@ -124,8 +124,8 @@ export default function N8nVsZapierArticle() {
                           </Link>
                           , bez limitu wykonań
                         </li>
-                        <li>n8n.cloud Starter: od ok. 24 EUR/mies., 2 500 wykonań</li>
-                        <li>n8n.cloud Pro: od ok. 60 EUR/mies., 10 000 wykonań</li>
+                        <li>n8n.cloud Starter: 20 EUR/mies. (płatne rocznie), 2 500 wykonań</li>
+                        <li>n8n.cloud Pro: 50 EUR/mies. (płatne rocznie), 10 000 wykonań</li>
                       </ul>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         W n8n wykonanie to cały scenariusz. Ten sam scenariusz z
@@ -195,8 +195,7 @@ export default function N8nVsZapierArticle() {
                         Co się dzieje, gdy wolumen rośnie
                       </h2>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
-                        Koszt Zapiera rośnie z liczbą operacji, plan Company to
-                        od ok. 599 USD/mies. Koszt n8n rośnie z serwerem: VPS za
+                        Koszt Zapiera rośnie z liczbą operacji, przy 50 000 to 289 do 434 USD/mies. Koszt n8n rośnie z serwerem: VPS za
                         25 zł/mies. udźwignie kilka tysięcy wykonań dziennie.
                       </p>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
@@ -348,7 +347,7 @@ export default function N8nVsZapierArticle() {
             "@type": "Article",
             headline: "n8n vs Zapier, kiedy warto iść w self-hosting",
             description:
-              "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 24 EUR. Zapier od 19,99 USD za 750 tasków.",
+              "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 20 EUR. Zapier od 19,99 USD za 750 tasków.",
             datePublished: "2026-04-19",
             dateModified: dataZmiany("/strefa-wiedzy/n8n-vs-zapier", "2026-04-19"),
             author: {

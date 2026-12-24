@@ -101,7 +101,7 @@ export default function MakeVsN8nArticle() {
                       </p>
                       <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
                         <li>Make Core: od ok. 9 USD/mies. za 10 000 operacji</li>
-                        <li>n8n.cloud Starter: od ok. 24 EUR/mies. za 2 500 wykonań</li>
+                        <li>n8n.cloud Starter: 20 EUR/mies. (płatne rocznie) za 2 500 wykonań</li>
                         <li>
                           n8n self-hosted: licencja 0 zł, serwer 30 do 90 zł/mies.
                           plus utrzymanie
