@@ -9,6 +9,7 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 import RamkaOferty from "@/components/RamkaOferty";
 import IlustracjaPoradnika from "@/components/IlustracjaPoradnika";
 import { dataZmiany } from "@/lib/data-zmiany";
+import { ofertaPoradnika } from "@/lib/poradniki/oferty";
 import type { Poradnik, Sekcja } from "@/lib/poradniki/typy";
 
 const id = (h: string) =>
@@ -98,6 +99,7 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
   const zmiana = dataZmiany(href, p.opublikowano);
   const [przed, po] = p.tytul.split(p.akcent);
   const czas = czasCzytania(p);
+  const oferta = ofertaPoradnika(p);
   const spis = [...p.sekcje.map((s) => ({ h: s.h, i: id(s.h) })), { h: "Najczęstsze pytania", i: "pytania" }];
 
   return (
@@ -149,7 +151,7 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
           </nav>
 
           <article className="max-w-[44rem]">
-            {p.oferta && <RamkaOferty {...p.oferta} />}
+            {oferta && <RamkaOferty {...oferta} />}
             {p.sekcje.map((s) => (
               <RevealOnScroll key={s.h} as="section" className="mt-12 first:mt-0">
                 <h2 id={id(s.h)} className="scroll-mt-24 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">

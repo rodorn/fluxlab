@@ -410,7 +410,7 @@ export const poradnikiStrony: Poradnik[] = [
     faq: [
       {
         q: "Ile kosztuje landing page?",
-        a: "Zależy od zakresu: prosta strona z jednym formularzem to koszt zwykle znacznie niższy niż strona firmowa z kilkoma podstronami. Dokładną kwotę ustalisz, wpisując zakres do kalkulatora wyceny albo opisując brief.",
+        a: "U nas landing page na zamówienie kosztuje od 490 zł netto: jedna podstrona, formularz podpięty do CRM i hosting w cenie, gotowe w 2 dni. Strona firmowa do 5 podstron to 1 050 zł netto.",
       },
       {
         q: "Czy landing page pomoże w pozycjonowaniu?",
@@ -439,8 +439,8 @@ export const poradnikiStrony: Poradnik[] = [
     cta: {
       tytul: "Zrobimy Twój landing page od 490 zł netto",
       opis: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie wdrożenia. Cena stała, bez wyceny.",
-      href: "/strony-www#cennik",
-      przycisk: "Zobacz cennik i zamów",
+      href: "/landing-page-na-zamowienie",
+      przycisk: "Zamów landing page",
     },
     oferta: {
       tytul: "Landing page na zamówienie od 490 zł netto",

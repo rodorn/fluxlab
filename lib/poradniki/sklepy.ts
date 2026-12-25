@@ -537,6 +537,12 @@ export const poradnikiSklepy: Poradnik[] = [
       href: "/kalkulator-wyceny",
       przycisk: "Wyceń integrację",
     },
+    oferta: {
+      tytul: "Podłączymy Twój sklep do hurtowni od 299 zł netto",
+      tekst: "Import produktów, stanów i cen z feedu lub API. Jedno połączenie w jedną stronę to 299 do 990 zł.",
+      href: "/integracje-api",
+      przycisk: "Zobacz ofertę",
+    },
   },
   {
     slug: "integracja-z-kurierami",
@@ -655,6 +661,12 @@ export const poradnikiSklepy: Poradnik[] = [
       opis: "Narzędzie pokaże koszt ręcznej obsługi jednego zamówienia i miesięczną kwotę do odzyskania.",
       href: "/narzedzia/koszt-obslugi-zamowienia",
       przycisk: "Policz koszt",
+    },
+    oferta: {
+      tytul: "Połączymy Twój sklep z kurierem od 299 zł netto",
+      tekst: "Etykieta i numer przesyłki bez przepisywania adresów. Jedno połączenie w jedną stronę to 299 do 990 zł.",
+      href: "/integracje-api",
+      przycisk: "Zobacz ofertę",
     },
   },
   {
