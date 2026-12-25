@@ -602,7 +602,7 @@ export default function DemoRezerwacji() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-10 top-1/3 h-72 w-72 rounded-full bg-gradient-to-br from-indigo-200/30 to-slate-200/30 blur-3xl dark:from-indigo-500/10 dark:to-slate-500/10"
+        className="pointer-events-none absolute right-0 top-1/3 lg:-right-10 h-72 w-72 rounded-full bg-gradient-to-br from-indigo-200/30 to-slate-200/30 blur-3xl dark:from-indigo-500/10 dark:to-slate-500/10"
       />
       <div className="relative overflow-hidden rounded-3xl border border-white/70 bg-white/55 p-3 shadow-[0_20px_60px_-25px_rgba(15,23,42,0.35)] backdrop-blur-2xl sm:p-6 dark:border-white/10 dark:bg-gray-900/45">
         <div className="flex flex-wrap items-center justify-between gap-2">
