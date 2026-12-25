@@ -18,8 +18,8 @@ export function doFormularza(tekst: string) {
   }
   pole.value = pole instanceof HTMLInputElement ? tekst.replace(/\s*\n\s*/g, "; ") : tekst;
   pole.dispatchEvent(new Event("input", { bubbles: true }));
-  formularz.scrollIntoView({ behavior: "smooth", block: "center" });
   const kontakt = formularz.elements.namedItem("kontakt");
+  (kontakt instanceof HTMLElement ? kontakt : formularz).scrollIntoView({ behavior: "smooth", block: "center" });
   window.setTimeout(() => {
     if (kontakt instanceof HTMLInputElement) kontakt.focus({ preventScroll: true });
   }, 600);

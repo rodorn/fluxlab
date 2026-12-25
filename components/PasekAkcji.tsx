@@ -50,8 +50,10 @@ export default function PasekAkcji() {
         : null) ??
       document.querySelector<HTMLElement>("#cennik[data-pasek]") ??
       document.querySelector<HTMLElement>("#kontakt, #zamow, #diagnoza") ??
+      document.getElementById("formularz") ??
       document
         .querySelector("form input[name=website]")
+        ?.closest("form")
         ?.closest<HTMLElement>("[id]") ??
       null;
     setCel(formularz ? `#${formularz.id}` : "/kontakt");
