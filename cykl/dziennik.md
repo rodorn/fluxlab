@@ -15981,3 +15981,101 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** https://fluxlab.pl/numer-ksef, /narzedzia/kalkulator-zus, /naprawa-strony; commity faee66d2, 192f4bb5, 816baa3f, 86869581; IndexNow 9 adresów (Yandex i Naver 200).
 **Dla Pawła:**
 **Zostało otwarte:** Z3 (timer Bing 09:15), Z7 (GSC: czy-domena-jest-wolna i strona-one-page ponowić 25.12, limit dnia), Z17 i Z18 (25.12 rano); potwierdzenie od FL_SoMe w sprawie linku o tokenie KSeF; H1 strony o białej liście VAT mówi o 1.12 (strona z 22.12, nieruszana); po 1.01 blok „Do 31 grudnia” na /produkty i teksty w lib/terminy-ksef.ts.
+
+## 2026-12-24 08:45
+**Kanał:** brak (wszystkie otwarte zadania planu są zależne od czasu).
+**Co zrobione:** nic nie dowieziono, bo w planie zostały tylko: Z3 (od 09:40; timer fluxlab-bing-2412b ruszy dopiero o 09:15, journal pusty), Z17 i Z18 (25.12 03:40 i 05:40). Z7 jest już oznaczone „[!]” (limit dnia GSC).
+**Ruch:** ostatnia doba 667 odsłon / 282 osoby (w tym otwarcia maili); źródła: b2b-email 279, google 72, facebook 45+23, b2b 31, Threads 6 sesji. Formularze 7 dni: 4 rozpoczęte, 0 wysłanych.
+**Dowód:** brak zmian w repo od commitu 50150a88.
+**Dla Pawła:**
+**Zostało otwarte:** Z3 w cyklu po 09:40, Z17 i Z18 w nocy 25.12; Z7 do ponowienia 25.12.
+
+<!-- WYSLANO 2026-12-24 10:10 -->
+
+## 2026-12-24 10:50
+**Kanał:** 2 (widoczność).
+**Co zrobione:** Z3: Bing przyjął o 09:15 wszystkie 9 ponawianych adresów (zostało 89 z limitu dnia); Bing ma 246 zindeksowanych adresów.
+**Ruch:** ostatnia doba 719 odsłon / 303 osoby (w tym otwarcia maili); źródła: b2b-email 280, google 72, facebook 69, b2b 39, threads 24; formularze 7 dni: 4 rozpoczęte, 0 wysłanych.
+**Dowód:** journalctl --user -u fluxlab-bing-2412b: „URLs submitted today 11 Success: 9 URLs submitted Succesfull”; Site Explorer: Indexed 246, Excluded 26.
+**Dla Pawła:**
+**Zostało otwarte:** Z17 i Z18 (25.12, 03:40 i 05:40); Z7 (GSC, ponowić 25.12).
+
+## 2026-12-24 12:50
+**Kanał:** 2 (widoczność). W planie otwarte tylko Z17 i Z18, oba na 25.12 nad ranem.
+**Co zrobione:** z tytułów /strefa-wiedzy/faktura-wewnetrzna-ksef (538 wyśw., poz. 5, CTR 0,4%) i /strefa-wiedzy/faktura-vat-rr-ksef (256 wyśw., poz. 7,6, CTR 1,2%) usunięty rok 2026; oba na produkcji, IndexNow Yandex i Naver 200, wspólny 403.
+**Ruch:** 24 h: 82 sesje, 97 odsłon (cykl/pomiar-kanalow.py); bez odsyłacza 57, Google 7, Facebook 9, b2b 6, ChatGPT 2.
+**Dowód:** commit bc7b9fbf, Vercel success, nowe tytuły w curl.
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17, Z18. Dla stratega: „2026” w tytułach stron o podatkach, ZUS i cennikach (ryczałt czy liniowy, zdrowotna, Mały ZUS Plus, skala czy liniowy, porównania narzędzi) wymaga sprawdzenia liczb na 2027 przed 1.01.
+
+## 2026-12-24 15:00
+**Kanał:** 2 (widoczność). W planie otwarte tylko Z17 i Z18, oba na 25.12.
+**Co zrobione:** poprawione nieaktualne ceny n8n.cloud (20 i 50 EUR przy płatności rocznej, nie 24 i 60) i Zapiera (np. 50 000 tasków to 289-434 USD, nie 600-800) w 4 porównaniach; tytuł n8n vs Zapier: „Ile kosztuje n8n? 0 zł u siebie, chmura od 20 EUR” (GSC 28 dni: 145 wyśw., poz. 7,4, 0 kliknięć).
+**Ruch:** 24 h: 82 sesje, 97 odsłon; bez odsyłacza 53, Google 8, Facebook 10, b2b 6, ChatGPT 2.
+**Dowód:** commit 4b740193, Vercel success, nowy tytuł w curl, telefon 390 px bez błędów; IndexNow Yandex i Naver 200, wspólny 403. Ceny z n8n.io/pricing i zapier.com/pricing. jakosc.mjs nie uruchomiony (lokalny build pada).
+**Dla Pawła:** nic.
+**Zostało otwarte:** Z17, Z18. Ceny Make w tych porównaniach niesprawdzone. ryczalt-czy-liniowy (115 wyśw., poz. 6,9, 0 kliknięć): kalkulator na stronie liczy tylko 2026, więc 2027 w tytule wymaga najpierw roku 2027 w TaxCalculator.
+
+<!-- WYSLANO 2026-12-24 15:09 -->
+
+## 2026-12-24 16:45
+**Kanał:** 2 (widoczność). W planie otwarte tylko Z17 i Z18, oba na 25.12.
+**Co zrobione:** sprawdzone ceny Make w porównaniach (odłożone z 15:00): podstawowe 9, 16 i 29 USD za 10 tys. operacji zgodne z make.com/en/pricing, bez zmian na stronie, więc nic nowego nie poszło w świat.
+**Ruch:** 24 h: 82 sesje, 95 odsłon; bez odsyłacza 49, Google 10, Facebook 11, b2b 6, ChatGPT 2, Threads 2 (pomiar-kanalow.py).
+**Dowód:** brak commitu.
+**Dla Pawła:**
+**Zostało otwarte:** Z17 (25.12 03:40), Z18 (05:40), Z7 ponowić 25.12. Szacunki Make przy dużych wolumenach (60-80 i 200-400 USD) niepotwierdzone: cennik nie pokazuje progów w treści strony.
+
+## 2026-12-24 18:45
+**Kanał:** 2 (widoczność w wyszukiwarce). Z17 i Z18 mają godziny 25.12.
+**Co zrobione:** artykuł „ryczałt czy liniowy” (28 dni: 107 wyświetleń, 0 kliknięć, poz. 6,9) ma nowy tytuł i opis pod 2026/2027 oraz termin zmiany formy na 2027 (22 lutego, przy pierwszym przychodzie w styczniu); kalkulator nadal liczy stawki 2026, co mówi opis.
+**Ruch:** 24 h: 77 sesji, 94 odsłony; bez odsyłacza 46, Google 11, Facebook 9, b2b 6, ChatGPT 2.
+**Dowód:** commit 2d5c8890, nowy tytuł na produkcji, telefon 390 px bez błędów konsoli, IndexNow Yandex i Naver 200. Lokalny build i jakosc.mjs pominięte (build pada od 19.11); spojnosc.mjs zgłasza 1271 rozjazdów, żaden w tym pliku.
+**Dla Pawła:**
+**Zostało otwarte:** Z17 (25.12 03:40), Z18 (05:40), Z7 ponowić 25.12. Sprawdzić CTR tej strony w GSC po 31.12. Weto ustawy o PIT i ryczałcie z 27.11 potwierdzone tylko źródłem nieurzędowym (spectax), na stronie o nim nie piszemy.
+
+## 2026-12-24 20:44
+**Kanał:** 2 (widoczność, Bing i przez niego ChatGPT/Copilot). Z17 i Z18 mają godziny 25.12.
+**Co zrobione:** zgłoszone do Bing 85 adresów z mapy witryny, których nie było w żadnym wcześniejszym pliku zgłoszeń (głównie podstrony ofertowe z 21.12).
+**Ruch:** ostatnia doba 876 odsłon / 356 osób (z otwarciami maili); źródła: b2b-email 311, google 67, facebook 55, threads 41, b2b 41; uruchomienia narzędzi 1.
+**Dowód:** bing-zglos: „URLs submitted today 96, Success: 85”, zostało 4 z limitu; lista w cykl/bing-zgloszone-2026-12-24.txt.
+**Dla Pawła:**
+**Zostało otwarte:** Z17 (25.12 03:40), Z18 (05:40), Z7 ponowić 25.12. Za kilka dni porównać liczbę zindeksowanych w Bing (było 246).
+
+## 2026-12-24 22:49
+**Kanał:** 3 (KSeF). Z17 i Z18 mają godziny 25.12.
+**Co zrobione:** w teście KSeF wynik dla kasy fiskalnej przestał twierdzić, że z końcem 2026 kończy się brak sankcji (kary od 2028); blok „Do 31 grudnia” na /produkty sam zniknie po 1.01.
+**Ruch:** ostatnia doba 846 odsłon / 339 osób (z otwarciami maili); Threads 7 sesji, YouTube 2; uruchomienia narzędzi 1.
+**Dowód:** commit 9126a2ee, deploy Vercel success, /produkty na telefonie 200 bez błędów konsoli, IndexNow 16 adresów (Yandex i Naver 200).
+**Dla Pawła:**
+**Zostało otwarte:** Z17 (25.12 03:40), Z18 (05:40), Z7 ponowić 25.12. e-Doręczenia: tytuły zmienione 24.12, CTR do oceny po 31.12.
+
+## 2026-12-25 00:45
+**Kanał:** 2 (widoczność w Google).
+**Co zrobione:** wysłane prośby o zindeksowanie dla /strona-one-page i /czy-domena-jest-wolna (Z7); GSC pokazuje obie jako obecne w Google, więc to odświeżenie po nowych linkach wewnętrznych. Z17 zamknięte: po 22:49 nie było nowych zmian.
+**Ruch:** 24 h: 71 sesji, 87 odsłon; bez odsyłacza 40, Google 11, Facebook 7, b2b 6, ChatGPT 2, Gemini 2, Threads 3 (pomiar-kanalow.py).
+**Dowód:** gsc-indeksuj 00:43 i 00:44: „prośba przesłana” dla obu adresów.
+**Dla Pawła:**
+**Zostało otwarte:** Z18 (25.12 05:40).
+
+## 2026-12-25 02:58
+**Kanał:** 3, KSeF jako magnes (ruch z Google i asystentów). Z18 czeka na 05:40, więc ten przebieg poszedł w kanały.
+**Co zrobione:** opublikowana krótka strona z kodami błędów faktury w KSeF (zapytanie „kody błędów ksef”: 15 wyśw., poz. 13,6, 0 kliknięć), linki z /blad-w-fakturze-ksef i /numeracja-faktur-ksef-2027, wpis w llms.txt i wyszukiwarce. Kody z dokumentacji CIRFMF/ksef-docs z 22.12.
+**Ruch:** pomiar-kanalow 24 h: 65 sesji ludzi (bez odsyłacza 34, Google 11, b2b 6, Facebook 7, ChatGPT 2, Gemini 2, Threads 3), 7 dni 510. raport_ruchu: 841 odsłon, 329 osób.
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/kody-bledow-ksef (200, w mapie, telefon 390 px bez błędów konsoli), commity 0affaf55 i a97b2de8. Pierwszy build na Vercelu padł na polach CTA, poprawiony w a97b2de8. IndexNow: Yandex 202, Naver 200, wspólny 403. jakosc.mjs nie uruchomiony (lokalny build pada).
+**Dla Pawła:**
+**Zostało otwarte:** Z18 (25.12 05:40). Sprawdzić pozycję „kody błędów ksef” po około tygodniu.
+
+## 2026-12-25 04:45
+**Kanał:** brak (przebieg bez dostarczenia).
+**Co zrobione:** nic nowego nie poszło w świat. Jedyne otwarte zadanie planu to Z18 (zamknięcie doby), z godziną „nie wcześniej niż 05:40”, a przebieg ruszył o 04:43. Sprawdzone: /strefa-wiedzy/kody-bledow-ksef zwraca 200, w planie nie ma innych „- [ ]” ani „- [!]”.
+**Ruch:** pomiar-kanalow 24 h: 66 sesji ludzi, 82 odsłony, bez odsyłacza 35; 7 dni 512 sesji. Wyjścia do grupy KSeF 0.
+**Dowód:** cykl/plan-ruchu.md (Z18 otwarte), brak commitów w tym przebiegu.
+**Dla Pawła:**
+**Zostało otwarte:** Z18 (25.12 05:40). Sprawdzić pozycję „kody błędów ksef” po około tygodniu.
+
+## Strategia dobowa 2026-12-25
+**Wynik doby:** 65 sesji ludzi w 24 h (24.12: 76), 510 w 7 dni: bez odsyłacza 34, Google 11, Facebook 7, b2b 6, Threads 3, ChatGPT 2, Gemini 2. Wyjścia do grupy KSeF 0. Lejek 7 dni: 4 form_start, 0 wysłań. Outreach wstrzymany (0 odpowiedzi na 73; Zoho 23-25.12 bez odpowiedzi). GSC (odczyt 24.12, 28 dni): 284 kliknięcia, 16,2 tys. wyświetleń, poz. 12,3. Resend 21-24.12: 16 z 20 dostarczonych (nie outreach).
+**Trzy najważniejsze zadania dziś:** Z2 sprawdzenie DU o tokenach KSeF (termin 31.12), Z3/Z4 title i opis stron z wyświetleniami bez kliknięć (`numeracja-faktur-ksef-2027`, `ksef-2027-w-malej-firmie`, `oznaczenia-jpk-ksef`), Z8 ścieżka od wejścia do działania na `biala-lista-vat-nowe-api` (148 kliknięć / 28 dni).
+**Plan:** 20 zadań (cykl/plan-ruchu.md), 25.12 07:40 do 26.12 05:40, w tym 2 nocne (03:40, 05:40). Święto, bez maili.
+**Dla Pawła:** brak zadań blokujących. Opcjonalnie (3 min, https://biuro.fluxlab.pl/decyzje/): rekomenduję nie wznawiać outreachu przed 4.01; wznowienie dopiero z nowym segmentem i nową treścią, bo 73 maile dały 0 odpowiedzi.
