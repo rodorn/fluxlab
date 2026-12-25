@@ -47,10 +47,17 @@ export default function CaseStudy() {
                 Ile czasu pochłania proces przed automatyzacją i po niej
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-                Dwa procesy, które automatyzujemy najczęściej, rozpisane na
+                Dwa typowe procesy z działu sprzedaży, rozpisane na
                 czynności z minutami. Odznacz to, czego nie robisz, i
-                zobacz własną sumę. Opisy wdrożeń z nazwą firmy dodamy w
-                ramach{" "}
+                zobacz własną sumę. Gotowe wdrożenia, w tym finreal.pl,
+                opisujemy w{" "}
+                <Link
+                  href="/realizacje"
+                  className="text-accent hover:underline font-medium"
+                >
+                  realizacjach
+                </Link>
+                , a kolejne dodamy w ramach{" "}
                 <Link
                   href="/pilotaz"
                   className="text-accent hover:underline font-medium"

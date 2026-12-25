@@ -13,6 +13,7 @@
  * siebie w ogole wykonuje. Bez wpisywania i bez rejestracji.
  */
 
+import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -355,9 +356,13 @@ export default function PorownanieProcesu() {
           </div>
         </div>
         <p className="mt-4 pt-4 border-t border-gray-100 dark:border-gray-700 text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-          Skąd te minuty: {proces.skad} To model przepływu, nie opis wdrożenia u
-          firmy, bo takich wdrożeń jeszcze nie mamy. Wynik mówi, ile czasu zajmują
-          wypisane wyżej czynności, a nie ile zarobi na tym Twoja firma.
+          Skąd te minuty: {proces.skad} To model tego jednego przepływu, a nie
+          pomiar z konkretnego wdrożenia. Wdrożenia, które już zrobiliśmy, są w{" "}
+          <Link href="/realizacje" className="text-accent hover:underline font-medium">
+            realizacjach
+          </Link>
+          . Wynik mówi, ile czasu zajmują wypisane wyżej czynności, a nie ile
+          zarobi na tym Twoja firma.
         </p>
       </div>
     </div>
