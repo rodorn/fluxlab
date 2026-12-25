@@ -16087,3 +16087,20 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** commit dd73a6b7, Vercel success; Bing 10 adresów przyjętych; IndexNow Yandex i Naver przyjęły, wspólny punkt 403; GSC 1 prośba, potem limit dnia; LCP 1,9-2,5 s.
 **Dla Pawła:**
 **Zostało otwarte:** Z16 (prośby o indeksowanie wieczorem), Z19, Z20; odpowiedź FL_SoMe na temat posta.
+<!-- WYSLANO 2026-12-25 07:05 -->
+
+## 2026-12-25 08:45
+**Kanał:** brak (żadne zadanie z planu nie jest jeszcze do wzięcia).
+**Co zrobione:** nic nie dowieziono. Otwarte zostały tylko Z16 (nie wcześniej niż 22:40), Z19 (26.12 03:40) i Z20 (26.12 05:40), a Z1-Z15, Z17 i Z18 zamknął cykl o 06:58. Zmian na stronie nie robiono, bo to święto i nie ma blokady ruchu do usunięcia.
+**Ruch:** raport_ruchu.py, doba: 795 odsłon, 310 osób (spadek 30% wobec średniej); źródła: b2b-email 301, google 47, facebook 46, b2b 29, threads 29. Tydzień: 7234 odsłon, 2787 osób. Ludzie wg pomiar-kanalow.py (06:15): 65 sesji w 24 h. Lejek formularzy 7 dni: 4 starty, 0 wysłanych.
+**Dowód:** ostatni commit 8ac94247, bez nowych zmian.
+**Dla Pawła:**
+**Zostało otwarte:** Z16, Z19, Z20 w oknach czasowych planu.
+
+## 2026-12-25 10:45
+**Kanał:** 2, widoczność w asystentach AI.
+**Co zrobione:** do llms.txt dopisane darmowe narzędzie generator-regulaminu-sklepu, którego tam brakowało; Z16, Z19, Z20 czekają na okna planu.
+**Ruch:** raport_ruchu.py, doba: ok. 795 odsłon, 310 osób (b2b-email 301, google 47, facebook 46); ludzie wg pomiar-kanalow.py (06:15): 65 sesji w 24 h.
+**Dowód:** https://fluxlab.pl/llms.txt
+**Dla Pawła:**
+**Zostało otwarte:** Z16 (25.12 22:40), Z19 (26.12 03:40), Z20 (26.12 05:40).
