@@ -8,7 +8,14 @@ import { zglosFormularz } from "@/lib/zdarzenie";
 
 /** Pierwszy ekran na telefonie: jedno pole na numer, „Oddzwońcie do mnie”
  *  i WhatsApp. Na komputerze ukryte, tam hero ma pełny formularz. */
-export default function OddzwonTelefon({ formId }: { formId: string }) {
+export default function OddzwonTelefon({
+  formId,
+  zawsze = false,
+}: {
+  formId: string;
+  /** Pokaż także na komputerze. */
+  zawsze?: boolean;
+}) {
   const router = useRouter();
   const [wysylka, setWysylka] = useState(false);
   const [blad, setBlad] = useState<string | null>(null);
@@ -75,7 +82,7 @@ export default function OddzwonTelefon({ formId }: { formId: string }) {
         (e.target as HTMLElement).removeAttribute("aria-invalid");
         setBlad(null);
       }}
-      className="relative mx-auto mb-6 w-full max-w-md overflow-hidden rounded-2xl border border-gray-200 bg-white p-3 text-left shadow-lg shadow-accent/10 md:hidden dark:border-gray-700 dark:bg-gray-800"
+      className={`relative mx-auto w-full max-w-md overflow-hidden rounded-2xl border border-gray-200 bg-white p-3 text-left shadow-lg shadow-accent/10 dark:border-gray-700 dark:bg-gray-800 ${zawsze ? "mb-3" : "mb-6 md:hidden"}`}
     >
       <div
         aria-hidden="true"
