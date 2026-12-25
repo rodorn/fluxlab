@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import KatalogProduktow from "@/components/KatalogProduktow";
 import LiczbyFluxlab from "@/components/LiczbyFluxlab";
 import ZaZlotowke from "@/components/ZaZlotowke";
@@ -196,13 +197,49 @@ export default function ProduktyPage() {
         <Breadcrumbs href="/produkty" items={[{ label: "Cennik" }]} />
         <section className="pt-6 pb-10 lg:pb-12">
           <div className="container-wide">
-            <div className="max-w-3xl mx-auto text-center">
-              <p className="section-label mb-3">Cennik</p>
-              <h1 className="h1-strony">Usługi ze stałą ceną</h1>
-              <p className="hero-lead">
-                Od raportu za 19 zł po abonamenty i wdrożenia. Każda
-                pozycja ma podaną kwotę wejścia i konkretny efekt.
-              </p>
+            <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1.25fr_1fr] lg:items-start lg:gap-12">
+              <div>
+                <p className="section-label mb-3">Cennik</p>
+                <h1 className="h1-strony">Usługi ze stałą ceną</h1>
+                <p className="mt-4 text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                  Od raportu za 19 zł po abonamenty i wdrożenia. Każda pozycja
+                  ma podaną kwotę wejścia i konkretny efekt.
+                </p>
+                <h2
+                  id="co-chcesz"
+                  className="mb-3 mt-6 text-lg font-bold text-gray-900 dark:text-white"
+                >
+                  Co chcesz zrobić?
+                </h2>
+                <ul className="grid gap-3 sm:grid-cols-2">
+                  {CO_CHCESZ.map(({ cel, produkt }) => (
+                    <li key={produkt.href}>
+                      <Link
+                        href={produkt.href}
+                        className="flex h-full items-center justify-between gap-3 rounded-2xl border border-gray-200 p-4 transition-colors hover:border-accent dark:border-white/10"
+                      >
+                        <span className="text-sm font-semibold text-gray-900 dark:text-white">
+                          {cel}
+                        </span>
+                        <span className="shrink-0 text-sm font-bold text-accent">
+                          {produkt.price}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <FormularzKrotki
+                formId="cennik_gora"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o cenę"
+                opisPlaceholder="Czego potrzebujesz?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
+            </div>
+            <div className="mx-auto max-w-3xl text-center">
               <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
                 Darmowe sprawdzenia i kalkulatory są w dziale{" "}
                 <Link
@@ -225,29 +262,6 @@ export default function ProduktyPage() {
               </p>
             </div>
           </div>
-        </section>
-
-        <section className="container-wide pb-10" aria-labelledby="co-chcesz">
-          <h2 id="co-chcesz" className="h2-sekcji mb-6 text-center">
-            Co chcesz zrobić?
-          </h2>
-          <ul className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {CO_CHCESZ.map(({ cel, produkt }) => (
-              <li key={produkt.href}>
-                <Link
-                  href={produkt.href}
-                  className="flex h-full items-center justify-between gap-3 rounded-2xl border border-gray-200 p-4 transition-colors hover:border-accent dark:border-white/10"
-                >
-                  <span className="text-sm font-semibold text-gray-900 dark:text-white">
-                    {cel}
-                  </span>
-                  <span className="shrink-0 text-sm font-bold text-accent">
-                    {produkt.price}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
         </section>
 
         <section className="container-wide pb-10" aria-labelledby="na-poczatek">
@@ -324,7 +338,10 @@ export default function ProduktyPage() {
         </section>
 
         {Date.now() < Date.parse("2027-01-01T00:00:00+01:00") && (
-          <section className="container-wide pb-10" aria-labelledby="budzet-2026">
+          <section
+            className="container-wide pb-10"
+            aria-labelledby="budzet-2026"
+          >
             <div className="mx-auto max-w-4xl rounded-2xl bg-gray-50 p-6 dark:bg-white/5 md:p-8">
               <p className="section-label mb-2">Do 31 grudnia</p>
               <h2
@@ -340,7 +357,10 @@ export default function ProduktyPage() {
                 styczeń.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
-                <Link href="/ksef-integracja" className="btn-primary inline-flex">
+                <Link
+                  href="/ksef-integracja"
+                  className="btn-primary inline-flex"
+                >
                   Integracja z KSeF od 1 900 zł netto
                 </Link>
               </div>
