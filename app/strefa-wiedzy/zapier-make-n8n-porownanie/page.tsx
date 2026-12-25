@@ -143,6 +143,26 @@ export default function ZapierMakeN8nPorownanieArticle() {
                         </Link>{" "}
                         o rząd wielkości.
                       </p>
+                      <h2 className="h2-sekcji mb-4 mt-10">
+                        Kto wdroży automatyzację w n8n albo Make
+                      </h2>
+                      <p className="text-gray-600 dark:text-gray-400 mb-4">
+                        Robimy to w Fluxlab:{" "}
+                        <Link
+                          href="/wdrozenie-n8n-cena"
+                          className="font-medium text-accent hover:underline"
+                        >
+                          wdrożenie n8n od 790 zł
+                        </Link>
+                        , a scenariusze w Make i Zapierze opisujemy na stronie{" "}
+                        <Link
+                          href="/zapier-make"
+                          className="font-medium text-accent hover:underline"
+                        >
+                          wdrożenie Make i Zapiera
+                        </Link>
+                        .
+                      </p>
                     </div>
                   </div>
                 ),
