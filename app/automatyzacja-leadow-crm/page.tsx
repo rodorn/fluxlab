@@ -166,7 +166,7 @@ export default function AutomatyzacjaLeadowCRM() {
                 </Link>
                 .
               </p>
-              <div data-poza-reklama="" className="mt-10">
+              <div data-poza-reklama="" className="mt-10 md:hidden">
                 <TrackedCTA
                   href="#formularz"
                   location="lp_leadow_hero"
@@ -177,7 +177,20 @@ export default function AutomatyzacjaLeadowCRM() {
                   Sprawdź, gdzie gubisz leady: diagnoza 0 zł
                 </TrackedCTA>
               </div>
-              <FormularzKrotki formId="krotki_leadow" />
+              <div className="md:hidden">
+                <FormularzKrotki formId="krotki_leadow" />
+              </div>
+              <div className="hidden md:block">
+                <FormularzKrotki
+                  formId="krotki_leadow_gora"
+                  zawsze
+                  bezTelefonu
+                  opisOpcjonalny
+                  naglowek="Sprawdź, gdzie gubisz leady: diagnoza 0 zł"
+                  opisPlaceholder="Skąd przychodzą leady i jaki macie CRM?"
+                  przycisk="Wyślij, odpiszemy"
+                />
+              </div>
             </div>
           </div>
         </section>

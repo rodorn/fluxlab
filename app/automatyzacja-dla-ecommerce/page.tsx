@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import KupOnline from "@/components/KupOnline";
 import { OFERTA } from "@/lib/sprzedaz";
 import { zl } from "@/lib/wycena";
@@ -123,7 +124,16 @@ export default function AutomatyzacjaDlaEcommerce() {
                   systemy tak, żeby zamówienie przeszło całą drogę bez
                   ręcznego przepisywania danych.
             </p>
-            <div id="oferta" className="grid gap-4 sm:grid-cols-2 text-left scroll-mt-20">
+            <FormularzKrotki
+              formId="ecommerce_gora"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o automatyzację sklepu"
+              opisPlaceholder="Jaka platforma i co chcesz połączyć?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
+            <div id="oferta" className="mt-8 grid gap-4 sm:grid-cols-2 text-left scroll-mt-20">
               {["omnibus-sklep", "ceny-skan"].map((id) => (
                 <div key={id} className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5">
                   <p className="font-semibold text-gray-900 dark:text-white">{OFERTA[id].nazwa}</p>
