@@ -1,3 +1,4 @@
+import { timingSafeEqual } from "node:crypto";
 import { Resend } from "resend";
 import { powodZBody, skadZBody } from "@/lib/skad";
 import nodemailer from "nodemailer";
@@ -140,6 +141,17 @@ function originDozwolony(origin: string): boolean {
   );
 }
 
+/** Cichy test: nagłówek z sekretem z env. Zgłoszenie zapisuje się z firmą „TEST”
+ *  (po tym słowie FluxCRM oznacza lead jako testowy), a żaden mail nie wychodzi. */
+function cichyTest(req: Request): boolean {
+  const sekret = process.env.CICHY_TEST_SEKRET ?? "";
+  const podany = req.headers.get("x-cichy-test") ?? "";
+  if (sekret.length < 32) return false;
+  const a = Buffer.from(podany);
+  const b = Buffer.from(sekret);
+  return a.length === b.length && timingSafeEqual(a, b);
+}
+
 export async function POST(req: Request) {
   const origin = req.headers.get("origin");
   if (origin && !originDozwolony(origin)) {
@@ -244,13 +256,14 @@ export async function POST(req: Request) {
   // Rekord w kolektorze powstaje w chwili zdarzenia, przed mailem. Awaria
   // kolektora nie blokuje maila (blad tylko w konsoli), a awaria maila nie
   // kasuje rekordu.
-  await wyslijZgloszenie(
+  const cichy = cichyTest(req);
+  const zapisane = await wyslijZgloszenie(
     ladunekZgloszenia({
       // Kolektor wymaga adresu: przy samym telefonie zapisujemy adres
       // zastępczy, a numer jest w opisie.
       email: email || `telefon-${telefon.replace(/\D/g, "")}@brak-emaila.invalid`,
       imie,
-      firma: company,
+      firma: cichy ? `TEST ${company}`.trim() : company,
       rodzaj_problemu: problemType,
       skala: problemScale,
       preferowany_kontakt: contactPref,
@@ -267,6 +280,8 @@ export async function POST(req: Request) {
       ...utm,
     }),
   );
+
+  if (cichy) return NextResponse.json({ ok: zapisane, test: true });
 
   const polecenie = problemType === POLECENIE;
   const problemTypeLabel = polecenie
