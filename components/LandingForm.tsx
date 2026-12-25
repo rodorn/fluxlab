@@ -75,6 +75,14 @@ export default function LandingForm({
   }, []);
 
   // Szkic zostaje w przeglądarce, więc powrót do strony nie kasuje wpisanego.
+  // Opis przeniesiony w adresie z czatu (?opis=) albo ze strony demo (?temat=).
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const zAdresu = (q.get("opis") ?? q.get("temat") ?? "").trim().slice(0, 1000);
+    const m = formRef.current?.elements.namedItem("message") as HTMLTextAreaElement | null;
+    if (zAdresu && m) m.value = zAdresu;
+  }, []);
+
   useEffect(() => {
     try {
       const s = JSON.parse(localStorage.getItem(SZKIC_KLUCZ) ?? "null") as {
