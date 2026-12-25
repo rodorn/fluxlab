@@ -117,8 +117,8 @@ export default function Page() {
           </div>
         </div>
         <CTA
-          title="Faktury z Excela do KSeF"
-          description="Wgrywasz arkusz, a my wystawiamy faktury w KSeF."
+          naglowek="Faktury z Excela do KSeF"
+          opis="Wgrywasz arkusz, a my wystawiamy faktury w KSeF."
           etykieta="Zobacz, jak to działa"
           href="/faktury-z-excela-do-ksef"
         />
