@@ -12,6 +12,7 @@ import {
   type UslugaHandlowca,
 } from "@/lib/uslugiHandlowca";
 import { WARIANTY_CRM, abonamentCrm, type WariantCrm } from "@/lib/modulyCrm";
+import { doFormularza } from "@/lib/doFormularza";
 
 type FaktyStrony = {
   host: string;
@@ -90,33 +91,6 @@ const OBSZARY: Record<string, string> = {
 };
 
 const zl = (n: number) => `${n.toLocaleString("pl-PL")} zł`;
-
-function doFormularza(tekst: string, telefon = false) {
-  if (telefon)
-    window.dispatchEvent(
-      new CustomEvent("ustaw-forme-kontaktu", { detail: "phone" }),
-    );
-  const msg = document.getElementById("message") as HTMLTextAreaElement | null;
-  if (msg) {
-    Object.getOwnPropertyDescriptor(
-      HTMLTextAreaElement.prototype,
-      "value",
-    )?.set?.call(msg, tekst);
-    msg.dispatchEvent(new Event("input", { bubbles: true }));
-  }
-  document
-    .getElementById("kontakt")
-    ?.scrollIntoView({ behavior: "smooth", block: "start" });
-  window.setTimeout(() => {
-    (
-      document.getElementById(
-        telefon ? "phone" : "email",
-      ) as HTMLInputElement | null
-    )?.focus({
-      preventScroll: true,
-    });
-  }, 600);
-}
 
 function Chip({
   dobrze,
@@ -377,10 +351,10 @@ export default function WirtualnyHandlowiec() {
         ),
         jednorazowo ? `Jednorazowo: ${zl(jednorazowo)} netto` : "",
         miesiecznie ? `Miesięcznie: ${od}${zl(miesiecznie)} netto` : "",
+        telefon ? "Proszę o telefon." : "",
       ]
         .filter(Boolean)
         .join("\n"),
-      telefon,
     );
   }
 

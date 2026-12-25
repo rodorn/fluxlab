@@ -351,7 +351,7 @@ export default function ProductLanding(p: ProductLandingProps) {
                       opisOpcjonalny: p.krotkiZawsze.kanal,
                     }
                   : {})}
-              opcjeOpisu={p.opisFormularza?.podpowiedzi}
+              opcjeOpisu={p.krotkiZawsze?.kanal ? undefined : p.opisFormularza?.podpowiedzi}
             />
             )}
             {p.krotkiTelefon && (

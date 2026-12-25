@@ -2,17 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { doFormularza } from "@/lib/doFormularza";
 
 type Pomiar = { ttfb: number; calosc: number; kb: number; adres: string };
 type Wynik = { klient: Pomiar; fluxlab: Pomiar };
-
-function ustawWartosc(el: HTMLTextAreaElement, wartosc: string) {
-  Object.getOwnPropertyDescriptor(
-    HTMLTextAreaElement.prototype,
-    "value",
-  )?.set?.call(el, wartosc);
-  el.dispatchEvent(new Event("input", { bubbles: true }));
-}
 
 function domena(adres: string): string {
   try {
@@ -201,21 +194,9 @@ export default function WyscigStron() {
 
   function chceSzybsza() {
     if (!wynik) return;
-    document
-      .getElementById("kontakt")
-      ?.scrollIntoView({ behavior: "smooth", block: "start" });
-    const msg = document.getElementById("message") as HTMLTextAreaElement | null;
-    if (msg) {
-      ustawWartosc(
-        msg,
-        `Wyścig stron: ${domena(wynik.klient.adres)}: ${liczba(wynik.klient.calosc)} ms, ${kb(wynik.klient.kb)} KB. fluxlab.pl: ${liczba(wynik.fluxlab.calosc)} ms, ${kb(wynik.fluxlab.kb)} KB. Chcę szybszą stronę.`,
-      );
-    }
-    window.setTimeout(() => {
-      (document.getElementById("email") as HTMLInputElement | null)?.focus({
-        preventScroll: true,
-      });
-    }, 600);
+    doFormularza(
+      `Wyścig stron: ${domena(wynik.klient.adres)}: ${liczba(wynik.klient.calosc)} ms, ${kb(wynik.klient.kb)} KB. fluxlab.pl: ${liczba(wynik.fluxlab.calosc)} ms, ${kb(wynik.fluxlab.kb)} KB. Chcę szybszą stronę.`,
+    );
   }
 
   const zajety = faza === "pomiar" || faza === "jazda";

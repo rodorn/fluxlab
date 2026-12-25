@@ -17,6 +17,7 @@ import {
   terminTekst,
   type OpcjaStrony,
 } from "@/lib/opcjeStrony";
+import { doFormularza } from "@/lib/doFormularza";
 
 type Opcja = OpcjaStrony & { id: string };
 
@@ -224,19 +225,7 @@ export default function KonfiguratorStrony() {
     ]
       .filter(Boolean)
       .join("\n");
-    const pole = document.getElementById("message");
-    if (pole instanceof HTMLTextAreaElement) {
-      pole.value = tekst;
-      pole.dispatchEvent(new Event("input", { bubbles: true }));
-      document
-        .getElementById("kontakt")
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
-      window.setTimeout(() => {
-        document.getElementById("email")?.focus({ preventScroll: true });
-      }, 500);
-    } else {
-      window.location.href = "/#kontakt";
-    }
+    doFormularza(tekst);
   };
 
   return (

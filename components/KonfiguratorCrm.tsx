@@ -11,6 +11,7 @@ import {
   abonamentCrm,
   type WariantCrm,
 } from "@/lib/modulyCrm";
+import { doFormularza } from "@/lib/doFormularza";
 
 const zl = (n: number) =>
   String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
@@ -109,23 +110,7 @@ export default function KonfiguratorCrm() {
         : "") +
       `Abonament ${zl(miesiecznie)} zł netto miesięcznie, wdrożenie 1 zł, ` +
       `rok ${zl(rok)} zł netto.`;
-    const pole = document.getElementById(
-      "message",
-    ) as HTMLTextAreaElement | null;
-    if (!pole) {
-      window.location.href = "/#kontakt";
-      return;
-    }
-    const setter = Object.getOwnPropertyDescriptor(
-      HTMLTextAreaElement.prototype,
-      "value",
-    )?.set;
-    if (setter) setter.call(pole, tekst);
-    else pole.value = tekst;
-    pole.dispatchEvent(new Event("input", { bubbles: true }));
-    pole.scrollIntoView({ behavior: "smooth", block: "center" });
-    const email = document.getElementById("email") as HTMLInputElement | null;
-    window.setTimeout(() => email?.focus({ preventScroll: true }), 500);
+    doFormularza(tekst);
   }
 
   return (

@@ -30,13 +30,21 @@ export default function WlasnyCrm() {
       narzedzieWyzej
       tool={
         <>
+          <PodgladCrm />
+          <p className="mt-6 text-center">
+            <a href="#zamow" className="btn-primary">
+              Chcę przetestować 14 dni
+            </a>
+          </p>
           <KonfiguratorCrm />
-          <div data-poza-reklama="">
-            <KalkulatorLeadow />
-          </div>
-          <div className="mt-16">
-            <PodgladCrm />
-          </div>
+          <details data-poza-reklama="" className="mx-auto mt-12 max-w-3xl">
+            <summary className="cursor-pointer text-center font-semibold text-accent hover:underline">
+              Policz, ile kosztują Cię zgubione leady
+            </summary>
+            <div className="mt-8">
+              <KalkulatorLeadow />
+            </div>
+          </details>
         </>
       }
       cena="Wdrożenie 1 zł, abonament od 499 zł miesięcznie, ceny netto"
@@ -52,7 +60,7 @@ export default function WlasnyCrm() {
       h1="Gotowy CRM dla firmy: 499 zł miesięcznie za 3 osoby"
       start1zl
       krotkiPierwszyEkranTel
-      linkPodFormularzem={{ href: "#podglad-crm", tekst: "Zobacz panel FluxCRM na żywo ↓" }}
+      linkPodFormularzem={{ href: "#kup", tekst: "Policz abonament dla swojego zespołu ↓" }}
       punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
       lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
       podLeadem={
@@ -74,7 +82,8 @@ export default function WlasnyCrm() {
           </Link>
         </>
       }
-      ctaLabel="Policz abonament dla swojego zespołu"
+      ctaLabel="Wypróbuj panel na przykładzie"
+      bezNazwyNarzedzia
       checks={[
         {
           title: "Żaden lead nie ginie",
@@ -197,6 +206,16 @@ export default function WlasnyCrm() {
         },
       ]}
       formularzWyzej
+      opisFormularza={{
+        placeholder: "Jedno zdanie, np. „5 handlowców, leady z formularza i telefonu”",
+        podpowiedzi: [
+          "Test 14 dni",
+          "Leady z formularza",
+          "Leady z telefonu",
+          "Import z arkusza",
+          "Zmiana z innego CRM",
+        ],
+      }}
       formId="wlasny_crm"
       formHeading="Napisz, skąd dziś przychodzą Twoje leady"
       formIntro="Formularz, telefon, poczta, polecenia. Odpiszemy z zakresem i ceną."

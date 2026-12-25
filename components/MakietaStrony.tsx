@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { doFormularza } from "@/lib/doFormularza";
 
 type Wynik = {
   strona: {
@@ -43,18 +44,6 @@ function tekstNa(hex: string): string {
   });
   const l = 0.2126 * k[0] + 0.7152 * k[1] + 0.0722 * k[2];
   return l > 0.4 ? "#111827" : "#ffffff";
-}
-
-function doFormularza(tekst: string) {
-  const msg = document.getElementById("message") as HTMLTextAreaElement | null;
-  if (msg) {
-    Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, "value")?.set?.call(msg, tekst);
-    msg.dispatchEvent(new Event("input", { bubbles: true }));
-  }
-  document.getElementById("kontakt")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  window.setTimeout(() => {
-    (document.getElementById("email") as HTMLInputElement | null)?.focus({ preventScroll: true });
-  }, 600);
 }
 
 export default function MakietaStrony() {

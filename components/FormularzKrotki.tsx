@@ -313,13 +313,13 @@ export default function FormularzKrotki({
             </div>
           </fieldset>
         )}
-        {kanal && !telefon && (
+        {kanal && !telefon && !bezTelefonu && (
           <fieldset className="mt-0.5">
             <legend className="text-sm text-gray-700 dark:text-gray-300">
               Jak wolisz dostać odpowiedź?
             </legend>
             <div className="mt-1.5 flex flex-wrap gap-2">
-              {["E-mail z ceną (najszybciej)", "Telefon"].filter((o) => !bezTelefonu || o !== "Telefon").map((o) => (
+              {["E-mail z ceną (najszybciej)", "Telefon"].map((o) => (
                 <button
                   key={o}
                   type="button"
