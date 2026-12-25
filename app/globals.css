@@ -2620,6 +2620,9 @@ form[data-obszyta] .btn-primary::after {
     ),
     linear-gradient(135deg, #4338ca 0%, #4f46e5 45%, #6d28d9 100%);
 }
+body:has(#formularz) .stopka-cta {
+  display: none;
+}
 .stopka-cta::before {
   content: "";
   position: absolute;
