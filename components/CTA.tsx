@@ -31,21 +31,22 @@ export default function CTA({
         <div className="cta-koncowe">
           <h2 className="h2-sekcji">{naglowek}</h2>
           <p className="mt-3 text-gray-600 dark:text-gray-300">{opis}</p>
-          {href === "/kontakt" ? (
-            <FormularzKrotki
-              formId="cta_koncowe"
-              zawsze
-              bezTelefonu
-              opisOpcjonalny
-              naglowek={etykieta}
-              opisPlaceholder="Czego potrzebujesz?"
-              przycisk="Wyślij, odpiszemy z ceną"
-            />
-          ) : (
+          <FormularzKrotki
+            formId="cta_koncowe"
+            zawsze
+            bezTelefonu
+            opisOpcjonalny
+            naglowek={
+              href === "/kontakt" ? etykieta : "Zapytaj o swój przypadek"
+            }
+            opisPlaceholder="Czego potrzebujesz?"
+            przycisk="Wyślij, odpiszemy z ceną"
+          />
+          {href !== "/kontakt" && (
             <TrackedCTA
               href={href}
               location="cta_koncowe"
-              className="btn-primary mt-6"
+              className="btn-secondary mt-4"
             >
               {etykieta}
             </TrackedCTA>
