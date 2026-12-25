@@ -33,6 +33,27 @@ const LANDINGI_REKLAM = [
    zjechaniu z pierwszego ekranu, prowadzi do formularza tej strony
    (albo do /kontakt, gdy strona go nie ma) i chowa się przy formularzu,
    żeby nie zasłaniał pól. */
+/** Przewija prosto do pola kontaktu: najpierw w sekcji docelowej, potem w pierwszym
+ *  widocznym formularzu. Cel ukryty w zakładce i brak formularza: /kontakt. */
+function doPolaKontaktu(e: React.MouseEvent<HTMLAnchorElement>) {
+  const href = e.currentTarget.getAttribute("href") ?? "";
+  if (!href.startsWith("#")) return;
+  const sekcja = document.querySelector<HTMLElement>(href);
+  if (sekcja?.hasAttribute("data-pasek")) return;
+  const widoczne = [...document.querySelectorAll<HTMLElement>('form [name="kontakt"]')].filter(
+    (p) => p.offsetParent !== null,
+  );
+  const pole = widoczne.find((p) => sekcja?.contains(p)) ?? widoczne[0];
+  if (pole) {
+    e.preventDefault();
+    pole.scrollIntoView({ behavior: "smooth", block: "center" });
+    window.setTimeout(() => pole.focus({ preventScroll: true }), 700);
+  } else if (!sekcja || sekcja.offsetParent === null) {
+    e.preventDefault();
+    window.location.href = "/kontakt";
+  }
+}
+
 export default function PasekAkcji() {
   const sciezka = useSciezka();
   const wylaczony = BEZ_PASKA.some(
@@ -169,7 +190,10 @@ export default function PasekAkcji() {
         <a
           href={cel}
           tabIndex={widoczny ? 0 : -1}
-          onClick={() => zglosZdarzenie("klik_wycena")}
+          onClick={(e) => {
+            zglosZdarzenie("klik_wycena");
+            doPolaKontaktu(e);
+          }}
           className={`${przycisk} btn-primary`}
         >
           Wycena
@@ -188,6 +212,7 @@ export default function PasekAkcji() {
       <a
         href={cel}
         tabIndex={widoczny ? 0 : -1}
+        onClick={doPolaKontaktu}
         className="btn-primary btn-lg w-full"
       >
         {napis}
