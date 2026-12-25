@@ -104,6 +104,7 @@ export function adresZgloszen(): string {
 
 export async function wyslijZgloszenie(
   ladunek: LadunekZgloszenia,
+  cichyTest = false,
 ): Promise<boolean> {
   // Bez sekretu nie wysylamy nic. Repozytorium jest publiczne, wiec wartosc
   // moze pochodzic wylacznie ze zmiennej srodowiskowej.
@@ -112,7 +113,11 @@ export async function wyslijZgloszenie(
   try {
     const odp = await fetch(adresZgloszen(), {
       method: "POST",
-      headers: { "Content-Type": "application/json", "X-Sekret": sekret },
+      headers: {
+        "Content-Type": "application/json",
+        "X-Sekret": sekret,
+        ...(cichyTest ? { "X-Cichy-Test": "1" } : {}),
+      },
       body: JSON.stringify(ladunek),
       signal: AbortSignal.timeout(3000),
     });

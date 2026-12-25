@@ -141,8 +141,8 @@ function originDozwolony(origin: string): boolean {
   );
 }
 
-/** Cichy test: nagłówek z sekretem z env. Zgłoszenie zapisuje się z firmą „TEST”
- *  (po tym słowie FluxCRM oznacza lead jako testowy), a żaden mail nie wychodzi. */
+/** Cichy test: nagłówek z sekretem z env. Kolektor dostaje X-Cichy-Test
+ *  i FluxCRM zapisuje lead od razu jako testowy, a żaden mail nie wychodzi. */
 function cichyTest(req: Request): boolean {
   const sekret = process.env.CICHY_TEST_SEKRET ?? "";
   const podany = req.headers.get("x-cichy-test") ?? "";
@@ -261,7 +261,9 @@ export async function POST(req: Request) {
     ladunekZgloszenia({
       // Kolektor wymaga adresu: przy samym telefonie zapisujemy adres
       // zastępczy, a numer jest w opisie.
-      email: email || `telefon-${telefon.replace(/\D/g, "")}@brak-emaila.invalid`,
+      email: cichy
+        ? "cichy-test@fluxlab.pl"
+        : email || `telefon-${telefon.replace(/\D/g, "")}@brak-emaila.invalid`,
       imie,
       firma: cichy ? `TEST ${company}`.trim() : company,
       rodzaj_problemu: problemType,
@@ -279,6 +281,7 @@ export async function POST(req: Request) {
         .join("\n"),
       ...utm,
     }),
+    cichy,
   );
 
   if (cichy) return NextResponse.json({ ok: zapisane, test: true });
