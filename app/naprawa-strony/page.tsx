@@ -7,9 +7,9 @@ import BledyStronyZMaila from "@/components/BledyStronyZMaila";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "Bezpłatny audyt strony, poprawki od 250 zł netto | Fluxlab",
+  title: "Bezpłatny audyt strony, poprawki od 150 zł netto | Fluxlab",
   description:
-    "Sprawdzamy Twoją stronę za darmo: szybkość na telefonie, błędy techniczne i widoczność w Google. Poprawki tylko jeśli chcesz, od 250 zł netto.",
+    "Sprawdzamy Twoją stronę za darmo: szybkość na telefonie, błędy techniczne i widoczność w Google. Poprawki tylko jeśli chcesz, od 150 zł netto.",
   alternates: { canonical: "/naprawa-strony" },
   robots: { index: false, follow: true },
 };
@@ -106,7 +106,7 @@ export default async function Page({
                     <BledyStronyZMaila domena={domena} kody={kody} />
                   </Suspense>
                 )}
-                <h1 className="h1-strony mb-4">Naprawimy to od 250 zł netto</h1>
+                <h1 className="h1-strony mb-4">Naprawimy to od 150 zł netto</h1>
                 <p className="mb-8 text-lg lg:mb-0 leading-relaxed text-gray-700 dark:text-gray-300">
                   Zostaw telefon albo e-mail. Odeślemy listę poprawek z ceną,
                   zanim cokolwiek zrobimy. Płacisz dopiero po akceptacji
@@ -120,7 +120,7 @@ export default async function Page({
                 </p>
                 <h1 className="h1-strony mb-4">Bezpłatny audyt strony</h1>
                 <p className="mb-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                  Pokażemy, co nie działa. Poprawki od 250 zł netto, tylko gdy
+                  Pokażemy, co nie działa. Poprawki od 150 zł netto, tylko gdy
                   chcesz.
                 </p>
               </section>
