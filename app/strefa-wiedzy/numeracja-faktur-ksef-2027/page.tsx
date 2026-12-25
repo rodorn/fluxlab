@@ -96,7 +96,7 @@ export default function NumeracjaFakturKsef2027Article() {
                 co roku albo co miesiąc bez roku w numerze (FV 1, FV 2 albo
                 1/01). Pierwszy powtórzony numer w 2027{" "}
                 <Link
-                  href="/strefa-wiedzy/blad-w-fakturze-ksef"
+                  href="/strefa-wiedzy/kody-bledow-ksef"
                   className="text-accent hover:underline"
                 >
                   wróci jako odrzucenie

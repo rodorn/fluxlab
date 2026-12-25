@@ -506,6 +506,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/faktury-kosztowe-z-ksef", "Faktury kosztowe z KSeF"),
           s("/strefa-wiedzy/faktura-gdy-ksef-nie-dziala", "Faktura, gdy KSeF nie działa"),
           s("/strefa-wiedzy/blad-w-fakturze-ksef", "Błąd w fakturze w KSeF"),
+          s("/strefa-wiedzy/kody-bledow-ksef", "Kody błędów KSeF"),
           s("/strefa-wiedzy/faktura-zaliczkowa-ksef", "Faktura zaliczkowa w KSeF"),
           s("/strefa-wiedzy/oznaczenia-jpk-ksef", "Oznaczenia KSeF w JPK_VAT"),
           s("/strefa-wiedzy/numer-ksef-w-przelewie", "Numer KSeF w przelewie"),

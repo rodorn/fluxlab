@@ -484,6 +484,12 @@ export const categories: Category[] = [
           "Korekta, zły NIP i odrzucony plik: jak poprawić fakturę w KSeF.",
       },
       {
+        href: "/strefa-wiedzy/kody-bledow-ksef",
+        title: "Kody błędów KSeF",
+        description:
+          "430, 440, 450 i pozostałe kody: co znaczą i co zrobić.",
+      },
+      {
         href: "/strefa-wiedzy/faktura-dla-osoby-prywatnej-ksef",
         title: "Faktura dla osoby prywatnej a KSeF",
         description:

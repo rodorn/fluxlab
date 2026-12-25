@@ -1738,6 +1738,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł kosztu miesięcznie, automat od 990 zł."
   },
   {
+    "url": "/strefa-wiedzy/kody-bledow-ksef",
+    "tytul": "Kody błędów KSeF: 430, 440, 450 i co zrobić",
+    "opis": "Kody błędów faktury w KSeF: 440 duplikat, 450 błąd w treści, 430 zły plik, 410 brak uprawnień. Co oznacza każdy i co zrobić."
+  },
+  {
     "url": "/strefa-wiedzy/blad-w-fakturze-ksef",
     "tytul": "Błąd w fakturze w KSeF: jak ją poprawić",
     "opis": "Fakturę przyjętą przez KSeF poprawia tylko sprzedawca, fakturą korygującą. Przy złym NIP robi korektę do zera i nową fakturę, a odrzucony plik wysyła od nowa."

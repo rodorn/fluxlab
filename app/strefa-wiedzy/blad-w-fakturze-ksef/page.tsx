@@ -126,7 +126,14 @@ export default function BladWFakturzeKsefArticle() {
                   sprawdzenie numeru KSeF
                 </Link>{" "}
                 wyłapie literówkę w tym numerze, zanim korekta pójdzie do
-                systemu.
+                systemu. Odrzucony plik ma{" "}
+                <Link
+                  href="/strefa-wiedzy/kody-bledow-ksef"
+                  className="text-accent hover:underline"
+                >
+                  kod błędu KSeF
+                </Link>
+                .
               </p>
             </section>
             <section>
