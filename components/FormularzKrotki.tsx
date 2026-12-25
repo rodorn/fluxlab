@@ -217,7 +217,7 @@ export default function FormularzKrotki({
       <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
         Najszybciej przez formularz albo{" "}
         <a
-          href="https://wa.me/48665466565"
+          href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20fluxlab.pl.%20"
           data-cta="whatsapp_formularz"
           className="font-semibold text-accent underline underline-offset-2"
         >

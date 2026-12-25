@@ -271,7 +271,7 @@ export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
                 ·
               </span>
               <a
-                href="https://wa.me/48665466565"
+                href="https://wa.me/48665466565?text=Dzie%C5%84%20dobry%2C%20pisz%C4%99%20ze%20strony%20fluxlab.pl.%20"
                 target="_blank"
                 rel="noopener"
                 className="hover:text-accent transition-colors"
