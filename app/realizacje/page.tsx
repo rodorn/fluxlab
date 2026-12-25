@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { WDROZENIA } from "@/lib/wdrozenia";
 import RealizacjaFinreal from "@/components/RealizacjaFinreal";
 import RealizacjaFinrealSzczegoly from "@/components/RealizacjaFinrealSzczegoly";
@@ -221,6 +222,16 @@ export default function RealizacjePage() {
               </article>
             ))}
           </div>
+
+          <FormularzKrotki
+            formId="realizacje_srodek"
+            zawsze
+            bezTelefonu
+            opisOpcjonalny
+            naglowek="Chcesz coś podobnego?"
+            opisPlaceholder="Co ma powstać?"
+            przycisk="Wyślij, odpiszemy z ceną"
+          />
 
           <JakPracujemyLiczby />
 

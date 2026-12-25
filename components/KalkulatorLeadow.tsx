@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
+import { doFormularza } from "@/lib/doFormularza";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
-import TrackedCTA from "@/components/TrackedCTA";
 import WykresSlupkowy from "@/components/WykresSlupkowy";
 import Scenariusze, { type Scenariusz } from "@/components/Scenariusze";
 import {
@@ -370,14 +370,18 @@ export default function KalkulatorLeadow() {
           W diagnozie pokazujemy, gdzie w Twoim procesie tracisz czas i leady oraz
           który pierwszy etap warto zautomatyzować, żeby ten koszt spadł.
         </p>
-        <TrackedCTA
-          href="/kontakt"
-          location="calc_leads_result"
-          eventName="cta_click_calc_leads"
+        <button
+          type="button"
           className="btn-primary"
+          onClick={() => {
+            gaEvent("cta_click_calc_leads", { location: "calc_leads_result" });
+            doFormularza(
+              `Proszę o bezpłatną diagnozę obsługi leadów. Mamy ${data.leadyMies} zapytań miesięcznie, ${data.czasMin} min na jedno. Kalkulator pokazał ${fmtPLN(result.kosztRoczny)} zł rocznie.`,
+            );
+          }}
         >
           Zamawiam bezpłatną diagnozę
-        </TrackedCTA>
+        </button>
       </div>
     </div>
   );

@@ -282,7 +282,7 @@ export default function KosztRecznejObslugiLeadow() {
             </div>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <TrackedCTA
-                href="/kontakt"
+                href="#formularz"
                 location="article_koszt_cta_block"
                 label="Bezpłatna diagnoza"
                 eventName="cta_click_article_audit"
