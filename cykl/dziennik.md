@@ -16104,3 +16104,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** https://fluxlab.pl/llms.txt
 **Dla Pawła:**
 **Zostało otwarte:** Z16 (25.12 22:40), Z19 (26.12 03:40), Z20 (26.12 05:40).
+
+## 2026-12-25 12:45
+**Kanał:** 2, widoczność w wyszukiwarce i asystentach AI.
+**Co zrobione:** Z16 przed czasem, bo limit GSC był już odnowiony: prośby o zindeksowanie dla 6 zmienionych stron (z webhook z rana 7).
+**Ruch:** raport_ruchu.py, doba: ok. 795 odsłon, 310 osób (b2b-email 301, google 47, facebook 46); ludzie wg pomiar-kanalow.py (06:15): 65 sesji w 24 h.
+**Dowód:** gsc-indeksuj 12:43-12:45, 6/6 „prośba przesłana”: kody-bledow-ksef, oznaczenia-jpk-ksef, allegro-api-synchronizacja-ze-sklepem, sprawdz-kontrahenta, asystent-ai-na-stronie, ocr-a-ksef.
+**Dla Pawła:**
+**Zostało otwarte:** Z19 (26.12 03:40, zmiany nocne), Z20 (26.12 05:40, zamknięcie doby).
