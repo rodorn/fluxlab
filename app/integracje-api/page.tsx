@@ -100,11 +100,15 @@ export default function IntegracjeApi() {
               Łączymy systemy tak, żeby dane przechodziły same, bez ręcznego
               przepisywania. Spięcie dwóch systemów od 299 zł.
             </p>
-            <div data-poza-reklama="">
-              <a href="#formularz" className="btn-primary">
-                Policz zakres wyceny
-              </a>
-            </div>
+            <FormularzKrotki
+              formId="krotki_api"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o integrację"
+              opisPlaceholder="Jakie systemy połączyć?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
             <div className="text-left">
               <RamkaOferty
                 tytul="Wpięcie formularza w CRM: 299 zł netto"
@@ -114,7 +118,6 @@ export default function IntegracjeApi() {
                 przycisk="Opisz inny zakres"
               />
             </div>
-            <FormularzKrotki formId="krotki_api" />
           </div>
         </section>
 
