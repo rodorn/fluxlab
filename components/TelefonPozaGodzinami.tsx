@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -21,6 +22,7 @@ const pozaGodzinami = () =>
 export default function TelefonPozaGodzinami() {
   const okno = useRef<HTMLDialogElement>(null);
   const [otwarte, setOtwarte] = useState(false);
+  const sciezka = usePathname();
 
   useEffect(() => {
     const naKlik = (e: MouseEvent) => {
@@ -37,6 +39,10 @@ export default function TelefonPozaGodzinami() {
   useEffect(() => {
     if (otwarte) okno.current?.showModal();
   }, [otwarte]);
+
+  useEffect(() => {
+    okno.current?.close();
+  }, [sciezka]);
 
   return (
     <dialog
