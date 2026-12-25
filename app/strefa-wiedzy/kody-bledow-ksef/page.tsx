@@ -100,6 +100,10 @@ export default function Page() {
                 <Link href="/strefa-wiedzy/numeracja-faktur-ksef-2027" className="text-accent hover:underline">
                   numeracja na 2027
                 </Link>
+                . Skany spoza KSeF czyta{" "}
+                <Link href="/strefa-wiedzy/ocr-a-ksef" className="text-accent hover:underline">
+                  OCR, a KSeF daje dane wprost
+                </Link>
                 .
               </p>
             </section>

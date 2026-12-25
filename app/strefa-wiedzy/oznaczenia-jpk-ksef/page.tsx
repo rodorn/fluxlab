@@ -9,14 +9,14 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "BFK w JPK_VAT to faktura spoza KSeF, np. zagraniczna lub papierowa. OFF to faktura z awarii bez numeru, DI paragon i faktura offline bez numeru.";
+  "Faktura bez numeru KSeF dostaje w JPK_VAT: OFF (awaria), BFK (spoza KSeF, np. zagraniczna) albo DI (paragon, offline). Sprawdź, które wpisać.";
 
 export const metadata: Metadata = {
-  title: "Oznaczenia JPK a KSeF: BFK, OFF i DI, kiedy które | Fluxlab",
+  title: "BFK, OFF i DI w JPK_VAT: co zamiast numeru KSeF | Fluxlab",
   description:
-    "BFK w JPK_VAT to faktura spoza KSeF, np. zagraniczna lub papierowa. OFF to faktura z awarii bez numeru, DI paragon i faktura offline bez numeru.",
+    "Faktura bez numeru KSeF dostaje w JPK_VAT: OFF (awaria), BFK (spoza KSeF, np. zagraniczna) albo DI (paragon, offline). Sprawdź, które wpisać.",
   openGraph: {
-    title: "Oznaczenia JPK a KSeF: BFK, OFF i DI, kiedy które | Fluxlab",
+    title: "BFK, OFF i DI w JPK_VAT: co zamiast numeru KSeF | Fluxlab",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

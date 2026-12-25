@@ -118,8 +118,8 @@ export default function SprawdzKontrahentaPage() {
             <p className="section-label mb-3">Narzędzie</p>
             <h1 className="h1-strony">Sprawdź firmę, zanim wyślesz przelew</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Przed przelewem sprawdź status VAT, rachunek na białej liście, KRS
-              i CEIDG. Narzędzie robi to po NIP.
+              Jak sprawdzić firmę przed przelewem? Po NIP: status VAT, rachunek
+              na białej liście, KRS i CEIDG.
             </p>
           </div>
 

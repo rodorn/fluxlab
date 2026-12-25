@@ -6,13 +6,13 @@ export const poradnikiSklepy: Poradnik[] = [
     tytul: "Allegro API: integracja ze sklepem w 5 krokach",
     akcent: "integracja",
     opis: "Integracja z Allegro przez REST API w 5 krokach: logowanie OAuth, mapowanie kategorii, limity zapytań i import zamówień bez duplikatów.",
-    lead: "REST API Allegro pozwala sklepowi przez OAuth tworzyć i zmieniać oferty, aktualizować ceny i stany oraz pobierać zamówienia. Dzięki temu nie edytujesz niczego ręcznie w dwóch miejscach. Najpierw ustal, w którą stronę płyną dane.",
+    lead: "Allegro API to REST API, przez które sklep po logowaniu OAuth wystawia oferty, zmienia ceny i stany oraz pobiera zamówienia. Integrację zaczynasz od ustalenia, w którą stronę płyną dane.",
     klaster: "sklepy",
     ilustracja: "sklep",
     opublikowano: "2026-12-05",
     sekcje: [
       {
-        h: "Co synchronizujesz i w którą stronę",
+        h: "Allegro API: co synchronizujesz i w którą stronę",
         p: [
           "Błąd numer jeden to założenie, że „wszystko ma się synchronizować ze wszystkim”. Dwukierunkowa zgodność wszystkich pól kończy się wojną edycji: ktoś poprawia tytuł oferty w panelu Allegro, a integracja następnego dnia nadpisuje go danymi ze sklepu. Dla każdego pola wybierz jedno źródło prawdy.",
           "W typowym sklepie źródłem prawdy dla opisu, zdjęć, ceny bazowej i stanu jest system sklepu lub magazynu. Allegro jest kanałem sprzedaży, więc dane płyną do niego. W drugą stronę płyną tylko zamówienia i dane kupującego.",

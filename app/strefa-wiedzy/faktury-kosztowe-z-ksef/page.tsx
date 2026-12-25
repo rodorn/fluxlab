@@ -168,7 +168,11 @@ export default function FakturyKosztoweZKsefArticle() {
                 >
                   dokumentacja API KSeF
                 </a>
-                .
+                . Czy przy KSeF potrzebny jest jeszcze{" "}
+                <Link href="/strefa-wiedzy/ocr-a-ksef" className={link}>
+                  OCR faktur
+                </Link>
+                , zależy od tego, ile dostajesz ich spoza systemu.
               </p>
             </section>
 

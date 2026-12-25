@@ -6,7 +6,7 @@ export const poradnikiIntegracje: Poradnik[] = [
     tytul: "Webhook: co to jest? Przykład, test curl i HMAC",
     akcent: "Webhook",
     opis: "Webhook to adres, na który aplikacja sama wysyła dane w chwili zdarzenia. Różnica webhook a API, konfiguracja w 5 krokach, test curl i podpis HMAC.",
-    lead: "Webhook to adres URL w Twojej automatyzacji, na który inna aplikacja wysyła dane w momencie zdarzenia, na przykład nowego zamówienia. Dzięki temu nie musisz co kilka minut pytać o zmiany. Poniżej konfiguracja od zera, test i zabezpieczenie przed podszywaniem się.",
+    lead: "Webhook to adres URL, na który aplikacja sama wysyła dane w chwili zdarzenia. Przykład: sklep po nowym zamówieniu przesyła jego numer do Twojej automatyzacji. Niżej konfiguracja, test i zabezpieczenie.",
     klaster: "integracje",
     ilustracja: "polaczenia",
     opublikowano: "2026-12-05",
@@ -15,7 +15,7 @@ export const poradnikiIntegracje: Poradnik[] = [
         h: "Webhook a API: kto do kogo dzwoni",
         p: [
           "W zwykłym API (interfejsie programistycznym aplikacji) to Ty wysyłasz zapytanie i pytasz: czy są nowe zamówienia? Przy webhooku odwracasz kierunek: aplikacja nadawcy sama wysyła żądanie HTTP POST na Twój adres, gdy zamówienie powstanie. Nazywa się to też wywołaniem zwrotnym (callback) albo push.",
-          "Różnica ma konsekwencje praktyczne: reakcja następuje po sekundach, a nie po minutach, i nie zużywasz limitu zapytań na puste odpytywania. W darmowych i tanich planach narzędzi no-code harmonogram często działa co 5 do 15 minut, więc webhook bywa jedynym sposobem na szybką reakcję.",
+          "Reakcja następuje po sekundach i nie zużywasz limitu zapytań na puste odpytywania.",
         ],
         tabela: {
           naglowki: ["Cecha", "Odpytywanie (polling)", "Webhook"],
