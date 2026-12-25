@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CTA from "@/components/CTA";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -116,6 +117,7 @@ export default function IleKosztujeSklepPage() {
             </p>
           </div>
         </section>
+        <CTA naglowek="Podaj, czego potrzebuje Twój sklep" etykieta="Wycena sklepu" />
       </main>
 
       <script

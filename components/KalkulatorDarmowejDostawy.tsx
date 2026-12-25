@@ -520,7 +520,7 @@ export default function KalkulatorDarmowejDostawy() {
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Link
-              href={`/strony-www?${UTM}#sklep`}
+              href={`/strony-www?${UTM}#cennik`}
               onClick={() => zglosZdarzenie("klik_po_wyniku")}
               className="btn-primary inline-block px-5 py-2.5 text-sm"
             >

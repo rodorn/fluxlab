@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CTA from "@/components/CTA";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import KupOnline from "@/components/KupOnline";
@@ -215,6 +216,7 @@ export default function Page() {
             </div>
           </section>
         </div>
+        <CTA naglowek="Masz pytanie przed zamówieniem?" etykieta="Zapytaj o pakiet" />
       </main>
       <Footer />
     </>

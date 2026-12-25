@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { doFormularza } from "@/lib/doFormularza";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const UTM = "utm_source=narzedzie&utm_campaign=ile-kosztuje-sklep";
@@ -568,13 +569,21 @@ export default function KalkulatorKosztuSklepu() {
             produkty i akceptujesz.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            <Link
-              href={`/strony-www?${UTM}#sklep`}
-              onClick={() => zglosZdarzenie("klik_po_wyniku")}
-              className="btn-primary inline-block px-5 py-2.5 text-sm"
+            <button
+              type="button"
+              onClick={() => {
+                zglosZdarzenie("klik_po_wyniku");
+                doFormularza(
+                  [
+                    `Wycena sklepu. Produkty: ${PRODUKTY[produkty].nazwa}`,
+                    ...FUNKCJE.filter((x) => funkcje.includes(x.id)).map((x) => x.nazwa),
+                  ].join(", "),
+                );
+              }}
+              className="btn-primary px-5 py-2.5 text-sm"
             >
               Wyceń mój sklep
-            </Link>
+            </button>
             <Link
               href={`/narzedzia/kalkulator-marzy-sklepu-internetowego?${UTM}`}
               className="inline-block rounded-xl border border-white/30 px-4 py-2.5 text-sm font-medium text-white hover:border-white"
