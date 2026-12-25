@@ -26,6 +26,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <ProductLanding
+      krotkiZawsze={{
+        naglowek: "Zapytaj o wdrożenie asystenta",
+        opis: "Adres strony i o co pytają klienci",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       slug="asystent-ai-na-stronie"
       breadcrumb="Asystent AI na stronie"
       typ="usluga"

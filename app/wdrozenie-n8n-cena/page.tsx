@@ -28,6 +28,13 @@ export default function WdrozenieN8nCena() {
   return (
     <>
       <ProductLanding
+        krotkiZawsze={{
+          naglowek: "Zapytaj o wdrożenie n8n",
+          opis: "Co dziś robisz ręcznie?",
+          przycisk: "Wyślij, odpiszemy z ceną",
+          kanal: true,
+          bezTelefonu: true,
+        }}
         slug="wdrozenie-n8n-cena"
         breadcrumb="Wdrożenie n8n, cena"
         eyebrow="n8n"
