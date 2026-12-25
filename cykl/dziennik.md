@@ -16079,3 +16079,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Trzy najważniejsze zadania dziś:** Z2 sprawdzenie DU o tokenach KSeF (termin 31.12), Z3/Z4 title i opis stron z wyświetleniami bez kliknięć (`numeracja-faktur-ksef-2027`, `ksef-2027-w-malej-firmie`, `oznaczenia-jpk-ksef`), Z8 ścieżka od wejścia do działania na `biala-lista-vat-nowe-api` (148 kliknięć / 28 dni).
 **Plan:** 20 zadań (cykl/plan-ruchu.md), 25.12 07:40 do 26.12 05:40, w tym 2 nocne (03:40, 05:40). Święto, bez maili.
 **Dla Pawła:** brak zadań blokujących. Opcjonalnie (3 min, https://biuro.fluxlab.pl/decyzje/): rekomenduję nie wznawiać outreachu przed 4.01; wznowienie dopiero z nowym segmentem i nową treścią, bo 73 maile dały 0 odpowiedzi.
+
+## 2026-12-25 06:58
+**Kanał:** 2 (widoczność w Google i asystentach AI).
+**Co zrobione:** Z1-Z15, Z17 i Z18 z planu: odczyt GSC, nowe tytuły i wstępy na stronach z pozycji 8-28, linki do /strefa-wiedzy/ocr-a-ksef, zgłoszenia do Google, Bing i IndexNow; strony zmienione po 22.12 pominięte.
+**Ruch:** 24 h: 65 sesji (bez odsyłacza 34, Google 11, Facebook 7, b2b 6, Threads 3, ChatGPT 2, Gemini 2); 7 dni: 510 (pomiar-kanalow.py, 25.12 06:15). GSC 28 dni: 289 kliknięć, 16,3 tys. wyświetleń, indeks 440.
+**Dowód:** commit dd73a6b7, Vercel success; Bing 10 adresów przyjętych; IndexNow Yandex i Naver przyjęły, wspólny punkt 403; GSC 1 prośba, potem limit dnia; LCP 1,9-2,5 s.
+**Dla Pawła:**
+**Zostało otwarte:** Z16 (prośby o indeksowanie wieczorem), Z19, Z20; odpowiedź FL_SoMe na temat posta.
