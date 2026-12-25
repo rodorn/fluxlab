@@ -113,6 +113,20 @@ export default function AiWAutomatyzacjiFirmPage() {
               decyzje o wyższym ryzyku.
             </p>
 
+            <h2 className="mt-10 mb-4 h2-sekcji">
+              Co robi agencja automatyzacji
+            </h2>
+            <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+              Rozpisuje proces, wybiera krok, który zjada najwięcej czasu, łączy
+              systemy i pilnuje, żeby działały dalej. W Fluxlab zaczynamy od
+              jednego etapu: pierwszy krok kosztuje od 900 zł netto i działa po
+              5 dniach roboczych. Zakres opisuje{" "}
+              <Link href="/automatyzacja-procesow-biznesowych" className="text-accent hover:underline">
+                automatyzacja procesów biznesowych
+              </Link>
+              .
+            </p>
+
             <h2 className="mt-10 mb-6 h2-sekcji">Najczęstsze pytania</h2>
             <div className="space-y-4">
               {faq.map((item) => (

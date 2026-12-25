@@ -348,6 +348,28 @@ export default function MakeVsN8nCrm() {
                         </Link>
                         .
                       </p>
+                      <h2 className="h2-sekcji mb-4 mt-10">
+                        Kto wdraża automatyzacje n8n i Make dla firm
+                      </h2>
+                      <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Wdrażamy oba narzędzia. Najpierw sprawdzamy, które wyjdzie
+                        taniej przy Twojej liczbie leadów, potem budujemy
+                        przepływ i podpinamy go do CRM.{" "}
+                        <Link
+                          href="/wdrozenie-n8n-cena"
+                          className="text-accent hover:underline"
+                        >
+                          Wdrożenie n8n
+                        </Link>{" "}
+                        kosztuje od 790 zł netto, a{" "}
+                        <Link
+                          href="/zapier-make"
+                          className="text-accent hover:underline"
+                        >
+                          scenariusze w Make
+                        </Link>{" "}
+                        wyceniamy po opisie procesu.
+                      </p>
                     </div>
                   </div>
                 ),
