@@ -274,12 +274,15 @@ export default function StronaGlowna({
                   Nowa w 2 dni za 1 050 zł
                 </Link>
               </p>
-              <Link
-                href="/strony-www"
-                className="btn-primary btn-lg mt-5 w-full sm:w-auto sm:min-w-60"
-              >
-                Zamów stronę, 1 050 zł
-              </Link>
+              <FormularzKrotki
+                formId="krotki_home_audyt"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Wolisz, żebyśmy sprawdzili za Ciebie?"
+                opisPlaceholder="Adres strony albo czego potrzebujesz"
+                przycisk="Wyślij, odpiszemy z listą i ceną"
+              />
             </>
           ) : wariant === "telefon" ? (
             <>
