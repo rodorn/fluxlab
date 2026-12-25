@@ -169,7 +169,7 @@ export default function MakeVsN8nCrm() {
                 sytuacjach.
               </p>
               <TrackedCTA
-                href="#sekcje"
+                href="#formularz"
                 location="article_make-vs-n8n-crm_hero"
                 label="Bezpłatna diagnoza"
                 eventName="cta_click_article_audit"

@@ -138,7 +138,7 @@ export default function AutomatyzacjaCrmLeasing() {
                 leasingodawcy. Zgodnie z RODO.
               </p>
               <TrackedCTA
-                href="#sekcje"
+                href="#formularz"
                 location="article_automatyzacja-crm-leasing_hero"
                 label="Bezpłatna diagnoza"
                 eventName="cta_click_article_audit"

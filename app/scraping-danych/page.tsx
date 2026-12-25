@@ -96,7 +96,7 @@ export default function ScrapingDanychPage() {
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center gap-4">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="hero_scraping"
                   label="diagnoza"
                   eventName="cta_click_hero_scraping_audit"

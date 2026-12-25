@@ -139,7 +139,7 @@ export default function AutomatycznePrzypisywanieLeadow() {
               </p>
               <div className="mt-8 flex">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="article_routing_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_article_audit"

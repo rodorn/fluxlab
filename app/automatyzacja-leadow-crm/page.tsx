@@ -168,7 +168,7 @@ export default function AutomatyzacjaLeadowCRM() {
               </p>
               <div data-poza-reklama="" className="mt-10">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="lp_leadow_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_landing_audit"
@@ -189,7 +189,7 @@ export default function AutomatyzacjaLeadowCRM() {
           <DrogaLeada />
           <div className="mt-8 text-center">
             <TrackedCTA
-              href="#sekcje"
+              href="#formularz"
               location="lp_leadow_po_drodze"
               label="Bezpłatna diagnoza"
               eventName="cta_click_landing_audit"

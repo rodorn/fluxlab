@@ -135,7 +135,7 @@ export default function N8nDlaCrm() {
                 n8n, który robi resztę.
               </p>
               <TrackedCTA
-                href="#sekcje"
+                href="#formularz"
                 location="article_n8n-dla-crm_hero"
                 label="Bezpłatna diagnoza"
                 eventName="cta_click_article_audit"

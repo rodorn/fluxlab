@@ -144,7 +144,7 @@ export default function Pilotaz() {
                 tajemnic handlowych.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="#sekcje" className="btn-primary">
+                <Link href="#formularz" className="btn-primary">
                   Aplikuj do programu case study
                 </Link>
               </div>

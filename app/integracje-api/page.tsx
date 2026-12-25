@@ -101,7 +101,7 @@ export default function IntegracjeApi() {
               przepisywania. Spięcie dwóch systemów od 299 zł.
             </p>
             <div data-poza-reklama="">
-              <a href="#sekcje" className="btn-primary">
+              <a href="#formularz" className="btn-primary">
                 Policz zakres wyceny
               </a>
             </div>

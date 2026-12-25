@@ -126,7 +126,7 @@ export default function AutomatyzacjaDlaAgencjiMarketingowych() {
                   się klientem, a nie składaniem slajdów.
             </p>
             <div>
-              <a href="#sekcje" className="btn-primary">Bezpłatna diagnoza</a>
+              <a href="#formularz" className="btn-primary">Bezpłatna diagnoza</a>
             </div>
           </div>
         </section>

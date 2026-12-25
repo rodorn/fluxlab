@@ -2,9 +2,12 @@
  *  i ustawia kursor w polu kontaktu. Bez formularza na stronie: szkic trafia
  *  do formularza na stronie głównej. */
 export function doFormularza(tekst: string) {
-  const pole = document.querySelector<HTMLTextAreaElement | HTMLInputElement>(
-    'textarea[name="message"], input[name="message"]',
-  );
+  const widoczne = [
+    ...document.querySelectorAll<HTMLTextAreaElement | HTMLInputElement>(
+      'textarea[name="message"], input[name="message"]',
+    ),
+  ].filter((p) => p.offsetParent !== null);
+  const pole = widoczne.find((p) => p instanceof HTMLTextAreaElement) ?? widoczne[0];
   const formularz = pole?.form;
   if (!pole || !formularz) {
     try {

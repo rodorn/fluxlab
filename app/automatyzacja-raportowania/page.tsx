@@ -84,7 +84,7 @@ export default function AutomatyzacjaRaportowania() {
               790 zł.
             </p>
             <div data-poza-reklama="">
-              <a href="#sekcje" className="btn-primary">
+              <a href="#formularz" className="btn-primary">
                 Policz zakres wyceny
               </a>
             </div>

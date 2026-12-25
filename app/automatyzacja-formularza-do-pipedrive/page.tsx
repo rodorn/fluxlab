@@ -156,7 +156,7 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="article_formularz_pipedrive_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_article_audit"

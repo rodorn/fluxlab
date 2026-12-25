@@ -130,7 +130,7 @@ export default function CzasReakcjiNaLeada() {
               </p>
               <div className="mt-8 flex">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="article_speed_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_article_audit"

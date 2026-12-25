@@ -173,7 +173,7 @@ export default function CrmJakoSystemPracy() {
               </p>
               <div className="mt-8 flex">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="article_crm-jako-system-pracy_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_article_audit"

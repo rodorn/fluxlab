@@ -2,6 +2,7 @@
 
 import { useSciezka } from "@/lib/use-sciezka";
 import TrackedCTA from "@/components/TrackedCTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import LandingForm from "@/components/LandingForm";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
 
@@ -18,25 +19,37 @@ interface CTAProps {
  */
 export default function CTA({
   naglowek = "Nie wiesz, od czego zacząć?",
-  opis = "Opisujesz proces w krótkim formularzu. W godzinę odpisujemy, co da się zautomatyzować, za ile i w jakim terminie. Bez zobowiązań.",
+  opis = "Zostaw kontakt i jedno zdanie o sprawie. Odpiszemy, co da się zrobić, za ile i w jakim terminie. Bez zobowiązań.",
   etykieta = "Bezpłatna diagnoza",
   href = "/kontakt",
 }: CTAProps = {}) {
   const pathname = useSciezka();
   if (pathname === "/kontakt") return <CTAFormularz />;
   return (
-    <section className="py-4 lg:py-7" aria-label="Kontakt">
+    <section id="formularz" className="scroll-mt-20 py-4 lg:py-7" aria-label="Kontakt">
       <div className="container-wide">
         <div className="cta-koncowe">
           <h2 className="h2-sekcji">{naglowek}</h2>
           <p className="mt-3 text-gray-600 dark:text-gray-300">{opis}</p>
-          <TrackedCTA
-            href={href}
-            location="cta_koncowe"
-            className="btn-primary mt-6"
-          >
-            {etykieta}
-          </TrackedCTA>
+          {href === "/kontakt" ? (
+            <FormularzKrotki
+              formId="cta_koncowe"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek={etykieta}
+              opisPlaceholder="Czego potrzebujesz?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
+          ) : (
+            <TrackedCTA
+              href={href}
+              location="cta_koncowe"
+              className="btn-primary mt-6"
+            >
+              {etykieta}
+            </TrackedCTA>
+          )}
         </div>
       </div>
     </section>

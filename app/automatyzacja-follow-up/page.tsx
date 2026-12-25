@@ -165,7 +165,7 @@ export default function AutomatyzacjaFollowUp() {
               </p>
               <div className="mt-8 flex">
                 <TrackedCTA
-                  href="#sekcje"
+                  href="#formularz"
                   location="article_automatyzacja-follow-up_hero"
                   label="Bezpłatna diagnoza"
                   eventName="cta_click_article_audit"
