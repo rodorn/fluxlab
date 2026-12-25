@@ -92,6 +92,12 @@
       "od": 601,
       "akapity": [
         "W FluxLab pierwszą działającą wersję własnego CRM (FluxCRM) uruchamiamy w 3 tygodnie, a pełne wdrożenie trwa 4⁠–⁠8 tygodni. Wdrożenie kosztuje 1 zł, a abonament zaczyna się od 499 zł miesięcznie netto za 3 konta. Każde kolejne konto to 99 zł miesięcznie. Serwer stoi w Unii, a kopie zapasowe i aktualizacje są w cenie abonamentu."
+      ],
+      "linki": [
+        {
+          "tekst": "CRM dla firm leasingowych i brokerów leasingu",
+          "href": "/automatyzacja-crm-leasing"
+        }
       ]
     }
   ],

@@ -65,6 +65,12 @@
         "Może to być gotowy system branżowy albo system budowany dla Twojego biura. Podstawą jest sprawa kredytowa, a kontakt to tylko jej część. Start trwa od tygodnia do trzech, razem z przeniesieniem spraw z arkusza. Koszt to wyższy abonament albo jednorazowe wdrożenie i potem opieka; o opiekę, aktualizacje i własność danych pytaj już na pierwszej rozmowie.",
         "Agnieszka sprawdza system na parze od dewelopera. Formularz wpada na listę w minutę, rozmowa kończy się zadaniem „oddzwoń w czwartek o 10:00”, w czwartek rano telefon przypomina, a Ola widzi to samo zadanie. Lista dokumentów do hipoteki jest gotowa, prośba do klienta idzie jednym SMS-em, a każdy dosłany dokument odhacza się sam. Nieodebrane połączenie od razu tworzy zadanie oddzwonienia, a rano lista pokazuje, kto czeka najdłużej.",
         "Minus: wybór jest mniejszy, a biuro zależy od jednego dostawcy. Jeśli obok hipotek robisz leasing albo ubezpieczenia, zobacz, jak te sprawy wyglądają w środku. Wynik wobec kartki: wszystkie cztery cele tak, pod warunkiem że przed zakupem zobaczysz w systemie swoją prawdziwą sprawę, od zapytania do prowizji."
+      ],
+      "linki": [
+        {
+          "tekst": "CRM dla firm leasingowych i brokerów leasingu",
+          "href": "/automatyzacja-crm-leasing"
+        }
       ]
     },
     {
