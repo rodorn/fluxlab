@@ -38,8 +38,9 @@ export default function WdrozenieN8nCena() {
         slug="wdrozenie-n8n-cena"
         breadcrumb="Wdrożenie n8n, cena"
         eyebrow="n8n"
-        h1="n8n cena: ile kosztuje wdrożenie"
-        lead="Cena n8n to cztery pozycje: licencja, serwer, praca i opieka. Każdą podajemy z widełkami, żeby budżet dało się oszacować bez zapytania ofertowego."
+        h1="Wdrożenie n8n: cena i zakres"
+        lead="Wdrożenie n8n kosztuje u nas od 790 zł netto za gotowy przepływ, a prosty działa po 2 do 3 dniach roboczych. Licencja to 0 zł, serwer 30 do 90 zł miesięcznie."
+        cena="Wdrożenie od 790 zł netto"
         ctaLabel="Policz swój koszt"
         ctaNote="Kalkulator niżej, bez rejestracji"
         tool={<KalkulatorAutomatyzacji />}
@@ -109,10 +110,6 @@ export default function WdrozenieN8nCena() {
           {
             q: "Ile trwa wdrożenie?",
             a: "Pojedynczy przepływ to dwa, trzy dni robocze od otrzymania dostępów. Komplet startowy: jeden do dwóch tygodni.",
-          },
-          {
-            q: "Czym przepływ za 790 zł różni się od pierwszego kroku automatyzacji?",
-            a: "Przepływ wyceniamy za jeden scenariusz w n8n: prosty 790 do 1 500 zł, rozbudowany 1 500 do 3 500 zł. Pierwszy krok automatyzacji to pakiet z diagnozą procesu przed wyceną: jeden etap za 900, 1 200 albo 1 500 zł netto, gotowy w 5 dni, diagnoza 0 zł.",
           },
           {
             q: "Co, jeśli zechcemy to przenieść gdzie indziej?",
