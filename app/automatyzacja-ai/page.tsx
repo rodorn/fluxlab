@@ -35,16 +35,49 @@ export const metadata: Metadata = {
 };
 
 const useCases = [
-  "Klasyfikacja zapytań: temat, typ klienta, pilność.",
-  "Streszczenia długich maili, notatek i zgłoszeń.",
-  "Szkice odpowiedzi i sugestie kolejnych kroków dla obsługi i sprzedaży.",
+  {
+    nazwa: "Maile z zapytaniami",
+    opis: "AI rozpoznaje temat i pilność, streszcza długą wiadomość i przygotowuje szkic odpowiedzi do zatwierdzenia.",
+    cena: "od 900 zł netto",
+    href: "#krotki-automatyzacja_ai",
+  },
+  {
+    nazwa: "Faktury z poczty",
+    opis: "Każda faktura w PDF trafia do folderu miesiąca na Dysku Google i jako wiersz do arkusza.",
+    cena: "29 zł netto miesięcznie",
+    href: "/faktury-z-maila-na-dysk",
+  },
+  {
+    nazwa: "Przepisywanie faktur do Excela",
+    opis: "Wgrywasz PDF-y i dostajesz tabelę z numerem, datami, NIP-ami i kwotami.",
+    cena: "49 zł netto miesięcznie",
+    href: "/faktury-pdf-do-excela",
+  },
+  {
+    nazwa: "Załączniki od stałych nadawców",
+    opis: "Pliki z maili same trafiają do folderów na Dysku Google, osobno dla każdego nadawcy.",
+    cena: "19 zł netto miesięcznie",
+    href: "/zalaczniki-z-maila-do-folderow",
+  },
+  {
+    nazwa: "Raporty z kilku programów",
+    opis: "Dane z CRM, sklepu albo arkusza zbierają się same w jeden raport.",
+    cena: "od 790 zł netto",
+    href: "/automatyzacja-raportowania",
+  },
+  {
+    nazwa: "Pytania klientów na stronie",
+    opis: "Asystent odpowiada z Twojego cennika i regulaminu, a trudne sprawy przekazuje człowiekowi.",
+    cena: "od 790 zł netto",
+    href: "/asystent-ai-na-stronie",
+  },
 ];
 
 const faqs = [
   {
     question: "Co obejmuje automatyzacja AI dla firm?",
     answer:
-      "Sortowanie zapytań, analizę dokumentów, raporty.",
+      "Sortowanie maili i zapytań, szkice odpowiedzi, odczyt faktur i innych dokumentów oraz raporty. Jeden proces automatyzujemy od 900 zł netto, w 5 dni roboczych.",
   },
   {
     question: "Czy automatyzacja AI B2B wymaga danych firmy?",
@@ -125,20 +158,30 @@ export default function AutomatyzacjaAI() {
             ariaLabel="Sekcje usługi automatyzacji AI"
             tabs={[
               {
-                label: "Gdzie AI ma sens",
+                label: "Co automatyzujemy",
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
                       <h2 className="h2-sekcji mb-8">
-                        Gdzie AI ma sens
+                        Automatyzacja biura: maile, dokumenty i raporty
                       </h2>
-                      <ul className="grid gap-4">
-                        {useCases.map((item) => (
-                          <li
-                            key={item}
-                            className="card-lift rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 text-gray-700 dark:text-gray-300"
-                          >
-                            {item}
+                      <ul className="grid gap-4 sm:grid-cols-2">
+                        {useCases.map((x) => (
+                          <li key={x.nazwa}>
+                            <Link
+                              href={x.href}
+                              className="card-lift block h-full rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6"
+                            >
+                              <h3 className="font-semibold text-gray-900 dark:text-white">
+                                {x.nazwa}
+                              </h3>
+                              <p className="mt-1 text-gray-700 dark:text-gray-300">
+                                {x.opis}
+                              </p>
+                              <p className="mt-2 text-sm font-semibold text-accent">
+                                {x.cena} →
+                              </p>
+                            </Link>
                           </li>
                         ))}
                       </ul>
