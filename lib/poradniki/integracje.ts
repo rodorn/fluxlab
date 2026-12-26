@@ -225,6 +225,12 @@ export const poradnikiIntegracje: Poradnik[] = [
       { href: "/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer", tytul: "n8n, Zapier czy własny serwer" },
       { href: "/wdrozenie-n8n-cena", tytul: "Wdrożenie n8n: cena" },
     ],
+    oferta: {
+      tytul: "Wdrożenie n8n od 790 zł netto",
+      tekst: "Jeden gotowy przepływ od 790 zł. Serwer z kopiami zapasowymi, trzy przepływy i miesiąc opieki: 2 400 zł.",
+      href: "/wdrozenie-n8n-cena",
+      przycisk: "Wdrożenie n8n: cena i zakres",
+    },
     cta: { tytul: "Wolisz, żeby n8n postawił ktoś inny?", opis: "Wdrażamy n8n na Twoim serwerze z kopiami, monitoringiem i pierwszymi przepływami.", href: "/wdrozenie-n8n-cena", przycisk: "Zobacz wdrożenie n8n" },
   },
   {
