@@ -91,4 +91,65 @@ export const PASEK_PRODUKT: Record<string, string> = {
   "token-ksef": KSEF_ODBIOR,
   "certyfikat-ksef": KSEF_ODBIOR,
   "biala-lista-vat-nowe-api": "monitoring-kontrahentow",
+  "make-pierwszy-scenariusz": N8N,
+  "n8n-docker-instalacja": N8N,
+  "limity-api-rate-limit": N8N,
+  "duplikaty-w-automatyzacjach": N8N,
+  "szybkosc-strony-dla-malej-firmy": "naprawa-krytyczna",
+  "domena-i-hosting-dla-firmy": "strona-3-dni",
+  "forma-opodatkowania-2027-6-ruchow": PODATEK,
+};
+
+/** Usługi wyceniane, bez zakupu od ręki: tylko dolny pasek. Ceny jak na stronach usług. */
+type Usluga = { id: string; nazwa: string; cena: string; strona: string };
+const E_DORECZENIA: Usluga = {
+  id: "e-doreczenia",
+  nazwa: "Pisma z e-Doręczeń w Twoim systemie",
+  cena: "od 1 490 zł netto",
+  strona: "/e-doreczenia-integracja",
+};
+const INTEGRACJA: Usluga = {
+  id: "integracja",
+  nazwa: "Połączenie dwóch systemów",
+  cena: "od 299 zł netto",
+  strona: "/integracje-api",
+};
+const AUTOMATYZACJA: Usluga = {
+  id: "automatyzacja",
+  nazwa: "Pierwszy zautomatyzowany proces",
+  cena: "od 900 zł netto",
+  strona: "/automatyzacja-procesow-biznesowych",
+};
+const LANDING: Usluga = {
+  id: "landing",
+  nazwa: "Landing page na zamówienie",
+  cena: "od 490 zł netto",
+  strona: "/landing-page-na-zamowienie",
+};
+
+export const PASEK_USLUGA: Record<string, Usluga> = {
+  "czy-firma-ma-adres-do-e-doreczen": E_DORECZENIA,
+  "e-doreczenia-w-firmie": E_DORECZENIA,
+  "e-doreczenia-adres-prywatny-i-firmowy": E_DORECZENIA,
+  "allegro-api-synchronizacja-ze-sklepem": INTEGRACJA,
+  "webhook-co-to-jest": INTEGRACJA,
+  "integracja-z-kurierami": INTEGRACJA,
+  "automatyczne-faktury-w-sklepie": INTEGRACJA,
+  "klucz-api-czy-oauth": INTEGRACJA,
+  "api-rest-dla-no-code": INTEGRACJA,
+  "synchronizacja-stanow-magazynowych": INTEGRACJA,
+  "integracja-sklepu-z-hurtownia": INTEGRACJA,
+  "zwroty-i-reklamacje-w-sklepie": INTEGRACJA,
+  "ai-w-automatyzacji-firm": AUTOMATYZACJA,
+  "automatyzacja-vs-zatrudnienie": AUTOMATYZACJA,
+  "ile-kosztuje-automatyzacja-procesu": AUTOMATYZACJA,
+  "automatyzacja-fakturowania-w-malej-firmie": AUTOMATYZACJA,
+  "jak-policzyc-roi-z-automatyzacji": AUTOMATYZACJA,
+  "automatyzacja-kancelarii-prawnej": AUTOMATYZACJA,
+  "automatyzacja-biura-rachunkowego": AUTOMATYZACJA,
+  "automatyzacja-obiegu-dokumentow": AUTOMATYZACJA,
+  "automatyzacja-onboardingu-pracownika": AUTOMATYZACJA,
+  "automatyzacja-gabinetu-medycznego": AUTOMATYZACJA,
+  "jak-zmapowac-proces-przed-automatyzacja": AUTOMATYZACJA,
+  "jak-zrobic-landing-page": LANDING,
 };

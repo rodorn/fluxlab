@@ -3,16 +3,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ARTYKUL_PRODUKT, PASEK_PRODUKT } from "@/lib/artykul-produkt";
+import { ARTYKUL_PRODUKT, PASEK_PRODUKT, PASEK_USLUGA } from "@/lib/artykul-produkt";
 import { OFERTA } from "@/lib/sprzedaz";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { zl } from "@/lib/wycena";
 
 function produktArtykulu(sciezka: string, pasek: boolean) {
   const artykul = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka)?.[1] ?? "";
+  if (pasek && PASEK_USLUGA[artykul]) return PASEK_USLUGA[artykul];
   const id = (pasek && PASEK_PRODUKT[artykul]) || ARTYKUL_PRODUKT[artykul] || "";
   const o = OFERTA[id];
-  return o ? { id, o } : null;
+  return o ? { id, nazwa: o.nazwa, cena: cena(o.netto, o.miesiecznie), strona: o.strona } : null;
 }
 
 const cena = (netto: number, miesiecznie: boolean) =>
@@ -48,18 +49,17 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
   }, [pokazany]);
 
   if (!p) return null;
-  const { id, o } = p;
 
   if (wariant === "gora") {
     return (
       <p className="container-wide max-w-3xl mx-auto px-4 pt-3 text-center text-sm text-gray-600 dark:text-gray-400">
         Zrobimy to za Ciebie:{" "}
         <Link
-          href={o.strona}
-          onClick={() => zglosZdarzenie(`art_gora_${id}`.slice(0, 40))}
+          href={p.strona}
+          onClick={() => zglosZdarzenie(`art_gora_${p.id}`.slice(0, 40))}
           className="font-semibold text-accent underline underline-offset-2"
         >
-          {o.nazwa}, {cena(o.netto, o.miesiecznie)}
+          {p.nazwa}, {p.cena}
         </Link>
       </p>
     );
@@ -76,14 +76,14 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
         <span className="block text-xs font-normal text-gray-600 dark:text-gray-300">
           Zrobimy to za Ciebie
         </span>
-        <span className="block line-clamp-2">{o.nazwa}</span>
+        <span className="block line-clamp-2">{p.nazwa}</span>
         <span className="font-normal text-gray-600 dark:text-gray-300">
-          {cena(o.netto, o.miesiecznie)}
+          {p.cena}
         </span>
       </p>
       <Link
-        href={o.strona}
-        onClick={() => zglosZdarzenie(`art_kup_${id}`.slice(0, 40))}
+        href={p.strona}
+        onClick={() => zglosZdarzenie(`art_kup_${p.id}`.slice(0, 40))}
         className="btn-primary shrink-0 text-center"
       >
         Zobacz
