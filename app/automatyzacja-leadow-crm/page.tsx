@@ -11,7 +11,6 @@ import ProductCard from "@/components/ProductCard";
 import { PRODUCTS } from "@/lib/products";
 import DrogaLeada from "@/components/DrogaLeada";
 import FormularzKrotki from "@/components/FormularzKrotki";
-import OddzwonTelefon from "@/components/OddzwonTelefon";
 
 export const metadata: Metadata = {
   title: "Automatyzacja CRM z AI: lead w minutę | Fluxlab",
@@ -63,7 +62,7 @@ const pricing = [
   { name: "Diagnoza procesu", price: "0 zł" },
   { name: "Pierwszy krok automatyzacji", price: "900 / 1 200 / 1 500 zł" },
   { name: "CRM + raportowanie", price: "od 2 500 zł" },
-  { name: "Integracje API", price: "wycena indywidualna" },
+  { name: "Połączenie CRM z drugim programem, w jedną stronę", price: "299 do 990 zł" },
 ];
 
 const faq = [
@@ -89,9 +88,9 @@ const faq = [
 ];
 
 const POWIAZANE_Z_CRM = [
+  "/pakiet-formularz-crm-mail",
   "/integracja-crm-z-erp",
   "/automatyzacja-raportowania",
-  "/wdrozenie-n8n-cena",
 ];
 
 export default function AutomatyzacjaLeadowCRM() {
@@ -147,9 +146,6 @@ export default function AutomatyzacjaLeadowCRM() {
               <h1 className="h1-strony mt-4">
                 Automatyzacja leadów i CRM z AI
               </h1>
-              <div className="mt-6 md:hidden">
-                <OddzwonTelefon formId="leady_crm" />
-              </div>
               <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
                 <Link
                   href="/wlasny-crm"
@@ -164,23 +160,10 @@ export default function AutomatyzacjaLeadowCRM() {
                 >
                   dostają handlowca, zadanie i raport
                 </Link>
-                .
+                . Pracujemy w Pipedrive, HubSpot i innych CRM-ach z API.
+                Pierwszy krok od 900 zł netto, gotowy w 5 dni.
               </p>
-              <div data-poza-reklama="" className="mt-10 md:hidden">
-                <TrackedCTA
-                  href="#formularz"
-                  location="lp_leadow_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_landing_audit"
-                  className="btn-primary"
-                >
-                  Sprawdź, gdzie gubisz leady: diagnoza 0 zł
-                </TrackedCTA>
-              </div>
-              <div className="md:hidden">
-                <FormularzKrotki formId="krotki_leadow" />
-              </div>
-              <div className="hidden md:block">
+              <div>
                 <FormularzKrotki
                   formId="krotki_leadow_gora"
                   zawsze
@@ -188,7 +171,7 @@ export default function AutomatyzacjaLeadowCRM() {
                   opisOpcjonalny
                   naglowek="Sprawdź, gdzie gubisz leady: diagnoza 0 zł"
                   opisPlaceholder="Skąd przychodzą leady i jaki macie CRM?"
-                  przycisk="Wyślij, odpiszemy"
+                  przycisk="Wyślij, odpiszemy z ceną"
                 />
               </div>
             </div>
