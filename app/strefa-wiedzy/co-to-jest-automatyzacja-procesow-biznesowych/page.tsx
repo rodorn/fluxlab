@@ -137,7 +137,8 @@ export default function AutomatyzacjaProcesowArticle() {
           <p className={p}>
             Wybierz jeden częsty i uciążliwy proces. Rozpisz, kto co robi i
             gdzie są opóźnienia, ustal efekt (szybsza reakcja, mniej błędów),
-            uprość logikę, wdróż i zmierz. Jak policzyć zwrot, piszemy w
+            uprość logikę, wdróż i zmierz. Kwoty z przykładami są w tekście{" "}
+            <Link href="/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu" className="text-accent hover:underline">ile kosztuje automatyzacja procesu</Link>. Jak policzyć zwrot, piszemy w
             artykule{" "}
             <Link
               href="/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji"

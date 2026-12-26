@@ -1154,6 +1154,8 @@ export const poradnikiSklepy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/strefa-wiedzy/integracja-z-kurierami", tytul: "Integracja z kurierami i paczkomatami" },
+      { href: "/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu", tytul: "Ile kosztuje automatyzacja procesu" },
       { href: "/strefa-wiedzy/integracja-sklepu-z-hurtownia", tytul: "Integracja sklepu z hurtownią" },
       { href: "/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem", tytul: "Allegro API: synchronizacja ofert ze sklepem" },
       { href: "/strefa-wiedzy/integracje-api-w-firmie-kiedy-warto", tytul: "Integracje API w firmie: kiedy warto" },

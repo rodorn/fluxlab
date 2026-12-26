@@ -96,7 +96,13 @@ export default function RoiAutomatyzacjiArticle() {
             </h2>
             <p className="text-gray-600 dark:text-gray-400 mb-4">
               <strong className="text-gray-900 dark:text-white">Koszty:</strong>{" "}
-              wdrożenie (analiza, konfiguracja, integracje, testy), utrzymanie
+              <Link
+                href="/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu"
+                className="text-accent hover:underline"
+              >
+                koszt automatyzacji procesu
+              </Link>{" "}
+              (analiza, konfiguracja, integracje, testy), utrzymanie
               (abonamenty, monitoring, poprawki) i czas Twojego zespołu przy
               wdrożeniu.
             </p>

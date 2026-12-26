@@ -53,6 +53,12 @@ export default function Page() {
           href: "/audyt-marz",
           po: ".",
         },
+        {
+          przed: "Etykiety i numery przesyłek bez przepisywania adresów daje",
+          kotwica: "integracja z kurierami",
+          href: "/strefa-wiedzy/integracja-z-kurierami",
+          po: ".",
+        },
       ]}
       checks={[
         {

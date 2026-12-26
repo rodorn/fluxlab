@@ -327,6 +327,14 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
             <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400">
               <li>
                 <Link
+                  href="/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu"
+                  className="text-accent hover:underline"
+                >
+                  Ile kosztuje automatyzacja procesu
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji"
                   className="text-accent hover:underline"
                 >

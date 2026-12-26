@@ -300,6 +300,7 @@ export const poradnikiProcesy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu", tytul: "Ile kosztuje automatyzacja procesu" },
       {
         href: "/strefa-wiedzy/jakie-procesy-automatyzowac-najpierw",
         tytul: "Które procesy automatyzować najpierw",
@@ -324,7 +325,7 @@ export const poradnikiProcesy: Poradnik[] = [
     opis:
       "Z czego składa się koszt automatyzacji procesu: analiza, budowa, testy, abonament i utrzymanie. Przykład rachunku na 3 scenariuszach i okres zwrotu.",
     lead:
-      "Jeden krok procesu, na przykład sprzedażowego, automatyzujemy od 900 zł netto. Cały proces z kilkoma systemami to zwykle kilka do kilkunastu tysięcy złotych plus miesięczny abonament narzędzia. O cenie decydują liczba systemów do połączenia i liczba wyjątków.",
+      "Jeden krok procesu, na przykład sprzedażowego, automatyzujemy od 900 zł netto. Rozbudowany przepływ n8n to 1 500 do 3 500 zł netto, a większy zakres wyceniamy po bezpłatnej diagnozie. Do tego dochodzi miesięczny abonament narzędzia. O cenie decydują liczba systemów do połączenia i liczba wyjątków.",
     klaster: "procesy",
     ilustracja: "przeplyw",
     opublikowano: "2026-12-05",
@@ -357,19 +358,19 @@ export const poradnikiProcesy: Poradnik[] = [
       {
         h: "Przykład: trzy scenariusze z rachunkiem",
         p: [
-          "Założenia do rachunku (przykładowe, wpisz własne): stawka wykonawcy 150 zł za godzinę, koszt godziny pracy pracownika 60 zł, abonament narzędzia widełkowo od 50 do 300 zł miesięcznie w zależności od liczby operacji.",
+          "Dwie pierwsze kwoty są z naszego cennika, netto. Trzecia to przykład: 80 godzin po 150 zł. Koszt godziny pracy pracownika przyjmujemy 60 zł, abonament narzędzia widełkowo od 50 do 300 zł miesięcznie w zależności od liczby operacji.",
         ],
         tabela: {
-          naglowki: ["Scenariusz", "Pracochłonność", "Wdrożenie", "Abonament / mies.", "Oszczędność / mies."],
+          naglowki: ["Scenariusz", "Skąd kwota", "Wdrożenie", "Abonament / mies.", "Oszczędność / mies."],
           wiersze: [
-            ["Prosty: formularz do CRM z powiadomieniem", "10 h", "1 500 zł", "50 zł", "4,5 h × 60 zł = 270 zł"],
-            ["Średni: zamówienie, faktura i wysyłka do klienta", "30 h", "4 500 zł", "120 zł", "15 h × 60 zł = 900 zł"],
-            ["Złożony: ERP, sklep, magazyn i raport", "80 h", "12 000 zł", "300 zł", "40 h × 60 zł = 2 400 zł"],
+            ["Prosty: formularz ze strony zapisuje zgłoszenie w CRM", "cennik: wpięcie formularza", "299 zł", "50 zł", "4,5 h × 60 zł = 270 zł"],
+            ["Średni: zamówienie, faktura i wysyłka do klienta", "cennik: górna kwota rozbudowanego przepływu n8n", "3 500 zł", "120 zł", "15 h × 60 zł = 900 zł"],
+            ["Złożony: ERP, sklep, magazyn i raport", "przykład: 80 h po 150 zł", "12 000 zł", "300 zł", "40 h × 60 zł = 2 400 zł"],
           ],
           podpis: "Oszczędność liczona przy założeniu, że automat zdejmuje około 90 procent czasu pracy ręcznej.",
         },
         uwaga:
-          "Okres zwrotu to wdrożenie podzielone przez oszczędność netto: prosty 1 500 / (270 − 50) = niecałe 7 miesięcy, średni 4 500 / (900 − 120) = niecałe 6 miesięcy, złożony 12 000 / (2 400 − 300) = niecałe 6 miesięcy.",
+          "Okres zwrotu to wdrożenie podzielone przez oszczędność netto: prosty 299 / (270 − 50) = niecałe 2 miesiące, średni 3 500 / (900 − 120) = niecałe 5 miesięcy, złożony 12 000 / (2 400 − 300) = niecałe 6 miesięcy.",
       },
       {
         h: "Koszty, o których zapomina się w ofercie",
@@ -548,6 +549,7 @@ export const poradnikiProcesy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu", tytul: "Ile kosztuje automatyzacja procesu" },
       { href: "/strefa-wiedzy/numeracja-faktur-ksef-2027", tytul: "Numeracja faktur w KSeF" },
       { href: "/strefa-wiedzy/blad-w-fakturze-ksef", tytul: "Błąd w fakturze w KSeF" },
       { href: "/strefa-wiedzy/bezpieczenstwo-danych-w-automatyzacjach", tytul: "Bezpieczeństwo danych w automatyzacjach" },

@@ -145,7 +145,8 @@ export default function AutomatyzacjaDlaEcommerce() {
               ))}
             </div>
             <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
-              Integracje sklepu z magazynem, fakturami i kurierem wyceniamy po diagnozie, która jest bezpłatna.{" "}
+              Połączenie dwóch systemów kosztuje od 299 zł netto, większy zakres wyceniamy po bezpłatnej diagnozie. Jak działa{" "}
+              <Link href="/strefa-wiedzy/integracja-z-kurierami" className="text-accent hover:underline">integracja z kurierami</Link>, opisujemy w poradniku.{" "}
               <a href="#sekcje" className="text-accent hover:underline">Zobacz zakres</a>
             </p>
           </div>
