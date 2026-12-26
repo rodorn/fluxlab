@@ -34,7 +34,7 @@ const KROKI = [
   },
   {
     t: "Odbiór, w 5. dniu",
-    d: "Sprawdzasz na własnych fakturach. Numer KSeF i UPO zapisują się przy dokumencie. Przy wystawianiu i odbiorze pierwszy miesiąc opieki jest w cenie.",
+    d: "Sprawdzasz na własnych fakturach. Numer KSeF zapisuje się przy każdym dokumencie, a UPO przy fakturach, które wystawiasz. Przy wystawianiu i odbiorze pierwszy miesiąc opieki jest w cenie.",
   },
 ];
 
@@ -262,7 +262,7 @@ export default function KsefIntegracjaErp() {
                     Trafiają do księgowości, obiegu dokumentów albo arkusza
                   </li>
                   <li className={wiersz}>
-                    Numer KSeF i UPO przy każdym dokumencie
+                    Numer KSeF i XML faktury przy każdym dokumencie
                   </li>
                 </ul>
               </details>
@@ -273,6 +273,7 @@ export default function KsefIntegracjaErp() {
                 </summary>
                 <ul className="mt-3 grid gap-2">
                   <li className={wiersz}>Wszystko z odbioru faktur</li>
+                  <li className={wiersz}>UPO przy każdej wystawionej fakturze</li>
                   <li className={wiersz}>
                     Wysyłka w schemacie FA(3) z walidacją przed wysłaniem
                   </li>
