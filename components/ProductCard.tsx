@@ -3,9 +3,8 @@ import { cenaWejscia, type Product } from "@/lib/products";
 import DoKoszyka from "@/components/DoKoszyka";
 
 /**
- * Kafelek pojedynczej pozycji katalogu. Wyjety z `ProductGrid`, bo ten sam
- * kafelek pokazuje teraz takze filtrowany katalog na `/produkty`, a dwie
- * kopie tego samego znacznika rozjezdzaja sie po pierwszej poprawce.
+ * Kafelek pojedynczej pozycji katalogu. Uzywa go katalog na
+ * `/produkty` i strona scrapingu.
  */
 // W katalogu /produkty kafelek ma tylko pierwsze zdanie opisu i nie ma
 // listy punktow: pelny opis stoi na stronie pozycji, a katalog ma byc krotki.

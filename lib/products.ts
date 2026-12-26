@@ -1841,10 +1841,6 @@ export const PRODUCTS: Product[] = [
   },
 ];
 
-export function productsByCategory(category: ProductCategory): Product[] {
-  return PRODUCTS.filter((p) => p.category === category);
-}
-
 /**
  * Trzeci poziom porzadku w katalogu: ile to kosztuje na wejsciu.
  *

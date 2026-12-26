@@ -2486,6 +2486,21 @@ export default function TaxCalculator() {
             </a>
             .
           </p>
+          <p className="rounded-xl border border-accent/30 bg-accent/5 p-4 text-sm text-gray-700 dark:text-gray-300">
+            <strong className="text-gray-900 dark:text-white">
+              Od 1 stycznia 2027 faktury dla firm w KSeF wystawiają też
+              najmniejsze działalności.
+            </strong>{" "}
+            Prowadzisz faktury w Excelu?{" "}
+            <a
+              href="/faktury-z-excela-do-ksef#narzedzie"
+              onClick={() => zglosZdarzenie("klik_po_wyniku")}
+              className="font-semibold text-accent underline underline-offset-2"
+            >
+              Sprawdź za darmo, czy plik jest gotowy na KSeF
+            </a>
+            . Wystawianie z arkusza to 49 zł netto miesięcznie.
+          </p>
 
           <BramkaEmail
             narzedzie="kalkulator-podatkowy"

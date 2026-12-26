@@ -7,7 +7,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
-import ProductGrid from "@/components/ProductGrid";
+import ProductCard from "@/components/ProductCard";
+import { PRODUCTS } from "@/lib/products";
 import CzyDaSieSpiac from "@/components/CzyDaSieSpiac";
 
 export const metadata: Metadata = {
@@ -44,6 +45,18 @@ const sourceTypes = [
     examples: "Wiele arkuszy w jednym schemacie.",
   },
 ];
+
+const probka = [
+  ["Wiertarka A-100", "349,00 zł", "w magazynie", "26.12"],
+  ["Szlifierka B-20", "219,00 zł", "3 sztuki", "26.12"],
+  ["Pilarka C-7", "589,00 zł", "brak", "26.12"],
+];
+
+const gotowe = [
+  "/pilnowanie-cen-konkurencji",
+  "/nowe-spolki-w-branzy-i-regionie",
+  "/zamowienia-publiczne-bzp",
+].flatMap((href) => PRODUCTS.filter((p) => p.href === href));
 
 const faq = [
   {
@@ -94,14 +107,11 @@ export default function ScrapingDanychPage() {
                 w Twoim CRM albo arkuszu.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center gap-4">
-                {/* Odnosnik do sprawdzenia stoi obok glownego przycisku, bo
-                    pomiar pokazal, ze narzedzia schowane nizej nikt nie
-                    naciska. */}
                 <a
-                  href="#czy-da-sie-spiac"
+                  href="#probka-heading"
                   className="text-base font-semibold text-accent hover:underline"
                 >
-                  Sprawdź, czy da się to spiąć
+                  Zobacz, jak wygląda próbka
                 </a>
               </div>
               <FormularzKrotki
@@ -118,13 +128,6 @@ export default function ScrapingDanychPage() {
         </section>
 
 
-        <section className="container-wide pb-16">
-          <CzyDaSieSpiac biezacaStrona="/scraping-danych" />
-        </section>
-
-        <section className="container-wide pb-16">
-          <ProductGrid category="dane" showHeading />
-        </section>
         <section className="container-wide pb-16" aria-labelledby="cennik-heading">
           <h2
             id="cennik-heading"
@@ -176,6 +179,60 @@ export default function ScrapingDanychPage() {
             Na start darmowa próbka kilkunastu rekordów, żebyś ocenił jakość
             przed zapłatą.
           </p>
+        </section>
+
+        <section className="container-wide pb-16" aria-labelledby="probka-heading">
+          <h2 id="probka-heading" className="h2-sekcji text-center">
+            Tak wygląda próbka
+          </h2>
+          <p className="mx-auto mt-3 max-w-2xl text-center text-gray-600 dark:text-gray-300">
+            Przykład ze zmyślonymi danymi: ceny z katalogu sklepu, jeden wiersz
+            na produkt.
+          </p>
+          <div className="mx-auto mt-6 max-w-3xl overflow-x-auto rounded-2xl border border-gray-200/80 dark:border-gray-800/80">
+            <table className="w-full text-left text-sm text-gray-700 dark:text-gray-300">
+              <thead className="bg-gray-50 dark:bg-gray-900/60">
+                <tr>
+                  {["Produkt", "Cena", "Dostępność", "Pobrano"].map((k) => (
+                    <th key={k} scope="col" className="px-3 py-2.5 font-semibold">
+                      {k}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {probka.map((w) => (
+                  <tr
+                    key={w[0]}
+                    className="border-t border-gray-200/80 dark:border-gray-800/80"
+                  >
+                    {w.map((k, i) => (
+                      <td key={i} className="px-3 py-2.5 tabular-nums">
+                        {k}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section className="container-wide pb-16" aria-labelledby="gotowe-heading">
+          <h2 id="gotowe-heading" className="h2-sekcji text-center">
+            Gotowe zbiory w abonamencie
+          </h2>
+          <div className="mt-6 flex flex-wrap justify-center gap-6">
+            {gotowe.map((p) => (
+              <div key={p.name} className="karta-w-rzedzie flex">
+                <ProductCard p={p} krotko />
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="container-wide pb-16">
+          <CzyDaSieSpiac biezacaStrona="/scraping-danych" />
         </section>
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
