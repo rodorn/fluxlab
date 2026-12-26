@@ -79,13 +79,14 @@ async function zbadaj(adres: string): Promise<WynikLighthouse> {
 
 export async function zmierzLighthouse(
   adres: string,
+  limitMs = CZAS_MS,
 ): Promise<WynikLighthouse | null> {
   let stop: ReturnType<typeof setTimeout> | undefined;
   try {
     return await Promise.race([
       zbadaj(adres),
       new Promise<null>((r) => {
-        stop = setTimeout(() => r(null), CZAS_MS);
+        stop = setTimeout(() => r(null), limitMs);
       }),
     ]);
   } catch (e) {

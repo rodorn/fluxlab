@@ -122,13 +122,16 @@ async function zbadaj(adres: string): Promise<Kontrast> {
   }
 }
 
-export async function zmierzKontrast(adres: string): Promise<Kontrast | null> {
+export async function zmierzKontrast(
+  adres: string,
+  limitMs = CZAS_MS,
+): Promise<Kontrast | null> {
   let stop: ReturnType<typeof setTimeout> | undefined;
   try {
     return await Promise.race([
       zbadaj(adres),
       new Promise<null>((r) => {
-        stop = setTimeout(() => r(null), CZAS_MS);
+        stop = setTimeout(() => r(null), limitMs);
       }),
     ]);
   } catch (e) {

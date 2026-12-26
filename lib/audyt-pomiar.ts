@@ -759,7 +759,11 @@ async function zmierzKursor(
   };
 }
 
-export async function zmierz(domenaWejscie: string): Promise<Pomiar> {
+/** naZywo: człowiek patrzy na pasek, więc testy w przeglądarce mają krótszy limit i wynik może wyjść bez nich. */
+export async function zmierz(
+  domenaWejscie: string,
+  { naZywo = false }: { naZywo?: boolean } = {},
+): Promise<Pomiar> {
   const poczatek = Date.now();
   const domena = czystaDomena(domenaWejscie);
   const wynik = pusty(domena);
@@ -981,8 +985,8 @@ export async function zmierz(domenaWejscie: string): Promise<Pomiar> {
     zegar("glowna", kontroleGlownej(html, adresKoncowy).catch(() => [] as Znalezisko[])),
     zegar("jezyki", kontroleJezykoweGlownej(domena, html, adresKoncowy).catch(() => null)),
     adresKont ? pobierz(adresKont, CZAS_ZASOBU_MS) : Promise.resolve(null),
-    zegar("kontrast", zmierzKontrast(adresKoncowy)),
-    zegar("lighthouse", zmierzLighthouse(adresKoncowy)),
+    zegar("kontrast", zmierzKontrast(adresKoncowy, naZywo ? 20_000 : undefined)),
+    zegar("lighthouse", zmierzLighthouse(adresKoncowy, naZywo ? 30_000 : undefined)),
   ]);
   wynik.lighthouse = lighthouse;
   const kontaktOk =

@@ -3,7 +3,7 @@ import { limitAI } from "@/lib/limit-dobowy";
 
 import { czystaDomena, zmierz } from "@/lib/audyt-pomiar";
 import { ocenStrone, potrzebneDostepy, punktacja, wycenNaprawe } from "@/lib/audyt-ocena";
-import { materialDo, napiszRaport } from "@/lib/audyt-raport";
+import { materialDo } from "@/lib/audyt-raport";
 import { podpisz } from "@/lib/audyt-podpis";
 import type { DaneRaportu } from "@/lib/audyt-mail";
 
@@ -35,7 +35,6 @@ function przekroczonyLimit(ip: string): boolean {
 }
 
 export async function POST(request: Request) {
-  const start = Date.now();
   const ip =
     request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "nieznany";
   if (przekroczonyLimit(ip)) {
@@ -61,29 +60,11 @@ export async function POST(request: Request) {
     );
   }
 
-  const pomiar = await zmierz(domena);
+  const pomiar = await zmierz(domena, { naZywo: true });
   const ustalenia = ocenStrone(pomiar);
   const wycena = wycenNaprawe(ustalenia);
   const punkty = punktacja(ustalenia);
   const dostepy = potrzebneDostepy(ustalenia);
-
-  // Audyt fluxlab.pl to punkt odniesienia w porównaniu po audycie klienta:
-  // bez opisu z modelu i bez kopii mailem, bo porównanie bierze tylko wynik.
-  const wlasna = domena === "fluxlab.pl";
-  const klucz = wlasna ? undefined : process.env.OPENAI_API_KEY;
-  // Raport opisowy jest dodatkiem do pomiaru, nie warunkiem. Gdy model nie
-  // odpowie, klient i tak dostaje wszystkie ustalenia, kolejność i cenę,
-  // bo te nie pochodzą od modelu. Lepszy raport bez eseju niż błąd.
-  const opis = klucz
-    ? await napiszRaport(
-        pomiar,
-        ustalenia,
-        wycena,
-        punkty,
-        klucz,
-        Math.max(3_000, 54_000 - (Date.now() - start)),
-      )
-    : null;
 
   const zbadano = new Date().toISOString();
   const pelne: DaneRaportu = {
@@ -94,7 +75,7 @@ export async function POST(request: Request) {
     ustalenia: ustalenia.map((u) => ({ ...u, material: materialDo(u.klucz) })),
     wycena,
     dostepy,
-    opis,
+    opis: null,
   };
   // Raport wraca do przeglądarki razem z podpisem. Przy prośbie o wysyłkę
   // przyjdzie z powrotem i sprawdzimy, że to dokładnie ten dokument, który
@@ -115,7 +96,7 @@ export async function POST(request: Request) {
     powodBlokady: pomiar.powodBlokady,
     punkty,
     pomiar: {
-      czasy: { ...pomiar.czasy, zOpisem: Date.now() - start },
+      czasy: pomiar.czasy,
       ttfbMs: pomiar.ttfbMs,
       pelnyMs: pomiar.pelnyMs,
       statusHtml: pomiar.statusHtml,
@@ -158,6 +139,6 @@ export async function POST(request: Request) {
     ustalenia: ustalenia.map((u) => ({ ...u, material: materialDo(u.klucz) })),
     wycena,
     dostepy,
-    opis,
+    opis: null,
   });
 }
