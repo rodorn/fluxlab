@@ -21,8 +21,8 @@ export default function Page() {
       slug="przypomnienia-o-platnosciach"
       breadcrumb="Przypomnienia o płatnościach"
       eyebrow="KSeF dla firm"
-      h1="Wiesz, komu przypomnieć o fakturze, a tekst masz gotowy"
-      lead="Podajesz NIP i token KSeF, a my każdego ranka sprawdzamy Twoje faktury sprzedażowe z ostatnich 90 dni. Gdy któraś niezapłacona dojdzie do etapu przypomnienia (3 dni przed terminem oraz 1, 7 i 14 dni po nim), dostajesz mail z gotowym tekstem dla nabywcy, z numerem faktury, kwotą, terminem i rachunkiem z faktury. Wysyłasz go sam, ze swojej poczty."
+      h1="Przypomnienia o płatnościach z gotowym tekstem"
+      lead="Program codziennie sprawdza Twoje faktury sprzedażowe w KSeF. Gdy zbliża się termin albo mija 1, 7 lub 14 dni po nim, dostajesz mail z gotowym przypomnieniem dla klienta: numer faktury, kwota, termin i rachunek. Wysyłasz je sam, ze swojej poczty."
       ctaLabel="Włącz przypomnienia o płatnościach"
       ctaNote="39 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       podNaglowkiem={<PrzykladPrzypomnienia />}
