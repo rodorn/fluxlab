@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import LiczbaNaZywo from "@/components/LiczbaNaZywo";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import {
   MOSCOW_NAZWY,
@@ -580,6 +581,23 @@ export default function PlanerMvp() {
         <button type="button" className="btn-secondary min-h-[44px]" onClick={() => { zglosZdarzenie("planer_mvp_druk"); window.print(); }}>Drukuj / zapisz PDF</button>
       </div>
       <p role="status" className="mt-2 min-h-[1.25rem] text-sm text-emerald-700 dark:text-emerald-400 print:hidden">{info}</p>
+
+      <div className="mt-6 print:hidden">
+        <FormularzKrotki
+          formId="planer_mvp"
+          zawsze
+          bezTelefonu
+          naglowek="Zbudujemy to dla Ciebie. Wyślij plan, odpiszemy z ceną"
+          opisPlaceholder="Co jeszcze powinniśmy wiedzieć?"
+          przycisk="Wyślij plan do wyceny"
+          dolacz={() => (przykladowe ? "" : podsumowanieTekst(st, w))}
+        />
+        <p className={PODPOWIEDZ}>
+          {przykladowe
+            ? "W planerze jest przykładowa lista. Gdy wpiszesz własne funkcje, dołączymy ją do wiadomości."
+            : "Do wiadomości dołączymy Twój plan z planera. Bez wysłania formularza dane zostają w przeglądarce."}
+        </p>
+      </div>
     </section>
   );
 }

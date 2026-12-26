@@ -26,6 +26,7 @@ export default function FormularzKrotki({
   opcjeOpisu,
   kanal = false,
   bezTelefonu = false,
+  dolacz,
 }: {
   formId: string;
   /** Strona z reklamy bez zależności od html[data-reklama]: formularz widać zawsze. */
@@ -48,6 +49,8 @@ export default function FormularzKrotki({
   kanal?: boolean;
   /** Bez numeru telefonu w opisie i bez wyboru odpowiedzi telefonem. */
   bezTelefonu?: boolean;
+  /** Tekst dołączany do wiadomości przy wysyłce, np. wynik narzędzia nad formularzem. */
+  dolacz?: () => string;
 }) {
   const [wybor, setWybor] = useState("");
   const [opcja, setOpcja] = useState("");
@@ -157,7 +160,7 @@ export default function FormularzKrotki({
                 "Prośba o kontakt: klient zostawił sam kontakt, bez opisu potrzeby.",
             ]
               .filter(Boolean)
-              .join(" "),
+              .join(" ") + (dolacz?.() ? `\n\n${dolacz()}` : ""),
       contactPref: kanal ? (odpowiedz === "Telefon" ? "phone" : "email") : maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       website: wartosc("website"),
