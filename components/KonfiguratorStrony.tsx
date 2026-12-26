@@ -433,7 +433,7 @@ export default function KonfiguratorStrony() {
             {zl(cena)} <span className="text-lg font-semibold">netto</span>
           </p>
           <p className="mt-2 text-center text-sm text-gray-600 dark:text-gray-400">
-            Termin: {terminTekst(w.dni)}. Hosting w cenie wdrożenia, domena 50-150 zł rocznie.
+            Termin: {terminTekst(w.dni)} od rozmowy i dostarczenia materiałów. Hosting w cenie wdrożenia, domena 50-150 zł rocznie.
             {w.miesiecznie > 0 &&
               ` Co miesiąc, poza sumą: ${w.abonamenty.map((x) => `${x.nazwa.split(" ")[0].toLowerCase()} ${zl(x.netto)}`).join(", ")}.`}
           </p>

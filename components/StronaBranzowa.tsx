@@ -10,7 +10,7 @@ import { STRONY_BRANZOWE, hrefBranzy } from "@/lib/strony-branzowe";
 const wspolneFaq = [
   {
     q: "Ile kosztuje i ile trwa?",
-    a: "Strona do 5 podstron kosztuje 1 050 zł netto i jest gotowa w 2 dni. Hosting jest w cenie, domenę kupujesz na siebie. Cena jest stała.",
+    a: "Strona do 5 podstron kosztuje 1 050 zł netto i jest gotowa w 2 dni od rozmowy i dostarczenia materiałów (logo, zdjęcia, dane firmy). Hosting jest w cenie, domenę kupujesz na siebie. Cena jest stała.",
   },
   {
     q: "Jak płacę?",

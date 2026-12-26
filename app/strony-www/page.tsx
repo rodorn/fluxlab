@@ -50,12 +50,12 @@ const pricing = [
   {
     title: "Strona z CMS start",
     price: "3 900 zł",
-    description: "Do 8 podstron, formularz, kalendarz spotkań i panel edycji tekstów. Bez bloga i Profilu Google. Gotowa w 4 dni.",
+    description: "Do 8 podstron, formularz, kalendarz spotkań i panel edycji tekstów. Bez bloga i Profilu Google. Teksty na 5 podstron w cenie, każda następna 150 zł netto. Gotowa w 4 dni.",
   },
   {
     title: "Strona firmowa z CMS",
     price: "5 900 zł",
-    description: "Do 15 podstron, blog i panel edycji, Profil Google podpięty. Gotowa w 5 dni.",
+    description: "Do 15 podstron, blog i panel edycji, Profil Google podpięty. Teksty na 5 podstron w cenie, każda następna 150 zł netto. Gotowa w 5 dni.",
   },
   {
     title: "Sklep z integracją",
@@ -78,7 +78,7 @@ const faq = [
   {
     question: "Ile czasu zajmuje wdrożenie?",
     answer:
-      "Naprawa: zwykle ten sam lub następny dzień. Strona do 5 podstron: 2 dni. Strona z CMS start: 4 dni. Strona firmowa z CMS: 5 dni. Sklep: 7 dni.",
+      "Naprawa: zwykle ten sam lub następny dzień. Strona do 5 podstron: 2 dni. Strona z CMS start: 4 dni. Strona firmowa z CMS: 5 dni. Sklep: 7 dni. Czas liczymy od rozmowy i dostarczenia materiałów: logo, zdjęć i danych firmy.",
   },
   {
     question: "Czy możemy modyfikować treści samodzielnie?",

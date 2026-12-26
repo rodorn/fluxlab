@@ -75,7 +75,11 @@ export default function StronaOferty({
                   opisPlaceholder="Czym zajmuje się firma?"
                   przycisk="Wyślij, odpiszemy z ceną i terminem"
                 />
-                <p className="mt-3 text-center text-sm">
+                <p className="mt-3 text-center text-xs text-gray-600 dark:text-gray-400">
+                  2 dni liczymy od rozmowy i dostarczenia materiałów: logo,
+                  zdjęć i danych firmy.
+                </p>
+                <p className="mt-2 text-center text-sm">
                   <a
                     href="#kreator"
                     className="text-accent underline underline-offset-2"

@@ -44,8 +44,9 @@ export default function OsCzasuStrony() {
         ))}
       </ol>
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-        Strona do 5 podstron powstaje w 2 dni od akceptacji zakresu, strona z
-        blogiem i panelem w 5, sklep w 7.
+        Strona do 5 podstron powstaje w 2 dni od rozmowy i dostarczenia
+        materiałów (logo, zdjęcia, dane firmy), strona z blogiem i panelem w 5,
+        sklep w 7.
       </p>
     </div>
   );

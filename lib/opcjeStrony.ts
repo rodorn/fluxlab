@@ -16,7 +16,7 @@ export type Rodzaj = {
   cena: number;
   podstron: number;
   dni: number;
-  /** Ile podstron ma teksty w cenie (decyzja 26.12.2026); brak = teksty płatne od pierwszej. */
+  /** Ile podstron ma teksty w cenie (decyzja 26.12.2026); brak (sklep) = teksty płatne od pierwszej. */
   tekstyWCenie?: number;
   /** Co zwykle wchodzi w pakiet podstron. */
   przyklad: string;
@@ -46,18 +46,20 @@ export const RODZAJE: Rodzaj[] = [
   {
     id: "cmsstart",
     nazwa: "Strona z CMS start",
-    opis: "Do 8 podstron, panel edycji tekstów. Bez bloga i Profilu Google.",
+    opis: "Do 8 podstron, panel edycji tekstów. Bez bloga i Profilu Google. Teksty na 5 podstron w cenie, każda następna 150 zł netto.",
     cena: 3900,
     podstron: 8,
+    tekstyWCenie: 5,
     dni: 4,
     przyklad: "do tego osobne podstrony trzech głównych usług",
   },
   {
     id: "firmowa",
     nazwa: "Strona firmowa z CMS",
-    opis: "Do 15 podstron, blog, panel edycji, Profil Google.",
+    opis: "Do 15 podstron, blog, panel edycji, Profil Google. Teksty na 5 podstron w cenie, każda następna 150 zł netto.",
     cena: 5900,
     podstron: 15,
+    tekstyWCenie: 5,
     dni: 5,
     przyklad: "do tego osobna podstrona każdej usługi, cennik, pytania, zespół",
   },
