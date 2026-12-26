@@ -27,7 +27,7 @@ function str(v: unknown, max: number): string {
   return v.trim().slice(0, max);
 }
 
-import { akapityPotwierdzenia, potwierdzenieHtml, zdanieKontaktu } from "@/lib/mailPotwierdzenia";
+import { akapityPotwierdzenia, esc, potwierdzenieHtml, zdanieKontaktu } from "@/lib/mailPotwierdzenia";
 import { terminWolny } from "@/lib/terminy";
 import { PROBLEM_TYPE_LABELS, PROBLEM_SCALE_LABELS } from "@/lib/form-options";
 
@@ -64,6 +64,7 @@ async function wyslijPrzezSmtp(
   subject: string,
   text: string,
   html: string,
+  replyTo?: string,
 ) {
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
     throw new Error("Brak konfiguracji SMTP");
@@ -74,7 +75,7 @@ async function wyslijPrzezSmtp(
     secure: true,
     auth: { user: SMTP_USER, pass: SMTP_PASS },
   });
-  await transport.sendMail({ from: SMTP_FROM, to, subject, text, html });
+  await transport.sendMail({ from: SMTP_FROM, to, subject, text, html, replyTo });
 }
 
 const POTWIERDZENIE_EN = `Hello,
@@ -296,6 +297,8 @@ export async function POST(req: Request) {
     cichy,
   );
 
+  // x-cichy-awaria: cichy test, w którym Resend odrzuca powiadomienie.
+  const awariaTestowa = cichy && req.headers.get("x-cichy-awaria") === "1";
   // Nagłówek x-cichy-maile: cichy test z mailami, które idą tylko do nas.
   if (cichy && req.headers.get("x-cichy-maile") !== "1")
     return NextResponse.json({ ok: zapisane, test: true });
@@ -380,24 +383,42 @@ export async function POST(req: Request) {
   const testowe = cichy || /\+test@fluxlab\.pl$/i.test(email);
 
   const wyslijMaile = async (): Promise<boolean> => {
-    const { error } = await resendKlient().emails.send({
-      from: FROM_FORMULARZ,
-      to: testowe ? [SKRZYNKA_TESTOWA] : [DO_PAWLA, KOPIA_DO],
-      ...(email ? { replyTo: email } : {}),
-      subject: `${
+    const temat = `${
         contactPref === "meet" && termin
           ? `MEET ${termin}: `
           : contactPref === "phone" && telefon
             ? `ZADZWOŃ ${telefon}: `
             : ""
-      }${zReklamyGoogle ? "[Reklama Google] " : ""}${polecenie ? "Nowe polecenie" : "Nowa diagnoza"}: ${problemTypeLabel}${subjectCompany}`,
-      text,
-    });
-
-    if (error) {
-      console.error("[contact] Resend error:", error);
-      return false;
+      }${zReklamyGoogle ? "[Reklama Google] " : ""}${polecenie ? "Nowe polecenie" : "Nowa diagnoza"}: ${problemTypeLabel}${subjectCompany}`;
+    const odbiorcy = testowe ? [SKRZYNKA_TESTOWA] : [DO_PAWLA, KOPIA_DO];
+    // Powiadomienie do nas ma dwie drogi: Resend, a po błędzie własny SMTP.
+    // Potwierdzenie do klienta od wyniku nie zależy, bo zgłoszenie jest zapisane.
+    let powiadomienie = true;
+    try {
+      const { error } = await resendKlient().emails.send({
+        from: awariaTestowa ? "zly-nadawca" : FROM_FORMULARZ,
+        to: odbiorcy,
+        ...(email ? { replyTo: email } : {}),
+        subject: temat,
+        text,
+      });
+      if (error) throw error;
+    } catch (e) {
+      console.error("[contact] powiadomienie przez Resend nie przeszlo:", e);
+      try {
+        await wyslijPrzezSmtp(
+          odbiorcy.join(", "),
+          temat,
+          text,
+          `<pre style="font-family:inherit;white-space:pre-wrap">${esc(text)}</pre>`,
+          email || undefined,
+        );
+      } catch (e2) {
+        powiadomienie = false;
+        console.error("[contact] powiadomienie przez SMTP tez nie przeszlo:", e2);
+      }
     }
+    if (!powiadomienie && !zapisane) return false;
 
     // Klient podał sam telefon: nie ma dokąd wysłać potwierdzenia.
     if (!email) return true;
