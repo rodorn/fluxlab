@@ -23,8 +23,8 @@ export default function Page() {
       slug="widocznosc-na-frazy-w-google"
       typ="usluga"
       breadcrumb="Widoczność na frazy w Google"
-      h1="Na której pozycji jesteś w Google i kto jest przed Tobą? Co tydzień w mailu"
-      lead="Podajesz domenę i do 20 fraz, na których zależy Ci na klientach. Raz w tygodniu sprawdzamy wyniki Google dla Polski i wysyłamy mail: Twoja pozycja dla każdej frazy, zmiana od zeszłego tygodnia i firmy, które najczęściej są w pierwszej dziesiątce."
+      h1="Sprawdzanie pozycji strony w Google co tydzień"
+      lead="Na której pozycji jesteś w Google i kto jest przed Tobą? Co tydzień w mailu. Podajesz domenę i do 20 fraz, na których zależy Ci na klientach. Raz w tygodniu sprawdzamy wyniki Google dla Polski i wysyłamy mail: Twoja pozycja dla każdej frazy, zmiana od zeszłego tygodnia i firmy, które najczęściej są w pierwszej dziesiątce."
       ctaLabel="Włącz pomiar widoczności"
       ctaNote="39 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

@@ -23,8 +23,8 @@ export default function Page() {
       slug="szybkosc-strony-co-miesiac"
       typ="usluga"
       breadcrumb="Szybkość strony co miesiąc"
-      h1="Strona zwolniła? Dowiesz się z maila, zanim zauważą to klienci"
-      lead="Raz na 30 dni mierzymy Twoją stronę w Google PageSpeed Insights, osobno dla telefonu i komputera. W mailu widzisz wynik, czas wczytania głównej treści (LCP), skakanie układu (CLS) i blokowanie strony (TBT) oraz porównanie z poprzednim miesiącem."
+      h1="Pomiar szybkości strony co miesiąc"
+      lead="Strona zwolniła? Dowiesz się z maila, zanim zauważą to klienci. Raz na 30 dni mierzymy Twoją stronę w Google PageSpeed Insights, osobno dla telefonu i komputera. W mailu widzisz wynik, czas wczytania głównej treści (LCP), skakanie układu (CLS) i blokowanie strony (TBT) oraz porównanie z poprzednim miesiącem."
       ctaLabel="Włącz pomiar co miesiąc"
       ctaNote="19 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

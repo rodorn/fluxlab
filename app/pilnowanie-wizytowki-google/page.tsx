@@ -23,8 +23,8 @@ export default function Page() {
       slug="pilnowanie-wizytowki-google"
       typ="usluga"
       breadcrumb="Pilnowanie wizytówki Google"
-      h1="Ktoś zmienił godziny w Twojej wizytówce? Dowiesz się tego z maila"
-      lead="Każdy może zgłosić do Google zmianę w wizytówce Twojej firmy, a Google czasem ją przyjmuje. Raz dziennie czytamy wizytówkę i wysyłamy alert, gdy zmieni się nazwa, adres, godziny otwarcia, kategoria, telefon, strona www albo status (zamknięta)."
+      h1="Pilnowanie wizytówki Google"
+      lead="Ktoś zmienił godziny w Twojej wizytówce? Dowiesz się tego z maila. Każdy może zgłosić do Google zmianę w wizytówce Twojej firmy, a Google czasem ją przyjmuje. Raz dziennie czytamy wizytówkę i wysyłamy alert, gdy zmieni się nazwa, adres, godziny otwarcia, kategoria, telefon, strona www albo status (zamknięta)."
       ctaLabel="Włącz pilnowanie wizytówki"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

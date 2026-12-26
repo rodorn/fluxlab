@@ -29,8 +29,8 @@ export default function Page() {
       slug="kontrola-paliwa"
       breadcrumb="Kontrola paliwa"
       eyebrow="Straty we flocie"
-      h1="Sprawdź, czy paliwo z Twoich kart trafia do Twoich aut"
-      lead="Portal karty pokazuje tylko listę transakcji. Zestawiamy je z przebiegiem i trasą, a wtedy widać tankowania, których nie da się wytłumaczyć. Zaczynamy od darmowego skanu trzech pojazdów."
+      h1="Kontrola kart paliwowych we flocie"
+      lead="Sprawdź, czy paliwo z Twoich kart trafia do Twoich aut. Portal karty pokazuje tylko listę transakcji. Zestawiamy je z przebiegiem i trasą, a wtedy widać tankowania, których nie da się wytłumaczyć. Zaczynamy od darmowego skanu trzech pojazdów."
       cena="Skan trzech aut 0 zł, audyt od 99 zł netto"
       krotkiZawsze={{
         naglowek: "Darmowy skan trzech pojazdów",

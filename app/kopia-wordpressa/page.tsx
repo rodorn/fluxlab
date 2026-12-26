@@ -29,8 +29,8 @@ export default function Page() {
       slug="kopia-wordpressa"
       breadcrumb="Kopia zapasowa WordPressa"
       typ="usluga"
-      h1="Co, jeśli hosting straci Twoją stronę? Miej kopię poza nim"
-      lead="Po płatności dostajesz mailem wtyczkę z Twoim tokenem. Po włączeniu wysyła ona raz dziennie bazę danych i katalog wp-content na nasz serwer. Trzy ostatnie kopie pobierzesz z prywatnej strony, kiedy ich potrzebujesz."
+      h1="Kopia zapasowa WordPressa"
+      lead="Co, jeśli hosting straci Twoją stronę? Miej kopię poza nim. Po płatności dostajesz mailem wtyczkę z Twoim tokenem. Po włączeniu wysyła ona raz dziennie bazę danych i katalog wp-content na nasz serwer. Trzy ostatnie kopie pobierzesz z prywatnej strony, kiedy ich potrzebujesz."
       ctaLabel="Zamów kopię strony"
       ctaNote="29 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

@@ -23,8 +23,8 @@ export default function Page() {
       tool={<PodgladMonitoringu />}
       typ="usluga"
       breadcrumb="Monitoring kontrahentów"
-      h1="Dowiedz się od razu, gdy kontrahent wypadnie z białej listy VAT"
-      lead="Wpisujesz NIP-y firm, z którymi pracujesz. Codziennie porównujemy je z wykazem podatników VAT Ministerstwa Finansów i piszemy do Ciebie tylko wtedy, gdy u którejś zmieni się status VAT albo lista rachunków."
+      h1="Monitoring kontrahentów na białej liście VAT"
+      lead="Dowiedz się od razu, gdy kontrahent wypadnie z białej listy VAT. Wpisujesz NIP-y firm, z którymi pracujesz. Codziennie porównujemy je z wykazem podatników VAT Ministerstwa Finansów i piszemy do Ciebie tylko wtedy, gdy u którejś zmieni się status VAT albo lista rachunków."
       ctaLabel="Włącz monitoring"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       powiazane={[

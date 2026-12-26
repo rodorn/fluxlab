@@ -24,8 +24,8 @@ export default function Page() {
       breadcrumb="Czarne listy spamowe"
       cena=""
       eyebrow="Alert o czarnej liście"
-      h1="Dowiedz się, że poczta firmy trafiła na czarną listę, zanim zrobią to klienci"
-      lead="Gdy serwer poczty trafi na listę spamową, maile do klientów lądują w spamie, a nikt o tym nie mówi. Sprawdź domenę teraz i zapisz się na alert. Za darmo."
+      h1="Czarne listy spamowe: sprawdź domenę"
+      lead="Dowiedz się, że poczta firmy trafiła na czarną listę, zanim zrobią to klienci. Gdy serwer poczty trafi na listę spamową, maile do klientów lądują w spamie, a nikt o tym nie mówi. Sprawdź domenę teraz i zapisz się na alert. Za darmo."
       bezPrzyciskowHero
       ctaLabel="Sprawdź domenę"
       ctaNote="Wynik od ręki"

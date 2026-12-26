@@ -22,8 +22,8 @@ export default function Page() {
       slug="pilnowanie-dns"
       breadcrumb="Pilnowanie DNS"
       typ="usluga"
-      h1="Ktoś zmienił DNS domeny? Dowiesz się o tym tego samego dnia"
-      lead="Zapisujemy obecne rekordy domeny i raz dziennie porównujemy je z aktualnymi. Gdy coś się zmieni, dostajesz mail z listą: co zniknęło i co doszło. Zmiana rekordów poczty albo strony bez Twojej wiedzy to często pierwszy objaw włamania na konto domeny."
+      h1="Monitoring rekordów DNS domeny"
+      lead="Ktoś zmienił DNS domeny? Dowiesz się o tym tego samego dnia. Zapisujemy obecne rekordy domeny i raz dziennie porównujemy je z aktualnymi. Gdy coś się zmieni, dostajesz mail z listą: co zniknęło i co doszło. Zmiana rekordów poczty albo strony bez Twojej wiedzy to często pierwszy objaw włamania na konto domeny."
       ctaLabel="Włącz pilnowanie"
       ctaNote="9 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

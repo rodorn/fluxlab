@@ -20,8 +20,8 @@ export default function Page() {
       slug="kalkulator-raty-komis"
       breadcrumb="Kalkulator raty dla komisu"
       eyebrow="Dla komisów samochodowych"
-      h1="Klient policzy ratę na Twojej stronie, zanim zadzwoni"
-      lead="Wklejasz jeden kod na stronę komisu i klienci sami sprawdzają ratę kredytu albo leasingu dla ceny auta, wpłaty i okresu. Przycisk „Zapytaj o ofertę” prowadzi na Twój telefon lub e-mail, z ceną auta w wiadomości."
+      h1="Kalkulator raty na stronę komisu"
+      lead="Klient policzy ratę na Twojej stronie, zanim zadzwoni. Wklejasz jeden kod na stronę komisu i klienci sami sprawdzają ratę kredytu albo leasingu dla ceny auta, wpłaty i okresu. Przycisk „Zapytaj o ofertę” prowadzi na Twój telefon lub e-mail, z ceną auta w wiadomości."
       ctaLabel="Zamów kalkulator"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

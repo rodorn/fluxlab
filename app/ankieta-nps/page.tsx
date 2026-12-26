@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Opinie klientów"
       typ="usluga"
       tool={<PodgladAnkietyNps />}
-      h1="Wiesz, ilu klientów poleci Twoją firmę"
-      lead="Wysyłasz klientom jeden link, a oni oceniają firmę w skali od 0 do 10 i dopisują komentarz. Każda odpowiedź przychodzi do Ciebie mailem, a wynik NPS liczy się sam w panelu."
+      h1="Ankieta NPS dla klientów firmy"
+      lead="Wiesz, ilu klientów poleci Twoją firmę. Wysyłasz klientom jeden link, a oni oceniają firmę w skali od 0 do 10 i dopisują komentarz. Każda odpowiedź przychodzi do Ciebie mailem, a wynik NPS liczy się sam w panelu."
       ctaLabel="Zobacz przykład"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       checks={[

@@ -23,8 +23,8 @@ export default function Page() {
       slug="pilnowanie-cen-konkurencji"
       typ="usluga"
       breadcrumb="Pilnowanie cen konkurencji"
-      h1="Konkurent obniżył cenę. Dowiesz się o tym tego samego dnia, a nie od klienta"
-      lead="Wklejasz adresy do trzech stron produktów konkurencji. Raz na dobę odczytujemy z nich cenę i piszemy, gdy któraś się zmieni, z kwotą przed i po oraz zmianą w procentach."
+      h1="Monitoring cen konkurencji"
+      lead="Konkurent obniżył cenę. Dowiesz się o tym tego samego dnia, a nie od klienta. Wklejasz adresy do trzech stron produktów konkurencji. Raz na dobę odczytujemy z nich cenę i piszemy, gdy któraś się zmieni, z kwotą przed i po oraz zmianą w procentach."
       ctaLabel="Włącz pilnowanie cen"
       ctaNote="39 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       powiazane={[

@@ -31,8 +31,8 @@ export default function Page() {
       tool={<JezykCheck />}
       breadcrumb="Kontrola wersji językowej"
       eyebrow="Eksport i wersje obcojęzyczne"
-      h1="Twoja angielska strona mówi po polsku i nikt tego nie zauważył"
-      lead="Po tłumaczeniu prawie zawsze zostają polskie przyciski, nagłówki, czasem całe akapity. Ty ich nie zauważasz, a zagraniczny klient widzi stronę porzuconą w połowie."
+      h1="Audyt tłumaczeń strony i hreflang"
+      lead="Twoja angielska strona mówi po polsku i nikt tego nie zauważył. Po tłumaczeniu prawie zawsze zostają polskie przyciski, nagłówki, czasem całe akapity. Ty ich nie zauważasz, a zagraniczny klient widzi stronę porzuconą w połowie."
       ctaLabel="Zamawiam pełny audyt"
       ctaNote="Wynik w 48 godzin"
       checks={[

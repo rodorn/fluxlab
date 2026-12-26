@@ -23,8 +23,8 @@ export default function Page() {
       slug="pilnowanie-certyfikatu"
       tool={<PilnowanieCertyfikatu />}
       breadcrumb="Pilnowanie certyfikatu i domeny"
-      h1="Dowiesz się o wygasającym certyfikacie, zanim zrobi to klient"
-      lead="Wpisz domenę i adres e-mail. Od razu pokażemy, ile dni zostało certyfikatowi HTTPS i domenie, a potem sprawdzamy je raz na dobę. Napiszemy tylko wtedy, gdy trzeba działać."
+      h1="Pilnowanie ważności certyfikatu SSL i domeny"
+      lead="Dowiesz się o wygasającym certyfikacie, zanim zrobi to klient. Wpisz domenę i adres e-mail. Od razu pokażemy, ile dni zostało certyfikatowi HTTPS i domenie, a potem sprawdzamy je raz na dobę. Napiszemy tylko wtedy, gdy trzeba działać."
       cena="Za darmo"
       ctaLabel="Włącz pilnowanie"
       ctaNote="Bez karty i bez konta, do 3 domen na jeden adres e-mail"

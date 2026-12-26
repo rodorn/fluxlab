@@ -20,8 +20,8 @@ export default function Page() {
       slug="kalkulator-pv-z-magazynem"
       breadcrumb="Kalkulator PV z magazynem"
       eyebrow="Dla instalatorów fotowoltaiki"
-      h1="Klient policzy, czy magazyn energii mu się opłaca, zanim zadzwoni"
-      lead="Wklejasz jeden kod na stronę firmy, a klient ustawia zużycie prądu, moc instalacji i pojemność magazynu. Widzi roczną oszczędność z magazynem i bez, zwrot całości oraz samego magazynu. Przycisk „Poproś o wycenę” prowadzi na Twój telefon lub e-mail, z parametrami w wiadomości."
+      h1="Kalkulator fotowoltaiki z magazynem energii na stronę"
+      lead="Klient policzy, czy magazyn energii mu się opłaca, zanim zadzwoni. Wklejasz jeden kod na stronę firmy, a klient ustawia zużycie prądu, moc instalacji i pojemność magazynu. Widzi roczną oszczędność z magazynem i bez, zwrot całości oraz samego magazynu. Przycisk „Poproś o wycenę” prowadzi na Twój telefon lub e-mail, z parametrami w wiadomości."
       ctaLabel="Zamów kalkulator"
       ctaNote="99 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

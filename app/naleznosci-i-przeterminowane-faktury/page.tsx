@@ -22,8 +22,8 @@ export default function Page() {
       slug="naleznosci-i-przeterminowane-faktury"
       breadcrumb="Należności i przeterminowane faktury"
       eyebrow="KSeF dla firm"
-      h1="Co tydzień wiesz, kto Ci jeszcze nie zapłacił"
-      lead="Podajesz NIP i token KSeF, a my co poniedziałek rano wysyłamy zestawienie faktur sprzedażowych z ostatnich 90 dni: ile wystawiłeś w tygodniu, ile jest niezapłacone i które faktury są po terminie, od najstarszej. Pełna lista idzie w załączniku CSV, do otwarcia w Excelu."
+      h1="Należności i przeterminowane faktury z KSeF"
+      lead="Co tydzień wiesz, kto Ci jeszcze nie zapłacił. Podajesz NIP i token KSeF, a my co poniedziałek rano wysyłamy zestawienie faktur sprzedażowych z ostatnich 90 dni: ile wystawiłeś w tygodniu, ile jest niezapłacone i które faktury są po terminie, od najstarszej. Pełna lista idzie w załączniku CSV, do otwarcia w Excelu."
       ctaLabel="Włącz zestawienie należności"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       podNaglowkiem={<PrzykladNaleznosci />}

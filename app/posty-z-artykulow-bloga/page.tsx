@@ -30,8 +30,8 @@ export default function Page() {
       breadcrumb="Posty z artykułów bloga"
       eyebrow="Blog w mediach społecznościowych"
       typ="usluga"
-      h1="Trzy szkice postów z każdego nowego wpisu na blogu"
-      lead="Płacisz kartą i wpisujesz adres bloga. Pilnujemy go sami, a przy każdym nowym wpisie dostajesz mailem trzy szkice postów: dwa na LinkedIn i jeden na Facebook. Ty poprawiasz i publikujesz."
+      h1="Posty na LinkedIn i Facebook z wpisów na blogu"
+      lead="Trzy szkice postów z każdego nowego wpisu na blogu. Płacisz kartą i wpisujesz adres bloga. Pilnujemy go sami, a przy każdym nowym wpisie dostajesz mailem trzy szkice postów: dwa na LinkedIn i jeden na Facebook. Ty poprawiasz i publikujesz."
       ctaLabel="Zamów posty"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       checks={[

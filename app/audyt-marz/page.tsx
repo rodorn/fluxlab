@@ -30,8 +30,8 @@ export default function Page() {
       slug="audyt-marz"
       breadcrumb="Audyt marż"
       eyebrow="Rentowność asortymentu"
-      h1="Sprzedajesz dużo, a nie wiadomo, gdzie te pieniądze"
-      lead="Allegro i BaseLinker pokazują obrót, a nie to, co zostaje po prowizji, zwrocie i wysyłce. Z eksportu sprzedaży i cen zakupu liczymy realny zysk na każdej sztuce."
+      h1="Audyt marż sklepu internetowego"
+      lead="Sprzedajesz dużo, a nie wiadomo, gdzie te pieniądze. Allegro i BaseLinker pokazują obrót, a nie to, co zostaje po prowizji, zwrocie i wysyłce. Z eksportu sprzedaży i cen zakupu liczymy realny zysk na każdej sztuce."
       ctaLabel="Zamawiam audyt marż"
       ctaNote="Raport w 48 godzin"
       checks={[

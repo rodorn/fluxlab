@@ -22,8 +22,8 @@ export default function Page() {
       slug="skan-wtyczek-wordpress"
       breadcrumb="Skan wtyczek WordPressa"
       typ="usluga"
-      h1="Które wtyczki na Twojej stronie są nieaktualne?"
-      lead="Podajesz adres strony, a po płatności dostajesz mailem raport: jakie wtyczki widać na stronie, w jakiej są wersji i czy jest nowsza. Zaznaczamy też wtyczki wycofane z katalogu wordpress.org i takie, których autor nie aktualizował od ponad dwóch lat. Raport powtarzamy co 30 dni."
+      h1="Skan wtyczek WordPressa"
+      lead="Które wtyczki na Twojej stronie są nieaktualne? Podajesz adres strony, a po płatności dostajesz mailem raport: jakie wtyczki widać na stronie, w jakiej są wersji i czy jest nowsza. Zaznaczamy też wtyczki wycofane z katalogu wordpress.org i takie, których autor nie aktualizował od ponad dwóch lat. Raport powtarzamy co 30 dni."
       ctaLabel="Zamów skan wtyczek"
       ctaNote="29 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

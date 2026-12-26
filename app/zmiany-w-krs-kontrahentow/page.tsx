@@ -23,8 +23,8 @@ export default function Page() {
       slug="zmiany-w-krs-kontrahentow"
       typ="usluga"
       breadcrumb="Zmiany w KRS kontrahentów"
-      h1="Kontrahent zmienił zarząd albo adres. Dowiesz się następnego dnia, nie przy kolejnej fakturze"
-      lead="Podajesz NIP albo numer KRS do 20 firm. Raz na dobę czytamy odpis aktualny z oficjalnego API Krajowego Rejestru Sądowego i piszemy tylko wtedy, gdy coś się zmieniło."
+      h1="Monitoring zmian w KRS kontrahentów"
+      lead="Kontrahent zmienił zarząd albo adres. Dowiesz się następnego dnia, nie przy kolejnej fakturze. Podajesz NIP albo numer KRS do 20 firm. Raz na dobę czytamy odpis aktualny z oficjalnego API Krajowego Rejestru Sądowego i piszemy tylko wtedy, gdy coś się zmieniło."
       ctaLabel="Włącz pilnowanie KRS"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       powiazane={[

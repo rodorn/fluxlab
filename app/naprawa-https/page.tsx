@@ -31,8 +31,8 @@ export default function Page() {
       tool={<HttpsCheck />}
       breadcrumb="Naprawa HTTPS"
       eyebrow="Ostrzeżenie przeglądarki"
-      h1="Twoja strona działa, tylko nikt jej nie widzi"
-      lead="Wpisz swój adres z https ręcznie, nie z zakładki. Jeśli widzisz ostrzeżenie przeglądarki, widzi je każdy klient z Google i prawie nikt nie klika dalej."
+      h1="Naprawa certyfikatu SSL i HTTPS"
+      lead="Twoja strona działa, tylko nikt jej nie widzi. Wpisz swój adres z https ręcznie, nie z zakładki. Jeśli widzisz ostrzeżenie przeglądarki, widzi je każdy klient z Google i prawie nikt nie klika dalej."
       ctaLabel="Sprawdź naszą stronę"
       ctaNote="Diagnoza w 1 dzień roboczy"
       powiazane={[

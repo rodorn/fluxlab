@@ -21,8 +21,8 @@ export default function Page() {
       slug="wzmianki-o-firmie-w-sieci"
       breadcrumb="Wzmianki o firmie w sieci"
       eyebrow="Monitoring marki"
-      h1="Co napisano o Twojej firmie w tym tygodniu, w jednym mailu"
-      lead="Artykuł w portalu branżowym, wzmianka w wiadomościach albo wątek na Wykopie wychodzą bez Twojej wiedzy, a o krytyce dowiadujesz się od klienta. Podajesz nazwę firmy i do trzech fraz, a my co poniedziałek wysyłamy zestawienie nowych publikacji: krótkie streszczenie tygodnia i lista linków ze źródłem i datą."
+      h1="Monitoring wzmianek o firmie w internecie"
+      lead="Co napisano o Twojej firmie w tym tygodniu, w jednym mailu. Artykuł w portalu branżowym, wzmianka w wiadomościach albo wątek na Wykopie wychodzą bez Twojej wiedzy, a o krytyce dowiadujesz się od klienta. Podajesz nazwę firmy i do trzech fraz, a my co poniedziałek wysyłamy zestawienie nowych publikacji: krótkie streszczenie tygodnia i lista linków ze źródłem i datą."
       ctaLabel="Włącz zestawienie wzmianek"
       ctaNote="39 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

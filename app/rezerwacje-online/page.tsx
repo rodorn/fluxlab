@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Zgłoszenia ze strony"
       typ="usluga"
       tool={<PodgladRezerwacji />}
-      h1="Klienci sami rezerwują termin, bez telefonów i maili"
-      lead="Ustawiasz dni, godziny i długość wizyty, wklejasz jeden kod na stronę, a klient wybiera wolny termin. Zajęty termin znika z kalendarza, a potwierdzenie przychodzi mailem do Was obojga."
+      h1="Rezerwacje online na stronę firmy"
+      lead="Klienci sami rezerwują termin, bez telefonów i maili. Ustawiasz dni, godziny i długość wizyty, wklejasz jeden kod na stronę, a klient wybiera wolny termin. Zajęty termin znika z kalendarza, a potwierdzenie przychodzi mailem do Was obojga."
       ctaLabel="Wypróbuj kalendarz"
       ctaNote="39 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       checks={[

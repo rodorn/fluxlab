@@ -25,8 +25,8 @@ export default function Page() {
       eyebrow="Zgłoszenia ze strony"
       typ="usluga"
       tool={<PodgladBzp />}
-      h1="Nowe przetargi z Twojej branży co rano w mailu"
-      lead="Wpisujesz słowa kluczowe, kody CPV i ewentualnie województwo. Codziennie sprawdzamy ogłoszenia o zamówieniu w Biuletynie Zamówień Publicznych i wysyłamy Ci tylko te, które pasują."
+      h1="Zamówienia publiczne z BZP na maila"
+      lead="Nowe przetargi z Twojej branży co rano w mailu. Wpisujesz słowa kluczowe, kody CPV i ewentualnie województwo. Codziennie sprawdzamy ogłoszenia o zamówieniu w Biuletynie Zamówień Publicznych i wysyłamy Ci tylko te, które pasują."
       ctaLabel="Sprawdź swoją branżę"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       checks={[

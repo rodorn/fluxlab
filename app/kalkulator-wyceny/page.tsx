@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Zgłoszenia ze strony"
       typ="usluga"
       tool={<PodgladKalkulatoraWyceny />}
-      h1="Klient sam liczy cenę i zostawia kontakt"
-      lead="Wpisujesz swoje usługi i ceny, wklejasz jeden kod na stronę, a odwiedzający zaznacza, czego potrzebuje, widzi sumę i prosi o wycenę. Zgłoszenie z wyliczeniem trafia do Ciebie od razu."
+      h1="Kalkulator wyceny na stronę internetową"
+      lead="Klient sam liczy cenę i zostawia kontakt. Wpisujesz swoje usługi i ceny, wklejasz jeden kod na stronę, a odwiedzający zaznacza, czego potrzebuje, widzi sumę i prosi o wycenę. Zgłoszenie z wyliczeniem trafia do Ciebie od razu."
       ctaLabel="Wypróbuj kalkulator"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       checks={[

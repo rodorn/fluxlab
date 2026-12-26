@@ -29,8 +29,8 @@ export default function Page() {
       slug="bezpieczny-odbior-plikow"
       breadcrumb="Bezpieczny odbiór plików"
       typ="usluga"
-      h1="Klienci przesyłają dokumenty mailem? Daj im link do wysyłki"
-      lead="Po płatności dostajesz adres, pod którym każdy może wysłać firmie pliki do 100 MB, bez konta i bez limitu załączników poczty. Ty dostajesz mail z listą nowych plików i stronę do ich pobrania. Pliki znikają po 30 dniach."
+      h1="Bezpieczny odbiór plików od klientów"
+      lead="Klienci przesyłają dokumenty mailem? Daj im link do wysyłki. Po płatności dostajesz adres, pod którym każdy może wysłać firmie pliki do 100 MB, bez konta i bez limitu załączników poczty. Ty dostajesz mail z listą nowych plików i stronę do ich pobrania. Pliki znikają po 30 dniach."
       ctaLabel="Uruchom odbiór plików"
       ctaNote="19 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

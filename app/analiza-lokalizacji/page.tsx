@@ -32,8 +32,8 @@ export default function Page() {
       tool={<LokalizacjaCheck />}
       breadcrumb="Analiza lokalizacji"
       eyebrow="Decyzja o lokalu"
-      h1="Umowa najmu na pięć lat, a rynek sprawdzony na oko"
-      lead="Lokal ocenisz dwiema liczbami: konkurenci w promieniu 1, 3 i 5 km i mieszkańcy na punkt. Sprawdź je przed najmem."
+      h1="Analiza lokalizacji pod lokal usługowy i handlowy"
+      lead="Umowa najmu na pięć lat, a rynek sprawdzony na oko. Lokal ocenisz dwiema liczbami: konkurenci w promieniu 1, 3 i 5 km i mieszkańcy na punkt. Sprawdź je przed najmem."
       ctaLabel="Zamawiam pełny raport"
       ctaNote="Raport w 24 godziny"
       checks={[

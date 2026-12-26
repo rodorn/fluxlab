@@ -22,8 +22,8 @@ export default function Page() {
       slug="spf-dkim-dmarc"
       breadcrumb="SPF, DKIM i DMARC"
       typ="usluga"
-      h1="Maile firmy trafiają do spamu? Dostaniesz gotowe wpisy do DNS"
-      lead="Po płatności sprawdzamy rekordy Twojej domeny, rozpoznajemy dostawcę poczty i wysyłamy mailem wynik, rekordy do wklejenia oraz instrukcję DKIM krok po kroku. Wpisy dodajesz sam u firmy, która obsługuje domenę."
+      h1="SPF, DKIM i DMARC: gotowe wpisy do DNS"
+      lead="Maile firmy trafiają do spamu? Dostaniesz gotowe wpisy do DNS. Po płatności sprawdzamy rekordy Twojej domeny, rozpoznajemy dostawcę poczty i wysyłamy mailem wynik, rekordy do wklejenia oraz instrukcję DKIM krok po kroku. Wpisy dodajesz sam u firmy, która obsługuje domenę."
       ctaLabel="Zamów instrukcję"
       ctaNote="19 zł netto, jednorazowo. Wynik mailem w kilka minut"
       powiazane={[

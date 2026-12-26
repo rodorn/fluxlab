@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Zgłoszenia ze strony"
       typ="usluga"
       tool={<PodgladFormularzaLeada />}
-      h1="Zgłoszenia ze strony trafiają na mail i na jedną listę"
-      lead="Wklejasz formularz na swoją stronę, a każde zgłoszenie przychodzi mailem i zostaje na liście w panelu. Nic nie ginie w skrzynce, a o zgłoszeniu wiesz od razu."
+      h1="Formularz leadów na stronę z listą zgłoszeń"
+      lead="Zgłoszenia ze strony trafiają na mail i na jedną listę. Wklejasz formularz na swoją stronę, a każde zgłoszenie przychodzi mailem i zostaje na liście w panelu. Nic nie ginie w skrzynce, a o zgłoszeniu wiesz od razu."
       ctaLabel="Zobacz przykład"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

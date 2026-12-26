@@ -23,8 +23,8 @@ export default function Page() {
       slug="alert-wycieku-hasel"
       typ="usluga"
       breadcrumb="Alert wycieku haseł"
-      h1="Twoje hasło wyciekło z cudzego serwisu? Dowiesz się, zanim ktoś zaloguje się na Twoje konto"
-      lead="Wycieki z serwisów, w których masz konto, zdarzają się co tydzień, a firmy informują o nich po miesiącach. Raz na dobę sprawdzamy Twój adres e-mail w publicznych bazach wycieków i piszemy, gdy pojawi się w nowym."
+      h1="Alert o wycieku haseł"
+      lead="Twoje hasło wyciekło z cudzego serwisu? Dowiesz się, zanim ktoś zaloguje się na Twoje konto. Wycieki z serwisów, w których masz konto, zdarzają się co tydzień, a firmy informują o nich po miesiącach. Raz na dobę sprawdzamy Twój adres e-mail w publicznych bazach wycieków i piszemy, gdy pojawi się w nowym."
       ctaLabel="Włącz alert"
       ctaNote="19 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

@@ -20,8 +20,8 @@ export default function Page() {
       slug="alert-nowych-ogloszen-auta"
       breadcrumb="Alert nowych ogłoszeń auta"
       eyebrow="Alert o nowych ogłoszeniach"
-      h1="Dobre oferty znikają w kilka godzin. Dowiedz się o nich pierwszy"
-      lead="Ustaw na Otomoto wyszukiwanie z własnymi filtrami: marka, model, rocznik, cena, przebieg, region. Wklej do formularza link do strony z wynikami. Co pół godziny sprawdzamy, czy pojawiło się nowe ogłoszenie, i od razu wysyłamy mail z ceną, parametrami, miastem i linkiem."
+      h1="Alert nowych ogłoszeń aut z Otomoto"
+      lead="Dobre oferty znikają w kilka godzin. Dowiedz się o nich pierwszy. Ustaw na Otomoto wyszukiwanie z własnymi filtrami: marka, model, rocznik, cena, przebieg, region. Wklej do formularza link do strony z wynikami. Co pół godziny sprawdzamy, czy pojawiło się nowe ogłoszenie, i od razu wysyłamy mail z ceną, parametrami, miastem i linkiem."
       ctaLabel="Włącz alert"
       ctaNote="19 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

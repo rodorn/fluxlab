@@ -31,8 +31,8 @@ export default function Page() {
       tool={<MapaCheck />}
       breadcrumb="Mapa strony"
       eyebrow="Indeksowanie w wyszukiwarce"
-      h1="Wyszukiwarka może nie wiedzieć o połowie Twoich podstron"
-      lead="Robot dostaje gotową listę adresów albo odtwarza ją, klikając w linki. Wtedy podstrona ukryta w menu bywa odkrywana miesiącami, a martwe adresy z listy psują zaufanie do całości."
+      h1="Mapa strony sitemap.xml: test i naprawa"
+      lead="Wyszukiwarka może nie wiedzieć o połowie Twoich podstron. Robot dostaje gotową listę adresów albo odtwarza ją, klikając w linki. Wtedy podstrona ukryta w menu bywa odkrywana miesiącami, a martwe adresy z listy psują zaufanie do całości."
       ctaLabel="Sprawdź swoją mapę strony"
       ctaNote="Sprawdzenie za darmo, od ręki"
       checks={[

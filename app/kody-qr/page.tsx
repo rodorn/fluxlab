@@ -23,8 +23,8 @@ export default function Page() {
       tool={<KodyQr />}
       breadcrumb="Kody QR z licznikiem"
       eyebrow="Kody QR"
-      h1="Kod QR, który pokaże, czy ulotka działa"
-      lead="Wydrukowałeś ulotki albo okleiłeś auto i nie wiesz, czy ktokolwiek to skanuje. Ten kod prowadzi na Twoją stronę i liczy każdy skan, a raz w miesiącu dostajesz wynik mailem."
+      h1="Darmowy kod QR z licznikiem skanów"
+      lead="Kod QR, który pokaże, czy ulotka działa. Wydrukowałeś ulotki albo okleiłeś auto i nie wiesz, czy ktokolwiek to skanuje. Ten kod prowadzi na Twoją stronę i liczy każdy skan, a raz w miesiącu dostajesz wynik mailem."
       ctaLabel="Zrób kod"
       ctaNote="Bezpłatnie, do 5 kodów na adres e-mail"
       powiazane={[

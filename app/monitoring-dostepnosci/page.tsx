@@ -24,8 +24,8 @@ export default function Page() {
       tool={<PodgladDostepnosci />}
       typ="usluga"
       breadcrumb="Monitoring dostępności"
-      h1="Strona padła w nocy? Dowiesz się w kilka minut, nie od klienta"
-      lead="Sprawdzamy Twoją stronę co 5 minut przez całą dobę. Gdy nie odpowiada dwa razy z rzędu, dostajesz mail. Gdy strona wróci, piszemy, ile trwał przestój, a pierwszego dnia miesiąca przysyłamy raport z dostępnością."
+      h1="Monitoring dostępności strony internetowej"
+      lead="Strona padła w nocy? Dowiesz się w kilka minut, nie od klienta. Sprawdzamy Twoją stronę co 5 minut przez całą dobę. Gdy nie odpowiada dwa razy z rzędu, dostajesz mail. Gdy strona wróci, piszemy, ile trwał przestój, a pierwszego dnia miesiąca przysyłamy raport z dostępnością."
       ctaLabel="Włącz monitoring"
       ctaNote="19 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

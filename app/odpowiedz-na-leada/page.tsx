@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Karta leada"
       typ="usluga"
       tool={<PodgladOdpowiedziLeada />}
-      h1="Klient dostaje odpowiedź, zanim odłoży telefon"
-      lead="Kto zostawi zgłoszenie z adresem e-mail, w minutę dostaje od Twojej firmy wiadomość z ofertą i przyciskiem do kalendarza. Tekst oferty i link ustawiasz sam w panelu."
+      h1="Automatyczna odpowiedź na leada w minutę"
+      lead="Klient dostaje odpowiedź, zanim odłoży telefon. Kto zostawi zgłoszenie z adresem e-mail, w minutę dostaje od Twojej firmy wiadomość z ofertą i przyciskiem do kalendarza. Tekst oferty i link ustawiasz sam w panelu."
       ctaLabel="Zobacz przykład"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

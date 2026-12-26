@@ -20,8 +20,8 @@ export default function Page() {
       slug="newsletter-z-bloga"
       breadcrumb="Newsletter z bloga"
       eyebrow="Dla blogów firmowych i autorskich"
-      h1="Nowy wpis na blogu sam trafia do czytelników"
-      lead="Wklejasz formularz zapisu na stronę i podajesz adres kanału RSS bloga. Czytelnik potwierdza adres linkiem z maila, a każdy nowy wpis z kanału dostaje mailem: tytuł, początek tekstu i przycisk „Czytaj cały wpis”."
+      h1="Automatyczny newsletter z bloga"
+      lead="Nowy wpis na blogu sam trafia do czytelników. Wklejasz formularz zapisu na stronę i podajesz adres kanału RSS bloga. Czytelnik potwierdza adres linkiem z maila, a każdy nowy wpis z kanału dostaje mailem: tytuł, początek tekstu i przycisk „Czytaj cały wpis”."
       ctaLabel="Zamów newsletter"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

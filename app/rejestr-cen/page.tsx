@@ -31,8 +31,8 @@ export default function Page() {
       tool={<CenyCheck />}
       breadcrumb="Rejestr cen"
       eyebrow="Obowiązek informowania o cenie"
-      h1="Przecena bez informacji o cenie z 30 dni to ryzyko, którego nie widać z panelu"
-      lead="Wtyczka liczy cenę minimalną z własnej bazy, która bywa czyszczona albo nadpisana importem. Sprawdzamy każdą przecenę z zewnątrz, tak jak zobaczy ją kontrola."
+      h1="Rejestr cen i najniższa cena z 30 dni"
+      lead="Przecena bez informacji o cenie z 30 dni to ryzyko, którego nie widać z panelu. Wtyczka liczy cenę minimalną z własnej bazy, która bywa czyszczona albo nadpisana importem. Sprawdzamy każdą przecenę z zewnątrz, tak jak zobaczy ją kontrola."
       ctaLabel="Sprawdź nasz sklep"
       ctaNote="Wynik w 1 dzień roboczy"
       checks={[

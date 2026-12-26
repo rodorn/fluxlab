@@ -31,8 +31,8 @@ export default function Page() {
       tool={<DomenaCheck />}
       breadcrumb="Własność domeny"
       eyebrow="Kontrola nad adresem firmy"
-      h1="Adres Twojej firmy może formalnie należeć do kogoś innego"
-      lead="Każda zmiana domeny wymaga zgody podmiotu z rejestru. Jeśli stronę stawiał zewnętrzny wykonawca, często to on jest tam wpisany."
+      h1="Do kogo należy domena i gdzie jest wykupiona"
+      lead="Adres Twojej firmy może formalnie należeć do kogoś innego. Każda zmiana domeny wymaga zgody podmiotu z rejestru. Jeśli stronę stawiał zewnętrzny wykonawca, często to on jest tam wpisany."
       ctaLabel="Sprawdź swoją domenę"
       ctaNote="Sprawdzenie za darmo, od ręki"
       checks={[

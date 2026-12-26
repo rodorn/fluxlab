@@ -20,8 +20,8 @@ export default function Page() {
       slug="kalkulator-zdolnosci-kredytowej"
       breadcrumb="Kalkulator zdolności kredytowej"
       eyebrow="Dla pośredników kredytowych"
-      h1="Klient sprawdzi zdolność na Twojej stronie, zanim do Ciebie zadzwoni"
-      lead="Wklejasz jeden kod na swoją stronę. Odwiedzający podaje dochód, liczbę osób w gospodarstwie, spłacane raty i okres, a kalkulator pokazuje orientacyjną maksymalną kwotę kredytu. Przycisk „Umów rozmowę z doradcą” prowadzi na Twój telefon lub e-mail, z kwotą w wiadomości."
+      h1="Kalkulator zdolności kredytowej na stronę"
+      lead="Klient sprawdzi zdolność na Twojej stronie, zanim do Ciebie zadzwoni. Wklejasz jeden kod na swoją stronę. Odwiedzający podaje dochód, liczbę osób w gospodarstwie, spłacane raty i okres, a kalkulator pokazuje orientacyjną maksymalną kwotę kredytu. Przycisk „Umów rozmowę z doradcą” prowadzi na Twój telefon lub e-mail, z kwotą w wiadomości."
       ctaLabel="Zamów kalkulator"
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

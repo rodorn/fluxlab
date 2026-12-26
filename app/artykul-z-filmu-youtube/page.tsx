@@ -29,8 +29,8 @@ export default function Page() {
       slug="artykul-z-filmu-youtube"
       breadcrumb="Artykuł z filmu YouTube"
       typ="usluga"
-      h1="Film już masz. Artykuł na blog zrobimy z niego sami."
-      lead="Podajesz link do kanału albo do dowolnego filmu na YouTube. W kilka minut po płatności dostajesz mailem artykuł z najnowszego filmu. Potem co dobę sprawdzamy kanał i z każdego nowego filmu robimy kolejny artykuł z tytułem i opisem do wyszukiwarki. Wklejasz go na bloga, zamiast pisać od zera."
+      h1="Artykuł na blog z filmu YouTube"
+      lead="Film już masz. Artykuł na blog zrobimy z niego sami. Podajesz link do kanału albo do dowolnego filmu na YouTube. W kilka minut po płatności dostajesz mailem artykuł z najnowszego filmu. Potem co dobę sprawdzamy kanał i z każdego nowego filmu robimy kolejny artykuł z tytułem i opisem do wyszukiwarki. Wklejasz go na bloga, zamiast pisać od zera."
       ctaLabel="Włącz artykuły z filmów"
       ctaNote="99 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

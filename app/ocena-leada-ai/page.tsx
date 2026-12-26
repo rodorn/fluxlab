@@ -24,8 +24,8 @@ export default function Page() {
       eyebrow="Karta leada"
       typ="usluga"
       tool={<PodgladOceny />}
-      h1="Wiesz, do którego zgłoszenia zadzwonić najpierw"
-      lead="Każde zgłoszenie z formularza dostaje ocenę: gorący, ciepły albo zimny, w skali 1 do 10, ze streszczeniem i podpowiedzią, o co zapytać przy telefonie. Ocena jest w mailu i w panelu."
+      h1="Ocena leadów przez AI"
+      lead="Wiesz, do którego zgłoszenia zadzwonić najpierw. Każde zgłoszenie z formularza dostaje ocenę: gorący, ciepły albo zimny, w skali 1 do 10, ze streszczeniem i podpowiedzią, o co zapytać przy telefonie. Ocena jest w mailu i w panelu."
       ctaLabel="Zobacz przykład"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

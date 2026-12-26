@@ -20,8 +20,8 @@ export default function Page() {
       slug="alert-stop-procentowych"
       breadcrumb="Alert stóp NBP i WIRON"
       eyebrow="Alert o stopach procentowych"
-      h1="Rata kredytu zależy od stóp, a stopy zmieniają się bez zapowiedzi"
-      lead="Codziennie sprawdzamy tabelę stóp NBP oraz stawki WIRON z serwisu GPW Benchmark. Gdy NBP zmieni stopę referencyjną, lombardową, depozytową, redyskontową albo dyskontową, dostajesz mail ze starą i nową wartością. To samo, gdy WIRON 3M ruszy o co najmniej 0,05 pp od ostatniego alertu."
+      h1="Alert o zmianie stóp procentowych NBP i WIRON"
+      lead="Rata kredytu zależy od stóp, a stopy zmieniają się bez zapowiedzi. Codziennie sprawdzamy tabelę stóp NBP oraz stawki WIRON z serwisu GPW Benchmark. Gdy NBP zmieni stopę referencyjną, lombardową, depozytową, redyskontową albo dyskontową, dostajesz mail ze starą i nową wartością. To samo, gdy WIRON 3M ruszy o co najmniej 0,05 pp od ostatniego alertu."
       ctaLabel="Włącz alert"
       ctaNote="19 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[

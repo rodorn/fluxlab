@@ -24,8 +24,8 @@ export default function Page() {
       tool={<PodgladFormularza />}
       typ="usluga"
       breadcrumb="Strażnik formularza"
-      h1="Formularz przestał wysyłać, a Ty nic nie wiesz? Dowiesz się następnego dnia"
-      lead="Formularze kontaktowe psują się po cichu: po aktualizacji wtyczki, zmianie poczty albo zmianie hostingu. Raz na dobę wysyłamy przez Twój formularz oznaczone zgłoszenie testowe i piszemy od razu, gdy przestanie przechodzić."
+      h1="Monitoring formularza kontaktowego"
+      lead="Formularz przestał wysyłać, a Ty nic nie wiesz? Dowiesz się następnego dnia. Formularze kontaktowe psują się po cichu: po aktualizacji wtyczki, zmianie poczty albo zmianie hostingu. Raz na dobę wysyłamy przez Twój formularz oznaczone zgłoszenie testowe i piszemy od razu, gdy przestanie przechodzić."
       ctaLabel="Włącz strażnika"
       ctaNote="19 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

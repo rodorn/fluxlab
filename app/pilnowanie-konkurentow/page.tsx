@@ -22,8 +22,8 @@ export default function Page() {
       slug="pilnowanie-konkurentow"
       breadcrumb="Pilnowanie konkurentów"
       typ="usluga"
-      h1="Co konkurenci zmienili na stronach w tym tygodniu?"
-      lead="Podajesz do 3 stron konkurentów. Zapisujemy ich obecny stan i co poniedziałek wysyłamy mail z listą zmian: nowe i zniknięte podstrony, nowy tytuł albo nagłówek strony głównej oraz zmienione kwoty w cennikach i ofertach. Pierwszy mail z zapisanym stanem dostajesz w kilka minut po płatności."
+      h1="Monitoring stron konkurencji"
+      lead="Co konkurenci zmienili na stronach w tym tygodniu? Podajesz do 3 stron konkurentów. Zapisujemy ich obecny stan i co poniedziałek wysyłamy mail z listą zmian: nowe i zniknięte podstrony, nowy tytuł albo nagłówek strony głównej oraz zmienione kwoty w cennikach i ofertach. Pierwszy mail z zapisanym stanem dostajesz w kilka minut po płatności."
       ctaLabel="Włącz pilnowanie"
       ctaNote="29 zł netto miesięcznie, rezygnacja w każdej chwili"
       checks={[

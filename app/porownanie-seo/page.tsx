@@ -21,8 +21,8 @@ export default function Page() {
       slug="porownanie-seo"
       typ="usluga"
       breadcrumb="Porównanie SEO"
-      h1="Sprawdź, czego trzej konkurenci mają więcej niż Ty"
-      lead="Podajesz adres swojej strony i do trzech konkurentów. W kilka minut dostajesz mailem zestawienie obok siebie: liczbę podstron, szybkość na telefonie, opinie Google i jakość tytułów, opisów oraz danych strukturalnych."
+      h1="Porównanie SEO z trzema konkurentami"
+      lead="Sprawdź, czego trzej konkurenci mają więcej niż Ty. Podajesz adres swojej strony i do trzech konkurentów. W kilka minut dostajesz mailem zestawienie obok siebie: liczbę podstron, szybkość na telefonie, opinie Google i jakość tytułów, opisów oraz danych strukturalnych."
       ctaLabel="Zamów porównanie"
       ctaNote="29 zł netto jednorazowo, płatność kartą"
       checks={[

@@ -23,8 +23,8 @@ export default function Page() {
       slug="straznik-konwersji"
       typ="usluga"
       breadcrumb="Strażnik konwersji"
-      h1="Znacznik Google albo Meta zniknął po aktualizacji strony. Dowiesz się w ciągu godzin, nie po miesiącu"
-      lead="Podajesz do trzech stron, na przykład stronę główną i stronę z formularzem. Co 6 godzin sprawdzamy, czy znaczniki są w kodzie, ładują się, a kontener Tag Managera nadal zawiera te same tagi."
+      h1="Monitoring znaczników Google i Meta na stronie"
+      lead="Znacznik Google albo Meta zniknął po aktualizacji strony. Dowiesz się w ciągu godzin, nie po miesiącu. Podajesz do trzech stron, na przykład stronę główną i stronę z formularzem. Co 6 godzin sprawdzamy, czy znaczniki są w kodzie, ładują się, a kontener Tag Managera nadal zawiera te same tagi."
       ctaLabel="Włącz strażnika konwersji"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
       checks={[

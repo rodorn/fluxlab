@@ -29,8 +29,8 @@ export default function Page() {
       slug="pogotowie-automatyzacji"
       breadcrumb="Pogotowie automatyzacji"
       eyebrow="Awaria automatyzacji"
-      h1="Stanęła integracja, a wykonawca zniknął"
-      lead="Scenariusz świeci na zielono, a zamówienia nie schodzą albo leady nie trafiają do CRM. Czytamy logi wykonań i znajdujemy wygasłe poświadczenia, zmienione API i ciche awarie."
+      h1="Naprawa automatyzacji n8n i Make"
+      lead="Stanęła integracja, a wykonawca zniknął. Scenariusz świeci na zielono, a zamówienia nie schodzą albo leady nie trafiają do CRM. Czytamy logi wykonań i znajdujemy wygasłe poświadczenia, zmienione API i ciche awarie."
       ctaLabel="Zgłoś awarię"
       ctaNote="Odpowiadamy codziennie w godz. 11–24"
       krotkiZawsze={{

@@ -31,8 +31,8 @@ export default function Page() {
       tool={<ZwrotyCheck />}
       breadcrumb="Panel zwrotów"
       eyebrow="Obsługa posprzedażowa"
-      h1="Zwrot zgłaszany mailem kosztuje cię za każdym razem"
-      lead="Sklep daje najwyżej formularz, który trafia na Twoją skrzynkę. Odpisać, wysłać etykietę, pilnować terminu musi już ktoś z zespołu."
+      h1="Panel zwrotów dla sklepu internetowego"
+      lead="Zwrot zgłaszany mailem kosztuje cię za każdym razem. Sklep daje najwyżej formularz, który trafia na Twoją skrzynkę. Odpisać, wysłać etykietę, pilnować terminu musi już ktoś z zespołu."
       ctaLabel="Sprawdź swoje zasady zwrotów"
       ctaNote="Sprawdzenie za darmo, od ręki"
       checks={[
