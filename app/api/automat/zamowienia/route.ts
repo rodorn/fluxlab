@@ -69,7 +69,14 @@ export async function GET(req: Request) {
       .map((x) => x.trim())
       .filter(Boolean)
       .slice(0, 50)) {
-      const sub = await stripe(`subscriptions/${encodeURIComponent(id)}`);
+      // Tylko brak takiej subskrypcji to „nieznana”; awaria Stripe ma zatrzymać przebieg, a nie wyłączyć klientów.
+      const sub = await stripe(`subscriptions/${encodeURIComponent(id)}`).catch(
+        (e: Error) => {
+          if (/no such subscription/i.test(e.message))
+            return { status: "nieznana" };
+          throw e;
+        },
+      );
       wynik[id] = { status: sub.status, aktywna: AKTYWNE.has(sub.status) };
     }
     return NextResponse.json({ subskrypcje: wynik });
