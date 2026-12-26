@@ -13,6 +13,15 @@ export type Podglad = {
   netto: number;
   vat: number;
   termin: string;
+  pozycje: {
+    nazwa: string;
+    ilosc: string;
+    jm: string;
+    cena: string;
+    stawka: string;
+    netto: string;
+    brutto: string;
+  }[];
   /** Numer KSeF z nazwy pliku; w samym XML go nie ma. */
   numerKsef: string;
   /** Kartka z podanym numerem KSeF pod kodem QR. */
@@ -307,14 +316,32 @@ ${uwagi.length ? `<div class="u">${uwagi.join("")}</div>` : ""}
     netto,
     vat,
     termin: termin[0] ?? "",
+    pozycje: pozycje
+      .filter((w) => tx(w, "StanPrzed") !== "1")
+      .map((w) => ({
+        nazwa: tx(w, "P_7"),
+        ilosc: tx(w, "P_8B"),
+        jm: tx(w, "P_8A"),
+        cena: tx(w, "P_9A") || tx(w, "P_9B"),
+        stawka: tx(w, "P_12"),
+        netto: tx(w, "P_11"),
+        brutto: tx(w, "P_11A"),
+      })),
     numerKsef: NUMER_KSEF.exec(nazwaPliku)?.[0].toUpperCase() ?? "",
     html,
   };
 }
 
-/** Zestawienie do Excela: średnik, przecinek dziesiętny, BOM. */
-export function csvFaktur(f: Podglad[]): Blob {
-  const pole = (v: string | number) => {
+/** Liczba z XML bez utraty miejsc po przecinku (cena 0.0375). */
+class Liczba {
+  constructor(readonly v: string) {}
+}
+const LICZBA = (v: string) => new Liczba(v);
+
+/** Plik do Excela: średnik, przecinek dziesiętny, BOM. */
+function csv(wiersze: (string | number | Liczba)[][]): Blob {
+  const pole = (v: string | number | Liczba) => {
+    if (v instanceof Liczba) return v.v.replace(".", ",");
     const t =
       typeof v === "number"
         ? v.toFixed(2).replace(".", ",")
@@ -322,7 +349,15 @@ export function csvFaktur(f: Podglad[]): Blob {
           v.replace(/^[=+\-@]/, "'$&");
     return /[;"\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
   };
-  const w = [
+  return new Blob(
+    ["\ufeff" + wiersze.map((r) => r.map(pole).join(";")).join("\r\n")],
+    { type: "text/csv;charset=utf-8" },
+  );
+}
+
+/** Jeden wiersz na fakturę. */
+export const csvFaktur = (f: Podglad[]) =>
+  csv([
     [
       "Numer",
       "Data wystawienia",
@@ -334,6 +369,7 @@ export function csvFaktur(f: Podglad[]): Blob {
       "Brutto",
       "Waluta",
       "Termin płatności",
+      "Numer KSeF",
     ],
     ...f.map((a) => [
       a.numer,
@@ -346,12 +382,42 @@ export function csvFaktur(f: Podglad[]): Blob {
       a.brutto,
       a.waluta,
       a.termin,
+      a.numerKsef,
     ]),
-  ];
-  return new Blob(
-    ["\ufeff" + w.map((r) => r.map(pole).join(";")).join("\r\n")],
-    {
-      type: "text/csv;charset=utf-8",
-    },
-  );
-}
+  ]);
+
+/** Jeden wiersz na pozycję; przy korekcie stan po zmianie. */
+export const csvPozycji = (f: Podglad[]) => {
+  return csv([
+    [
+      "Numer faktury",
+      "Data",
+      "Sprzedawca",
+      "NIP sprzedawcy",
+      "Nazwa",
+      "Ilość",
+      "Jm",
+      "Cena",
+      "VAT",
+      "Netto",
+      "Brutto",
+      "Waluta",
+    ],
+    ...f.flatMap((a) =>
+      a.pozycje.map((p) => [
+        a.numer,
+        a.data,
+        a.sprzedawca,
+        a.nipSprzedawcy,
+        p.nazwa,
+        LICZBA(p.ilosc),
+        p.jm,
+        LICZBA(p.cena),
+        p.stawka,
+        LICZBA(p.netto),
+        LICZBA(p.brutto),
+        a.waluta,
+      ]),
+    ),
+  ]);
+};

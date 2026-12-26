@@ -34,12 +34,12 @@ const faq = [
     a: "Po otwarciu pliku kliknij „Drukuj albo zapisz PDF” i w oknie drukowania wybierz zapis do PDF. Na telefonie ta sama opcja jest w menu udostępniania wydruku.",
   },
   {
-    q: "Czy ten PDF jest fakturą?",
-    a: "Nie. Fakturą jest plik XML w KSeF, a PDF to jego podgląd do przeczytania i akceptacji. Na dole jest kod QR i adres, pod którym sprawdzisz fakturę w KSeF. Pod kodem na wydruku dla klienta ma być numer KSeF.",
+    q: "Jak przenieść faktury z KSeF do Excela?",
+    a: "Wybierz naraz do 100 plików XML i kliknij „Faktury do Excela” albo „Pozycje do Excela”. W pierwszym pliku jest jeden wiersz na fakturę, w drugim jeden na każdą pozycję.",
   },
   {
-    q: "Czy widzicie moje faktury?",
-    a: "Nie. Plik odczytuje Twoja przeglądarka i nic z niego do nas nie trafia.",
+    q: "Czy ten PDF jest fakturą?",
+    a: "Nie. Fakturą jest plik XML w KSeF, a PDF to jego podgląd do przeczytania i akceptacji. Na dole jest kod QR i adres, pod którym sprawdzisz fakturę w KSeF. Pod kodem na wydruku dla klienta ma być numer KSeF.",
   },
 ];
 
@@ -58,7 +58,7 @@ export default function Page() {
             <h1 className="h1-strony">Podgląd faktury KSeF z pliku XML</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
               Otwórz XML z KSeF jak zwykłą fakturę, wydrukuj albo zapisz jako
-              PDF. Za darmo i bez wysyłania pliku.
+              PDF, a dane przenieś do Excela. Za darmo i bez wysyłania pliku.
             </p>
           </div>
           <div className="mx-auto mt-8 max-w-3xl">

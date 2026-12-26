@@ -23,7 +23,7 @@ export default function Page() {
       breadcrumb="Faktury kosztowe z KSeF na maila"
       eyebrow="KSeF dla firm"
       h1="Faktury z KSeF na maila, codziennie rano"
-      lead="Automatyczne pobieranie faktur kosztowych z KSeF. Podajesz NIP i token, a rano dostajesz nowe faktury od dostawców jako PDF i XML z zestawieniem do Excela. Bez logowania do KSeF. 14 dni za darmo, bez podawania karty."
+      lead="KSeF nie wysyła powiadomień o nowych fakturach, my tak. Podajesz NIP i token, a rano dostajesz nowe faktury od dostawców jako PDF i XML, z danymi do przelewu i zestawieniem do Excela. Bez logowania do KSeF. 14 dni za darmo, bez podawania karty."
       ctaLabel="Włącz faktury na maila"
       ctaZamow="Włącz faktury na maila, 29 zł/mies."
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
@@ -50,8 +50,8 @@ export default function Page() {
       podNaglowkiem={<PrzykladMailaKsef />}
       checks={[
         {
-          title: "Mail tylko wtedy, gdy jest co czytać",
-          desc: "Rano dostajesz wiadomość, jeśli w ciągu poprzedniej doby w KSeF pojawiła się faktura kosztowa. Bez nowych faktur nie wysyłamy nic.",
+          title: "Powiadomienia z KSeF tylko wtedy, gdy jest nowa faktura",
+          desc: "Rano dostajesz powiadomienie na maila, jeśli w ciągu poprzedniej doby w KSeF pojawiła się faktura kosztowa. Bez nowych faktur nie wysyłamy nic.",
         },
         {
           title: "Dane do przelewu od razu w mailu",

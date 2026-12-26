@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 import {
   csvFaktur,
+  csvPozycji,
   czytajFakture,
   NUMER_KSEF,
   type Podglad,
@@ -97,11 +98,13 @@ export default function PodgladXmlKsef() {
     }
   }
 
-  function zestawienie() {
-    zglosZdarzenie("xml_ksef_csv");
+  function zestawienie(pozycje: boolean) {
+    zglosZdarzenie(pozycje ? "xml_ksef_csv_pozycje" : "xml_ksef_csv");
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(csvFaktur(faktury));
-    a.download = "faktury-ksef.csv";
+    a.href = URL.createObjectURL(
+      pozycje ? csvPozycji(faktury) : csvFaktur(faktury),
+    );
+    a.download = pozycje ? "pozycje-faktur-ksef.csv" : "faktury-ksef.csv";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
   }
@@ -197,10 +200,17 @@ export default function PodgladXmlKsef() {
               </button>
               <button
                 type="button"
-                onClick={zestawienie}
+                onClick={() => zestawienie(false)}
                 className="btn-secondary text-sm"
               >
-                Zestawienie do Excela
+                Faktury do Excela
+              </button>
+              <button
+                type="button"
+                onClick={() => zestawienie(true)}
+                className="btn-secondary text-sm"
+              >
+                Pozycje do Excela
               </button>
             </div>
             {!f.numerKsef && (
