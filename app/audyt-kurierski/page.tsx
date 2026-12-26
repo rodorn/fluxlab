@@ -34,7 +34,7 @@ export default function Page() {
       cena="Pierwsza faktura 0 zł, audyt roczny od 290 zł netto"
       krotkiZawsze={{
         naglowek: "Pierwszą fakturę sprawdzimy za darmo",
-        opis: "Jaki przewoźnik, ile paczek miesięcznie?",
+        opis: "Przewoźnik i liczba paczek",
         przycisk: "Sprawdźcie moją fakturę",
         kanal: true,
         bezTelefonu: true,

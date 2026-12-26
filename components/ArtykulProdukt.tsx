@@ -18,7 +18,7 @@ const cena = (netto: number, miesiecznie: boolean) =>
   `${zl(netto)} netto${miesiecznie ? " mies." : ""}`;
 
 /** gora: jedna linia z linkiem do produktu pod okruszkami, przed nagłówkiem.
- *  pasek: pływający przycisk z ceną, pojawia się po przewinięciu połowy artykułu. */
+ *  pasek: pływający przycisk z ceną, pojawia się po przewinięciu jednej czwartej artykułu. */
 export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" }) {
   const sciezka = usePathname();
   const p = produktArtykulu(sciezka);
@@ -29,7 +29,7 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
     if (wariant !== "pasek") return;
     const f = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      setWidoczny(max > 0 && window.scrollY / max > 0.5);
+      setWidoczny(max > 0 && window.scrollY / max > 0.25);
     };
     f();
     window.addEventListener("scroll", f, { passive: true });
@@ -62,7 +62,10 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
       className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl border border-accent/30 bg-white p-3 shadow-lg dark:bg-gray-800 sm:inset-x-auto sm:right-4"
     >
       <p className="min-w-0 flex-1 text-sm font-semibold text-gray-900 dark:text-white">
-        <span className="block truncate">{o.nazwa}</span>
+        <span className="block text-xs font-normal text-gray-600 dark:text-gray-300">
+          Zrobimy to za Ciebie
+        </span>
+        <span className="block line-clamp-2">{o.nazwa}</span>
         <span className="font-normal text-gray-600 dark:text-gray-300">
           {cena(o.netto, o.miesiecznie)}
         </span>
@@ -72,7 +75,7 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
         onClick={() => zglosZdarzenie(`art_kup_${id}`.slice(0, 40))}
         className="btn-primary shrink-0 text-center"
       >
-        Kup od ręki
+        Zobacz
       </Link>
       <button
         type="button"
