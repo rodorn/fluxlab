@@ -148,6 +148,7 @@ export const poradnikiChatbot: Poradnik[] = [
         tytul: "AI w automatyzacji firm",
       },
       { href: "/asystent-ai-na-stronie", tytul: "Asystent AI na stronie" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Sprawdź, jaki zakres ma Twój bot",
@@ -301,6 +302,7 @@ export const poradnikiChatbot: Poradnik[] = [
         tytul: "Chatbot a RODO",
       },
       { href: "/czat-ai-na-strone", tytul: "Czat AI na stronę" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Zamień bazę wiedzy w instrukcję bota",
@@ -765,6 +767,7 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/ai-w-automatyzacji-firm", tytul: "AI w automatyzacji firm" },
       { href: "/czat-ai-na-strone", tytul: "Czat AI na stronę" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Policz koszt powtarzalnej pracy",
@@ -880,6 +883,7 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/strefa-wiedzy/przekazanie-rozmowy-do-czlowieka", tytul: "Przekazanie rozmowy do człowieka" },
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
       { href: "/strefa-wiedzy/kiedy-ai-ma-sens-a-kiedy-nie", tytul: "Kiedy AI ma sens, a kiedy nie" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Instrukcja bota, która mówi „nie wiem”",
@@ -999,6 +1003,7 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc", tytul: "Halucynacje chatbota" },
       { href: "/czat-ai-na-strone", tytul: "Czat AI na stronę" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Policz, ile kosztuje ręczna obsługa",
@@ -1109,6 +1114,7 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
       { href: "/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc", tytul: "Halucynacje chatbota" },
       { href: "/asystent-ai-na-stronie", tytul: "Asystent AI na stronie" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Bot z jasną granicą do człowieka",

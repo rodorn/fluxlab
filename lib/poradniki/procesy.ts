@@ -440,6 +440,7 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/strefa-wiedzy/automatyzacja-vs-zatrudnienie", tytul: "Automatyzacja czy zatrudnienie" },
       { href: "/strefa-wiedzy/jakie-procesy-automatyzowac-najpierw", tytul: "Które procesy automatyzować najpierw" },
       { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
+      { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
       tytul: "Sprawdź orientacyjny koszt swojego procesu",
