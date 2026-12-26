@@ -34,7 +34,7 @@ export default function KsefIntegracja() {
       }
       breadcrumb="Integracja z KSeF"
       eyebrow="KSeF"
-      h1="Integracja z KSeF"
+      h1="Integracja KSeF z Twoim programem"
       h1Reklama="Integracja KSeF z Twoim systemem od 1 900 zł netto"
       cenyReklama={[
         { nazwa: "rozpoznanie", cena: "0 zł" },
