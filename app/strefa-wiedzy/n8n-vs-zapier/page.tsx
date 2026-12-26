@@ -67,17 +67,52 @@ export default function N8nVsZapierArticle() {
           ]}
         />
 
-        <section className="pt-24 pb-10">
+        <section className="pt-10 pb-10">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="h1-artykulu mt-4">
-              n8n vs Zapier, kiedy warto iść w self-hosting
+              Ile kosztuje n8n? Cennik i porównanie z Zapierem
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               n8n kosztuje 0 zł na własnym serwerze (płacisz ok. 25 zł
               miesięcznie za VPS) albo od 20 EUR miesięcznie w chmurze n8n.
               Zapier liczy każdy krok, więc przy dużym ruchu wychodzi drożej.
             </p>
+            <table className="mt-8 w-full text-left text-sm text-gray-700 dark:text-gray-300">
+              <caption className="sr-only">Cennik n8n</caption>
+              <tbody className="divide-y divide-gray-200 border-y border-gray-200 dark:divide-gray-700 dark:border-gray-700">
+                {[
+                  ["n8n na własnym serwerze", "bez limitu wykonań", "ok. 25 zł/mies."],
+                  ["n8n.cloud Starter", "2 500 wykonań, płatne rocznie", "20 EUR/mies."],
+                  ["n8n.cloud Pro", "10 000 wykonań, płatne rocznie", "50 EUR/mies."],
+                ].map(([nazwa, zakres, cena]) => (
+                  <tr key={nazwa}>
+                    <th scope="row" className="py-3 pr-3 font-semibold text-gray-900 dark:text-white">
+                      {nazwa}
+                      <span className="block font-normal text-gray-600 dark:text-gray-400">
+                        {zakres}
+                      </span>
+                    </th>
+                    <td className="whitespace-nowrap py-3 text-right font-semibold">
+                      {cena}
+                    </td>
+                  </tr>
+                ))}
+                <tr>
+                  <th scope="row" className="py-3 pr-3 font-semibold text-gray-900 dark:text-white">
+                    <Link href="/wdrozenie-n8n-cena" className="text-accent underline underline-offset-2">
+                      Wdrożenie n8n przez Fluxlab
+                    </Link>
+                    <span className="block font-normal text-gray-600 dark:text-gray-400">
+                      jeden gotowy przepływ, jednorazowo
+                    </span>
+                  </th>
+                  <td className="whitespace-nowrap py-3 text-right font-semibold">
+                    od 790&nbsp;zł netto
+                  </td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </section>
 
@@ -351,7 +386,7 @@ export default function N8nVsZapierArticle() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: "n8n vs Zapier, kiedy warto iść w self-hosting",
+            headline: "Ile kosztuje n8n? Cennik i porównanie z Zapierem",
             description:
               "n8n cennik 2026: Community Edition darmowa, serwer ok. 25 zł/mies. bez limitu wykonań, n8n.cloud od 20 EUR. Zapier od 19,99 USD za 750 tasków.",
             datePublished: "2026-04-19",
