@@ -336,7 +336,7 @@ export default function KosztyJdg() {
                       opacity: wybrany === i ? 1 : 0.55,
                     }}
                   />
-                  <span className="pointer-events-none absolute inset-x-0 bottom-1 truncate px-1 text-center text-[11px] font-semibold text-gray-900">
+                  <span className="pointer-events-none absolute inset-x-0 bottom-1 truncate px-1 text-center text-[11px] font-semibold text-gray-900 dark:text-white">
                     {zl(et.razem + et.koszty)}
                   </span>
                 </button>
