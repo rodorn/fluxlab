@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
 
 export const metadata: Metadata = {
@@ -254,7 +255,7 @@ export default function JakPracuje() {
                 Jak pracujemy
               </h1>
               <p className="hero-lead">
-                Wąski skład, stała cena projektowa i postęp co tydzień.
+                Cenę i termin znasz przed startem. Strona internetowa kosztuje 1 050 zł netto, pierwszy etap automatyzacji od 900 zł netto.
               </p>
             </div>
           </div>
@@ -270,7 +271,16 @@ export default function JakPracuje() {
                 content: (
                   <div className="py-6 lg:py-8">
                     <div className="max-w-4xl mx-auto space-y-6">
-                      {steps.map(renderStep)}
+                      {renderStep(steps[0])}
+                      <FormularzKrotki
+                        formId="jak_pracuje"
+                        zawsze
+                        bezTelefonu
+                        naglowek="Zacznij od bezpłatnej diagnozy"
+                        opisPlaceholder="Co chcesz zrobić albo usprawnić?"
+                        przycisk="Wyślij, odpiszemy z ceną"
+                      />
+                      {steps.slice(1).map(renderStep)}
                     </div>
                   </div>
                 ),
