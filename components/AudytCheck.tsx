@@ -905,7 +905,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
             >
               <span
                 aria-hidden="true"
-                className="h-2 w-2 animate-pulse rounded-full bg-accent"
+                className="h-2 w-2 shrink-0 animate-pulse rounded-full bg-accent"
               />
               Mierzymy jeszcze szybkość w przeglądarce, wynik dopełni się sam.
             </p>
