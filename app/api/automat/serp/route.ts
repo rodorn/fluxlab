@@ -46,11 +46,12 @@ async function strona(q: string, start: number, klucz: string): Promise<Organicz
 
 export function zSerp(lista: Organiczny[]): Wynik[] {
   const out: Wynik[] = [];
-  for (const x of lista) {
+  for (const [i, x] of lista.entries()) {
+    // Filmy i profile nie mają domeny w wyświetlanym adresie, ale zajmują pozycję.
     const adres = (x.displayedUrlText ?? "").split("›")[0].trim().replace(/\s.*$/, "");
     if (!adres.includes(".")) continue;
     const url = /^https?:/.test(adres) ? adres : `https://${adres}`;
-    out.push({ pozycja: out.length + 1, url, tytul: tekst(x.name ?? "").slice(0, 160) });
+    out.push({ pozycja: i + 1, url, tytul: tekst(x.name ?? "").slice(0, 160) });
   }
   return out;
 }
