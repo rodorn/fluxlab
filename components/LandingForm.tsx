@@ -254,7 +254,8 @@ export default function LandingForm({
           zapiszSzkic();
           if (e.nativeEvent.isTrusted) handleFormStart();
         }}
-        onPointerDown={(e) => {
+        onClick={(e) => {
+          // Klik, nie pointerdown: przewijanie palcem po polu to nie początek.
           if (
             e.nativeEvent.isTrusted &&
             (e.target as HTMLElement).matches("input, textarea, select")

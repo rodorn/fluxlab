@@ -8,6 +8,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
+import { WDROZENIA } from "@/lib/wdrozenia";
 
 export const metadata: Metadata = {
   title: "n8n, automatyzacja workflow z pełną kontrolą | Fluxlab",
@@ -38,6 +39,29 @@ const offer = [
   "Webhooki i własna logika w JavaScript lub Pythonie.",
   "Self-hosted lub cloud, dane zostają u ciebie.",
 ];
+
+const cennik = [
+  {
+    nazwa: "Prosty przepływ",
+    cena: "790–1 500 zł",
+    opis: "Dwa systemy, jeden kierunek, np. formularz do CRM z powiadomieniem.",
+  },
+  {
+    nazwa: "Komplet startowy",
+    cena: "2 400 zł",
+    opis: "n8n na Twoim serwerze, trzy przepływy, alert o awarii i pierwszy miesiąc opieki.",
+  },
+  {
+    nazwa: "Rozbudowany przepływ",
+    cena: "1 500–3 500 zł",
+    opis: "Kilka systemów, warunki, własny kod albo agent AI na Twoich danych.",
+  },
+];
+
+const PRZYKLADY = [
+  "Wybór aut do zakupu z tysięcy ogłoszeń",
+  "Wniosek leasingowy wypełniany z CRM",
+].flatMap((t) => WDROZENIA.filter((w) => w.tytul === t));
 
 const faq = [
   {
@@ -73,7 +97,14 @@ export default function N8nPage() {
             <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
               Łączymy systemy i API: workflow od 790 zł netto, diagnoza gratis.
             </p>
-            <FormularzKrotki formId="krotki_n8n" zawsze naglowek="Odpiszemy z ceną i terminem" />
+            <FormularzKrotki
+              formId="krotki_n8n"
+              zawsze
+              bezTelefonu
+              naglowek="Odpiszemy z ceną i terminem"
+              opisPlaceholder="Jakie systemy połączyć?"
+              przycisk="Wyślij, bezpłatna wycena"
+            />
           </div>
         </section>
 
@@ -102,6 +133,85 @@ export default function N8nPage() {
                           </li>
                         ))}
                       </ul>
+
+                      <h2 className="h2-sekcji mt-14 mb-6">Cennik n8n, netto</h2>
+                      <div className="grid gap-4 sm:grid-cols-3">
+                        {cennik.map((c) => (
+                          <div
+                            key={c.nazwa}
+                            className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800/60"
+                          >
+                            <h3 className="text-sm font-semibold text-gray-900 dark:text-white">
+                              {c.nazwa}
+                            </h3>
+                            <p className="mt-2 whitespace-nowrap text-2xl font-bold text-accent">
+                              {c.cena}
+                            </p>
+                            <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                              {c.opis}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                      <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                        Licencja n8n na własnym serwerze 0 zł, serwer 30–90 zł
+                        miesięcznie, opieka 190 zł miesięcznie albo zero.{" "}
+                        <Link
+                          href="/wdrozenie-n8n-cena"
+                          className="text-accent hover:underline"
+                        >
+                          Policz swój koszt
+                        </Link>
+                      </p>
+
+                      <h2 className="h2-sekcji mt-14 mb-3">
+                        Automaty, które już działają
+                      </h2>
+                      <p className="mb-6 text-gray-600 dark:text-gray-400">
+                        Zbudował je Paweł Iwanek, który prowadzi też Twoje
+                        wdrożenie. Narzędzie dobieramy do zadania: raz jest to
+                        n8n, raz własny kod.
+                      </p>
+                      <div className="grid gap-4 sm:grid-cols-2">
+                        {PRZYKLADY.map((w) => (
+                          <div
+                            key={w.tytul}
+                            className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800/60"
+                          >
+                            <p className="text-2xl font-bold text-accent">
+                              {w.liczba}
+                            </p>
+                            <p className="text-xs text-gray-600 dark:text-gray-400">
+                              {w.liczbaOpis}
+                            </p>
+                            <h3 className="mt-3 font-semibold text-gray-900 dark:text-white">
+                              {w.tytul}
+                            </h3>
+                            <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                              {w.efekt}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                      <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+                        Kod przykładowego przepływu z oceną leadów:{" "}
+                        <a
+                          href="https://github.com/rodorn/fluxlab-n8n-lead-workflow"
+                          target="_blank"
+                          rel="noopener"
+                          className="text-accent hover:underline"
+                        >
+                          GitHub
+                        </a>
+                        . Więcej na stronie{" "}
+                        <Link
+                          href="/realizacje"
+                          className="text-accent hover:underline"
+                        >
+                          realizacji
+                        </Link>
+                        .
+                      </p>
                     </div>
                   </div>
                 ),

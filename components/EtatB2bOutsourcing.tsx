@@ -546,7 +546,7 @@ export default function EtatB2bOutsourcing() {
       `Potrzebne godziny: ${fmtLiczba(wz.godziny)} miesięcznie`,
       ...(["etat", "b2b", "out"] as const).map(
         (f) =>
-          `${NAZWY_FORM[f]}: rok 1 ${fmtZl(wynik[f].suma1)}, kolejne lata ${fmtZl(wynik[f].suma2)} rocznie, 3 lata ${fmtZl(wynik[f].suma3Lata)}, ${fmtZl2(wynik[f].kosztGodziny)} za godzinę`,
+          `${NAZWY_FORM[f]}: w 1. roku ${fmtZl(wynik[f].suma1)}, w kolejnych ${fmtZl(wynik[f].suma2)} rocznie, przez 3 lata ${fmtZl(wynik[f].suma3Lata)}, ${fmtZl2(wynik[f].kosztGodziny)} za godzinę`,
       ),
       `Na rękę specjalisty: etat ${fmtZl(wynik.nettoEtatMies)} miesięcznie, B2B ${fmtZl(wynik.nettoB2bMies)} miesięcznie`,
       "Założenia: " + zalozenia.map(([a, b]) => `${a}: ${b}`).join("; "),
