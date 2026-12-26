@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CzasLadowania from "@/components/CzasLadowania";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import sitemap from "@/app/sitemap";
 import { businessTools, otherTools } from "@/lib/narzedzia";
 
@@ -64,6 +65,24 @@ export default function JakZbudowana() {
           </dl>
           <p className="mt-8 rounded-xl bg-gray-50 dark:bg-gray-900/60 px-4 py-3 text-center text-sm text-gray-700 dark:text-gray-300">
             <CzasLadowania />
+          </p>
+          <FormularzKrotki
+            formId="jak_zbudowana"
+            zawsze
+            bezTelefonu
+            opisOpcjonalny
+            naglowek="Chcesz tak szybką stronę? 1 050 zł netto, 2 dni"
+            opisPlaceholder="Adres obecnej strony albo czym się zajmujesz"
+            przycisk="Wyślij, odpiszemy z ceną"
+          />
+          <p className="mt-4 text-center text-sm">
+            <a href="/strony-www" className="font-semibold text-accent underline underline-offset-2">
+              Zobacz, co jest w cenie
+            </a>{" "}
+            albo{" "}
+            <a href="/audyt-strony" className="font-semibold text-accent underline underline-offset-2">
+              sprawdź szybkość swojej strony
+            </a>
           </p>
           <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
             Zobacz też{" "}
