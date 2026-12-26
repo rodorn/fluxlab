@@ -47,11 +47,12 @@ function opis(s: Stan): { kolor: string; tytul: string; co: string } {
       tytul: "Przerwa techniczna KSeF",
       co: "Wystaw fakturę offline i doślij ją najpóźniej następnego dnia roboczego po zakończeniu przerwy.",
     };
-  if (s.status === null && !s.api.ok)
+  // Bez Latarni nie wiemy, czy ministerstwo ogłosiło przerwę, a od tego zależy termin dosłania faktury.
+  if (s.status === null)
     return {
       kolor: "bg-gray-400",
-      tytul: "Nie wiemy",
-      co: "Nie dostaliśmy odpowiedzi ani z KSeF, ani od ministerstwa. Kłopot może być po naszej stronie, spróbujemy ponownie za minutę.",
+      tytul: "Nie znamy teraz stanu KSeF",
+      co: `Nie udało się odczytać komunikatów ministerstwa. Nasze zapytanie do KSeF ${s.api.ok ? "przeszło, ale to nie wyklucza ogłoszonej przerwy" : "też nie przeszło, więc kłopot może być po naszej stronie"}. Spróbujemy ponownie za minutę.`,
     };
   if (!s.api.ok)
     return {
@@ -66,9 +67,9 @@ function opis(s: Stan): { kolor: string; tytul: string; co: string } {
       co: "Jeśli Twój program zgłasza błąd, przyczyna jest raczej w programie, tokenie albo internecie.",
     };
   return {
-    kolor: "bg-emerald-500",
-    tytul: "KSeF odpowiada",
-    co: "Komunikatów ministerstwa nie udało się teraz pobrać.",
+    kolor: "bg-gray-400",
+    tytul: "Nie znamy teraz stanu KSeF",
+    co: "Ministerstwo podało stan, którego nie rozpoznajemy. Sprawdź komunikat na ksef.podatki.gov.pl.",
   };
 }
 

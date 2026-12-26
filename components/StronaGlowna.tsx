@@ -25,6 +25,7 @@ import { nazwaFilaru } from "@/lib/filary";
 import NapisBoczny from "@/components/NapisBoczny";
 import { Ikona, type NazwaIlustracji } from "@/components/Ilustracje";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import OdpiszNaMaila from "@/components/OdpiszNaMaila";
 import SwiatloFraktal from "@/components/SwiatloFraktal";
 import PoleAudytu from "@/components/PoleAudytu";
 import ZdarzenieRaz from "@/components/ZdarzenieRaz";
@@ -289,6 +290,7 @@ export default function StronaGlowna({
                 opisPlaceholder="Adres strony albo czego potrzebujesz"
                 przycisk="Wyślij, odpiszemy z listą i ceną"
               />
+              <OdpiszNaMaila className="mx-auto mt-4 max-w-xl" />
             </>
           ) : wariant === "telefon" ? (
             <>

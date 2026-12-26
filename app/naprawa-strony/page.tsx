@@ -127,9 +127,15 @@ export default async function Page({
             <div className={zMaila ? "lg:sticky lg:top-24" : ""}>
               <FormularzNaprawaStrony adres={domena} />
               {zMaila && (
-                <p className="mt-4 text-center text-sm text-gray-700 dark:text-gray-300">
-                  Szybciej: odpisz <b>„tak”</b> na naszego maila. Znamy już stronę i
-                  adres, odeślemy listę z ceną.
+                <p className="mt-4 rounded-xl border border-accent/30 bg-accent/5 px-4 py-3 text-left text-sm text-gray-800 dark:bg-accent/10 dark:text-gray-200">
+                  <b>Możesz też po prostu odpisać na naszego maila,</b> wystarczy
+                  „tak”. Znamy już stronę i adres, odeślemy listę z ceną.{" "}
+                  <Link
+                    href="/realizacje"
+                    className="font-semibold text-accent underline underline-offset-2"
+                  >
+                    Przykład: finreal.pl, audyt 45 → 97
+                  </Link>
                 </p>
               )}
             </div>

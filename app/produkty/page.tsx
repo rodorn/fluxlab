@@ -6,6 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
 import CenyWSkrocie from "@/components/CenyWSkrocie";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import OdpiszNaMaila from "@/components/OdpiszNaMaila";
 import KatalogProduktow from "@/components/KatalogProduktow";
 import LiczbyFluxlab from "@/components/LiczbyFluxlab";
 import ZaZlotowke from "@/components/ZaZlotowke";
@@ -200,15 +201,18 @@ export default function ProduktyPage() {
                 </h2>
                 <CenyWSkrocie />
               </div>
-              <FormularzKrotki
-                formId="cennik_gora"
-                zawsze
-                bezTelefonu
-                opisOpcjonalny
-                naglowek="Zapytaj o cenę"
-                opisPlaceholder="Czego potrzebujesz?"
-                przycisk="Wyślij, odpiszemy z ceną"
-              />
+              <div>
+                <FormularzKrotki
+                  formId="cennik_gora"
+                  zawsze
+                  bezTelefonu
+                  opisOpcjonalny
+                  naglowek="Zapytaj o cenę"
+                  opisPlaceholder="Czego potrzebujesz?"
+                  przycisk="Wyślij, odpiszemy z ceną"
+                />
+                <OdpiszNaMaila className="mt-4" />
+              </div>
             </div>
             <div className="mx-auto max-w-3xl text-center">
               <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
