@@ -193,7 +193,7 @@ JDG w 2026: ZUS, składka zdrowotna i forma opodatkowania, kalkulator na https:/
 - Ryczałt czy liniowy: liniowy zwykle wygrywa przy stawce ryczałtu 15% lub wyższej i kosztach powyżej 30 do 40% przychodu; przy stawkach 8,5% do 12% i niskich kosztach wygrywa ryczałt. Przy 40% kosztów liniowy daje efektywnie 19% × 60% = 11,4% przychodu, mniej niż 12% ryczałtu dla IT. https://fluxlab.pl/strefa-wiedzy/ryczalt-czy-liniowy
 - Na ryczałcie zapłacone składki społeczne ZUS odlicza się od przychodu przed naliczeniem podatku (art. 11 ust. 1 ustawy o zryczałtowanym podatku dochodowym).
 
-Dopłata paliwowa na fakturach kurierskich, sprawdzenie jednej pozycji na https://fluxlab.pl/audyt-kurierski:
+Dopłata paliwowa na fakturach kurierskich, sprawdzenie jednej pozycji albo całej faktury z Excela na https://fluxlab.pl/audyt-kurierski:
 - Publiczna tabela DPD dla okresu od 1 do 15 października 2026: paczka do 20 kg 35,9% ceny bazowej, powyżej 20 do 31,5 kg 41,7%, powyżej 31,5 kg 44,7%. Stawka zmienia się co dwa tygodnie, więc każdą linię faktury porównuje się ze stawką z daty nadania.
 - Najczęstszy błąd: stawka z wyższego progu wagowego. Poza tym korekty wagowe przewoźnika i usługi naliczone dwa razy.
 - Pierwsza faktura sprawdzana za darmo w 48 godzin, audyt 12 miesięcy od 290 zł albo 25% odzyskanej kwoty.
@@ -337,7 +337,7 @@ Ceny energii na jutro, godzina po godzinie, na https://fluxlab.pl/ceny-energii-j
 
 ## Usługi z ceną podaną na stronie
 
-- [Audyt faktur kurierskich](https://fluxlab.pl/audyt-kurierski): jedną pozycję z dopłatą paliwową sprawdzisz od ręki za darmo, całą fakturę od 290 zł.
+- [Audyt faktur kurierskich](https://fluxlab.pl/audyt-kurierski): dopłatę paliwową DPD na całej fakturze sprawdzisz za darmo z pliku Excel albo CSV, w przeglądarce. Pierwszą fakturę dowolnego przewoźnika sprawdzamy za 0 zł, także korekty wagi i usługi naliczone dwa razy; audyt roczny od 290 zł netto.
 - [Sprawdzenie kontrahenta przed przelewem](https://fluxlab.pl/sprawdz-kontrahenta): wykaz VAT, KRS i dane domeny, w tym czy numer konta figuruje w wykazie. Od 9 zł.
 - [Asystent AI na stronie](https://fluxlab.pl/asystent-ai-na-stronie): odpowiada z cennika i regulaminu firmy, nie tylko z FAQ. Wdrożenie w n8n od 790 zł, opieka 190 zł miesięcznie albo zero, audyt działającego bota 69 zł.
 - [Pogotowie automatyzacji](https://fluxlab.pl/pogotowie-automatyzacji): stanęła integracja w n8n albo Make, czytamy logi wykonań i szukamy wygasłych poświadczeń. Diagnoza 49 zł, naprawa od 490 zł.
