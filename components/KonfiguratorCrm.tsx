@@ -49,7 +49,7 @@ export default function KonfiguratorCrm() {
 
   const aMies = useAnimowana(miesiecznie);
   const aRok = useAnimowana(rok);
-  const brutto = Math.round((miesiecznie + 1) * 123) / 100;
+  const brutto = Math.round(miesiecznie * 123) / 100;
   const [kupuje, setKupuje] = useState(false);
   const [bladZakupu, setBladZakupu] = useState("");
 
@@ -281,12 +281,12 @@ export default function KonfiguratorCrm() {
           </div>
 
           <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
-            Pierwsza płatność:{" "}
+            Dziś 1,23&nbsp;zł brutto za wdrożenie, po 14 dniach{" "}
             <span className="font-semibold tabular-nums text-gray-900 dark:text-white">
               {brutto.toLocaleString("pl-PL", { minimumFractionDigits: 2 })}
               &nbsp;zł brutto
             </span>{" "}
-            (abonament i wdrożenie z VAT 23%)
+            miesięcznie.
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <button
@@ -311,8 +311,8 @@ export default function KonfiguratorCrm() {
             </button>
           </div>
           <p className="mt-3 text-xs text-gray-600 dark:text-gray-400">
-            14 dni za darmo: abonament naliczamy dopiero po okresie próbnym,
-            rezygnujesz jednym mailem. Wdrożenie płatne od razu.
+            Konto zakładamy po płatności, dostęp dostajesz w ciągu 1 dnia
+            roboczego. Rezygnujesz jednym mailem.
           </p>
           {bladZakupu && (
             <p

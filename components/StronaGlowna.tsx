@@ -66,7 +66,7 @@ const OFERTA = [
     href: "/wlasny-crm",
     nazwa: "Własny CRM",
     cena: "od 499 zł/mies.",
-    opis: "Lead z formularza, telefonu i poczty trafia sam do handlowca, z zadaniem „zadzwoń w 15 minut”.",
+    opis: "Lead z formularza, telefonu i poczty trafia sam do handlowca, z powiadomieniem.",
     punkty: [
       "wdrożenie 1 zł, abonament 499 zł/mies. za 3 osoby, potem 99 zł za osobę",
       "z integracjami 1 490 zł/mies., moduły AI od 99 zł/mies.",
@@ -112,7 +112,7 @@ const SEGMENTY = [
   [
     "/wlasny-crm",
     "Mała firma ze sprzedażą",
-    "Każde zapytanie w CRM i telefon do klienta w 15 minut.",
+    "Każde zapytanie w CRM, z opiekunem i źródłem.",
   ],
   [
     "/integracja-crm-z-erp",

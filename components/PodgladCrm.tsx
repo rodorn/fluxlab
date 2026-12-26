@@ -19,7 +19,7 @@ const START: Lead[] = [
     id: 1, firma: "Przykład Transport", osoba: "Anna Przykładowa", zrodlo: "Formularz", etap: "nowy",
     historia: [
       { typ: "formularz", tekst: "Zapytanie o flotę 12 aut", kiedy: "dziś 9:02" },
-      { typ: "zadanie", tekst: "Zadzwoń w 15 minut (opiekun: Marek)", kiedy: "dziś 9:02" },
+      { typ: "zadanie", tekst: "Oddzwoń do klienta (opiekun: Marek)", kiedy: "dziś 9:02" },
     ],
   },
   {
@@ -72,12 +72,12 @@ const IKONA: Record<Zdarzenie["typ"], string> = {
 /** Co CRM robi sam po wejściu karty do etapu. */
 const AUTOMATY: Record<Etap, { skrot: string; kroki: string[] }> = {
   nowy: {
-    skrot: "opiekun i zadanie",
-    kroki: ["Przypisano opiekuna według regionu: Marek", "Zadanie: zadzwoń w 15 minut"],
+    skrot: "opiekun i powiadomienie",
+    kroki: ["Przypisano opiekuna: Marek", "Opiekun dostał powiadomienie"],
   },
   kontakt: {
-    skrot: "SMS i przypomnienie",
-    kroki: ["SMS do klienta: dziękujemy, oddzwonimy dziś", "Zadanie: rozmowa do 16:00, przypomnienie 15 min wcześniej"],
+    skrot: "szkic SMS i zadanie",
+    kroki: ["Szkic SMS czeka na zatwierdzenie: dziękujemy, oddzwonimy dziś", "Zadanie: rozmowa do 16:00, przypomnienie 15 min wcześniej"],
   },
   oferta: {
     skrot: "oferta PDF i follow-up",

@@ -62,7 +62,7 @@ export default function WlasnyCrm() {
       krotkiPierwszyEkranTel
       linkPodFormularzem={{ href: "#kup", tekst: "Policz abonament dla swojego zespołu ↓" }}
       punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
-      lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z zadaniem „oddzwoń w 15 minut”. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
+      lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z powiadomieniem. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
       podLeadem={
         <>
           Pośrednik kredytowy?{" "}
@@ -87,7 +87,7 @@ export default function WlasnyCrm() {
       checks={[
         {
           title: "Żaden lead nie ginie",
-          desc: "Każde zgłoszenie dostaje źródło i opiekuna. Gdy nikt nie odezwie się w 30 minut, sprawa idzie do kierownika.",
+          desc: "Każde zgłoszenie dostaje źródło i opiekuna. Gdy nikt nie odezwie się na czas, CRM przypomina zadaniem.",
         },
         {
           title: "Cała historia w jednej karcie",
@@ -142,10 +142,6 @@ export default function WlasnyCrm() {
           desc: "Ustawiasz kroki rozmowy (nazwa, waga, frazy kluczowe, do 30 kroków), a system sprawdza w transkrypcji, czy doradca je spełnił. Potwierdzenie przez AI z cytatem jest opcjonalne i domyślnie wyłączone, włączasz je sam.",
         },
         {
-          title: "Oferta zaakceptowana podpisem online",
-          desc: "Klient otwiera ofertę z linku bez logowania i akceptuje ją podpisem narysowanym palcem. Szansa przechodzi na etap „umowa”, a CRM tworzy szkic umowy z kwotą z oferty. Nic nie wychodzi do klienta bez akceptacji człowieka.",
-        },
-        {
           title: "Kiedy to się nie opłaca",
           desc: "Przy kilku leadach miesięcznie wystarczy gotowy Pipedrive. Taki też wdrażamy.",
         },
@@ -172,7 +168,7 @@ export default function WlasnyCrm() {
           features: [
             "Dowolne integracje i automatyzacje, jakich potrzebujesz",
             "Lejek pod Twoją branżę, także leady z telefonu",
-            "Przydział opiekuna i eskalacja po 30 minutach",
+            "Przydział opiekuna i przypomnienie, gdy nikt nie odpowiada",
             "Szkolenie zespołu",
           ],
           featured: true,
