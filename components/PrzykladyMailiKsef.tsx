@@ -128,7 +128,7 @@ export function PrzykladPrzypomnienia() {
   return (
     <Ramka
       id="przyklad-maila"
-      naglowek="Taki mail dostajesz, gdy klient nie płaci"
+      naglowek="Wzór przypomnienia o płatności faktury"
       temat={`Przypomnienia o płatnościach: 1 do wysłania, ${data}`}
       podpis="Numer, kwotę i termin bierzemy z KSeF, niczego nie wpisujesz. Żadna faktura nie wymaga przypomnienia, nie ma maila."
       przed={
@@ -192,6 +192,9 @@ export function PrzykladPrzypomnienia() {
               </button>
             ))}
           </div>
+          <h3 className="mt-8 text-center font-semibold text-gray-900 dark:text-white">
+            Taki mail dostajesz od nas, gdy klient nie płaci
+          </h3>
         </div>
       }
     >
