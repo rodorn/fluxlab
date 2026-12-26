@@ -105,7 +105,7 @@ export default function AutomatyzacjaAI() {
 
 
         <section id="demo" className="container-wide scroll-mt-20 pb-16">
-          <div className="mx-auto max-w-2xl text-center">
+          <div className="mx-auto mb-8 max-w-2xl text-center">
             <h2 className="h2-sekcji">AI czyta zapytanie i pisze odpowiedź</h2>
             <p className="mt-3 text-gray-600 dark:text-gray-300">
               Wyślij wiadomość jak klient. AI wyciągnie z niej dane, oceni
