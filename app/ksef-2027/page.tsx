@@ -79,6 +79,11 @@ export default function Ksef2027Page() {
               . Siedem pytań pokazuje, co zostało do zrobienia, a na końcu
               dostajesz wykaz braków dla księgowej.
             </p>
+            <p className="mt-3 text-gray-600 dark:text-gray-400">
+              Czy kary za fakturę poza KSeF zaczną działać w 2027? Nie, kary
+              przesunięto na 1 stycznia 2028, obowiązek zostaje (stan na
+              26.12.2026).
+            </p>
           </div>
 
           <div className="mt-10">
@@ -86,9 +91,7 @@ export default function Ksef2027Page() {
           </div>
           <div className="max-w-4xl mx-auto">
             <NazwaNarzedzia href="/ksef-2027" />
-            <ListaKsef2027
-              naglowek={false}
-            />
+            <ListaKsef2027 naglowek={false} />
           </div>
 
           <div id="kontakt" className="mt-14 scroll-mt-20">
@@ -190,7 +193,6 @@ export default function Ksef2027Page() {
             <RamkaKsefDoWstawienia />
           </div>
         </section>
-
       </main>
       <CTA
         naglowek="Sprawdź, czy od 2027 wystarczy Ci arkusz zamiast programu do faktur"

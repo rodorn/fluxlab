@@ -69,8 +69,19 @@ export default function BladWFakturzeKsefArticle() {
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="mt-4 h1-artykulu">Błąd w fakturze w KSeF</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Błąd w fakturze z <Link href="/strefa-wiedzy/upo-w-ksef" className="text-accent hover:underline">UPO</Link> poprawiasz korektą, bo edycja i
-              usunięcie są niemożliwe. Odrzucony plik wyślij od nowa.
+              Błąd w fakturze z{" "}
+              <Link
+                href="/strefa-wiedzy/upo-w-ksef"
+                className="text-accent hover:underline"
+              >
+                UPO
+              </Link>{" "}
+              poprawiasz korektą, bo edycja i usunięcie są niemożliwe. Odrzucony
+              plik wyślij od nowa.
+            </p>
+            <p className="mt-3 text-gray-600 dark:text-gray-400 leading-relaxed">
+              Jak poprawić fakturę przyjętą przez KSeF? Wystaw fakturę
+              korygującą jako sprzedawca (stan na 26.12.2026).
             </p>
           </div>
         </section>
@@ -87,7 +98,15 @@ export default function BladWFakturzeKsefArticle() {
                 </li>
                 <li>
                   Zły NIP nabywcy: korekta do zera na błędny NIP i nowa faktura
-                  na właściwy. <Link href="/sprawdzenie-nip" className="text-accent hover:underline">Sprawdź NIP</Link> przed wystawieniem, bo błędna zostaje widoczna dla firmy o tamtym NIP.
+                  na właściwy.{" "}
+                  <Link
+                    href="/sprawdzenie-nip"
+                    className="text-accent hover:underline"
+                  >
+                    Sprawdź NIP
+                  </Link>{" "}
+                  przed wystawieniem, bo błędna zostaje widoczna dla firmy o
+                  tamtym NIP.
                 </li>
                 <li>
                   <Link
@@ -96,8 +115,8 @@ export default function BladWFakturzeKsefArticle() {
                   >
                     Plik odrzucony przez KSeF
                   </Link>
-                  : faktura nie powstała, więc
-                  wysyłasz nowy, poprawny plik zamiast korekty.
+                  : faktura nie powstała, więc wysyłasz nowy, poprawny plik
+                  zamiast korekty.
                 </li>
               </ul>
             </section>
@@ -179,7 +198,10 @@ export default function BladWFakturzeKsefArticle() {
               headline: "Błąd w fakturze w KSeF",
               description: OPIS,
               datePublished: "2026-10-11",
-              dateModified: dataZmiany("/strefa-wiedzy/blad-w-fakturze-ksef", "2026-10-11"),
+              dateModified: dataZmiany(
+                "/strefa-wiedzy/blad-w-fakturze-ksef",
+                "2026-10-11",
+              ),
               author: {
                 "@type": "Organization",
                 name: "Fluxlab",
