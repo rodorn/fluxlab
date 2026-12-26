@@ -21,7 +21,14 @@ export default function EDoreczeniaDlaFirm() {
     <ProductLanding
       slug="e-doreczenia-dla-firm"
       typ="usluga"
-      cena="Wycena po bezpłatnej diagnozie"
+      cena="Odbiór pism od 1 490 zł netto"
+      krotkiZawsze={{
+        naglowek: "Zapytaj o e-Doręczenia w swojej firmie",
+        opis: "Jaki system i ile pism miesięcznie?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       breadcrumb="e-Doręczenia dla firm"
       h1="e-Doręczenia dla dużych firm"
       lead="Gdy pism z adresu do e-Doręczeń są tysiące, a każde klika osobno kilka osób, panel dostawcy przestaje wystarczać. Konektor wpina skrzynkę w Twój obieg dokumentów, EZD albo system przez API: odbiór, dowody doręczenia, rozdział do działów."
@@ -92,13 +99,25 @@ export default function EDoreczeniaDlaFirm() {
           cta: "Umów diagnozę",
         },
         {
-          name: "Wdrożenie konektora",
-          price: "Wycena po diagnozie",
-          desc: "Cena zależy od liczby skrzynek, systemu docelowego i reguł rozdziału.",
+          name: "Odbiór pism",
+          price: "1 490 zł",
+          desc: "Pisma przychodzą do Twojego systemu.",
           featured: true,
           features: [
-            "Odbiór pism i dowodów doręczenia",
+            "Pisma i dowody doręczenia w Twoim systemie",
+            "Powiadomienie o nowym piśmie",
+            "Pierwszy miesiąc opieki w cenie",
+          ],
+          cta: "Zapytaj o wdrożenie",
+        },
+        {
+          name: "Rozdział do działów i duża skala",
+          price: "Wycena po diagnozie",
+          desc: "Cena zależy od liczby skrzynek, systemu docelowego i reguł rozdziału.",
+          features: [
             "Rozdział do działów według reguł",
+            "Tysiące pism miesięcznie",
+            "Serwer po Twojej stronie",
           ],
           cta: "Umów diagnozę",
         },
@@ -106,7 +125,7 @@ export default function EDoreczeniaDlaFirm() {
       faq={[
         {
           q: "Ile kosztuje konektor?",
-          a: "Cenę ustalamy po bezpłatnej diagnozie, bo zależy od liczby skrzynek, systemu docelowego i reguł rozdziału pism. Wycenę dostajesz na piśmie, zanim cokolwiek zlecisz.",
+          a: "Sam odbiór pism do Twojego systemu to 1 490 zł netto, z powiadomieniem i pierwszym miesiącem opieki. Rozdział do działów, kilka skrzynek i tysiące pism miesięcznie wyceniamy po bezpłatnej diagnozie. Wycenę dostajesz na piśmie, zanim cokolwiek zlecisz.",
         },
         {
           q: "Czy dane pism wychodzą poza naszą firmę?",
