@@ -414,6 +414,15 @@ export default function StronaGlowna({
               </RevealOnScroll>
             ))}
           </div>
+          <FormularzKrotki
+            formId="home_oferta"
+            zawsze
+            bezTelefonu
+            opisOpcjonalny
+            naglowek="CRM, automatyzacja, integracja? Napisz, co ma działać"
+            opisPlaceholder="Czego potrzebujesz?"
+            przycisk="Wyślij, odpiszemy z ceną"
+          />
           <RevealOnScroll
             as="p"
             className="mt-6 text-center text-sm text-gray-600 dark:text-white/60"
