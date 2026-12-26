@@ -33,8 +33,8 @@ export default function Page() {
       breadcrumb="Adresy do e-Doręczeń"
       eyebrow="Kontrahenci i e-Doręczenia"
       h1="Adresy do e-Doręczeń Twoich kontrahentów, z jednej listy NIP"
-      lead="Sprawdź, czy spółka ma adres do e-Doręczeń: wklej NIP, a dostaniesz plik z adresami z KRS i listę firm bez adresu. Bez konta."
-      ctaLabel="Wklej listę NIP"
+      lead="Sprawdź, czy spółka ma adres do e-Doręczeń: wklej NIP, a dostaniesz plik z adresami z KRS i listę firm bez adresu. Do 3 firm bez podawania maila."
+      ctaLabel="Wpisz NIP"
       ctaNote="Za darmo, do 50 firm na raz"
       checks={[
         {
@@ -58,10 +58,10 @@ export default function Page() {
         {
           name: "Adresy z listy NIP",
           price: "0 zł",
-          desc: "Do 50 numerów NIP w jednej liście, trzy listy na dobę z jednego adresu e-mail.",
+          desc: "Do 3 firm od razu, bez maila. Do 50 numerów NIP w jednej liście, trzy listy na dobę z jednego adresu e-mail.",
           features: [
             "wynik od razu na stronie",
-            "plik CSV mailem",
+            "plik CSV mailem przy dłuższej liście",
             "oznaczone firmy bez KRS i błędne numery",
           ],
           href: "#narzedzie",

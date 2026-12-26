@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import RamkaOferty from "@/components/RamkaOferty";
+import { NIP_BEZ_MAILA, wyciagnijNipy } from "@/lib/rejestry-publiczne";
 
 type Wiersz = {
   nip: string;
@@ -43,6 +44,8 @@ export default function AdresyEDoreczenForm() {
   const [blad, setBlad] = useState("");
   const [wynik, setWynik] = useState<Wynik | null>(null);
 
+  const zMailem = wyciagnijNipy(lista).nipy.length > NIP_BEZ_MAILA;
+
   async function wyslij(e: React.FormEvent) {
     e.preventDefault();
     setBlad("");
@@ -52,7 +55,7 @@ export default function AdresyEDoreczenForm() {
       const r = await fetch("/api/adresy-edoreczen", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, lista, zgoda }),
+        body: JSON.stringify(zMailem ? { email, lista, zgoda } : { lista }),
       });
       const d = await r.json();
       if (!r.ok) setBlad(d.error ?? "Coś poszło nie tak. Spróbuj za chwilę.");
@@ -74,11 +77,11 @@ export default function AdresyEDoreczenForm() {
   return (
     <div className="rounded-2xl border border-gray-200/80 dark:border-gray-800/80 bg-white/70 dark:bg-gray-900/50 p-6 md:p-8">
       <h2 className="text-xl font-bold text-gray-900 dark:text-white">
-        Sprawdź listę firm
+        Sprawdź firmę albo listę firm
       </h2>
       <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-        Wklej do 50 numerów NIP albo wgraj plik CSV. Wynik zobaczysz tutaj i
-        dostaniesz mailem razem z plikiem do Excela.
+        Do 3 firm wynik zobaczysz od razu, bez podawania maila. Dłuższą listę,
+        do 50 numerów NIP, wyślemy też mailem z plikiem do Excela.
       </p>
       <form onSubmit={wyslij} className="mt-5 space-y-3">
         <label
@@ -91,7 +94,7 @@ export default function AdresyEDoreczenForm() {
           id="ade-lista"
           value={lista}
           onChange={(e) => setLista(e.target.value)}
-          rows={6}
+          rows={3}
           placeholder={
             "Jeden NIP w wierszu, albo po przecinku:\n5260250995\n5252344078"
           }
@@ -116,44 +119,52 @@ export default function AdresyEDoreczenForm() {
             />
           </label>
         </div>
-        <label
-          className="block pt-2 text-sm font-medium text-gray-900 dark:text-white"
-          htmlFor="ade-mail"
-        >
-          Adres e-mail, na który wyślemy wynik
-        </label>
-        <input
-          id="ade-mail"
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          placeholder="twoj@adres.pl"
-          autoComplete="email"
-          className={pole}
-          required
-        />
-        <label className="flex items-start gap-3 text-xs text-gray-600 dark:text-gray-400">
-          <input
-            type="checkbox"
-            checked={zgoda}
-            onChange={(e) => setZgoda(e.target.checked)}
-            className="mt-0.5 h-4 w-4 shrink-0 accent-indigo-600"
-            required
-          />
-          <span>
-            Zgadzam się na przesłanie wyniku na podany adres oraz na jedną
-            wiadomość z poradami o e-Doręczeniach od FluxLab. Zgodę wycofasz
-            jednym kliknięciem w link „Wypisz mnie” w wiadomości.
-          </span>
-        </label>
+        {zMailem && (
+          <>
+            <label
+              className="block pt-2 text-sm font-medium text-gray-900 dark:text-white"
+              htmlFor="ade-mail"
+            >
+              Adres e-mail, na który wyślemy wynik
+            </label>
+            <input
+              id="ade-mail"
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="twoj@adres.pl"
+              autoComplete="email"
+              className={pole}
+              required
+            />
+            <label className="flex items-start gap-3 text-xs text-gray-600 dark:text-gray-400">
+              <input
+                type="checkbox"
+                checked={zgoda}
+                onChange={(e) => setZgoda(e.target.checked)}
+                className="mt-0.5 h-4 w-4 shrink-0 accent-indigo-600"
+                required
+              />
+              <span>
+                Zgadzam się na przesłanie wyniku na podany adres oraz na jedną
+                wiadomość z poradami o e-Doręczeniach od FluxLab. Zgodę wycofasz
+                jednym kliknięciem w link „Wypisz mnie” w wiadomości.
+              </span>
+            </label>
+          </>
+        )}
         <button
           type="submit"
           disabled={trwa}
           className="btn-primary w-full disabled:opacity-50 sm:w-auto"
         >
-          {trwa ? "Sprawdzamy rejestry…" : "Pobierz adresy"}
+          {trwa
+            ? "Sprawdzamy rejestry…"
+            : zMailem
+              ? "Pobierz adresy"
+              : "Sprawdź adres"}
         </button>
-        {trwa && (
+        {trwa && zMailem && (
           <p className="text-xs text-gray-500 dark:text-gray-400">
             Przy 50 firmach trwa to do minuty.
           </p>
@@ -169,12 +180,20 @@ export default function AdresyEDoreczenForm() {
       {wynik && (
         <div className="mt-6">
           <p className="text-lg font-bold text-gray-900 dark:text-white">
-            Adres do e-Doręczeń ma {jest} z {wynik.wiersze.length} firm
+            {wynik.wiersze.length === 1
+              ? jest
+                ? "Firma ma adres do e-Doręczeń"
+                : "Nie znaleźliśmy adresu do e-Doręczeń"
+              : `Adres do e-Doręczeń: ${jest} z ${wynik.wiersze.length} firm`}
           </p>
           <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
             {wynik.wyslano
               ? "Wynik z plikiem CSV wysłaliśmy na podany adres."
-              : "Nie udało się wysłać maila, więc pobierz plik poniżej."}
+              : wynik.wiersze.length > NIP_BEZ_MAILA
+                ? "Nie udało się wysłać maila, więc pobierz plik poniżej."
+                : "Stan na dziś, z odpisu KRS i wykazu podatników VAT."}
+            {wynik.wiersze.some((w) => w.status === "bez_krs") &&
+              " Adres jednoosobowej działalności sprawdzisz w wyszukiwarce firm na Biznes.gov.pl, bo w KRS jej nie ma."}
             {wynik.odrzucone.length > 0 &&
               ` Pominięte numery o złej długości: ${wynik.odrzucone.join(", ")}.`}
           </p>

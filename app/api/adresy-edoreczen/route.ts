@@ -8,6 +8,7 @@ import {
   adresEDoreczenKrs,
   esc,
   mapaRownolegla,
+  NIP_BEZ_MAILA,
   nipPoprawny,
   podatnikPoNip,
   wyciagnijNipy,
@@ -208,19 +209,23 @@ export async function POST(request: Request) {
     .trim()
     .toLowerCase()
     .slice(0, 120);
-  if (!EMAIL_RX.test(email))
+  const { nipy, odrzucone } = wyciagnijNipy(
+    String(body.lista ?? "").slice(0, 20000),
+  );
+  if (!email && nipy.length > 0 && nipy.length <= NIP_BEZ_MAILA) {
+    const wiersze = await mapaRownolegla(nipy, 3, sprawdz);
+    return NextResponse.json({ wiersze, odrzucone, wyslano: false });
+  }
+  if (nipy.length && !EMAIL_RX.test(email))
     return NextResponse.json(
       { error: "Podaj poprawny adres e-mail." },
       { status: 400 },
     );
-  if (body.zgoda !== true)
+  if (nipy.length && body.zgoda !== true)
     return NextResponse.json(
       { error: "Zaznacz zgodę na wysłanie wyniku." },
       { status: 400 },
     );
-  const { nipy, odrzucone } = wyciagnijNipy(
-    String(body.lista ?? "").slice(0, 20000),
-  );
   if (!nipy.length) {
     return NextResponse.json(
       { error: "Nie znaleźliśmy w liście żadnego numeru NIP (10 cyfr)." },

@@ -13,6 +13,9 @@ export function nipPoprawny(nip: string): boolean {
   return suma !== 10 && suma === Number(nip[9]);
 }
 
+/** Tyle firm sprawdzamy od razu na stronie, bez podawania maila. */
+export const NIP_BEZ_MAILA = 3;
+
 /** Z wklejonego tekstu (CSV, kolumna z Excela, NIP-y po przecinku) wyciąga unikalne 10-cyfrowe numery. */
 export function wyciagnijNipy(tekst: string): {
   nipy: string[];
