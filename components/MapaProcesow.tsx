@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import LiczbaPlynna from "@/components/LiczbaPlynna";
 import PoleLiczbowe from "@/components/PoleLiczbowe";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
@@ -307,6 +308,26 @@ export default function MapaProcesow() {
             <button type="button" className="btn-secondary !px-4 !py-2 text-sm" onClick={() => kopiuj("link")}>{skopiowano === "link" ? "Skopiowano" : "Kopiuj link z danymi"}</button>
             {skopiowano === "blad" && <span className="self-center text-sm text-rose-600">Przeglądarka nie pozwoliła skopiować.</span>}
           </div>
+          {wynik.oceny.length > 0 && (
+            <div className="print:hidden">
+              <FormularzKrotki
+                formId="mapa_procesow"
+                zawsze
+                bezTelefonu
+                naglowek="Wyślij mapę, podamy cenę pierwszego procesu"
+                opisPlaceholder="Z jakich programów korzystasz?"
+                przycisk="Wyślij, odpiszemy z ceną"
+                dolacz={() =>
+                  procesy === PRZYKLADY
+                    ? ""
+                    : `Mapa procesów: ${wynik.oceny
+                        .slice(0, 5)
+                        .map((o, i) => `${i + 1}. ${o.p.nazwa || "bez nazwy"}, ${h1(o.godzinOszczedzone)}, ${zl(o.zlOszczedzone)} mies.`)
+                        .join(" ")}`
+                }
+              />
+            </div>
+          )}
         </div>
 
         {/* PROCESY */}
