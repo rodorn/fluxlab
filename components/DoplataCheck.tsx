@@ -44,19 +44,18 @@ const MOTYW: Record<string, { ramka: string; tlo: string; tekst: string; etykiet
   },
 };
 
-// Dwie pozycje do jednego klikniecia, obie policzone ze stawek z tabeli
-// przewoznika, ktora siedzi w /api/sprawdz-doplate. Pierwsza jest zgodna,
-// druga ma stawke z wyzszego progu wagowego, czyli najczestszy blad na
-// fakturach kurierskich. Wartosc to trzy liczby formularza po kolei.
+// Dwie pozycje z 20.12.2026 do jednego kliknięcia: pierwsza ma stawkę z poprzedniego
+// okresu, druga z wyższego progu wagowego. Wartość to pola formularza po kolei.
 const PRZYKLADY = [
-  { wartosc: "25|30|12.75", etykieta: "Paczka 25 kg, dopłata 12,75 zł" },
-  { wartosc: "18|24|10.20", etykieta: "Paczka 18 kg, dopłata 10,20 zł" },
+  { wartosc: "25|30|11.91|2026-12-20", etykieta: "Paczka 25 kg, dopłata 11,91 zł" },
+  { wartosc: "18|24|9.14|2026-12-20", etykieta: "Paczka 18 kg, dopłata 9,14 zł" },
 ];
 
 export default function DoplataCheck() {
-  const [waga, setWaga] = useState("15");
-  const [baza, setBaza] = useState("20");
-  const [naliczona, setNaliczona] = useState("8.50");
+  const [waga, setWaga] = useState("");
+  const [baza, setBaza] = useState("");
+  const [naliczona, setNaliczona] = useState("");
+  const [data, setData] = useState("");
   const [stan, setStan] = useState<"idle" | "ladowanie" | "gotowe" | "blad">("idle");
   const [wynik, setWynik] = useState<Wynik | null>(null);
   const [blad, setBlad] = useState("");
@@ -64,7 +63,7 @@ export default function DoplataCheck() {
   const [leadStan, setLeadStan] = useState<"idle" | "wysylamy" | "ok" | "blad">("idle");
   const [leadBlad, setLeadBlad] = useState("");
 
-  async function uruchom(w: string, b: string, n: string, przyklad = false) {
+  async function uruchom(w: string, b: string, n: string, d: string, przyklad = false) {
     zglosZdarzenie(przyklad ? "uruchomiono_skan_przyklad" : "uruchomiono_skan");
     setStan("ladowanie");
     setBlad("");
@@ -78,15 +77,16 @@ export default function DoplataCheck() {
           waga: Number(w.replace(",", ".")),
           baza: Number(b.replace(",", ".")),
           naliczona: Number(n.replace(",", ".")),
+          data: d,
         }),
       });
-      const data = await res.json();
+      const odp = await res.json();
       if (!res.ok) {
-        setBlad(data?.error || "Nie udało się sprawdzić tej pozycji.");
+        setBlad(odp?.error || "Nie udało się sprawdzić tej pozycji.");
         setStan("blad");
         return;
       }
-      setWynik(data);
+      setWynik(odp);
       setStan("gotowe");
     } catch {
       setBlad("Brak połączenia. Spróbuj ponownie za chwilę.");
@@ -96,17 +96,18 @@ export default function DoplataCheck() {
 
   function sprawdz(e: React.FormEvent) {
     e.preventDefault();
-    uruchom(waga, baza, naliczona);
+    uruchom(waga, baza, naliczona, data);
   }
 
   // Przycisk z przykladem wypelnia formularz i od razu liczy, zeby wynik byl
   // widoczny bez przepisywania czegokolwiek z faktury.
   function pokazPrzyklad(wartosc: string) {
-    const [w, b, n] = wartosc.split("|");
+    const [w, b, n, d] = wartosc.split("|");
     setWaga(w);
     setBaza(b);
     setNaliczona(n);
-    uruchom(w, b, n, true);
+    setData(d);
+    uruchom(w, b, n, d, true);
   }
 
   async function zamow(e: React.FormEvent) {
@@ -124,7 +125,7 @@ export default function DoplataCheck() {
           problemType: "Audyt kurierski",
           problemScale: `Sprawdzona pozycja: ${wynik.werdykt}, różnica ${wynik.roznica} zł`,
           message: [
-            `Waga paczki: ${wynik.waga} kg`,
+            `Data nadania: ${data}, waga paczki: ${wynik.waga} kg`,
             `Kwota bazowa: ${wynik.baza} zł`,
             `Dopłata z faktury: ${wynik.naliczona} zł (${wynik.naliczonyProcent} procent)`,
             `Stawka właściwa dla przedziału ${wynik.progOpis}: ${wynik.stawkaWlasciwa} procent, czyli ${wynik.powinnaBycKwota} zł`,
@@ -158,8 +159,7 @@ export default function DoplataCheck() {
         Sprawdź jedną pozycję ze swojej faktury kurierskiej
       </h2>
       <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-        Przepisz trzy liczby z faktury: wagę paczki, kwotę bazową i naliczoną
-        dopłatę.
+        Przepisz z faktury datę nadania, wagę, kwotę bazową i dopłatę. Porównamy ją ze stawką DPD z tego dnia. Masz innego przewoźnika? Przyślij fakturę, sprawdzimy ją ręcznie.
       </p>
 
       <Przyklady
@@ -170,7 +170,20 @@ export default function DoplataCheck() {
       />
 
       <form onSubmit={sprawdz} className="mt-5 space-y-3">
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2">
+          <label className="block">
+            <span className="block text-sm font-medium text-gray-900 dark:text-white">
+              Data nadania
+            </span>
+            <input
+              type="date"
+              required
+              min="2025-01-01"
+              value={data}
+              onChange={(e) => setData(e.target.value)}
+              className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
+            />
+          </label>
           <label className="block">
             <span className="block text-sm font-medium text-gray-900 dark:text-white">
               Waga paczki, kg
@@ -181,6 +194,7 @@ export default function DoplataCheck() {
               required
               value={waga}
               onChange={(e) => setWaga(e.target.value)}
+              placeholder="np. 15"
               className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
             />
           </label>
@@ -194,6 +208,7 @@ export default function DoplataCheck() {
               required
               value={baza}
               onChange={(e) => setBaza(e.target.value)}
+              placeholder="np. 20"
               className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
             />
           </label>
@@ -207,6 +222,7 @@ export default function DoplataCheck() {
               required
               value={naliczona}
               onChange={(e) => setNaliczona(e.target.value)}
+              placeholder="np. 6,54"
               className="mt-1 w-full rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
             />
           </label>
@@ -294,8 +310,6 @@ export default function DoplataCheck() {
             </ul>
             <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
               Okres {wynik.okres.od} do {wynik.okres.do}, źródło: {wynik.okres.zrodlo}.
-              Jeśli Twoja faktura dotyczy innego okresu, stawka była inna i wynik
-              trzeba policzyć na stawkach z tamtych dwóch tygodni.
             </p>
           </div>
 
@@ -338,6 +352,7 @@ export default function DoplataCheck() {
                     {leadStan === "wysylamy" ? "Wysyłamy..." : "Wyślij zgłoszenie"}
                   </button>
                 </div>
+                <div data-zgody-kontener="" className="mt-3 text-left" />
                 {leadStan === "blad" && (
                   <p className="mt-2 text-sm text-red-700 dark:text-red-400">{leadBlad}</p>
                 )}
@@ -348,7 +363,7 @@ export default function DoplataCheck() {
       )}
 
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-        Liczymy na stawkach jednego przewoźnika z konkretnego okresu. To wyliczenie
+        Stawki pobieramy z tabeli DPD. To wyliczenie
         techniczne, a reklamację składa nadawca, bo tylko on jest stroną umowy.
       </p>
     </div>
