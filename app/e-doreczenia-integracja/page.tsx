@@ -62,6 +62,13 @@ export default function EDoreczeniaIntegracja() {
       lead="Skrzynka do e-Doręczeń jest obowiązkowa, ale nie musisz obsługiwać jej ręcznie w osobnym panelu. Spinamy ją z Twoim systemem: pisma i dowody doręczenia trafiają tam, gdzie pracujesz."
       ctaLabel="Sprawdź swój termin"
       ctaNote="Dwa kliknięcia, bez wpisywania czegokolwiek"
+      krotkiZawsze={{
+        naglowek: "Pisma z e-Doręczeń w Twoim systemie, 1 490 zł netto",
+        opis: "Jaki system i ile pism miesięcznie?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       powiazane={[
         {
           przed: "Przed wpisaniem kontrahenta do systemu:",

@@ -84,6 +84,10 @@ const OPISY: Record<string, OpisFormularza> = {
     podpowiedzi: ["Odbiór faktur kosztowych", "Wystawianie faktur", "Faktury z Excela", "Połączenie z ERP"],
     placeholder: "np. ok. 100 faktur miesięcznie, wystawiamy w Excelu",
   },
+  edoreczenia: {
+    podpowiedzi: ["Obieg dokumentów", "CRM", "Skrzynka mailowa", "Kilka spółek"],
+    placeholder: "np. 40 pism miesięcznie, chcemy je w obiegu dokumentów",
+  },
   order_sprawdz_auto: {
     podpowiedzi: ["Price-check, 5 zł", "Pełny raport, 15 zł"],
     placeholder: "Link do ogłoszenia z Otomoto lub OLX",
