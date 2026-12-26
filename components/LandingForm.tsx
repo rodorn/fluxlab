@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosFormularz, zglosZdarzenie } from "@/lib/zdarzenie";
+import { opisFormularza, type OpisFormularza } from "@/lib/podpowiedzi-formularza";
 import { readUtm, PUSTE_UTM, type UtmFields } from "@/lib/zrodlo";
 
 const inputClass =
@@ -11,15 +12,6 @@ const inputClass =
 
 const etykietaClass =
   "block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1";
-
-const PODPOWIEDZI = [
-  "Nowa strona",
-  "Sklep internetowy",
-  "Automatyzacja",
-  "Połączenie z CRM",
-  "Raporty",
-  "Nie wiem, doradźcie",
-];
 
 const ZAPEWNIENIA = [
   "Bez zobowiązań",
@@ -42,8 +34,8 @@ interface Props {
   h1?: boolean;
   /** Dodatkowe, nieobowiązkowe pole tekstowe, wysyłane jako „skala”. */
   pole?: { etykieta: string; placeholder: string };
-  /** Własne chipy i przykład w polu opisu zamiast ogólnych. */
-  opis?: { podpowiedzi: string[]; placeholder: string };
+  /** Własne chipy i przykład w polu opisu zamiast wpisu dla formId. */
+  opis?: OpisFormularza;
   /** Treść pod wstępem, przed formularzem (pole oddzwonienia na telefonie). */
   poWstepie?: React.ReactNode;
 }
@@ -61,6 +53,7 @@ export default function LandingForm({
   opis,
   poWstepie,
 }: Props) {
+  const { podpowiedzi, placeholder } = opis ?? opisFormularza(formId);
   const Naglowek = h1 ? "h1" : "h2";
   const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
@@ -313,23 +306,23 @@ export default function LandingForm({
             name="message"
             rows={3}
             maxLength={1000}
-            placeholder={
-              opis?.placeholder ?? "Jedno zdanie, np. „strona dla firmy budowlanej”"
-            }
+            placeholder={placeholder}
             className={inputClass}
           />
-          <div className="mt-2 flex flex-wrap gap-2">
-            {(opis?.podpowiedzi ?? PODPOWIEDZI).map((p) => (
-              <button
-                key={p}
-                type="button"
-                onClick={() => wstaw(p)}
-                className="rounded-full border border-gray-300 px-3 py-1 text-sm text-gray-700 transition-colors hover:border-accent hover:text-accent dark:border-gray-600 dark:text-gray-300"
-              >
-                {p}
-              </button>
-            ))}
-          </div>
+          {podpowiedzi.length > 0 && (
+            <div className="mt-2 flex flex-wrap gap-2">
+              {podpowiedzi.map((p) => (
+                <button
+                  key={p}
+                  type="button"
+                  onClick={() => wstaw(p)}
+                  className="rounded-full border border-gray-300 px-3 py-1 text-sm text-gray-700 transition-colors hover:border-accent hover:text-accent dark:border-gray-600 dark:text-gray-300"
+                >
+                  {p}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         {pole && (

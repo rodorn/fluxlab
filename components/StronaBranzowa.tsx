@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { OPIS_STRONY } from "@/lib/podpowiedzi-formularza";
 import LandingForm from "@/components/LandingForm";
 import KreatorStrony from "@/components/KreatorStrony";
 import { STRONY_BRANZOWE, hrefBranzy } from "@/lib/strony-branzowe";
@@ -276,6 +277,7 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
         <section id="kontakt" className="scroll-mt-20 container-wide pb-20">
           <LandingForm
             formId={`strona_${slug}`}
+            opis={OPIS_STRONY}
             heading={`Zamów stronę dla ${s.dla}`}
             intro="Odpiszemy z projektem i terminem, codziennie w godz. 11–24."
             submitLabel="Wyślij i sprawdź termin"

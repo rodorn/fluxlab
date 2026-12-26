@@ -2,6 +2,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { OPIS_STRONY } from "@/lib/podpowiedzi-formularza";
 import LandingForm from "@/components/LandingForm";
 import KreatorStrony from "@/components/KreatorStrony";
 import FormularzKrotki from "@/components/FormularzKrotki";
@@ -239,6 +240,7 @@ export default function StronaOferty({
             heading={o.form.heading}
             intro={o.form.intro}
             pole={o.form.pole}
+            opis={OPIS_STRONY}
             submitLabel="Wyślij i sprawdź termin"
           />
         </section>
