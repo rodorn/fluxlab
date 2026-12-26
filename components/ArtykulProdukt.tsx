@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ARTYKUL_PRODUKT, PASEK_PRODUKT, PASEK_USLUGA } from "@/lib/artykul-produkt";
+import { ARTYKUL_PRODUKT, ARTYKUL_USLUGA, PASEK_PRODUKT, PASEK_USLUGA } from "@/lib/artykul-produkt";
 import { OFERTA } from "@/lib/sprzedaz";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { zl } from "@/lib/wycena";
 
 function produktArtykulu(sciezka: string, pasek: boolean) {
   const artykul = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka)?.[1] ?? "";
+  if (ARTYKUL_USLUGA[artykul]) return ARTYKUL_USLUGA[artykul];
   if (pasek && PASEK_USLUGA[artykul]) return PASEK_USLUGA[artykul];
   const id = (pasek && PASEK_PRODUKT[artykul]) || ARTYKUL_PRODUKT[artykul] || "";
   // Tylko pasek (render w przeglądarce): najpierw darmowe sprawdzenie arkusza, potem cena.

@@ -65,18 +65,15 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
   "n8n-zapier-czy-wlasny-serwer": N8N,
   "zapier-make-n8n-porownanie": N8N,
   "zapier-vs-make": N8N,
-  "co-to-jest-automatyzacja-procesow-biznesowych": "pogotowie-diagnoza",
   "czy-ai-widzi-strony-dealerow": "ai-warunki",
-  "strona-ktora-sprzedaje": "landing-platnosc",
-  "strona-dla-malej-firmy-wordpress-wix-czy-nextjs": "wizytowka-strona",
+  "strona-ktora-sprzedaje": "strona-3-dni",
+  "strona-dla-malej-firmy-wordpress-wix-czy-nextjs": "strona-3-dni",
   "wizytowka-google-i-google-ads": "monitoring-wizytowka",
   "wygasajace-domeny-jak-znalezc": "domeny-wyszukiwanie",
   "monitoring-konkurencji-co-sprawdzac": "benchmarking-miesiac",
   "maile-trafiaja-do-spamu": "spf-dkim-dmarc",
   "podszywanie-sie-pod-firmowy-email": "spf-dkim-dmarc",
   "konwersje-pokazuja-zero": "monitoring-konwersje",
-  "najczestsze-bledy-w-raportowaniu-sprzedazy": "sprzedaz-stripe-dzien",
-  "jak-zautomatyzowac-raportowanie-w-firmie": "ga4-raport",
   "lead-w-weekend-black-friday": "lead-odpowiedz",
   "klient-nie-odpowiada-na-oferte": "lead-odpowiedz",
   "spotkanie-z-klientem-przygotowanie": "protokol-spotkania",
@@ -118,7 +115,7 @@ export const PASEK_PRODUKT: Record<string, string> = {
   "podszywanie-pod-salony-samochodowe": "spf-dkim-dmarc",
 };
 
-/** Usługi wyceniane, bez zakupu od ręki: tylko dolny pasek. Ceny jak na stronach usług. */
+/** Usługi wyceniane, bez zakupu od ręki. Ceny jak na stronach usług. */
 type Usluga = { id: string; nazwa: string; cena: string; strona: string };
 const E_DORECZENIA: Usluga = {
   id: "e-doreczenia",
@@ -169,6 +166,21 @@ const ASYSTENT: Usluga = {
   strona: "/asystent-ai-na-stronie",
 };
 
+const RAPORTY: Usluga = {
+  id: "raporty",
+  nazwa: "Automatyzacja raportowania",
+  cena: "od 790 zł netto",
+  strona: "/automatyzacja-raportowania",
+};
+
+/** Usługa w obu miejscach: linijka u góry i dolny pasek. */
+export const ARTYKUL_USLUGA: Record<string, Usluga> = {
+  "jak-zautomatyzowac-raportowanie-w-firmie": RAPORTY,
+  "najczestsze-bledy-w-raportowaniu-sprzedazy": RAPORTY,
+  "co-to-jest-automatyzacja-procesow-biznesowych": AUTOMATYZACJA,
+};
+
+/** Tylko dolny pasek. */
 export const PASEK_USLUGA: Record<string, Usluga> = {
   "biala-lista-vat-nowe-api": NAPRAWA_API,
   "czy-firma-ma-adres-do-e-doreczen": E_DORECZENIA,
