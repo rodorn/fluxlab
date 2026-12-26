@@ -150,7 +150,7 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
             </div>
           </nav>
 
-          <div className="order-1 mb-8 max-w-[44rem] empty:hidden lg:order-none lg:col-start-2">
+          <div className="order-1 mb-8 max-w-[44rem] empty:hidden [&>*]:!my-0 lg:order-none lg:col-start-2">
             {oferta && <RamkaOferty {...oferta} />}
           </div>
 

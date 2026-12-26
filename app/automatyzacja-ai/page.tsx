@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -76,14 +77,28 @@ export default function AutomatyzacjaAI() {
               Automatyzacja AI dla firm
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Wdrażamy AI tam, gdzie skraca czas pracy: klasyfikacja, analiza
-              treści i szkice odpowiedzi.
+              Wdrażamy AI w firmach: obsługa maili i dokumentów, klasyfikacja
+              zapytań, szkice odpowiedzi. Pierwszy krok od 900 zł netto, gotowy
+              w 5 dni roboczych.
             </p>
-            <div>
-              <a href="#sekcje" className="btn-primary">
-                Sprawdźmy, gdzie AI ma sens
-              </a>
-            </div>
+            <FormularzKrotki
+              formId="automatyzacja_ai"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o automatyzację AI"
+              opisPlaceholder="Co dziś robicie ręcznie?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
+            <p className="mt-4 text-sm text-gray-600 dark:text-gray-300">
+              Chcesz zobaczyć AI w działaniu?{" "}
+              <Link
+                href="/asystent-ai-na-stronie#narzedzie"
+                className="font-semibold text-accent underline underline-offset-2"
+              >
+                Porozmawiaj z asystentem swojej strony
+              </Link>
+            </p>
           </div>
         </section>
 

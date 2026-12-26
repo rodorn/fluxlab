@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
 import Tabs from "@/components/Tabs";
@@ -164,19 +165,19 @@ export default function MakeVsN8nCrm() {
                 Make czy n8n: co wybrać do automatyzacji CRM i leadów?
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-                Make to wygodne narzędzie bez kodu, n8n to silnik, który
-                postawisz u siebie. Nad CRM działają oba, ale wygrywają w innych
-                sytuacjach.
+                Wdrażamy automatyzacje w n8n i Make dla firm. Make jest prostszy
+                na start, n8n tańszy przy dużym ruchu. Przepływ w n8n robimy od
+                790 zł netto.
               </p>
-              <TrackedCTA
-                href="#formularz"
-                location="article_make-vs-n8n-crm_hero"
-                label="Bezpłatna diagnoza"
-                eventName="cta_click_article_audit"
-                className="btn-primary"
-              >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
+              <FormularzKrotki
+                formId="make_vs_n8n"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o wdrożenie n8n albo Make"
+                opisPlaceholder="Co ma się dziać samo?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>
