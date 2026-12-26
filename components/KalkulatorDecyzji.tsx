@@ -248,6 +248,7 @@ function NumberField({
           inputMode="numeric"
           min={min}
           value={value}
+          onFocus={(e) => e.target.select()}
           onChange={(e) => {
             const raw = Number(e.target.value);
             if (Number.isNaN(raw)) return;
