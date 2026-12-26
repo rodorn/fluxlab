@@ -9,7 +9,7 @@ import BramkaEmail from "@/components/BramkaEmail";
 // Wszystko liczymy w przegladarce. Numer KSeF ma sume kontrolna CRC-8
 // (wielomian 0x07, start 0x00) liczona z pierwszych 32 znakow razem z
 // myslnikami, wiec literowke da sie wykryc bez pytania KSeF o cokolwiek.
-function crc8(tekst: string): string {
+export function crc8(tekst: string): string {
   let c = 0;
   for (let i = 0; i < tekst.length; i++) {
     c ^= tekst.charCodeAt(i);

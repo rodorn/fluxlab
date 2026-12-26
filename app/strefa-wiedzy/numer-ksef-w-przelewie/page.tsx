@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
+import TytulPrzelewuKsef from "@/components/TytulPrzelewuKsef";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const ADRES = "/strefa-wiedzy/numer-ksef-w-przelewie";
@@ -55,12 +56,12 @@ export default function NumerKsefWPrzelewieArticle() {
             { label: "Numer KSeF w przelewie" },
           ]}
         />
-        <section className="pt-24 pb-10">
+        <section className="pt-10 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="mt-4 h1-artykulu">
-              Numer KSeF w tytule przelewu od 1 stycznia 2027: co zmienić w
-              płatnościach firmy
+              Numer KSeF w tytule przelewu od 1 stycznia 2027: wzór do
+              skopiowania
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Tak, od 1 stycznia 2027 numer KSeF w przelewie jest obowiązkowy:
@@ -77,6 +78,7 @@ export default function NumerKsefWPrzelewieArticle() {
 
         <div className="container-wide pb-20">
           <div className="max-w-3xl mx-auto space-y-10">
+            <TytulPrzelewuKsef />
             <section>
               <h2 className="mb-4 h2-sekcji">Numer KSeF w przelewie: co mówi przepis</h2>
               <p className={akapit}>
