@@ -349,6 +349,7 @@ export const SEKCJE: Sekcja[] = [
           s("/zmiany-w-krs-kontrahentow", "Zmiany w KRS kontrahentów"),
           s("/kody-qr", "Kody QR z licznikiem skanów"),
           s("/naprawa-wordpress", "Naprawa WordPress"),
+          s("/opieka-nad-strona", "Opieka nad stroną"),
           s("/skan-wtyczek-wordpress", "Skan wtyczek WordPressa"),
           s("/widocznosc-w-google", "Widoczność w Google"),
           s("/widocznosc-w-ai", "Widoczność w AI"),

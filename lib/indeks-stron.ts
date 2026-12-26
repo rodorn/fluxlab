@@ -1478,6 +1478,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Kod QR na ulotkę albo auto, który liczy skany. Obraz do druku i comiesięczny wynik skanów przychodzą mailem. Bezpłatnie, bez konta."
   },
   {
+    "url": "/opieka-nad-strona",
+    "tytul": "Opieka nad stroną internetową, cena od 300 zł",
+    "opis": "Stała opieka nad stroną firmową: poprawki co kwartał i monitoring działania. 300, 600 albo 1 280 zł netto miesięcznie, rezygnacja w dowolnym dniu."
+  },
+  {
     "url": "/naprawa-wordpress",
     "tytul": "Naprawa WordPress: błąd krytyczny, biały ekran",
     "opis": "„W witrynie wystąpił błąd krytyczny” albo biały ekran? Czytamy log błędów, wskazujemy przyczynę i naprawiamy. 150, 290 albo 490 zł netto, płatność po efekcie."

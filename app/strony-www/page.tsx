@@ -282,6 +282,10 @@ export default function StronyWww() {
               Masz już stronę?{" "}
               <Link href="/przebudowa-strony-internetowej" className="font-semibold text-accent underline underline-offset-2">
                 Przebudowa starej strony
+              </Link>{" "}
+              albo{" "}
+              <Link href="/opieka-nad-strona" className="font-semibold text-accent underline underline-offset-2">
+                stała opieka nad stroną
               </Link>
               . Potrzebujesz jej na już?{" "}
               <Link href="/strona-internetowa-w-2-dni" className="font-semibold text-accent underline underline-offset-2">

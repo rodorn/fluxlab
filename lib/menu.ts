@@ -51,6 +51,7 @@ export const MENU: PozycjaMenu[] = [
           l("/landing-z-platnoscia"),
           l("/mail-firmowy"),
           l("/naprawa-wordpress"),
+          l("/opieka-nad-strona"),
           l("/strona-po-wlamaniu"),
           l("/naprawa-https"),
         ],
@@ -339,6 +340,7 @@ for (const p of MENU)
 export const OPIS_MENU: Record<string, string> = {
   "/strony-www": "Nowa strona albo naprawa obecnej",
   "/landing-z-platnoscia": "Sprzedaż od razu, płatność na stronie",
+  "/opieka-nad-strona": "Poprawki i monitoring od 300 zł/mies.",
   "/naprawa-wordpress": "Błąd krytyczny i biały ekran naprawione",
   "/strona-po-wlamaniu": "Czyścimy, łatamy i stawiamy na nogi",
   "/mail-firmowy": "Adres w domenie, poczta bez spamu",

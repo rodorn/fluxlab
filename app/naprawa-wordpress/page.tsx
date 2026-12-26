@@ -50,9 +50,15 @@ export default function Page() {
           po: ".",
         },
         {
-          przed: "Strona nie jest na WordPressie albo coś innego nie działa? Poprawki zaczynają się od 250 zł:",
+          przed: "Strona nie jest na WordPressie albo coś innego nie działa? Poprawki zaczynają się od 150 zł:",
           kotwica: "naprawa strony internetowej",
           href: "/naprawa-strony",
+          po: ".",
+        },
+        {
+          przed: "Nie chcesz pilnować strony sam? Zobacz, ile kosztuje",
+          kotwica: "opieka nad stroną WordPress",
+          href: "/opieka-nad-strona",
           po: ".",
         },
       ]}

@@ -41,7 +41,7 @@ export default function Page() {
           po: ".",
         },
         {
-          przed: "Strona działa, ale coś jeszcze trzeba poprawić? Poprawki od 250 zł:",
+          przed: "Strona działa, ale coś jeszcze trzeba poprawić? Poprawki od 150 zł:",
           kotwica: "naprawa strony internetowej",
           href: "/naprawa-strony",
           po: ".",
