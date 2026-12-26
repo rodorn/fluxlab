@@ -36,22 +36,43 @@ export const metadata: Metadata = {
   },
 };
 
-const useCases = [
-  "CRM z formularzami i źródłami leadów.",
-  <>
-    <Link href="/integracja-crm-z-erp" className="text-accent hover:underline">
-      Systemy operacyjne i finansowe
-    </Link>
-    : statusy, klienci, zamówienia.
-  </>,
-  <>
-    Bazy danych i raporty z jednego przepływu danych. Gdy API odpowiada błędem,
-    zajrzyj do{" "}
-    <Link href="/strefa-wiedzy/bledy-api-401-403-429" className="text-accent hover:underline">
-      opisu kodów 401, 403 i 429
-    </Link>
-    .
-  </>,
+const PARY = [
+  {
+    nazwa: "Formularz ze strony i CRM",
+    opis: "Zapytanie od razu jest w CRM, z danymi klienta i źródłem.",
+    cena: "299 zł netto",
+    href: "/automatyzacja-formularza-do-pipedrive",
+  },
+  {
+    nazwa: "Sklep i kurier",
+    opis: "Etykieta i numer przesyłki powstają bez przepisywania adresu.",
+    cena: "299 do 990 zł netto",
+    href: "/strefa-wiedzy/integracja-z-kurierami",
+  },
+  {
+    nazwa: "Sklep i Allegro",
+    opis: "Zamówienia z Allegro trafiają do sklepu bez przepisywania.",
+    cena: "299 do 990 zł netto",
+    href: "/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem",
+  },
+  {
+    nazwa: "Sklep i program do faktur",
+    opis: "Faktura wystawia się po opłaceniu zamówienia.",
+    cena: "299 do 990 zł netto",
+    href: "/strefa-wiedzy/automatyczne-faktury-w-sklepie",
+  },
+  {
+    nazwa: "Sklep i hurtownia",
+    opis: "Stany i ceny z hurtowni aktualizują się w sklepie.",
+    cena: "299 do 990 zł netto",
+    href: "/strefa-wiedzy/integracja-sklepu-z-hurtownia",
+  },
+  {
+    nazwa: "CRM i ERP",
+    opis: "Kontrahenci, zamówienia i faktury bez eksportu do Excela.",
+    cena: "od 1 900 zł netto",
+    href: "/integracja-crm-z-erp",
+  },
 ];
 
 const faq = [
@@ -92,8 +113,8 @@ export default function IntegracjeApi() {
               Integracje API
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Łączymy systemy tak, żeby dane przechodziły same, bez ręcznego
-              przepisywania. Spięcie dwóch systemów od 299 zł.
+              Łączymy sklep, CRM, kuriera i program do faktur, żeby nikt nie
+              przepisywał danych. Połączenie dwóch programów od 299 zł netto.
             </p>
             <FormularzKrotki
               formId="krotki_api"
@@ -101,7 +122,7 @@ export default function IntegracjeApi() {
               bezTelefonu
               opisOpcjonalny
               naglowek="Zapytaj o integrację"
-              opisPlaceholder="Jakie systemy połączyć?"
+              opisPlaceholder="Jakie programy połączyć?"
               przycisk="Wyślij, odpiszemy z ceną"
             />
             <div className="text-left">
@@ -122,6 +143,55 @@ export default function IntegracjeApi() {
             ariaLabel="Sekcje usługi integracji API"
             tabs={[
               {
+                label: "Co łączymy",
+                content: (
+                  <div className="py-10 lg:py-12">
+                    <div className="max-w-3xl mx-auto">
+                      <h2 className="h2-sekcji mb-8">
+                        Co łączymy najczęściej
+                      </h2>
+                      <ul className="grid gap-4 sm:grid-cols-2">
+                        {PARY.map((x) => (
+                          <li key={x.nazwa}>
+                            <Link
+                              href={x.href}
+                              className="card-lift block h-full rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6"
+                            >
+                              <h3 className="font-semibold text-gray-900 dark:text-white">
+                                {x.nazwa}
+                              </h3>
+                              <p className="mt-1 text-gray-700 dark:text-gray-300">
+                                {x.opis}
+                              </p>
+                              <p className="mt-2 text-sm font-semibold text-accent">
+                                {x.cena} →
+                              </p>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                      <p className="mt-6 text-gray-600 dark:text-gray-400">
+                        Nie ma Twojej pary?{" "}
+                        <a
+                          href="#krotki-krotki_api"
+                          className="text-accent hover:underline"
+                        >
+                          Napisz, jakie programy połączyć
+                        </a>
+                        . Gdy API odpowiada błędem, zajrzyj do{" "}
+                        <Link
+                          href="/strefa-wiedzy/bledy-api-401-403-429"
+                          className="text-accent hover:underline"
+                        >
+                          opisu kodów 401, 403 i 429
+                        </Link>
+                        .
+                      </p>
+                    </div>
+                  </div>
+                ),
+              },
+              {
                 label: "Ile to kosztuje",
                 content: (
                   <div className="py-10 lg:py-12">
@@ -134,28 +204,6 @@ export default function IntegracjeApi() {
                         wielkości.
                       </p>
                       <ZakresWyceny wycena={WYCENA_INTEGRACJE} />
-                    </div>
-                  </div>
-                ),
-              },
-              {
-                label: "Co łączymy",
-                content: (
-                  <div className="py-10 lg:py-12">
-                    <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-8">
-                        Co łączymy
-                      </h2>
-                      <ul className="grid gap-4">
-                        {useCases.map((item, i) => (
-                          <li
-                            key={i}
-                            className="card-lift rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 text-gray-700 dark:text-gray-300"
-                          >
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
                     </div>
                   </div>
                 ),
@@ -206,9 +254,9 @@ export default function IntegracjeApi() {
                     <div className="container-wide">
                       <LandingForm
                         formId="diagnosis_api"
-                        heading="Sprawdźmy Twój stack integracji"
-                        intro="Napisz, jakie systemy chcesz połączyć. Odpowiemy, od czego zacząć."
-                        submitLabel="Chcemy diagnozę integracji"
+                        heading="Napisz, co połączyć"
+                        intro="Podaj nazwy programów i co dziś przepisujesz. Odpiszemy z ceną."
+                        submitLabel="Wyślij i sprawdź cenę"
                       />
                     </div>
                   </div>
