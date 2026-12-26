@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
@@ -63,15 +64,21 @@ export default function AutomatyzacjaPipedrive() {
             <div>
               <p className="section-label mb-3">Usługa</p>
               <h1 className="h1-strony mb-6">
-                Wykorzystaj Pipedrive w 100%
+                Automatyzacja Pipedrive
               </h1>
               <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl">
                 Pipedrive to CRM do leadów i etapów sprzedaży. Automatyzacje
                 robią z niego silnik sprzedaży.
               </p>
-              <a href="#sekcje" className="btn-primary">
-                Sprawdźmy proces
-              </a>
+              <FormularzKrotki
+                formId="pipedrive"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o automatyzację Pipedrive"
+                opisPlaceholder="Co handlowcy klikają ręcznie?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

@@ -101,9 +101,7 @@ export default function LandingNaZamowieniePage() {
               Landing page na zamówienie od 490 zł netto
             </h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Jedna strona pod jedną usługę albo reklamę. Projekt, tekst,
-              formularz podpięty do CRM i hosting w cenie. Gotowa w 2 dni, cena
-              stała.
+              Projektowanie i tworzenie landing page pod jedną usługę albo reklamę. Tekst, formularz podpięty do CRM i hosting w cenie. Gotowy w 2 dni, cena stała.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a href="#kreator" className="btn-secondary text-center">
@@ -163,7 +161,9 @@ export default function LandingNaZamowieniePage() {
         </section>
 
         <section className="container-wide pb-14 md:pb-20">
-          <h2 className="h2-sekcji">Co jest w cenie</h2>
+          <h2 className="h2-sekcji">
+            Co obejmuje projektowanie landing page
+          </h2>
           <div className="mt-6 grid gap-5 sm:grid-cols-2">
             {wCenie.map(([t, o]) => (
               <div

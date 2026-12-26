@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import TrackedCTA from "@/components/TrackedCTA";
 import Tabs from "@/components/Tabs";
 
 export const metadata: Metadata = {
@@ -137,17 +137,15 @@ export default function AutomatycznePrzypisywanieLeadow() {
                 dzwoni po obiedzie. Klient jest już u konkurencji. Ustawiamy
                 routing, który przypisuje leada w kilka sekund.
               </p>
-              <div className="mt-8 flex">
-                <TrackedCTA
-                  href="#formularz"
-                  location="article_routing_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_article_audit"
-                  className="btn-primary"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
-              </div>
+              <FormularzKrotki
+                formId="przypisywanie_leadow"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o przypisywanie leadów"
+                opisPlaceholder="Jaki CRM i ilu handlowców?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
               <p className="mt-6 text-sm text-gray-500 dark:text-gray-500">
                 Bezpłatna diagnoza, odpowiedź w godz. 11–24 · wstępna mapa pierwszego kroku ·
                 szacowany ROI

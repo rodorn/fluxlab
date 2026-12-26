@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
@@ -87,11 +88,15 @@ export default function ZapierMake() {
               Pomagamy wybrać platformę i wdrażamy workflow, które oszczędzają
               czas.
             </p>
-            <div className="mt-8">
-              <a href="#sekcje" className="btn-primary">
-                Dobierz narzędzie
-              </a>
-            </div>
+            <FormularzKrotki
+              formId="zapier_make"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o wdrożenie Zapiera albo Make"
+              opisPlaceholder="Co ma się dziać samo?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
           </div>
         </section>
 

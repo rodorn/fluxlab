@@ -87,11 +87,11 @@ export default function ScrapingDanychPage() {
                 id="hero-heading"
                 className="h1-strony animate-fade-up-2 mb-6"
               >
-                Wyciągamy dane z miejsc, w których normalnie giną
+                Scraping danych ze stron, PDF-ów i maili
               </h1>
               <p className="animate-fade-up-3 text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-10 max-w-2xl">
-                Strony WWW, PDF-y, maile i dokumenty trafiają do Twojego CRM
-                albo arkusza. Bez ręcznego kopiowania.
+                Pobieramy dane, które dziś ktoś kopiuje ręcznie, i zapisujemy je
+                w Twoim CRM albo arkuszu.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center gap-4">
                 {/* Odnosnik do sprawdzenia stoi obok glownego przycisku, bo

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
@@ -154,17 +155,15 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
                 który przepisuje je z maila. Łączymy formularz z Pipedrive tak,
                 żeby lead trafiał do handlowca w kilka sekund.
               </p>
-              <div className="mt-8 flex flex-col sm:flex-row gap-4">
-                <TrackedCTA
-                  href="#formularz"
-                  location="article_formularz_pipedrive_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_article_audit"
-                  className="btn-primary btn-lg"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
-              </div>
+              <FormularzKrotki
+                formId="formularz_pipedrive"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o formularz w Pipedrive"
+                opisPlaceholder="Adres strony z formularzem"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

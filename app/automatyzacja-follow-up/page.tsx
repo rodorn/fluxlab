@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
@@ -163,17 +164,15 @@ export default function AutomatyzacjaFollowUp() {
                 każdej transakcji zamiast handlowca. Sekwencja sama staje, gdy
                 klient odpowie.
               </p>
-              <div className="mt-8 flex">
-                <TrackedCTA
-                  href="#formularz"
-                  location="article_automatyzacja-follow-up_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_article_audit"
-                  className="btn-primary"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
-              </div>
+              <FormularzKrotki
+                formId="follow_up"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o automatyczne follow-upy"
+                opisPlaceholder="Jaki CRM i ile ofert miesięcznie?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

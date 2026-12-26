@@ -83,12 +83,15 @@ export default function AutomatyzacjaRaportowania() {
               bez przeklejania do arkusza. Wdrożenie jednego źródła kosztuje od
               790 zł.
             </p>
-            <div data-poza-reklama="">
-              <a href="#formularz" className="btn-primary">
-                Policz zakres wyceny
-              </a>
-            </div>
-            <FormularzKrotki formId="krotki_raport" />
+            <FormularzKrotki
+              formId="krotki_raport"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o automatyczny raport"
+              opisPlaceholder="Skąd dane i jak często raport?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
           </div>
         </section>
 

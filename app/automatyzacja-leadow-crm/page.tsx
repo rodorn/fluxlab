@@ -145,7 +145,7 @@ export default function AutomatyzacjaLeadowCRM() {
             <div className="max-w-3xl mx-auto text-center">
               <span className="section-label">Usługa</span>
               <h1 className="h1-strony mt-4">
-                Automatyzacja CRM z AI bez pracy ręcznej
+                Automatyzacja leadów i CRM z AI
               </h1>
               <div className="mt-6 md:hidden">
                 <OddzwonTelefon formId="leady_crm" />

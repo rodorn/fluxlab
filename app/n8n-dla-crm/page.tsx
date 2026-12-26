@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import TrackedCTA from "@/components/TrackedCTA";
 import Tabs from "@/components/Tabs";
 
 export const metadata: Metadata = {
@@ -134,15 +134,15 @@ export default function N8nDlaCrm() {
                 tam, gdzie trzeba połączyć CRM z innym systemem. Wtedy wpinamy
                 n8n, który robi resztę.
               </p>
-              <TrackedCTA
-                href="#formularz"
-                location="article_n8n-dla-crm_hero"
-                label="Bezpłatna diagnoza"
-                eventName="cta_click_article_audit"
-                className="btn-primary"
-              >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
+              <FormularzKrotki
+                formId="n8n_crm"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o n8n do Twojego CRM"
+                opisPlaceholder="Jaki CRM i co ma się dziać samo?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

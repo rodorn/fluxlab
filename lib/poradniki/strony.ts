@@ -443,7 +443,7 @@ export const poradnikiStrony: Poradnik[] = [
       przycisk: "Zamów landing page",
     },
     oferta: {
-      tytul: "Landing page na zamówienie od 490 zł netto",
+      tytul: "Projektowanie landing page od 490 zł netto",
       tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Cena stała, bez wyceny.",
       href: "/landing-page-na-zamowienie",
       przycisk: "Zobacz ofertę",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
@@ -82,15 +83,21 @@ export default function AutomatyzacjaSalesforce() {
             <div>
               <p className="section-label mb-3">Usługa</p>
               <h1 className="h1-strony mb-6">
-                Salesforce wykorzystany w 100%
+                Automatyzacja i integracje Salesforce
               </h1>
               <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl">
-                Większość firm używa małej części platformy. Automatyzujemy to, czego
-                nie da się wyklikać w GUI.
+                Dokładamy do wdrożonego Salesforce to, czego nie da się wyklikać:
+                integracje przez API, Flow, Apex i raporty.
               </p>
-              <a href="#sekcje" className="btn-primary">
-                Sprawdźmy proces
-              </a>
+              <FormularzKrotki
+                formId="salesforce"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o Salesforce"
+                opisPlaceholder="Z czym połączyć Salesforce?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>
