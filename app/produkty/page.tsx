@@ -330,10 +330,10 @@ export default function ProduktyPage() {
               podaną z góry. Nic nie musisz zamawiać od razu.
             </p>
             <Link
-              href="/automatyzacja-leadow-crm#cennik"
+              href="/automatyzacja-procesow-biznesowych"
               className="btn-primary mt-5 inline-flex"
             >
-              Zobacz, co wchodzi w każdy wariant
+              Opisz proces, odpiszemy z ceną
             </Link>
           </div>
         </section>

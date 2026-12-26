@@ -225,7 +225,7 @@ export const poradnikiIntegracje: Poradnik[] = [
       { href: "/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer", tytul: "n8n, Zapier czy własny serwer" },
       { href: "/wdrozenie-n8n-cena", tytul: "Wdrożenie n8n: cena" },
     ],
-    cta: { tytul: "Wolisz, żeby n8n postawił ktoś inny?", opis: "Wdrażamy n8n na Twoim serwerze z kopiami, monitoringiem i pierwszymi przepływami.", href: "/n8n", przycisk: "Zobacz wdrożenie n8n" },
+    cta: { tytul: "Wolisz, żeby n8n postawił ktoś inny?", opis: "Wdrażamy n8n na Twoim serwerze z kopiami, monitoringiem i pierwszymi przepływami.", href: "/wdrozenie-n8n-cena", przycisk: "Zobacz wdrożenie n8n" },
   },
   {
     slug: "make-pierwszy-scenariusz",

@@ -497,9 +497,9 @@ export const PRODUCTS: Product[] = [
     tagline: "Jeden etap procesu w 5 dni",
     desc: "Automatyzujemy jeden etap, który dziś zjada najwięcej czasu: przepisywanie leadów, przypomnienia albo raport. Trzy stałe kwoty: 900, 1 200 albo 1 500 zł netto.",
     price: "od 900 zł",
-    href: "/automatyzacja-leadow-crm#cennik",
+    href: "/automatyzacja-procesow-biznesowych",
     grupa: "wdrozenia",
-    cta: "Zobacz automatyzację leadów",
+    cta: "Zobacz automatyzację procesów",
     bullets: [
       "diagnoza procesu przed wyceną za 0 zł",
       "900, 1 200 albo 1 500 zł netto",

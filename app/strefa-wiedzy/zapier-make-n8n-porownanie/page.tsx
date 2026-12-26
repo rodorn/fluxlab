@@ -280,7 +280,7 @@ export default function ZapierMakeN8nPorownanieArticle() {
                           zbudujemy pierwsze scenariusze.
                         </p>
                         <Link
-                          href="/automatyzacja-leadow-crm"
+                          href="/automatyzacja-procesow-biznesowych"
                           className="btn-primary"
                         >
                           Zobacz usługę automatyzacji procesów
