@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -19,7 +19,7 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
 export default function PoleAudytu({
   zdarzenie = "audyt_ze_strony_glownej",
   cel = "/audyt-strony",
-  poczatek = "fluxlab.pl",
+  poczatek = "",
   placeholder = "twojafirma.pl",
   przycisk = "Zrób darmowy audyt",
   opis = "Szybkość, certyfikat, widoczność w Google i u asystentów AI, poczta. Wynik w minutę, bez rejestracji i bez adresu e-mail.",
@@ -33,11 +33,21 @@ export default function PoleAudytu({
 }) {
   const router = useRouter();
   const [domena, setDomena] = useState(poczatek);
+  const pole = useRef<HTMLInputElement>(null);
+
+  // Link z maila do firmy niesie jej domenę (?s=), więc audyt to jedno kliknięcie.
+  useEffect(() => {
+    const s = new URLSearchParams(window.location.search).get("s") ?? "";
+    if (/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(s) && s.length <= 80) setDomena(s);
+  }, []);
 
   function wyslij(e: React.FormEvent) {
     e.preventDefault();
     const czysta = domena.trim();
-    if (!czysta) return;
+    if (!czysta) {
+      pole.current?.focus();
+      return;
+    }
     zglosZdarzenie(zdarzenie);
     const adres = `${cel}?domena=${encodeURIComponent(czysta)}`;
     if (window.location.pathname === cel) window.location.assign(`${adres}#narzedzie`);
@@ -52,6 +62,7 @@ export default function PoleAudytu({
         </label>
         <input
           id="domena-glowna"
+          ref={pole}
           type="text"
           inputMode="url"
           autoCapitalize="none"
