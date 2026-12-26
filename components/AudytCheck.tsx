@@ -987,7 +987,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                         {lista.map((u) => (
                           <div
                             key={u.klucz}
-                            className={`rounded-r-lg border-l-4 bg-gray-50 p-4 dark:bg-gray-900/50 ${MOTYW_WAGI[u.waga].ramka}`}
+                            className={`rounded-r-lg border-l-4 [overflow-wrap:anywhere] bg-gray-50 p-4 dark:bg-gray-900/50 ${MOTYW_WAGI[u.waga].ramka}`}
                           >
                             <div className="flex flex-wrap items-baseline justify-between gap-2">
                               <span
@@ -1670,7 +1670,7 @@ function ZapytaniaKlienta({ z }: { z: DaneZapytan }) {
         ))}
       </dl>
       {z.crm.length > 0 && (
-        <p className="mt-3 rounded-r-lg border-l-4 border-l-emerald-500 bg-emerald-50 p-3 text-sm text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
+        <p className="mt-3 rounded-r-lg border-l-4 [overflow-wrap:anywhere] border-l-emerald-500 bg-emerald-50 p-3 text-sm text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300">
           {crmFormularz.length
             ? `Formularz przekazuje dane do ${crmFormularz.join(", ")}, więc zapytania nie czekają w skrzynce.`
             : `Na stronie działa ${z.crm.map((c) => c.nazwa).join(", ")}, więc zapytania mogą trafiać prosto do CRM.`}

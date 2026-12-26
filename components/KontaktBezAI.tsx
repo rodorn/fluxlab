@@ -104,19 +104,19 @@ export default function KontaktBezAI({
         aria-hidden="true"
         className="hidden"
       />
-      <div className="mt-2 flex gap-2">
+      <div className="mt-2 flex flex-wrap gap-2">
         <input
           id={id}
           value={kontakt}
           onChange={(e) => setKontakt(e.target.value)}
           maxLength={200}
           placeholder="E-mail albo telefon"
-          className="min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-3 py-2 text-base outline-none focus:border-accent sm:text-sm dark:border-white/15 dark:bg-white/[0.04]"
+          className="min-w-[11.5rem] flex-1 rounded-lg border border-gray-300 bg-white px-3 py-2 text-base outline-none focus:border-accent sm:text-sm dark:border-white/15 dark:bg-white/[0.04]"
         />
         <button
           type="submit"
           disabled={stan === "wysylka"}
-          className="btn-primary px-4 py-2 text-sm disabled:opacity-60"
+          className="btn-primary flex-auto px-4 py-2 text-sm disabled:opacity-60 sm:flex-none"
         >
           {stan === "wysylka" ? "Wysyłam…" : "Wyślij"}
         </button>
