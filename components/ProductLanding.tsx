@@ -191,7 +191,8 @@ export default function ProductLanding(p: ProductLandingProps) {
   // Strona z płatnością online: Kup w nagłówku, w pierwszym ekranie, po FAQ i na końcu.
   const poziomyKup = p.pricing.filter((t) => t.kup && OFERTA[t.kup]);
   const kupId = poziomyKup[0]?.kup;
-  const kupNetto = poziomyKup.length ? Math.min(...poziomyKup.map((t) => OFERTA[t.kup!].netto)) : 0;
+  // Cena głównej oferty (pierwszy poziom), nie najtańszego dodatku.
+  const kupNetto = kupId ? OFERTA[kupId].netto : 0;
   const kupWiele = poziomyKup.length > 1;
   const kupEtykieta = kupId
     ? kupWiele
@@ -397,7 +398,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           )}
 
           {kupId && poziomyKup[0].features.length > 0 && (
-            <section aria-labelledby="co-zyskujesz" className="mx-auto mt-16 max-w-4xl">
+            <section aria-labelledby="co-zyskujesz" className="max-md:hidden mx-auto mt-16 max-w-4xl">
               <h2 id="co-zyskujesz" className="h2-sekcji text-center">
                 Co zyskujesz
               </h2>
