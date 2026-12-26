@@ -12,6 +12,14 @@ function produktArtykulu(sciezka: string, pasek: boolean) {
   const artykul = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka)?.[1] ?? "";
   if (pasek && PASEK_USLUGA[artykul]) return PASEK_USLUGA[artykul];
   const id = (pasek && PASEK_PRODUKT[artykul]) || ARTYKUL_PRODUKT[artykul] || "";
+  // Tylko pasek (render w przeglądarce): najpierw darmowe sprawdzenie arkusza, potem cena.
+  if (pasek && id === "faktury-z-excela")
+    return {
+      id,
+      nazwa: "Sprawdź za darmo, czy Twój Excel jest gotowy na KSeF",
+      cena: "wystawianie faktur 49 zł netto mies.",
+      strona: "/faktury-z-excela-do-ksef#narzedzie",
+    };
   const o = OFERTA[id];
   return o ? { id, nazwa: o.nazwa, cena: cena(o.netto, o.miesiecznie), strona: o.strona } : null;
 }

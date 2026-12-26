@@ -24,6 +24,7 @@ export default function Page() {
       h1="Faktury z Excela wystawiane prosto w KSeF"
       lead="Prowadzisz sprzedaż w arkuszu i nie chcesz kupować programu do fakturowania tylko dlatego, że KSeF jest obowiązkowy. Wgrywasz plik z pozycjami, my budujemy z niego faktury FA(3), wystawiamy je w KSeF Twoim tokenem i odsyłamy na maila zestawienie z numerami KSeF."
       tool={<SprawdzArkuszKsef />}
+      typ="usluga"
       narzedzieWyzej
       bezNazwyNarzedzia
       ctaLabel="Sprawdź swój arkusz za darmo"
