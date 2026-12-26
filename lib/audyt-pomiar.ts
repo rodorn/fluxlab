@@ -12,6 +12,7 @@
  * to, co widać z serwera, i to nazywamy po imieniu.
  */
 
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { pobierzPrzezZyte } from "./zyte";
 import dns from "dns/promises";
 import tls from "tls";
@@ -260,7 +261,7 @@ async function pobierz(
   const budzik = setTimeout(() => przerwij.abort(), limitMs);
   const start = Date.now();
   try {
-    const odp = await fetch(adres, {
+    const odp = await fetchPubliczny(adres, {
       method: metoda,
       redirect: "follow",
       signal: przerwij.signal,
@@ -471,7 +472,7 @@ async function pobierzBajty(
   const przerwij = new AbortController();
   const budzik = setTimeout(() => przerwij.abort(), CZAS_ZASOBU_MS);
   try {
-    const odp = await fetch(adres, {
+    const odp = await fetchPubliczny(adres, {
       redirect: "follow",
       signal: przerwij.signal,
       headers: {

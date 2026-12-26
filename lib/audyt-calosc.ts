@@ -11,6 +11,7 @@
  * pomiar darmowego audytu. Nie powielamy go tu, tylko wołamy.
  */
 
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { pobierzPrzezZyte } from "./zyte";
 import { czystaDomena, zmierz } from "./audyt-pomiar";
 import { ocenStrone, zZnaleziska, type Ustalenie } from "./audyt-ocena";
@@ -165,7 +166,7 @@ async function pobierzWprost(
   let url = adres;
   try {
     for (let krok = 0; krok < 8; krok++) {
-      const odp = await fetch(url, {
+      const odp = await fetchPubliczny(url, {
         redirect: "manual",
         signal: sygnal,
         headers: { "user-agent": UA, "accept-encoding": "gzip, deflate, br" },
@@ -366,7 +367,7 @@ async function adresyZMapy(
 ): Promise<{ adresy: string[]; razem: number; robots: string } | null> {
   let robots = "";
   try {
-    const o = await fetch(`${baza}/robots.txt`, {
+    const o = await fetchPubliczny(`${baza}/robots.txt`, {
       headers: { "user-agent": UA },
       signal: AbortSignal.timeout(CZAS_LINKU_MS),
     });
@@ -389,7 +390,7 @@ async function adresyZMapy(
       odwiedzone.add(adres);
       let xml = "";
       try {
-        const o = await fetch(adres, {
+        const o = await fetchPubliczny(adres, {
           headers: { "user-agent": UA },
           signal: AbortSignal.timeout(CZAS_STRONY_MS),
         });
@@ -549,7 +550,7 @@ export async function zbadajCalosc(
     const arkusz = (adres: string) => {
       let w = arkuszePamiec.get(adres);
       if (!w) {
-        w = fetch(adres, {
+        w = fetchPubliczny(adres, {
           headers: { "user-agent": UA },
           signal: AbortSignal.timeout(CZAS_LINKU_MS),
         })

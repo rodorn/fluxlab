@@ -1,3 +1,4 @@
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -88,7 +89,7 @@ function znajdzRachunki(tekst: string): string[] {
 
 async function pobierz(url: string): Promise<string | null> {
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       headers: UA,
       redirect: "follow",
       signal: AbortSignal.timeout(10000),

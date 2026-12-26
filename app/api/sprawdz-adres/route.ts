@@ -1,3 +1,4 @@
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -60,7 +61,7 @@ async function pobierz(adres: string): Promise<Wariant> {
     blad: null,
   };
   try {
-    const r = await fetch(adres, {
+    const r = await fetchPubliczny(adres, {
       headers: UA,
       redirect: "manual",
       signal: AbortSignal.timeout(12000),

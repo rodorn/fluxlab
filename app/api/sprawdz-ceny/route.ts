@@ -1,3 +1,4 @@
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -107,7 +108,7 @@ function naLiczbe(wartosc: unknown): number {
 
 async function pobierz(url: string, ms: number): Promise<string | null> {
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       headers: UA,
       signal: AbortSignal.timeout(ms),
       redirect: "follow",
@@ -342,7 +343,7 @@ async function ustalBaze(domena: string): Promise<string | null> {
     // HEAD, a nie GET. Strona glowna sklepu wazy nawet ponad megabajt, a tu
     // chodzi wylacznie o to, ktory wariant adresu w ogole odpowiada.
     try {
-      const r = await fetch(`${baza}/`, {
+      const r = await fetchPubliczny(`${baza}/`, {
         method: "HEAD",
         headers: UA,
         redirect: "follow",

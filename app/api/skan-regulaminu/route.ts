@@ -1,3 +1,4 @@
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { lookup } from "node:dns/promises";
 import { isIP } from "node:net";
 import { czystaDomena } from "@/lib/audyt-pomiar";
@@ -70,7 +71,7 @@ async function pobierz(url: string) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 9000);
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       signal: ctrl.signal,
       redirect: "follow",
       headers: {

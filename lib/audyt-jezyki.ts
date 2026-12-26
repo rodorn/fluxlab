@@ -10,6 +10,7 @@
  * strony i płatny audyt całej strony.
  */
 
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { odmien } from "./odmiana";
 
 export type KodJezyka =
@@ -499,7 +500,7 @@ export async function pobierzHtml(
   ms = 12000,
 ): Promise<string | null> {
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       headers: UA,
       signal: AbortSignal.timeout(ms),
       redirect: "follow",

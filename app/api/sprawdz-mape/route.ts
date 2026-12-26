@@ -1,3 +1,4 @@
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -24,7 +25,7 @@ function czystaDomena(raw: string): string {
 
 async function tekst(url: string, limit = 800_000): Promise<string | null> {
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       headers: UA,
       signal: AbortSignal.timeout(12000),
     });
@@ -38,7 +39,7 @@ async function tekst(url: string, limit = 800_000): Promise<string | null> {
 
 async function kodOdpowiedzi(url: string): Promise<number | null> {
   try {
-    const r = await fetch(url, {
+    const r = await fetchPubliczny(url, {
       headers: UA,
       redirect: "follow",
       signal: AbortSignal.timeout(12000),

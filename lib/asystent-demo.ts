@@ -3,10 +3,10 @@ import { unstable_cache } from "next/cache";
 import { tekstStrony } from "@/lib/audyt-jezyki";
 import {
   BladAdresu,
+  fetchPrzypiety,
   pobierzStrone,
   sprawdzAdres,
 } from "@/lib/bezpieczny-fetch";
-import { fetchPrzypiety } from "@/lib/fetch-przypiety";
 import { dane } from "@/lib/fl-dane";
 import { openaiJson } from "@/lib/openai-json";
 
@@ -46,6 +46,11 @@ export async function limitDobowy(
   return null;
 }
 
+const tylkoZwyklePorty: typeof fetchPrzypiety = (url, init) =>
+  url.port
+    ? Promise.reject(new BladAdresu("Ten adres jest niedostępny."))
+    : fetchPrzypiety(url, init);
+
 const bezWww = (h: string) => h.replace(/^www\./, "");
 
 function podstrony(html: string, baza: URL): string[] {
@@ -74,9 +79,9 @@ function podstrony(html: string, baza: URL): string[] {
 }
 
 async function zbierz(adres: string) {
-  const { url, html } = await pobierzStrone(adres, fetchPrzypiety);
+  const { url, html } = await pobierzStrone(adres, tylkoZwyklePorty);
   const reszta = await Promise.allSettled(
-    podstrony(html, url).map((a) => pobierzStrone(a, fetchPrzypiety)),
+    podstrony(html, url).map((a) => pobierzStrone(a, tylkoZwyklePorty)),
   );
   const strony = [
     { sciezka: url.pathname, tekst: tekstStrony(html).slice(0, NA_STRONE) },

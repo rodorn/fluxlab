@@ -13,6 +13,7 @@
  *  - "domena": raz na domenę (nagłówki, pliki na serwerze, DNS).
  */
 
+import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import dns from "dns/promises";
 
 import { odmien } from "./odmiana";
@@ -754,7 +755,7 @@ export async function zapytaj(
   } = {},
 ): Promise<Odp | null> {
   try {
-    const odp = await fetch(adres, {
+    const odp = await fetchPubliczny(adres, {
       method: opcje.metoda ?? "GET",
       redirect: opcje.przekierowania === false ? "manual" : "follow",
       signal: AbortSignal.timeout(CZAS_MS),
@@ -1572,7 +1573,7 @@ async function seoDomeny(k: KontekstDomeny): Promise<Znalezisko[]> {
             // Drugie podejście, bo pojedynczy zerwany transfer to jeszcze nie
             // dowód, że obrazka nie ma.
             const pobierzObraz = () =>
-              fetch(new URL(og, k.baza), {
+              fetchPubliczny(new URL(og, k.baza), {
                 headers: { "user-agent": UA },
                 signal: AbortSignal.timeout(10_000),
               });
