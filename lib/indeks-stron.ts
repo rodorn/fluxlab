@@ -1819,8 +1819,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala",
-    "tytul": "Faktura, gdy KSeF nie działa: offline24 i awaria",
-    "opis": "Gdy KSeF nie działa, fakturę wystawia się offline i dosyła następnego dnia roboczego albo w 7 dni roboczych po awarii. Poza KSeF idzie z dwoma kodami QR."
+    "tytul": "Czy KSeF działa teraz? Stan na żywo i awaria KSeF",
+    "opis": "Czy KSeF działa teraz? Stan na żywo z Latarni Ministerstwa Finansów i naszego pomiaru. Gdy KSeF nie działa: jak wystawić fakturę i do kiedy ją dosłać."
   },
   {
     "url": "/strefa-wiedzy/faktura-zaliczkowa-ksef",

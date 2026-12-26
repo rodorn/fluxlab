@@ -10,14 +10,13 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Gdy KSeF nie działa, fakturę wystawia się offline i dosyła następnego dnia roboczego albo w 7 dni roboczych po awarii. Poza KSeF idzie z dwoma kodami QR.";
+  "Czy KSeF działa teraz? Stan na żywo z Latarni Ministerstwa Finansów i naszego pomiaru. Gdy KSeF nie działa: jak wystawić fakturę i do kiedy ją dosłać.";
 
 export const metadata: Metadata = {
-  title: "Faktura, gdy KSeF nie działa: offline24 i awaria | Fluxlab",
-  description:
-    "Gdy KSeF nie działa, fakturę wystawia się offline i dosyła następnego dnia roboczego albo w 7 dni roboczych po awarii. Poza KSeF idzie z dwoma kodami QR.",
+  title: "Czy KSeF działa teraz? Stan na żywo i awaria KSeF | Fluxlab",
+  description: OPIS,
   openGraph: {
-    title: "Faktura, gdy KSeF nie działa: offline24 i awaria | Fluxlab",
+    title: "Czy KSeF działa teraz? Stan na żywo i awaria KSeF",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

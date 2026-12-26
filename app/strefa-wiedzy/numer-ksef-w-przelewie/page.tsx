@@ -115,7 +115,11 @@ export default function NumerKsefWPrzelewieArticle() {
               <h2 className="mb-4 h2-sekcji">Kiedy numeru nie podajesz</h2>
               <p className={akapit}>
                 Gdy faktura wystawiona offline nie trafiła do KSeF z powodu
-                ogłoszonej awarii systemu. Obowiązek nie obejmuje też płatności
+                ogłoszonej{" "}
+                <Link href="/strefa-wiedzy/faktura-gdy-ksef-nie-dziala" className={link}>
+                  awarii KSeF
+                </Link>
+                . Obowiązek nie obejmuje też płatności
                 dla konsumenta ani dla kontrahenta, który nie jest{" "}
                 <Link href="/strefa-wiedzy/biala-lista-vat-nowe-api" className={link}>
                   czynnym podatnikiem VAT

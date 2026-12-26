@@ -88,7 +88,16 @@ export default function OznaczeniaJpkKsefArticle() {
                   Numer KSeF: faktura ma już numer, także wystawiona w trybie
                   offline24, niedostępności lub awarii.
                 </li>
-                <li>OFF: faktura z trybu awarii, która numeru jeszcze nie ma.</li>
+                <li>
+                  OFF: faktura z trybu{" "}
+                  <Link
+                    href="/strefa-wiedzy/faktura-gdy-ksef-nie-dziala"
+                    className="text-accent hover:underline"
+                  >
+                    awarii KSeF
+                  </Link>
+                  , która numeru jeszcze nie ma.
+                </li>
                 <li>
                   BFK: faktura wystawiona poza KSeF, papierowa lub
                   elektroniczna.

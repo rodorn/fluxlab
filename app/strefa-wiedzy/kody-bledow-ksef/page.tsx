@@ -93,7 +93,11 @@ export default function Page() {
                 , stan z grudnia 2026. Wskazówki „co zrobić” są nasze.
               </p>
               <p className="mt-3 text-gray-600 dark:text-gray-400">
-                Prawidłowy NIP, ale innej firmy, przechodzi bez błędu, więc
+                Przy kodach 500 i 550 sprawdź najpierw,{" "}
+                <Link href="/strefa-wiedzy/faktura-gdy-ksef-nie-dziala" className="text-accent hover:underline">
+                  czy KSeF działa
+                </Link>
+                . Prawidłowy NIP, ale innej firmy, przechodzi bez błędu, więc
                 sprawdź go przed wysłaniem. Faktura przyjęta, ale z błędem? Zobacz{" "}
                 <Link href="/strefa-wiedzy/blad-w-fakturze-ksef" className="text-accent hover:underline">
                   jak ją skorygować
