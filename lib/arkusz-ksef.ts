@@ -16,7 +16,7 @@ export type WynikArkusza = {
   pominiete: string[];
 };
 
-type Komorka = string | number | null;
+type Komorka = string | number | Date | null;
 
 const MAX_FAKTUR = 200;
 const KOLUMNY = {
@@ -27,7 +27,7 @@ const KOLUMNY = {
   ulica: ["ulica", "adres"],
   miasto: ["kodmiasto", "kodimiasto", "miasto"],
   opis: ["opis", "pozycja", "nazwa"],
-  ilosc: ["ilosc", "ilość"],
+  ilosc: ["ilosc"],
   jm: ["jm", "jednostka"],
   cena: ["cenanetto", "cena"],
   vat: ["vat", "stawkavat"],
@@ -38,24 +38,24 @@ type Pole = keyof typeof KOLUMNY;
 
 const klucz = (s: Komorka) =>
   String(s ?? "")
-    .trim()
     .toLowerCase()
-    .replace(/[^a-ząćęłńóśźż0-9]/g, "");
+    .replace(/ł/g, "l")
+    .normalize("NFKD")
+    .replace(/[^a-z0-9]/g, "");
 const pusta = (v: Komorka | undefined) => v == null || String(v).trim() === "";
 
 function liczba(v: Komorka): number {
   if (typeof v === "number") return v;
-  const t = String(v).replace(/[\s\u00a0]/g, "").replace(",", ".");
-  if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t)) throw new Error("nieczytelna liczba");
+  const t = String(v)
+    .replace(/[\s\u00a0]/g, "")
+    .replace(",", ".");
+  if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t))
+    throw new Error("nieczytelna liczba");
   return Number(t);
 }
 
 function data(v: Komorka): string {
-  // Excel trzyma datę jako liczbę dni od 30.12.1899.
-  if (typeof v === "number" && v > 20000 && v < 80000)
-    return new Date(Date.UTC(1899, 11, 30) + Math.floor(v) * 864e5)
-      .toISOString()
-      .slice(0, 10);
+  if (v instanceof Date) return v.toISOString().slice(0, 10);
   const t = String(v).trim();
   const a = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(t);
   const b = /^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/.exec(t);
@@ -71,19 +71,13 @@ function data(v: Komorka): string {
 }
 
 function vat(v: Komorka): string {
-  const ulamek = typeof v === "number" && v > 0 && v < 1 ? v * 100 : null;
-  const t = String(ulamek === null ? v : Math.round(ulamek))
-    .trim()
-    .toLowerCase()
-    .replace("%", "")
-    .replace(".0", "");
+  // Komórka w formacie procentowym: Excel trzyma 23% jako 0,23.
+  const x =
+    typeof v === "number" && v > 0 && v < 1 ? Math.round(v * 1e8) / 1e6 : v;
+  const t = String(x).trim().toLowerCase().replace("%", "").replace(".0", "");
   const s = { np: "np i", "zw.": "zw" }[t] ?? t;
   if (!["23", "8", "5", "0", "zw", "np i", "np ii", "oo"].includes(s))
     throw new Error(`stawka VAT „${v}” (dozwolone: 23, 8, 5, 0, zw, np, oo)`);
-  if (ulamek !== null)
-    throw new Error(
-      `stawka VAT zapisana jako procent Excela (wpisz samo ${s}, bez formatu procentowego)`,
-    );
   return s;
 }
 
@@ -184,6 +178,27 @@ async function xlsx(buf: ArrayBuffer): Promise<Komorka[][]> {
           .join(""),
       )
     : [];
+  // Data w Excelu to liczba dni od 30.12.1899 z formatem daty w stylach.
+  const style = await plik("xl/styles.xml");
+  const formaty = new Map(
+    style
+      ? tagi(style, "numFmt").map((f) => [
+          f.getAttribute("numFmtId"),
+          f.getAttribute("formatCode") ?? "",
+        ])
+      : [],
+  );
+  const xfs = style && tagi(style, "cellXfs")[0];
+  const daty = xfs
+    ? tagi(xfs, "xf").map((x) => {
+        const id = x.getAttribute("numFmtId");
+        const n = Number(id);
+        const kod = (formaty.get(id) ?? "")
+          .replace(/"[^"]*"|\[[^\]]*\]|\\./g, "")
+          .toLowerCase();
+        return (n >= 14 && n <= 22) || /[dy]/.test(kod);
+      })
+    : [];
   const wiersze: Komorka[][] = [];
   for (const r of tagi(arkusz, "row")) {
     const w: Komorka[] = [];
@@ -206,7 +221,11 @@ async function xlsx(buf: ArrayBuffer): Promise<Komorka[][]> {
               ? (wspolne[Number(v)] ?? "")
               : t === "str" || t === "b" || t === "e" || t === "d"
                 ? v
-                : Number(v);
+                : daty[Number(c.getAttribute("s") ?? 0)]
+                  ? new Date(
+                      Date.UTC(1899, 11, 30) + Math.floor(Number(v)) * 864e5,
+                    )
+                  : Number(v);
     }
     wiersze[Number(r.getAttribute("r") ?? wiersze.length + 1) - 1] = w;
   }
@@ -226,7 +245,8 @@ export async function wczytajArkusz(plik: File): Promise<Komorka[][]> {
 }
 
 export function sprawdzArkusz(wiersze: Komorka[][]): WynikArkusza {
-  if (!wiersze.length) return { faktury: [], bledy: ["Plik jest pusty."], pominiete: [] };
+  if (!wiersze.length)
+    return { faktury: [], bledy: ["Plik jest pusty."], pominiete: [] };
   const naglowek = wiersze[0].map(klucz);
   const idx = {} as Partial<Record<Pole, number>>;
   for (const p of Object.keys(KOLUMNY) as Pole[]) {
@@ -245,10 +265,14 @@ export function sprawdzArkusz(wiersze: Komorka[][]): WynikArkusza {
     .filter((p) => idx[p] === undefined)
     .map((p) => `Brak kolumny „${NAZWY[p]}” w pierwszym wierszu.`);
   const uzyte = new Set(Object.values(idx));
-  const pominiete = wiersze[0].flatMap((h, i) =>
-    !uzyte.has(i) && !pusta(h) && wiersze.slice(1).some((w) => !pusta(w[i]))
-      ? [String(h).trim()]
-      : [],
+  const szerokosc = Math.max(...wiersze.map((w) => w.length));
+  const pominiete = Array.from({ length: szerokosc }, (_, i) => i).flatMap(
+    (i) => {
+      const h = wiersze[0][i] ?? null;
+      return !uzyte.has(i) && wiersze.slice(1).some((w) => !pusta(w[i]))
+        ? [pusta(h) ? `kolumna ${i + 1} bez nagłówka` : String(h).trim()]
+        : [];
+    },
   );
   if (bledy.length) return { faktury: [], bledy, pominiete };
 
