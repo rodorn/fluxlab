@@ -117,7 +117,7 @@ export default function SprawdzArkuszKsef() {
           onClick={() => zglosZdarzenie("arkusz_ksef_wzor")}
           className="font-semibold text-accent underline underline-offset-2"
         >
-          Pobierz wzór arkusza
+          Pobierz szablon Excel
         </a>
       </p>
 
