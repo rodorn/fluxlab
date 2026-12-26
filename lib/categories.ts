@@ -647,7 +647,7 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/crm-dla-posrednika-kredytowego-jedna-sprawa",
         title: "CRM dla pośrednika kredytowego",
         description:
-          "CRM dla pośrednika kredytowego: jak wygląda jedna sprawa hipoteczna od formularza po prowizję. Przykład z 25 sprawami i 168 tys. zł prowizji.",
+          "CRM dla pośrednika kredytowego: jedna sprawa hipoteczna od formularza, przez dokumenty i wnioski do trzech banków, po umowę i prowizję. Film i opis.",
       },
       {
         href: "/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer",

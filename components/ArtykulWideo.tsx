@@ -20,6 +20,8 @@ export type ArtykulWideoDane = {
   youtubeId?: string;
   dlugosc?: number;
   opublikowano: string;
+  /** Data filmu, gdy podmieniliśmy go później niż tekst. */
+  filmOpublikowano?: string;
   kategoria?: { nazwa: string; slug: string };
   sekcje: {
     h2: string;
@@ -359,7 +361,7 @@ export default function ArtykulWideo({
                     name: d.h1,
                     description: d.opis,
                     thumbnailUrl: `https://i.ytimg.com/vi/${d.youtubeId}/hqdefault.jpg`,
-                    uploadDate: d.opublikowano,
+                    uploadDate: d.filmOpublikowano ?? d.opublikowano,
                     duration: `PT${Math.floor(d.dlugosc / 60)}M${d.dlugosc % 60}S`,
                     embedUrl: `https://www.youtube-nocookie.com/embed/${d.youtubeId}`,
                     contentUrl: film,

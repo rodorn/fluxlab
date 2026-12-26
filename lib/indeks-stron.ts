@@ -2125,7 +2125,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/strefa-wiedzy/crm-dla-posrednika-kredytowego-jedna-sprawa",
     "tytul": "CRM dla pośrednika kredytowego: jedna sprawa",
-    "opis": "CRM dla pośrednika kredytowego: jak wygląda jedna sprawa hipoteczna od formularza po prowizję. Przykład z 25 sprawami i 168 tys. zł prowizji."
+    "opis": "CRM dla pośrednika kredytowego: jedna sprawa hipoteczna od formularza, przez dokumenty i wnioski do trzech banków, po umowę i prowizję. Film i opis."
   },
   {
     "url": "/strefa-wiedzy/n8n-zapier-czy-wlasny-serwer",

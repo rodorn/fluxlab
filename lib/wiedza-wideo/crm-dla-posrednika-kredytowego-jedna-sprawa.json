@@ -3,108 +3,90 @@
   "tytulStrony": "CRM dla pośrednika kredytowego: jedna sprawa",
   "h1": "CRM dla pośrednika kredytowego: jedna sprawa od formularza do prowizji",
   "tytulKrotki": "CRM dla pośrednika kredytowego",
-  "opis": "CRM dla pośrednika kredytowego: jak wygląda jedna sprawa hipoteczna od formularza po prowizję. Przykład z 25 sprawami i 168 tys. zł prowizji.",
-  "lead": "Prowadzisz biuro pośrednika kredytowego i zapytania masz w telefonie, mailu i na kartce? Zobaczysz, jak jedna sprawa przechodzi przez biuro, które ma wszystko w jednym miejscu: od formularza, przez zdolność i dokumenty, po prowizję.",
-  "youtubeId": "Mo8oKvKPpGI",
-  "dlugosc": 158,
+  "opis": "CRM dla pośrednika kredytowego: jedna sprawa hipoteczna od formularza, przez dokumenty i wnioski do trzech banków, po umowę i prowizję. Film i opis.",
+  "lead": "Klient pyta o hipotekę w piątek wieczorem, a Ty widzisz to w poniedziałek. Zobacz jedną sprawę w biurze, które ma wszystko w jednym miejscu: od formularza, przez zdolność i dokumenty, po prowizję.",
+  "youtubeId": "JFhSiYB8fYA",
+  "dlugosc": 112,
   "opublikowano": "2026-11-08T01:08:10-08:00",
+  "filmOpublikowano": "2026-12-26T00:40:07-08:00",
   "sekcje": [
     {
-      "h2": "Jak prowadzić sprawy kredytowe, gdy zapytania leżą w telefonie, mailu i na kartce",
+      "h2": "Klient czeka od piątku: dlaczego sprawy kredytowe przepadają",
       "od": 0,
       "akapity": [
-        "W biurze pośrednika kredytowego sprawa często przepada z prostego powodu: klient za długo czekał na odpowiedź. Jedno zapytanie leży w telefonie, drugie w mailu, trzecie zapisane jest na kartce.",
-        "Od formularza do decyzji banku mijają tygodnie, kilkanaście dokumentów i kilka banków. Klient, który czeka za długo, pisze do kolejnego pośrednika.",
-        "Program dla doradcy kredytowego ma więc jedno zadanie: trzymać całą sprawę w jednym miejscu, od pierwszej wiadomości do prowizji. Poniżej zobaczysz, jak wygląda jedna sprawa hipoteczna w takim CRM-ie, krok po kroku.",
-        "Jeśli ten opis brzmi znajomo, problem nie leży w ilości pracy, tylko w tym, że informacje są rozrzucone. Doradca szuka numeru telefonu w jednym miejscu, dokumentu w drugim, a terminu w głowie. Każda taka przerwa wydłuża czas, w którym klient czeka.",
-        "Dobrze zaprojektowany CRM nie zastępuje doradcy. Zbiera sprawy w jednym widoku, podpowiada kolejny krok i pilnuje terminów, a decyzje zostawia Tobie."
+        "Klient pyta o hipotekę w piątek wieczorem. Ty widzisz to w poniedziałek, a on w sobotę umówił się już z kimś innym.",
+        "Film pokazuje jedną sprawę kredytową na prawdziwych ekranach, od formularza do prowizji."
       ]
     },
     {
-      "h2": "Gdzie zbierać zapytania od klientów z formularza, Messengera, WhatsAppa i SMS",
-      "od": 25,
+      "h2": "Zapytanie z formularza od razu staje się sprawą",
+      "od": 14,
       "akapity": [
-        "Klientka wysyła wieczorem formularz: hipoteka na 540 tys. zł, mieszkanie w Lublinie. Sprawa od razu pojawia się na tablicy, z kwotą i celem kredytu.",
-        "Tak samo trafiają do niej wiadomości z Messengera, WhatsAppa, maile i SMS-y. Nie przepisujesz niczego z telefonu do arkusza.",
-        "Rano otwierasz listę „Teraz”. Pokazuje, kto czeka najdłużej, a kolor oznacza sprawy najpilniejsze. Przy nowej sprawie system podpowiada pierwszy krok: odpowiedzieć i umówić rozmowę.",
-        "Sprawa ma etapy: analiza, dokumenty, wnioski w bankach, decyzja, uruchomienie. Widzisz, co utknęło i u kogo.",
-        "Zbieranie wszystkich kanałów w jednym miejscu ma praktyczny skutek: nikt w biurze nie pyta, gdzie jest wiadomość od klienta. Każda trafia do sprawy, a sprawa ma kwotę, cel i etap.",
-        "Lista „Teraz” porządkuje dzień. Zamiast przeglądać skrzynkę, telefon i notatki, zaczynasz od spraw, które czekają najdłużej."
-      ],
-      "lista": [
-        "tablica ze sprawami, kwotą i celem",
-        "lista „Teraz” z kolejnością według czasu oczekiwania",
-        "kolor przy sprawach najpilniejszych",
-        "podpowiedź pierwszego kroku"
+        "Adam szuka kredytu hipotecznego na 420 tys. zł. Wysyła formularz na stronie biura i jego sprawa od razu jest w programie, bez przepisywania.",
+        "Formularz na stronie trzeba najpierw połączyć z programem."
       ]
     },
     {
-      "h2": "Jak szybko odpowiadać klientowi i nie tracić informacji z rozmowy",
-      "od": 51,
+      "h2": "Lista „Teraz”: kto czeka najdłużej",
+      "od": 24,
       "akapity": [
-        "Odpowiedź powstaje z szablonów biura. Doradca czyta tekst, poprawia go i zatwierdza. Do klienta wychodzi tylko zatwierdzona wiadomość.",
-        "Dzięki temu nowe zapytanie dostaje odpowiedź w kilka minut, a Ty nie piszesz każdej wiadomości od zera.",
-        "Rozmowa z klientem trafia do karty sprawy razem z nagraniem i zapisem treści, jeśli biuro włączyło nagrywanie. Dochód, wkład własny i termin dokumentów wpisujesz raz, w tej samej karcie.",
-        "Szablony biura sprawiają, że odpowiedzi są spójne, a Ty zachowujesz kontrolę nad tym, co widzi klient. Ostatnie słowo należy do doradcy.",
-        "Po spotkaniu lub telefonie nie szukasz notatek: dochód, wkład własny i termin dokumentów są w karcie sprawy."
+        "Rano otwierasz listę „Teraz”. Na górze jest ten, kto czeka najdłużej. Listę włączamy my przy wdrożeniu.",
+        "W karcie sprawy pasek „Co dalej” podpowiada następny krok: klient czeka, odpisz."
       ]
     },
     {
-      "h2": "Jak sprawdzić zdolność kredytową klienta już pierwszego dnia",
-      "od": 74,
+      "h2": "Odpowiedź z szablonu, wysłana z Twojej skrzynki",
+      "od": 35,
       "akapity": [
-        "CRM liczy zdolność od razu, gdy w karcie są dane. Pierwszego dnia wiesz, czy 540 tys. zł jest realne. Zestawienie dla klientki powstaje jednym kliknięciem.",
-        "Program liczy maksymalną ratę i kwotę kredytu z dochodu, zobowiązań i kosztów utrzymania. Uwzględnia wskaźnik DSTI i bufor na wzrost stóp. Pokazuje też, czy wnioskowana kwota się mieści.",
-        "To jest szacunek orientacyjny, bez BIK i scoringu banku. Decyzję podejmuje bank. Oferty CRM porównuje tylko na podstawie bazy warunków banków, którą prowadzisz Ty.",
-        "Wczesna wiedza o zdolności oszczędza czas obu stron. Jeśli kwota z formularza się nie mieści, rozmawiasz o tym pierwszego dnia, a nie po zebraniu wszystkich dokumentów.",
-        "Pamiętaj, że wynik służy do rozmowy z klientem i planowania. Ostateczną ocenę zdolności robi bank."
+        "Wybierasz gotowy szablon, dopisujesz jedno zdanie od siebie i wysyłasz ze swojej skrzynki podłączonej do programu.",
+        "Piszesz Ty, program pilnuje kolejki."
       ]
     },
     {
-      "h2": "Jak pilnować dokumentów i wniosków do kilku banków w jednej sprawie",
-      "od": 84,
+      "h2": "Zdolność kredytowa i lista dokumentów",
+      "od": 45,
       "akapity": [
-        "Lista dokumentów do hipoteki jest gotowa od razu. Jeden SMS prosi klienta o resztę dokumentów, a każdy dosłany dokument odhacza się na liście. CRM pokazuje, czego jeszcze brakuje.",
-        "Wnioski do kilku banków prowadzisz w jednej sprawie. Dla każdego widzisz: gdzie wniosek poszedł, kiedy i z jaką odpowiedzią.",
-        "Przypomnienia pilnują terminów, więc nie trzymasz ich w głowie ani na kartce.",
-        "Takie prowadzenie dokumentów zmienia rozmowę z klientem. Zamiast pytać, co jeszcze brakuje, wysyłasz jeden SMS, a CRM sam pokazuje, które dokumenty już dotarły.",
-        "Przy kilku bankach w jednej sprawie najłatwiej o pomyłkę w terminach i odpowiedziach. Dlatego każdy wniosek ma w karcie swoje miejsce."
+        "Po rozmowie wpisujesz dochód i program liczy orientacyjną zdolność. Decyzję podejmuje bank, ale już wiesz, o czym rozmawiać.",
+        "Potem wybierasz cel kredytu i dostajesz listę dokumentów. Widać, co już jest, a czego brakuje. Prośba do klienta czeka gotowa, sprawdzasz ją i wysyłasz."
       ]
     },
     {
-      "h2": "Od decyzji banku do prowizji: co dzieje się z umową i historią sprawy",
-      "od": 100,
+      "h2": "Wnioski do trzech banków, umowa i prowizja",
+      "od": 63,
       "akapity": [
-        "Gdy bank wyda decyzję pozytywną, wysyłasz klientce SMS. Umowa jest podpisywana na telefonie.",
-        "Potem sprawa przechodzi do prowizji. Cała historia sprawy zostaje w jednej karcie. Prowizje liczą się same.",
-        "Zgody klienta, rejestr czynności przetwarzania i umowa powierzenia są w systemie. Dane klientów są na serwerze w Unii Europejskiej."
+        "Wnioski do trzech banków są w tej samej sprawie. Widzisz, kto odpowiedział, kto milczy i który bank wybrał klient.",
+        "Umowę z klientem tworzysz z szablonu, a przy prowizji widać, na jakim jest etapie."
       ]
     },
     {
-      "h2": "CRM dla biura z kilkoma doradcami i przejście z Excela",
-      "od": 109,
+      "h2": "Kilka osób w biurze: opiekun sprawy i urlopy",
+      "od": 77,
       "akapity": [
-        "Gdy biuro ma kilku doradców, właściciel widzi, kto ile spraw prowadzi. Ma też grafik zespołu i poranny raport. Widać koszt zapytania z każdej kampanii, więc wiadomo, gdzie dokładać budżet.",
-        "Doradca u klienta ma wszystko w telefonie. Mówi: „Przypomnij jutro o zaświadczeniu o dochodach”, a zadanie pojawia się w sprawie.",
-        "Przejście jest proste. Klientów przenosi się z Excela albo innego CRM-u. Role, kopie zapasowe i integracje działają od pierwszego dnia, a szkolenie odbywa się na Twoich sprawach.",
-        "W biurze pokazanym w filmie dało to 168 tys. zł prognozowanej prowizji z 25 spraw.",
-        "Dla właściciela biura te same dane są podstawą zarządzania. Wie, kto prowadzi ile spraw, i może wyrównać obciążenie zespołu.",
-        "Koszt zapytania z każdej kampanii pokazuje, które źródło klientów się opłaca. Dzięki temu decyzję o budżecie podejmujesz na liczbach."
+        "Każda sprawa ma opiekuna, a grafik pokazuje, kto dziś pracuje. Gdy ktoś idzie na urlop, sprawa czeka na karcie, a nie w jego telefonie."
+      ]
+    },
+    {
+      "h2": "Koszt jednego zapytania i import z Excela",
+      "od": 87,
+      "akapity": [
+        "Wpisujesz, ile kosztowała kampania, i widzisz koszt jednego zapytania. Wiesz, za co płacisz.",
+        "Klientów z Excela wczytujesz z pliku i pracujesz dalej na tych samych sprawach.",
+        "Na początek policz, ilu klientów czeka dziś na Twój telefon. Jeśli odpowiedź zajmuje dłużej niż minutę, przyda Ci się taka lista."
       ]
     }
   ],
   "faq": [
     {
       "q": "Jaki program wybrać dla doradcy kredytowego?",
-      "a": "Taki, który trzyma sprawę w jednym miejscu: zapytanie, rozmowy, dokumenty, wnioski do banków i prowizję. Przy wyborze sprawdź, czy zbiera wiadomości z kilku kanałów i pilnuje terminów."
+      "a": "Taki, który trzyma sprawę w jednym miejscu: zapytanie, dokumenty, wnioski do banków i prowizję. Sprawdź, czy pokazuje, kto czeka najdłużej i co zrobić dalej."
     },
     {
       "q": "Czy CRM sam liczy zdolność kredytową?",
-      "a": "Tak, orientacyjnie. FluxCRM liczy maksymalną ratę i kwotę kredytu z dochodu, zobowiązań i kosztów utrzymania. To szacunek bez BIK i scoringu banku, a decyzję podejmuje bank."
+      "a": "Tak, orientacyjnie. Po wpisaniu dochodu pokazuje szacunek, a decyzję podejmuje bank."
     },
     {
       "q": "Czy CRM wysyła wiadomości do klientów bez wiedzy doradcy?",
-      "a": "Nie. Odpowiedź powstaje z szablonów biura, doradca ją czyta, poprawia i zatwierdza, a do klienta wychodzi tylko zatwierdzona wiadomość."
+      "a": "Nie. Wybierasz szablon, dopisujesz swoje zdanie i sam wysyłasz wiadomość ze swojej skrzynki."
     },
     {
       "q": "Czy dane klientów w CRM są bezpieczne?",
