@@ -95,15 +95,6 @@ export default function ScrapingDanychPage() {
                 albo arkusza. Bez ręcznego kopiowania.
               </p>
               <div data-poza-reklama="" className="animate-fade-up-4 flex flex-wrap items-center gap-4">
-                <TrackedCTA
-                  href="#formularz"
-                  location="hero_scraping"
-                  label="diagnoza"
-                  eventName="cta_click_hero_scraping_audit"
-                  className="btn-primary"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
                 {/* Odnosnik do sprawdzenia stoi obok glownego przycisku, bo
                     pomiar pokazal, ze narzedzia schowane nizej nikt nie
                     naciska. */}
@@ -114,7 +105,15 @@ export default function ScrapingDanychPage() {
                   Sprawdź, czy da się to spiąć
                 </a>
               </div>
-              <FormularzKrotki formId="krotki_scraping" />
+              <FormularzKrotki
+                formId="krotki_scraping"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o wyciągnięcie danych"
+                opisPlaceholder="Skąd i jakie dane?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

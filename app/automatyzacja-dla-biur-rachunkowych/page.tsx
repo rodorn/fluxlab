@@ -5,6 +5,7 @@ import { zLinkami } from "@/lib/zLinkami";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Tabs from "@/components/Tabs";
@@ -129,8 +130,17 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
               Symfonii i enovy. Faktury z KSeF wchodzą tam bez przepisywania.
             </p>
             <div>
-              <Link href="/ksef-2027" className="btn-primary" > Lista kontrolna KSeF 2027 </Link>
+              <Link href="/ksef-2027" className="font-semibold text-accent hover:underline">Lista kontrolna KSeF 2027</Link>
             </div>
+            <FormularzKrotki
+              formId="biura_gora"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Zapytaj o automatyzację biura"
+              opisPlaceholder="Program księgowy i co chcesz usprawnić"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
           </div>
         </section>
 

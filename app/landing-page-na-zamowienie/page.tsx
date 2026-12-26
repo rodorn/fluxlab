@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import KreatorStrony from "@/components/KreatorStrony";
@@ -105,12 +106,20 @@ export default function LandingNaZamowieniePage() {
               stała.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href="#kontakt" className="btn-primary text-center">
-                Zapytaj o termin
-              </a>
               <a href="#kreator" className="btn-secondary text-center">
                 Zobacz podgląd swojej strony
               </a>
+            </div>
+            <div className="max-w-xl">
+              <FormularzKrotki
+                formId="landing_gora"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o termin"
+                opisPlaceholder="Co ma sprzedawać landing page?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
 
@@ -199,7 +208,7 @@ export default function LandingNaZamowieniePage() {
             </p>
           </div>
           <div className="mt-6">
-            <KreatorStrony />
+            <KreatorStrony landing />
           </div>
         </section>
 

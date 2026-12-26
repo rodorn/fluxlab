@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Tabs from "@/components/Tabs";
@@ -125,9 +126,15 @@ export default function AutomatyzacjaDlaAgencjiMarketingowych() {
               Raporty, onboarding i faktury robią się same. Zespół zajmuje
                   się klientem, a nie składaniem slajdów.
             </p>
-            <div>
-              <a href="#formularz" className="btn-primary">Bezpłatna diagnoza</a>
-            </div>
+            <FormularzKrotki
+              formId="agencje_gora"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Bezpłatna diagnoza"
+              opisPlaceholder="Co robicie dziś ręcznie?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
           </div>
         </section>
 

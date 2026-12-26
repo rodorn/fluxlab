@@ -91,14 +91,27 @@ export default function AutomatyzacjaProcesowBiznesowych() {
               same. Mniej błędów, szybsza realizacja.
             </p>
             <div data-poza-reklama="" className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-              <a href="#diagnoza" className="btn-primary">
+              <a href="#diagnoza" className="btn-primary md:hidden">
                 Bezpłatna wycena, od 900 zł netto
               </a>
               <a href="#branza" className="text-sm font-semibold text-accent hover:underline">
                 Sprawdź, co pochłania czas w Twojej branży
               </a>
             </div>
-            <FormularzKrotki formId="krotki_procesy" />
+            <div className="md:hidden">
+              <FormularzKrotki formId="krotki_procesy" />
+            </div>
+            <div className="hidden md:block">
+              <FormularzKrotki
+                formId="krotki_procesy_gora"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Bezpłatna wycena, od 900 zł netto"
+                opisPlaceholder="Jaki proces chcesz usprawnić?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
+            </div>
           </div>
         </section>
 

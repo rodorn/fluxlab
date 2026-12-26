@@ -4300,7 +4300,12 @@ const ROZMIAR_FOTO = "(max-width: 599px) 330px, 740px";
 
 export default function KreatorStrony({
   przyklady,
-}: { przyklady?: Demo[] } = {}) {
+  landing = false,
+}: {
+  przyklady?: Demo[];
+  /** Strona landing page: cena i temat zgłoszenia z tej oferty. */
+  landing?: boolean;
+} = {}) {
   const DEMO = przyklady ?? WZORY;
   const [KOLEJKA] = useState(() => kolejka(DEMO));
   const fp = dopasuj(DEMO[0].k, DEMO[0].n).foto ?? DEMO[0].k;
@@ -4482,7 +4487,9 @@ export default function KreatorStrony({
       imie: "",
       email: maEmail ? kontakt : "",
       company: firma,
-      problemType: "Strona do 5 podstron, 1 050 zł (kreator)",
+      problemType: landing
+        ? "Landing page od 490 zł (kreator)"
+        : "Strona do 5 podstron, 1 050 zł (kreator)",
       problemScale: "nie-wiemy",
       message: `Kreator strony: firma „${firma || "nie podano"}”, branża: ${demo ? "nie wybrano (demo)" : b.etykieta}, kolor ${akcent}, adres ${adresZ(firma)}. Chce taką stronę za 1 050 zł.`,
       contactPref: maEmail ? "email" : "phone",
@@ -4880,7 +4887,9 @@ export default function KreatorStrony({
         className="order-5 mx-auto mt-7 w-full max-w-2xl text-left"
       >
         <p className="text-center text-base font-semibold text-gray-900 dark:text-white">
-          Taka strona, gotowa w 2 dni, za 1 050 zł netto
+          {landing
+            ? "Taki landing page, gotowy w 2 dni, od 490 zł netto"
+            : "Taka strona, gotowa w 2 dni, za 1 050 zł netto"}
         </p>
         <div className="mt-3 flex flex-col gap-2.5 sm:flex-row">
           <label htmlFor="kreator-website" className="sr-only">
