@@ -16,7 +16,13 @@ async function json(url: string) {
   }
 }
 
+/** Dwie próby: pojedyncze zgubione zapytanie to jeszcze nie przerwa. */
 async function odpowiada() {
+  const pierwsza = await proba();
+  return pierwsza.ok ? pierwsza : proba();
+}
+
+async function proba() {
   const od = Date.now();
   try {
     return { ok: (await pobierz(API)).ok, ms: Date.now() - od };

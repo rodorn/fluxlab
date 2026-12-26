@@ -89,8 +89,9 @@ export default function FakturaGdyKsefNieDzialaArticle() {
             <span className="section-label">Strefa wiedzy</span>
             <h1 className="mt-4 h1-artykulu">Czy KSeF działa? Stan na żywo i faktura w czasie awarii</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Wystawiasz ją dalej, w tej samej strukturze FA(3), i dosyłasz do
-              KSeF później. Termin zależy od tego, czyja to przerwa.
+              Gdy KSeF nie działa, fakturę wystawiasz dalej, w tej samej
+              strukturze FA(3), i dosyłasz później. Termin zależy od tego, czyja
+              to przerwa.
             </p>
           </div>
         </section>
@@ -194,7 +195,7 @@ export default function FakturaGdyKsefNieDzialaArticle() {
             {
               "@context": "https://schema.org",
               "@type": "Article",
-              headline: "Faktura, gdy KSeF nie działa",
+              headline: "Czy KSeF działa? Stan na żywo i faktura w czasie awarii",
               description: OPIS,
               datePublished: "2026-10-10",
               dateModified: dataZmiany("/strefa-wiedzy/faktura-gdy-ksef-nie-dziala", "2026-10-10"),

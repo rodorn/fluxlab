@@ -47,6 +47,12 @@ function opis(s: Stan): { kolor: string; tytul: string; co: string } {
       tytul: "Przerwa techniczna KSeF",
       co: "Wystaw fakturę offline i doślij ją najpóźniej następnego dnia roboczego po zakończeniu przerwy.",
     };
+  if (s.status === null && !s.api.ok)
+    return {
+      kolor: "bg-gray-400",
+      tytul: "Nie wiemy",
+      co: "Nie dostaliśmy odpowiedzi ani z KSeF, ani od ministerstwa. Kłopot może być po naszej stronie, spróbujemy ponownie za minutę.",
+    };
   if (!s.api.ok)
     return {
       kolor: "bg-amber-500",
