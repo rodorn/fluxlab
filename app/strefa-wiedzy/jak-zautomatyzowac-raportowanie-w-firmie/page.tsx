@@ -88,7 +88,7 @@ export default function AutomatyzacjaRaportowaniaArticle() {
                     </p>
 
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                      Trzy raporty, które firmy automatyzują najpierw
+                      Trzy przykładowe raporty z ceną
                     </h3>
                     <dl className="mb-3 divide-y divide-gray-200 rounded-2xl border border-gray-200 dark:divide-white/10 dark:border-white/10">
                       {RAPORTY.map(([raport, zrodla, cena]) => (
