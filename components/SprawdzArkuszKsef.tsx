@@ -37,7 +37,7 @@ export default function SprawdzArkuszKsef() {
     setWynik(null);
     setNazwa(przyklad ? "Przykład z naszego wzoru" : plik.name);
     try {
-      const w = sprawdzArkusz(await wczytajArkusz(plik));
+      const w = sprawdzArkusz(await wczytajArkusz(plik), { przyklad });
       setWynik(w);
       if (!przyklad)
         zglosZdarzenie(w.bledy.length ? "arkusz_ksef_bledy" : "arkusz_ksef_ok");

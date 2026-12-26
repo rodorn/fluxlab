@@ -244,7 +244,15 @@ export async function wczytajArkusz(plik: File): Promise<Komorka[][]> {
   }
 }
 
-export function sprawdzArkusz(wiersze: Komorka[][]): WynikArkusza {
+/** Faktury z naszego szablonu. Zostawione w pliku klienta poszłyby naprawdę do KSeF. */
+const zSzablonu = (numer: string, nabywca: string) =>
+  nabywca === "Przykładowa Firma Sp. z o.o." ||
+  (nabywca === "Jan Kowalski" && numer === "FV/2/01/2027");
+
+export function sprawdzArkusz(
+  wiersze: Komorka[][],
+  { przyklad = false }: { przyklad?: boolean } = {},
+): WynikArkusza {
   if (!wiersze.length)
     return { faktury: [], bledy: ["Plik jest pusty."], pominiete: [] };
   const naglowek = wiersze[0].map(klucz);
@@ -295,6 +303,8 @@ export function sprawdzArkusz(wiersze: Komorka[][]): WynikArkusza {
       if (!numer || numer.length > 256) throw new Error("brak numeru faktury");
       const nabywca = tekst("nabywca");
       if (!nabywca) throw new Error("brak nazwy nabywcy");
+      if (!przyklad && zSzablonu(numer, nabywca))
+        throw new Error("to przykładowa faktura z szablonu, usuń ten wiersz");
       const nip = tekst("nip").replace(/\D/g, "");
       if (nip && nip.length !== 10)
         throw new Error(`NIP nabywcy „${tekst("nip")}” (10 cyfr)`);
