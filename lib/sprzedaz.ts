@@ -773,7 +773,7 @@ const OFERTY_POZYCJI: Record<string, string[]> = {
 
 const PYTANIA: Record<string, string> = {
   "/benchmarking-konkurencji": "Jak często raport?",
-  "/strony-www": "Jaki zakres opieki?",
+  "/opieka-nad-strona": "Jaki zakres opieki?",
 };
 
 export type Wariant = { oferta?: string; etykieta: string; cena: string };

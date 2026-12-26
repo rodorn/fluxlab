@@ -3,7 +3,7 @@ import ProductLanding from "@/components/ProductLanding";
 
 const TYTUL = "Opieka nad stroną internetową, cena od 300 zł | Fluxlab";
 const OPIS =
-  "Opieka nad stroną firmową: poprawki, monitoring, codzienna kopia i aktualizacje WordPressa. 300, 600 albo 1 280 zł netto miesięcznie, bez umowy na czas określony.";
+  "Opieka nad stroną firmową: poprawki, monitoring, codzienna kopia i aktualizacje WordPressa. 300, 600 albo 1 280 zł netto miesięcznie.";
 
 const KOPIA = "WordPress: kopia raz dziennie";
 const AKTUALIZACJE = "WordPress: aktualizacje raz w miesiącu";
