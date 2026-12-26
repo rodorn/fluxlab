@@ -289,6 +289,9 @@ export default function ListaKsef2027({
                   <p className="font-semibold text-gray-900 dark:text-white">
                     Te braki zamkniemy za Ciebie
                   </p>
+                  <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
+                    Ceny netto.
+                  </p>
                   <ul className="mt-3 grid gap-3">
                     {uslugi.map((u) => (
                       <li key={u.href}>
@@ -301,7 +304,7 @@ export default function ListaKsef2027({
                             {u.nazwa}
                           </span>
                           <span className="font-semibold text-accent">
-                            {u.cena} →
+                            {u.cena}
                           </span>
                           <span className="basis-full text-sm text-gray-600 dark:text-gray-400">
                             {u.opis}
