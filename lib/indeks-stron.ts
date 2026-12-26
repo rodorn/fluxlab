@@ -1314,8 +1314,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/faktury-z-excela-do-ksef",
-    "tytul": "Faktury z Excela do KSeF, 49 zł/mies.",
-    "opis": "Wgrywasz arkusz z pozycjami, a my wystawiamy faktury FA(3) w KSeF i odsyłamy zestawienie z numerami KSeF na maila."
+    "tytul": "Wyślij faktury z Excela do KSeF, 14 dni za darmo",
+    "opis": "Import faktur z Excela lub CSV do KSeF bez programu do faktur. Wgrywasz arkusz, dostajesz numery KSeF na maila. 14 dni za darmo, potem 49 zł netto/mies."
   },
   {
     "url": "/paragon-do-arkusza",
