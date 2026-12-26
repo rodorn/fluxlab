@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import LandingForm from "@/components/LandingForm";
 import RelatedProducts from "@/components/RelatedProducts";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
@@ -110,10 +111,17 @@ export default function SprawdzAutoPage() {
               Wklejasz link z Otomoto lub OLX. Sprawdzamy cenę i dane oferty,
               a ty dostajesz argumenty do negocjacji przed oględzinami. Nowe oferty zgłosi <Link href="/alert-nowych-ogloszen-auta" className="text-accent hover:underline">alert z Otomoto</Link>.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a href="#zamow" className="btn-primary">
-                Sprawdź auto od 5 zł
-              </a>
+            <div className="mx-auto mt-8 max-w-md text-left">
+              <FormularzKrotki
+                formId="sprawdz_auto"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny={false}
+                naglowek="Sprawdź auto od 5 zł"
+                opisPlaceholder="Link z Otomoto lub OLX *"
+                opisEtykieta="Link do ogłoszenia (wymagane)"
+                przycisk="Sprawdźcie to auto"
+              />
             </div>
           </div>
         </section>

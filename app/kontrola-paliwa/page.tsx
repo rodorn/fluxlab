@@ -31,6 +31,13 @@ export default function Page() {
       eyebrow="Straty we flocie"
       h1="Sprawdź, czy paliwo z Twoich kart trafia do Twoich aut"
       lead="Portal karty pokazuje tylko listę transakcji. Zestawiamy je z przebiegiem i trasą, a wtedy widać tankowania, których nie da się wytłumaczyć. Zaczynamy od darmowego skanu trzech pojazdów."
+      krotkiZawsze={{
+        naglowek: "Darmowy skan trzech pojazdów",
+        opis: "Ile aut i jaka karta paliwowa?",
+        przycisk: "Zamawiam darmowy skan",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       ctaLabel="Zamawiam darmowy skan"
       ctaNote="Trzy pojazdy za jeden miesiąc, bez opłaty"
       powiazane={[
@@ -69,6 +76,7 @@ export default function Page() {
         {
           name: "Skan wstępny",
           price: "0 zł",
+          cta: "Zamawiam darmowy skan",
           desc: "Trzy pojazdy, jeden miesiąc, żeby sprawdzić, czy jest problem.",
           features: [
             "podstawowe reguły kontrolne",

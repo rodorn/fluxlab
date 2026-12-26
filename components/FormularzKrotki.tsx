@@ -141,7 +141,11 @@ export default function FormularzKrotki({
     if (!telefon && !tylkoNumer && !reklama && !opisOpcjonalny && !opcja && !polaOpis.value.trim()) {
       polaOpis.setAttribute("aria-invalid", "true");
       polaOpis.focus();
-      setBladOpis("Napisz jednym zdaniem, czego potrzebujesz.");
+      setBladOpis(
+        opisPlaceholder.startsWith("Czego")
+          ? "Napisz jednym zdaniem, czego potrzebujesz."
+          : "Uzupełnij to pole.",
+      );
       return;
     }
     const dane = {
