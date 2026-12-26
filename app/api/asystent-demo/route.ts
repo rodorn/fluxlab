@@ -10,7 +10,16 @@ export const maxDuration = 60;
 const limitStart = utworzLimit();
 const limitPytan = utworzLimit();
 
+// Wyłączone do czasu dodania dziennego limitu kosztu (PAW_wags 26.12).
+const WYLACZONE = true;
+
 export async function POST(req: Request) {
+  if (WYLACZONE) {
+    return NextResponse.json(
+      { error: "Demo jest chwilowo wyłączone. Napisz do nas, przygotujemy próbkę dla Twojej strony." },
+      { status: 503 },
+    );
+  }
   if (!originDozwolony(req.headers.get("origin"))) {
     return NextResponse.json(
       { error: "Niedozwolone źródło żądania." },

@@ -89,78 +89,8 @@ const AUTOMATY: Record<Etap, { skrot: string; kroki: string[] }> = {
   },
 };
 
-type Dane = {
-  tytul: string;
-  etapy: { id: Etap; nazwa: string }[];
-  start: Lead[];
-  automaty: Record<Etap, { skrot: string; kroki: string[] }>;
-};
-
-const DANE: Record<"firma" | "leasing", Dane> = {
-  firma: { tytul: "Tak wygląda panel FluxCRM", etapy: ETAPY, start: START, automaty: AUTOMATY },
-  leasing: {
-    tytul: "Wniosek leasingowy w panelu FluxCRM",
-    etapy: [
-      { id: "nowy", nazwa: "Nowy lead" },
-      { id: "kontakt", nazwa: "Wniosek" },
-      { id: "oferta", nazwa: "Decyzja" },
-      { id: "wygrany", nazwa: "Wypłata" },
-    ],
-    start: [
-      {
-        id: 1, firma: "Przykład Transport", osoba: "Anna Przykładowa", zrodlo: "Formularz", etap: "nowy",
-        historia: [
-          { typ: "formularz", tekst: "Leasing 2 ciągników siodłowych, wpłata 10%", kiedy: "dziś 9:02" },
-          { typ: "automat", tekst: "Dane firmy uzupełnione po NIP z CEIDG i KRS", kiedy: "dziś 9:02" },
-        ],
-      },
-      {
-        id: 2, firma: "Demo Instalacje", osoba: "Jan Wzorcowy", zrodlo: "Telefon", etap: "nowy",
-        historia: [{ typ: "telefon", tekst: "Pyta o leasing auta dostawczego, 4 min", kiedy: "dziś 8:40" }],
-      },
-      {
-        id: 3, firma: "Test Meble", osoba: "Ewa Testowa", zrodlo: "Porównywarka", etap: "kontakt",
-        historia: [
-          { typ: "mail", tekst: "Klient przysłał PIT i oświadczenie", kiedy: "wczoraj 16:10" },
-          { typ: "zadanie", tekst: "Brakuje: wyciąg z konta", kiedy: "wczoraj 16:25" },
-        ],
-      },
-      {
-        id: 4, firma: "Wzór Logistyka", osoba: "Piotr Fikcyjny", zrodlo: "Dealer", etap: "oferta",
-        historia: [
-          { typ: "mail", tekst: "Wniosek wysłany do dwóch leasingodawców", kiedy: "pon 11:00" },
-          { typ: "mail", tekst: "Pierwsza decyzja: pozytywna, wpłata 20%", kiedy: "wt 10:15" },
-        ],
-      },
-      {
-        id: 5, firma: "Próbka Budowlana", osoba: "Kasia Pokazowa", zrodlo: "Polecenie", etap: "wygrany",
-        historia: [{ typ: "mail", tekst: "Umowa podpisana, koparka wydana", kiedy: "wczoraj" }],
-      },
-    ],
-    automaty: {
-      nowy: {
-        skrot: "dane po NIP, broker",
-        kroki: ["Dane firmy po NIP z CEIDG i KRS", "Broker przypisany według regionu", "Zadanie: zadzwoń w 15 minut"],
-      },
-      kontakt: {
-        skrot: "lista dokumentów",
-        kroki: ["SMS do klienta: lista brakujących dokumentów", "Wniosek wypełniony w szablonie leasingodawcy"],
-      },
-      oferta: {
-        skrot: "status i SMS",
-        kroki: ["Status decyzji zapisany przy wniosku", "SMS do klienta: decyzja gotowa", "Zadanie: omów warunki"],
-      },
-      wygrany: {
-        skrot: "prowizja, wznowienie",
-        kroki: ["Prowizja brokera policzona", "Przypomnienie 90 dni przed końcem umowy"],
-      },
-    },
-  },
-};
-
-export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | "leasing" }) {
-  const { tytul, etapy, start: poczatek, automaty } = DANE[wariant];
-  const [leady, setLeady] = useState<Lead[]>(poczatek);
+export default function PodgladCrm() {
+  const [leady, setLeady] = useState<Lead[]>(START);
   const [otwarty, setOtwarty] = useState<number | null>(1);
   const [drag, setDrag] = useState<{ id: number; x: number; y: number; nad: Etap | null } | null>(null);
   const [komunikat, setKomunikat] = useState("");
@@ -175,7 +105,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
   const przenies = (id: number, etap: Etap) => {
     const l = leady.find((x) => x.id === id);
     if (!l || l.etap === etap) return;
-    const nazwa = etapy.find((e) => e.id === etap)!.nazwa;
+    const nazwa = ETAPY.find((e) => e.id === etap)!.nazwa;
     setLeady((p) =>
       p.map((x) =>
         x.id === id
@@ -187,7 +117,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
     setOtwarty(id);
     // Automatyzacje etapu dopisują się do historii po kolei, jak w prawdziwym CRM.
     czasy.current.forEach((t) => window.clearTimeout(t));
-    const { kroki } = automaty[etap];
+    const { kroki } = AUTOMATY[etap];
     setAutomat({ firma: l.firma, etap: nazwa, kroki, n: 0 });
     czasy.current = kroki.map((tekst, i) =>
       window.setTimeout(() => {
@@ -203,9 +133,9 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
   const krok = (id: number, kier: -1 | 1) => {
     const l = leady.find((x) => x.id === id);
     if (!l) return;
-    const i = etapy.findIndex((e) => e.id === l.etap) + kier;
-    if (i < 0 || i >= etapy.length) return;
-    przenies(id, etapy[i].id);
+    const i = ETAPY.findIndex((e) => e.id === l.etap) + kier;
+    if (i < 0 || i >= ETAPY.length) return;
+    przenies(id, ETAPY[i].id);
   };
 
   const znajdzKolumne = (x: number, y: number): Etap | null => {
@@ -263,7 +193,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
   return (
     <section id="podglad-crm" className="max-w-5xl mx-auto scroll-mt-20" aria-labelledby="podglad-crm-h">
       <div className="text-center mb-6">
-        <h2 id="podglad-crm-h" className="h2-sekcji mb-2">{tytul}</h2>
+        <h2 id="podglad-crm-h" className="h2-sekcji mb-2">Tak wygląda panel FluxCRM</h2>
         <p className="text-gray-600 dark:text-gray-400">
           Przeciągnij kartę do innej kolumny i zobacz, co CRM zrobi sam. Kliknięcie otwiera historię klienta.
         </p>
@@ -288,7 +218,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-        {etapy.map((e) => {
+        {ETAPY.map((e) => {
           const wKolumnie = leady.filter((l) => l.etap === e.id);
           const podswietl = drag?.nad === e.id;
           return (
@@ -307,11 +237,11 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
               </h3>
               <p className="mb-2 mt-0.5 flex items-center gap-1 text-[11px] text-accent">
                 <Blysk />
-                {automaty[e.id].skrot}
+                {AUTOMATY[e.id].skrot}
               </p>
               <ul className="space-y-2">
                 {wKolumnie.map((l) => {
-                  const i = etapy.findIndex((x) => x.id === l.etap);
+                  const i = ETAPY.findIndex((x) => x.id === l.etap);
                   return (
                     <li
                       key={l.id}
@@ -365,7 +295,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
                         <button
                           type="button"
                           data-krok
-                          disabled={i === etapy.length - 1}
+                          disabled={i === ETAPY.length - 1}
                           onClick={() => krok(l.id, 1)}
                           aria-label={`Przenieś ${l.firma} do następnego etapu`}
                           className="px-2 py-0.5 text-xs rounded-md ring-1 ring-gray-200 dark:ring-white/10 text-gray-700 dark:text-gray-300 disabled:opacity-30"
@@ -389,7 +319,7 @@ export default function PodgladCrm({ wariant = "firma" }: { wariant?: "firma" | 
           <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
             <h3 className="text-lg font-bold text-gray-900 dark:text-white">{wybrany.firma}</h3>
             <span className="text-sm text-gray-600 dark:text-gray-400">
-              {wybrany.osoba} · źródło: {wybrany.zrodlo} · etap: {etapy.find((e) => e.id === wybrany.etap)!.nazwa}
+              {wybrany.osoba} · źródło: {wybrany.zrodlo} · etap: {ETAPY.find((e) => e.id === wybrany.etap)!.nazwa}
             </span>
           </div>
           <ol className="space-y-2">

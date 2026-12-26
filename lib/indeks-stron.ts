@@ -1700,7 +1700,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/automatyzacja-crm-leasing",
     "tytul": "CRM dla firm leasingowych i brokerów leasingu",
-    "opis": "CRM dla firm leasingowych przypisze lead po regionie, uzupełni dane po NIP z CEIDG i KRS, przygotuje wniosek do leasingodawcy i policzy prowizję."
+    "opis": "CRM dla firm leasingowych i brokerów na zamówienie: lead, wniosek, decyzja i prowizja w jednym miejscu."
   },
   {
     "url": "/audyt-crm",

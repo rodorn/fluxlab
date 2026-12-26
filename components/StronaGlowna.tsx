@@ -239,7 +239,6 @@ const WYNIKI = [
 ];
 
 const USLUGI_HERO = [
-  { nazwa: "CRM od 499 zł/mies.", href: "/wlasny-crm" },
   { nazwa: "Automatyzacja od 900 zł", href: "/automatyzacja-procesow-biznesowych" },
   { nazwa: "Asystent AI od 790 zł", href: "/asystent-ai-na-stronie" },
 ];

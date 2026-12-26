@@ -5,7 +5,6 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FormularzKrotki from "@/components/FormularzKrotki";
-import PodgladCrm from "@/components/PodgladCrm";
 import Tabs from "@/components/Tabs";
 
 export const metadata: Metadata = {
@@ -50,31 +49,31 @@ const diagramSteps = [
   {
     n: "2",
     title: "Wzbogacenie po NIP",
-    desc: "GUS, CEIDG, KRS: branża, forma prawna, dane firmy.",
+    desc: "Dane spółki pobrane z KRS.",
     accent: false,
   },
   {
     n: "3",
     title: "BIK / KRD po zgodzie klienta",
-    desc: "Wstępny scoring zapisany w dealu. Broker dzwoni z kontekstem.",
+    desc: "Integracja na zamówienie, wymaga Twojej umowy z BIK lub KRD.",
     accent: true,
   },
   {
     n: "4",
     title: "Przypisanie do brokera",
-    desc: "Po regionie, produkcie, jakości źródła i obciążeniu.",
+    desc: "Po kolei albo według źródła leada.",
     accent: false,
   },
   {
     n: "5",
     title: "Wniosek do leasingodawcy",
-    desc: "Jednym kliknięciem, w szablonie konkretnego partnera.",
+    desc: "Wysyłka do wybranego partnera, wyceniana indywidualnie.",
     accent: true,
   },
   {
     n: "6",
     title: "Status decyzji i prowizja",
-    desc: "Status wraca do CRM sam, klient dostaje SMS. Prowizja liczy się po wypłacie.",
+    desc: "Status decyzji przy wniosku, prowizja według ustalonych stawek.",
     accent: true,
   },
 ];
@@ -134,13 +133,9 @@ export default function AutomatyzacjaCrmLeasing() {
                 CRM dla firm leasingowych, finansowych i brokerskich
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-                CRM dla firm leasingowych prowadzi wniosek od leada do wypłaty
-                prowizji: uzupełnia dane po NIP, wypełnia wniosek do
-                leasingodawcy i pilnuje statusu decyzji.
-              </p>
-              <p className="mb-6 font-semibold text-gray-900 dark:text-white">
-                Panel 499 zł netto miesięcznie za 3 osoby. Automatyzacja
-                wniosków od 8 000 zł.
+                Budujemy na zamówienie CRM dla firm leasingowych i brokerów:
+                lead, wniosek, decyzja i prowizja w jednym miejscu. Zakres
+                i cenę ustalamy po bezpłatnej diagnozie.
               </p>
               <FormularzKrotki
                 formId="crm_leasing"
@@ -154,10 +149,6 @@ export default function AutomatyzacjaCrmLeasing() {
             </div>
           </div>
         </section>
-
-        <div className="container-wide py-12">
-          <PodgladCrm wariant="leasing" />
-        </div>
 
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
@@ -309,7 +300,7 @@ export default function AutomatyzacjaCrmLeasing() {
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                             Przypisywanie leadów, wzbogacenie, integracja z 1
-                            leasingodawcą, SMS do klienta. 3-5 tygodni.
+                            leasingodawcą. 3-5 tygodni.
                           </p>
                         </div>
                         <div className="bg-white dark:bg-gray-800/60 border border-accent/30 rounded-2xl p-6">
