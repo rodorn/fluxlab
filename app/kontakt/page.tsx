@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTA from "@/components/CTA";
 import CenyWSkrocie from "@/components/CenyWSkrocie";
-import KtoZaTymStoi from "@/components/KtoZaTymStoi";
 import LiveDiagnosis from "@/components/LiveDiagnosis";
 import FaqSekcja from "@/components/FaqSekcja";
 
@@ -35,14 +34,13 @@ export default function KontaktPage() {
       <main>
         <Breadcrumbs href="/kontakt" items={[{ label: "Kontakt" }]} />
         <CTA />
-        <section className="container-wide space-y-10 pb-10" aria-labelledby="ceny-kontakt">
+        <section className="container-wide pb-10" aria-labelledby="ceny-kontakt">
           <div className="mx-auto max-w-3xl">
             <h2 id="ceny-kontakt" className="mb-4 text-center text-2xl font-bold text-gray-900 dark:text-white">
               Ceny netto, znane przed startem
             </h2>
             <CenyWSkrocie />
           </div>
-          <KtoZaTymStoi />
         </section>
         <section className="container-wide pb-4" aria-labelledby="dane-firmy">
           <div className="mx-auto max-w-2xl rounded-2xl border border-gray-200 px-6 py-5 text-sm text-gray-700 dark:border-white/10 dark:text-white/75">
