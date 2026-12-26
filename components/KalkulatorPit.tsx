@@ -160,6 +160,13 @@ export default function KalkulatorPit() {
   const [brutto, setBrutto] = useState("8000");
   const [dojazd, setDojazd] = useState(false);
   const [pit2, setPit2] = useState(true);
+  // Kto policzył podatek od własnej działalności, od stycznia wystawia faktury firmom w KSeF.
+  const ofertaKsef =
+    przychod !== "120000" ||
+    koszty !== "20000" ||
+    forma !== "skala" ||
+    wariant !== "duzy" ||
+    rok !== 2026;
 
   const s = stawki(rok);
   const druk = druk3293(rok);
@@ -471,19 +478,31 @@ export default function KalkulatorPit() {
             )}
             <div className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 dark:bg-accent/10">
               <p className="text-sm font-semibold text-gray-900 dark:text-white">
-                Zostaje {zl(jdg.naRekeMies)} miesięcznie. Więcej zostanie, gdy
-                klienci sami do Ciebie trafią.
+                {ofertaKsef
+                  ? "Od 1 stycznia 2027 faktury dla firm wystawiasz w KSeF, także w jednoosobowej działalności."
+                  : `Zostaje ${zl(jdg.naRekeMies)} miesięcznie. Więcej zostanie, gdy klienci sami do Ciebie trafią.`}
               </p>
               <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-                Strona firmowa do 5 podstron, gotowa w 2 dni: 1 050 zł netto,
-                w kosztach firmy.
+                {ofertaKsef
+                  ? "Masz faktury w Excelu? Pliki do KSeF zrobisz z arkusza za darmo, a za 49\u00a0zł netto miesięcznie wystawimy je za Ciebie."
+                  : "Strona firmowa do 5 podstron, gotowa w 2 dni: 1 050 zł netto, w kosztach firmy."}
               </p>
               <a
-                href="/strony-www?utm_source=narzedzie&utm_campaign=kalkulator-pit"
-                onClick={() => zglosZdarzenie("klik_po_wyniku")}
+                href={
+                  ofertaKsef
+                    ? "/faktury-z-excela-do-ksef#narzedzie"
+                    : "/strony-www?utm_source=narzedzie&utm_campaign=kalkulator-pit"
+                }
+                onClick={() =>
+                  zglosZdarzenie(
+                    ofertaKsef ? "klik_po_wyniku_ksef" : "klik_po_wyniku",
+                  )
+                }
                 className="btn-primary mt-3 inline-block text-sm"
               >
-                Zobacz, jak wyglądałaby Twoja strona
+                {ofertaKsef
+                  ? "Zamień Excela na faktury do KSeF"
+                  : "Zobacz, jak wyglądałaby Twoja strona"}
               </a>
             </div>
           </>

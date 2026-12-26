@@ -299,26 +299,6 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
             </p>
           )}
 
-          {dalej && (
-            <div className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 dark:bg-accent/10">
-              <p className="text-sm font-semibold text-gray-900 dark:text-white">
-                Chcesz więcej niż jedno sprawdzenie?
-              </p>
-              <div className="mt-3 grid gap-4 sm:grid-cols-2">
-                <KupOnline
-                  id="monitoring-kontrahentow"
-                  className="btn-primary w-full text-center text-sm"
-                  etykieta="Pilnuj tego kontrahenta: 29 zł/mies. netto"
-                />
-                <KupOnline
-                  id="raport-kontrahenta"
-                  className="btn-secondary w-full text-center text-sm"
-                  etykieta="Pełny raport PDF: 19 zł netto"
-                />
-              </div>
-            </div>
-          )}
-
           <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
             <p className="text-sm text-gray-700 dark:text-gray-300">
               {wynik.verdict === "ZIELONY"
@@ -374,19 +354,28 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                 </p>
               </form>
             )}
-            {!dalej && (
-              <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
-                <p className="mb-3 text-sm text-gray-700 dark:text-gray-300">
-                  Większa umowa albo zaliczka? Raport PDF z 17 źródeł: odpis
-                  KRS, zaległości i wiek domeny.
+            <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
+              <p className="mb-3 text-sm text-gray-700 dark:text-gray-300">
+                Większa umowa albo zaliczka? Raport PDF z 17 źródeł: odpis
+                KRS, zaległości i wiek domeny.
+              </p>
+              <KupOnline
+                id="raport-kontrahenta"
+                className="btn-secondary w-full text-center text-sm"
+                etykieta="Kup pełny raport: 19 zł netto"
+              />
+              {dalej && (
+                <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+                  Płacisz tej firmie co miesiąc?{" "}
+                  <a
+                    href="/monitoring-kontrahentow"
+                    className="font-semibold text-accent underline underline-offset-2"
+                  >
+                    Pilnujemy jej statusu za 29&nbsp;zł netto miesięcznie
+                  </a>
                 </p>
-                <KupOnline
-                  id="raport-kontrahenta"
-                  className="btn-secondary w-full text-center text-sm"
-                  etykieta="Kup pełny raport: 19 zł netto"
-                />
-              </div>
-            )}
+              )}
+            </div>
           </div>
         </div>
       )}

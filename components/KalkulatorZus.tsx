@@ -365,7 +365,7 @@ export default function KalkulatorZus() {
             </p>
             <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
               {ofertaKsef
-                ? "Masz faktury w Excelu? Pliki do KSeF zrobisz z arkusza za darmo, a za 49 zł netto miesięcznie wystawimy je za Ciebie."
+                ? "Masz faktury w Excelu? Pliki do KSeF zrobisz z arkusza za darmo, a za 49\u00a0zł netto miesięcznie wystawimy je za Ciebie."
                 : "Strona firmowa, z której klienci sami piszą i dzwonią: do 5 podstron, gotowa w 2 dni, 1 050 zł netto jednorazowo."}
             </p>
             <a
