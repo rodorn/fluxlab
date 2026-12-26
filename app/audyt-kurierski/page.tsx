@@ -29,12 +29,22 @@ export default function Page() {
   return (
     <ProductLanding
       slug="audyt-kurierski"
+      typ="usluga"
+      narzedzieWyzej
+      cena="Pierwsza faktura 0 zł, audyt roczny od 290 zł netto"
+      krotkiZawsze={{
+        naglowek: "Pierwszą fakturę sprawdzimy za darmo",
+        opis: "Jaki przewoźnik, ile paczek miesięcznie?",
+        przycisk: "Sprawdźcie moją fakturę",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       tool={<DoplataCheck />}
       breadcrumb="Audyt kurierski"
       eyebrow="Koszty wysyłki"
-      h1="Prawie połowa ceny bazowej to dopłata, której nikt nie sprawdza"
-      lead="Dopłatę paliwową sprawdzisz, dzieląc ją przez cenę bazową przesyłki: procent ma być równy stawce przewoźnika z dnia nadania dla tego progu wagi. Jedną pozycję sprawdzisz za darmo."
-      ctaLabel="Zamawiam audyt faktur"
+      h1="Audyt faktur kurierskich i dopłat paliwowych"
+      lead="Sprawdzamy faktury od kuriera linia po linii: dopłatę paliwową, korekty wagi i usługi naliczone dwa razy. W 48 godzin dostajesz listę spornych pozycji z kwotami."
+      ctaLabel="Sprawdź jedną pozycję od ręki"
       ctaNote="Pierwsza faktura sprawdzona za darmo"
       powiazane={[
         {
