@@ -18,11 +18,13 @@ export default function FormularzNaprawaStrony({ adres: adresStart = "" }: { adr
     const f = new FormData(e.currentTarget);
     const w = (n: string) => String(f.get(n) ?? "").trim();
     const adres = w("adres");
-    const telefon = w("telefon");
     if (!adres) return setBlad("Podaj adres strony.");
-    const email = w("email");
-    if (telefon.replace(/\D/g, "").length < 9 && !/^\S+@\S+\.\S+$/.test(email))
-      return setBlad("Podaj telefon albo e-mail, żebyśmy mogli odesłać wycenę.");
+    const kontakt = w("kontakt");
+    const email = /^\S+@\S+\.\S+$/.test(kontakt) ? kontakt : "";
+    const telefon =
+      !email && kontakt.replace(/\D/g, "").length >= 9 ? kontakt : "";
+    if (!email && !telefon)
+      return setBlad("Podaj e-mail albo telefon, żebyśmy mogli odesłać wycenę.");
     setWysylka(true);
     setBlad(null);
     try {
@@ -71,46 +73,37 @@ export default function FormularzNaprawaStrony({ adres: adresStart = "" }: { adr
         <label htmlFor="ns-website">Strona</label>
         <input id="ns-website" name="website" tabIndex={-1} autoComplete="off" />
       </div>
+      {adresStart ? (
+        <input type="hidden" name="adres" value={adresStart} />
+      ) : (
+        <div>
+          <label htmlFor="ns-adres" className="mb-1 block text-sm font-medium">
+            Adres Twojej strony
+          </label>
+          <input
+            id="ns-adres"
+            name="adres"
+            type="text"
+            inputMode="url"
+            autoComplete="url"
+            placeholder="np. mojafirma.pl"
+            className={pole}
+            required
+          />
+        </div>
+      )}
       <div>
-        <label htmlFor="ns-adres" className="mb-1 block text-sm font-medium">
-          Adres Twojej strony
+        <label htmlFor="ns-kontakt" className="mb-1 block text-sm font-medium">
+          E-mail albo telefon
         </label>
         <input
-          id="ns-adres"
-          name="adres"
+          id="ns-kontakt"
+          name="kontakt"
           type="text"
-          inputMode="url"
-          autoComplete="url"
-          placeholder="np. mojafirma.pl"
-          defaultValue={adresStart}
-          className={pole}
-          required
-        />
-      </div>
-      <div>
-        <label htmlFor="ns-tel" className="mb-1 block text-sm font-medium">
-          Telefon
-        </label>
-        <input
-          id="ns-tel"
-          name="telefon"
-          type="tel"
-          autoComplete="tel"
-          placeholder="np. 600 123 456"
-          className={pole}
-        />
-      </div>
-      <div>
-        <label htmlFor="ns-email" className="mb-1 block text-sm font-medium">
-          E-mail <span className="font-normal text-gray-600 dark:text-gray-400">(wystarczy telefon albo e-mail)</span>
-        </label>
-        <input
-          id="ns-email"
-          name="email"
-          type="email"
           autoComplete="email"
           placeholder="np. biuro@mojafirma.pl"
           className={pole}
+          required
         />
       </div>
       {blad && (
@@ -119,10 +112,10 @@ export default function FormularzNaprawaStrony({ adres: adresStart = "" }: { adr
         </p>
       )}
       <button type="submit" disabled={wysylka} className="btn-primary w-full">
-        {wysylka ? "Wysyłanie..." : adresStart ? "Chcę wycenę naprawy" : "Sprawdź moją stronę"}
+        {wysylka ? "Wysyłanie..." : adresStart ? "Wyślij mi listę poprawek z ceną" : "Sprawdź moją stronę"}
       </button>
       <p className="text-xs text-gray-600 dark:text-gray-400">
-        Sprawdzenie jest bezpłatne i do niczego nie zobowiązuje. Zadzwonimy lub napiszemy z wynikiem.
+        Sprawdzenie jest bezpłatne i do niczego nie zobowiązuje. Odpisujemy codziennie w godz. 11–24.
       </p>
     </form>
   );

@@ -108,9 +108,8 @@ export default async function Page({
                 )}
                 <h1 className="h1-strony mb-4">Naprawimy to od 150 zł netto</h1>
                 <p className="mb-8 text-lg lg:mb-0 leading-relaxed text-gray-700 dark:text-gray-300">
-                  Zostaw telefon albo e-mail. Odeślemy listę poprawek z ceną,
-                  zanim cokolwiek zrobimy. Płacisz dopiero po akceptacji
-                  zakresu.
+                  Zostaw e-mail. Odeślemy listę poprawek z ceną, zanim
+                  cokolwiek zrobimy. Lista jest bezpłatna.
                 </p>
               </section>
             ) : (
@@ -129,6 +128,40 @@ export default async function Page({
               <FormularzNaprawaStrony adres={domena} />
             </div>
           </div>
+
+          <section className="mx-auto mt-14 max-w-3xl">
+            <h2 className="mb-6 text-center text-2xl font-bold">
+              Ile to kosztuje
+            </h2>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              <li className="rounded-xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+                <h3 className="font-semibold">Naprawa jednej rzeczy</h3>
+                <p className="mt-1 text-2xl font-bold text-accent">
+                  150, 290 albo 490 zł netto
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+                  Kwotę dostajesz przed startem. Naprawa trwa zwykle do
+                  następnego dnia.
+                </p>
+              </li>
+              <li className="rounded-xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+                <h3 className="font-semibold">Nowa strona zamiast naprawy</h3>
+                <p className="mt-1 text-2xl font-bold text-accent">
+                  1 050 zł netto, 2 dni
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+                  Przy starym systemie i kilku usterkach naraz bywa tańsza niż
+                  naprawy. Do 5 podstron.{" "}
+                  <Link
+                    href="/strony-www"
+                    className="text-accent hover:underline"
+                  >
+                    Zobacz, co zawiera
+                  </Link>
+                </p>
+              </li>
+            </ul>
+          </section>
 
           <section className="mx-auto mt-14 max-w-3xl">
             <h2 className="mb-6 text-center text-2xl font-bold">
@@ -152,16 +185,15 @@ export default async function Page({
           <section className="mx-auto mt-12 max-w-2xl text-center">
             <h2 className="mb-3 text-2xl font-bold">Jak to działa</h2>
             <ol className="space-y-2 text-gray-700 dark:text-gray-300">
-              <li>1. Podajesz adres strony i telefon.</li>
-              <li>2. Sprawdzamy stronę i odzywamy się z listą poprawek.</li>
+              <li>1. Podajesz adres strony i e-mail albo telefon.</li>
+              <li>2. Sprawdzamy stronę i odsyłamy listę poprawek z ceną.</li>
               <li>
                 3. Jeśli chcesz, naprawiamy. Jeśli nie, lista zostaje u Ciebie.
               </li>
             </ol>
             <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
               Nie obiecujemy konkretnej pozycji w Google ani wyniku w testach
-              szybkości: pokazujemy, co jest zepsute i co da się poprawić. Cena
-              poprawek jest umowna i zależy od zakresu. Wolisz wynik od razu,
+              szybkości: pokazujemy, co jest zepsute i co da się poprawić. Wolisz wynik od razu,
               bez rozmowy?{" "}
               <Link href="/audyt-strony" className="underline">
                 Automatyczny raport w minutę
