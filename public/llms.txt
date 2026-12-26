@@ -6,6 +6,23 @@
 > przepisywać dane. Narzędzia, z których korzystamy najczęściej: Pipedrive,
 > HubSpot, Make, n8n, Python. Ustalenia prowadzimy mailowo.
 
+## Cennik (netto, stałe ceny, stan z 26.12.2026)
+
+- Strona firmowa do 5 podstron: 1 050 zł, 2 dni od rozmowy i dostarczenia materiałów. Projekt, krótkie teksty, formularz i hosting w cenie, domenę klient kupuje na siebie. https://fluxlab.pl/strony-www
+- Landing page, jedna podstrona: od 490 zł, 2 dni. https://fluxlab.pl/landing-page-na-zamowienie
+- Strona z panelem edycji: 3 900 zł do 8 podstron, 5 900 zł do 15 podstron z blogiem. Sklep internetowy od 9 900 zł.
+- Naprawa obecnej strony: 150, 290 albo 490 zł. https://fluxlab.pl/naprawa-strony
+- Przepływ n8n: prosty 790 do 1 500 zł, rozbudowany 1 500 do 3 500 zł, komplet z serwerem i trzema przepływami 2 400 zł, opieka 190 zł miesięcznie albo zero. https://fluxlab.pl/n8n
+- Integracja dwóch systemów w jedną stronę: 299 do 990 zł. Formularz ze strony do CRM: 299 zł. CRM z ERP: od 1 900 zł. https://fluxlab.pl/integracje-api
+- Pierwszy etap automatyzacji procesu: 900 do 1 500 zł, 5 dni roboczych. https://fluxlab.pl/automatyzacja-procesow-biznesowych
+- Automatyczny raport z jednego źródła: 790 do 1 500 zł. https://fluxlab.pl/automatyzacja-raportowania
+- Asystent AI na stronę: od 790 zł. https://fluxlab.pl/asystent-ai-na-stronie
+- Integracja z KSeF: od 1 900 zł. https://fluxlab.pl/ksef-integracja
+
+## Kontakt i sposób pracy
+
+Bezpłatna wycena: formularz https://fluxlab.pl/kontakt, e-mail pawel@fluxlab.pl, telefon i WhatsApp +48 665 466 565 w godz. 11–24. Zdalnie w całej Polsce. Płatność przez Useme albo fakturą VAT. Wdrożenia prowadzi Paweł Iwanek. Przykłady: https://fluxlab.pl/realizacje
+
 ## Co robimy
 
 - [Automatyzacja leadów i CRM](https://fluxlab.pl/automatyzacja-leadow-crm): zgłoszenie z formularza trafia do CRM samo, z właścicielem i pierwszym zadaniem.
@@ -23,7 +40,7 @@
 - [n8n](https://fluxlab.pl/n8n), [n8n dla CRM](https://fluxlab.pl/n8n-dla-crm), [Make czy n8n do CRM](https://fluxlab.pl/make-vs-n8n-crm), [Zapier czy Make](https://fluxlab.pl/zapier-make): kiedy które narzędzie i jak je wdrażamy.
 - [Automatyzacja z AI](https://fluxlab.pl/automatyzacja-ai): klasyfikacja zgłoszeń, streszczenia i analiza treści wpięte w CRM. Pierwszy krok od 900 zł netto.
 - [Asystent AI na stronę firmy](https://fluxlab.pl/asystent-ai-na-stronie): odpowiada klientom z cennika i regulaminu, wdrożenie od 790 zł netto; próba na własnej stronie bez rejestracji.
-- [Systemy i strony](https://fluxlab.pl/strony-www): aplikacje webowe, panele i formularze będące częścią procesu.
+- [Strony internetowe dla firm](https://fluxlab.pl/strony-www): nowa strona do 5 podstron za 1 050 zł netto w 2 dni, sklepy, naprawy i opieka; także panele i formularze będące częścią procesu.
 - [Automatyzacja procesów biznesowych](https://fluxlab.pl/automatyzacja-procesow-biznesowych): od czego zaczynamy, jak liczymy zwrot i co wdrażamy najpierw.
 - [Automatyczne przypisywanie leadów](https://fluxlab.pl/automatyczne-przypisywanie-leadow): lead trafia do handlowca według regionu, źródła, produktu albo obciążenia.
 - [Formularz prosto do Pipedrive](https://fluxlab.pl/automatyzacja-formularza-do-pipedrive): osoba, firma i deal zakładane same, z zadaniem kontaktu.
