@@ -30,8 +30,14 @@ const PUNKTY: Punkt[] = [
   {
     klucz: "poza-ksef",
     linki: [
-      { fraza: "limit 10 tys. zł brutto miesięcznie", href: "/strefa-wiedzy/limit-10-tys-poza-ksef" },
-      { fraza: "każda faktura dla firmy", href: "/strefa-wiedzy/faktura-dla-osoby-prywatnej-ksef" },
+      {
+        fraza: "limit 10 tys. zł brutto miesięcznie",
+        href: "/strefa-wiedzy/limit-10-tys-poza-ksef",
+      },
+      {
+        fraza: "każda faktura dla firmy",
+        href: "/strefa-wiedzy/faktura-dla-osoby-prywatnej-ksef",
+      },
     ],
     pytanie: "Czy wszystkie faktury dla firm wystawiacie już w KSeF?",
     zmiana:
@@ -61,8 +67,14 @@ const PUNKTY: Punkt[] = [
   {
     klucz: "koszty",
     linki: [
-      { fraza: "uznana za otrzymaną w dniu nadania jej numeru", href: "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef" },
-      { fraza: "kto i jak często pobiera faktury zakupowe", href: "/strefa-wiedzy/faktury-z-ksef-po-zmianie-biura" },
+      {
+        fraza: "uznana za otrzymaną w dniu nadania jej numeru",
+        href: "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef",
+      },
+      {
+        fraza: "kto i jak często pobiera faktury zakupowe",
+        href: "/strefa-wiedzy/faktury-z-ksef-po-zmianie-biura",
+      },
     ],
     pytanie: "Czy ktoś regularnie pobiera faktury kosztowe z KSeF?",
     zmiana:
@@ -72,9 +84,13 @@ const PUNKTY: Punkt[] = [
   },
   {
     klucz: "offline",
-    linki: [{ fraza: "Gdy KSeF nie działa", href: "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala" }],
-    pytanie:
-      "Czy masz certyfikat KSeF do wystawiania faktur w trybie offline?",
+    linki: [
+      {
+        fraza: "Gdy KSeF nie działa",
+        href: "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala",
+      },
+    ],
+    pytanie: "Czy masz certyfikat KSeF do wystawiania faktur w trybie offline?",
     zmiana:
       "Gdy KSeF nie działa albo nie ma internetu, fakturę wystawia się w trybie offline i wysyła do systemu później. Taka faktura przekazana klientowi poza systemem musi mieć dwa kody QR, a drugiego nie da się wygenerować bez certyfikatu KSeF typu 2, ważnego 2 lata.",
     zrobic:
@@ -82,7 +98,12 @@ const PUNKTY: Punkt[] = [
   },
   {
     klucz: "numeracja",
-    linki: [{ fraza: "kodem błędu 440 „Duplikat faktury”", href: "/strefa-wiedzy/numeracja-faktur-ksef-2027" }],
+    linki: [
+      {
+        fraza: "kodem błędu 440 „Duplikat faktury”",
+        href: "/strefa-wiedzy/numeracja-faktur-ksef-2027",
+      },
+    ],
     pytanie:
       "Czy numer faktury wystawionej w styczniu 2027 nie powtórzy żadnego numeru z 2026?",
     zmiana:
@@ -92,7 +113,12 @@ const PUNKTY: Punkt[] = [
   },
   {
     klucz: "odrzucenia",
-    linki: [{ fraza: "Faktura odrzucona po cichu", href: "/strefa-wiedzy/blad-w-fakturze-ksef" }],
+    linki: [
+      {
+        fraza: "Faktura odrzucona po cichu",
+        href: "/strefa-wiedzy/blad-w-fakturze-ksef",
+      },
+    ],
     pytanie:
       "Czy widzisz, która faktura została odrzucona albo jeszcze nie wysłana?",
     zmiana:
@@ -185,10 +211,9 @@ export default function ListaKsef2027({
             Lista na 1 stycznia 2027: co musisz mieć domknięte
           </h2>
           <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-            Kary przesunięto na 2028 rok, ale obowiązki z tej listy
-            zaczynają się w styczniu 2027. Przy każdym pytaniu zaznacz, czy
-            masz to załatwione, a na końcu dostaniesz wykaz braków dla
-            księgowej.
+            Kary przesunięto na 2028 rok, ale obowiązki z tej listy zaczynają
+            się w styczniu 2027. Przy każdym pytaniu zaznacz, czy masz to
+            załatwione, a na końcu dostaniesz wykaz braków dla księgowej.
           </p>
         </>
       )}
@@ -210,23 +235,11 @@ export default function ListaKsef2027({
               <p className="font-semibold text-gray-900 dark:text-white">
                 {i + 1}. {p.pytanie}
               </p>
-              <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-                <span className="font-semibold text-gray-900 dark:text-white">
-                  Co się zmienia:
-                </span>{" "}
-                {zLinkami(p.zmiana, p.linki)}
-              </p>
-              <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-                <span className="font-semibold text-gray-900 dark:text-white">
-                  Co zrobić:
-                </span>{" "}
-                {zLinkami(p.zrobic, p.linki)}
-              </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {(
                   [
                     ["tak", "Mamy to"],
-                    ["nie", "Jeszcze nie albo nie wiemy"],
+                    ["nie", "Nie albo nie wiem"],
                   ] as const
                 ).map(([wartosc, etykieta]) => (
                   <button
@@ -244,6 +257,41 @@ export default function ListaKsef2027({
                   </button>
                 ))}
               </div>
+              <details key={o} open={o === "nie"} className="mt-3">
+                <summary className="cursor-pointer text-sm font-medium text-accent">
+                  Co się zmienia i co zrobić
+                </summary>
+                <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
+                  <span className="font-semibold text-gray-900 dark:text-white">
+                    Co się zmienia:
+                  </span>{" "}
+                  {zLinkami(p.zmiana, p.linki)}
+                </p>
+                <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
+                  <span className="font-semibold text-gray-900 dark:text-white">
+                    Co zrobić:
+                  </span>{" "}
+                  {zLinkami(p.zrobic, p.linki)}
+                </p>
+              </details>
+              {o === "nie" &&
+                USLUGI.filter((u) => u.braki.includes(p.klucz)).map((u) => (
+                  <Link
+                    key={u.href}
+                    href={u.href}
+                    onClick={() => zglosZdarzenie("klik_przy_pytaniu")}
+                    className="mt-3 block rounded-lg border border-accent/40 bg-white p-3 text-sm dark:bg-gray-900"
+                  >
+                    <span className="block text-gray-600 dark:text-gray-400">
+                      Zrobimy to za Ciebie
+                    </span>
+                    <span className="font-semibold text-gray-900 dark:text-white">
+                      {u.nazwa}
+                    </span>
+                    ,{" "}
+                    <span className="font-semibold text-accent">{u.cena}</span>
+                  </Link>
+                ))}
             </li>
           );
         })}
@@ -262,7 +310,7 @@ export default function ListaKsef2027({
           {otwarte.length === 0 ? (
             <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
               {wszystkie
-                ? "Na koniec przepisów przejściowych masz wszystko przygotowane. Wróć do tej listy w grudniu, bo zmiany w programie albo w zespole potrafią rozszczelnić to, co dziś działa."
+                ? "Na koniec przepisów przejściowych masz wszystko przygotowane. Sprawdź to jeszcze na pierwszej styczniowej fakturze: czy dostała numer KSeF."
                 : "Na razie nic nie zostało otwarte. Zaznacz pozostałe punkty, żeby mieć pełny obraz."}
             </p>
           ) : (
