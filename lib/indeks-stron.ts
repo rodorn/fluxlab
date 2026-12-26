@@ -1084,8 +1084,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/audyt-kurierski",
-    "tytul": "Audyt faktur kurierskich i dopłat, od 290 zł",
-    "opis": "Dopłata paliwowa sięga prawie połowy ceny bazowej i zmienia się co dwa tygodnie. Sprawdź jedną pozycję od ręki, a potem całą fakturę. Od 290 zł."
+    "tytul": "Dopłata paliwowa DPD: sprawdź fakturę z Excela",
+    "opis": "Wgraj fakturę DPD z Excela lub CSV i zobacz, przy których paczkach kurier naliczył za wysoką dopłatę paliwową i o ile. Za darmo, bez wysyłania pliku. Audyt roczny od 290 zł."
   },
   {
     "url": "/sygnaly-automatyzacji",

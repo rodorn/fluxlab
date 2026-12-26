@@ -4,15 +4,13 @@ import DoplataCheck from "@/components/DoplataCheck";
 import DoplataArkusz from "@/components/DoplataArkusz";
 
 export const metadata: Metadata = {
-  title: "Audyt faktur kurierskich i dopłat, od 290 zł | Fluxlab",
+  title: "Dopłata paliwowa DPD: sprawdź fakturę z Excela | Fluxlab",
   description:
-    "Dopłata paliwowa sięga prawie połowy ceny bazowej i zmienia się co dwa tygodnie. Sprawdź jedną pozycję od ręki, a potem całą fakturę. Od 290 zł.",
+    "Wgraj fakturę DPD z Excela lub CSV i zobacz, przy których paczkach kurier naliczył za wysoką dopłatę paliwową i o ile. Za darmo, bez wysyłania pliku.",
   alternates: { canonical: "/audyt-kurierski" },
   openGraph: {
-    title:
-      "Audyt faktur kurierskich, dopłata paliwowa i korekty, od 290 zł | Fluxlab",
-    description:
-      "Weryfikacja faktur kurierskich linia po linii: stawka paliwowa dla właściwego progu, korekty wagowe, usługi naliczone podwójnie.",
+    title: "Dopłata paliwowa DPD: sprawdź fakturę z Excela | Fluxlab",
+    description: "Lista paczek z za wysoką dopłatą paliwową i kwotą różnicy, za darmo.",
     locale: "pl_PL",
     type: "website",
     images: [
