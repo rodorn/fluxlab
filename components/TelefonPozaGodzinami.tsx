@@ -3,9 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import OddzwonTelefon from "@/components/OddzwonTelefon";
+import OknoEmail from "@/components/OknoEmail";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const NUMER = "tel:+48665466565";
+const WHATSAPP = "https://wa.me/48665466565";
+
+type Tryb = "noc" | "telefon" | "whatsapp";
 
 /** Odbieramy 11–24 czasu polskiego. */
 const pozaGodzinami = () =>
@@ -21,26 +25,43 @@ const pozaGodzinami = () =>
 const komputer = () =>
   window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-/** Kliknięcie numeru otwiera okno zamiast połączenia: poza godzinami pracy
- *  z polem na numer, na komputerze z numerem do przepisania albo skopiowania. */
+/** Telefon: klik dzwoni od razu, a poza godzinami pracy otwiera pole na numer.
+ *  Komputer: klik w telefon albo WhatsApp pokazuje numer i pole na e-mail,
+ *  WhatsApp otwiera się przy tym w przeglądarce. */
 export default function TelefonPozaGodzinami() {
   const okno = useRef<HTMLDialogElement>(null);
   const [otwarte, setOtwarte] = useState(false);
-  const [poza, setPoza] = useState(false);
+  const [tryb, setTryb] = useState<Tryb>("telefon");
   const [skopiowano, setSkopiowano] = useState(false);
   const sciezka = usePathname();
 
   useEffect(() => {
     const naKlik = (e: MouseEvent) => {
-      const a = (e.target as HTMLElement | null)?.closest?.(`a[href="${NUMER}"]`);
-      if (!a || okno.current?.contains(a)) return;
-      const noc = pozaGodzinami();
-      if (!noc && !komputer()) return;
+      const cel = e.target as HTMLElement | null;
+      if (!cel?.closest || okno.current?.contains(cel)) return;
+      const tel = cel.closest(`a[href="${NUMER}"]`);
+      const wa = cel.closest<HTMLAnchorElement>(`a[href^="${WHATSAPP}"]`);
+      const mysz = komputer();
+      if (wa ? !mysz : !tel || (!mysz && !pozaGodzinami())) return;
       e.preventDefault();
-      setPoza(noc);
+      if (wa) {
+        const tekst = new URL(wa.href).searchParams.get("text") ?? "";
+        window.open(
+          `https://web.whatsapp.com/send?phone=48665466565&text=${encodeURIComponent(tekst)}`,
+          "_blank",
+          "noopener",
+        );
+      }
+      setTryb(wa ? "whatsapp" : mysz ? "telefon" : "noc");
       setSkopiowano(false);
       setOtwarte(true);
-      zglosZdarzenie(noc ? "telefon_poza_godzinami" : "telefon_okno_komputer");
+      zglosZdarzenie(
+        wa
+          ? "numer_pokazany_whatsapp"
+          : mysz
+            ? "numer_pokazany_telefon"
+            : "telefon_poza_godzinami",
+      );
     };
     document.addEventListener("click", naKlik, true);
     return () => document.removeEventListener("click", naKlik, true);
@@ -67,9 +88,16 @@ export default function TelefonPozaGodzinami() {
       {otwarte && (
         <div className="p-5">
           <p id="poza-godzinami-tytul" className="text-lg font-bold">
-            {poza ? "Telefon odbieramy w godz. 11–24" : "Zadzwoń, odbieramy do 24"}
+            {tryb === "whatsapp"
+              ? "WhatsApp otwiera się w nowej karcie"
+              : "Telefon odbieramy w godz. 11–24"}
           </p>
-          {!poza && (
+          {tryb === "whatsapp" && (
+            <p className="mt-1 text-gray-700 dark:text-gray-300">
+              Możesz też napisać z telefonu na ten numer:
+            </p>
+          )}
+          {tryb !== "noc" && (
             <div className="mt-2 flex flex-wrap items-center gap-3">
               <span className="select-all whitespace-nowrap text-3xl font-bold tabular-nums">
                 665 466 565
@@ -80,7 +108,10 @@ export default function TelefonPozaGodzinami() {
                 onClick={() =>
                   navigator.clipboard
                     ?.writeText("665466565")
-                    .then(() => setSkopiowano(true))
+                    .then(() => {
+                      setSkopiowano(true);
+                      zglosZdarzenie("numer_skopiowany");
+                    })
                     .catch(() => undefined)
                 }
               >
@@ -88,15 +119,19 @@ export default function TelefonPozaGodzinami() {
               </button>
             </div>
           )}
-          <p className="mb-4 mt-2 text-gray-700 dark:text-gray-300">
-            {poza
-              ? "Zostaw numer, oddzwonimy."
-              : "Albo zostaw swój numer, oddzwonimy."}
-          </p>
-          <OddzwonTelefon formId="poza_godzinami" zawsze />
-          <div className="flex items-center justify-between text-sm">
+          {tryb === "noc" ? (
+            <>
+              <p className="mb-4 mt-1 text-gray-700 dark:text-gray-300">
+                Zostaw numer, oddzwonimy.
+              </p>
+              <OddzwonTelefon formId="poza_godzinami" zawsze />
+            </>
+          ) : (
+            <OknoEmail skad={tryb} />
+          )}
+          <div className="mt-2 flex items-center justify-between text-sm">
             <a href={NUMER} className="py-2 text-accent underline">
-              {poza ? "Zadzwoń mimo to" : "Połącz z tego komputera"}
+              {tryb === "noc" ? "Zadzwoń mimo to" : "Połącz z tego komputera"}
             </a>
             <button
               type="button"
