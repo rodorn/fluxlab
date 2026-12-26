@@ -75,12 +75,12 @@ export default function Page() {
           a: "Jeśli przy zamówieniu Google odrzuci dostęp albo numer jest błędny, zwracamy całą kwotę i piszemy, co poprawić. Gdy dostęp zniknie później, mail tygodniowy to napisze.",
         },
         {
-          q: "Czy raport jest pisany przez AI?",
-          a: "Nie. Zdania powstają z liczb według stałych reguł, więc te same dane zawsze dają ten sam raport. Nie zgadujemy przyczyn zmian, pokazujemy, co się zmieniło.",
+          tytul: "Raport z reguł, nie z AI",
+          a: "Zdania powstają z liczb według stałych reguł, więc te same dane zawsze dają ten sam raport. Nie zgadujemy przyczyn zmian, pokazujemy, co się zmieniło.",
         },
         {
-          q: "Czy działa ze starym Universal Analytics?",
-          a: "Nie. Obsługujemy Google Analytics 4. Universal Analytics przestał zbierać dane w 2023 roku.",
+          tytul: "Tylko Google Analytics 4",
+          a: "Obsługujemy Google Analytics 4. Universal Analytics przestał zbierać dane w 2023 roku.",
         },
         {
           q: "Jak zrezygnować?",

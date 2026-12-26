@@ -91,7 +91,7 @@ export default function Page() {
           a: "Wyjątki, nietypowe przypadki i kontrola wyników zostają człowiekowi. Domyślnie przyjmujemy 80 procent czasu i 70 procent błędów, ale to założenia do zmiany, nie wynik pomiaru.",
         },
         {
-          q: "Czy narzuty 20,48 procent są dla mnie właściwe?",
+          tytul: "Narzuty 20,48 procent",
           a: "To orientacyjna suma składek pracodawcy w 2026 roku bez PPK, z podstawową stawką wypadkową. Przy umowie zlecenia, B2B albo innej składce wypadkowej wartość będzie inna, więc wpisz własną albo użyj opcji z gotową stawką godziny.",
         },
         {
@@ -99,8 +99,8 @@ export default function Page() {
           a: "Nie. Kalkulator mówi, ile możesz wydać, żeby się opłacało, a nie ile kosztuje wykonanie. Wycenę dla konkretnego procesu przygotujemy po krótkim opisie.",
         },
         {
-          q: "Czy moje dane są gdzieś zapisywane?",
-          a: "Nie. Rachunek dzieje się w Twojej przeglądarce, a dane trafiają tylko do adresu strony, żebyś mógł wysłać wynik dalej.",
+          tytul: "Dane zostają u Ciebie",
+          a: "Rachunek dzieje się w Twojej przeglądarce, a dane trafiają tylko do adresu strony, żebyś mógł wysłać wynik dalej.",
         },
       ]}
       formId="tool_koszt_recznej_pracy"

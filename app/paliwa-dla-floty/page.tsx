@@ -66,7 +66,7 @@ export default function Page() {
           a: "Z autocentrum.pl, gdzie ceny wpisują kierowcy. Mogą odbiegać od rzeczywistych, dlatego pokazujemy tylko wpisy z ostatnich 2 dni i datę każdego z nich.",
         },
         {
-          q: "Co to są hurtowe ceny Orlenu?",
+          tytul: "Hurtowe ceny Orlenu",
           a: "Oficjalne ceny hurtowe, które ORLEN publikuje na swojej stronie. Są netto i nie są ceną, jaką zapłacisz na stacji, ale pokazują kierunek zmian cen paliw.",
         },
         {

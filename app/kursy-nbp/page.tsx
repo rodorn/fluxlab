@@ -93,8 +93,8 @@ export default function Page() {
           a: "Z API Narodowego Banku Polskiego, tabela A. Nowy kurs pojawia się po jego publikacji przez NBP w dni robocze.",
         },
         {
-          q: "Czy muszę podawać maila?",
-          a: "Nie. Narzędzie działa bez rejestracji, a zapytania nie są nigdzie zapisywane.",
+          tytul: "Bez rejestracji",
+          a: "Narzędzie działa bez rejestracji, a zapytania nie są nigdzie zapisywane.",
         },
       ]}
       formId="order_kursy_nbp"

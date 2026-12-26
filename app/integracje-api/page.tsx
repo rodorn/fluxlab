@@ -68,17 +68,12 @@ const faq = [
   {
     question: "Czym różni się integracja API od zwykłej automatyzacji?",
     answer:
-      "Integracja API wymienia dane bezpośrednio między systemami, stabilniej niż proste automaty.",
+      "Integracja API wymienia dane bezpośrednio między systemami, stabilniej niż proste automaty. Nie jest tylko dla dużych firm: małe zespoły zwykle najszybciej odczuwają brak ręcznej pracy.",
   },
   {
     question: "Czy da się połączyć systemy bez otwartego API?",
     answer:
       "Zwykle tak: przez eksport pliku, skrzynkę pocztową albo pobieranie ze strony. W wycenie to osobna pozycja, 890 do 1 900 zł.",
-  },
-  {
-    question: "Czy integracje API są tylko dla dużych firm?",
-    answer:
-      "Nie. Małe zespoły zwykle najszybciej odczuwają brak ręcznej pracy.",
   },
 ];
 

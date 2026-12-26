@@ -83,7 +83,7 @@ export default function Page() {
           a: "Czynności powtarzane co tydzień lub częściej, przy których ktoś przepisuje dane, przesyła pliki albo klika to samo w kilku programach: faktury, zapytania ofertowe, raporty, przypomnienia o płatnościach, onboarding klienta.",
         },
         {
-          q: "Co znaczy niska łatwość?",
+          tytul: "Niska łatwość",
           a: "Proces dotyka wielu systemów, robi go wiele osób na swój sposób albo decyzje zależą od człowieka. Taki proces da się zautomatyzować, ale najpierw warto ujednolicić zasady, bo inaczej automat powieli bałagan.",
         },
         {
@@ -91,7 +91,7 @@ export default function Page() {
           a: "Z liczby wykonań, minut, błędów i kosztu godziny, który wpisujesz w założeniach. Domyślne 60 zł za godzinę i 80 procent zdejmowanego czasu to wartości do zmiany, nie dane rynkowe.",
         },
         {
-          q: "Dlaczego proces opłacalny jest niżej niż prosty?",
+          tytul: "Skąd ta kolejność",
           a: "Kolejność liczymy z obu ocen naraz. Proces z oszczędnością 40 godzin, ale z pięcioma systemami i decyzjami człowieka, rzadko jest dobrym pierwszym wdrożeniem.",
         },
         {

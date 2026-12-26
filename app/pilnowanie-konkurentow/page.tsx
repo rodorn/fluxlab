@@ -71,8 +71,8 @@ export default function Page() {
           a: "Jeśli przy zamówieniu strona nie odpowiada albo jej nie pobierzemy, zwracamy całą kwotę. Gdy zablokuje nas później, mail tygodniowy napisze, że strona nie odpowiedziała. Nie omijamy zabezpieczeń przed robotami.",
         },
         {
-          q: "Czy mail przyjdzie, gdy nic się nie zmieniło?",
-          a: "Tak, krótki, z informacją „bez zmian” przy każdej stronie. Dzięki temu wiesz, że pilnowanie działa.",
+          tytul: "Mail bez zmian",
+          a: "Przychodzi też wtedy, gdy nic się nie zmieniło: krótki, z informacją „bez zmian” przy każdej stronie. Dzięki temu wiesz, że pilnowanie działa.",
         },
         {
           q: "Skąd mamy adresy konkurentów?",

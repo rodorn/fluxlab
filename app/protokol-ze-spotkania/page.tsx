@@ -70,7 +70,7 @@ export default function Page() {
           a: "mp3, m4a, wav, ogg, flac, webm i mp4, do 25 MB na plik. Plik musi być udostępniony każdemu, kto ma link (Dropbox, Dysk Google albo inny bezpośredni link).",
         },
         {
-          q: "Czy nagrania są przechowywane?",
+          tytul: "Nagrania bez archiwum",
           a: "Nie zapisujemy plików. Pobieramy nagranie z linku, wysyłamy do usługi rozpoznawania mowy OpenAI i odsyłamy wynik mailem. Po przetworzeniu możesz usunąć udostępnienie pliku.",
         },
         {

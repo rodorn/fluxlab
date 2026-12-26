@@ -72,7 +72,7 @@ export default function Page() {
           a: "Z KRS, z adresu poczty elektronicznej wpisanego przez spółkę. Nie każda spółka go podaje, wtedy pole jest puste. Dane osobowe członków zarządu pomijamy, lista nie zawiera ich imion ani numerów PESEL.",
         },
         {
-          q: "Czy mogę pisać do tych firm?",
+          tytul: "Wysyłka do firm z listy",
           a: "Adres z KRS jest adresem firmy, ale wysyłka ofert handlowych podlega prawu o łączności elektronicznej: wiadomość do firmy bez wcześniejszej zgody wymaga ostrożności i możliwości sprzeciwu. Zasady wysyłki ustalasz sam, my dostarczamy tylko dane z rejestru.",
         },
         {
@@ -80,7 +80,7 @@ export default function Page() {
           a: "Sprawdzamy rejestr co godzinę. Spółka pojawia się w liście z najbliższego poniedziałku po wpisie do KRS, a data rejestracji jest w pliku.",
         },
         {
-          q: "Co się dzieje z danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "Twój wybór kodów PKD i województw oraz adres e-mail usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Listy, które już dostałeś, zostają u Ciebie.",
         },
         {

@@ -66,7 +66,7 @@ export default function Page() {
           a: "Bierze załączniki PDF, gdy temat maila albo nazwa pliku zawiera słowo faktura, rachunek lub proforma (także po angielsku). Możesz zawęzić nadawców do wskazanych adresów.",
         },
         {
-          q: "Od kiedy zapisywane są faktury?",
+          tytul: "Od kiedy działa",
           a: "Od chwili połączenia konta. Starsze maile nie są pobierane.",
         },
         {

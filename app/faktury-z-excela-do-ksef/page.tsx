@@ -83,23 +83,23 @@ export default function Page() {
           a: "Numer faktury, nabywca, opis pozycji i cena netto są obowiązkowe. Reszta ma wartości domyślne: ilość 1, jednostka szt., VAT 23%, data wystawienia dzisiejsza. Dla osoby bez NIP zostaw pole NIP puste.",
         },
         {
-          q: "Czy wystawicie faktury korygujące albo w walucie?",
-          a: "Nie, na razie wystawiamy zwykłe faktury VAT w złotych. Korekty i faktury walutowe wystawisz w Aplikacji Podatnika KSeF.",
+          tytul: "Korekty i waluty",
+          a: "Na razie wystawiamy zwykłe faktury VAT w złotych. Korekty i faktury walutowe wystawisz w Aplikacji Podatnika KSeF.",
         },
         {
           q: "Kiedy faktury trafią do KSeF?",
           a: "W ciągu godziny od wgrania pliku. Mail z numerami KSeF przychodzi zaraz po wystawieniu.",
         },
         {
-          q: "Co jeśli KSeF odrzuci jakąś fakturę?",
+          tytul: "Odrzucona faktura",
           a: "Pozostałe faktury z pliku zostają wystawione, a w zestawieniu dostajesz opis powodu przy odrzuconej. Poprawiasz tylko ten wiersz i wgrywasz go ponownie.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "Token i dane firmy usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wgrany plik kasujemy po wystawieniu faktur.",
         },
         {
-          q: "Jak zrezygnować?",
+          tytul: "Rezygnacja",
           a: "W dowolnym dniu, odpisując na mail z zestawieniem. Za niewykorzystane dni zwracamy pieniądze.",
         },
       ]}

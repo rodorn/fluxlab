@@ -70,12 +70,12 @@ export default function Page() {
           a: "Porównujemy go z wykazem podatników VAT Ministerstwa Finansów, czyli białą listą. Rachunek, który tam jest, daje Ci pewność co do skutków podatkowych przelewu. Nie sprawdzamy uczciwości kontrahenta.",
         },
         {
-          q: "Co z kontrahentami bez VAT?",
+          tytul: "Kontrahenci bez VAT",
           a: "Rachunki podmiotów niebędących podatnikami VAT, na przykład osób prywatnych, nie są na białej liście i oznaczymy je jako spoza listy. Przepisy dotyczą przelewów między firmami powyżej 15 000 zł.",
         },
         {
-          q: "Czy zapisujecie wgrane pliki?",
-          a: "Nie. Plik jest przetwarzany w pamięci, a po wysłaniu wyniku nie zostaje nigdzie zapisany.",
+          tytul: "Wgrane pliki",
+          a: "Plik jest przetwarzany w pamięci, a po wysłaniu wyniku nie zostaje nigdzie zapisany.",
         },
         {
           q: "Jak zrezygnować?",

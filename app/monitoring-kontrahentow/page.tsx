@@ -66,7 +66,7 @@ export default function Page() {
           a: "Piszemy o zmianie statusu VAT firmy (na przykład z czynnego na wykreślonego), o pojawieniu się albo zniknięciu rachunku w wykazie oraz o tym, że firmy nie ma już w wykazie.",
         },
         {
-          q: "Skąd dane?",
+          tytul: "Źródło danych",
           a: "Z wykazu podatników VAT Ministerstwa Finansów, czyli białej listy. Sprawdzamy go raz dziennie rano.",
         },
         {

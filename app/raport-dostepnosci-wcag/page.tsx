@@ -80,7 +80,7 @@ export default function Page() {
           a: "Zwracamy całą kwotę i wysyłamy o tym wiadomość. Po sprawdzeniu adresu możesz zamówić ponownie.",
         },
         {
-          q: "Kiedy przyjdzie faktura?",
+          tytul: "Faktura",
           a: "W ciągu 1 dnia roboczego na adres e-mail podany przy płatności.",
         },
       ]}

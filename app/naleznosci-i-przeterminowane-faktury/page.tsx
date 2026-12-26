@@ -82,11 +82,11 @@ export default function Page() {
           a: "Obejmuje faktury sprzedażowe z ostatnich 90 dni. Starsze niezapłacone faktury nie wchodzą do zestawienia.",
         },
         {
-          q: "Czy wysyłacie coś moim klientom?",
-          a: "Nie. Zestawienie dostajesz tylko Ty i opcjonalnie drugi adres, który podasz.",
+          tytul: "Nic nie wysyłamy klientom",
+          a: "Zestawienie dostajesz tylko Ty i opcjonalnie drugi adres, który podasz.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "NIP i token usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wysłane maile zostają w skrzynkach ich odbiorców.",
         },
         {

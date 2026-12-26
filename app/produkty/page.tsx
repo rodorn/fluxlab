@@ -180,11 +180,7 @@ const PYTANIA_PRODUKTY = [
   },
   {
     q: "Jak wygląda płatność?",
-    a: "Usługi ze stałą ceną płacisz online przed startem pracy (karta albo przelew), faktura VAT trafia do KSeF i przychodzi mailem. Usługi miesięczne rozliczamy na początku miesiąca. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
-  },
-  {
-    q: "Czy mogę zrezygnować z CRM?",
-    a: "Tak, w dowolnym dniu. Płacisz za dni korzystania.",
+    a: "Usługi ze stałą ceną płacisz online przed startem pracy (karta albo przelew), faktura VAT trafia do KSeF i przychodzi mailem. Usługi miesięczne rozliczamy na początku miesiąca, a z CRM rezygnujesz w dowolnym dniu i płacisz za dni korzystania. Większe wdrożenia ustalamy na piśmie, bez zaliczek.",
   },
 ];
 

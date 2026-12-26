@@ -73,7 +73,7 @@ export default function Page() {
           a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
         },
         {
-          q: "Co to znaczy, że rachunku nie ma na białej liście?",
+          tytul: "Rachunek spoza białej listy",
           a: "Numer rachunku z faktury nie jest przypisany do NIP-u sprzedawcy w wykazie Ministerstwa Finansów. Przed przelewem zapytaj kontrahenta o numer, najlepiej innym kanałem niż mail z fakturą.",
         },
         {
@@ -85,7 +85,7 @@ export default function Page() {
           a: "Nie. Dostajesz informację i sam decydujesz, co dalej. Nie mamy dostępu do Twojego banku.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "NIP i token usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wysłane maile zostają w skrzynkach ich odbiorców.",
         },
         {

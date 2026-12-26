@@ -70,12 +70,12 @@ export default function Page() {
           a: "Nie. Nie mamy dostępu do jawnej wyszukiwarki pojazdów poszukiwanych, więc tego nie obiecujemy. Zapytaj o to Policję albo sprawdź w ubezpieczalni.",
         },
         {
-          q: "Czy wycofanie dotyczy tego auta?",
+          tytul: "Wycofania a Twoje auto",
           a: "Zgłoszenia w Safety Gate obejmują konkretne partie i daty produkcji. Porównaj je z autem i zapytaj dealera marki o akcje serwisowe dla numeru VIN.",
         },
         {
-          q: "Czy cyfra kontrolna rozstrzyga o błędzie?",
-          a: "Tylko w autach z Ameryki Północnej. W europejskich VIN-ach dziewiąty znak nie musi być cyfrą kontrolną, więc niezgodność jest tylko uwagą.",
+          tytul: "Cyfra kontrolna VIN",
+          a: "Rozstrzyga o błędzie tylko w autach z Ameryki Północnej. W europejskich VIN-ach dziewiąty znak nie musi być cyfrą kontrolną, więc niezgodność jest tylko uwagą.",
         },
         {
           q: "Co jeśli wpiszę zły VIN?",

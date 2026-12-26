@@ -103,7 +103,7 @@ export default function Page() {
           a: "Najczęściej dlatego, że treść została zmieniona przed liczeniem: JSON przeformatowany przez framework, inne białe znaki albo inne kodowanie. Podpis liczy się z surowych bajtów żądania. Część dostawców, na przykład Stripe, dodaje do podpisu znacznik czasu i do niego służy osobne pole.",
         },
         {
-          q: "Jakie wyrażenia cron są obsługiwane?",
+          tytul: "Obsługiwane wyrażenia cron",
           a: "Standardowe pięć pól: minuta, godzina, dzień miesiąca, miesiąc i dzień tygodnia, z listami, zakresami i krokami. Działają też nazwy dni i miesięcy oraz skróty @daily, @hourly i podobne. Wyrażenia z sekundami lub rokiem nie są obsługiwane.",
         },
       ]}

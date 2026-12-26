@@ -109,7 +109,7 @@ export default function Page() {
           a: "Kliknij Drukuj / PDF i wybierz w oknie drukowania zapis do PDF. Drukowana jest sama kartka, bez formularza i reszty strony. Plik .doc otworzysz w Wordzie i w LibreOffice, gdzie możesz go dalej edytować.",
         },
         {
-          q: "Czym różni się umowa zlecenia od umowy o dzieło?",
+          tytul: "Zlecenie a umowa o dzieło",
           a: "Zlecenie dotyczy starannego działania, na przykład obsługi klienta czy prowadzenia profili. Umowa o dzieło dotyczy konkretnego, mierzalnego rezultatu, na przykład projektu graficznego czy raportu. Wybór wpływa na składki i odpowiedzialność, więc przy wątpliwościach zapytaj księgowego.",
         },
         {
@@ -117,8 +117,8 @@ export default function Page() {
           a: "Tak. Skopiuj tekst albo pobierz plik .doc i edytuj go dowolnie. W samym narzędziu zmieniasz pola i przełączasz klauzule, a treść bazowa pozostaje stała.",
         },
         {
-          q: "Czy checklisty zapisują się po zamknięciu strony?",
-          a: "Tak, w tej samej przeglądarce i na tym samym urządzeniu. Możesz dodać własne punkty, wyczyścić odhaczenia i wydrukować listę z zaznaczonymi pozycjami.",
+          tytul: "Zapis checklist",
+          a: "Odhaczenia zostają w tej samej przeglądarce i na tym samym urządzeniu. Możesz dodać własne punkty, wyczyścić odhaczenia i wydrukować listę z zaznaczonymi pozycjami.",
         },
       ]}
       formId="tool_generator_dokumentow"

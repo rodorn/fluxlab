@@ -80,7 +80,7 @@ export default function Page() {
           a: "Obowiązek dotyczy momentu obniżki, więc raport napisze, że nie ma czego sprawdzać w części o cenach. Część o zwrotach i tak zostanie sprawdzona.",
         },
         {
-          q: "Kiedy przyjdzie faktura?",
+          tytul: "Faktura",
           a: "W ciągu 1 dnia roboczego na adres e-mail podany przy płatności.",
         },
       ]}

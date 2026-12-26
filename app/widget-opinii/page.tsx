@@ -75,7 +75,7 @@ export default function Page() {
           a: "Średnia ocena i liczba opinii z Google odświeżają się same. Google nie udostępnia firmom pełnej listy opinii do wyświetlania, więc wybrane opinie wklejasz w panelu z linkiem do oryginału. Dodanie jednej zajmuje kilkanaście sekund, a kilkanaście naraz wkleisz listą.",
         },
         {
-          q: "Czy mogę pokazać tylko dobre opinie?",
+          tytul: "Wybór opinii",
           a: "Możesz ustawić minimalną ocenę i kolejność. Każda opinia prowadzi do oryginału, więc odwiedzający może sprawdzić, że jest prawdziwa. Pokazuj opinie prawdziwych klientów, inaczej narażasz się na zarzut wprowadzania w błąd.",
         },
         {

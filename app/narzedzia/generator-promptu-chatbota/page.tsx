@@ -93,7 +93,7 @@ export default function Page() {
           a: "Nie. Prompt ogranicza ryzyko, ale nie zastępuje testów. Przed uruchomieniem sprawdź bota na kilkunastu trudnych pytaniach: o cenę spoza bazy, o reklamację, o dane osobowe.",
         },
         {
-          q: "Co oznacza wskaźnik kompletności?",
+          tytul: "Wskaźnik kompletności",
           a: "To liczba punktów za wypełnione elementy: nazwa firmy, opis oferty, granice, eskalacja, kontakt, godziny i lista danych, których bot nie zbiera. Mierzy kompletność formularza, nie jakość samego tekstu.",
         },
         {

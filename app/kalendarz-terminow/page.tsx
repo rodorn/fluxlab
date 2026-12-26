@@ -89,8 +89,8 @@ export default function Page() {
           a: "Złóż kalendarz od nowa z nowymi odpowiedziami i zastąp nim stary. Sam link pozostaje taki sam dla tych samych odpowiedzi.",
         },
         {
-          q: "Czy muszę podawać maila?",
-          a: "Nie. Link do kalendarza powstaje od razu na tej stronie. Nie zapisujemy Twoich odpowiedzi ani nie wiemy, kto subskrybuje.",
+          tytul: "Bez podawania maila",
+          a: "Link do kalendarza powstaje od razu na tej stronie. Nie zapisujemy Twoich odpowiedzi ani nie wiemy, kto subskrybuje.",
         },
         {
           q: "Czy kalendarz uwzględnia estoński CIT albo rok obrotowy inny niż kalendarzowy?",

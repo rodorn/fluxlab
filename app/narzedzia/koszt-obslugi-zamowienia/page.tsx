@@ -96,7 +96,7 @@ export default function Page() {
           a: "To założenie, ile pracy człowieka zostaje po automatyzacji kroku, na przykład na sprawdzenie wyjątków. Faktura wystawiana automatycznie to zwykle ułamek minuty kontroli, ale pakowania paczki skrypt nie zastąpi. Każdą wartość możesz zmienić.",
         },
         {
-          q: "Jak liczony jest koszt zwrotów?",
+          tytul: "Koszt zwrotów",
           a: "Koszt zwrotu to czas obsługi razy odsetek zwrotów oraz przesyłka zwrotna, jeśli płaci ją sklep. Zakładamy, że zwrócony towar wraca na półkę, więc utraconej marży z nieudanej sprzedaży nie liczymy osobno.",
         },
         {
@@ -108,8 +108,8 @@ export default function Page() {
           a: "Liczba zamówień w miesiącu, przy której suma marż po kosztach obsługi równa się kosztom stałym sklepu. Osobno pokazujemy, od ilu zamówień automatyzacja zwraca swój miesięczny koszt.",
         },
         {
-          q: "Czy dane z pól są gdzieś wysyłane?",
-          a: "Nie. Liczenie odbywa się w Twojej przeglądarce. Wpisane wartości trafiają tylko do adresu strony, jeśli chcesz wysłać wynik dalej.",
+          tytul: "Dane zostają u Ciebie",
+          a: "Liczenie odbywa się w Twojej przeglądarce. Wpisane wartości trafiają tylko do adresu strony, jeśli chcesz wysłać wynik dalej.",
         },
       ]}
       formId="tool_koszt_obslugi_zamowienia"

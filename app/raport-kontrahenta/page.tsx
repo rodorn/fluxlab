@@ -80,8 +80,8 @@ export default function Page() {
           a: "PDF na kilka stron. Pierwsza: werdykt, wskaźnik ryzyka i 3 rzeczy do sprawdzenia przed przelewem. Dalej oś czasu firmy, a potem każde źródło osobno: wykaz VAT z rachunkami, pełna historia KRS, MSiG, listy sankcyjne UE, USA i MSWiA, ostrzeżenia KNF, orzeczenia sądów (SAOS), wzmianki w mediach, przetargi w TED, domena i poczta firmowa oraz mapa siedziby.",
         },
         {
-          q: "Czy raport pokazuje członków zarządu?",
-          a: "Nie. Podajemy tylko liczbę osób w organie i sposób reprezentacji. Danych osób fizycznych nie umieszczamy w raporcie.",
+          tytul: "Bez danych osób z zarządu",
+          a: "Podajemy tylko liczbę osób w organie i sposób reprezentacji. Danych osób fizycznych nie umieszczamy w raporcie.",
         },
         {
           q: "A jeśli firma nie jest w KRS?",
@@ -96,8 +96,8 @@ export default function Page() {
           a: "Gdy NIP jest błędny albo firmy nie ma w wykazie podatników VAT, zwracamy całą kwotę i dostajesz o tym maila.",
         },
         {
-          q: "Czy raport jest opinią o wiarygodności firmy?",
-          a: "Nie. Wskaźnik to suma punktów za sygnały znalezione w źródłach publicznych w dniu raportu, na przykład częste zmiany zarządu, spóźnione sprawozdania albo wzmianki o prokuraturze. To nie jest opinia prawna ani ocena uczciwości firmy.",
+          tytul: "To nie opinia o firmie",
+          a: "Wskaźnik to suma punktów za sygnały znalezione w źródłach publicznych w dniu raportu, na przykład częste zmiany zarządu, spóźnione sprawozdania albo wzmianki o prokuraturze. To nie jest opinia prawna ani ocena uczciwości firmy.",
         },
       ]}
       formId="order_raport_kontrahenta"

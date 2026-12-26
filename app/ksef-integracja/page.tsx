@@ -151,7 +151,7 @@ export default function KsefIntegracja() {
           a: `${PODATNICY.map((p) => p.opis).join(" ")} Odbierać faktury w KSeF muszą wszyscy od 1 lutego 2026. Do 31 grudnia 2026 nie ma kar za błędy, a od 1 stycznia 2027 numer KSeF trzeba podawać przy płatności.`,
         },
         {
-          q: "Co się zmienia w KSeF 1 stycznia 2027?",
+          tytul: "Zmiany od 1 stycznia 2027",
           a: "Kończą się przepisy przejściowe: znika limit 10 tys. zł miesięcznie na faktury poza KSeF, a faktury z kas też muszą przechodzić przez system. Kary z art. 106ni zostały przesunięte na 1 stycznia 2028 (nowelizację podpisał prezydent 16 grudnia 2026), ale sam obowiązek wystawiania faktur w KSeF zostaje bez zmian.",
         },
         {

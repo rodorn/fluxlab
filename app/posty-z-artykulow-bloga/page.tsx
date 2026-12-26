@@ -76,7 +76,7 @@ export default function Page() {
           a: "Nie. Dostajesz szkice mailem i sam decydujesz, co i gdzie opublikujesz.",
         },
         {
-          q: "Skąd się biorą szkice?",
+          tytul: "Skąd są szkice",
           a: "Model językowy pisze je na podstawie treści artykułu. Nie dopowiada faktów spoza tekstu, ale przed publikacją przeczytaj szkic i popraw ton.",
         },
         {

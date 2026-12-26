@@ -112,8 +112,8 @@ export default function Page() {
           a: "Nie. Rozpoznawanie odbywa się w Twojej przeglądarce. W adresie strony zapisują się tylko pola, które wpisałeś, jeśli chcesz wysłać wynik dalej.",
         },
         {
-          q: "Czy ranking zastępuje ocenę prawnika?",
-          a: "Nie. To narzędzie porządkuje oferty i pokazuje, o co zapytać. Zapisy o prawach autorskich, odpowiedzialności i danych osobowych przy większych projektach warto sprawdzić z prawnikiem.",
+          tytul: "Ranking nie zastępuje prawnika",
+          a: "To narzędzie porządkuje oferty i pokazuje, o co zapytać. Zapisy o prawach autorskich, odpowiedzialności i danych osobowych przy większych projektach warto sprawdzić z prawnikiem.",
         },
       ]}
       formId="tool_porownywarka_ofert_it"

@@ -72,7 +72,7 @@ export default function Page() {
           a: "Nie. To zestawienie publicznie dostępnych publikacji, nie pełny monitoring mediów. Wyszukiwarka wiadomości i kanały RSS pokazują część tego, co powstaje, a serwisy lokalne bywają pominięte. Jeśli ważna publikacja się nie pojawiła, odpisz na mail, a sprawdzimy, czy da się ją łapać.",
         },
         {
-          q: "Kto robi streszczenie?",
+          tytul: "Kto robi streszczenie",
           a: "Model AI firmy OpenAI. Dostaje tylko tytuły publikacji i Twoje frazy, nic więcej. Streszczenie to krótki przegląd tematów, nie ocena sytuacji, a linki zawsze prowadzą do oryginału.",
         },
         {
@@ -80,7 +80,7 @@ export default function Page() {
           a: "Publikacje, w których tytule albo opisie jest jedno ze wskazanych słów, nie trafiają do zestawienia. Pomaga, gdy nazwa firmy to też zwykłe słowo.",
         },
         {
-          q: "Co się dzieje z danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "Twoje frazy, adres e-mail i zebrane publikacje usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Zestawienia, które już dostałeś, zostają u Ciebie.",
         },
         {

@@ -128,7 +128,7 @@ export default function Page() {
         ]}
         faq={[
           {
-            q: "Czemu to jest za darmo?",
+            tytul: "Dlaczego za darmo",
             a: "Badanie robi automat. Wolimy, żeby właściciel sklepu przyszedł z gotową listą i sam zdecydował, czy zleca naprawę.",
           },
           {

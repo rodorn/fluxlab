@@ -68,11 +68,11 @@ export default function Page() {
           a: "Z mapy strony sitemap.xml każdego serwisu. Gdy serwis jej nie udostępnia, w raporcie jest „brak mapy”, a nie zgadywana liczba.",
         },
         {
-          q: "Dlaczego czasem nie ma opinii Google?",
+          tytul: "Opinie Google",
           a: "Opinie pokazujemy tylko wtedy, gdy wizytówka Google wskazuje tę samą domenę. Firmy bez wizytówki albo z inną stroną w wizytówce zostają oznaczone jako brak wizytówki.",
         },
         {
-          q: "Czy wyniki szybkości są stałe?",
+          tytul: "Wynik szybkości",
           a: "To jedno uruchomienie testu Google PageSpeed na telefonie, więc wynik może się różnić o kilka punktów między próbami.",
         },
         {

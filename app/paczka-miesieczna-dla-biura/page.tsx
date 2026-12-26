@@ -75,7 +75,7 @@ export default function Page() {
           a: "Tak. Adres biura w formularzu jest opcjonalny, a bez niego paczka trafia tylko do Ciebie.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "NIP i token usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wysłane maile zostają w skrzynkach ich odbiorców.",
         },
         {

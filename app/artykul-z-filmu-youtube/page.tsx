@@ -82,7 +82,7 @@ export default function Page() {
           a: "Przejrzyj go przed publikacją. Tekst robi AI z napisów filmu, a napisy automatyczne bywają błędne przy nazwach własnych i liczbach.",
         },
         {
-          q: "Co, gdy nie rozpoznacie kanału?",
+          tytul: "Nierozpoznany kanał",
           a: "Jeśli z podanego linku nie da się ustalić kanału, zwracamy całą kwotę.",
         },
         {

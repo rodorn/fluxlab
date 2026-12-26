@@ -115,7 +115,7 @@ export default function Page() {
           a: "Bo stawka B2B nie zawiera składek pracodawcy ani płatnego urlopu, a wykonawca sam finansuje sprzęt. Dla specjalisty to z kolei brak płatnego urlopu i zwolnienia oraz własne składki. Dlatego narzędzie liczy też, jaka stawka B2B wyrównuje etat po jego stronie.",
         },
         {
-          q: "Co oznacza „wdrożenie” w kosztach?",
+          tytul: "Wdrożenie w kosztach",
           a: "Okres, w którym nowa osoba jeszcze się uczy. Liczymy go jako miesięczny koszt razy liczba miesięcy razy 50%. To założenie, które zmienisz: zespół zewnętrzny często wchodzi w projekt szybciej, ale zależy to od tego, jak dobry masz brief.",
         },
         {
@@ -123,8 +123,8 @@ export default function Page() {
           a: "Nie. To rachunek orientacyjny do rozmowy. B2B może wymagać oceny, czy współpraca nie ma cech stosunku pracy, a przy etacie zasady premii czy PPK bywają różne. Konkretne składki potwierdź w księgowości.",
         },
         {
-          q: "Czy moje dane są gdzieś zapisywane?",
-          a: "Nie. Liczenie odbywa się w Twojej przeglądarce, a ustawienia trafiają tylko do adresu strony, jeśli chcesz wysłać wynik dalej.",
+          tytul: "Dane zostają u Ciebie",
+          a: "Liczenie odbywa się w Twojej przeglądarce, a ustawienia trafiają tylko do adresu strony, jeśli chcesz wysłać wynik dalej.",
         },
       ]}
       formId="tool_etat_b2b_outsourcing"

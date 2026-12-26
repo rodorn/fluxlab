@@ -74,8 +74,8 @@ export default function Page() {
           a: "Nie, dokumenty są jednorazowe. Po zmianie sklepu lub przepisów możesz kupić je ponownie.",
         },
         {
-          q: "Czy jest faktura?",
-          a: "Tak, na dane podane przy płatności, w 1 dzień roboczy.",
+          tytul: "Faktura",
+          a: "Wystawiamy ją na dane podane przy płatności, w 1 dzień roboczy.",
         },
       ]}
       formId="regulamin_ankieta"

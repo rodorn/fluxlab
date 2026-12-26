@@ -41,10 +41,6 @@ const faq = [
     q: "Kiedy opłaca się wspólne rozliczenie z małżonkiem?",
     a: "Gdy dochody małżonków mocno się różnią, zwłaszcza gdy jedno przekracza próg skali, a drugie zarabia mało albo wcale. Wspólnie rozliczają się tylko osoby na skali, w tym przedsiębiorcy na skali. W ciągu roku zaliczki płaci każdy osobno, różnica wraca w zeznaniu.",
   },
-  {
-    q: "Co zmienia uchwalona ustawa z druku nr 3293?",
-    a: "Na 2027 rok podnosi próg skali ze 120 000 zł do 130 000 zł i dodaje trzeci próg: 24% od 130 000 zł do 150 000 zł oraz 32% powyżej. Prezydent ją jednak zawetował, więc obowiązuje dotychczasowa skala. W kalkulatorze możesz porównać, jak wyglądałyby obliczenia według zawetowanej zmiany.",
-  },
 ];
 
 export default function KalkulatorPitPage() {
@@ -78,6 +74,9 @@ export default function KalkulatorPitPage() {
             <h2 className="h2-sekcji">Jak liczymy</h2>
             <p className="mt-3 text-gray-600 dark:text-gray-300">
               Podatek liczymy tak jak w zeznaniu: od dochodu odejmujemy składki społeczne, na liniowym i ryczałcie także odliczalną część zdrowotnej, podstawę zaokrąglamy do pełnych złotych. Składki ZUS bierzemy z tego samego silnika co w kalkulatorze ZUS. Przy umowie o pracę liczymy zaliczki narastająco, więc po przekroczeniu progu netto w ostatnich miesiącach roku spada. Ulg prorodzinnych, IKZE i darowizn nie uwzględniamy.
+            </p>
+            <p className="mt-3 text-gray-600 dark:text-gray-300">
+              Ustawa z druku nr 3293 na 2027 rok podnosiła próg skali ze 120 000 zł do 130 000 zł i dodawała trzeci próg: 24% od 130 000 zł do 150 000 zł oraz 32% powyżej. Prezydent ją jednak zawetował, więc obowiązuje dotychczasowa skala. W kalkulatorze możesz porównać, jak wyglądałyby obliczenia według zawetowanej zmiany.
             </p>
           </div>
 

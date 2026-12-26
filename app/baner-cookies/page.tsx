@@ -105,15 +105,15 @@ export default function Page() {
           a: "Baner realizuje wymogi, które zwykle badają UODO i UOKiK: zgoda przed zapisem, odmowa równie łatwa jak zgoda, puste pola wyboru, informacja o usługach, wycofanie w każdej chwili i dowód zgody. Zgodność strony zależy jeszcze od tego, czy oznaczysz wszystkie skrypty i opublikujesz politykę, dlatego sprawdź stronę w /kontrola-banera-cookies. Nie jest to porada prawna.",
         },
         {
-          q: "Co z Google Analytics bez zgody?",
+          tytul: "Google Analytics bez zgody",
           a: "Najbezpieczniej oznacz skrypt Google jako data-fl-zgoda, wtedy do czasu zgody nie wysyła nic (tryb podstawowy). Jeśli wczytasz tagi Google bez blokowania, w trybie zaawansowanym wysyłają one bez cookies anonimowe sygnały, co część prawników uważa za wymagające zgody.",
         },
         {
-          q: "Kto administruje danymi w archiwum zgód?",
+          tytul: "Archiwum zgód",
           a: "Ty jesteś administratorem, a my podmiotem przetwarzającym na podstawie umowy powierzenia (adres w stopce tej strony). Zapisujemy tylko losowy identyfikator, wybór, czas, wersję baneru, domenę i podstronę, bez adresu IP. Po rezygnacji pobierzesz archiwum w ciągu 30 dni.",
         },
         {
-          q: "Co się dzieje po rezygnacji?",
+          tytul: "Strona po rezygnacji",
           a: "Baner przestaje się wyświetlać, a oznaczone skrypty zostają zablokowane, więc strona nie zbiera danych bez zgody. Zdejmij wtedy kod ze strony albo podmień na inny baner. Archiwum zgód pobierzesz w panelu przez 30 dni.",
         },
         {

@@ -74,8 +74,8 @@ export default function Page() {
           a: "Strona główna i pierwsze pięć podstron, na które prowadzą jej linki, bez plików i zewnętrznych adresów.",
         },
         {
-          q: "Czy jest faktura?",
-          a: "Tak, na dane podane przy płatności, w 1 dzień roboczy.",
+          tytul: "Faktura",
+          a: "Wystawiamy ją na dane podane przy płatności, w 1 dzień roboczy.",
         },
       ]}
       formId="tlumaczenie_strony"

@@ -82,7 +82,7 @@ export default function Page() {
           a: "Nie. Wiadomości z przypomnieniami dostajesz tylko Ty i opcjonalnie drugi adres, który podasz. Do nabywców tekst wysyłasz sam.",
         },
         {
-          q: "Skąd znacie adres e-mail nabywcy?",
+          tytul: "Adres e-mail nabywcy",
           a: "Nie znamy go, w KSeF nie ma adresów nabywców. W odnośniku wpisujesz adres sam.",
         },
         {
@@ -90,7 +90,7 @@ export default function Page() {
           a: "Stan płatności bierzemy z faktury. Jeśli zapłata przyszła przelewem, ale faktura nie ma znacznika zapłaty, przypomnienie przyjdzie mimo to. Wtedy po prostu go nie wysyłaj.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "NIP i token usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wysłane maile zostają w skrzynkach ich odbiorców.",
         },
         {

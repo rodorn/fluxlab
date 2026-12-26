@@ -75,7 +75,7 @@ export default function Page() {
       ]}
       faq={[
         {
-          q: "Skąd macie dane mojej firmy?",
+          tytul: "Skąd są dane",
           a: "Z publicznej wizytówki firmy w Mapach Google, przez oficjalny interfejs Google. Pokazujemy to, co każdy widzi w wyszukiwarce.",
         },
         {
@@ -95,7 +95,7 @@ export default function Page() {
           a: "Nie. Strona ma ustawiony zakaz indeksowania, bo służy do wysłania klientowi adresu, nie do pozycjonowania. Własna domena i pozycjonowanie to osobna usługa.",
         },
         {
-          q: "Czy muszę być właścicielem firmy?",
+          tytul: "Kto może zamówić",
           a: "Strona zawiera wyłącznie dane publiczne. Opisujemy je jako wygenerowane z wizytówki Google i nie podajemy się za firmę. Usunięcie strony na prośbę firmy robimy od ręki.",
         },
       ]}

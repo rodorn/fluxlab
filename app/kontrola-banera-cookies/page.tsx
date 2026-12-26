@@ -70,8 +70,8 @@ export default function Page() {
           a: "Menedżer ładuje je po wczytaniu strony, więc nie widzimy, które mają warunek zgody. Raport zaznacza to jako pozycję do ręcznego sprawdzenia w kontenerze.",
         },
         {
-          q: "Czy raport jest poradą prawną?",
-          a: "Nie. To techniczna kontrola kodu. Czy baner spełnia wymogi prawa, ocenia prawnik.",
+          tytul: "To nie porada prawna",
+          a: "To techniczna kontrola kodu. Czy baner spełnia wymogi prawa, ocenia prawnik.",
         },
         {
           q: "Co, gdy strony nie da się pobrać?",

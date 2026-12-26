@@ -75,11 +75,11 @@ export default function Page() {
           a: "Nie. Używa wyłącznie odczytu raportów i jednego wywołania, które wysyła liczby do nas. Kod jest otwarty w mailu, możesz go przejrzeć albo pokazać agencji.",
         },
         {
-          q: "Co, gdy konto nie liczy konwersji?",
+          tytul: "Konto bez konwersji",
           a: "Wtedy nie da się ocenić, czy fraza przepala budżet, więc alertów nie wysyłamy. Raport napisze, że konwersje nie są zapisywane, i pokaże same koszty i kliknięcia.",
         },
         {
-          q: "Czy działa z kontem menedżera (MCC)?",
+          tytul: "Konto menedżera (MCC)",
           a: "Skrypt wklejasz w pojedynczym koncie reklamowym. Dla kilku kont wklej go w każdym z nich, a raporty przyjdą osobno.",
         },
         {

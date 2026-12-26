@@ -77,8 +77,8 @@ export default function Page() {
           a: "Dostaniesz mail z przeprosinami, a my anulujemy subskrypcję i zwrócimy całą opłatę. Możesz zamówić ponownie z nowym kluczem.",
         },
         {
-          q: "A PayU?",
-          a: "Na razie obsługujemy tylko Stripe.",
+          tytul: "Obsługiwane płatności",
+          a: "Na razie obsługujemy tylko Stripe, bez PayU.",
         },
         {
           q: "Jak zrezygnować?",

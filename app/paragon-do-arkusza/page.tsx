@@ -78,15 +78,15 @@ export default function Page() {
           a: "JPEG, PNG, WebP, GIF i PDF, od 8 KB do 12 MB, do 8 załączników w jednym mailu. Zdjęcia z iPhone'a w formacie HEIC wyślij w rozmiarze Rzeczywisty albo Duży, wtedy telefon zamieni je na JPEG. Jeśli zdjęcia nie da się odczytać, dostajesz o tym maila.",
         },
         {
-          q: "Czy to zastępuje księgowość albo ewidencję VAT?",
-          a: "Nie. To porządek w kosztach: lista paragonów z kwotą, VAT i kategorią. Paragon bez NIP nabywcy nie daje prawa do odliczenia VAT, a decyzje księgowe zostają po stronie Twojej księgowej.",
+          tytul: "To nie zastępuje księgowości",
+          a: "To porządek w kosztach: lista paragonów z kwotą, VAT i kategorią. Paragon bez NIP nabywcy nie daje prawa do odliczenia VAT, a decyzje księgowe zostają po stronie Twojej księgowej.",
         },
         {
           q: "Jaki jest limit?",
           a: "30 zdjęć w ciągu godziny i 300 w miesiącu. Po przekroczeniu miesięcznego limitu dostajesz maila, a od pierwszego dnia kolejnego miesiąca limit wraca do zera.",
         },
         {
-          q: "Co się dzieje z danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "Konto, adres i wszystkie pozycje z arkusza usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wcześniej pobierz CSV.",
         },
         {

@@ -67,7 +67,7 @@ export default function Page() {
           a: "Zwykle po 5 do 10 minutach: alert wysyłamy, gdy dwa kolejne sprawdzenia w odstępie 5 minut nie dadzą poprawnej odpowiedzi.",
         },
         {
-          q: "Czy są alerty SMS?",
+          tytul: "Alerty SMS",
           a: "Na razie alerty idą mailem. Jeśli SMS jest dla Ciebie ważny, napisz do nas przez formularz.",
         },
         {

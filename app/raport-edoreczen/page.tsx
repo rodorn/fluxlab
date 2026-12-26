@@ -93,8 +93,8 @@ export default function Page() {
           a: "Zawody zaufania publicznego mają obowiązek od 1 stycznia 2025, niezależnie od formy działalności, a podmioty publiczne także. Raport pokazuje terminy dla firm i spółek, więc takie osoby powinny to uwzględnić.",
         },
         {
-          q: "Czy muszę podawać maila?",
-          a: "Nie. Zapytanie leci wprost do rejestrów i wraca na stronę. Nie zapisujemy numerów, które wpisujesz.",
+          tytul: "Bez podawania maila",
+          a: "Zapytanie leci wprost do rejestrów i wraca na stronę. Nie zapisujemy numerów, które wpisujesz.",
         },
       ]}
       formId="order_raport_edoreczen"

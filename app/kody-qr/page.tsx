@@ -83,7 +83,7 @@ export default function Page() {
           a: "Bez potwierdzenia nikt nie mógłby założyć kodu na cudzy adres. Kod zaczyna przekierowywać po jednym kliknięciu w mailu.",
         },
         {
-          q: "Jakie adresy można wpisać?",
+          tytul: "Jakie adresy można wpisać",
           a: "Dowolną publiczną stronę. Nie przyjmujemy adresów IP, sieci lokalnych ani skracaczy typu bit.ly, bo dwa przekierowania z rzędu psują skan na części telefonów.",
         },
         {

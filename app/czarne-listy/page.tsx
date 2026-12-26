@@ -65,7 +65,7 @@ export default function Page() {
       ]}
       faq={[
         {
-          q: "Czemu to jest za darmo?",
+          tytul: "Dlaczego za darmo",
           a: "Sprawdzenie to kilkadziesiąt zapytań DNS. Wolimy, żebyś zobaczył, że potrafimy wykryć problem z pocztą, niż zapłacił za coś, czego nie widać.",
         },
         {

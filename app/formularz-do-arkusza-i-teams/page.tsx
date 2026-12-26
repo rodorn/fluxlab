@@ -73,11 +73,11 @@ export default function Page() {
           a: "W mailu po zamówieniu dostajesz formułę IMPORTDATA z Twoim adresem. Wklejasz ją w komórkę A1 pustego arkusza, a Google sam odświeża zgłoszenia mniej więcej co godzinę.",
         },
         {
-          q: "Skąd wziąć adres webhooka Slacka lub Teams?",
+          tytul: "Adres webhooka Slacka lub Teams",
           a: "W Slacku utwórz Incoming Webhook dla wybranego kanału. W Teams dodaj w kanale przepływ Workflows z wyzwalaczem „Gdy odebrano żądanie webhooka”. Adres wklejasz na stronie ustawień z maila.",
         },
         {
-          q: "Gdzie trzymacie zgłoszenia i jak długo?",
+          tytul: "Przechowywanie zgłoszeń",
           a: "W naszej bazie, przez 90 dni od zgłoszenia. Po rezygnacji formularz przestaje przyjmować zgłoszenia, a dane usuwamy po 30 dniach.",
         },
         {

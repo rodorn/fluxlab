@@ -37,6 +37,9 @@ export interface Tier {
   kup?: string;
 }
 
+type Pytanie = { q: string; a: string; linki?: LinkWTekscie[] };
+type Zasada = { tytul: string; a: string; linki?: LinkWTekscie[] };
+
 export interface ProductLandingProps {
   /** Krótki formularz w hero widoczny dla każdego, nie tylko dla wejść z reklamy. */
   krotkiZawsze?: { naglowek: string; opis: string; przycisk: string; kanal?: boolean; bezTelefonu?: boolean };
@@ -82,7 +85,8 @@ export interface ProductLandingProps {
   /** Zdania z odnosnikiem do pokrewnej strony, wstawiane pod opisem zakresu. */
   powiazane?: { przed: string; kotwica: string; href: string; po: string }[];
   pricing: Tier[];
-  faq: { q: string; a: string; linki?: LinkWTekscie[] }[];
+  /** Najwyżej 4 pytania; pozycja z `tytul` zamiast `q` trafia do „Jak to działa”. */
+  faq: (Pytanie | Zasada)[];
   formId: string;
   /** Dodatkowy blok pod formularzem, na przykład płatny wariant narzędzia. */
   poFormularzu?: ReactNode;
@@ -203,19 +207,9 @@ export default function ProductLanding(p: ProductLandingProps) {
         {kupEtykieta}
       </a>
     ));
-  const faq = kupId
-    ? [
-        ...p.faq,
-        {
-          q: "Czy dostanę fakturę?",
-          a: "Tak. W formularzu płatności podajesz dane do faktury, a fakturę VAT wystawiamy na te dane.",
-        },
-        {
-          q: "Ile to trwa i co dostaję po płatności?",
-          a: poZaplacie(kupId, OFERTA[kupId]),
-        },
-      ].filter((f, i, t) => t.findIndex((x) => x.q === f.q) === i)
-    : p.faq;
+  // Faktura i przebieg po płatności są przy cenie i w bloku dla księgowości.
+  const faq = p.faq.filter((f): f is Pytanie => "q" in f);
+  const zasady = p.faq.filter((f): f is Zasada => "tytul" in f);
   const formularz = (
     <div id="zamow" className="mt-16 scroll-mt-20">
       <LandingForm
@@ -522,7 +516,7 @@ export default function ProductLanding(p: ProductLandingProps) {
               <span className="ml-3 text-sm font-semibold text-accent group-open:hidden">Rozwiń</span>
             </summary>
           <div className="sierota-md-2 mt-6 grid gap-6 md:grid-cols-2 mx-auto max-w-3xl">
-            {p.checks.map((c) => (
+            {[...p.checks, ...zasady.map((z) => ({ title: z.tytul, desc: zLinkami(z.a, z.linki) }))].map((c) => (
               <div
                 key={c.title}
                 className="rounded-2xl border border-gray-200/80 dark:border-gray-800/80 bg-white/60 dark:bg-gray-900/40 p-6"

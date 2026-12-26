@@ -87,7 +87,7 @@ export default function Page() {
           a: "Tak. Skopiuj link do planu albo podsumowanie tekstowe, albo zapisz stronę jako PDF. Link zawiera stan formularza w adresie, więc uważaj, komu go wysyłasz.",
         },
         {
-          q: "Dlaczego funkcja Should nie weszła, a Could weszła?",
+          tytul: "Gdy ważniejsza funkcja się nie mieści",
           a: "Funkcje dobieramy po kolei według priorytetu, ale pomijamy tę, która się nie mieści. Mniejsza funkcja niższego priorytetu może wypełnić resztę budżetu.",
         },
       ]}

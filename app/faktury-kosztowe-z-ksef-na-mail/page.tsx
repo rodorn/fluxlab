@@ -83,11 +83,11 @@ export default function Page() {
           a: "Rano, po siódmej. Wiadomość zawiera faktury, które pojawiły się w KSeF od poprzedniego maila.",
         },
         {
-          q: "Co z fakturami, gdy token przestanie działać?",
+          tytul: "Gdy token przestanie działać",
           a: "Wyślemy Ci wiadomość z linkiem do formularza, w którym podasz nowy token. Faktury z czasu przerwy dojdą po jego podaniu.",
         },
         {
-          q: "Co się dzieje z moimi danymi po rezygnacji?",
+          tytul: "Dane po rezygnacji",
           a: "NIP i token usuwamy przy najbliższym przebiegu po anulowaniu subskrypcji. Wysłane maile zostają w skrzynkach ich odbiorców.",
         },
         {

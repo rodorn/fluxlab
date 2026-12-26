@@ -74,7 +74,7 @@ export default function Page() {
           a: "Aplikacja nie przeszła jeszcze pełnej weryfikacji Google, więc pojawia się ekran „Aplikacja nie jest zweryfikowana”. Klikasz „Zaawansowane” i „Przejdź do fluxlab.pl”.",
         },
         {
-          q: "Jak odwołać dostęp?",
+          tytul: "Odwołanie dostępu",
           a: "W ustawieniach konta Google, w uprawnieniach aplikacji, usuwasz Fluxlab Automaty. Usługa przestaje działać i wysyła mail z informacją.",
         },
         {
