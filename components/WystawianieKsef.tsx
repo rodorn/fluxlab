@@ -122,6 +122,7 @@ export default function WystawianieKsef({
           Poprzedni token przestał działać. Wygeneruj nowy w Aplikacji
           Podatnika KSeF z uprawnieniami do wystawiania i przeglądania
           faktur. Wgrane wcześniej pliki zostaną wystawione zaraz po zapisaniu.
+          Przy tworzeniu tokena ustaw okres ważności 365 dni: od 1 stycznia 2027 r. token bez wskazanego okresu działa tylko 90 dni, a potem usługa stanie.
         </p>
         <label className="block">
           <span className={ETYKIETA}>Token KSeF</span>
@@ -157,6 +158,7 @@ export default function WystawianieKsef({
           <p className="text-sm text-gray-600 dark:text-gray-400">
             Token generujesz w Aplikacji Podatnika KSeF: zakładka Tokeny,
             Generuj token, uprawnienia do wystawiania i przeglądania faktur.
+            Przy tworzeniu tokena ustaw okres ważności 365 dni: od 1 stycznia 2027 r. token bez wskazanego okresu działa tylko 90 dni, a potem usługa stanie.
             Token zapisujemy zaszyfrowany, używamy go tylko do wystawienia
             faktur z Twoich plików i usuwamy po anulowaniu subskrypcji.
           </p>

@@ -69,7 +69,7 @@ export default function DostepKsef({ sesja, codziennie = false, kontrola = false
     <form onSubmit={wyslij} className="grid gap-4">
       <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Dane firmy do KSeF</h1>
       <p className="text-sm text-gray-600 dark:text-gray-400">
-        Token generujesz w Aplikacji Podatnika KSeF: zakładka Tokeny, Generuj token, uprawnienie do przeglądania faktur. Token
+        Token generujesz w Aplikacji Podatnika KSeF: zakładka Tokeny, Generuj token, uprawnienie do przeglądania faktur. Przy tworzeniu tokena ustaw okres ważności 365 dni: od 1 stycznia 2027 r. token bez wskazanego okresu działa tylko 90 dni, a potem usługa stanie. Token
         zapisujemy zaszyfrowany, używamy go tylko do pobrania faktur i usuwamy po anulowaniu subskrypcji.
       </p>
       <label className="block">
