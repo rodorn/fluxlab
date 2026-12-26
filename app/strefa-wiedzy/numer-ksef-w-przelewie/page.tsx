@@ -11,14 +11,13 @@ import { dataZmiany } from "@/lib/data-zmiany";
 const ADRES = "/strefa-wiedzy/numer-ksef-w-przelewie";
 
 const OPIS =
-  "Numer KSeF w przelewie od 1 stycznia 2027: płacąc czynnemu podatnikowi VAT za fakturę z KSeF, podajesz go w tytule, także w MPP. Co zmienić w płatnościach.";
+  "Numer KSeF w przelewie od 1 stycznia 2027: wklej numer i skopiuj gotowy tytuł przelewu albo komunikat MPP. Kto musi go podać i kiedy nie trzeba.";
 
 export const metadata: Metadata = {
-  title: "Od 1.01.2027 numer KSeF w przelewie | Fluxlab",
-  description:
-    "Numer KSeF w przelewie od 1 stycznia 2027: płacąc czynnemu podatnikowi VAT za fakturę z KSeF, podajesz go w tytule, także w MPP. Co zmienić w płatnościach.",
+  title: "Numer KSeF w przelewie od 2027: wzór tytułu i MPP | Fluxlab",
+  description: OPIS,
   openGraph: {
-    title: "Od 1 stycznia 2027 numer KSeF w przelewie",
+    title: "Numer KSeF w przelewie od 2027: wzór tytułu i MPP",
     description: OPIS,
     locale: "pl_PL",
     type: "article",

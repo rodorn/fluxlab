@@ -137,7 +137,13 @@ export default function Limit10TysPozaKsefArticle() {
                 ))}
               </div>
               <p className="mt-6 text-gray-600 dark:text-gray-400 leading-relaxed">
-                Numer KSeF w przelewie?{" "}
+                <Link
+                  href="/strefa-wiedzy/numer-ksef-w-przelewie"
+                  className="text-accent hover:underline"
+                >
+                  Numer KSeF w przelewie
+                </Link>
+                ?{" "}
                 <Link href="/numer-ksef" className="text-accent hover:underline">
                   Sprawdź go
                 </Link>

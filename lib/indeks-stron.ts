@@ -1939,8 +1939,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/strefa-wiedzy/numer-ksef-w-przelewie",
-    "tytul": "Numer KSeF w tytule przelewu od 2027",
-    "opis": "Od 1 stycznia 2027 płacąc innemu czynnemu podatnikowi VAT za fakturę z KSeF, podajesz w tytule przelewu jej numer KSeF, także w MPP. Co zmienić w płatnościach."
+    "tytul": "Numer KSeF w przelewie od 2027: wzór tytułu i MPP",
+    "opis": "Numer KSeF w przelewie od 1 stycznia 2027: wklej numer i skopiuj gotowy tytuł przelewu albo komunikat MPP. Kto musi go podać i kiedy nie trzeba."
   },
   {
     "url": "/strefa-wiedzy/oznaczenia-jpk-ksef",

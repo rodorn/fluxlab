@@ -155,8 +155,14 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
                 >
                   UPO
                 </Link>
-                . Bez tego numer do przelewu szukasz w systemie, a dowodu terminu
-                nie masz w archiwum.
+                . Bez tego{" "}
+                <Link
+                  href="/strefa-wiedzy/numer-ksef-w-przelewie"
+                  className="text-accent hover:underline"
+                >
+                  numer KSeF do przelewu
+                </Link>{" "}
+                szukasz w systemie, a dowodu terminu nie masz w archiwum.
               </p>
             </section>
 

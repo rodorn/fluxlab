@@ -148,9 +148,9 @@ export default function FakturyKosztoweZKsefArticle() {
                 <Link href="/numer-ksef" className={link}>
                   naszym narzędziem do numeru KSeF
                 </Link>
-                , a pojęcie wyjaśnia{" "}
-                <Link href="/slownik#ksef" className={link}>
-                  słownik
+                , a tytuł płatności skopiujesz z tekstu{" "}
+                <Link href="/strefa-wiedzy/numer-ksef-w-przelewie" className={link}>
+                  numer KSeF w przelewie
                 </Link>
                 . Gdy faktury kosztowe mają same trafiać do księgowości albo
                 arkusza, robimy{" "}
