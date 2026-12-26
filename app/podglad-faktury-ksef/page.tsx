@@ -34,7 +34,7 @@ const faq = [
   },
   {
     q: "Czy ten PDF jest fakturą?",
-    a: "Nie. Fakturą jest plik XML w KSeF, a PDF to jego podgląd do przeczytania i akceptacji. Na dole jest adres, pod którym sprawdzisz fakturę w KSeF.",
+    a: "Nie. Fakturą jest plik XML w KSeF, a PDF to jego podgląd do przeczytania i akceptacji. Na dole jest kod QR i adres, pod którym sprawdzisz fakturę w KSeF. Pod kodem na wydruku dla klienta ma być numer KSeF.",
   },
   {
     q: "Czy widzicie moje faktury?",

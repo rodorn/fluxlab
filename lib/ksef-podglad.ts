@@ -1,5 +1,7 @@
 /** Odczyt pliku XML faktury z KSeF (FA(1), FA(2), FA(3)) i gotowa kartka do wydruku. Liczone w przeglądarce. */
 
+import { qrSvg } from "./qr-svg";
+
 export type Podglad = {
   numer: string;
   data: string;
@@ -11,8 +13,13 @@ export type Podglad = {
   netto: number;
   vat: number;
   termin: string;
-  html: string;
+  /** Numer KSeF z nazwy pliku; w samym XML go nie ma. */
+  numerKsef: string;
+  /** Kartka z podanym numerem KSeF pod kodem QR. */
+  html: (numerKsef: string) => string;
 };
+
+export const NUMER_KSEF = /\d{10}-\d{8}-[0-9A-F]{6}-?[0-9A-F]{6}-[0-9A-F]{2}/i;
 
 const RODZAJE: Record<string, string> = {
   VAT: "Faktura VAT",
@@ -118,7 +125,7 @@ header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;bo
 .dwa{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0}.t{overflow-x:auto;margin-top:12px}table{width:100%;border-collapse:collapse}
 th,td{border-bottom:1px solid #ddd;padding:6px 4px;text-align:left;vertical-align:top}th{font-size:11px;color:#555;font-weight:600}
 .k{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.przed td{color:#666;font-style:italic}.razem{margin-top:16px;text-align:right;font-size:20px;font-weight:700}
-.u{margin-top:16px;border-top:1px solid #ddd;padding-top:10px}.u p{margin-top:3px}footer{margin-top:20px;font-size:10px;color:#555}
+.u{margin-top:16px;border-top:1px solid #ddd;padding-top:10px}.u p{margin-top:3px}footer{margin-top:20px;font-size:10px;color:#555;break-inside:avoid}.qr{margin-bottom:8px}.qr svg{display:block;width:38mm;margin-left:-3mm}.qr p{color:#111}
 @media(max-width:560px){body{padding:16px}.dwa{grid-template-columns:1fr;gap:12px}.poz thead{display:none}.poz tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid #ddd;padding:8px 0}.poz td{border:0;padding:2px 0;text-align:left}.poz td:first-child{display:none}.poz td:nth-child(2){grid-column:1/-1;font-weight:600}.poz td[data-n]::before{content:attr(data-n) ": ";color:#555;font-weight:400}}
 @page{size:A4;margin:14mm}@media print{body{padding:0}.t{overflow:visible}tr{break-inside:avoid}}`;
 
@@ -128,7 +135,10 @@ const base64url = (b: ArrayBuffer) =>
     .replace(/\//g, "_")
     .replace(/=+$/, "");
 
-export async function czytajFakture(bajty: ArrayBuffer): Promise<Podglad> {
+export async function czytajFakture(
+  bajty: ArrayBuffer,
+  nazwaPliku = "",
+): Promise<Podglad> {
   // Plik z innego programu bywa w windows-1250; deklaracja jest w pierwszej linii.
   const poczatek = new TextDecoder("latin1").decode(bajty.slice(0, 200));
   const kod = /encoding=["']([\w-]+)["']/i.exec(poczatek)?.[1] ?? "utf-8";
@@ -274,14 +284,17 @@ export async function czytajFakture(bajty: ArrayBuffer): Promise<Podglad> {
   const link = `https://qr.ksef.mf.gov.pl/invoice/${encodeURIComponent(nip)}/${d}-${m}-${r}/${skrot}`;
   const brutto = Number(tx(fa, "P_15")) || 0;
 
-  const html = `<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${x(numer.replace(/[\\/:*?"<>|]+/g, "-"))}</title><style>${STYL}</style></head><body>
+  const kodQr = nip && data ? qrSvg(link) : "";
+  const html = (
+    numerKsef: string,
+  ) => `<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${x(numer.replace(/[\\/:*?"<>|]+/g, "-"))}</title><style>${STYL}</style></head><body>
 <header><div><h1>${RODZAJE[rodzaj] ?? "Faktura"}<br>${x(numer)}</h1></div><div><p>Data wystawienia: <b>${x(data)}</b></p>${tx(fa, "P_1M") ? `<p>Miejsce: ${x(tx(fa, "P_1M"))}</p>` : ""}</div></header>
 <div class="dwa">${strona(el(f, "Podmiot1"), "Sprzedawca")}${strona(el(f, "Podmiot2"), "Nabywca")}${p3.map((p) => strona(p, "Inny podmiot")).join("")}</div>
 ${tabela(pozycje, "")}${tabela(zamowienie, "Z")}
 ${sumy ? `<div class="t"><table><thead><tr><th>Stawka</th><th class="k">Netto</th><th class="k">VAT</th></tr></thead><tbody>${sumy}</tbody></table></div>` : ""}
 <p class="razem">Razem brutto: ${kwota(tx(fa, "P_15"))} ${x(waluta)}</p>
 ${uwagi.length ? `<div class="u">${uwagi.join("")}</div>` : ""}
-<footer>Podgląd pliku XML faktury z KSeF. Sprawdzenie w KSeF: ${x(link)}</footer></body></html>`;
+<footer>${kodQr ? `<div class="qr">${kodQr}<p>${x(numerKsef)}</p></div>` : ""}<p>Podgląd pliku XML faktury z KSeF. Sprawdzenie w KSeF: ${x(link)}</p></footer></body></html>`;
 
   return {
     numer,
@@ -294,6 +307,7 @@ ${uwagi.length ? `<div class="u">${uwagi.join("")}</div>` : ""}
     netto,
     vat,
     termin: termin[0] ?? "",
+    numerKsef: NUMER_KSEF.exec(nazwaPliku)?.[0].toUpperCase() ?? "",
     html,
   };
 }

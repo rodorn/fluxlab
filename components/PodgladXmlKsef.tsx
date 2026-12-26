@@ -2,7 +2,12 @@
 
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { csvFaktur, czytajFakture, type Podglad } from "@/lib/ksef-podglad";
+import {
+  csvFaktur,
+  czytajFakture,
+  NUMER_KSEF,
+  type Podglad,
+} from "@/lib/ksef-podglad";
 import { xmlFaktury } from "@/lib/ksef-xml";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
@@ -73,7 +78,7 @@ export default function PodgladXmlKsef() {
       zle.push(`Pokazujemy pierwsze ${MAX} z ${pliki.length} plików.`);
     for (const p of pliki.slice(0, MAX)) {
       try {
-        ok.push(await czytajFakture(await p.arrayBuffer()));
+        ok.push(await czytajFakture(await p.arrayBuffer(), p.name));
       } catch (e) {
         zle.push(`${p.name}: ${(e as Error).message}`);
       }
@@ -198,10 +203,37 @@ export default function PodgladXmlKsef() {
                 Zestawienie do Excela
               </button>
             </div>
+            {!f.numerKsef && (
+              <label className="mt-4 block text-sm font-medium text-gray-900 dark:text-white">
+                Numer KSeF pod kod QR
+                <input
+                  key={ktora}
+                  data-prywatne=""
+                  placeholder="np. 5260250274-20270104-0A1B2C3D4E5F-7A"
+                  autoComplete="off"
+                  onChange={(e) => {
+                    const nr = NUMER_KSEF.exec(e.target.value)?.[0];
+                    if (nr)
+                      setFaktury((w) =>
+                        w.map((a, i) =>
+                          i === ktora
+                            ? { ...a, numerKsef: nr.toUpperCase() }
+                            : a,
+                        ),
+                      );
+                  }}
+                  className="mt-1 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-base text-gray-900 outline-none focus:border-accent dark:border-gray-700 dark:bg-gray-950 dark:text-white"
+                />
+                <span className="mt-1 block text-xs font-normal text-gray-600 dark:text-gray-400">
+                  Potrzebny, gdy dajesz wydruk klientowi. W pliku XML go nie ma,
+                  znajdziesz go w KSeF albo w UPO.
+                </span>
+              </label>
+            )}
             <iframe
               ref={ramka}
               title={`Faktura ${f.numer}`}
-              srcDoc={f.html}
+              srcDoc={f.html(f.numerKsef)}
               sandbox="allow-same-origin allow-modals"
               onLoad={dopasuj}
               className="mt-4 w-full rounded-lg border border-gray-200 bg-white dark:border-gray-700"

@@ -392,6 +392,7 @@ export const SEKCJE: Sekcja[] = [
           s("/ksef-integracja", "Integracja z KSeF"),
           s("/ksef-2027", "Lista KSeF na 2027"),
           s("/numer-ksef", "Sprawdzenie numeru KSeF"),
+          s("/podglad-faktury-ksef", "Podgląd faktury KSeF"),
           s("/faktury-kosztowe-z-ksef-na-mail", "Faktury kosztowe z KSeF na maila"),
           s("/kontrola-faktur-kosztowych", "Kontrola faktur kosztowych przed zapłatą"),
           s("/naleznosci-i-przeterminowane-faktury", "Należności i przeterminowane faktury"),

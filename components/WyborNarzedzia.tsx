@@ -193,6 +193,11 @@ const SYTUACJE: Sytuacja[] = [
       "Najpierw policzmy, ile to kosztuje, a potem sprawdźmy, gdzie w procesie jest największa luka.",
     wskazania: [
       {
+        href: "/podglad-faktury-ksef",
+        powod:
+          "Dostajesz faktury jako pliki XML z KSeF? Otworzysz je jak zwykłe faktury i zrobisz z nich zestawienie do Excela, bez przepisywania.",
+      },
+      {
         href: "/sygnaly-automatyzacji",
         powod:
           "Dziewięć zdań do zaznaczenia i ocena, czy automatyzacja się zwróci, zanim zaczniesz cokolwiek liczyć.",
