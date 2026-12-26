@@ -289,6 +289,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       {
         href: "/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc",
         tytul: "Halucynacje chatbota: jak je ograniczyć",
@@ -411,6 +412,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/przekazanie-rozmowy-do-czlowieka", tytul: "Przekazanie rozmowy do człowieka" },
       { href: "/strefa-wiedzy/chatbot-do-zbierania-leadow", tytul: "Chatbot do zbierania leadów" },
@@ -523,6 +525,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/chatbot-a-rodo-i-dane-klientow", tytul: "Chatbot a RODO i dane klientów" },
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
       { href: "/strefa-wiedzy/agent-ai-a-chatbot-roznice", tytul: "Agent AI a chatbot" },
@@ -638,6 +641,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/chatbot-a-rodo-i-dane-klientow", tytul: "Chatbot a RODO i dane klientów" },
       { href: "/strefa-wiedzy/przekazanie-rozmowy-do-czlowieka", tytul: "Przekazanie rozmowy do człowieka" },
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
@@ -763,6 +767,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/ai-w-automatyzacji-firm", tytul: "AI w automatyzacji firm" },
@@ -879,6 +884,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/przekazanie-rozmowy-do-czlowieka", tytul: "Przekazanie rozmowy do człowieka" },
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
@@ -999,6 +1005,7 @@ export const poradnikiChatbot: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy od 790 zł" },
       { href: "/strefa-wiedzy/czy-chatbot-sie-oplaca", tytul: "Czy chatbot się opłaca" },
       { href: "/strefa-wiedzy/baza-wiedzy-dla-chatbota", tytul: "Baza wiedzy dla chatbota" },
       { href: "/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc", tytul: "Halucynacje chatbota" },
