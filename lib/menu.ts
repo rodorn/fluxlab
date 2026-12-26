@@ -171,6 +171,7 @@ export const MENU: PozycjaMenu[] = [
       {
         tytul: "KSeF i e-Doręczenia",
         linki: [
+          l("/faktury-z-excela-do-ksef"),
           l("/ksef-integracja"),
           l("/ksef-2027"),
           l("/numer-ksef"),
@@ -394,6 +395,7 @@ export const OPIS_MENU: Record<string, string> = {
   "/czujka-rejestrowa": "Alarm, gdy kontrahent znika",
   "/analiza-lokalizacji": "Czy punkt ma klientów w okolicy",
   "/audyt-kurierski": "Nadpłaty na fakturach kurierów",
+  "/faktury-z-excela-do-ksef": "Bez programu do faktur, 49 zł/mies.",
   "/ksef-integracja": "Faktury do KSeF z Twojego systemu",
   "/ksef-2027": "Lista rzeczy do zrobienia przed KSeF",
   "/numer-ksef": "Sprawdź numer faktury w KSeF",

@@ -159,10 +159,10 @@ const KARTY_START = [
     "Wykaz VAT, KRS i MSiG w jednym PDF.",
   ],
   [
-    "/pakiet-formularz-crm-mail",
-    "Formularz, CRM i mail",
-    "1 200 zł",
-    "Gotowe w 5 dni, płatność online.",
+    "/faktury-z-excela-do-ksef",
+    "Faktury z Excela do KSeF",
+    "49 zł/mies.",
+    "Pierwsze 14 dni za darmo, bez karty.",
   ],
 ] as const;
 
@@ -241,6 +241,7 @@ const WYNIKI = [
 const USLUGI_HERO = [
   { nazwa: `${nazwaFilaru("/automatyzacja-procesow-biznesowych")} od 900 zł`, href: "/automatyzacja-procesow-biznesowych" },
   { nazwa: "Asystent AI od 790 zł", href: "/asystent-ai-na-stronie" },
+  { nazwa: "Faktury z Excela do KSeF, 49 zł/mies.", href: "/faktury-z-excela-do-ksef" },
 ];
 
 export default function StronaGlowna({
