@@ -899,7 +899,7 @@ export function poZaplacie(id: string, o: Oferta): string {
     return "Po płatności odpisujemy, jakich dostępów potrzebujemy. Gdy zakres krytycznych poprawek z raportu jest większy niż 150 zł, piszemy o tym przed pracą i dopłacasz różnicę tylko za Twoją zgodą.";
   if (id === "ksef-erp-odbior" || id === "ksef-erp-wystawianie")
     return "Po płatności dostajesz mailem listę dostępów, a 5 dni roboczych liczymy od ich otrzymania. Gdy integracja mimo dostępów nie ruszy, zwracamy pieniądze.";
-  if (o.dostep) return "Dostęp otwiera się od razu po płatności.";
+  if (o.dostep) return "Dostęp otwiera się od razu po zamówieniu.";
   if (o.wgraj)
     return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem, najpóźniej w 1 dzień roboczy.";
   if (["omnibus-sklep", "firma-raport", "wcag-raport"].includes(id))

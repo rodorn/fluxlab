@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import SprawdzArkuszKsef from "@/components/SprawdzArkuszKsef";
 
 export const metadata: Metadata = {
   title: "Faktury z Excela do KSeF, 49 zł/mies. | Fluxlab",
@@ -22,7 +23,10 @@ export default function Page() {
       eyebrow="KSeF dla firm"
       h1="Faktury z Excela wystawiane prosto w KSeF"
       lead="Prowadzisz sprzedaż w arkuszu i nie chcesz kupować programu do fakturowania tylko dlatego, że KSeF jest obowiązkowy. Wgrywasz plik z pozycjami, my budujemy z niego faktury FA(3), wystawiamy je w KSeF Twoim tokenem i odsyłamy na maila zestawienie z numerami KSeF."
-      ctaLabel="Włącz wystawianie z Excela"
+      tool={<SprawdzArkuszKsef />}
+      narzedzieWyzej
+      bezNazwyNarzedzia
+      ctaLabel="Sprawdź swój arkusz za darmo"
       ctaZamow="Włącz wystawianie z Excela, 49 zł/mies."
       ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
@@ -42,7 +46,7 @@ export default function Page() {
       checks={[
         {
           title: "Jeden plik, wiele faktur",
-          desc: "Jeden wiersz to jedna pozycja. Wiersze o tym samym numerze tworzą jedną fakturę, więc w jednym pliku wysyłasz do 200 faktur. Plik może być w formacie Excela albo CSV, wzór kolumn pobierzesz po opłaceniu zamówienia.",
+          desc: "Jeden wiersz to jedna pozycja. Wiersze o tym samym numerze tworzą jedną fakturę, więc w jednym pliku wysyłasz do 200 faktur. Plik może być w formacie Excela albo CSV, a wzór kolumn pobierzesz na tej stronie.",
         },
         {
           title: "Błąd w pliku nie wystawia nic",
@@ -76,7 +80,7 @@ export default function Page() {
         },
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienia do wystawiania i przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienia do wystawiania i przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
         },
         {
           q: "Jakie dane muszą być w pliku?",
@@ -105,7 +109,7 @@ export default function Page() {
       ]}
       formId="order_faktury_z_excela"
       formHeading="Włącz wystawianie z Excela"
-      formIntro="Po opłaceniu zamówienia podasz dane firmy, token KSeF i wgrasz plik."
+      formIntro="Zaraz po zamówieniu podasz dane firmy, token KSeF i wgrasz plik."
       submitLabel="Włącz wystawianie"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Faktury z Excela do KSeF"
