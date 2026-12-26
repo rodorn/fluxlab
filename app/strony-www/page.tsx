@@ -6,7 +6,6 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
-import OddzwonTelefon from "@/components/OddzwonTelefon";
 import OsCzasuStrony from "@/components/OsCzasuStrony";
 import KonfiguratorStrony from "@/components/KonfiguratorStrony";
 import KreatorStrony from "@/components/KreatorStrony";
@@ -137,10 +136,14 @@ export default function StronyWww() {
                   napisz do nas
                 </a>
               </p>
-              <div className="mt-8">
-                <OddzwonTelefon formId="strony_www" />
-              </div>
-              <FormularzKrotki formId="krotki_web" />
+              <FormularzKrotki
+                formId="krotki_web"
+                zawsze
+                bezTelefonu
+                naglowek="Strona firmowa za 1 050 zł netto, gotowa w 2 dni"
+                opisPlaceholder="Czym zajmuje się firma?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>
