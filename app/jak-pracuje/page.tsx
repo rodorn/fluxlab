@@ -90,7 +90,7 @@ const ZAKUP_ONLINE = [
   ],
   [
     "2. Potwierdzenie",
-    "Zaraz po płatności dostajesz potwierdzenie mailem. Abonamenty mają 14 dni za darmo, płacisz dopiero po okresie próbnym. Wyjątkiem jest opieka nad stroną, płatna od razu.",
+    "Zaraz po płatności dostajesz potwierdzenie mailem. Abonamenty mają 14 dni za darmo, płacisz dopiero po okresie próbnym. Wyjątkiem są opieka nad stroną, automatyzacjami i n8n oraz prowadzenie profilu Google, płatne od razu.",
   ],
   [
     "3. Start",

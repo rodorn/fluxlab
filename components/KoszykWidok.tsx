@@ -302,7 +302,7 @@ export default function KoszykWidok() {
                 . Fakturę VAT wysyłamy w ciągu 1 dnia roboczego.
                 {suma(true) > 0 &&
                   (bezProby
-                    ? " W koszyku jest opieka nad stroną, więc pierwszy miesiąc wszystkich abonamentów płacisz od razu, bez okresu próbnego."
+                    ? " W koszyku jest usługa wykonywana przez nas ręcznie, więc pierwszy miesiąc wszystkich abonamentów płacisz od razu, bez okresu próbnego."
                     : " Abonamenty mają 14 dni za darmo, pierwsza opłata abonamentowa dopiero po okresie próbnym.")}
                 {suma(true) > 0 &&
                   " Z abonamentu rezygnujesz w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze."}

@@ -43,6 +43,7 @@ export const OFERTA: Record<string, Oferta> = {
     nazwa: "Opieka nad automatyzacjami",
     netto: 299,
     miesiecznie: true,
+    bezProby: true,
     strona: "/pogotowie-automatyzacji",
   },
   "chatbot-audyt": {
@@ -75,6 +76,7 @@ export const OFERTA: Record<string, Oferta> = {
     nazwa: "Prowadzenie profilu firmy w Google",
     netto: 349,
     miesiecznie: true,
+    bezProby: true,
     strona: "/profil-firmy-google",
     pole: "Nazwa firmy lub link do wizytówki",
   },
@@ -457,6 +459,7 @@ export const OFERTA: Record<string, Oferta> = {
     nazwa: "Opieka nad n8n",
     netto: 190,
     miesiecznie: true,
+    bezProby: true,
     strona: "/wdrozenie-n8n-cena",
   },
   "lead-formularz": {
@@ -972,6 +975,9 @@ const PRZYCISK: Record<string, string> = {
   "regulamin-ankieta": "Zamów regulamin sklepu",
   "crm-pakiet": "Zamów pakiet CRM",
   "spf-dkim-dmarc": "Zamów instrukcję poczty",
+  "wizytowka-prowadzenie": "Zamów prowadzenie profilu",
+  "pogotowie-opieka": "Zamów opiekę",
+  "n8n-opieka": "Zamów opiekę nad n8n",
   "opieka-300": "Zamów opiekę",
   "opieka-600": "Zamów opiekę",
   "opieka-1280": "Zamów opiekę",

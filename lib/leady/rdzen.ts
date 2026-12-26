@@ -334,7 +334,7 @@ async function bzpPrzebieg(k: Dok<Klient>, odIso: string, pierwszy: boolean): Pr
   const start = new Date().toISOString();
   const trafione = bzpDopasuj(await bzpPobierz(odIso), kr);
   await db.ustaw("bzp_stan", k.id, { klucz: k.id, dane: { kursor: start, dzien: terazWarszawa().data } });
-  for (const o of trafione.slice(0, 100)) await db.ustaw("bzp", idOgl(o.nr), { klucz: k.id, dane: o });
+  for (const o of trafione.slice(0, 100)) await db.ustaw("bzp", `${k.id}_${idOgl(o.nr)}`, { klucz: k.id, dane: o });
   if (trafione.length || pierwszy)
     await wyslij({ do: k.dane.email, temat: trafione.length ? `Zamówienia publiczne: ${trafione.length} nowych ogłoszeń` : "Zamówienia publiczne: kryteria zapisane", html: mailBzp(trafione, pierwszy, k.klucz ?? "", BZP_WSTECZ_DNI), kopia: pierwszy });
   return trafione.length;
