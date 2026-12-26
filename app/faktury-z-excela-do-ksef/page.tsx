@@ -47,7 +47,7 @@ export default function Page() {
       checks={[
         {
           title: "Import z Excela: do 200 faktur naraz",
-          desc: "Jeden wiersz to jedna pozycja, a wiersze o tym samym numerze tworzą jedną fakturę. Pliku XML nie przygotowujesz, powstaje z arkusza. Plik może być w formacie Excela albo CSV, a darmowy szablon Excel z kolumnami do KSeF pobierzesz na tej stronie.",
+          desc: "Jeden wiersz to jedna pozycja, a wiersze o tym samym numerze tworzą jedną fakturę. Plik XML do KSeF powstaje z Excela sam, możesz go też pobrać za darmo i wczytać samodzielnie. Plik może być w formacie Excela albo CSV, a darmowy szablon Excel z kolumnami do KSeF pobierzesz na tej stronie.",
         },
         {
           title: "Błąd w pliku nie wystawia nic",

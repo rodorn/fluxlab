@@ -7,6 +7,7 @@ import {
   type WynikArkusza,
 } from "@/lib/arkusz-ksef";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import PobierzXmlKsef from "./PobierzXmlKsef";
 
 /** Przykład do pokazania na stronie. Do pobrania dajemy pusty arkusz, żeby przykładowe faktury nie trafiły do KSeF. */
 const WZOR = "/pobierz/szablon-faktur-ksef.csv";
@@ -26,6 +27,7 @@ const faktur = (n: number) =>
 /** Darmowe sprawdzenie arkusza przed zapisem: klient widzi swoje faktury i błędy. */
 export default function SprawdzArkuszKsef() {
   const [nazwa, setNazwa] = useState("");
+  const [zPrzykladu, setZPrzykladu] = useState(false);
   const [wynik, setWynik] = useState<WynikArkusza | null>(null);
   const [blad, setBlad] = useState("");
   const [nad, setNad] = useState(false);
@@ -35,6 +37,7 @@ export default function SprawdzArkuszKsef() {
     zglosZdarzenie(przyklad ? "arkusz_ksef_przyklad" : "arkusz_ksef_plik");
     setBlad("");
     setWynik(null);
+    setZPrzykladu(przyklad);
     setNazwa(przyklad ? "Przykład z naszego wzoru" : plik.name);
     try {
       const w = sprawdzArkusz(await wczytajArkusz(plik), { przyklad });
@@ -66,11 +69,11 @@ export default function SprawdzArkuszKsef() {
   return (
     <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-7">
       <h2 className="text-xl font-bold text-gray-900 dark:text-white">
-        Sprawdź swój arkusz za darmo
+        Sprawdź arkusz i pobierz XML do KSeF za darmo
       </h2>
       <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-        Zobaczysz, jakie faktury powstaną z pliku i które wiersze trzeba
-        poprawić. Plik zostaje w Twojej przeglądarce, niczego nie wysyłamy.
+        Zobaczysz, które wiersze trzeba poprawić, a z gotowego arkusza pobierzesz
+        pliki XML FA(3). Plik zostaje w Twojej przeglądarce, niczego nie wysyłamy.
       </p>
 
       <label
@@ -181,6 +184,7 @@ export default function SprawdzArkuszKsef() {
                   Sprawdzamy układ pliku, nie poprawność NIP w rejestrze. KSeF
                   kontroluje faktury jeszcze raz przy przyjęciu.
                 </p>
+                {!zPrzykladu && <PobierzXmlKsef faktury={wynik.faktury} />}
               </>
             ) : (
               <>

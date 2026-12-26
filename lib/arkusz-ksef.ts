@@ -8,6 +8,23 @@ export type Faktura = {
   pozycji: number;
   netto: number;
   brutto: number;
+  szczegoly: SzczegolyFaktury;
+};
+/** Wszystko, czego potrzebuje plik XML FA(3) (lib/ksef-xml.ts). */
+export type SzczegolyFaktury = {
+  wystawiona: string;
+  termin: string;
+  nip: string;
+  ulica: string;
+  miasto: string;
+  podstawa: string;
+  pozycje: {
+    opis: string;
+    ilosc: number;
+    jm: string;
+    cena: number;
+    stawka: string;
+  }[];
 };
 export type WynikArkusza = {
   faktury: Faktura[];
@@ -326,7 +343,22 @@ export function sprawdzArkusz(
         naglowek: wspolny,
         zw: false,
         podstawa,
-        f: { numer, nabywca, pozycji: 0, netto: 0, brutto: 0 },
+        f: {
+          numer,
+          nabywca,
+          pozycji: 0,
+          netto: 0,
+          brutto: 0,
+          szczegoly: {
+            wystawiona: wyst || dzis,
+            termin,
+            nip,
+            ulica: tekst("ulica"),
+            miasto: tekst("miasto"),
+            podstawa,
+            pozycje: [],
+          },
+        },
       };
       if (g.naglowek !== wspolny)
         throw new Error(
@@ -334,6 +366,13 @@ export function sprawdzArkusz(
         );
       const netto = ilosc * cena;
       g.f.pozycji++;
+      g.f.szczegoly.pozycje.push({
+        opis: tekst("opis"),
+        ilosc,
+        jm: tekst("jm") || "szt",
+        cena,
+        stawka,
+      });
       g.f.netto += netto;
       g.f.brutto += netto * (1 + (/^\d+$/.test(stawka) ? +stawka : 0) / 100);
       g.zw ||= stawka === "zw";
