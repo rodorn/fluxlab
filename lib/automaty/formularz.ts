@@ -81,7 +81,7 @@ export async function wyslijNaKanal(
   const tekst = tekstZgloszenia(nazwa, pola);
   const cialo =
     u.hostname === "hooks.slack.com"
-      ? { text: tekst }
+      ? { text: tekst.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") }
       : {
           type: "message",
           attachments: [

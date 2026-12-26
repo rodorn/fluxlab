@@ -1,4 +1,3 @@
-import { resolveTxt } from "node:dns/promises";
 import { domainToASCII, domainToUnicode } from "node:url";
 
 import { NextResponse } from "next/server";
@@ -43,16 +42,29 @@ async function sprawdz(sciezka: string, dom: string) {
 }
 
 async function txt(nazwa: string) {
-  try {
-    return (await resolveTxt(nazwa)).map((x) => x.join(""));
-  } catch {
-    return [];
-  }
+  const r = await fetch(`https://dns.google/resolve?type=TXT&name=${encodeURIComponent(nazwa)}`, {
+    signal: AbortSignal.timeout(15_000),
+  });
+  const d = await r.json();
+  if (d.Status !== 0 && d.Status !== 3) throw new Error(`dns ${d.Status}`);
+  return ((d.Answer ?? []) as { type: number; data: string }[])
+    .filter((a) => a.type === 16)
+    .map((a) => a.data.replace(/^"|"$/g, "").replace(/"\s*"/g, ""));
 }
 
 async function poczta(dom: string) {
-  const spf = (await txt(dom)).find((x) => /^v=spf1/i.test(x));
-  const dmarc = (await txt(`_dmarc.${dom}`)).find((x) => /^v=DMARC1/i.test(x));
+  let wpisy: [string[], string[]];
+  try {
+    wpisy = await Promise.all([txt(dom), txt(`_dmarc.${dom}`)]);
+  } catch {
+    return {
+      werdykt: "",
+      naglowek: "Nie udało się odczytać wpisów poczty",
+      opis: "Serwer DNS domeny nie odpowiedział na czas, więc nie oceniamy wpisów SPF i DMARC.",
+    };
+  }
+  const spf = wpisy[0].find((x) => /^v=spf1/i.test(x));
+  const dmarc = wpisy[1].find((x) => /^v=DMARC1/i.test(x));
   const polityka = dmarc?.match(/p=(\w+)/i)?.[1]?.toLowerCase();
   const brak: string[] = [];
   if (!spf) brak.push("brak wpisu SPF");
@@ -226,7 +238,16 @@ async function obsluz() {
           { tytul: "Domena", w: dm },
           { tytul: "Certyfikat", w: ht },
           { tytul: "Widoczność w wyszukiwarce", w: wid },
-          { tytul: "Roboty AI", w: ai },
+          {
+            tytul: "Roboty AI",
+            w:
+              ai.status === "BRAK_STRONY" && wid.status === "BRAK_DOSTEPU"
+                ? {
+                    naglowek: "Serwer nie wpuścił nas na stronę",
+                    opis: "Strona działa, ale zapora serwera odrzuciła nasze sprawdzenie, więc nie oceniamy dostępu robotów AI.",
+                  }
+                : ai,
+          },
           { tytul: "Poczta", w: pocz },
         ]);
         const plik = await pdf(r.cialo);
