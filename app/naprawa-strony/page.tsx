@@ -126,6 +126,12 @@ export default async function Page({
             )}
             <div className={zMaila ? "lg:sticky lg:top-24" : ""}>
               <FormularzNaprawaStrony adres={domena} />
+              {zMaila && (
+                <p className="mt-4 text-center text-sm text-gray-700 dark:text-gray-300">
+                  Szybciej: odpisz <b>„tak”</b> na naszego maila. Znamy już stronę i
+                  adres, odeślemy listę z ceną.
+                </p>
+              )}
             </div>
           </div>
 
