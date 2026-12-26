@@ -45,7 +45,7 @@ const FAQ = [
   },
   {
     q: "Ile to trwa?",
-    a: "5 dni roboczych, liczone od chwili, gdy dostaniemy dostęp do API Twojego systemu i dane testowe. Prosimy, żebyś dostarczył je w 1 dzień roboczy od wyceny. Grudzień 2026 będzie najgorszym momentem na start, bo kończą się przepisy przejściowe 1 stycznia 2027.",
+    a: "5 dni roboczych, liczone od chwili, gdy dostaniemy dostęp do API Twojego systemu i dane testowe. Prosimy, żebyś dostarczył je w 1 dzień roboczy od wyceny.",
   },
   {
     q: "Mój program księgowy ma już KSeF. Czy muszę coś robić?",
