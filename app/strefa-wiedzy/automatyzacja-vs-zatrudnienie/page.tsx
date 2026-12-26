@@ -78,8 +78,31 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
               Automatyzacja vs zatrudnienie, co się bardziej opłaca w MŚP
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Wdrożenie za 3 500 zł netto kosztuje tyle, ile 2 miesiące ręcznej pracy po 40 godzin albo 11 miesięcy po 10 godzin, już po odjęciu utrzymania. Etat z pensją 6 000 zł kosztuje firmę ok. 7 240 zł miesięcznie.
+              Wdrożenie za 3 500 zł netto kosztuje tyle, ile 2 miesiące ręcznej pracy po 40 godzin albo 11 miesięcy po 10 godzin, już po odjęciu utrzymania.
             </p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+                <thead className="text-gray-900 dark:text-white">
+                  <tr className="border-b border-gray-200 dark:border-gray-700">
+                    <th className="py-2 pr-4 font-semibold"></th>
+                    <th className="py-2 pr-4 font-semibold">Etat (6 000 zł brutto)</th>
+                    <th className="py-2 font-semibold">Automat</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-gray-200 dark:border-gray-700">
+                    <td className="py-2 pr-4">Koszt miesięczny</td>
+                    <td className="py-2 pr-4">ok. 7 240 zł</td>
+                    <td className="py-2">280 zł utrzymania</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 pr-4">Koszt jednorazowy</td>
+                    <td className="py-2 pr-4">rekrutacja i wdrożenie</td>
+                    <td className="py-2">do 3 500 zł netto</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
             <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
               Liczymy 60 zł za godzinę pracy i 280 zł utrzymania miesięcznie: opieka 190 zł, serwer do 90 zł. 3 500 zł to
               górna kwota rozbudowanego przepływu z naszego{" "}
