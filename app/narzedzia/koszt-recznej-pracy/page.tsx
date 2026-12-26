@@ -62,6 +62,12 @@ export default function Page() {
           href: "/automatyzacja-raportowania",
           po: ".",
         },
+        {
+          przed: "Zapytania od klientów obsługiwane ręcznie? ",
+          kotwica: "automatyzacja obsługi klienta",
+          href: "/strefa-wiedzy/automatyzacja-obslugi-klienta",
+          po: ".",
+        },
       ]}
       pricing={[
         {

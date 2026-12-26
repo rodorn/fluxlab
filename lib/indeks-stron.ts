@@ -2109,8 +2109,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/strefa-wiedzy/automatyzacja-obslugi-klienta",
-    "tytul": "Automatyzacja obsługi klienta w małej firmie",
-    "opis": "Jak zautomatyzować obsługę klienta w małej firmie, nie psując relacji: 5 kroków, czego nie automatyzować i plan wdrożenia na 30 dni."
+    "tytul": "Automatyzacja obsługi klienta: od czego zacząć",
+    "opis": "Jak zautomatyzować obsługę klienta, gdzie zacząć? Od spisania pytań i kanałów, którymi przychodzą zapytania. 5 kroków i plan na 30 dni dla małej firmy."
   },
   {
     "url": "/strefa-wiedzy/otwarcie-maila-z-oferta",

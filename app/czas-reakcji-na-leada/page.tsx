@@ -279,6 +279,10 @@ export default function CzasReakcjiNaLeada() {
               <Link href="/automatyzacja-formularza-do-pipedrive" className="text-accent hover:underline">
                 formularz do Pipedrive
               </Link>
+              ,{" "}
+              <Link href="/strefa-wiedzy/automatyzacja-obslugi-klienta" className="text-accent hover:underline">
+                automatyzacja obsługi klienta
+              </Link>
               .
             </p>
           </section>

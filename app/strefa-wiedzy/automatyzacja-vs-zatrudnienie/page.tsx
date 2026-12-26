@@ -366,6 +366,14 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
               </li>
               <li>
                 <Link
+                  href="/strefa-wiedzy/automatyzacja-obslugi-klienta"
+                  className="text-accent hover:underline"
+                >
+                  Automatyzacja obsługi klienta
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/strefa-wiedzy/ai-w-automatyzacji-firm"
                   className="text-accent hover:underline"
                 >
