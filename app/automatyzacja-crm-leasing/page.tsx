@@ -10,11 +10,11 @@ import Tabs from "@/components/Tabs";
 export const metadata: Metadata = {
   title: "CRM dla firm leasingowych i brokerów leasingu | Fluxlab",
   description:
-    "CRM dla firm leasingowych: lead do brokera, dane po NIP z CEIDG i KRS, wniosek do leasingodawcy, prowizja.",
+    "CRM dla firm leasingowych i brokerów na zamówienie: lead, wniosek, decyzja i prowizja w jednym miejscu. Zakres i cena po bezpłatnej diagnozie.",
   openGraph: {
     title: "CRM dla firm leasingowych i brokerów leasingu | Fluxlab",
     description:
-      "CRM dla firm leasingowych: lead do brokera, dane po NIP z CEIDG i KRS, wniosek do leasingodawcy, prowizja.",
+      "CRM dla firm leasingowych i brokerów na zamówienie: lead, wniosek, decyzja i prowizja w jednym miejscu. Zakres i cena po bezpłatnej diagnozie.",
     locale: "pl_PL",
     type: "article",
     images: [
