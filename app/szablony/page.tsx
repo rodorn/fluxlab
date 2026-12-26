@@ -20,13 +20,13 @@ const SZABLONY = [
     plik: "/szablony/brief-strony-internetowej.md",
     tytul: "Brief strony internetowej",
     opis: "15 pytań, które zadajemy przed wyceną strony. Odpowiedz hasłami i odeślij.",
-    oferta: "wizytowka-strona",
+    oferta: "strona-3-dni",
   },
   {
     plik: "/szablony/checklista-przed-startem-strony.md",
     tytul: "Checklista przed startem strony",
     opis: "Treść, formularze, technika i to, co sprawdzić tydzień po starcie.",
-    oferta: "wizytowka-strona",
+    oferta: "strona-3-dni",
   },
   {
     plik: "/szablony/checklista-ksef-dla-malej-firmy.md",
