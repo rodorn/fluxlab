@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import { terminTekst, wycenStrone } from "@/lib/opcjeStrony";
+import { zl as kwota } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 type Rodzaj = "landing" | "firmowa" | "rozbudowana" | "sklep";
@@ -128,7 +129,7 @@ function policz(r: Rodzaj, d: Set<Dodatek>) {
   return { free: z(free), agencja: z(agencja), kreator: t.kreator };
 }
 
-const zl = (n: number) => `${Math.round(n).toLocaleString("pl-PL")} zł`;
+const zl = (n: number) => kwota(Math.round(n));
 
 function Licznik({ wartosc }: { wartosc: number }) {
   const [v, setV] = useState(wartosc);
