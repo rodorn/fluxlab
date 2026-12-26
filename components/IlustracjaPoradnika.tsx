@@ -35,7 +35,7 @@ export default function IlustracjaPoradnika({ motyw }: { motyw: Motyw }) {
           <Wezel x={134} y={80} t="Reguła" />
           <Wezel x={258} y={80} t="Zapis" w={86} />
           <Wezel x={250} y={20} t="Alert" w={60} h={32} />
-          <rect x="134" y="140" width="78" height="22" rx="8" className={WYP} strokeWidth="1.5" />
+          <rect x="115" y="140" width="116" height="22" rx="8" className={WYP} strokeWidth="1.5" />
           <text x="173" y="155" textAnchor="middle" className="fill-accent" fontSize="11" fontWeight="600">0 ręcznych kroków</text>
         </>
       )}
