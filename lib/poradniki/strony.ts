@@ -438,13 +438,13 @@ export const poradnikiStrony: Poradnik[] = [
     ],
     cta: {
       tytul: "Zrobimy Twój landing page od 490 zł netto",
-      opis: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie wdrożenia. Cena stała, bez wyceny.",
+      opis: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie wdrożenia. Dokładną cenę znasz przed startem.",
       href: "/landing-page-na-zamowienie",
       przycisk: "Zamów landing page",
     },
     oferta: {
       tytul: "Projektowanie landing page od 490 zł netto",
-      tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Cena stała, bez wyceny.",
+      tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Dokładną cenę znasz przed startem.",
       href: "/landing-page-na-zamowienie",
       przycisk: "Zobacz ofertę",
     },
@@ -761,6 +761,10 @@ export const poradnikiStrony: Poradnik[] = [
       {
         href: "/szybkosc-strony-co-miesiac",
         tytul: "Pomiar szybkości strony co miesiąc",
+      },
+      {
+        href: "/landing-page-na-zamowienie",
+        tytul: "Projektowanie landing page od 490 zł",
       },
       {
         href: "/strefa-wiedzy/strona-dla-malej-firmy-wordpress-wix-czy-nextjs",
