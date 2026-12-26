@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import StanKsef from "@/components/StanKsef";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
@@ -83,10 +84,10 @@ export default function FakturaGdyKsefNieDzialaArticle() {
             { label: "Faktura, gdy KSeF nie działa" },
           ]}
         />
-        <section className="pt-24 pb-10">
+        <section className="pt-10 pb-10">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <span className="section-label">Strefa wiedzy</span>
-            <h1 className="mt-4 h1-artykulu">Faktura, gdy KSeF nie działa</h1>
+            <h1 className="mt-4 h1-artykulu">Czy KSeF działa? Stan na żywo i faktura w czasie awarii</h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Wystawiasz ją dalej, w tej samej strukturze FA(3), i dosyłasz do
               KSeF później. Termin zależy od tego, czyja to przerwa.
@@ -96,6 +97,7 @@ export default function FakturaGdyKsefNieDzialaArticle() {
 
         <div className="container-wide pb-20">
           <div className="max-w-3xl mx-auto space-y-10">
+            <StanKsef />
             <section>
               <h2 className="mb-4 h2-sekcji">Trzy terminy</h2>
               <ul className="list-disc pl-6 space-y-2 text-gray-600 dark:text-gray-400 leading-relaxed">
