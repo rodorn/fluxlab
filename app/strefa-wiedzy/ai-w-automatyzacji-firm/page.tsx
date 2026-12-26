@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import RamkaOferty from "@/components/RamkaOferty";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
 import { dataZmiany } from "@/lib/data-zmiany";
@@ -82,6 +83,13 @@ export default function AiWAutomatyzacjiFirmPage() {
               jakości.
             </p>
             </div>
+
+            <RamkaOferty
+              tytul="Wdrożymy AI w jednym procesie od 900 zł netto"
+              tekst="Wyślij przykładową wiadomość i zobacz, jak AI ją czyta i pisze odpowiedź. Bez rejestracji."
+              href="/automatyzacja-ai#demo"
+              przycisk="Zobacz AI na żywo"
+            />
 
             <h2 className="mt-12 mb-4 h2-sekcji">
               Gdzie AI daje efekt

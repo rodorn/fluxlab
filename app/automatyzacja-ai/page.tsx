@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import FormularzKrotki from "@/components/FormularzKrotki";
+import ScenaLeada from "@/components/ScenaLeada";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -102,6 +103,22 @@ export default function AutomatyzacjaAI() {
           </div>
         </section>
 
+
+        <section id="demo" className="container-wide scroll-mt-20 pb-16">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="h2-sekcji">AI czyta zapytanie i pisze odpowiedź</h2>
+            <p className="mt-3 text-gray-600 dark:text-gray-300">
+              Wyślij wiadomość jak klient. AI wyciągnie z niej dane, oceni
+              pilność i przygotuje odpowiedź do zatwierdzenia.
+            </p>
+          </div>
+          <ScenaLeada />
+          <p className="mt-8 text-center">
+            <a href="#krotki-automatyzacja_ai" className="btn-primary">
+              Chcę takiego automatu u siebie
+            </a>
+          </p>
+        </section>
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs
