@@ -122,6 +122,13 @@ export default function LeadWWeekendBlackFriday() {
                 >
                   z terminem
                 </Link>
+                . Taką regułę ustawia{" "}
+                <Link
+                  href="/automatyzacja-leadow-crm"
+                  className="text-accent hover:underline"
+                >
+                  automatyzacja CRM
+                </Link>
                 .
               </p>
             </section>

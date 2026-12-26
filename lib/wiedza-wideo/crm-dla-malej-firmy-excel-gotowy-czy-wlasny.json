@@ -95,6 +95,10 @@
       ],
       "linki": [
         {
+          "tekst": "Automatyzacja CRM, którego już używasz",
+          "href": "/automatyzacja-leadow-crm"
+        },
+        {
           "tekst": "CRM dla firm leasingowych i brokerów leasingu",
           "href": "/automatyzacja-crm-leasing"
         }

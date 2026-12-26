@@ -84,6 +84,7 @@ const KUP_OD_RECKI = [
   .filter((p) => p !== undefined);
 
 const USLUGI_W_STOPCE = [
+  "/automatyzacja-leadow-crm",
   "/automatyzacja-dla-biur-rachunkowych",
   "/integracja-crm-z-erp",
   "/automatyzacja-crm-leasing",

@@ -50,8 +50,8 @@ const OFERTA = [
     wyrozniona: true,
   },
   {
-    href: "/automatyzacja-leadow-crm",
-    nazwa: nazwaFilaru("/automatyzacja-leadow-crm"),
+    href: "/automatyzacja-procesow-biznesowych",
+    nazwa: nazwaFilaru("/automatyzacja-procesow-biznesowych"),
     cena: "od 900 zł",
     opis: "Jeden proces od początku do końca: dokumenty, raporty, KSeF, połączenie CRM z ERP.",
     punkty: [
@@ -239,7 +239,7 @@ const WYNIKI = [
 ];
 
 const USLUGI_HERO = [
-  { nazwa: "Automatyzacja od 900 zł", href: "/automatyzacja-procesow-biznesowych" },
+  { nazwa: `${nazwaFilaru("/automatyzacja-procesow-biznesowych")} od 900 zł`, href: "/automatyzacja-procesow-biznesowych" },
   { nazwa: "Asystent AI od 790 zł", href: "/asystent-ai-na-stronie" },
 ];
 

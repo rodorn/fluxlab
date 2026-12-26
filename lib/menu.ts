@@ -95,9 +95,9 @@ export const MENU: PozycjaMenu[] = [
   },
   {
     id: "automatyzacja",
-    etykieta: nazwaFilaru("/automatyzacja-leadow-crm")!,
+    etykieta: nazwaFilaru("/automatyzacja-procesow-biznesowych")!,
     krotko: "Automatyzacja",
-    href: "/automatyzacja-leadow-crm",
+    href: "/automatyzacja-procesow-biznesowych",
     kolumny: [
       {
         tytul: "CRM i leady",

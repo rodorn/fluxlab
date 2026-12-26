@@ -233,11 +233,11 @@ export const SEKCJE: Sekcja[] = [
       },
       {
         nazwa: "Automatyzacja procesów",
-        hub: "/automatyzacja-leadow-crm",
+        hub: "/automatyzacja-procesow-biznesowych",
         strony: [
           s("/wlasny-crm", "Własny CRM (FluxCRM)"),
           s("/pakiet-formularz-crm-mail", "Formularz, CRM i mail w 5 dni"),
-          s("/automatyzacja-leadow-crm", "Automatyzacja leadów w CRM"),
+          s("/automatyzacja-leadow-crm", "Automatyzacja leadów i CRM"),
           s("/automatyzacja-procesow-biznesowych", "Automatyzacja procesów biznesowych"),
           s("/automatyzacja-formularza-do-pipedrive", "Formularz do Pipedrive"),
           s("/automatyczne-przypisywanie-leadow", "Przypisywanie leadów"),
@@ -262,7 +262,7 @@ export const SEKCJE: Sekcja[] = [
       },
       {
         nazwa: "Integracje i dane",
-        hub: "/scraping-danych",
+        hub: "/integracje-api",
         strony: [
           s("/scraping-danych", "Scraping danych"),
           s("/integracje-api", "Integracje API"),

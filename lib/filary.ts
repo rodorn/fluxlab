@@ -18,12 +18,12 @@ export type Filar = {
 
 export const FILARY: Filar[] = [
   {
-    href: "/automatyzacja-leadow-crm",
+    href: "/automatyzacja-procesow-biznesowych",
     nazwa: "Automatyzacja procesów",
     opis: "Lead trafia do CRM, handlowiec dostaje zadanie, raport składa się sam",
   },
   {
-    href: "/scraping-danych",
+    href: "/integracje-api",
     nazwa: "Integracje i dane",
     opis: "Systemy spięte przez API, dane wyciągnięte stamtąd, gdzie nie ma eksportu",
   },
