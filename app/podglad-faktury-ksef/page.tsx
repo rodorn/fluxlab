@@ -7,9 +7,9 @@ import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 import NarzedziaKsef from "@/components/NarzedziaKsef";
 import PodgladXmlKsef from "@/components/PodgladXmlKsef";
 
-const TYTUL = "Podgląd faktury KSeF z XML: wizualizacja w PDF";
+const TYTUL = "Podgląd faktury KSeF: XML do PDF i Excela online";
 const OPIS =
-  "Wizualizacja faktury KSeF z pliku XML: otwórz ją, wydrukuj albo zapisz jako PDF. Kilka plików naraz i zestawienie do Excela. Za darmo, bez wysyłania pliku.";
+  "Wizualizacja faktury KSeF i konwerter XML do PDF. Faktury i pozycje z KSeF przeniesiesz też do Excela, do 100 plików naraz. Za darmo, bez wysyłania pliku.";
 
 export const metadata: Metadata = {
   title: `${TYTUL} | Fluxlab`,

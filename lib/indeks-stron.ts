@@ -1309,8 +1309,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/faktury-kosztowe-z-ksef-na-mail",
-    "tytul": "Faktury kosztowe z KSeF na maila codziennie, 29 zł/mies.",
-    "opis": "Codziennie rano mail z nowymi fakturami kosztowymi z KSeF (XML, PDF, zestawienie CSV), bez logowania do KSeF."
+    "tytul": "Powiadomienia z KSeF na maila o nowych fakturach",
+    "opis": "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies."
   },
   {
     "url": "/walidator-ksef",
@@ -1319,8 +1319,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/podglad-faktury-ksef",
-    "tytul": "Podgląd faktury KSeF z XML: wizualizacja w PDF",
-    "opis": "Wizualizacja faktury KSeF z pliku XML: otwórz ją, wydrukuj albo zapisz jako PDF. Kilka plików naraz i zestawienie do Excela. Za darmo, bez wysyłania pliku."
+    "tytul": "Podgląd faktury KSeF: XML do PDF i Excela online",
+    "opis": "Wizualizacja faktury KSeF i konwerter XML do PDF. Faktury i pozycje z KSeF przeniesiesz też do Excela, do 100 plików naraz. Za darmo, bez wysyłania pliku."
   },
   {
     "url": "/faktury-z-excela-do-ksef",

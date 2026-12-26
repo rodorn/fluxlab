@@ -4,13 +4,13 @@ import NotaTokenKsef from "@/components/NotaTokenKsef";
 import PrzykladMailaKsef from "@/components/PrzykladMailaKsef";
 
 export const metadata: Metadata = {
-  title: "Faktury kosztowe z KSeF na maila, 29 zł/mies. | Fluxlab",
+  title: "Powiadomienia z KSeF na maila o nowych fakturach | Fluxlab",
   description:
-    "Codziennie rano mail z nowymi fakturami kosztowymi z KSeF: XML, PDF i zestawienie CSV. Bez logowania do KSeF i bez pilnowania terminu. 29 zł netto.",
+    "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies.",
   alternates: { canonical: "/faktury-kosztowe-z-ksef-na-mail" },
   openGraph: {
-    title: "Faktury kosztowe z KSeF na maila, 29 zł/mies. | Fluxlab",
-    description: "Nowa faktura kosztowa w KSeF trafia na Twojego maila następnego ranka, razem z plikiem XML i PDF.",
+    title: "Powiadomienia z KSeF na maila o nowych fakturach | Fluxlab",
+    description: "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies.",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, faktury kosztowe z KSeF na maila" }],
   },

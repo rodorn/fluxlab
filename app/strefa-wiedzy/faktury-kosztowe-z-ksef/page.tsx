@@ -100,6 +100,11 @@ export default function FakturyKosztoweZKsefArticle() {
                 System nie wysyła powiadomień, a sprzedawca nie musi przesyłać
                 Ci numeru faktury. Jeśli nikt nie zajrzy do KSeF, koszt czeka
                 tam niezauważony, choć faktury leżą w systemie przez 10 lat.
+                Możesz włączyć nasze{" "}
+                <Link href="/faktury-kosztowe-z-ksef-na-mail" className={link}>
+                  powiadomienia z KSeF na maila
+                </Link>
+                .
               </p>
             </section>
 
@@ -110,11 +115,11 @@ export default function FakturyKosztoweZKsefArticle() {
                 Aplikacja Mobilna KSeF. Przy większej liczbie program może
                 pobierać faktury sam, przez integrację z API. Masowo pobierzesz
                 je wyłącznie jako XML, więc program musi umieć je odczytać.
-                Pojedynczy plik otworzy nasz{" "}
+                Bez programu przeniesiesz{" "}
                 <Link href="/podglad-faktury-ksef" className={link}>
-                  podgląd faktury KSeF
-                </Link>
-                .
+                  faktury z KSeF do Excela
+                </Link>{" "}
+                w naszym darmowym podglądzie.
               </p>
             </section>
 

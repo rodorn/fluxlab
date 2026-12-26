@@ -101,7 +101,7 @@ export default function FakturaKontrahentZagranicznyKsefArticle() {
                   href="/podglad-faktury-ksef"
                   className="text-accent hover:underline"
                 >
-                  podgląd faktury KSeF
+                  konwerter XML z KSeF do PDF
                 </Link>
                 .
               </p>
