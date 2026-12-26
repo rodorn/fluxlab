@@ -16112,3 +16112,73 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** gsc-indeksuj 12:43-12:45, 6/6 „prośba przesłana”: kody-bledow-ksef, oznaczenia-jpk-ksef, allegro-api-synchronizacja-ze-sklepem, sprawdz-kontrahenta, asystent-ai-na-stronie, ocr-a-ksef.
 **Dla Pawła:**
 **Zostało otwarte:** Z19 (26.12 03:40, zmiany nocne), Z20 (26.12 05:40, zamknięcie doby).
+
+## 2026-12-25 14:45
+**Kanał:** 2, widoczność w wyszukiwarce i asystentach AI (Bing zasila Copilota i ChatGPT).
+**Co zrobione:** zgłoszone w Bing 90 adresów z mapy, których nie było w żadnej wcześniejszej liście (limit dnia wykorzystany 100/100); pozostałe 55 pójdzie 26.12 o 09:30.
+**Ruch:** raport_ruchu.py, doba: 347 odsłon, 148 osób (b2b-email 125, threads 50, m.facebook 24, google 15); ludzie wg pomiar-kanalow.py 24 h: 36 sesji (bez odsyłacza 19, Google 7, Threads 4, Facebook ok. 6, Gemini 2, ChatGPT 1).
+**Dowód:** bing-zglos: „URLs submitted today 100, Success: 90”; cykl/bing-zgloszone-2026-12-25.txt; timer fluxlab-bing-2612.timer (lista cykl/bing-zgloszone-2026-12-26.txt).
+**Dla Pawła:**
+**Zostało otwarte:** Z19 (26.12 03:40), Z20 (26.12 05:40); sprawdzić 26.12 po 09:30 wynik fluxlab-bing-2612 w journalctl. `bing-zglos` nie ma --help: każdy argument traktuje jako adres i klika Submit.
+
+## 2026-12-25 16:45
+**Kanał:** brak publikacji; kontrola lejka formularzy (przeszkoda dla ruchu z kanałów).
+**Co zrobione:** nic nie poszło w świat: Z19 i Z20 są na 26.12, limit Bing na dziś wykorzystany (14:45). Sprawdzone sesje z form_start z 7 dni: 2 z nich (24.12 11:09 i 25.12 06:20, strony Gorzów i Konin) to boty (checkbox i /dziekuje w 1-5 s, kilkanaście stron w sekundy), w tabeli zgloszenia nie ma ich wpisów, bez zmian w kodzie.
+**Ruch:** pomiar-kanalow.py 16:44, 24 h: 32 sesje ludzi, 43 odsłony (bez odsyłacza 19, Google 5, Facebook ok. 5, Threads 3, Gemini 2, ChatGPT 1); 7 dni: 455 sesji.
+**Dowód:** zapytania do ruch.sqlite na VPS (sesje h3jyc7tu, 2bwuibke); bez commita.
+**Dla Pawła:**
+**Zostało otwarte:** Z19 (26.12 03:40), Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30. Do zamknięcia doby: wpis_checkbox + /dziekuje w kilka sekund to bot, nie liczyć w lejku.
+
+## 2026-12-25 18:45
+**Kanał:** brak publikacji (plan: wszystkie zadania do Z18 zamknięte, Z19 i Z20 mają termin 26.12).
+**Co zrobione:** nic nie poszło w świat: jedyne otwarte zadania to Z19 (26.12 03:40) i Z20 (26.12 05:40), obydwa przed terminem, a limit Bing na dziś jest wykorzystany. Bez zmian w kodzie i bez commita.
+**Ruch:** pomiar-kanalow.py 18:43, 24 h: 34 sesje ludzi, 39 odsłon (bez odsyłacza 22, Google 4, Gemini 2, Facebook 3, ChatGPT 1, Threads 1); 7 dni: 458 sesji. Wyjścia do grupy KSeF: 0 w dobie i w tygodniu.
+**Dowód:** cykl/pomiar-kanalow.py, cykl/plan-ruchu.md (Z1-Z18 oznaczone [x]).
+**Dla Pawła:**
+**Zostało otwarte:** Z19 (26.12 03:40), Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30.
+
+## 2026-12-25 20:45
+**Kanał:** 2 i wyszukiwarki (zgłoszenie zmienionych stron).
+**Co zrobione:** 27 stron zmienionych od 06:50 zgłoszone przez IndexNow (Yandex i Naver przyjęły, wspólny punkt 403), wszystkie odpowiadają 200; w DU brak nowych pozycji.
+**Ruch:** pomiar-kanalow.py 20:44, 24 h: 35 sesji ludzi, 45 odsłon (bez odsyłacza 23, Google 4, Facebook 5, Gemini 2, ChatGPT 1, Threads 1, Bing 1); 7 dni: 459 sesji. Wyjścia do grupy KSeF: 0.
+**Dowód:** node scripts/indexnow.mjs (27 adresów), cykl/plan-ruchu.md (Z19 [x]).
+**Dla Pawła:**
+**Zostało otwarte:** Z20 (zamknięcie doby, 26.12 05:40, bo doba z planu jeszcze trwa), wynik fluxlab-bing-2612 po 09:30.
+
+## 2026-12-25 22:45
+**Kanał:** żaden, pomiar.
+**Co zrobione:** nic nie poszło w świat: jedyne otwarte zadanie to Z20 (zamknięcie doby, 26.12 05:40, doba jeszcze trwa), Z1-Z19 oznaczone. Bez zmian w kodzie i bez commita.
+**Ruch:** pomiar-kanalow.py 22:43, 24 h: 32 sesje ludzi, 43 odsłony (bez odsyłacza 23, Google 4, Facebook ok. 5, Threads 1, pozostałe w raporcie); 7 dni: 458 sesji. Wyjścia do grupy KSeF: 0 w dobie i w tygodniu.
+**Dowód:** cykl/pomiar-kanalow.py, cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30.
+
+## 2026-12-26 00:45
+**Kanał:** żaden, pomiar.
+**Co zrobione:** nic nie poszło w świat: jedyne otwarte zadanie to Z20 (zamknięcie doby, 26.12 05:40, doba jeszcze trwa), Z1-Z19 oznaczone. Bez zmian w kodzie i bez commita.
+**Ruch:** raport_ruchu.py: 363 odsłony, 122 osoby w ostatniej dobie (średnia z tygodnia 1044, bo wcześniej były piki); pomiar-kanalow.py 24 h: 32 sesje ludzi, 46 odsłon (bez odsyłacza 24, Facebook 5, Google 3, Threads 1, Bing 1); 7 dni: 457 sesji, Google 69, chatgpt.com 5. Wyjścia do grupy KSeF: 0.
+**Dowód:** cykl/pomiar-kanalow.py, cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30.
+
+## 2026-12-26 02:45
+**Kanał:** żaden, pomiar.
+**Co zrobione:** nic nie poszło w świat: jedyne otwarte zadanie to Z20 (zamknięcie doby, termin 26.12 05:40, jeszcze nie nadszedł), Z1-Z19 oznaczone. Bez zmian w kodzie i bez commita.
+**Ruch:** raport_ruchu.py: 359 odsłon, 124 osoby w ostatniej dobie (źródła: b2b-email 72, Facebook 72, Google 43, Threads 24); pomiar-kanalow.py 24 h: 34 sesje ludzi, 48 odsłon (bez odsyłacza 26, Facebook 5, Google 3, Threads 1, Bing 1); 7 dni: 456 sesji. Wyjścia do grupy KSeF: 0.
+**Dowód:** cykl/pomiar-kanalow.py, cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30.
+
+## 2026-12-26 04:45
+**Kanał:** żaden, pomiar.
+**Co zrobione:** nic nie poszło w świat: jedyne otwarte zadanie to Z20 (zamknięcie doby, termin 26.12 05:40, jeszcze nie nadszedł), Z1-Z19 oznaczone. Bez zmian w kodzie i bez commita.
+**Ruch:** raport_ruchu.py: 367 odsłon, 127 osób w ostatniej dobie (źródła: b2b-email 71, Facebook 72, Google 43, Threads 24); 7 dni: 6149 odsłon, 2367 osób; lejek formularzy w 7 dni: 4 rozpoczęte, 0 wysłanych. Uruchomienia narzędzi: 0.
+**Dowód:** cykl/plan-ruchu.md.
+**Dla Pawła:**
+**Zostało otwarte:** Z20 (26.12 05:40), wynik fluxlab-bing-2612 po 09:30.
+
+## Strategia dobowa 2026-12-26
+**Wynik doby:** 38 sesji ludzi w 24 h (25.12: 65, 24.12: 76), 462 w 7 dni: bez odsyłacza 30, Facebook 5, Google 3, Threads 1, Bing 1. Wyjścia do grupy KSeF 0. GSC 28 dni: 281 kliknięć (24.12: 284), indeks 440 (+9), mapa 529 stron. Lejek 7 dni: 4 form_start, 0 wysłań. Outreach wstrzymany (0 odpowiedzi na 73; Zoho 25-26.12 bez odpowiedzi). Spadek to drugi dzień świąt.
+**Trzy najważniejsze zadania dziś:** Z3/Z4/Z5 odpowiedzi i snippety na stronach z wyświetleniami bez kliknięć (`numer-ksef-w-przelewie`, `automatyzacja-vs-zatrudnienie`, zapytania „chcę zautomatyzować obsługę klientów"), Z7 nowa krótka strona `faktura-korygujaca-ksef` (po rezerwacji frazy), Z2 sprawdzenie DU przed 1.01.
+**Plan:** 18 zadań (cykl/plan-ruchu.md), 26.12 07:40 do 27.12 05:40. Sobota i niedziela, bez maili; strony zmienione 22-25.12 nietykane do 29.12.
+**Dla Pawła:** brak zadań blokujących. Rekomendacja bez zmian: nie wznawiać outreachu przed 4.01 (https://biuro.fluxlab.pl/decyzje/).
