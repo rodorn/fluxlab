@@ -1,11 +1,17 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { przedzialOdWejscia, zglosZdarzenie } from "@/lib/zdarzenie";
 import { OFERTA, brutto, etykietaKup, poZaplacie, zlGr } from "@/lib/sprzedaz";
 import ZaufanieZakupu from "@/components/ZaufanieZakupu";
 import { DNI_PROBY, LIMIT_BEZ_KARTY } from "@/lib/stripe-opcje";
 import { zl } from "@/lib/wycena";
+import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
+import {
+  naszeUrzadzenie,
+  usePowrotZPlatnosci,
+  zapiszWyjscie,
+} from "@/lib/powrot-platnosci";
 
 export default function KupOnline({
   id,
@@ -20,24 +26,26 @@ export default function KupOnline({
   const [kupuje, setKupuje] = useState(false);
   const [blad, setBlad] = useState("");
   const [email, setEmail] = useState("");
-  const [przerwana, setPrzerwana] = useState("");
+  const powrot = usePowrotZPlatnosci(id);
+  const korzen = useRef<HTMLSpanElement>(null);
+  const [pierwszy, setPierwszy] = useState(false);
   const [powod, setPowod] = useState("");
 
   useEffect(() => {
-    const wroc = (e: PageTransitionEvent) => {
-      if (e.persisted) setKupuje(false);
-    };
-    window.addEventListener("pageshow", wroc);
     try {
       setEmail(sessionStorage.getItem("fl-email") ?? "");
-      if (new URLSearchParams(location.search).get("platnosc") === "przerwana") {
-        const z = JSON.parse(sessionStorage.getItem("fl-platnosc") ?? "null");
-        if (z?.id === id && z.url && Date.now() - z.t < 23 * 3600 * 1000)
-          setPrzerwana(z.url);
-      }
     } catch {}
-    return () => window.removeEventListener("pageshow", wroc);
-  }, [id]);
+  }, []);
+
+  useEffect(() => {
+    if (!powrot) return;
+    setKupuje(false);
+    // Kilka przycisków tego samego produktu na stronie: ramka tylko przy pierwszym widocznym.
+    const widoczne = [
+      ...document.querySelectorAll<HTMLElement>(`[data-kup-online="${id}"]`),
+    ].filter((e) => e.offsetParent !== null);
+    setPierwszy(widoczne[0] === korzen.current);
+  }, [powrot, id]);
 
   async function kup() {
     const adres = email.trim();
@@ -66,16 +74,12 @@ export default function KupOnline({
           kanal: q.get("utm_source") || ref,
           kampania: q.get("utm_campaign") || "",
           wejscie: location.pathname,
+          nasze: naszeUrzadzenie(),
         }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
-      try {
-        sessionStorage.setItem(
-          "fl-platnosc",
-          JSON.stringify({ id, url: d.url, t: Date.now() }),
-        );
-      } catch {}
+      zapiszWyjscie(id, d.url);
       zglosZdarzenie(`checkout_wejscie_${id}`.slice(0, 40));
       window.location.href = d.url;
     } catch (e) {
@@ -87,48 +91,41 @@ export default function KupOnline({
   }
 
   return (
-    <span className="flex flex-col">
-      {przerwana && (
-        <span
-          role="status"
-          className="mb-3 block rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-gray-900 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-white"
-        >
-          Płatność przerwana. Zamówienie czeka na Ciebie do 24 godzin.
-          <a
-            href={przerwana}
-            className="mt-2 block font-semibold underline underline-offset-2"
-          >
-            Wróć do płatności
-          </a>
-          {!powod ? (
-            <span className="mt-3 block text-xs">
-              Dlaczego nie zapłacono?
-              <span className="mt-1 flex flex-wrap gap-2">
-                {[
-                  ["cena", "Za drogo"],
-                  ["zakres", "Niejasny zakres"],
-                  ["czas", "Nie teraz"],
-                  ["zaufanie", "Brak zaufania"],
-                  ["inne", "Inny powód"],
-                ].map(([k, t]) => (
-                  <button
-                    key={k}
-                    type="button"
-                    onClick={() => {
-                      setPowod(k);
-                      zglosZdarzenie(`porzuc_${k}`);
-                    }}
-                    className="rounded-full border border-gray-300 px-3 py-1 hover:border-accent dark:border-gray-600"
-                  >
-                    {t}
-                  </button>
-                ))}
+    <span ref={korzen} data-kup-online={id} className="flex flex-col">
+      {powrot && pierwszy && (
+        <>
+          <PytaniePrzedZakupem id={id} url={powrot.url} zamowienie={o.nazwa} />
+          <span className="mb-3 block rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-gray-900 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-white">
+            {!powod ? (
+              <span className="block text-xs">
+                Dlaczego nie zapłacono?
+                <span className="mt-1 flex flex-wrap gap-2">
+                  {[
+                    ["cena", "Za drogo"],
+                    ["zakres", "Niejasny zakres"],
+                    ["czas", "Nie teraz"],
+                    ["zaufanie", "Brak zaufania"],
+                    ["inne", "Inny powód"],
+                  ].map(([k, t]) => (
+                    <button
+                      key={k}
+                      type="button"
+                      onClick={() => {
+                        setPowod(k);
+                        zglosZdarzenie(`porzuc_${k}`);
+                      }}
+                      className="rounded-full border border-gray-300 px-3 py-1 hover:border-accent dark:border-gray-600"
+                    >
+                      {t}
+                    </button>
+                  ))}
+                </span>
               </span>
-            </span>
-          ) : (
-            <span className="mt-3 block text-xs">Dziękujemy za odpowiedź.</span>
-          )}
-        </span>
+            ) : (
+              <span className="block text-xs">Dziękujemy za odpowiedź.</span>
+            )}
+          </span>
+        </>
       )}
       <label className="mb-2 block text-left text-xs text-gray-600 dark:text-gray-400">
         Adres e-mail do potwierdzenia i faktury

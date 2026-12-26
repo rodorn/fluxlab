@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { stripe } from "@/lib/stripe";
+import { urzadzenie } from "@/lib/urzadzenie";
 import { OFERTA, poZaplacie } from "@/lib/sprzedaz";
 import { LIMIT_BEZ_KARTY, opcjeCheckout } from "@/lib/stripe-opcje";
 
@@ -42,7 +43,7 @@ export async function POST(req: Request) {
         : !koszyk && oferty[0].wgraj
           ? `https://fluxlab.pl/wgraj-umowe?p=${id}&sesja={CHECKOUT_SESSION_ID}`
           : `https://fluxlab.pl/zakup/dziekujemy?p=${id}&sesja={CHECKOUT_SESSION_ID}`,
-    cancel_url: `https://fluxlab.pl${koszyk ? "/koszyk" : `${oferty[0].strona}?platnosc=przerwana`}`,
+    cancel_url: `https://fluxlab.pl${koszyk ? "/koszyk?platnosc=przerwana" : `${oferty[0].strona}?platnosc=przerwana`}`,
   });
   const email = typeof dane.email === "string" ? dane.email.trim() : "";
   if (/^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/.test(email))
@@ -95,6 +96,8 @@ export async function POST(req: Request) {
     zrodlo: test ? "test" : koszyk ? "koszyk" : "strona",
   };
   if (test) meta.test = "1";
+  if (dane.nasze === true) meta.nasze = "1";
+  meta.urzadzenie = urzadzenie(req);
   const krotki = (v: unknown) =>
     typeof v === "string" ? v.replace(/[\r\n]+/g, " ").trim().slice(0, 120) : "";
   const pochodzenie: Record<string, unknown> = {

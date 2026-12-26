@@ -12,6 +12,8 @@ import {
   type WariantCrm,
 } from "@/lib/modulyCrm";
 import { doFormularza } from "@/lib/doFormularza";
+import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
+import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
 const zl = (n: number) =>
   String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
@@ -52,6 +54,18 @@ export default function KonfiguratorCrm() {
   const brutto = Math.round(miesiecznie * 123) / 100;
   const [kupuje, setKupuje] = useState(false);
   const [bladZakupu, setBladZakupu] = useState("");
+  const powrot = usePowrotZPlatnosci("crm");
+
+  // Powrót z ekranu płatności: ten sam wybór i czynny przycisk.
+  useEffect(() => {
+    if (!powrot) return;
+    setKupuje(false);
+    const w = powrot.wybor as { wariant?: WariantCrm; osoby?: number; moduly?: string[] } | undefined;
+    if (!w) return;
+    if (w.wariant) setWariant(w.wariant);
+    if (w.osoby) setOsoby(w.osoby);
+    if (w.moduly) setModuly(w.moduly);
+  }, [powrot]);
 
   useEffect(() => {
     const zHasha = () => {
@@ -80,10 +94,11 @@ export default function KonfiguratorCrm() {
       const r = await fetch("/api/crm-zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ wariant, osoby, moduly }),
+        body: JSON.stringify({ wariant, osoby, moduly, nasze: naszeUrzadzenie() }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
+      zapiszWyjscie("crm", d.url, { wariant, osoby, moduly });
       window.location.href = d.url;
     } catch (e) {
       setBladZakupu(
@@ -289,6 +304,15 @@ export default function KonfiguratorCrm() {
             miesięcznie, a przy pierwszej fakturze jednorazowo 1,23&nbsp;zł
             brutto za wdrożenie.
           </p>
+          {powrot && (
+            <div className="mx-auto mt-4 max-w-md">
+              <PytaniePrzedZakupem
+                id="crm"
+                url={powrot.url}
+                zamowienie={`${WARIANTY_CRM.find((w) => w.id === wariant)!.nazwa}, liczba osób: ${osoby}${platne.length ? `, ${platne.map((m) => m.nazwa).join(", ")}` : ""}`}
+              />
+            </div>
+          )}
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <button
               type="button"

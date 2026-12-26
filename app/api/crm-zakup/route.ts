@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { opcjeCheckout } from "@/lib/stripe-opcje";
 import { stripe } from "@/lib/stripe";
+import { urzadzenie } from "@/lib/urzadzenie";
 import { MODULY_CRM, W_ABONAMENCIE, type WariantCrm } from "@/lib/modulyCrm";
 
 const limit = utworzLimit();
@@ -25,7 +26,7 @@ export async function POST(req: Request) {
       { status: 429 },
     );
 
-  const { wariant, osoby, moduly } = await req.json().catch(() => ({}));
+  const { wariant, osoby, moduly, test, nasze } = await req.json().catch(() => ({}));
   const plan = PLAN[wariant as WariantCrm];
   const konta = Math.round(Number(osoby));
   const dodatki = MODULY_CRM.map((m) => m.id).filter(
@@ -59,18 +60,21 @@ export async function POST(req: Request) {
       "phone_number_collection[enabled]": "true",
       success_url:
         "https://fluxlab.pl/crm/dziekujemy?sesja={CHECKOUT_SESSION_ID}",
-      cancel_url: "https://fluxlab.pl/wlasny-crm",
+      cancel_url: `https://fluxlab.pl/wlasny-crm?platnosc=przerwana&osoby=${konta}${dodatki.length ? `&moduly=${dodatki.join(",")}` : ""}#kup-${wariant}`,
     });
     opcjeCheckout(
       p,
       true,
       "Po płatności przygotowujemy Twój CRM i odezwiemy się w sprawie startu.",
     );
-    const meta = {
+    const meta: Record<string, string> = {
       plan: plan.nazwa,
       uzytkownicy: String(konta),
       dodatki: dodatki.join(","),
-      zrodlo: "strona",
+      zrodlo: test === true ? "test" : "strona",
+      urzadzenie: urzadzenie(req),
+      ...(test === true ? { test: "1" } : {}),
+      ...(nasze === true ? { nasze: "1" } : {}),
     };
     for (const [k, v] of Object.entries(meta)) {
       p.set(`metadata[${k}]`, v);

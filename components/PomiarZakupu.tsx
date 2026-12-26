@@ -3,10 +3,12 @@
 import { useEffect } from "react";
 import { event as gaEvent, konwersjaZakupuAds } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { wyczyscWyjscie } from "@/lib/powrot-platnosci";
 
 /** purchase w GA4 po powrocie ze Stripe; raz na sesję płatności. */
 export default function PomiarZakupu({ wartosc, produkt, nazwa }: { wartosc: number; produkt: string; nazwa?: string }) {
   useEffect(() => {
+    wyczyscWyjscie();
     const id = new URLSearchParams(location.search).get("sesja");
     if (!id) return;
     const klucz = `fl_purchase_${id}`;

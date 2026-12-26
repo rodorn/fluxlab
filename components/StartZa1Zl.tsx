@@ -1,13 +1,19 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
 /** Checkout CRM: 14 dni próby, potem 499 zł netto miesięcznie (wdrożenie 1 zł). */
 export default function StartZa1Zl() {
   const [laduje, setLaduje] = useState(false);
   const [blad, setBlad] = useState("");
+  const powrot = usePowrotZPlatnosci("crm");
+
+  useEffect(() => {
+    if (powrot) setLaduje(false);
+  }, [powrot]);
 
   async function start() {
     setLaduje(true);
@@ -18,10 +24,11 @@ export default function StartZa1Zl() {
       const r = await fetch("/api/crm-zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ wariant: "pilotaz", osoby: 3, moduly: [] }),
+        body: JSON.stringify({ wariant: "pilotaz", osoby: 3, moduly: [], nasze: naszeUrzadzenie() }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
+      zapiszWyjscie("crm", d.url, { wariant: "pilotaz", osoby: 3, moduly: [] });
       window.location.href = d.url;
     } catch (e) {
       setBlad((e as Error).message || "Płatność chwilowo niedostępna. Zadzwoń: 665 466 565.");

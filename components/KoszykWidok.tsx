@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import SkadWiesz from "@/components/SkadWiesz";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { dodaj, usun, useKoszyk, type PozycjaKoszyka } from "@/lib/koszyk";
 import { OFERTA, POWIAZANE, brutto, zlGr } from "@/lib/sprzedaz";
 import { zl } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
+import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
 const RODZAJE: { klucz: PozycjaKoszyka["rodzaj"]; nazwa: string }[] = [
   { klucz: "abonament", nazwa: "Abonamenty" },
@@ -27,6 +29,12 @@ export default function KoszykWidok() {
   const [regulamin, setRegulamin] = useState(false);
   const [placi, setPlaci] = useState(false);
   const [bladPlatnosci, setBladPlatnosci] = useState("");
+  const powrot = usePowrotZPlatnosci("koszyk");
+
+  useEffect(() => {
+    if (powrot) setPlaci(false);
+  }, [powrot]);
+
   const platna = (p: PozycjaKoszyka) => !!p.oferta && !!OFERTA[p.oferta];
   const platne = koszyk.filter(platna);
   const reszta = koszyk.filter((p) => !platna(p));
@@ -53,10 +61,11 @@ export default function KoszykWidok() {
       const r = await fetch("/api/zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ids: platne.map((p) => p.oferta), regulamin }),
+        body: JSON.stringify({ ids: platne.map((p) => p.oferta), regulamin, nasze: naszeUrzadzenie() }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
+      zapiszWyjscie("koszyk", d.url);
       window.location.href = d.url;
     } catch (err) {
       setBladPlatnosci(
@@ -240,6 +249,13 @@ export default function KoszykWidok() {
           </p>
         </div>
         <div className="flex h-fit flex-col gap-6 lg:sticky lg:top-24">
+          {powrot && platne.length > 0 && (
+            <PytaniePrzedZakupem
+              id="koszyk"
+              url={powrot.url}
+              zamowienie={platne.map((p) => OFERTA[p.oferta!].nazwa).join(", ")}
+            />
+          )}
           {platne.length > 0 && (
             <form
               onSubmit={zaplac}
