@@ -136,14 +136,7 @@ export default function StronyWww() {
                   napisz do nas
                 </a>
               </p>
-              <FormularzKrotki
-                formId="krotki_web"
-                zawsze
-                bezTelefonu
-                naglowek="Strona firmowa za 1 050 zł netto, gotowa w 2 dni"
-                opisPlaceholder="Czym zajmuje się firma?"
-                przycisk="Wyślij, odpiszemy z ceną"
-              />
+              <FormularzKrotki formId="krotki_web" />
             </div>
           </div>
         </section>

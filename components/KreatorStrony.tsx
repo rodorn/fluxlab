@@ -4919,7 +4919,7 @@ export default function KreatorStrony({
             className="hidden"
           />
           <label htmlFor="kreator-kontakt" className="sr-only">
-            Telefon albo e-mail
+            E-mail albo telefon
           </label>
           <input
             id="kreator-kontakt"
@@ -4929,7 +4929,7 @@ export default function KreatorStrony({
             autoComplete="email"
             onFocus={() => raz("kreator_kontakt")}
             onInput={(e) => e.currentTarget.removeAttribute("aria-invalid")}
-            placeholder="Telefon albo e-mail"
+            placeholder="E-mail albo telefon"
             className="flex-1 rounded-xl border border-gray-300 bg-white px-4 py-3.5 text-base text-gray-900 shadow-sm outline-none transition focus:border-accent focus:ring-4 focus:ring-accent/15 aria-[invalid=true]:border-red-600 dark:border-white/15 dark:bg-white/[0.05] dark:text-white"
           />
           <button
@@ -4948,8 +4948,7 @@ export default function KreatorStrony({
           </p>
         )}
         <p className="mt-2.5 text-center text-xs text-gray-500 dark:text-white/55">
-          Odezwiemy się w ciągu dnia z projektem i terminem. Rozmowa i wycena 0
-          zł.
+          Odpiszemy w ciągu dnia z projektem i terminem. Wycena 0 zł.
         </p>
       </form>
     </div>

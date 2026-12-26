@@ -1,21 +1,24 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { swieta } from "@/lib/kalendarz-terminow";
 
-/** Dni robocze od dziś, bez weekendów. Świąt nie liczymy, to orientacja. */
+/** Dni robocze od dziś, bez weekendów i świąt. */
 function zaDniRobocze(od: Date, dni: number): Date {
   const d = new Date(od);
   while (dni > 0) {
     d.setDate(d.getDate() + 1);
-    if (d.getDay() !== 0 && d.getDay() !== 6) dni--;
+    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    if (d.getDay() !== 0 && d.getDay() !== 6 && !swieta(d.getFullYear()).has(iso))
+      dni--;
   }
   return d;
 }
 
 const ETAPY = [
   { dni: 0, co: "Odpisujemy z ceną i zakresem, w godz. 11–24" },
-  { dni: 2, co: "Widzisz projekt pierwszych podstron" },
-  { dni: 5, co: "Strona firmowa działa pod Twoim adresem" },
+  { dni: 1, co: "Akceptujesz zakres, a my zaczynamy" },
+  { dni: 3, co: "Strona do 5 podstron działa pod Twoim adresem" },
 ];
 
 /** Oś „jeśli napiszecie dziś”, z datami liczonymi w przeglądarce. */
@@ -34,15 +37,15 @@ export default function OsCzasuStrony() {
         {ETAPY.map((e) => (
           <li key={e.co} className="border-l-2 border-accent pl-3">
             <p className="text-lg font-bold text-gray-900 dark:text-white">
-              {e.dni === 0 ? "Dziś" : dzis ? fmt(zaDniRobocze(dzis, e.dni)) : `${e.dni} dni roboczych`}
+              {e.dni === 0 ? "Dziś" : dzis ? fmt(zaDniRobocze(dzis, e.dni)) : e.dni === 1 ? "Następny dzień roboczy" : `Po ${e.dni} dniach roboczych`}
             </p>
             <p className="text-sm text-gray-600 dark:text-gray-400">{e.co}</p>
           </li>
         ))}
       </ol>
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-        Terminy dla strony firmowej po akceptacji zakresu. Prosta strona jest
-        gotowa w 2 dni, sklep w 7.
+        Strona do 5 podstron powstaje w 2 dni od akceptacji zakresu, strona z
+        blogiem i panelem w 5, sklep w 7.
       </p>
     </div>
   );
