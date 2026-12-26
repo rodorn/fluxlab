@@ -974,6 +974,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
             ustalenia={wynik.ustalenia}
             pakiet={wynik.wycena.pakiet}
             terminy={wynik.wycena}
+            wstepna={dopelniany}
             crm={propozycjaCrm(wynik.pomiar.zapytania, wynik.ustalenia)}
             sklep={sklep}
           />
@@ -1595,7 +1596,9 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
               )}
               <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
                 Termin: {zdanieTerminu(wynik.wycena)}, od otrzymania dostępów. Ceny netto, doliczamy 23% VAT.
-                Wycena jest wiążąca przez 30 dni.
+                {dopelniany
+                  ? "Cena i termin są wstępne, pomiar jeszcze trwa."
+                  : "Wycena jest wiążąca przez 30 dni."}
               </p>
               {wynik.wycena.pilne > 0 && (
                 <p className="mt-3 border-t border-accent/20 pt-3 text-sm text-gray-700 dark:text-gray-300">

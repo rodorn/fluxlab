@@ -23,6 +23,7 @@ export default function AudytCoDalej({
   ustalenia,
   pakiet,
   terminy,
+  wstepna,
   crm,
   sklep,
 }: {
@@ -31,6 +32,8 @@ export default function AudytCoDalej({
   ustalenia: { klucz?: string; obszar?: string; koszt?: number; waga: Waga; tytul: string; skutek: string }[];
   pakiet: number;
   terminy: Terminy;
+  /** Pomiar w przeglądarce jeszcze trwa i może dodać poprawki. */
+  wstepna: boolean;
   /** Formularz idzie do skrzynki: osobna propozycja, poza ceną naprawy. */
   crm: boolean;
   sklep: boolean;
@@ -87,7 +90,7 @@ export default function AudytCoDalej({
       message:
         `Audyt ${sklep ? "sklepu" : "strony"} ${domena}: wynik ${punkty ?? "brak"}/100, krytyczne ${ile("krytyczne")}, ważne ${ile("wazne")}, drobne ${ile("drobne")}.` +
         (pakiet > 0
-          ? ` Wycena naprawy ${pakiet} zł netto. Termin od dostępów: ${zdanieTerminu(terminy)}.`
+          ? ` Wycena naprawy${wstepna ? " (wstępna, przed końcem pomiaru)" : ""} ${pakiet} zł netto. Termin od dostępów: ${zdanieTerminu(terminy)}.`
           : "") +
         (top.length
           ? ` Najważniejsze: ${top.map((u) => u.tytul).join("; ")}.`
@@ -226,6 +229,8 @@ export default function AudytCoDalej({
             </dl>
             <p className="mt-1.5 text-xs text-gray-600 dark:text-gray-400">
               Licząc od otrzymania dostępu do strony.
+              {wstepna &&
+                " Cena i terminy są wstępne: pomiar szybkości i kontrastu jeszcze trwa i może dodać poprawki."}
             </p>
           </>
         )}
