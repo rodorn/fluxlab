@@ -101,7 +101,7 @@ export default function CzyFirmaMaAdresArticle() {
               <h2 className="mb-4 h2-sekcji">Gdzie zapisany jest adres</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Każdy adres do e-Doręczeń jest wpisany do{" "}
-                <HasloSlownika slug="bae">
+                <HasloSlownika slug="bae" href="/adresy-do-edoreczen">
                   Bazy Adresów Elektronicznych
                 </HasloSlownika>{" "}
                 (BAE) i wygląda jak AE:PL-45928-68514-CHARA-16. Dane firm w

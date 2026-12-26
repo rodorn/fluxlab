@@ -6,9 +6,12 @@ import { SLOWNIK } from "@/lib/slownik";
  *  przy najechaniu albo fokusie. Czysty HTML i CSS, bez skryptu i bez ruszania DOM. */
 export default function HasloSlownika({
   slug,
+  href,
   children,
 }: {
   slug: string;
+  /** Cel inny niż słownik, np. narzędzie do tego pojęcia. */
+  href?: string;
   children: ReactNode;
 }) {
   const h = SLOWNIK.find((x) => x.slug === slug);
@@ -17,7 +20,7 @@ export default function HasloSlownika({
   return (
     <span className="haslo-sl">
       <Link
-        href={`/slownik#${slug}`}
+        href={href ?? `/slownik#${slug}`}
         aria-describedby={id}
         className="haslo-sl__link text-accent"
       >
