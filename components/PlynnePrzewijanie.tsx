@@ -12,7 +12,12 @@ export default function PlynnePrzewijanie() {
       !window.matchMedia("(pointer: fine)").matches
     )
       return;
-    const lenis = new Lenis({ autoRaf: true, lerp: 0.12, anchors: true });
+    // Lenis pomija scroll-margin-top, bez odstępu cel chowa się pod menu.
+    const lenis = new Lenis({
+      autoRaf: true,
+      lerp: 0.12,
+      anchors: { offset: -96 },
+    });
     return () => lenis.destroy();
   }, []);
   return null;

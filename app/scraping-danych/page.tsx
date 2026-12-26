@@ -47,9 +47,9 @@ const sourceTypes = [
 ];
 
 const probka = [
-  ["Wiertarka A-100", "349,00 zł", "w magazynie", "26.12"],
-  ["Szlifierka B-20", "219,00 zł", "3 sztuki", "26.12"],
-  ["Pilarka C-7", "589,00 zł", "brak", "26.12"],
+  ["Wiertarka A‑100", "349,00 zł", "w magazynie", "26.12"],
+  ["Szlifierka B‑20", "219,00 zł", "3 sztuki", "26.12"],
+  ["Pilarka C‑7", "589,00 zł", "brak", "26.12"],
 ];
 
 const gotowe = [
