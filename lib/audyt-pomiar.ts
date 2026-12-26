@@ -976,16 +976,16 @@ export async function zmierz(
     czasy[krok] = Date.now() - od;
     return w;
   };
-  // Dwie przeglądarki naraz dzielą jeden procesor i obie nie zdążają. Na żywo idą po kolei: Lighthouse do 30 s, kontrast tylko gdy starczy czasu do 20. sekundy.
+  // Dwie przeglądarki naraz dzielą jeden procesor i obie nie zdążają. Na żywo idą po kolei: Lighthouse do 55 s, kontrast tylko gdy starczy czasu do 45. sekundy. Człowiek ma już wtedy szybki wynik na ekranie.
   const startTestow = Date.now();
   const lighthousePraca = bezPrzegladarki
     ? Promise.resolve(null)
-    : zmierzLighthouse(adresKoncowy, naZywo ? 30_000 : undefined);
+    : zmierzLighthouse(adresKoncowy, naZywo ? 55_000 : undefined);
   const kontrastPo = bezPrzegladarki
     ? Promise.resolve(null)
     : naZywo
     ? lighthousePraca.then(() => {
-        const zostalo = 20_000 - (Date.now() - startTestow);
+        const zostalo = 45_000 - (Date.now() - startTestow);
         return zostalo > 4_000 ? zmierzKontrast(adresKoncowy, zostalo) : null;
       })
     : zmierzKontrast(adresKoncowy);
