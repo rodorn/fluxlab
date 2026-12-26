@@ -142,7 +142,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
         dostep: "panel hostingu albo dostęp do serwera",
       });
     }
-    if (p.poczta.mx && !p.poczta.spf) {
+    if (p.poczta.mx && p.poczta.spf === false) {
       dodaj({
         klucz: "brak_spf",
         obszar: "poczta",
@@ -897,7 +897,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
   }
 
   // --- poczta, bo idzie tym samym kanałem co formularz --------------------
-  if (p.poczta.mx && !p.poczta.spf) {
+  if (p.poczta.mx && p.poczta.spf === false) {
     dodaj({
       klucz: "brak_spf",
       obszar: "poczta",
@@ -911,7 +911,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
       dostep: "dostęp do DNS domeny",
     });
   }
-  if (p.poczta.mx && !p.poczta.dmarc) {
+  if (p.poczta.mx && p.poczta.dmarc === false) {
     dodaj({
       klucz: "brak_dmarc",
       obszar: "poczta",

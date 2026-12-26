@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import dns from "dns/promises";
+import { mxPewny, txtPewny } from "@/lib/dns-pewny";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,14 +34,6 @@ function dostawca(mx: string[]): string {
   return mx[0] || "brak MX";
 }
 
-async function txt(name: string): Promise<string[]> {
-  try {
-    return (await dns.resolveTxt(name)).map((chunks) => chunks.join(""));
-  } catch {
-    return [];
-  }
-}
-
 export async function POST(req: Request) {
   let domena = "";
   try {
@@ -54,10 +47,19 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "To nie wygląda na poprawną domenę." }, { status: 400 });
   }
 
-  let mx: string[] = [];
+  let mx: string[], wszTxt: string[], wszDmarc: string[];
   try {
-    mx = (await dns.resolveMx(domena)).sort((a, b) => a.priority - b.priority).map((m) => m.exchange);
-  } catch { /* brak MX */ }
+    [mx, wszTxt, wszDmarc] = await Promise.all([
+      mxPewny(domena),
+      txtPewny(domena),
+      txtPewny("_dmarc." + domena),
+    ]);
+  } catch {
+    return NextResponse.json(
+      { error: "Serwer DNS tej domeny nie odpowiedział. Spróbuj jeszcze raz za minutę." },
+      { status: 503 },
+    );
+  }
 
   const problemy: Wynik["problemy"] = [];
 
@@ -68,17 +70,16 @@ export async function POST(req: Request) {
     return NextResponse.json(w);
   }
 
-  const wszTxt = await txt(domena);
   const spf = wszTxt.find((t) => t.toLowerCase().startsWith("v=spf1")) || null;
   const wieleSpf = wszTxt.filter((t) => t.toLowerCase().startsWith("v=spf1")).length > 1;
 
-  const dmTxt = (await txt("_dmarc." + domena)).find((t) => t.toLowerCase().startsWith("v=dmarc1")) || null;
+  const dmTxt = wszDmarc.find((t) => t.toLowerCase().startsWith("v=dmarc1")) || null;
   const dmarcP = dmTxt ? (dmTxt.match(/\bp\s*=\s*(\w+)/)?.[1] || null) : null;
 
   // DKIM: sprawdzamy selektory rownolegle
   const dkim = (await Promise.all(
     SELECTORS.map(async (s) => {
-      const t = await txt(`${s}._domainkey.${domena}`);
+      const t = await txtPewny(`${s}._domainkey.${domena}`).catch(() => []);
       if (t.some((x) => /v=dkim1|p=/i.test(x))) return true;
       try { await dns.resolveCname(`${s}._domainkey.${domena}`); return true; } catch { return false; }
     })

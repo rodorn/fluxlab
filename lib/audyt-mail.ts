@@ -217,7 +217,7 @@ export function zlozRaportHtml(
     ${wiersz("Znaczniki Open Graph", p.og ? "są" : "brak")}
     ${wiersz("Obrazy bez opisu alt", `${p.obrazy.bezAlt} z ${p.obrazy.wszystkie}`)}
     ${wiersz("Certyfikat", p.cert ? `${esc(p.cert.wystawca)}, ważny do ${p.cert.waznyDo} (${p.cert.dniDoKonca} dni)` : "nie odczytano")}
-    ${wiersz("SPF / DMARC", `${p.poczta.spf ? "SPF jest" : "brak SPF"} · ${p.poczta.dmarc ? `DMARC ${p.poczta.dmarcPolityka ?? "jest"}` : "brak DMARC"}`)}
+    ${wiersz("SPF / DMARC", `${p.poczta.spf === null ? "SPF: nie udało się sprawdzić" : p.poczta.spf ? "SPF jest" : "brak SPF"} · ${p.poczta.dmarc === null ? "DMARC: nie udało się sprawdzić" : p.poczta.dmarc ? `DMARC ${p.poczta.dmarcPolityka ?? "jest"}` : "brak DMARC"}`)}
   </table>`;
 
   const technologie = d.pomiar.technologie ?? [];

@@ -14,7 +14,7 @@
 
 import { fetchPubliczny } from "@/lib/bezpieczny-fetch";
 import { pobierzPrzezZyte } from "./zyte";
-import dns from "dns/promises";
+import { mxPewny, txtPewny } from "./dns-pewny";
 import tls from "tls";
 
 import { kontroleJezykoweGlownej, type AnalizaJezyka } from "./audyt-jezyki";
@@ -132,8 +132,9 @@ export type Pomiar = {
   tylkoUniversalAnalytics: string | null;
   zasoby: Zasob[];
   poczta: {
-    spf: boolean;
-    dmarc: boolean;
+    /** null: serwer DNS nie odpowiedział, więc nie oceniamy. */
+    spf: boolean | null;
+    dmarc: boolean | null;
     dmarcPolityka: string | null;
     mx: boolean;
   };
@@ -353,26 +354,18 @@ function pobierzCert(domena: string): Promise<Pomiar["cert"]> {
   });
 }
 
-async function txt(nazwa: string): Promise<string[]> {
-  try {
-    return (await dns.resolveTxt(nazwa)).map((c) => c.join(""));
-  } catch {
-    return [];
-  }
-}
-
 async function poczta(domena: string): Promise<Pomiar["poczta"]> {
   const [mx, spf, dmarc] = await Promise.all([
-    dns.resolveMx(domena).catch(() => []),
-    txt(domena),
-    txt(`_dmarc.${domena}`),
+    mxPewny(domena).catch(() => []),
+    txtPewny(domena).catch(() => null),
+    txtPewny(`_dmarc.${domena}`).catch(() => null),
   ]);
-  const wpisDmarc = dmarc.find((t) => t.toLowerCase().startsWith("v=dmarc1"));
+  const wpisDmarc = dmarc?.find((t) => t.toLowerCase().startsWith("v=dmarc1"));
   return {
     mx: mx.length > 0,
-    spf: spf.some((t) => t.toLowerCase().startsWith("v=spf1")),
-    dmarc: Boolean(wpisDmarc),
-    dmarcPolityka: wpisDmarc?.match(/p=(\w+)/)?.[1] ?? null,
+    spf: spf && spf.some((t) => t.toLowerCase().startsWith("v=spf1")),
+    dmarc: dmarc && Boolean(wpisDmarc),
+    dmarcPolityka: wpisDmarc?.match(/\bp\s*=\s*(\w+)/i)?.[1] ?? null,
   };
 }
 

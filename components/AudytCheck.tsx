@@ -1489,11 +1489,13 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                 nazwa="Serwery poczty"
                 wartosc={p.poczta.mx ? "są" : "brak"}
               />
-              <Wiersz nazwa="SPF" wartosc={p.poczta.spf ? "jest" : "brak"} />
+              <Wiersz nazwa="SPF" wartosc={p.poczta.spf === null ? "nie udało się sprawdzić" : p.poczta.spf ? "jest" : "brak"} />
               <Wiersz
                 nazwa="DMARC"
                 wartosc={
-                  p.poczta.dmarc
+                  p.poczta.dmarc === null
+                    ? "nie udało się sprawdzić"
+                    : p.poczta.dmarc
                     ? `${p.poczta.dmarcPolityka ?? "jest"}`
                     : "brak"
                 }
