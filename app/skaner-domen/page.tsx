@@ -31,6 +31,7 @@ export default function Page() {
       eyebrow="Wygasające domeny i monitoring domeny"
       h1="Wygasające i wolne domeny pod Twoją branżę, zanim ktoś je przejmie"
       lead="Podajesz frazy, pod którymi szukają Cię klienci, albo nazwę firmy. My sprawdzamy, które domeny są wolne, kiedy wygasają te zajęte i co było na nich wcześniej. Wybrane adresy objęte monitoringiem domeny sprawdzamy codziennie."
+      cena="Raport 29 zł, monitoring 9 zł/mies. netto"
       ctaLabel="Zamów wyszukiwanie"
       ctaNote="Raport do 48 godzin za 29 zł netto, pilnowanie od 9 zł miesięcznie"
       powiazane={[

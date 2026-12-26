@@ -194,9 +194,16 @@ export default function ProductLanding(p: ProductLandingProps) {
   // Cena głównej oferty (pierwszy poziom), nie najtańszego dodatku.
   const kupNetto = kupId ? OFERTA[kupId].netto : 0;
   const kupWiele = poziomyKup.length > 1;
+  // „od” tylko wtedy, gdy główna oferta jest najtańsza w całym cenniku.
+  const kupOd =
+    kupWiele &&
+    p.pricing.every((t) => {
+      const k = cenaWejscia(t.price);
+      return k === null || k === 0 || k >= kupNetto;
+    });
   const kupEtykieta = kupId
     ? kupWiele
-      ? `Kup od ${zl(kupNetto)} netto`
+      ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)} netto`
       : etykietaKup(kupId, OFERTA[kupId])
     : "";
   // `wprost`: przycisk płatności z polem e-mail (tylko jedna oferta); inaczej
@@ -240,7 +247,7 @@ export default function ProductLanding(p: ProductLandingProps) {
   );
   return (
     <>
-      <Header kup={kupId ? `Kup od ${zl(kupNetto)}` : undefined} />
+      <Header kup={kupId ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)}` : undefined} />
       <main>
         <Breadcrumbs items={[{ label: p.breadcrumb }]} href={`/${p.slug}`} />
 
