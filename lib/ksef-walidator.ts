@@ -126,7 +126,7 @@ export function poPolsku(k: string): { tytul: string; opis: string } | null {
     };
   if (
     (m =
-      /facet '(?:min|max)(?:In|Ex)clusive'\] The value '(.*?)'.*?'([^']+)'\.?$/.exec(
+      /facet '(?:min|max)(?:In|Ex)clusive'\] The value '(.*?)'.*?'([^']+)'\)?\.?$/.exec(
         t,
       ))
   )
