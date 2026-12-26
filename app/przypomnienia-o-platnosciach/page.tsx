@@ -3,13 +3,13 @@ import ProductLanding from "@/components/ProductLanding";
 import { PrzykladPrzypomnienia } from "@/components/PrzykladyMailiKsef";
 
 export const metadata: Metadata = {
-  title: "Przypomnienia o płatnościach faktur, 39 zł | Fluxlab",
+  title: "Przypomnienie o płatności faktury: wzór na 4 etapy | Fluxlab",
   description:
-    "Co rano mail z fakturami z KSeF, którym wypada przypomnieć o płatności, z gotowym tekstem dla nabywcy. Do Twoich klientów nic od nas nie wychodzi. 39 zł netto.",
+    "Wpisz numer faktury, kwotę i termin, a skopiujesz gotowe przypomnienie o płatności: 3 dni przed terminem oraz 1, 7 i 14 dni po nim. Za darmo, bez konta.",
   alternates: { canonical: "/przypomnienia-o-platnosciach" },
   openGraph: {
-    title: "Przypomnienia o płatnościach faktur, 39 zł | Fluxlab",
-    description: "Wiesz, komu i kiedy przypomnieć o fakturze, a tekst masz gotowy do wysłania.",
+    title: "Przypomnienie o płatności faktury: wzór na 4 etapy | Fluxlab",
+    description: "Numer faktury, kwota i termin dają gotowy tekst przypomnienia do skopiowania.",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, przypomnienia o płatnościach faktur z KSeF" }],
   },

@@ -1299,8 +1299,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/przypomnienia-o-platnosciach",
-    "tytul": "Przypomnienia o płatnościach faktur, 39 zł",
-    "opis": "Co rano mail z fakturami z KSeF, którym wypada przypomnieć o płatności, z gotowym tekstem dla nabywcy."
+    "tytul": "Przypomnienie o płatności faktury: wzór na 4 etapy",
+    "opis": "Gotowy tekst przypomnienia do skopiowania za darmo. Za 39 zł/mies. co rano mail z fakturami z KSeF, którym wypada przypomnieć o płatności."
   },
   {
     "url": "/kontrola-faktur-kosztowych",
