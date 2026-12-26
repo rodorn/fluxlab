@@ -96,7 +96,7 @@ const KROKI = [
   ["Piszesz, czego potrzebujesz", "Dwa zdania w formularzu albo mail."],
   ["Dostajesz cenę i termin", "W mailu, codziennie w godz. 11–24."],
   [
-    "Strona albo CRM działa po 2\u2060–\u20603\u00a0tygodniach",
+    "Strona działa w 2\u00a0dni, CRM w 2\u2060–\u20603\u00a0tygodnie",
     "Płacisz za efekt, nie za godziny.",
   ],
 ];
@@ -228,7 +228,7 @@ const ZASADA = [
   ["Termin w ofercie", "Cenę i termin dostajesz mailem."],
   [
     "Odbierasz działające",
-    "Strona albo CRM działa po 2\u2060–\u20603\u00a0tygodniach.",
+    "Strona do 5 podstron w 2\u00a0dni, CRM zwykle w 2\u2060–\u20603\u00a0tygodnie.",
   ],
 ];
 
@@ -472,7 +472,7 @@ export default function StronaGlowna({
           >
             Pierwsze zlecenie proponujemy przez Useme. Przy kolejnych faktura
             płatna przed startem prac, a przy usługach miesięcznych na początku
-            miesiąca. Bez zaliczek.
+            miesiąca.
           </RevealOnScroll>
           <nav
             aria-labelledby="segmenty"
@@ -539,6 +539,14 @@ export default function StronaGlowna({
                 </li>
               ))}
             </ul>
+            <TrackedCTA
+              href="#kontakt"
+              location="home_zasada"
+              label="Zapytaj o cenę"
+              className="mt-10 inline-flex rounded-xl bg-white px-6 py-3.5 font-semibold text-indigo-700 transition-colors hover:bg-indigo-50"
+            >
+              Zapytaj o cenę →
+            </TrackedCTA>
           </div>
         </section>
 
@@ -716,14 +724,6 @@ export default function StronaGlowna({
           className="scroll-mt-20 border-t border-gray-200 dark:border-white/10 py-16"
         >
           <div className="container-wide">
-            <RevealOnScroll>
-              <div>
-                <h2 className="mb-4 text-center text-2xl font-bold tracking-tight">
-                  Wiesz, czego potrzebujesz? Kup od razu
-                </h2>
-                <KartyCen karty={KARTY_ZAKUP} lokalizacja="kontakt_sklep" />
-              </div>
-            </RevealOnScroll>
             <span data-nic aria-hidden="true" className="wezel-nici" />
             <RevealOnScroll>
               <LandingForm
@@ -737,6 +737,14 @@ export default function StronaGlowna({
               kroki={KROKI_KONTAKTU.meet}
               warianty={KROKI_KONTAKTU}
             />
+            <RevealOnScroll>
+              <div className="mt-16">
+                <h2 className="mb-4 text-center text-2xl font-bold tracking-tight">
+                  Wiesz, czego potrzebujesz? Kup od razu
+                </h2>
+                <KartyCen karty={KARTY_ZAKUP} lokalizacja="kontakt_sklep" />
+              </div>
+            </RevealOnScroll>
           </div>
         </section>
       </main>
