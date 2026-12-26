@@ -53,7 +53,7 @@ export default function Page() {
             <p className="section-label mb-3">Narzędzie</p>
             <h1 className="h1-strony">Walidator KSeF: sprawdź plik XML</h1>
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
-              Dowiedz się, czy KSeF przyjmie fakturę, zanim ją wyślesz. Błędy po
+              Znajdź błędy w pliku, zanim wyślesz fakturę do KSeF. Błędy po
               polsku, z nazwą pola i sposobem naprawy.
             </p>
           </div>
