@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AsystentDemo from "@/components/AsystentDemo";
 import ProductLanding from "@/components/ProductLanding";
 
 export const metadata: Metadata = {
@@ -36,6 +37,9 @@ export default function Page() {
       slug="asystent-ai-na-stronie"
       breadcrumb="Asystent AI na stronie"
       typ="usluga"
+      tool={<AsystentDemo />}
+      narzedzieWyzej
+      bezNazwyNarzedzia
       h1="Asystent AI dla firmy na stronie"
       lead="Asystent AI dla firmy to program, który odpowiada klientom z Twojego cennika i regulaminu, np. „ile kosztuje dostawa?”. Wdrożenie od 790 zł, opieka 190 zł miesięcznie."
       ctaLabel="Zapytaj o asystenta"
