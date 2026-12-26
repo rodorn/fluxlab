@@ -16,6 +16,7 @@ import {
   type Skladniki,
 } from "@/lib/narzedzia-fl/koszt-obslugi-zamowienia";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 type Pola = Record<string, string>;
 
@@ -1219,6 +1220,32 @@ export default function KosztObslugiZamowienia() {
                     className="h-10 w-full cursor-pointer accent-teal-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   />
                 </div>
+              </div>
+
+              <div className="print:hidden">
+                <FormularzKrotki
+                  formId="koszt_zamowienia"
+                  zawsze
+                  bezTelefonu
+                  naglowek="Podłączymy faktury albo kuriera, integracja od 299 zł netto"
+                  opisPlaceholder="Na czym stoi sklep?"
+                  przycisk="Wyślij, odpiszemy z ceną"
+                  dolacz={() =>
+                    uzyto.current || wynik.ileAuto > 0
+                      ? `Kalkulator kosztu zamówienia: ${dane!.zamowien} zamówień miesięcznie. ${podsumowanie}${
+                          wynik.ileAuto > 0
+                            ? ` Kroki do automatyzacji: ${dane!.kroki
+                                .filter((k) => k.auto)
+                                .map((k) => k.nazwa)
+                                .join(", ")}.`
+                            : ""
+                        }`
+                      : ""
+                  }
+                />
+                <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+                  Do wiadomości dołączymy Twój wynik z kalkulatora.
+                </p>
               </div>
 
               <div className="mt-4 hidden text-xs text-gray-700 print:block">

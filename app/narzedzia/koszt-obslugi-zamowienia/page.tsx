@@ -37,7 +37,7 @@ export default function Page() {
       h1="Ile naprawdę kosztuje Cię jedno zamówienie w sklepie"
       lead="Wpisujesz czas przyjęcia, pakowania, etykiety, faktury, kontaktu z klientem i zwrotów oraz stawkę, opakowanie, płatności, kuriera i odsetek zwrotów. Dostajesz koszt jednego zamówienia, marżę po kosztach, próg opłacalności w liczbie zamówień i oszczędność z automatyzacji wybranych kroków."
       ctaLabel="Policz koszt zamówienia"
-      ctaNote="Za darmo, bez rejestracji, dane zostają w przeglądarce"
+      ctaNote="Za darmo, bez rejestracji i bez maila"
       checks={[
         {
           title: "Czas pracy przy każdym kroku",

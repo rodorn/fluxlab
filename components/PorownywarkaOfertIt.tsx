@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import {
   LISTA,
   LICZBA_POZYCJI,
@@ -1035,6 +1036,25 @@ export default function PorownywarkaOfertIt() {
             </section>
 
             <PrzyciskiWyniku tekst={tekstWyniku} adres />
+            <div className="print:hidden">
+              <FormularzKrotki
+                formId="porownywarka_ofert"
+                zawsze
+                bezTelefonu
+                naglowek="Dołóż naszą wycenę do porównania"
+                opisPlaceholder="Co ma powstać?"
+                przycisk="Wyślij, bezpłatna wycena"
+                dolacz={() =>
+                  przyklad
+                    ? ""
+                    : `Porównywarka ofert: liczba ofert klienta: ${pokaz.ranking.length}, ceny na starcie ${pokaz.ranking.map((w) => fmtZl(w.jednorazowo)).join(", ")}.`
+                }
+              />
+              <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+                Do wiadomości dołączymy same ceny z porównania, bez nazw
+                wykonawców.
+              </p>
+            </div>
           </>
         )}
 

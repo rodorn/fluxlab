@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import LiczbaPlynna from "@/components/LiczbaPlynna";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import PoleLiczbowe from "@/components/PoleLiczbowe";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import {
@@ -249,6 +250,20 @@ export default function KosztRecznejPracy() {
             </button>
             {skopiowano === "blad" && <span className="self-center text-sm text-rose-600">Przeglądarka nie pozwoliła skopiować.</span>}
           </div>
+          <div className="print:hidden">
+            <FormularzKrotki
+              formId="koszt_recznej"
+              zawsze
+              bezTelefonu
+              naglowek="Podamy prawdziwą cenę automatu dla tej pracy"
+              opisPlaceholder="Co robicie ręcznie?"
+              przycisk="Wyślij, odpiszemy z ceną"
+              dolacz={() => (uzyte.current ? tekst : "")}
+            />
+            <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+              Do wiadomości dołączymy Twój wynik z kalkulatora.
+            </p>
+          </div>
         </div>
 
         {/* POLA */}
@@ -301,7 +316,7 @@ export default function KosztRecznejPracy() {
 
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" className="btn-secondary !px-4 !py-2 text-sm" onClick={() => { setW(DOMYSLNE); setKursor(12); }}>Przywróć przykład</button>
-            <p className="text-xs text-gray-500 dark:text-gray-400">Dane zostają w przeglądarce i w adresie strony, nie wysyłamy ich nigdzie.</p>
+            <p className="text-xs text-gray-500 dark:text-gray-400">Dane zostają w przeglądarce i w adresie strony. Dostajemy je tylko wtedy, gdy wyślesz formularz.</p>
           </div>
         </div>
       </div>

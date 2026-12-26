@@ -334,7 +334,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                   htmlFor="nipcheck-email"
                   className="block text-sm font-medium text-gray-900 dark:text-white"
                 >
-                  Telefon albo e-mail, odezwiemy się z pełnym raportem dla tego numeru
+                  E-mail albo telefon, odezwiemy się z pełnym raportem dla tego numeru
                 </label>
                 <div className="mt-2 flex flex-col gap-3 sm:flex-row">
                   <input
@@ -343,7 +343,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="Telefon albo e-mail"
+                    placeholder="E-mail albo telefon"
                     className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
                   />
                   <button

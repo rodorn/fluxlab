@@ -37,7 +37,7 @@ export default function FormularzNaprawaStrony({ adres: adresStart = "" }: { adr
           contactPref: email ? "email" : "phone",
           problemType: "naprawa-strony",
           problemScale: "audyt",
-          message: `Oferta: naprawa-strony (${adresStart ? "z maila z audytem" : "kampania Google"}, bezpłatny audyt strony, poprawki od 150 zł netto).\nAdres strony do sprawdzenia: ${adres}`,
+          message: `Oferta: naprawa-strony (${adresStart ? "z maila z audytem" : readUtm().gclid ? "kampania Google" : "wejście bezpośrednie na stronę"}, bezpłatny audyt strony, poprawki od 150 zł netto).\nAdres strony do sprawdzenia: ${adres}`,
           website: w("website"),
           krotki: true,
           skad: "",

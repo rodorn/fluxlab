@@ -548,7 +548,7 @@ export default function EDoreczeniaCheck({
                         required
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
-                        placeholder="Telefon albo e-mail"
+                        placeholder="E-mail albo telefon"
                         className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
                       />
                       <button
