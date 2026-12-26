@@ -89,6 +89,19 @@ export default function PomiarFormularzy() {
     document.addEventListener("keydown", naKlawisz, true);
     document.addEventListener("input", naWpis, true);
     document.addEventListener("focusin", naFokus);
+    // Próba wysłania formularza kontaktowego i jej błąd: bez tego klik
+    // „Wyślij”, po którym nic nie poszło, wygląda jak zwykłe wyjście.
+    const naWyslanie = (e: Event) => {
+      const form = e.target as HTMLFormElement;
+      if (!e.isTrusted || !kontaktowy(form)) return;
+      zglosZdarzenie("form_proba");
+      if (form.dataset.pomiar === "wlasny") return;
+      setTimeout(() => {
+        if (form.isConnected && form.querySelector('[role="alert"]'))
+          zglosZdarzenie("form_blad");
+      }, 300);
+    };
+    document.addEventListener("submit", naWyslanie, true);
     // Które pole formularza kontaktowego ktoś dotknął i w którym coś wpisał.
     // Tylko nazwa pola, nigdy treść; każde raz.
     const pola = new Set<string>();
@@ -127,6 +140,7 @@ export default function PomiarFormularzy() {
       document.removeEventListener("focusin", naPole);
       document.removeEventListener("input", naPole, true);
       document.removeEventListener("focusin", naFokus);
+      document.removeEventListener("submit", naWyslanie, true);
       document.removeEventListener("pointerdown", naDotyk, true);
       document.removeEventListener("pointerup", naPuszczenie, true);
       document.removeEventListener("pointercancel", naAnulowanie, true);

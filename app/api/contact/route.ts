@@ -2,7 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { Resend } from "resend";
 import { powodZBody, skadZBody } from "@/lib/skad";
 import nodemailer from "nodemailer";
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { ladunekZgloszenia, wyslijZgloszenie } from "@/lib/zgloszenie-kolektor";
 
 // Klient tworzony dopiero przy pierwszym zgloszeniu, a nie przy wczytaniu
@@ -44,6 +44,8 @@ const CONTACT_PREF_LABELS: Record<string, string> = {
 // potwierdzenia. Zmienne srodowiskowe nadal nadpisuja te wartosci.
 const DO_PAWLA = "iwanekpawel55@gmail.com";
 const KOPIA_DO = process.env.AUDYT_KOPIA_DO ?? "skiwojtner@gmail.com";
+
+const SKRZYNKA_TESTOWA = "kontakt@fluxlab.com.pl";
 
 const FROM_FORMULARZ =
   process.env.RESEND_FROM_FORMULARZ ?? "Formularz Fluxlab <formularz@fluxlab.pl>";
@@ -284,7 +286,9 @@ export async function POST(req: Request) {
     cichy,
   );
 
-  if (cichy) return NextResponse.json({ ok: zapisane, test: true });
+  // Nagłówek x-cichy-maile: cichy test z mailami, które idą tylko do nas.
+  if (cichy && req.headers.get("x-cichy-maile") !== "1")
+    return NextResponse.json({ ok: zapisane, test: true });
 
   const polecenie = problemType === POLECENIE;
   const problemTypeLabel = polecenie
@@ -361,85 +365,83 @@ export async function POST(req: Request) {
     .join("\n");
 
   const subjectCompany = company ? ` (${company})` : "";
-  // Zgłoszenie testowe (adres z +test w domenie fluxlab.pl) idzie tylko do
-  // Wojtka, żeby testy formularza nie trafiały do skrzynki Pawła.
-  const testowe = /\+test@fluxlab\.pl$/i.test(email);
+  // Zgłoszenie testowe (cichy test albo adres z +test w domenie fluxlab.pl)
+  // idzie tylko na skrzynkę techniczną, nie do Pawła ani Wojtka.
+  const testowe = cichy || /\+test@fluxlab\.pl$/i.test(email);
 
-  const { error } = await resendKlient().emails.send({
-    from: FROM_FORMULARZ,
-    to: testowe ? [KOPIA_DO] : [DO_PAWLA, KOPIA_DO],
-    ...(email ? { replyTo: email } : {}),
-    subject: `${
-      contactPref === "meet" && termin
-        ? `MEET ${termin}: `
-        : contactPref === "phone" && telefon
-          ? `ZADZWOŃ ${telefon}: `
-          : ""
-    }${zReklamyGoogle ? "[Reklama Google] " : ""}${polecenie ? "Nowe polecenie" : "Nowa diagnoza"}: ${problemTypeLabel}${subjectCompany}`,
-    text,
-  });
-
-  if (error) {
-    console.error("[contact] Resend error:", error);
-    return NextResponse.json(
-      { error: "Nie udało się wysłać wiadomości." },
-      { status: 500 },
-    );
-  }
-
-  // Klient podał sam telefon: nie ma dokąd wysłać potwierdzenia.
-  if (!email) return NextResponse.json({ ok: true });
-
-  // Auto-potwierdzenie do klienta. Nie blokuje sukcesu zgloszenia, ale gdy sie
-  // nie uda (np. nadawca z piaskownicy Resend moze pisac tylko do wlasciciela
-  // konta), leci alert do Pawla, zeby odpisal recznie. Bez tego lead wyglada
-  // dla klienta jak wrzucony w prozne.
-  const htmlPotwierdzenia = potwierdzenieHtml(
-    contactPref,
-    termin,
-    telefon,
-    termin ? linkKalendarza(termin, email, company) : "",
-    polecenie,
-    body.krotki === true,
-  );
-  try {
-    const { error: replyError } = await resendKlient().emails.send({
-      from: FROM_PAWEL,
-      to: email,
-      subject: "Dostaliśmy zgłoszenie, Fluxlab",
-      text: potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
-      html: htmlPotwierdzenia,
+  const wyslijMaile = async (): Promise<boolean> => {
+    const { error } = await resendKlient().emails.send({
+      from: FROM_FORMULARZ,
+      to: testowe ? [SKRZYNKA_TESTOWA] : [DO_PAWLA, KOPIA_DO],
+      ...(email ? { replyTo: email } : {}),
+      subject: `${
+        contactPref === "meet" && termin
+          ? `MEET ${termin}: `
+          : contactPref === "phone" && telefon
+            ? `ZADZWOŃ ${telefon}: `
+            : ""
+      }${zReklamyGoogle ? "[Reklama Google] " : ""}${polecenie ? "Nowe polecenie" : "Nowa diagnoza"}: ${problemTypeLabel}${subjectCompany}`,
+      text,
     });
 
-    if (replyError) {
-      throw replyError;
+    if (error) {
+      console.error("[contact] Resend error:", error);
+      return false;
     }
-  } catch (e) {
-    console.error("[contact] auto-reply przez Resend nie przeszedl do", email, "-", e);
 
-    // Druga proba: wlasny serwer pocztowy. Jesli sie uda, klient dostaje
-    // potwierdzenie i alert jest niepotrzebny.
+    // Klient podał sam telefon: nie ma dokąd wysłać potwierdzenia.
+    if (!email) return true;
+
+    // Auto-potwierdzenie do klienta. Nie blokuje sukcesu zgloszenia, ale gdy sie
+    // nie uda (np. nadawca z piaskownicy Resend moze pisac tylko do wlasciciela
+    // konta), leci alert do Pawla, zeby odpisal recznie. Bez tego lead wyglada
+    // dla klienta jak wrzucony w prozne.
+    const htmlPotwierdzenia = potwierdzenieHtml(
+      contactPref,
+      termin,
+      telefon,
+      termin ? linkKalendarza(termin, email, company) : "",
+      polecenie,
+      body.krotki === true,
+    );
     try {
-      await wyslijPrzezSmtp(
-        email,
-        "Dostaliśmy zgłoszenie, Fluxlab",
-        potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
-        htmlPotwierdzenia,
-      );
-      return NextResponse.json({ ok: true });
-    } catch (e2) {
-      console.error("[contact] auto-reply przez SMTP tez nie przeszedl -", e2);
-    }
+      const { error: replyError } = await resendKlient().emails.send({
+        from: FROM_PAWEL,
+        to: email,
+        subject: "Dostaliśmy zgłoszenie, Fluxlab",
+        text: potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
+        html: htmlPotwierdzenia,
+      });
+
+      if (replyError) {
+        throw replyError;
+      }
+    } catch (e) {
+      console.error("[contact] auto-reply przez Resend nie przeszedl do", email, "-", e);
+
+      // Druga proba: wlasny serwer pocztowy. Jesli sie uda, klient dostaje
+      // potwierdzenie i alert jest niepotrzebny.
+      try {
+        await wyslijPrzezSmtp(
+          email,
+          "Dostaliśmy zgłoszenie, Fluxlab",
+          potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
+          htmlPotwierdzenia,
+        );
+        return true;
+      } catch (e2) {
+        console.error("[contact] auto-reply przez SMTP tez nie przeszedl -", e2);
+      }
 
 
-    // Alert do siebie. Ten adres zawsze dziala, bo jest wlascicielem konta.
-    if (!testowe) await resendKlient().emails
-      .send({
-        from: FROM_FORMULARZ,
-        to: DO_PAWLA,
-        replyTo: email,
-        subject: `ODPISZ RĘCZNIE: klient nie dostał potwierdzenia (${email})`,
-        text: `Zgłoszenie z formularza dotarło, ale automatyczne potwierdzenie do klienta NIE zostało wysłane.
+      // Alert do siebie. Ten adres zawsze dziala, bo jest wlascicielem konta.
+      if (!testowe) await resendKlient().emails
+        .send({
+          from: FROM_FORMULARZ,
+          to: DO_PAWLA,
+          replyTo: email,
+          subject: `ODPISZ RĘCZNIE: klient nie dostał potwierdzenia (${email})`,
+          text: `Zgłoszenie z formularza dotarło, ale automatyczne potwierdzenie do klienta NIE zostało wysłane.
 
 Klient: ${email}
 Temat zgłoszenia: ${problemTypeLabel}${subjectCompany}
@@ -450,14 +452,32 @@ Przyczyna techniczna: ${e instanceof Error ? e.message : String(e)}
 
 Trwałe rozwiązanie: zweryfikować domenę fluxlab.pl w Resend i ustawić RESEND_FROM_FORMULARZ oraz RESEND_FROM_PAWEL w zmiennych środowiskowych, żeby maile wychodziły z adresu w tej domenie zamiast z piaskownicy.
 `,
-      })
-      .catch((alertError) =>
-        console.error(
-          "[contact] alert o nieudanym potwierdzeniu tez padl:",
-          alertError,
-        ),
-      );
+        })
+        .catch((alertError) =>
+          console.error(
+            "[contact] alert o nieudanym potwierdzeniu tez padl:",
+            alertError,
+          ),
+        );
+    }
+    return true;
+  };
+
+  // Zgłoszenie jest już w kolektorze i CRM: klient dostaje potwierdzenie od
+  // razu, a maile idą w tle. Wcześniej czekał na dwie wysyłki, a błąd maila
+  // pokazywał mu porażkę mimo zapisanego zgłoszenia.
+  if (zapisane) {
+    after(() =>
+      wyslijMaile().catch((e) => console.error("[contact] maile:", e)),
+    );
+    return NextResponse.json({ ok: true });
   }
 
+  if (!(await wyslijMaile().catch(() => false))) {
+    return NextResponse.json(
+      { error: "Nie udało się wysłać wiadomości." },
+      { status: 500 },
+    );
+  }
   return NextResponse.json({ ok: true });
 }
