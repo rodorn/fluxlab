@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import FormularzKrotki from "@/components/FormularzKrotki";
+import { terminTekst, wycenStrone } from "@/lib/opcjeStrony";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 type Rodzaj = "landing" | "firmowa" | "rozbudowana" | "sklep";
@@ -73,21 +75,35 @@ const DODATKI: {
   },
 ];
 
+/** Nasza cena z tego samego cennika co konfigurator na /strony-www. */
 function pakiet(r: Rodzaj, d: Set<Dodatek>) {
-  if (r === "landing")
-    return { nazwa: "Landing", cena: 490, od: true, dni: "1-2 dni" };
-  if (r === "sklep")
-    return { nazwa: "Sklep z integracją", cena: 9900, od: true, dni: "7 dni" };
-  if (r === "rozbudowana" || d.has("blog"))
-    return {
-      nazwa: "Strona firmowa z CMS",
-      cena: 5900,
-      od: false,
-      dni: "5 dni",
-    };
-  if (d.has("panel"))
-    return { nazwa: "Strona z CMS start", cena: 3900, od: false, dni: "4 dni" };
-  return { nazwa: "Strona w 2 dni", cena: 1050, od: false, dni: "2 dni" };
+  const id =
+    r === "sklep"
+      ? "sklep"
+      : r === "rozbudowana"
+        ? "firmowa"
+        : r === "landing" &&
+            !d.has("panel") &&
+            !d.has("blog") &&
+            !d.has("rezerwacje")
+          ? "lp"
+          : "landing";
+  const w = wycenStrone({
+    r: id,
+    o: [
+      ...(d.has("panel") || d.has("blog") ? ["cms"] : []),
+      ...(d.has("blog") ? ["blog"] : []),
+    ],
+    j: d.has("jezyk") ? 1 : 0,
+    tr: d.has("teksty") ? "piszemy" : "mam",
+  })!;
+  return {
+    nazwa: w.rodzaj.nazwa,
+    cena: w.suma,
+    od: id === "lp" || id === "sklep",
+    dni: terminTekst(w.dni),
+    gotowyPakiet: id === "landing" && w.pozycje.length === 1,
+  };
 }
 
 function policz(r: Rodzaj, d: Set<Dodatek>) {
@@ -322,26 +338,52 @@ export default function KalkulatorKosztuStrony() {
           ) : (
             <p className="text-gray-900 dark:text-white">
               Sklep zawsze wyceniamy po rozmowie, ale zaczynamy od {zl(p.cena)}{" "}
-              i oddajemy go w 7 dni.
+              i oddajemy go w {p.dni}.
             </p>
           )}
           <div className="mt-4 flex flex-wrap gap-2">
             <a
-              href="#kreator"
-              onClick={() => zglosZdarzenie("koszt_strony_kreator")}
+              href="#krotki-koszt_strony"
+              onClick={() => zglosZdarzenie("klik_po_wyniku")}
               className="inline-flex items-center rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-white hover:opacity-90"
             >
-              Zobacz swoją stronę za darmo
+              Wyślij ten zakres
             </a>
+            {p.gotowyPakiet && (
+              <a
+                href="/strony-www#kup-strone"
+                onClick={() => zglosZdarzenie("koszt_strony_kup")}
+                className="inline-flex items-center rounded-full border border-accent px-5 py-2.5 text-sm font-semibold text-accent hover:bg-accent/10"
+              >
+                Zamów od razu
+              </a>
+            )}
             <a
-              href="/strony-www#kup-strone"
-              onClick={() => zglosZdarzenie("koszt_strony_kup")}
+              href="#kreator"
+              onClick={() => zglosZdarzenie("koszt_strony_kreator")}
               className="inline-flex items-center rounded-full border border-accent px-5 py-2.5 text-sm font-semibold text-accent hover:bg-accent/10"
             >
-              Zamów od razu
+              Zobacz podgląd za darmo
             </a>
           </div>
         </div>
+      </div>
+      <div className="mx-auto w-full max-w-xl lg:col-span-2">
+        <FormularzKrotki
+          formId="koszt_strony"
+          zawsze
+          bezTelefonu
+          naglowek={`Wyślij ten zakres: ${p.od ? "od " : ""}${zl(p.cena)} netto, ${p.dni}`}
+          opisPlaceholder="Czym zajmuje się firma?"
+          przycisk="Wyślij, odpiszemy z ceną"
+          dolacz={() =>
+            `Zakres z kalkulatora: ${[
+              t.nazwa,
+              ...DODATKI.filter((x) => dodatki.has(x.id)).map((x) => x.nazwa),
+              `${p.od ? "od " : ""}${zl(p.cena)} netto`,
+            ].join("; ")}`
+          }
+        />
       </div>
     </div>
   );

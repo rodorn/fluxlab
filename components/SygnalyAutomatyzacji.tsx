@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const SYGNALY = [
@@ -157,6 +158,19 @@ export default function SygnalyAutomatyzacji() {
                   </li>
                 ))}
               </ul>
+              <div className="mx-auto mt-6 max-w-xl">
+                <FormularzKrotki
+                  formId="sygnaly"
+                  zawsze
+                  bezTelefonu
+                  naglowek="Wyślij te odpowiedzi, podamy cenę pierwszego kroku"
+                  opisPlaceholder="Co zabiera najwięcej czasu?"
+                  przycisk="Wyślij, odpiszemy z ceną"
+                  dolacz={() =>
+                    `Sygnały: ${tak.map((x) => x.tekst).join(" ")}`
+                  }
+                />
+              </div>
             </>
           )}
         </div>
