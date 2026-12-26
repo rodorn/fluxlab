@@ -1,6 +1,6 @@
 # FluxLab
 
-> Firma z Grodziska Mazowieckiego. Automatyzujemy procesy sprzedaży
+> Firma z siedzibą w Lublinie. Automatyzujemy procesy sprzedaży
 > i operacji w firmach B2B: łączymy CRM, formularze, pocztę, interfejsy
 > programistyczne i raportowanie tak, żeby ludzie przestali ręcznie
 > przepisywać dane. Narzędzia, z których korzystamy najczęściej: Pipedrive,
