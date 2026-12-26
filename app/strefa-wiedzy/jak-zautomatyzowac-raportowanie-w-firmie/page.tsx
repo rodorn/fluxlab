@@ -32,6 +32,12 @@ export const metadata: Metadata = {
   },
 };
 
+const RAPORTY = [
+  ["Sprzedaż w tygodniu: nowe szanse, wygrane i przegrane", "CRM", "790 do 1 500 zł"],
+  ["Koszt leada z każdej reklamy", "CRM i system reklamowy", "1 180 do 2 200 zł"],
+  ["Sprzedaż, faktury i zaległości razem", "CRM, program do faktur i bank", "1 570 do 2 900 zł"],
+];
+
 export default function AutomatyzacjaRaportowaniaArticle() {
   return (
     <>
@@ -79,6 +85,40 @@ export default function AutomatyzacjaRaportowaniaArticle() {
                       zaczyna się od definicji, nie od wykresu. Jeśli nie
                       wiadomo, co znaczy lead czy sprzedaż, żaden dashboard tego
                       nie uratuje.
+                    </p>
+
+                    <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
+                      Trzy raporty, które firmy automatyzują najpierw
+                    </h3>
+                    <dl className="mb-3 divide-y divide-gray-200 rounded-2xl border border-gray-200 dark:divide-white/10 dark:border-white/10">
+                      {RAPORTY.map(([raport, zrodla, cena]) => (
+                        <div
+                          key={raport}
+                          className="grid gap-1 px-5 py-4 sm:grid-cols-[3fr_2fr] sm:gap-4"
+                        >
+                          <dt>
+                            <span className="block font-semibold text-gray-900 dark:text-white">
+                              {raport}
+                            </span>
+                            <span className="text-sm text-gray-600 dark:text-gray-400">
+                              Źródła: {zrodla}
+                            </span>
+                          </dt>
+                          <dd className="font-semibold text-accent sm:text-right">
+                            {cena}
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                    <p className="text-sm text-gray-600 dark:text-gray-400 mb-8">
+                      Ceny netto, płatne raz, z{" "}
+                      <Link
+                        href="/automatyzacja-raportowania"
+                        className="text-accent hover:underline"
+                      >
+                        cennika automatyzacji raportów
+                      </Link>
+                      : jedno źródło 790 do 1 500 zł, każde kolejne 390 do 700 zł.
                     </p>
 
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
