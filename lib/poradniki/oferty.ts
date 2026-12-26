@@ -18,8 +18,8 @@ const OFERTY_DZIALOW: Partial<Record<Poradnik["klaster"], NonNullable<Poradnik["
   sklepy: {
     tytul: "Podłączymy Twój sklep od 299 zł netto",
     tekst: "Magazyn, faktury, kurier albo Allegro. Jedno połączenie w jedną stronę to 299 do 990 zł.",
-    href: "/integracje-api",
-    przycisk: "Zobacz ofertę",
+    href: "#formularz",
+    przycisk: "Zapytaj o cenę",
   },
   chatbot: {
     tytul: "Asystent AI na Twojej stronie od 790 zł netto",

@@ -540,8 +540,8 @@ export const poradnikiSklepy: Poradnik[] = [
     oferta: {
       tytul: "Podłączymy Twój sklep do hurtowni od 299 zł netto",
       tekst: "Import produktów, stanów i cen z feedu lub API. Jedno połączenie w jedną stronę to 299 do 990 zł.",
-      href: "/integracje-api",
-      przycisk: "Zobacz ofertę",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
   {
@@ -614,7 +614,8 @@ export const poradnikiSklepy: Poradnik[] = [
         p: [
           "Założenia: 60 paczek dziennie, 22 dni robocze. Ręcznie: przepisanie danych do panelu przewoźnika i pobranie etykiety to 2 minuty na paczkę, a wpisanie numeru do sklepu 0,5 minuty. Razem 150 minut dziennie, czyli 55 godzin miesięcznie.",
           "Po integracji ręcznie zostaje kontrola wyjątków i wydruk, przyjmijmy 0,5 minuty na paczkę: 30 minut dziennie, 11 godzin miesięcznie. Oszczędność to 44 godziny, czyli przy koszcie pracy 60 zł za godzinę 2 640 zł miesięcznie. Do tego mniej literówek w adresach, które kończą się zwrotem przesyłki.",
-          "Rachunek jest przykładowy: sprawdź własny czas na kilku paczkach, zanim zdecydujesz o zakresie. Do porównania z rachunkiem wdrożenia użyj narzędzia do liczenia kosztu obsługi zamówienia.",
+          "Rachunek jest przykładowy: sprawdź własny czas na kilku paczkach, zanim zdecydujesz o zakresie.",
+          "Jedno połączenie sklepu z kurierem w jedną stronę kosztuje u nas 299 do 990 zł netto. Kolejni kurierzy i odsyłanie numeru przesyłki do sklepu podnoszą kwotę, a wiążącą cenę podajemy po bezpłatnej diagnozie.",
         ],
       },
       {
@@ -657,16 +658,16 @@ export const poradnikiSklepy: Poradnik[] = [
       { href: "/automatyzacja-dla-ecommerce", tytul: "Automatyzacja dla e-commerce" },
     ],
     cta: {
-      tytul: "Policz, ile czasu zabierają ci paczki",
-      opis: "Narzędzie pokaże koszt ręcznej obsługi jednego zamówienia i miesięczną kwotę do odzyskania.",
-      href: "/narzedzia/koszt-obslugi-zamowienia",
-      przycisk: "Policz koszt",
+      tytul: "Połączymy Twój sklep z kurierem",
+      opis: "Napisz, na czym działa sklep, z jakich kurierów korzystasz i ile paczek wysyłasz dziennie. Odpiszemy z ceną.",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
     oferta: {
       tytul: "Połączymy Twój sklep z kurierem od 299 zł netto",
       tekst: "Etykieta i numer przesyłki bez przepisywania adresów. Jedno połączenie w jedną stronę to 299 do 990 zł.",
-      href: "/integracje-api",
-      przycisk: "Zobacz ofertę",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
   {
