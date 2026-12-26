@@ -1313,6 +1313,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Codziennie rano mail z nowymi fakturami kosztowymi z KSeF (XML, PDF, zestawienie CSV), bez logowania do KSeF."
   },
   {
+    "url": "/podglad-faktury-ksef",
+    "tytul": "Podgląd faktury KSeF z XML: wizualizacja w PDF",
+    "opis": "Wizualizacja faktury KSeF z pliku XML: otwórz ją, wydrukuj albo zapisz jako PDF. Kilka plików naraz i zestawienie do Excela. Za darmo, bez wysyłania pliku."
+  },
+  {
     "url": "/faktury-z-excela-do-ksef",
     "tytul": "Faktury z Excela do KSeF: plik XML FA(3) za darmo",
     "opis": "Excel na XML do KSeF za darmo: wgrywasz arkusz i pobierasz pliki FA(3). Możemy też wysyłać faktury za Ciebie: 14 dni za darmo, potem 49 zł netto/mies."

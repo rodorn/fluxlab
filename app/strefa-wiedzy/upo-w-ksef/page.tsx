@@ -118,7 +118,15 @@ export default function UpoWKsefArticle() {
             <section>
               <h2 className="mb-4 h2-sekcji">Po co je trzymać</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Zapisz UPO razem z fakturą w archiwum. Przy sporze o termin
+                Zapisz UPO razem z fakturą w archiwum. Plik XML otworzy później
+                nasz{" "}
+                <Link
+                  href="/podglad-faktury-ksef"
+                  className="text-accent hover:underline"
+                >
+                  podgląd faktury KSeF
+                </Link>
+                . Przy sporze o termin
                 wystawienia to ono pokazuje, kiedy KSeF fakturę przyjął. Czy
                 Twoja firma jest gotowa na KSeF, sprawdzisz w{" "}
                 <Link href="/ksef-2027" className="text-accent hover:underline">

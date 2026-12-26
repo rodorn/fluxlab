@@ -41,8 +41,11 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   },
   {
     q: "Czy faktura w PDF z maila jest fakturą KSeF?",
-    a: "Nie. Fakturą jest plik XML z numerem KSeF, a PDF to jego wizualizacja. Dane do księgowania weź z XML, nie z odczytu PDF.",
-    linki: [{ fraza: "numerem KSeF", href: "/numer-ksef" }],
+    a: "Nie. Fakturą jest plik XML z numerem KSeF, a PDF to tylko podgląd faktury KSeF. Dane do księgowania weź z XML, nie z odczytu PDF.",
+    linki: [
+      { fraza: "numerem KSeF", href: "/numer-ksef" },
+      { fraza: "podgląd faktury KSeF", href: "/podglad-faktury-ksef" },
+    ],
   },
   {
     q: "Co z fakturami zagranicznych dostawców?",

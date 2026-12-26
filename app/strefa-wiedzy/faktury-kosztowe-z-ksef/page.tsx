@@ -110,6 +110,11 @@ export default function FakturyKosztoweZKsefArticle() {
                 Aplikacja Mobilna KSeF. Przy większej liczbie program może
                 pobierać faktury sam, przez integrację z API. Masowo pobierzesz
                 je wyłącznie jako XML, więc program musi umieć je odczytać.
+                Pojedynczy plik otworzy nasz{" "}
+                <Link href="/podglad-faktury-ksef" className={link}>
+                  podgląd faktury KSeF
+                </Link>
+                .
               </p>
             </section>
 
