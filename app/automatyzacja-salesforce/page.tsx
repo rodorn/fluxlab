@@ -85,7 +85,7 @@ export default function AutomatyzacjaSalesforce() {
               <h1 className="h1-strony mb-6">
                 Automatyzacja i integracje Salesforce
               </h1>
-              <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl">
+              <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl mx-auto">
                 Dokładamy do wdrożonego Salesforce to, czego nie da się wyklikać:
                 integracje przez API, Flow, Apex i raporty.
               </p>

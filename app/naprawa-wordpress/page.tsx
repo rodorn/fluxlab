@@ -27,6 +27,13 @@ export default function Page() {
   return (
     <ProductLanding
       slug="naprawa-wordpress"
+      krotkiZawsze={{
+        naglowek: "Napisz, co się zepsuło",
+        opis: "Adres strony i co widać?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       breadcrumb="Naprawa WordPress"
       typ="usluga"
       h1="Naprawa WordPress, błąd krytyczny i biały ekran"

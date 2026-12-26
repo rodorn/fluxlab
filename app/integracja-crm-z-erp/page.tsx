@@ -28,6 +28,13 @@ export default function IntegracjaCrmZErp() {
   return (
     <ProductLanding
       slug="integracja-crm-z-erp"
+      krotkiZawsze={{
+        naglowek: "Zapytaj o integrację CRM z ERP",
+        opis: "Jaki CRM i jaki ERP?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       breadcrumb="Integracja CRM z ERP"
       eyebrow="Integracje"
       h1="Integracja CRM z ERP"

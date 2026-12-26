@@ -66,7 +66,7 @@ export default function AutomatyzacjaPipedrive() {
               <h1 className="h1-strony mb-6">
                 Automatyzacja Pipedrive
               </h1>
-              <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl">
+              <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl mx-auto">
                 Pipedrive to CRM do leadów i etapów sprzedaży. Automatyzacje
                 robią z niego silnik sprzedaży.
               </p>
