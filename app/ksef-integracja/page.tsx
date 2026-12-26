@@ -10,13 +10,12 @@ export const metadata: Metadata = {
     "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Wycena 0 zł, wdrożenie w kilka tygodni.",
   alternates: { canonical: "/ksef-integracja" },
   openGraph: {
-    title:
-      "Od kiedy KSeF obowiązuje Twoją firmę? Sprawdzenie w dwóch kliknięciach",
+    title: "Integracja z KSeF od 1 900 zł netto, wycena 0 zł",
     images: [
-      "/og?t=Od%20kiedy%20KSeF%20obowi%C4%85zuje%20Twoj%C4%85%20firm%C4%99%3F%20Sprawdzenie%20w%20dw%C3%B3ch%20klikni%C4%99ciach",
+      "/og?t=Integracja%20z%20KSeF%20od%201%20900%20z%C5%82%20netto%2C%20wycena%200%20z%C5%82",
     ],
     description:
-      "Wybierasz rodzaj sprzedaży i sposób wystawiania faktur, a wynik pokazuje termin, liczbę dni do 1 stycznia 2027 i co zrobić przy Twoim programie. Bez rejestracji.",
+      "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Wycena 0 zł, wdrożenie w kilka tygodni.",
     locale: "pl_PL",
     type: "website",
   },

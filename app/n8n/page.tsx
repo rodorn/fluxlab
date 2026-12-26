@@ -12,13 +12,13 @@ import Tabs from "@/components/Tabs";
 import CennikIPrzyklady from "@/components/CennikIPrzyklady";
 
 export const metadata: Metadata = {
-  title: "n8n, automatyzacja workflow z pełną kontrolą | Fluxlab",
+  title: "Wdrożenie n8n w firmie od 790 zł netto | Fluxlab",
   description:
-    "Wdrażamy automatyzacje na n8n: self-hosted albo cloud, integracje API, webhooki, własne nody. Alternatywa dla Zapiera i Make z kontrolą nad serwerem.",
+    "Wdrażamy n8n w firmach: prosty przepływ od 790 zł netto, własny serwer albo chmura, integracje API, webhooki i własne nody. Opieka 190 zł miesięcznie.",
   openGraph: {
-    title: "n8n, automatyzacja workflow z pełną kontrolą | Fluxlab",
+    title: "Wdrożenie n8n w firmie od 790 zł netto | Fluxlab",
     description:
-      "Wdrażamy automatyzacje na n8n: self-hosted albo cloud, integracje API, webhooki, własne nody. Alternatywa dla Zapiera i Make z kontrolą nad serwerem.",
+      "Wdrażamy n8n w firmach: prosty przepływ od 790 zł netto, własny serwer albo chmura, integracje API, webhooki i własne nody. Opieka 190 zł miesięcznie.",
     locale: "pl_PL",
     type: "article",
     images: [
@@ -266,7 +266,7 @@ export default function N8nPage() {
             "@type": "Service",
             name: "Automatyzacja z n8n",
             description:
-              "Wdrażamy automatyzacje na n8n: self-hosted albo cloud, integracje API, webhooki, własne nody. Alternatywa dla Zapiera i Make z kontrolą nad serwerem.",
+              "Wdrażamy n8n w firmach: prosty przepływ od 790 zł netto, własny serwer albo chmura, integracje API, webhooki i własne nody. Opieka 190 zł miesięcznie.",
             provider: { "@id": "https://fluxlab.pl/#organization" },
             areaServed: { "@type": "Country", name: "Polska" },
             serviceType: "Automatyzacja procesów biznesowych",

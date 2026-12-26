@@ -969,8 +969,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/n8n",
-    "tytul": "n8n, automatyzacja workflow z pełną kontrolą",
-    "opis": "Wdrażamy automatyzacje na n8n: self-hosted albo cloud, integracje API, webhooki, własne nody. Alternatywa dla Zapiera i Make z kontrolą nad serwerem."
+    "tytul": "Wdrożenie n8n w firmie od 790 zł netto",
+    "opis": "Wdrażamy n8n w firmach: prosty przepływ od 790 zł netto, własny serwer albo chmura, integracje API, webhooki i własne nody. Opieka 190 zł miesięcznie."
   },
   {
     "url": "/zapier-make",
@@ -1139,8 +1139,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/ksef-integracja",
-    "tytul": "Od kiedy KSeF jest obowiązkowy? Terminy dla firm",
-    "opis": "Duże firmy od 1 lutego 2026, pozostałe od 1 kwietnia, sprzedaż do 10 tys. zł miesięcznie i kasy od 1 stycznia 2027. Sprawdź swój termin, bez rejestracji."
+    "tytul": "Integracja z KSeF od 1 900 zł netto, wycena 0 zł",
+    "opis": "Spinamy Twój system z KSeF: odbiór faktur kosztowych od 1 900 zł netto, wystawianie i odbiór 3 900 zł netto. Wycena 0 zł, wdrożenie w kilka tygodni."
   },
   {
     "url": "/narzedzia/mapa-procesow",
