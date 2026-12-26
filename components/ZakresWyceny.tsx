@@ -13,6 +13,7 @@
  */
 
 import { useRef, useState } from "react";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { odmien, zl, type PozycjaWyceny, type Wycena } from "@/lib/wycena";
 
@@ -214,6 +215,25 @@ export default function ZakresWyceny({ wycena }: { wycena: Wycena }) {
       <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
         {wycena.skad}
       </p>
+
+      <div className="mx-auto mt-8 max-w-xl">
+        <FormularzKrotki
+          formId={`zakres_${wycena.id}`}
+          zawsze
+          bezTelefonu
+          naglowek="Wyślij ten zakres, odpiszemy z dokładną ceną"
+          opisPlaceholder="Z jakich programów korzystasz?"
+          przycisk="Wyślij zakres do wyceny"
+          dolacz={() =>
+            [
+              `Zakres z kalkulatora: ${ile} ${odmien(ile, wycena.jednostka)}`,
+              ...wybrane.map((d) => d.co),
+              ...(opieka ? ["opieka po wdrożeniu"] : []),
+              `widełki ${zl(min)} do ${zl(max)}`,
+            ].join("; ")
+          }
+        />
+      </div>
     </div>
   );
 }

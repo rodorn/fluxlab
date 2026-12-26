@@ -35,9 +35,10 @@ export const metadata: Metadata = {
 };
 
 const useCases = [
-  "Sprzedaż: pipeline, leady i konwersje.",
-  "Marketing: reklamy, formularze i CRM w jednym widoku.",
-  "Operacje: statusy zadań, czas realizacji, wąskie gardła.",
+  "Sprzedaż: ile zapytań przyszło, ile ofert wysłano i ile się zamknęło, z podziałem na handlowców.",
+  "Marketing: wydatki na reklamy obok zapytań i sprzedaży, więc widać koszt jednego klienta.",
+  "Finanse: faktury wystawione, opłacone i po terminie w jednym zestawieniu.",
+  "Sklep: sprzedaż, prowizje i koszty wysyłki z każdego kanału.",
 ];
 
 const faqs = [
@@ -48,7 +49,8 @@ const faqs = [
   },
   {
     question: "Jak działa raportowanie sprzedaży?",
-    answer: "CRM i arkusze spinamy w jeden raport o stałej porze.",
+    answer:
+      "Automat pobiera dane z CRM i arkuszy, liczy wynik i wysyła raport mailem o ustalonej godzinie. Gdy źródło nie odda danych, dostajesz powiadomienie zamiast niepełnego raportu.",
   },
   {
     question: "Jak zautomatyzować raportowanie w firmie?",
