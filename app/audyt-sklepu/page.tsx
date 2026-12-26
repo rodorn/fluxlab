@@ -36,9 +36,9 @@ export default function Page() {
         bezNazwyNarzedzia
         breadcrumb="Audyt sklepu"
         cena=""
-        eyebrow="Darmowy audyt sklepu internetowego"
-        h1="Sprawdź, gdzie Twój sklep gubi klientów, zanim zapłacisz za reklamę"
-        lead="Wpisz adres sklepu, a w trzy minuty dostaniesz listę poprawek z ceną naprawy: szybkość produktu na telefonie, koszyk, płatności i dane dla Google. Za darmo."
+        eyebrow="Wynik w 3 minuty, bez rejestracji"
+        h1="Darmowy audyt sklepu internetowego"
+        lead="Sprawdź, gdzie Twój sklep gubi klientów, zanim zapłacisz za reklamę. Wpisz adres sklepu, a w trzy minuty dostaniesz listę poprawek z ceną naprawy: szybkość produktu na telefonie, koszyk, płatności i dane dla Google."
         bezPrzyciskowHero
         poleHero={
           <PoleAudytu
