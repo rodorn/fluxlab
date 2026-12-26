@@ -125,9 +125,9 @@ export const poradnikiStrony: Poradnik[] = [
     ],
     cta: {
       tytul: "Policz, ile powinna kosztować Twoja strona",
-      opis: "Kalkulator wyceny pokaże widełki dla Twojego zakresu, zanim porównasz oferty i umowy.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      opis: "Kalkulator pokaże cenę dla Twojego zakresu, zanim porównasz oferty i umowy.",
+      href: "/ile-kosztuje-strona-internetowa",
+      przycisk: "Policz cenę strony",
     },
   },
   {
@@ -925,13 +925,12 @@ export const poradnikiStrony: Poradnik[] = [
       },
       { href: "/strony-www", tytul: "Strony internetowe" },
       { href: "/ile-kosztuje-strona-internetowa", tytul: "Ile kosztuje strona internetowa" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: {
       tytul: "Wyceń swoją stronę na podstawie briefu",
-      opis: "Wpisz zakres z briefu do kalkulatora i zobacz widełki, zanim porozmawiasz z wykonawcami.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      opis: "Wpisz zakres z briefu do kalkulatora i zobacz cenę, zanim porozmawiasz z wykonawcami.",
+      href: "/ile-kosztuje-strona-internetowa",
+      przycisk: "Policz cenę strony",
     },
   },
 ];

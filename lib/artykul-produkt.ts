@@ -99,6 +99,10 @@ export const PASEK_PRODUKT: Record<string, string> = {
   "szybkosc-strony-dla-malej-firmy": "naprawa-krytyczna",
   "domena-i-hosting-dla-firmy": "strona-3-dni",
   "forma-opodatkowania-2027-6-ruchow": PODATEK,
+  "umowa-na-strone-internetowa": "strona-3-dni",
+  "jak-zamowic-strone-brief": "strona-3-dni",
+  "monitoring-automatyzacji": N8N,
+  "koszt-automatyzacji-zadania-operacje": N8N,
 };
 
 /** Usługi wyceniane, bez zakupu od ręki: tylko dolny pasek. Ceny jak na stronach usług. */
@@ -127,6 +131,12 @@ const LANDING: Usluga = {
   cena: "od 490 zł netto",
   strona: "/landing-page-na-zamowienie",
 };
+const ASYSTENT: Usluga = {
+  id: "asystent",
+  nazwa: "Asystent AI na Twojej stronie",
+  cena: "od 790 zł netto + 190 zł/mies.",
+  strona: "/asystent-ai-na-stronie",
+};
 
 export const PASEK_USLUGA: Record<string, Usluga> = {
   "czy-firma-ma-adres-do-e-doreczen": E_DORECZENIA,
@@ -153,4 +163,11 @@ export const PASEK_USLUGA: Record<string, Usluga> = {
   "automatyzacja-gabinetu-medycznego": AUTOMATYZACJA,
   "jak-zmapowac-proces-przed-automatyzacja": AUTOMATYZACJA,
   "jak-zrobic-landing-page": LANDING,
+  "koszt-integracji-sklepu": INTEGRACJA,
+  "porzucone-koszyki-automatyzacja": AUTOMATYZACJA,
+  "jakie-procesy-automatyzowac-najpierw": AUTOMATYZACJA,
+  "agent-ai-a-chatbot-roznice": ASYSTENT,
+  "chatbot-do-zbierania-leadow": ASYSTENT,
+  "czy-chatbot-sie-oplaca": ASYSTENT,
+  "przekazanie-rozmowy-do-czlowieka": ASYSTENT,
 };

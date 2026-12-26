@@ -78,7 +78,7 @@ export const poradnikiMvp: Poradnik[] = [
         h: "Co dzieje się po MVP",
         p: [
           "Po kilku tygodniach od startu (zwykle 6 do 12) zbierasz dane i podejmujesz jedną z trzech decyzji: rozwijasz produkt, zmieniasz kierunek (zmieniasz grupę docelową, ofertę lub scenariusz) albo kończysz. Decyzja ma być oparta na liczbach, które ustaliłeś przed startem, a nie na wrażeniu. Sposób wycięcia zakresu opisuje tekst o zakresie MVP.",
-          "Jeżeli chcesz sprawdzić własny pomysł, rozpisz hipotezę, scenariusz i funkcje w planerze MVP, a przybliżony koszt zweryfikuj w kalkulatorze wyceny.",
+          "Jeżeli chcesz sprawdzić własny pomysł, rozpisz hipotezę, scenariusz i funkcje w planerze MVP, a zobaczysz tam też przybliżony koszt.",
         ],
       },
       {
@@ -108,7 +108,6 @@ export const poradnikiMvp: Poradnik[] = [
     powiazane: [
       { href: "/strefa-wiedzy/prototyp-poc-mvp-roznice", tytul: "Prototyp, PoC i MVP: czym się różnią" },
       { href: "/strefa-wiedzy/zakres-mvp", tytul: "Jak ustalić zakres MVP" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: { tytul: "Rozpisz swoje MVP", opis: "Hipoteza, scenariusz i lista funkcji w jednym miejscu, z orientacyjnym kosztem.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
@@ -214,7 +213,6 @@ export const poradnikiMvp: Poradnik[] = [
     powiazane: [
       { href: "/strefa-wiedzy/czym-jest-mvp", tytul: "Czym jest MVP i czym nie jest" },
       { href: "/strefa-wiedzy/walidacja-pomyslu-przed-mvp", tytul: "Walidacja pomysłu przed MVP" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: { tytul: "Zaplanuj kolejność prac", opis: "Wpisz pomysł i zobacz, które ryzyko sprawdzić najpierw oraz ile to orientacyjnie kosztuje.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
@@ -314,7 +312,6 @@ export const poradnikiMvp: Poradnik[] = [
     powiazane: [
       { href: "/strefa-wiedzy/czym-jest-mvp", tytul: "Czym jest MVP i czym nie jest" },
       { href: "/strefa-wiedzy/etapy-budowy-mvp", tytul: "Etapy budowy MVP" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: { tytul: "Wytnij zakres swojego MVP", opis: "Rozpisz scenariusz, podziel funkcje na Must i Won't i zobacz orientacyjny koszt.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
@@ -516,7 +513,6 @@ export const poradnikiMvp: Poradnik[] = [
       { href: "/strefa-wiedzy/zakres-mvp", tytul: "Jak ustalić zakres MVP" },
       { href: "/strefa-wiedzy/ile-kosztuje-mvp", tytul: "Ile kosztuje MVP aplikacji" },
       { href: "/strefa-wiedzy/jak-wybrac-wykonawce-mvp", tytul: "Jak wybrać wykonawcę MVP" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
     cta: { tytul: "Zaplanuj etapy swojego projektu", opis: "Rozpisz zakres i zobacz orientacyjny harmonogram oraz koszt aplikacji.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
@@ -723,7 +719,7 @@ export const poradnikiMvp: Poradnik[] = [
       { href: "/strefa-wiedzy/ile-kosztuje-mvp", tytul: "Ile kosztuje MVP aplikacji" },
       { href: "/n8n", tytul: "Automatyzacje w n8n" },
     ],
-    cta: { tytul: "Policz koszt obu wariantów", opis: "Wpisz zakres aplikacji i zobacz orientacyjną wycenę, zanim wybierzesz drogę.", href: "/kalkulator-wyceny", przycisk: "Otwórz kalkulator wyceny" },
+    cta: { tytul: "Policz koszt obu wariantów", opis: "Wpisz funkcje i stawkę, a planer pokaże widełki kosztu i harmonogram, zanim wybierzesz drogę.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
   {
     slug: "ile-kosztuje-mvp",
@@ -829,9 +825,8 @@ export const poradnikiMvp: Poradnik[] = [
       { href: "/strefa-wiedzy/zakres-mvp", tytul: "Jak ustalić zakres MVP" },
       { href: "/strefa-wiedzy/etapy-budowy-mvp", tytul: "Etapy budowy MVP" },
       { href: "/strefa-wiedzy/no-code-czy-kod-mvp", tytul: "No-code czy kod" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
     ],
-    cta: { tytul: "Oszacuj koszt swojego MVP", opis: "Wybierz funkcje i zobacz orientacyjny koszt budowy oraz pierwszego roku.", href: "/kalkulator-wyceny", przycisk: "Otwórz kalkulator wyceny" },
+    cta: { tytul: "Oszacuj koszt swojego MVP", opis: "Wpisz funkcje i stawkę, a planer pokaże widełki kosztu z buforem i harmonogram w tygodniach.", href: "/narzedzia/planer-mvp", przycisk: "Otwórz planer MVP" },
   },
   {
     slug: "jak-wybrac-wykonawce-mvp",

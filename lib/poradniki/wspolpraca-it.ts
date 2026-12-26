@@ -144,10 +144,10 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
       { href: "/strefa-wiedzy/czym-jest-mvp", tytul: "Czym jest MVP i czym nie jest" },
     ],
     cta: {
-      tytul: "Policz wycenę projektu",
-      opis: "Kalkulator wyceny pokaże widełki godzin i kosztu dla Twojego zakresu, zanim wybierzesz model rozliczenia.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      tytul: "Policz koszt projektu",
+      opis: "Wpisz funkcje i stawkę, a planer pokaże widełki kosztu i czasu, zanim wybierzesz model rozliczenia.",
+      href: "/narzedzia/planer-mvp",
+      przycisk: "Otwórz planer projektu",
     },
   },
   {
@@ -395,8 +395,8 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
     ],
     cta: {
       tytul: "Aplikacja na zamówienie z kodem w Twoich rękach",
-      opis: "Kod, repozytorium i dostępy przekazujemy po odbiorze. Zaplanuj zakres i koszt w kalkulatorze.",
-      href: "/kalkulator-wyceny",
+      opis: "Kod, repozytorium i dostępy przekazujemy po odbiorze. Opisz, czego potrzebujesz, a odpiszemy z ceną.",
+      href: "#formularz",
       przycisk: "Wyceń aplikację",
     },
   },
@@ -975,9 +975,9 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
     ],
     cta: {
       tytul: "Oszacuj, ile godzin potrzebujesz",
-      opis: "Kalkulator wyceny pomoże przeliczyć zakres na godziny, żeby ustalić sensowny limit miesięczny.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      opis: "Wpisz funkcje i dni pracy, a planer pokaże czas i koszt całości, żeby ustalić sensowny limit miesięczny.",
+      href: "/narzedzia/planer-mvp",
+      przycisk: "Otwórz planer projektu",
     },
   },
   {
@@ -1138,8 +1138,8 @@ export const poradnikiWspolpracaIt: Poradnik[] = [
     ],
     cta: {
       tytul: "Zamów programistę z gotowym procesem współpracy",
-      opis: "Opisz zakres w kalkulatorze wyceny, a ustalimy dostępy, raportowanie i pierwsze zadanie.",
-      href: "/kalkulator-wyceny",
+      opis: "Opisz zakres, a ustalimy dostępy, raportowanie i pierwsze zadanie.",
+      href: "#formularz",
       przycisk: "Wyceń zakres",
     },
   },

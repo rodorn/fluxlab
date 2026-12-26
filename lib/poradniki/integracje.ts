@@ -424,7 +424,7 @@ export const poradnikiIntegracje: Poradnik[] = [
       { href: "/strefa-wiedzy/integracje-api-w-firmie-kiedy-warto", tytul: "Integracje API w firmie" },
       { href: "/automatyzacja-procesow-biznesowych", tytul: "Automatyzacja procesów biznesowych" },
     ],
-    cta: { tytul: "Masz integracje z kluczami w arkuszach i mailach?", opis: "Przejrzymy sposób łączenia aplikacji i uporządkujemy dostępy, zakresy oraz rotację kluczy.", href: "/kalkulator-wyceny", przycisk: "Policz wycenę" },
+    cta: { tytul: "Masz integracje z kluczami w arkuszach i mailach?", opis: "Przejrzymy sposób łączenia aplikacji i uporządkujemy dostępy, zakresy oraz rotację kluczy.", href: "#formularz", przycisk: "Zapytaj o wycenę" },
   },
   {
     slug: "limity-api-rate-limit",
@@ -1043,6 +1043,6 @@ export const poradnikiIntegracje: Poradnik[] = [
       { href: "/wdrozenie-n8n-cena", tytul: "Wdrożenie n8n: cena" },
       { href: "/narzedzia/koszt-recznej-pracy", tytul: "Koszt ręcznej pracy" },
     ],
-    cta: { tytul: "Rachunki za narzędzia rosną szybciej niż firma?", opis: "Przeliczymy zużycie, zoptymalizujemy przepływy i wskażemy, kiedy opłaca się własny serwer n8n.", href: "/kalkulator-wyceny", przycisk: "Policz wycenę" },
+    cta: { tytul: "Rachunki za narzędzia rosną szybciej niż firma?", opis: "Przeliczymy zużycie, zoptymalizujemy przepływy i wskażemy, kiedy opłaca się własny serwer n8n.", href: "/wdrozenie-n8n-cena", przycisk: "Zobacz ceny wdrożenia n8n" },
   },
 ];

@@ -439,14 +439,13 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/strefa-wiedzy/jak-policzyc-roi-z-automatyzacji", tytul: "Jak policzyć ROI z automatyzacji" },
       { href: "/strefa-wiedzy/automatyzacja-vs-zatrudnienie", tytul: "Automatyzacja czy zatrudnienie" },
       { href: "/strefa-wiedzy/jakie-procesy-automatyzowac-najpierw", tytul: "Które procesy automatyzować najpierw" },
-      { href: "/kalkulator-wyceny", tytul: "Kalkulator wyceny" },
       { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
-      tytul: "Sprawdź orientacyjny koszt swojego procesu",
-      opis: "Opisz proces i systemy, które chcesz połączyć, a policzysz wycenę i okres zwrotu.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      tytul: "Poznaj koszt swojego procesu",
+      opis: "Opisz proces i systemy, które chcesz połączyć. Odpiszemy z ceną. Pierwszy krok automatyzacji kosztuje od 900 zł netto.",
+      href: "#formularz",
+      przycisk: "Zapytaj o wycenę",
     },
   },
   {

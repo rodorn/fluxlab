@@ -165,7 +165,7 @@ export const poradnikiSklepy: Poradnik[] = [
     cta: {
       tytul: "Chcesz połączyć sklep z Allegro?",
       opis: "Opisz liczbę ofert i platformę sklepu, a dostaniesz zakres i wycenę integracji.",
-      href: "/kalkulator-wyceny",
+      href: "#formularz",
       przycisk: "Wyceń integrację",
     },
   },
@@ -420,7 +420,7 @@ export const poradnikiSklepy: Poradnik[] = [
     cta: {
       tytul: "Zautomatyzuj fakturowanie w swoim sklepie",
       opis: "Opisz platformę sklepu i program księgowy, a policzymy zakres połączenia.",
-      href: "/kalkulator-wyceny",
+      href: "#formularz",
       przycisk: "Wyceń połączenie",
     },
   },
@@ -534,7 +534,7 @@ export const poradnikiSklepy: Poradnik[] = [
     cta: {
       tytul: "Podłącz sklep do hurtowni",
       opis: "Podaj nazwę hurtowni i platformę sklepu, a ocenimy, czy wystarczy feed, czy potrzebne jest API.",
-      href: "/kalkulator-wyceny",
+      href: "#formularz",
       przycisk: "Wyceń integrację",
     },
     oferta: {
@@ -787,7 +787,7 @@ export const poradnikiSklepy: Poradnik[] = [
     cta: {
       tytul: "Połącz magazyn ze sklepem",
       opis: "Opisz program magazynowy lub ERP i kanały sprzedaży, a przygotujemy plan integracji.",
-      href: "/kalkulator-wyceny",
+      href: "#formularz",
       przycisk: "Wyceń integrację",
     },
   },
@@ -1160,9 +1160,9 @@ export const poradnikiSklepy: Poradnik[] = [
     ],
     cta: {
       tytul: "Sprawdź koszt swojej integracji",
-      opis: "Wpisz systemy i zakres w kalkulatorze, a dostaniesz orientacyjną wycenę do rozmowy.",
-      href: "/kalkulator-wyceny",
-      przycisk: "Otwórz kalkulator wyceny",
+      opis: "Napisz, jakie systemy chcesz połączyć i co ma się między nimi przenosić. Odpiszemy z ceną.",
+      href: "#formularz",
+      przycisk: "Zapytaj o wycenę",
     },
   },
 ];
