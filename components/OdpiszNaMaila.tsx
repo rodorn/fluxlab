@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 
 /** Wejście z kampanii mailowej do firm: z adresu albo z początku tej samej wizyty. */
@@ -15,7 +14,8 @@ function zMaila() {
   }
 }
 
-/** Najkrótsza droga dla osoby z maila: odpowiedź na wiadomość zamiast formularza. Inni jej nie widzą. */
+/** Osoba z maila może odpisać zamiast wypełniać formularz. Link nie mówi, z której kampanii przyszła,
+ *  więc bez „tak” i bez cen; te są tylko na /naprawa-strony, otwieranej z wynikiem audytu z maila. */
 export default function OdpiszNaMaila({
   className = "",
 }: {
@@ -30,15 +30,7 @@ export default function OdpiszNaMaila({
     <p
       className={`rounded-xl border border-accent/30 bg-accent/5 px-4 py-3 text-left text-sm text-gray-800 dark:bg-accent/10 dark:text-gray-200 ${className}`}
     >
-      <b>Możesz też po prostu odpisać na naszego maila,</b> wystarczy „tak”.
-      Odeślemy listę poprawek z ceną. Jedna naprawa kosztuje 150, 290 albo
-      490&nbsp;zł netto i trwa zwykle do następnego dnia.{" "}
-      <Link
-        href="/realizacje"
-        className="font-semibold text-accent underline underline-offset-2"
-      >
-        Nasza realizacja: nowa strona finreal.pl, audyt 45 → 97
-      </Link>
+      Możesz też po prostu odpisać na naszego maila.
     </p>
   );
 }
