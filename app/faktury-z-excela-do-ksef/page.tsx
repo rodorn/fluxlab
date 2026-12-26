@@ -21,15 +21,15 @@ export default function Page() {
       slug="faktury-z-excela-do-ksef"
       breadcrumb="Faktury z Excela do KSeF"
       eyebrow="KSeF dla firm"
-      h1="Faktury z Excela wystawiane prosto w KSeF"
-      lead="Prowadzisz sprzedaż w arkuszu i nie chcesz kupować programu do fakturowania tylko dlatego, że KSeF jest obowiązkowy. Wgrywasz plik z pozycjami, my budujemy z niego faktury FA(3), wystawiamy je w KSeF Twoim tokenem i odsyłamy na maila zestawienie z numerami KSeF."
+      h1="Wyślij faktury z Excela do KSeF"
+      lead="Bez programu do faktur i bez przepisywania. Wgrywasz arkusz, my robimy z niego pliki XML FA(3), wystawiamy faktury w KSeF Twoim tokenem i odsyłamy numery KSeF na maila. 14 dni za darmo, bez podawania karty."
       tool={<SprawdzArkuszKsef />}
       typ="usluga"
       narzedzieWyzej
       bezNazwyNarzedzia
       ctaLabel="Sprawdź swój arkusz za darmo"
       ctaZamow="Włącz wystawianie z Excela, 49 zł/mies."
-      ctaNote="49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
+      ctaNote="Potem 49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {
           przed: "Chcesz też dostawać faktury od dostawców? Zobacz",
@@ -46,8 +46,8 @@ export default function Page() {
       ]}
       checks={[
         {
-          title: "Jeden plik, wiele faktur",
-          desc: "Jeden wiersz to jedna pozycja. Wiersze o tym samym numerze tworzą jedną fakturę, więc w jednym pliku wysyłasz do 200 faktur. Plik może być w formacie Excela albo CSV, a wzór kolumn pobierzesz na tej stronie.",
+          title: "Import z Excela: do 200 faktur naraz",
+          desc: "Jeden wiersz to jedna pozycja, a wiersze o tym samym numerze tworzą jedną fakturę. Pliku XML nie przygotowujesz, powstaje z arkusza. Plik może być w formacie Excela albo CSV, a wzór kolumn pobierzesz na tej stronie.",
         },
         {
           title: "Błąd w pliku nie wystawia nic",
