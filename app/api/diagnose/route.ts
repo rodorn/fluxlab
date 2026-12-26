@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -133,6 +134,8 @@ export async function POST(req: Request) {
       { status: 429 },
     );
   }
+  const odmowa = await limitAI(req, "diagnose");
+  if (odmowa) return odmowa;
 
   let body: DiagnoseRequest;
   try {

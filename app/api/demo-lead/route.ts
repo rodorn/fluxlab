@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { odmowaDobowa } from "@/lib/limit-dobowy";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -88,8 +88,8 @@ export async function POST(req: Request) {
       { status: 429 },
     );
   }
-  const odmowa = await odmowaDobowa(req, "demo-lead", { osoba: 15, razem: 150 });
-  if (odmowa) return NextResponse.json({ error: odmowa }, { status: 429 });
+  const odmowa = await limitAI(req, "demo-lead");
+  if (odmowa) return odmowa;
 
   let tekst = "";
   let firma = "";

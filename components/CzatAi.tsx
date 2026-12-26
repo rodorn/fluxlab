@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useRef, useState } from "react";
 
 type Wiad = { r: "u" | "a"; t: string };
@@ -21,7 +22,7 @@ export default function CzatAi({ token, firma, demo }: { token?: string; firma: 
     setBlad("");
     setZajety(true);
     try {
-      const r = await fetch(demo ? "/api/czat-demo" : `/api/czat-klienta/${token}`, {
+      const r = await aiFetch(demo ? "/api/czat-demo" : `/api/czat-klienta/${token}`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ historia: nowa.slice(-12) }),

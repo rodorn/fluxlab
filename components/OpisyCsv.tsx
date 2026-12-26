@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useRef, useState } from "react";
 
 type Przyklad = { nazwa: string; opis_krotki: string; meta_title: string; meta_description: string };
@@ -25,7 +26,7 @@ export default function OpisyCsv() {
       const f = new FormData();
       f.set("email", email);
       f.set("plik", plik);
-      const r = await fetch("/api/opisy-csv", { method: "POST", body: f });
+      const r = await aiFetch("/api/opisy-csv", { method: "POST", body: f });
       const d = await r.json().catch(() => ({}));
       if (!r.ok || !d.ok) throw new Error(d.error || "Coś poszło nie tak. Spróbuj ponownie.");
       setWynik(d);

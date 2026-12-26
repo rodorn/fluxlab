@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useEffect, useRef, useState } from "react";
 
 import { zglosZdarzenie } from "@/lib/zdarzenie";
@@ -382,7 +383,7 @@ export default function ScenaLeada() {
       31,
     );
     try {
-      const r = await fetch("/api/demo-lead", {
+      const r = await aiFetch("/api/demo-lead", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ tekst, firma: FIRMY[PRZYKLADY.indexOf(tekst)] ?? "" }),

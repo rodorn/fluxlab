@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 import { czystaDomena, zmierz } from "@/lib/audyt-pomiar";
 import { ocenStrone, potrzebneDostepy, punktacja, wycenNaprawe } from "@/lib/audyt-ocena";
@@ -43,6 +44,8 @@ export async function POST(request: Request) {
       { status: 429 },
     );
   }
+  const odmowa = await limitAI(request, "audyt-www");
+  if (odmowa) return odmowa;
 
   let domena = "";
   try {

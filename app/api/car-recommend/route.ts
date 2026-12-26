@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -130,6 +131,8 @@ export async function POST(req: Request) {
   if (!body.budget || body.budget < 5000) {
     return NextResponse.json({ error: "Podaj budżet" }, { status: 400 });
   }
+  const odmowa = await limitAI(req, "car-recommend");
+  if (odmowa) return odmowa;
 
   const bodyStyleLabels: Record<string, string> = {
     sedan: "osobowy (sedan, hatchback, kombi, liftback, coupe)",

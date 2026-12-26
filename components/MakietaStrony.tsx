@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { doFormularza } from "@/lib/doFormularza";
@@ -56,7 +57,7 @@ export default function MakietaStrony() {
 
 
   async function wywolaj(url: string, dane: object) {
-    const res = await fetch(url, {
+    const res = await aiFetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(dane),

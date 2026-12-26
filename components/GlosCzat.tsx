@@ -102,6 +102,14 @@ export default function GlosCzat() {
     ustaw("blad");
   }
 
+  /** Limit rozmów głosowych albo przerwa: dalej w czacie, z polem kontaktu. */
+  function doCzatu() {
+    if (stanRef.current === "nic") return;
+    zakoncz();
+    setOtwarte(false);
+    window.dispatchEvent(new CustomEvent("fluxlab:czat", { detail: { bezGlosu: true } }));
+  }
+
   async function sluchaj(komunikat = "") {
     setBlad(komunikat);
     try {
@@ -207,6 +215,7 @@ export default function GlosCzat() {
     try {
       const r = await fetch("/api/transkrypcja", { method: "POST", body: fd });
       const j = await r.json();
+      if (j?.kontakt) return doCzatu();
       if (!r.ok) {
         return pokazBlad(
           r.status === 429
@@ -242,6 +251,7 @@ export default function GlosCzat() {
         }),
       });
       const j = await r.json();
+      if (j?.kontakt) return doCzatu();
       if (typeof j.tekst === "string" && j.tekst) odp = j.tekst;
       else if (typeof j.error === "string") odp = j.error;
     } catch {}
@@ -268,7 +278,10 @@ export default function GlosCzat() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ tekst: c }),
       })
-        .then((r) => (r.ok ? r.blob() : null))
+        .then((r) => {
+          if (r.status === 429 || r.status === 503) doCzatu();
+          return r.ok ? r.blob() : null;
+        })
         .catch(() => null),
     );
     for (const p of pobrania) {

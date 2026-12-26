@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { PRODUCTS } from "@/lib/products";
 
@@ -57,6 +58,8 @@ export async function POST(req: Request) {
       { status: 429 },
     );
   }
+  const odmowa = await limitAI(req, "wycena");
+  if (odmowa) return odmowa;
 
   let opis = "";
   try {

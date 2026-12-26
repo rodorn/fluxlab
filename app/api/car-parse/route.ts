@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -201,6 +202,8 @@ export async function POST(req: Request) {
       { status: 400 },
     );
   }
+  const odmowa = await limitAI(req, "car-parse");
+  if (odmowa) return odmowa;
 
   try {
     let scrapedData: OtomotoData | null = null;

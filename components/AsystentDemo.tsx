@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useRef, useState } from "react";
 import { doFormularza } from "@/lib/doFormularza";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
@@ -14,7 +15,7 @@ type Start = {
 };
 
 async function wolaj<T>(tresc: object): Promise<T> {
-  const r = await fetch("/api/asystent-demo", {
+  const r = await aiFetch("/api/asystent-demo", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(tresc),

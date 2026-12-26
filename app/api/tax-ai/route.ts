@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -77,6 +78,9 @@ export async function POST(req: Request) {
 
   const body = await req.json();
   const { action } = body;
+
+  const odmowa = await limitAI(req, "tax-ai");
+  if (odmowa) return odmowa;
 
   if (action === "detect_rate") {
     const { sourceName } = body;

@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { odmien } from "@/lib/odmiana";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -656,7 +657,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
       setEtap(Math.max(0, Math.min(i, ETAPY.length - 1)));
     }, 200);
     try {
-      const res = await fetch(sklep ? "/api/audyt-sklepu" : "/api/audyt-www", {
+      const res = await aiFetch(sklep ? "/api/audyt-sklepu" : "/api/audyt-www", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ domena: cel }),

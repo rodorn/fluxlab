@@ -1,3 +1,4 @@
+import { limitAI } from "@/lib/limit-dobowy";
 import { NextResponse } from "next/server";
 import { utworzLimit } from "@/lib/limit-ip";
 import { czystaHistoria, odpowiedzCzatu } from "@/lib/leady/czat";
@@ -16,6 +17,8 @@ Obszar działania: Warszawa i do 50 km od niej. Nie wykonujemy dachów płaskich
 
 export async function POST(req: Request) {
   if (limit(req)) return NextResponse.json({ error: "Za dużo pytań, spróbuj za minutę." }, { status: 429 });
+  const odmowa = await limitAI(req, "czat-demo");
+  if (odmowa) return odmowa;
   const wej = await req.json().catch(() => null);
   const h = czystaHistoria(wej?.historia);
   if (!h) return NextResponse.json({ error: "Nieprawidłowe dane." }, { status: 400 });

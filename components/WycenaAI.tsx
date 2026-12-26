@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState } from "react";
 import Link from "next/link";
 import { event as gaEvent } from "@/lib/gtag";
@@ -27,7 +28,7 @@ export default function WycenaAI() {
     gaEvent("wycena_ai", { dlugosc: tekst.length });
     zglosZdarzenie("wycena_ai");
     try {
-      const r = await fetch("/api/wycena", {
+      const r = await aiFetch("/api/wycena", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ opis: tekst }),

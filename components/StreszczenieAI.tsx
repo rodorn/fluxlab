@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 
@@ -71,7 +72,7 @@ export default function StreszczenieAI() {
     } catch {}
     setStan("laduje");
     try {
-      const res = await fetch("/api/streszczenie", {
+      const res = await aiFetch("/api/streszczenie", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

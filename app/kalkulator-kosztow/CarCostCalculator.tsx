@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState, useMemo, useRef, useEffect } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 
@@ -689,7 +690,7 @@ export default function CarCostCalculator() {
   const fetchOneCar = async (
     q: string,
   ): Promise<{ name: string; parsed: Record<string, unknown> } | null> => {
-    const res = await fetch("/api/car-parse", {
+    const res = await aiFetch("/api/car-parse", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query: q }),

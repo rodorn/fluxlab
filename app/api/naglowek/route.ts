@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 
 const limit = utworzLimit();
@@ -33,6 +34,8 @@ export async function POST(req: Request) {
   if (limit(req)) {
     return NextResponse.json({ error: "Za dużo prób naraz, odczekaj chwilę." }, { status: 429 });
   }
+  const odmowa = await limitAI(req, "naglowek");
+  if (odmowa) return odmowa;
 
   let opis = "";
   try {

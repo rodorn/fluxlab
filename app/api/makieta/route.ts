@@ -1,7 +1,7 @@
 import { zrzutPrzezZyte } from "@/lib/zyte";
 import { NextResponse } from "next/server";
 import { BladAdresu, pobierzStrone } from "@/lib/bezpieczny-fetch";
-import { odmowaDobowa } from "@/lib/limit-dobowy";
+import { limitAI } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 
 export const maxDuration = 60;
@@ -131,8 +131,8 @@ export async function POST(req: Request) {
   if (limit(req)) {
     return NextResponse.json({ error: "Za dużo prób naraz, odczekaj chwilę." }, { status: 429 });
   }
-  const odmowa = await odmowaDobowa(req, "makieta", { osoba: 10, razem: 100 });
-  if (odmowa) return NextResponse.json({ error: odmowa }, { status: 429 });
+  const odmowa = await limitAI(req, "makieta");
+  if (odmowa) return odmowa;
 
   let adres = "";
   try {

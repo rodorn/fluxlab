@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState } from "react";
 import { odmien } from "@/lib/odmiana";
 
@@ -66,7 +67,7 @@ export default function PorownanieZFluxlab({
       }
     } catch {}
     try {
-      const res = await fetch("/api/audyt-www", {
+      const res = await aiFetch("/api/audyt-www", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ domena: "fluxlab.pl" }),

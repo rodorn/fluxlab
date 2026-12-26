@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState } from "react";
 import Przyklady from "@/components/Przyklady";
 import SzkieletWyniku from "@/components/SzkieletWyniku";
@@ -30,7 +31,7 @@ export default function PodgladOceny() {
     setBlad("");
     setOcena(null);
     try {
-      const res = await fetch("/api/ocena-leada", {
+      const res = await aiFetch("/api/ocena-leada", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ wiadomosc: cel }),

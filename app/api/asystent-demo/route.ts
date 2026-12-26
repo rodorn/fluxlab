@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { pytaniaDoStrony, wiedzaZeStrony } from "@/lib/asystent-demo";
 import { BladAdresu } from "@/lib/bezpieczny-fetch";
 import { czystaHistoria, odpowiedzCzatu } from "@/lib/leady/czat";
-import { odmowaDobowa } from "@/lib/limit-dobowy";
+import { limitAI } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 
 export const runtime = "nodejs";
@@ -37,13 +37,8 @@ export async function POST(req: Request) {
         { error: "Nieprawidłowe dane." },
         { status: 400 },
       );
-    const odmowa = await odmowaDobowa(
-      req,
-      "asystent-demo",
-      { osoba: 30, razem: 200 },
-      pytanie ? 1 : 2,
-    );
-    if (odmowa) return NextResponse.json({ error: odmowa }, { status: 429 });
+    const odmowa = await limitAI(req, "asystent-demo", { wywolan: pytanie ? 1 : 2 });
+    if (odmowa) return odmowa;
     const { host, sciezki, wiedza } = await wiedzaZeStrony(adres);
     if (h) {
       return NextResponse.json({

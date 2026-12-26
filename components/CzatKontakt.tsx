@@ -1,131 +1,18 @@
-"use client";
+import KontaktBezAI from "@/components/KontaktBezAI";
 
-import { useState } from "react";
-import Link from "next/link";
-import { readUtm } from "@/lib/zrodlo";
-import { zglosFormularz } from "@/lib/zdarzenie";
-
-const KONTAKT = /[^\s@,;]+@[^\s@,;]+\.[a-z]{2,}|(?:\+?\d[\s-]?){9,12}/i;
-
-/** Pole na e-mail albo telefon pod rozmową w czacie. Pytania klienta idą w treści zgłoszenia. */
+/** Pole kontaktu pod rozmową w czacie. Pytania klienta idą w treści zgłoszenia. */
 export default function CzatKontakt({ pytania }: { pytania: string[] }) {
-  const [wpisany, setKontakt] = useState<string | null>(null);
-  const kontakt = wpisany ?? pytania.join(" ").match(KONTAKT)?.[0].trim() ?? "";
-  const [stan, setStan] = useState<"pole" | "wysylka" | "gotowe">("pole");
-  const [blad, setBlad] = useState("");
-
-  async function wyslij(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const website = (
-      e.currentTarget.elements.namedItem("website") as HTMLInputElement
-    ).value;
-    const k = kontakt.trim();
-    const mail = k.includes("@");
-    if (
-      mail
-        ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(k)
-        : k.replace(/\D/g, "").length < 9
-    ) {
-      setBlad("Wpisz pełny e-mail albo numer telefonu.");
-      return;
-    }
-    setBlad("");
-    setStan("wysylka");
-    try {
-      const r = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          imie: "",
-          email: mail ? k : "",
-          phone: mail ? "" : k,
-          company: "",
-          problemType: document.title.split("|")[0].trim() || "Czat",
-          problemScale: "nie-wiemy",
-          message:
-            `Z czatu na stronie. Pytania klienta:\n- ${pytania.join("\n- ")}`.slice(
-              0,
-              1500,
-            ),
-          contactPref: mail ? "email" : "phone",
-          termin: "",
-          website,
-          krotki: true,
-          skad: "",
-          powod: "",
-          ...readUtm(),
-        }),
-      });
-      if (!r.ok) throw new Error((await r.json().catch(() => null))?.error);
-      if (!website) zglosFormularz("czat");
-      setStan("gotowe");
-    } catch (err) {
-      setBlad(
-        (err instanceof Error && err.message) ||
-          "Nie udało się wysłać. Napisz na pawel@fluxlab.pl.",
-      );
-      setStan("pole");
-    }
-  }
-
-  if (stan === "gotowe") {
-    return (
-      <p
-        role="status"
-        className="border-t border-gray-200 px-4 py-3 text-sm font-semibold dark:border-white/10"
-      >
-        Mamy Twoje pytania. Odezwiemy się w godz. 11–24.
-      </p>
-    );
-  }
   return (
-    <form
-      onSubmit={wyslij}
-      noValidate
-      className="border-t border-gray-200 px-4 py-3 dark:border-white/10"
-    >
-      <label htmlFor="czat-kontakt" className="block text-sm font-semibold">
-        Odpowie Ci człowiek, z ceną
-      </label>
-      <input
-        type="text"
-        name="website"
-        tabIndex={-1}
-        autoComplete="off"
-        aria-hidden="true"
-        className="hidden"
-      />
-      <div className="mt-2 flex gap-2">
-        <input
-          id="czat-kontakt"
-          value={kontakt}
-          onChange={(e) => setKontakt(e.target.value)}
-          maxLength={200}
-          placeholder="E-mail albo telefon"
-          className="min-w-0 flex-1 rounded-lg border border-gray-300 bg-white px-3 py-2 text-base outline-none focus:border-accent sm:text-sm dark:border-white/15 dark:bg-white/[0.04]"
-        />
-        <button
-          type="submit"
-          disabled={stan === "wysylka"}
-          className="btn-primary px-4 py-2 text-sm disabled:opacity-60"
-        >
-          {stan === "wysylka" ? "Wysyłam…" : "Wyślij"}
-        </button>
-      </div>
-      {blad && (
-        <p role="alert" className="mt-1 text-sm text-red-700 dark:text-red-400">
-          {blad}
-        </p>
-      )}
-      <p className="mt-1 text-xs text-gray-600 dark:text-white/60">
-        Dołączymy pytania z tej rozmowy.{" "}
-        <Link
-          href="/polityka-prywatnosci"
-          className="underline hover:text-accent"
-        >
-          Dane
-        </Link>
-      </p>
-    </form>
+    <KontaktBezAI
+      id="czat-kontakt"
+      naglowek="Odpowie Ci człowiek, z ceną"
+      wiadomosc={
+        pytania.length
+          ? `Z czatu na stronie. Pytania klienta:\n- ${pytania.join("\n- ")}`
+          : "Prośba o kontakt z czatu na stronie."
+      }
+      notka={pytania.length ? "Dołączymy pytania z tej rozmowy." : "Odpisujemy w godz. 11–24."}
+      typ="czat"
+    />
   );
 }

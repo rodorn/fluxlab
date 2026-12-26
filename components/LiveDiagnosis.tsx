@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useEffect, useRef, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import SkadWiesz from "@/components/SkadWiesz";
@@ -101,7 +102,7 @@ export default function LiveDiagnosis() {
     gaEvent("ai_diagnosis_used", {});
 
     try {
-      const res = await fetch("/api/diagnose", {
+      const res = await aiFetch("/api/diagnose", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ input: input.trim() }),

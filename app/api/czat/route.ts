@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 import { PRODUCTS } from "@/lib/products";
 
@@ -55,6 +56,9 @@ ZASADY:
 const GLOS =
   "\n\nROZMOWA GŁOSOWA (ta zasada ma pierwszeństwo przed wszystkimi wyżej): odpowiedź zostanie przeczytana na głos. Najwyżej 2 krótkie zdania, razem do 35 słów. Podaj tylko najważniejszą liczbę albo fakt. Bez linków, list, adresów e-mail, numerów telefonu i znaczników; zamiast kontaktu zapytaj, czy dopytać o szczegóły. Kwoty pisz słownie tak, jak się je wymawia, np. dwa tysiące dziewięćset złotych netto.";
 
+/** Pytania i odpowiedzi w jednej rozmowie. */
+const MAX_WIADOMOSCI = 60;
+
 type Wiadomosc = { rola: "ja" | "bot"; tekst: string };
 
 function opisStrony(pathname: unknown, tytul: unknown): string {
@@ -81,10 +85,12 @@ export async function POST(req: Request) {
 
   let historia: Wiadomosc[];
   let kontekst = "";
+  let glos = false;
   try {
     const body = await req.json();
     kontekst = opisStrony(body.pathname, body.tytul);
-    if (body.glos === true) kontekst += GLOS;
+    glos = body.glos === true;
+    if (glos) kontekst += GLOS;
     historia = Array.isArray(body.historia) ? body.historia : [];
   } catch {
     return NextResponse.json({ error: "Nieprawidłowe dane" }, { status: 400 });
@@ -100,6 +106,16 @@ export async function POST(req: Request) {
   if (!input.length || input[input.length - 1].role !== "user") {
     return NextResponse.json({ error: "Brak pytania" }, { status: 400 });
   }
+  if (historia.length > MAX_WIADOMOSCI) {
+    return NextResponse.json(
+      { error: "Ta rozmowa jest już długa. Zostaw e-mail albo telefon poniżej, odpowie Ci człowiek.", kontakt: true },
+      { status: 429 },
+    );
+  }
+  // Czat zbiera kontakty, więc przy awarii licznika działa dalej na limicie na minutę.
+  // Głos kosztuje dużo więcej, więc wtedy odmawia.
+  const odmowa = await limitAI(req, "czat", { gdyAwaria: glos ? "odmow" : "przepusc" });
+  if (odmowa) return odmowa;
 
   try {
     const response = await fetch("https://api.openai.com/v1/responses", {

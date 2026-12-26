@@ -141,6 +141,7 @@ export default function Czat() {
   const [historia, setHistoria] = useState<Wiadomosc[]>([POWITANIE]);
   const [pole, setPole] = useState("");
   const [czeka, setCzeka] = useState(false);
+  const [kontakt, setKontakt] = useState(false);
   const [online, setOnline] = useState(false);
   const lista = useRef<HTMLDivElement>(null);
   const wejscie = useRef<HTMLInputElement>(null);
@@ -191,7 +192,14 @@ export default function Czat() {
   const wyslijRef = useRef<(t: string) => void>(() => {});
   useEffect(() => {
     const h = (e: Event) => {
-      const q = (e as CustomEvent<string>).detail;
+      const q = (e as CustomEvent<string | { bezGlosu?: boolean }>).detail;
+      if (typeof q === "object" && q?.bezGlosu) {
+        setHistoria((h) => [
+          ...h,
+          { rola: "bot", tekst: "Rozmowa głosowa ma teraz przerwę. Napisz tutaj albo zostaw e-mail lub telefon poniżej." },
+        ]);
+        setKontakt(true);
+      }
       setOtwarty(true);
       setDymek(false);
       if (typeof q === "string" && q.trim()) {
@@ -409,7 +417,7 @@ export default function Czat() {
             )}
           </div>
 
-          {historia.length > 2 && (
+          {(kontakt || historia.length > 2) && (
             <CzatKontakt pytania={historia.filter((w) => w.rola === "ja").map((w) => w.tekst)} />
           )}
 

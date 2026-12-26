@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { limitAI } from "@/lib/limit-dobowy";
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
@@ -32,6 +33,8 @@ export async function POST(req: Request) {
   if (!plik || plik.size < 800 || plik.size > 4_000_000) {
     return NextResponse.json({ error: "Brak nagrania" }, { status: 400 });
   }
+  const odmowa = await limitAI(req, "transkrypcja");
+  if (odmowa) return odmowa;
   const fd = new FormData();
   fd.append("file", plik, plik.name || "nagranie.webm");
   fd.append("model", "gpt-4o-transcribe");

@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import React, { useState, useMemo, useEffect, useRef } from "react";
 import Image from "next/image";
 import { event as gaEvent } from "@/lib/gtag";
@@ -1378,7 +1379,7 @@ export default function CarConfigurator() {
     setResults(null);
     setCostsMap(new Map());
     try {
-      const res = await fetch("/api/car-recommend", {
+      const res = await aiFetch("/api/car-recommend", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

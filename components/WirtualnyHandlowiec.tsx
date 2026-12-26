@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import {
@@ -169,7 +170,7 @@ export default function WirtualnyHandlowiec() {
     setEtap("analiza");
     zglosZdarzenie("handlowiec_start");
     try {
-      const res = await fetch("/api/handlowiec", {
+      const res = await aiFetch("/api/handlowiec", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ firma: firma.trim() }),
@@ -232,7 +233,7 @@ export default function WirtualnyHandlowiec() {
     setLadPakiet(true);
     setBlad("");
     try {
-      const res = await fetch("/api/handlowiec/pakiet", {
+      const res = await aiFetch("/api/handlowiec/pakiet", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ profil, strona, audyt, odpowiedzi }),

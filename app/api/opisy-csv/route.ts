@@ -1,3 +1,4 @@
+import { limitAI } from "@/lib/limit-dobowy";
 import { NextResponse } from "next/server";
 
 import { esc, ramkaMaila, wyslijWynik } from "@/lib/dokumenty-mail";
@@ -71,6 +72,8 @@ function blad(komunikat: string, status = 400) {
 export async function POST(req: Request) {
   if (!originDozwolony(req.headers.get("origin"))) return blad("origin", 403);
   if (limit(req)) return blad("Za dużo prób, spróbuj za minutę.", 429);
+  const odmowa = await limitAI(req, "opisy-csv");
+  if (odmowa) return odmowa;
 
   let form: FormData;
   try {

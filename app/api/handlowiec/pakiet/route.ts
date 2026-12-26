@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { odmowaDobowa } from "@/lib/limit-dobowy";
+import { limitAI } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import {
   STRONY,
@@ -82,8 +82,8 @@ export async function POST(req: Request) {
       { status: 429 },
     );
   }
-  const odmowa = await odmowaDobowa(req, "handlowiec-pakiet", { osoba: 10, razem: 100 });
-  if (odmowa) return NextResponse.json({ error: odmowa }, { status: 429 });
+  const odmowa = await limitAI(req, "handlowiec-pakiet");
+  if (odmowa) return odmowa;
 
   let material = "";
   let wielkosc: string | undefined;

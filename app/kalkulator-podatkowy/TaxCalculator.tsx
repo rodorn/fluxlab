@@ -1,5 +1,6 @@
 "use client";
 
+import { aiFetch } from "@/lib/ai-fetch";
 import { useState, useMemo, useRef, useCallback, useEffect } from "react";
 import Image from "next/image";
 import { event as gaEvent } from "@/lib/gtag";
@@ -1337,7 +1338,7 @@ export default function TaxCalculator() {
         const costDesc = costItems
           .map((c) => `${c.name || "bez nazwy"} (${c.type}): ${c.amount} zł`)
           .join(", ");
-        const res = await fetch("/api/tax-ai", {
+        const res = await aiFetch("/api/tax-ai", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({

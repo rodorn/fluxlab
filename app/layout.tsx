@@ -7,6 +7,7 @@ import PikselMeta from "@/components/PikselMeta";
 import Clarity from "@/components/Clarity";
 import PrzejdzDoTresci from "@/components/PrzejdzDoTresci";
 import ZgodaCookies from "@/components/ZgodaCookies";
+import OknoLimituAI from "@/components/OknoLimituAI";
 import TelefonPozaGodzinami from "@/components/TelefonPozaGodzinami";
 import PasekAkcji from "@/components/PasekAkcji";
 import TloKursora from "@/components/TloKursora";
@@ -248,6 +249,7 @@ export default function RootLayout({
         <GoogleAnalytics />
         <PomiarFormularzy />
         <TelefonPozaGodzinami />
+        <OknoLimituAI />
         <PomiarAds />
         <PikselMeta />
         <Clarity />
