@@ -1085,19 +1085,19 @@ export const poradnikiSklepy: Poradnik[] = [
       {
         h: "Orientacyjne widełki godzin",
         p: [
-          "Poniższe widełki to szacunki do rozmowy z wykonawcą, nie oferta. Rzeczywista liczba godzin zależy od wszystkich czynników z poprzedniej części. Wartości w złotych liczone są przy przykładowej stawce 150 zł za godzinę.",
+          "Widełki godzin to szacunki do rozmowy z wykonawcą, przy przykładowej stawce 150 zł za godzinę. W ostatniej kolumnie są nasze ceny netto.",
         ],
         tabela: {
-          naglowki: ["Zakres", "Godziny", "Przy 150 zł/h"],
+          naglowki: ["Zakres", "Godziny", "Przy 150 zł/h", "U nas"],
           wiersze: [
-            ["Gotowy konektor: konfiguracja i testy", "8 do 16", "1 200 do 2 400 zł"],
-            ["Integracja z jednym API (kurier lub faktury)", "20 do 40", "3 000 do 6 000 zł"],
-            ["Hurtownia: feed, ceny, stany, reguły", "30 do 60", "4 500 do 9 000 zł"],
-            ["Allegro: oferty, stany, zamówienia, statusy", "40 do 80", "6 000 do 12 000 zł"],
-            ["ERP lub magazyn z dwukierunkową wymianą", "60 do 120", "9 000 do 18 000 zł"],
+            ["Gotowy konektor: konfiguracja i testy", "8 do 16", "1 200 do 2 400 zł", "299 do 990 zł"],
+            ["Integracja z jednym API w jedną stronę (kurier lub faktury)", "20 do 40", "3 000 do 6 000 zł", "299 do 990 zł"],
+            ["Hurtownia: feed, ceny, stany, reguły", "30 do 60", "4 500 do 9 000 zł", "wycena po bezpłatnej diagnozie"],
+            ["Allegro: oferty, stany, zamówienia, statusy", "40 do 80", "6 000 do 12 000 zł", "wycena po bezpłatnej diagnozie"],
+            ["ERP lub magazyn z dwukierunkową wymianą", "60 do 120", "9 000 do 18 000 zł", "wycena po bezpłatnej diagnozie"],
           ],
         },
-        uwaga: "Jeśli oferta jest wyraźnie poniżej takich widełek, zapytaj, co zostało pominięte: zwykle obsługa błędów i testy.",
+        uwaga: "Nasza cena dotyczy połączenia dwóch systemów w jedną stronę. Przy każdej ofercie, także naszej, zapytaj, czy obejmuje obsługę błędów i testy.",
       },
       {
         h: "Utrzymanie: koszt, o którym się zapomina",
@@ -1110,8 +1110,8 @@ export const poradnikiSklepy: Poradnik[] = [
       {
         h: "Rachunek: po ilu miesiącach się zwraca",
         p: [
-          "Założenia: integracja hurtowni i kurierów, 40 godzin pracy, czyli 6 000 zł przy stawce 150 zł za godzinę. Po wdrożeniu odpada 20 godzin ręcznej pracy miesięcznie (przepisywanie stanów, etykiety, numery przesyłek) wycenionej tą samą stawką, czyli 3 000 zł miesięcznie. Utrzymanie kosztuje 450 zł miesięcznie.",
-          "Miesięczna korzyść netto wynosi 3 000 - 450 = 2 550 zł. Zwrot po 6 000 / 2 550 = 2,4 miesiąca. Rachunek pomija mniejszą liczbę błędów i szybszą obsługę, a także zakłada, że godziny faktycznie przestajesz poświęcać na tę pracę. Jeśli są tylko przesunięte na inne zadania, korzyść jest niższa.",
+          "Założenia: integracja hurtowni i kurierów, 40 godzin pracy, czyli 6 000 zł przy stawce 150 zł za godzinę. Po wdrożeniu odpada 20 godzin ręcznej pracy miesięcznie (przepisywanie stanów, etykiety, numery przesyłek) wycenionej na 60 zł za godzinę, czyli 1 200 zł miesięcznie. Utrzymanie kosztuje 450 zł miesięcznie.",
+          "Miesięczna korzyść netto wynosi 1 200 - 450 = 750 zł. Zwrot po 6 000 / 750 = 8 miesiącach. Rachunek pomija mniejszą liczbę błędów i szybszą obsługę, a także zakłada, że godziny faktycznie przestajesz poświęcać na tę pracę. Jeśli są tylko przesunięte na inne zadania, korzyść jest niższa.",
           "Najbardziej niepewnym składnikiem jest liczba godzin oszczędzanych. Zmierz ją przez tydzień, zanim zamówisz wycenę.",
         ],
       },

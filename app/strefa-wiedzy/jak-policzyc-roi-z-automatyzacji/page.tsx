@@ -56,7 +56,7 @@ const kroki = [
   ["Przemnóż przez koszt godziny", "20 godzin x 90 zł = 1800 zł miesięcznie, 21 600 zł rocznie."],
   ["Dodaj koszt błędów i opóźnień", "Na przykład utracone leady i godziny poprawiania danych."],
   ["Załóż realistyczną poprawę", "Zwykle 50 do 80% mniej ręcznej pracy, nie 100%."],
-  ["Porównaj z kosztem wdrożenia i utrzymania", "Wdrożenie 7000 zł przy rocznej korzyści 18 000 zł to prosta decyzja."],
+  ["Porównaj z kosztem wdrożenia i utrzymania", "Połowa z 21 600 zł to 10 800 zł rocznie. Rozbudowany przepływ n8n kosztuje u nas do 3 500 zł netto, więc rachunek wychodzi na plus w pierwszym roku."],
 ];
 
 export default function RoiAutomatyzacjiArticle() {
