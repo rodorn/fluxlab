@@ -101,7 +101,7 @@ export default function PobierzXmlKsef({ faktury }: { faktury: Faktura[] }) {
           </p>
         )}
         {pomijane.length > 0 && (
-          <p className="text-amber-800 dark:text-amber-200">
+          <p data-prywatne="" className="text-amber-800 dark:text-amber-200">
             Bez pliku XML, bo mają stawkę np albo oo:{" "}
             {pomijane.map((f) => f.numer).join(", ")}.
           </p>

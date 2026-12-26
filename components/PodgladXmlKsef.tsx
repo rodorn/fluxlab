@@ -150,6 +150,7 @@ export default function PodgladXmlKsef() {
         {bledy.length > 0 && (
           <ul
             role="alert"
+            data-prywatne=""
             className="mt-4 space-y-1 text-sm text-red-700 dark:text-red-400"
           >
             {bledy.slice(0, 8).map((b) => (
@@ -160,7 +161,10 @@ export default function PodgladXmlKsef() {
         {f && (
           <div className="mt-5 border-t border-gray-200 pt-5 dark:border-gray-700">
             {faktury.length > 1 && (
-              <label className="mb-4 block text-sm font-medium text-gray-900 dark:text-white">
+              <label
+                data-prywatne=""
+                className="mb-4 block text-sm font-medium text-gray-900 dark:text-white"
+              >
                 Faktura {ktora + 1} z {faktury.length}
                 <select
                   value={ktora}

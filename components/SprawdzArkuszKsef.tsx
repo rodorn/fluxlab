@@ -72,8 +72,9 @@ export default function SprawdzArkuszKsef() {
         Sprawdź arkusz i pobierz XML do KSeF za darmo
       </h2>
       <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-        Zobaczysz, które wiersze trzeba poprawić, a z gotowego arkusza pobierzesz
-        pliki XML FA(3). Plik zostaje w Twojej przeglądarce, niczego nie wysyłamy.
+        Zobaczysz, które wiersze trzeba poprawić, a z gotowego arkusza
+        pobierzesz pliki XML FA(3). Plik zostaje w Twojej przeglądarce, niczego
+        nie wysyłamy.
       </p>
 
       <label
@@ -89,10 +90,14 @@ export default function SprawdzArkuszKsef() {
           if (p) wczytaj(p);
         }}
         className={`mt-4 flex min-h-28 cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed p-4 text-center transition-colors focus-within:border-accent hover:border-accent ${
-          nad ? "border-accent bg-accent/10" : "border-gray-300 dark:border-gray-600"
+          nad
+            ? "border-accent bg-accent/10"
+            : "border-gray-300 dark:border-gray-600"
         }`}
       >
-        <span className="font-semibold text-accent">Wybierz plik z fakturami</span>
+        <span className="font-semibold text-accent">
+          Wybierz plik z fakturami
+        </span>
         <span className="mt-1 text-xs text-gray-600 dark:text-gray-400">
           Excel (.xlsx) albo CSV
         </span>
@@ -128,15 +133,26 @@ export default function SprawdzArkuszKsef() {
 
       <div aria-live="polite">
         {blad && (
-          <p role="alert" className="mt-4 text-sm text-red-700 dark:text-red-400">
+          <p
+            role="alert"
+            className="mt-4 text-sm text-red-700 dark:text-red-400"
+          >
             {blad}
           </p>
         )}
         {wynik && (
           <div className="mt-5 border-t border-gray-200 pt-4 dark:border-gray-700">
-            <p className="text-xs text-gray-600 dark:text-gray-400">{nazwa}</p>
+            <p
+              data-prywatne=""
+              className="text-xs text-gray-600 dark:text-gray-400"
+            >
+              {nazwa}
+            </p>
             {wynik.pominiete.length > 0 && (
-              <p className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
+              <p
+                data-prywatne=""
+                className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-200"
+              >
                 Tych kolumn nie rozpoznajemy i nie trafią na fakturę:{" "}
                 {wynik.pominiete.map((k) => `„${k}”`).join(", ")}. Jeśli są
                 potrzebne, nazwij je jak we wzorze, np. termin_platnosci.
@@ -148,7 +164,10 @@ export default function SprawdzArkuszKsef() {
                   Plik jest gotowy: {faktur(wynik.faktury.length)} na{" "}
                   {zl(razem)} brutto
                 </p>
-                <ul className="mt-3 divide-y divide-gray-200 text-sm dark:divide-gray-700">
+                <ul
+                  data-prywatne=""
+                  className="mt-3 divide-y divide-gray-200 text-sm dark:divide-gray-700"
+                >
                   {wynik.faktury.slice(0, 8).map((f) => (
                     <li
                       key={f.numer}
@@ -192,7 +211,10 @@ export default function SprawdzArkuszKsef() {
                 <p className="mt-1 text-lg font-bold text-gray-900 dark:text-white">
                   Do poprawy: {wynik.bledy.length}
                 </p>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-800 dark:text-gray-200">
+                <ul
+                  data-prywatne=""
+                  className="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-800 dark:text-gray-200"
+                >
                   {wynik.bledy.slice(0, 12).map((b) => (
                     <li key={b}>{b}</li>
                   ))}
