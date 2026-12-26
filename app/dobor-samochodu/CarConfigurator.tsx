@@ -4,6 +4,7 @@ import { aiFetch } from "@/lib/ai-fetch";
 import React, { useState, useMemo, useEffect, useRef } from "react";
 import Image from "next/image";
 import { event as gaEvent } from "@/lib/gtag";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 /* ───────────────────────── types ───────────────────────── */
 
@@ -2643,6 +2644,27 @@ export default function CarConfigurator() {
               })}
             </div>
           )}
+          <div>
+            <p className="mb-3 text-center text-lg font-bold text-gray-900 dark:text-white">
+              Masz już konkretne ogłoszenie?
+            </p>
+            <FormularzKrotki
+              formId="dobor_sprawdz_auto"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny={false}
+              naglowek="Sprawdzimy, czy cena jest uczciwa: 5 zł, z usterkami modelu i argumentami do negocjacji 15 zł"
+              opisPlaceholder="Link z Otomoto lub OLX *"
+              opisEtykieta="Link z Otomoto lub OLX (wymagane)"
+              przycisk="Sprawdźcie to auto"
+              dolacz={() =>
+                `Z doboru samochodu: ${results.categories
+                  .flatMap((k) => k.cars.slice(0, 1))
+                  .map((c) => `${c.make} ${c.model}`)
+                  .join(", ")}.`
+              }
+            />
+          </div>
         </>
       )}
 
