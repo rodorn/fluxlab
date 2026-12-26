@@ -28,16 +28,17 @@ const NAJCZESCIEJ = [
   .map((h) => PRODUCTS_ALL.find((p) => p.href === h))
   .filter((p) => p !== undefined);
 
+const cenaProduktu = (href: string) =>
+  PRODUCTS_ALL.find((p) => p.href === href)?.price ?? "";
+
 const CO_CHCESZ = [
-  ["Sprawdzić kontrahenta", "/raport-kontrahenta"],
-  ["Sprawdzić auto przed kupnem", "/sprawdz-auto"],
-  ["Połączyć formularz z CRM i mailem", "/pakiet-formularz-crm-mail"],
-  ["Zamówić stronę firmową", "/strony-www"],
-  ["Podłączyć KSeF", "/ksef-integracja"],
-].flatMap(([cel, href]) => {
-  const produkt = PRODUCTS_ALL.find((p) => p.href === href);
-  return produkt ? [{ cel, produkt }] : [];
-});
+  { cel: "Zamówić stronę firmową", href: "/strony-www", cena: cenaProduktu("/strony-www") },
+  { cel: "Naprawić obecną stronę", href: "/naprawa-strony", cena: "od 150 zł" },
+  { cel: "Zautomatyzować proces", href: "/automatyzacja-procesow-biznesowych", cena: "od 900 zł" },
+  { cel: "Połączyć formularz z CRM i mailem", href: "/pakiet-formularz-crm-mail", cena: cenaProduktu("/pakiet-formularz-crm-mail") },
+  { cel: "Dodać asystenta AI", href: "/asystent-ai-na-stronie", cena: cenaProduktu("/asystent-ai-na-stronie") },
+  { cel: "Podłączyć KSeF", href: "/ksef-integracja", cena: cenaProduktu("/ksef-integracja") },
+];
 
 const NA_POCZATEK = [
   "/raport-kontrahenta",
@@ -211,18 +212,18 @@ export default function ProduktyPage() {
                 >
                   Co chcesz zrobić?
                 </h2>
-                <ul className="grid gap-3 sm:grid-cols-2">
-                  {CO_CHCESZ.map(({ cel, produkt }) => (
-                    <li key={produkt.href}>
+                <ul className="grid gap-2 sm:grid-cols-2 sm:gap-3">
+                  {CO_CHCESZ.map(({ cel, href, cena }) => (
+                    <li key={href}>
                       <Link
-                        href={produkt.href}
-                        className="flex h-full items-center justify-between gap-3 rounded-2xl border border-gray-200 p-4 transition-colors hover:border-accent dark:border-white/10"
+                        href={href}
+                        className="flex h-full items-center justify-between gap-3 rounded-2xl border border-gray-200 px-4 py-3 sm:py-4 transition-colors hover:border-accent dark:border-white/10"
                       >
                         <span className="text-sm font-semibold text-gray-900 dark:text-white">
                           {cel}
                         </span>
                         <span className="shrink-0 text-sm font-bold text-accent">
-                          {produkt.price}
+                          {cena}
                         </span>
                       </Link>
                     </li>
@@ -271,7 +272,7 @@ export default function ProduktyPage() {
           <p className="mb-6 text-center text-sm text-gray-600 dark:text-gray-400">
             Płacisz online, wynik przychodzi mailem.
           </p>
-          <ul className="mx-auto grid max-w-4xl gap-3 sm:grid-cols-3">
+          <ul className="mx-auto grid max-w-2xl gap-3 sm:grid-cols-2">
             {NA_POCZATEK.map((p) => (
               <li key={p.href}>
                 <Link
