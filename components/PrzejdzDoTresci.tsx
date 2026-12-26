@@ -22,7 +22,7 @@ export default function PrzejdzDoTresci() {
       }}
       className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-gray-900 focus:shadow-lg"
     >
-      Przejdź do treści
+      {sciezka?.startsWith("/en/") ? "Skip to content" : "Przejdź do treści"}
     </a>
   );
 }
