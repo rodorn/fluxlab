@@ -148,6 +148,14 @@ export const businessTools: Narzedzie[] = [
     badge: "Nowość",
   },
   {
+    title: "Podgląd faktury KSeF",
+    description:
+      "Otwórz plik XML z KSeF jak zwykłą fakturę, zapisz PDF albo zestawienie do Excela.",
+    href: "/podglad-faktury-ksef",
+    ikona: "faktura",
+    badge: "Nowość",
+  },
+  {
     title: "Sprawdzenie numeru KSeF",
     description:
       "Wklej numer KSeF albo tytuły przelewów, a sprawdzimy sumę kontrolną, NIP i datę faktury.",

@@ -28,6 +28,12 @@ export default function Page() {
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {
+          przed: "Masz już plik XML i chcesz go tylko przeczytać? Otwórz",
+          kotwica: "podgląd faktury KSeF",
+          href: "/podglad-faktury-ksef",
+          po: ", za darmo.",
+        },
+        {
           przed: "Księgowa woli raz w miesiącu komplet? Zobacz",
           kotwica: "paczkę miesięczną dla biura",
           href: "/paczka-miesieczna-dla-biura",
