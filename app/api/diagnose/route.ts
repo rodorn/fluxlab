@@ -86,7 +86,7 @@ const tools = [
         estimatedCost: {
           type: "string",
           description:
-            "Orientacyjne widełki kosztu wdrożenia w PLN, np. '1 500 – 3 000 zł' albo 'od 5 000 zł'. Dla dużych/niestandardowych: 'wycena indywidualna'.",
+            "Orientacyjne widełki kosztu wdrożenia w PLN, np. '790 – 1 500 zł netto'. Dla dużych i niestandardowych: 'wycena po bezpłatnej diagnozie'.",
         },
         costNote: {
           type: "string",
@@ -182,9 +182,10 @@ ZASADY:
 
 WSTĘPNA WYCENA (estimatedCost), orientacyjne widełki na bazie cennika Fluxlab:
 - Gotowy raport lub audyt z katalogu (poczta, strona, chatbot, Google Ads, marże): 19 – 69 zł, stała cena
-- Pojedyncza, prosta automatyzacja (1 proces, 1-2 integracje): 150 – 300 zł
-- Średnie wdrożenie (kilka kroków, integracje, routing, follow-up): 300 – 700 zł
-- Większy proces sprzedaży / multi-source / niestandardowa logika: od 700 zł lub "wycena indywidualna"
+- Prosty przepływ n8n (od zdarzenia do zapisu): 790 – 1 500 zł netto; pierwszy etap procesu z diagnozą: 900 – 1 500 zł netto, gotowy w 5 dni roboczych
+- Raport z jednego źródła: 790 – 1 500 zł netto
+- Rozbudowany przepływ n8n: 1 500 – 3 500 zł netto
+- Większy proces sprzedaży / multi-source / niestandardowa logika: "wycena po bezpłatnej diagnozie"
 - Scraping: jednorazowy zbiór z jednego źródła od 49 zł, odświeżanie cykliczne od 99 zł miesięcznie, rozbudowany pipeline od 500 zł
 - Strona WWW: poprawki i nowe podstrony od 150 zł, strona w 2 dni do 5 podstron 1 050 zł, strona z CMS start do 8 podstron 3 900 zł, strona firmowa z CMS 5 900 zł, sklep z integracją od 9 900 zł, własny CRM: wdrożenie 1 zł, tylko abonament za 3 konta, każde kolejne 99 zł/mies.: gotowy CRM 499 zł/mies., z dowolnymi integracjami i automatyzacjami 1 490 zł/mies.; rezygnacja w dowolnym dniu.
 - Integracje: wpięcie formularza, kalkulatora, przycisku zapytania albo czatu ze strony w CRM klienta 299 zł netto jednorazowo; spięcie dwóch systemów od 299 zł (299 do 990 zł, zależnie od zakresu).

@@ -169,6 +169,6 @@ export const DANE: Dane[] = [
     werdykt:
       "Tu pracą nie jest automatyzacja pojedynczej czynności, tylko ustalenie, który system ma rację, kiedy dwa podają inną wartość. Bez tej decyzji automat tylko szybciej rozniesie niezgodność. Zaczynamy od jednego kierunku przepływu, nie od spinania wszystkiego ze wszystkim naraz.",
     koszt:
-      "Orientacyjnie od 2 500 zł za spięcie dwóch systemów. Kolejne kierunki wyceniamy osobno.",
+      "Spięcie dwóch systemów w jedną stronę: 299 do 990 zł netto. Kolejne systemy i kierunki wyceniamy osobno.",
   },
 ];
