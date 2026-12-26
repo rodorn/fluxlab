@@ -106,8 +106,8 @@ export default function WdrozenieN8nCena() {
         ]}
         faq={[
           {
-            q: "Czy n8n jest darmowy?",
-            a: "Wersja na własnym serwerze tak, także do użytku komercyjnego. Płacisz za serwer i za pracę.",
+            q: "Ile kosztuje n8n?",
+            a: "Sam program na własnym serwerze jest darmowy, także do użytku w firmie. Płacisz za serwer, 30 do 90 zł miesięcznie, i za zbudowanie przepływu, od 790 zł netto. Chmura n8n to od 20 euro miesięcznie.",
           },
           {
             q: "Ile trwa wdrożenie?",

@@ -488,7 +488,7 @@ export const poradnikiProcesy: Poradnik[] = [
         h: "Przykład liczbowy: 80 faktur miesięcznie",
         p: [
           "Założenia: 80 faktur miesięcznie, w tym 50 cyklicznych (abonamenty) i 30 jednorazowych z zamówień. Ręcznie: 6 minut na fakturę razem z wysyłką, czyli 80 × 6 = 480 minut = 8 godzin. Przypomnienia o płatności: 20 minut tygodniowo, czyli około 1,5 godziny miesięcznie. Paczka dla księgowej: 1 godzina. Razem około 10,5 godziny miesięcznie.",
-          "Po automatyzacji: faktury cykliczne generują się same, jednorazowe tworzą się z zamówienia, a człowiek zatwierdza wyjątki (około 10 procent). Czas spada do około 1,5 godziny na wyjątki i 0,5 godziny na przegląd błędów, czyli razem 2 godziny. Oszczędność to około 8,5 godziny miesięcznie. Przy koszcie godziny 60 zł (założenie) daje to około 510 zł miesięcznie. Wdrożenie rzędu 3 000 do 4 500 zł zwraca się więc w około 6 do 9 miesięcy, a mniej pomyłek w danych nabywcy to dodatkowa korzyść, której w rachunku nie liczymy.",
+          "Po automatyzacji: faktury cykliczne generują się same, jednorazowe tworzą się z zamówienia, a człowiek zatwierdza wyjątki (około 10 procent). Czas spada do około 1,5 godziny na wyjątki i 0,5 godziny na przegląd błędów, czyli razem 2 godziny. Oszczędność to około 8,5 godziny miesięcznie. Przy koszcie godziny 60 zł (założenie) daje to około 510 zł miesięcznie. Rozbudowany przepływ, który łączy kilka systemów, kosztuje u nas 1 500 do 3 500 zł netto, czyli tyle, ile 3 do 7 miesięcy tej pracy. Osobno płacisz za serwer albo abonament narzędzia. Mniej pomyłek w danych nabywcy to dodatkowa korzyść, której w rachunku nie liczymy.",
         ],
       },
       {
@@ -556,10 +556,10 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/narzedzia/koszt-recznej-pracy", tytul: "Koszt ręcznej pracy" },
     ],
     cta: {
-      tytul: "Policz, ile kosztuje cię ręczne fakturowanie",
-      opis: "Wpisz liczbę faktur i czas jednej, a zobaczysz koszt miesięczny i okres zwrotu z automatyzacji.",
-      href: "/narzedzia/koszt-recznej-pracy",
-      przycisk: "Policz koszt pracy ręcznej",
+      tytul: "Zautomatyzujemy wystawianie faktur w Twojej firmie",
+      opis: "Faktury cykliczne, faktury z zamówień i przypomnienia o płatności. Napisz, z jakich programów korzystasz, odpiszemy z ceną. Pierwszy etap automatyzacji kosztuje od 900 zł netto.",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
 
@@ -598,6 +598,7 @@ export const poradnikiProcesy: Poradnik[] = [
           "Założenia: firma otrzymuje 200 dokumentów miesięcznie, w tym 150 faktur kosztowych, 30 umów i aneksów oraz 20 innych pism. Ręczna obsługa jednego dokumentu (zauważenie, otwarcie, rozpoznanie, przekazanie, zapis w folderze i rejestrze) zajmuje średnio 5 minut.",
           "Czas ręczny to 200 × 5 = 1 000 minut, czyli około 16,7 godziny miesięcznie. Po automatyzacji przyjęcia, nazwy, folderu i rejestru zostaje akceptacja: około 1,5 minuty na dokument, który wymaga decyzji, a tylko 60 procent dokumentów ją wymaga (reszta, jak stałe abonamenty, przechodzi sama). To 120 × 1,5 = 180 minut, czyli 3 godziny, plus 1 godzina tygodniowo na wyjątki (około 4,3 godziny miesięcznie). Razem około 7 godzin, więc oszczędność wynosi około 9,5 godziny miesięcznie.",
           "Przy koszcie godziny 60 zł (założenie) to około 570 zł miesięcznie. Wartość większa niż pieniądze: nikt nie szuka dokumentu w skrzynce, a faktura nie wpada po terminie płatności.",
+          "Rozbudowany przepływ, który łączy kilka systemów, kosztuje u nas 1 500 do 3 500 zł netto, czyli tyle, ile 3 do 6 miesięcy tej pracy. Osobno płacisz za serwer albo abonament narzędzia.",
         ],
       },
       {
@@ -722,6 +723,7 @@ export const poradnikiProcesy: Poradnik[] = [
           "Założenia: firma zatrudnia 10 osób rocznie. Ręcznie kadry, przełożony i IT poświęcają na jedną osobę łącznie 6 godzin: wysyłanie i przypominanie o dokumentach (1 godzina), zakładanie kont i pilnowanie dostępów (2,5 godziny), organizacja sprzętu (1 godzina), przygotowanie planu i wiadomości (1,5 godziny).",
           "Po automatyzacji formularz, przypomnienia, zadania i wiadomości powitalna generują się same. Zostaje zakładanie kont (zwykle około 1 godziny, jeśli system nie pozwala tworzyć ich automatycznie), spersonalizowanie planu (0,5 godziny) i kontrola (0,5 godziny), czyli 2 godziny. Oszczędność wynosi 4 godziny na osobę, a przy 10 osobach 40 godzin rocznie, czyli przy koszcie godziny 60 zł około 2 400 zł rocznie.",
           "To skromna kwota, więc wdrożenie powinno być proste i tanie. Opłaca się przede wszystkim wtedy, gdy zatrudniasz często, a koszt pomyłki (brak dostępu w dniu startu) jest wysoki. Przy 40 osobach rocznie zysk rośnie czterokrotnie, a koszt budowy pozostaje ten sam.",
+          "Prosty przepływ, na przykład formularz, który zakłada zadania kadrom i IT, kosztuje u nas 790 do 1 500 zł netto. Przy 10 osobach rocznie to tyle, ile 4 do 8 miesięcy tej pracy. Wersja z przypomnieniami i wiadomościami do kilku osób to 1 500 do 3 500 zł netto.",
         ],
       },
       {
@@ -786,10 +788,10 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/narzedzia/mapa-procesow", tytul: "Mapa procesów" },
     ],
     cta: {
-      tytul: "Zmapuj wdrożenie nowej osoby",
-      opis: "Rozpisz zadania, osoby i terminy w narzędziu, a zobaczysz, które kroki można oddać automatowi.",
-      href: "/narzedzia/mapa-procesow",
-      przycisk: "Otwórz mapę procesów",
+      tytul: "Zautomatyzujemy wdrożenie nowego pracownika",
+      opis: "Jeden formularz, a zadania i przypomnienia trafiają do kadr, IT i przełożonego. Napisz, z jakich programów korzystasz, odpiszemy z ceną. Pierwszy etap automatyzacji kosztuje od 900 zł netto.",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
 
@@ -1063,6 +1065,7 @@ export const poradnikiProcesy: Poradnik[] = [
           "Założenia: kancelaria przyjmuje 15 nowych spraw miesięcznie. Dla każdej przygotowuje zestaw standardowych dokumentów: umowę o obsługę, pełnomocnictwo, klauzulę informacyjną i wstępne pismo informacyjne do klienta. Ręcznie, z kopiowaniem danych i poprawianiem szablonów, zajmuje to średnio 35 minut na sprawę.",
           "Czas ręczny to 15 × 35 = 525 minut, czyli około 8,75 godziny miesięcznie. Po automatyzacji dane klienta z formularza przyjęcia automatycznie wypełniają szablony, a prawnik lub asystent poświęca 10 minut na przegląd, czyli 15 × 10 = 150 minut, 2,5 godziny. Oszczędność wynosi około 6,25 godziny miesięcznie. Przy stawce 150 zł za godzinę pracy prawnika (założenie) to około 940 zł miesięcznie, a przy pracy asystenta tańszej, ale równie zauważalnej.",
           "Większą korzyścią niż pieniądze jest spójność: ta sama wersja klauzuli i te same pola w każdej sprawie, bez pozostawionych danych poprzedniego klienta w kopii szablonu.",
+          "Rozbudowany przepływ, który łączy kilka systemów, kosztuje u nas 1 500 do 3 500 zł netto, czyli tyle, ile 2 do 4 miesięcy tej pracy prawnika. Prosty, na przykład formularz, który wypełnia jeden szablon, to 790 do 1 500 zł netto.",
         ],
       },
       {
@@ -1128,10 +1131,10 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/strefa-wiedzy/co-to-jest-automatyzacja-procesow-biznesowych", tytul: "Co to jest automatyzacja procesów biznesowych" },
     ],
     cta: {
-      tytul: "Przygotuj szablony pism i dokumentów",
-      opis: "Wypełniasz dane jednej sprawy, a narzędzie przygotowuje komplet dokumentów do sprawdzenia.",
-      href: "/narzedzia/generator-dokumentow",
-      przycisk: "Otwórz generator dokumentów",
+      tytul: "Zautomatyzujemy dokumenty w Twojej kancelarii",
+      opis: "Dane z formularza przyjęcia sprawy same wypełniają szablony pism. Napisz, z jakich programów korzystasz, odpiszemy z ceną. Pierwszy etap automatyzacji kosztuje od 900 zł netto.",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
   {
@@ -1167,6 +1170,7 @@ export const poradnikiProcesy: Poradnik[] = [
           "Założenia: gabinet przyjmuje 25 wizyt dziennie przez 21 dni roboczych w miesiącu, czyli 525 wizyt. Średnia wartość wizyty to 200 zł. Dziś 8 procent wizyt (około 42 miesięcznie) nie odbywa się, bo pacjent nie przychodzi i nie odwołuje. Strata to 42 × 200 = 8 400 zł obrotu miesięcznie, choć część z tych okien da się czasem uzupełnić.",
           "Załóżmy ostrożnie, że przypomnienia z możliwością odwołania i lista oczekujących obniżą odsetek nieodwołanych wizyt do 5 procent, czyli około 26 wizyt. Różnica to 16 wizyt, czyli około 3 200 zł obrotu miesięcznie. To założenie do rachunku, a nie obietnica: wynik zależy od pacjentów i specjalizacji, więc zmierz odsetek przed wdrożeniem i po nim.",
           "Koszt przypomnień to opłata za wiadomości, zwykle kilkanaście groszy za SMS, czyli około 525 × 0,15 zł = 79 zł miesięcznie przy takim założeniu. Rachunek jest korzystny nawet przy znacznie gorszym efekcie niż założony.",
+          "Prosty przepływ, na przykład przypomnienie SMS dzień przed wizytą, kosztuje u nas 790 do 1 500 zł netto. Rozbudowany, z odwoływaniem wizyt i listą oczekujących, 1 500 do 3 500 zł netto.",
         ],
       },
       {
@@ -1239,10 +1243,10 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/czat-ai-na-strone", tytul: "Czat AI na stronę" },
     ],
     cta: {
-      tytul: "Policz, ile kosztuje cię ręczna praca w rejestracji",
-      opis: "Wpisz liczbę telefonów i czas jednej rozmowy, a zobaczysz miesięczny koszt ręcznej rejestracji.",
-      href: "/narzedzia/koszt-recznej-pracy",
-      przycisk: "Policz koszt",
+      tytul: "Zautomatyzujemy przypomnienia o wizytach",
+      opis: "Pacjent dostaje przypomnienie i może odwołać wizytę bez telefonu do rejestracji. Napisz, z jakich programów korzystasz, odpiszemy z ceną. Pierwszy etap automatyzacji kosztuje od 900 zł netto.",
+      href: "#formularz",
+      przycisk: "Zapytaj o cenę",
     },
   },
 
