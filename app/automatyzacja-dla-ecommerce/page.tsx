@@ -85,7 +85,7 @@ const faq = [
   {
     question: "Ile kosztuje automatyzacja typowego sklepu internetowego?",
     answer:
-      "Jeden proces, np. fakturowanie, to kilka dni pracy i koszt w niskich tysiącach. Pełne spięcie sklepu z 5 do 6 systemami trwa zwykle od 2 do 6 tygodni. Dokładną wycenę dajemy po diagnozie.",
+      "Połączenie dwóch systemów w jedną stronę, np. sklepu z programem do faktur, to 299 do 990 zł netto. Pełne spięcie sklepu z 5 do 6 systemami trwa zwykle od 2 do 6 tygodni. Dokładną wycenę dajemy po diagnozie.",
   },
   {
     question: "Czy sklep potrzebuje systemu ticketowego dla e-commerce?",
@@ -129,7 +129,7 @@ export default function AutomatyzacjaDlaEcommerce() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Zapytaj o automatyzację sklepu"
+              naglowek="Bezpłatna wycena, połączenie dwóch systemów od 299 zł netto"
               opisPlaceholder="Jaka platforma i co chcesz połączyć?"
               przycisk="Wyślij, odpiszemy z ceną"
             />

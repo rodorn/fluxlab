@@ -121,7 +121,7 @@ const pricingPrinciples = [
 const faq = [
   {
     question: "Ile kosztuje konkretna automatyzacja?",
-    answer: "Po 30-minutowej diagnozie znasz widełki, a po audycie stałą cenę.",
+    answer: "Pierwszy etap od 900 zł netto, połączenie dwóch systemów w jedną stronę od 299 zł netto. Po 30-minutowej diagnozie znasz widełki, a po audycie stałą cenę.",
   },
   {
     question: "Ile trwa najkrótszy projekt?",

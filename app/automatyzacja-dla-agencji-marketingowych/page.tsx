@@ -83,7 +83,7 @@ const faq = [
   {
     question: "Ile to kosztuje przy agencji do 20 osób?",
     answer:
-      "Pojedynczy proces to 1-2 tygodnie pracy, pełne wdrożenie 1-3 miesiące w etapach. Orientacyjną wycenę podajemy po rozmowie.",
+      "Raport z jednego źródła, np. Google Ads, to 790 do 1 500 zł netto. Pierwszy zautomatyzowany etap innego procesu od 900 zł netto w 5 dni roboczych. Pełne wdrożenie trwa 1-3 miesiące i płacisz za kolejne etapy osobno.",
   },
   {
     question: "Ile kosztuje automatyczny raport z Google Ads i GA4 dla klienta agencji?",
@@ -131,7 +131,7 @@ export default function AutomatyzacjaDlaAgencjiMarketingowych() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Bezpłatna diagnoza"
+              naglowek="Bezpłatna wycena, raport od 790 zł netto"
               opisPlaceholder="Co robicie dziś ręcznie?"
               przycisk="Wyślij, odpiszemy z ceną"
             />
