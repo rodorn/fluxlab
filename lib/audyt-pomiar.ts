@@ -973,6 +973,18 @@ export async function zmierz(
     czasy[krok] = Date.now() - od;
     return w;
   };
+  // Dwie przeglądarki naraz dzielą jeden procesor i obie nie zdążają. Na żywo idą po kolei, razem najwyżej 30 s.
+  const startTestow = Date.now();
+  const lighthousePraca = zmierzLighthouse(
+    adresKoncowy,
+    naZywo ? 30_000 : undefined,
+  );
+  const kontrastPo = naZywo
+    ? lighthousePraca.then(() => {
+        const zostalo = 30_000 - (Date.now() - startTestow);
+        return zostalo > 4_000 ? zmierzKontrast(adresKoncowy, zostalo) : null;
+      })
+    : zmierzKontrast(adresKoncowy);
   const [zasoby, kursor, domenowe, glowna, jezyki, kontakt, kontrast, lighthouse] = await Promise.all([
     zegar("zasoby", zmierzZasoby(zasobyZHtml(html, baza))),
     zegar("kursor", zmierzKursor(html, adresKoncowy, tekstyCss)),
@@ -985,8 +997,8 @@ export async function zmierz(
     zegar("glowna", kontroleGlownej(html, adresKoncowy).catch(() => [] as Znalezisko[])),
     zegar("jezyki", kontroleJezykoweGlownej(domena, html, adresKoncowy).catch(() => null)),
     adresKont ? pobierz(adresKont, CZAS_ZASOBU_MS) : Promise.resolve(null),
-    zegar("kontrast", zmierzKontrast(adresKoncowy, naZywo ? 20_000 : undefined)),
-    zegar("lighthouse", zmierzLighthouse(adresKoncowy, naZywo ? 30_000 : undefined)),
+    zegar("kontrast", kontrastPo),
+    zegar("lighthouse", lighthousePraca),
   ]);
   wynik.lighthouse = lighthouse;
   const kontaktOk =
