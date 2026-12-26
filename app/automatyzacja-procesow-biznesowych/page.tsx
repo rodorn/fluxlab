@@ -7,7 +7,6 @@ import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
-import OddzwonTelefon from "@/components/OddzwonTelefon";
 import Tabs from "@/components/Tabs";
 import WybierzBranze from "@/components/WybierzBranze";
 import SkladajAutomatyzacje from "@/components/SkladajAutomatyzacje";
@@ -36,27 +35,59 @@ export const metadata: Metadata = {
   },
 };
 
-const offer = [
-  "Obieg danych: z formularzy, maili i arkuszy prosto do CRM, bez kopiowania.",
-  "Zadania i powiadomienia: nowa sprawa sama uruchamia kolejny etap.",
-  "Raporty: gotowe zestawienia zamiast zbierania danych ręcznie.",
+const OFERTA = [
+  {
+    nazwa: "Zapytanie ze strony trafia do CRM",
+    opis: "Formularz zapisuje klienta w CRM, a klient od razu dostaje mail. Gotowe w 5 dni.",
+    cena: "1 200 zł netto",
+    href: "/pakiet-formularz-crm-mail",
+  },
+  {
+    nazwa: "Przypomnienia po wysłanej ofercie",
+    opis: "Handlowiec dostaje zadanie po 2, 5 i 10 dniach, aż klient odpowie.",
+    cena: "od 1 800 zł netto",
+    href: "/automatyzacja-follow-up",
+  },
+  {
+    nazwa: "Raport, który robi się sam",
+    opis: "Dane z CRM, sklepu albo arkusza trafiają do jednego zestawienia.",
+    cena: "od 790 zł netto",
+    href: "/automatyzacja-raportowania",
+  },
+  {
+    nazwa: "Faktury z poczty",
+    opis: "PDF trafia do folderu miesiąca na Dysku Google i jako wiersz do arkusza.",
+    cena: "29 zł netto miesięcznie",
+    href: "/faktury-z-maila-na-dysk",
+  },
+  {
+    nazwa: "Dwa programy wymieniają dane",
+    opis: "Sklep z kurierem, Allegro, hurtownią albo programem do faktur.",
+    cena: "299 do 990 zł netto",
+    href: "/integracje-api",
+  },
+  {
+    nazwa: "Inny proces",
+    opis: "Opisujesz, co robicie ręcznie, a my podajemy cenę jednego etapu.",
+    cena: "900, 1 200 albo 1 500 zł netto",
+    href: "#krotki-krotki_procesy_gora",
+  },
 ];
 
 const faqs = [
   {
     question: "Czy automatyzacja ma sens w małej firmie?",
     answer:
-      "Tak. Mały zespół też traci czas na przepisywanie danych.",
+      "Tak, jeśli to samo robicie ręcznie co tydzień. Przy kilku sprawach w miesiącu taniej zostać przy arkuszu.",
   },
   {
     question: "Od czego zacząć automatyzację?",
     answer:
-      "Od procesu częstego, powtarzalnego i podatnego na błędy.",
+      "Od jednego zadania, które wraca co tydzień i ma stałą regułę, na przykład przepisywanie zapytań do CRM. Kolejne dokładamy, gdy pierwsze działa.",
   },
   {
     question: "Czy trzeba wymieniać obecne narzędzia?",
-    answer:
-      "Nie. Łączymy systemy, które już masz.",
+    answer: "Nie. Łączymy systemy, które już masz.",
   },
   {
     question: "Ile to kosztuje?",
@@ -71,7 +102,10 @@ export default function AutomatyzacjaProcesowBiznesowych() {
     <>
       <Header />
       <main>
-        <Breadcrumbs href="/automatyzacja-procesow-biznesowych" items={[{ label: "Automatyzacja procesów biznesowych" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-procesow-biznesowych"
+          items={[{ label: "Automatyzacja procesów biznesowych" }]}
+        />
 
         {/* Hero */}
         <section className="relative overflow-hidden pt-24 pb-12">
@@ -80,53 +114,35 @@ export default function AutomatyzacjaProcesowBiznesowych() {
             <h1 className="h1-strony mb-6">
               Automatyzacja procesów biznesowych
             </h1>
-            <OddzwonTelefon formId="procesy" />
-            <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
-              Automatyzacja firmy zaczyna się od jednego procesu.
-              Zastępujemy ręczną, powtarzalną pracę{" "}
-              <Link href="/strefa-wiedzy/co-to-jest-automatyzacja-procesow-biznesowych" className="text-accent hover:underline">
+            <p className="text-lg text-gray-600 dark:text-gray-300">
+              Zastępujemy ręczne przepisywanie, przypominanie i raporty{" "}
+              <Link
+                href="/strefa-wiedzy/co-to-jest-automatyzacja-procesow-biznesowych"
+                className="text-accent hover:underline"
+              >
                 procesami
               </Link>
-              , które działają
-              same. Mniej błędów, szybsza realizacja.
+              , które działają same. Pierwszy etap od 900 zł netto, gotowy w 5
+              dni roboczych.
             </p>
-            <div data-poza-reklama="" className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
-              <a href="#diagnoza" className="btn-primary md:hidden">
-                Bezpłatna wycena, od 900 zł netto
-              </a>
-              <a href="#branza" className="text-sm font-semibold text-accent hover:underline">
-                Sprawdź, co pochłania czas w Twojej branży
-              </a>
-            </div>
-            <div className="md:hidden">
-              <FormularzKrotki formId="krotki_procesy" />
-            </div>
-            <div className="hidden md:block">
-              <FormularzKrotki
-                formId="krotki_procesy_gora"
-                zawsze
-                bezTelefonu
-                opisOpcjonalny
-                naglowek="Bezpłatna wycena, od 900 zł netto"
-                opisPlaceholder="Jaki proces chcesz usprawnić?"
-                przycisk="Wyślij, odpiszemy z ceną"
-              />
-            </div>
+            <FormularzKrotki
+              formId="krotki_procesy_gora"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Bezpłatna wycena, od 900 zł netto"
+              opisPlaceholder="Jaki proces chcesz usprawnić?"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
+            <a
+              href="#branza"
+              data-poza-reklama=""
+              className="mt-5 inline-block text-sm font-semibold text-accent hover:underline"
+            >
+              Sprawdź, co pochłania czas w Twojej branży
+            </a>
           </div>
         </section>
-
-
-        {/* Wybor branzy nad zakladkami, zeby byl widoczny od razu. */}
-        <div
-          id="branza"
-          className="scroll-mt-20 container-wide max-w-4xl mx-auto pb-14"
-        >
-          <WybierzBranze wariant="filar" />
-        </div>
-
-        <div className="container-wide pb-14">
-          <SkladajAutomatyzacje />
-        </div>
 
         {/* Treść w zakładkach */}
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
@@ -141,17 +157,23 @@ export default function AutomatyzacjaProcesowBiznesowych() {
                       <h2 className="h2-sekcji mb-10">
                         Co obejmuje automatyzacja firmy
                       </h2>
-                      <ul className="space-y-5">
-                        {offer.map((item) => (
-                          <li
-                            key={item}
-                            className="flex items-start gap-4 text-lg text-gray-700 dark:text-gray-300"
-                          >
-                            <span
-                              className="shrink-0 mt-1 w-2.5 h-2.5 rounded-full bg-accent"
-                              aria-hidden="true"
-                            />
-                            {item}
+                      <ul className="grid gap-4 sm:grid-cols-2">
+                        {OFERTA.map((x) => (
+                          <li key={x.nazwa}>
+                            <Link
+                              href={x.href}
+                              className="card-lift block h-full rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6"
+                            >
+                              <h3 className="font-semibold text-gray-900 dark:text-white">
+                                {x.nazwa}
+                              </h3>
+                              <p className="mt-1 text-gray-700 dark:text-gray-300">
+                                {x.opis}
+                              </p>
+                              <p className="mt-2 text-sm font-semibold text-accent">
+                                {x.cena} →
+                              </p>
+                            </Link>
                           </li>
                         ))}
                       </ul>
@@ -164,9 +186,7 @@ export default function AutomatyzacjaProcesowBiznesowych() {
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-10">
-                        Częste pytania
-                      </h2>
+                      <h2 className="h2-sekcji mb-10">Częste pytania</h2>
                       <div className="space-y-4">
                         {faqs.map((faq) => (
                           <details
@@ -193,7 +213,10 @@ export default function AutomatyzacjaProcesowBiznesowych() {
                               {faq.link && (
                                 <>
                                   {" "}
-                                  <Link href={faq.link.href} className="text-accent hover:underline">
+                                  <Link
+                                    href={faq.link.href}
+                                    className="text-accent hover:underline"
+                                  >
                                     {faq.link.label}
                                   </Link>
                                 </>
@@ -225,9 +248,18 @@ export default function AutomatyzacjaProcesowBiznesowych() {
             ]}
           />
         </div>
-      <CTA
-        naglowek="Sprawdź, ile godzin w tygodniu zwróci Ci automatyzacja"
-      />
+        <div
+          id="branza"
+          className="scroll-mt-20 container-wide max-w-4xl mx-auto pb-14"
+        >
+          <WybierzBranze wariant="filar" />
+        </div>
+
+        <div className="container-wide pb-14">
+          <SkladajAutomatyzacje />
+        </div>
+
+        <CTA naglowek="Sprawdź, ile godzin w tygodniu zwróci Ci automatyzacja" />
       </main>
 
       {/* Service Schema */}

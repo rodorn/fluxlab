@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 const KLOCKI = [
   { id: "formularz", nazwa: "Formularz", opis: "Lead wpada ze strony" },
@@ -18,6 +19,7 @@ export default function SkladajAutomatyzacje() {
   const [aktywny, setAktywny] = useState<number | null>(null);
   const [dragIdx, setDragIdx] = useState<number | null>(null);
   const [reduce, setReduce] = useState(false);
+  const [uruchomiony, setUruchomiony] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
@@ -59,6 +61,7 @@ export default function SkladajAutomatyzacje() {
 
   const uruchom = () => {
     if (!ciag.length) return;
+    setUruchomiony(true);
     if (timer.current) clearTimeout(timer.current);
     if (reduce) {
       setAktywny(ciag.length - 1);
@@ -152,6 +155,19 @@ export default function SkladajAutomatyzacje() {
             ? `Gotowe: ${ciag.map(nazwa).join(" → ")}`
             : `Krok ${aktywny + 1}: ${nazwa(ciag[aktywny])}`}
       </p>
+      {uruchomiony && ciag.length > 0 && (
+        <div className="mx-auto mt-6 max-w-xl">
+          <FormularzKrotki
+            formId="skladak_procesy"
+            zawsze
+            bezTelefonu
+            naglowek="Zbudujemy to u Ciebie. Wyślij schemat, odpiszemy z ceną"
+            opisPlaceholder="Z jakich programów korzystasz?"
+            przycisk="Wyślij schemat do wyceny"
+            dolacz={() => `Schemat: ${ciag.map(nazwa).join(" → ")}`}
+          />
+        </div>
+      )}
     </section>
   );
 }
