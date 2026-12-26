@@ -76,6 +76,8 @@ export default function Page() {
         {
           name: "Pierwsza faktura",
           price: "0 zł",
+          href: "#zamow",
+          cta: "Sprawdźcie moją fakturę",
           desc: "Dowolny miesiąc, wynik w 48 godzin.",
           features: [
             "lista spornych pozycji z kwotami",

@@ -65,6 +65,8 @@ export default function Page() {
         {
           name: "Diagnoza",
           price: "0 zł",
+          href: "#zamow",
+          cta: "Wyślij adres strony",
           desc: "Piszesz adres, odsyłamy konkretną przyczynę.",
           features: [
             "co dokładnie widzi odwiedzający",

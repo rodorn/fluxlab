@@ -105,6 +105,8 @@ export default function KsefIntegracja() {
         {
           name: "Rozpoznanie",
           price: "0 zł",
+          href: "#zamow",
+          cta: "Zapytaj o swój system",
           desc: "Zanim cokolwiek zlecisz.",
           features: [
             "Sprawdzamy, czy Twój system da się z tym spiąć i czym",
