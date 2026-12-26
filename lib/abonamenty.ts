@@ -19,10 +19,10 @@ export const ABONAMENTY: Abonament[] = [
   {
     id: "strona",
     nazwa: "Opieka nad stroną",
-    href: "/strony-www",
+    href: "/opieka-nad-strona",
     miesiecznie: "od 300 zł/mies.",
     kwota: 300,
-    wCenie: ["monitoring działania strony", "2, 5 albo 10 poprawek na kwartał"],
+    wCenie: ["monitoring działania strony", "2, 5 albo 10 poprawek na kwartał", "codzienna kopia WordPressa"],
     dodatki: [
       {
         nazwa: "Chatbot AI na bazie wiedzy o firmie",

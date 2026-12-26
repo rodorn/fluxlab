@@ -65,7 +65,7 @@ const pricing = [
   {
     title: "Opieka nad stroną",
     price: "od 300 zł/mies.",
-    description: "300, 600 albo 1 280 zł miesięcznie: 2, 5 albo 10 poprawek na kwartał i monitoring. Wizytówka Google to osobny pakiet za 349 zł/mies.",
+    description: "300, 600 albo 1 280 zł miesięcznie: 2, 5 albo 10 poprawek na kwartał, monitoring i codzienna kopia WordPressa, od 600 zł także jego aktualizacje. Wizytówka Google to osobny pakiet za 349 zł/mies.",
   },
   {
     title: "Audyt strony",

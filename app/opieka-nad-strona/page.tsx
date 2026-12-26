@@ -3,7 +3,10 @@ import ProductLanding from "@/components/ProductLanding";
 
 const TYTUL = "Opieka nad stroną internetową, cena od 300 zł | Fluxlab";
 const OPIS =
-  "Stała opieka nad stroną firmową: poprawki co kwartał i monitoring działania. 300, 600 albo 1 280 zł netto miesięcznie, rezygnacja w dowolnym dniu.";
+  "Opieka nad stroną firmową: poprawki, monitoring, codzienna kopia i aktualizacje WordPressa. 300, 600 albo 1 280 zł netto miesięcznie, bez umowy na czas określony.";
+
+const KOPIA = "WordPress: kopia raz dziennie";
+const AKTUALIZACJE = "WordPress: aktualizacje raz w miesiącu";
 
 export const metadata: Metadata = {
   title: TYTUL,
@@ -39,7 +42,7 @@ export default function Page() {
       breadcrumb="Opieka nad stroną"
       typ="usluga"
       h1="Opieka nad stroną internetową"
-      lead="Zmieniasz ofertę, cennik albo zdjęcia i nie masz komu tego zlecić? Robimy poprawki na Twojej stronie i pilnujemy, czy działa. Stała cena miesięczna, bez umowy na czas określony."
+      lead="Zmieniasz ofertę, cennik albo zdjęcia i nie masz komu tego zlecić? Robimy poprawki na Twojej stronie, pilnujemy, czy działa, a na WordPressie codziennie robimy kopię. Stała cena miesięczna, bez umowy na czas określony."
       cena="Od 300 zł netto miesięcznie"
       ctaLabel="Zobacz pakiety"
       ctaNote="Odpisujemy codziennie w godz. 11–24"
@@ -51,6 +54,14 @@ export default function Page() {
         {
           title: "Monitoring działania",
           desc: "Sprawdzamy, czy strona odpowiada, także w nocy i w weekend.",
+        },
+        {
+          title: "Codzienna kopia WordPressa",
+          desc: "W każdym pakiecie, tylko dla stron na WordPressie: baza i katalog wp-content raz dziennie, trzy ostatnie kopie, każda do 1 GB. Osobno taka kopia kosztuje 29 zł netto miesięcznie.",
+        },
+        {
+          title: "Aktualizacje WordPressa",
+          desc: "W pakietach 600 i 1 280 zł, tylko dla stron na WordPressie. Raz w miesiącu, po świeżej kopii, aktualizujemy WordPressa, motyw i wtyczki. Gdy coś przestanie działać, wracamy do poprzedniej wersji. Łatki bezpieczeństwa wgrywamy poza kolejnością. Płatne licencje wtyczek opłacasz Ty.",
         },
         {
           title: "Strona może być cudza",
@@ -71,8 +82,8 @@ export default function Page() {
           po: ".",
         },
         {
-          przed: "Chcesz mieć kopię na wypadek awarii? Zobacz",
-          kotwica: "codzienną kopię WordPressa",
+          przed: "Potrzebujesz samej kopii? Zobacz",
+          kotwica: "codzienną kopię WordPressa za 29 zł",
           href: "/kopia-wordpressa",
           po: ".",
         },
@@ -83,14 +94,14 @@ export default function Page() {
           price: "300 zł/mies.",
           kup: "opieka-300",
           desc: "Netto. Strona zmienia się rzadko.",
-          features: ["2 poprawki na kwartał", "monitoring działania strony"],
+          features: ["2 poprawki na kwartał", "monitoring działania strony", KOPIA],
         },
         {
           name: "Opieka rozszerzona",
           price: "600 zł/mies.",
           kup: "opieka-600",
           desc: "Netto. Zmieniasz coś co miesiąc.",
-          features: ["5 poprawek na kwartał", "monitoring działania strony"],
+          features: ["5 poprawek na kwartał", "monitoring działania strony", KOPIA, AKTUALIZACJE],
           featured: true,
         },
         {
@@ -98,13 +109,13 @@ export default function Page() {
           price: "1 280 zł/mies.",
           kup: "opieka-1280",
           desc: "Netto. Strona żyje razem z ofertą.",
-          features: ["10 poprawek na kwartał", "monitoring działania strony"],
+          features: ["10 poprawek na kwartał", "monitoring działania strony", KOPIA, AKTUALIZACJE],
         },
       ]}
       faq={[
         {
           q: "Ile kosztuje opieka nad stroną internetową?",
-          a: "U nas 300, 600 albo 1 280 zł netto miesięcznie, zależnie od liczby poprawek na kwartał: 2, 5 albo 10. Monitoring działania strony jest w każdym pakiecie.",
+          a: "U nas 300, 600 albo 1 280 zł netto miesięcznie, zależnie od liczby poprawek na kwartał: 2, 5 albo 10. Monitoring i codzienna kopia WordPressa są w każdym pakiecie, aktualizacje WordPressa od 600 zł.",
         },
         {
           q: "Kiedy opieka się nie opłaca?",
@@ -125,7 +136,7 @@ export default function Page() {
       submitLabel="Wyślij, odpiszemy z ceną"
       microCopy="Odpisujemy codziennie w godz. 11–24."
       serviceName="Opieka nad stroną internetową"
-      serviceDesc="Stała opieka nad stroną firmową: 2, 5 albo 10 poprawek na kwartał i monitoring działania. 300, 600 albo 1 280 zł netto miesięcznie."
+      serviceDesc="Stała opieka nad stroną firmową: 2, 5 albo 10 poprawek na kwartał, monitoring działania, codzienna kopia WordPressa, a od 600 zł także aktualizacje. 300, 600 albo 1 280 zł netto miesięcznie."
       serviceType="Opieka nad stroną internetową"
     />
   );

@@ -1480,7 +1480,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/opieka-nad-strona",
     "tytul": "Opieka nad stroną internetową, cena od 300 zł",
-    "opis": "Stała opieka nad stroną firmową: poprawki co kwartał i monitoring działania. 300, 600 albo 1 280 zł netto miesięcznie, rezygnacja w dowolnym dniu."
+    "opis": "Opieka nad stroną firmową: poprawki, monitoring, codzienna kopia i aktualizacje WordPressa. 300, 600 albo 1 280 zł netto miesięcznie, bez umowy na czas określony."
   },
   {
     "url": "/naprawa-wordpress",
