@@ -27,7 +27,7 @@ export async function GET(req: Request) {
     const email: string | undefined =
       s.customer_details?.email ?? s.customer_email ?? undefined;
     const url: string | undefined = s.after_expiration?.recovery?.url;
-    if (!email || !url || !s.metadata?.produkt || s.metadata?.zrodlo === "test")
+    if (!email || !url || !s.metadata?.produkt || s.metadata?.zrodlo === "test" || s.metadata?.nasze)
       continue;
     if (await db().pobierz("wyslane", s.id)) continue;
     const nazwy = String(s.metadata.produkt)
