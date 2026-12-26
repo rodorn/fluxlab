@@ -1,4 +1,7 @@
-import dns from "dns/promises";
+import { Resolver } from "dns/promises";
+
+// Duże wpisy TXT potrafią zawiesić domyślne pytanie na kilkadziesiąt sekund, więc po 2,5 s pytamy przez HTTPS.
+const dns = new Resolver({ timeout: 2500, tries: 1 });
 
 /** Odpowiedzi DNS, które naprawdę znaczą „nie ma takiego wpisu”. Reszta (przekroczony czas, SERVFAIL) to brak wiedzy. */
 const BRAK_WPISU = new Set(["ENOTFOUND", "ENODATA"]);
