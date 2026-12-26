@@ -230,7 +230,7 @@ export default function RootLayout({
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var h=document.documentElement;var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(s===null&&d)){h.classList.add('dark')}else{h.classList.remove('dark')}try{var m=localStorage.getItem('motyw');if(['matrix','oldmoney','performance','hightech','steampunk','natura'].indexOf(m)>=0){h.dataset.motyw=m;h.classList.toggle('dark',m!=='oldmoney'&&m!=='natura')}}catch(e){}})()`,
+            __html: `(function(){if(/^\\/(embed|l|w|ankieta)\\//.test(location.pathname))return;var h=document.documentElement;var s=localStorage.getItem('theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(s==='dark'||(s===null&&d)){h.classList.add('dark')}else{h.classList.remove('dark')}try{var m=localStorage.getItem('motyw');if(['matrix','oldmoney','performance','hightech','steampunk','natura'].indexOf(m)>=0){h.dataset.motyw=m;h.classList.toggle('dark',m!=='oldmoney'&&m!=='natura')}}catch(e){}})()`,
           }}
         />
       </head>

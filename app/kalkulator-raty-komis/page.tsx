@@ -58,12 +58,12 @@ export default function Page() {
       ]}
       poCenniku={
         <div className="mt-8">
-          <p className="mb-3 text-sm text-gray-600">Tak wygląda kalkulator (wersja demonstracyjna):</p>
+          <p className="mb-3 text-sm text-gray-600 dark:text-gray-300">Tak wygląda kalkulator (wersja demonstracyjna):</p>
           <iframe
             src="/embed/rata"
             title="Kalkulator raty, podgląd"
             loading="lazy"
-            className="w-full max-w-[480px] rounded-xl border border-black/10"
+            className="w-full max-w-[480px] rounded-xl border border-black/10 bg-white"
             style={{ height: 660 }}
           />
         </div>

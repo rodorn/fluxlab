@@ -8,7 +8,8 @@ import { TRESC_ZGODY_EMAIL, TRESC_ZGODY_TELEFON } from "@/lib/zgoda-marketingowa
 type Wpis = { form: HTMLFormElement; kontener: HTMLElement };
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const POMIN = ["/panel", "/formularz/", "/admin"];
+// Widżety i strony klientów (/embed, /l, /w, /ankieta) zbierają dane dla nich, nie dla FluxLab.
+const POMIN = ["/panel", "/formularz/", "/admin", "/embed/", "/l/", "/w/", "/ankieta/"];
 
 const NIE = ":not([data-bez-zgody])";
 const SEL_MAIL = `input[type="email"]${NIE}, input[autocomplete="email"]${NIE}, input[name="email"]${NIE}`;
