@@ -130,6 +130,18 @@ export default function MailFirmowy() {
           .
         </p>
 
+        <p style={{ ...tekst, marginTop: "1rem" }}>
+          Nie chcesz szukać, co wpisać? Za 19 zł netto dostajesz{" "}
+          <Link
+            href="/spf-dkim-dmarc"
+            className="font-semibold text-accent"
+            style={{ textDecoration: "underline" }}
+          >
+            gotowe rekordy SPF i DMARC dla Twojej domeny z instrukcją
+          </Link>
+          , a klucz DKIM ustawiasz według kroków dla swojego dostawcy.
+        </p>
+
         <h2 className="h2-sekcji mt-10 mb-3">Jak sprawdzić własną domenę</h2>
         <p style={tekst}>
           Wpisz domenę w{" "}

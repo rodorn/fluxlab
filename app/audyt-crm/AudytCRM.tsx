@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import Scenariusze, { type Scenariusz } from "@/components/Scenariusze";
-import TrackedCTA from "@/components/TrackedCTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 /* ──────────────── types & data ──────────────── */
 
@@ -214,6 +214,21 @@ const RECOMMENDATIONS: Record<Area, string[]> = {
   ],
 };
 
+/** Najbliższa pozycja z cennika dla najsłabszego obszaru, ceny netto. */
+const ETAP = "pierwszy etap automatyzacji 900–1 500 zł, 5 dni roboczych";
+const CENA_OBSZARU: Record<Area, string> = {
+  atrybucja: ETAP,
+  routing: ETAP,
+  kwalifikacja: ETAP,
+  automatyzacja_zadan: ETAP,
+  follow_up: "automatyczne follow-upy, od 1 800 zł",
+  raportowanie: "automatyczny raport z jednego źródła, 790–1 500 zł",
+  przepisywanie: "formularz ze strony do CRM, 299 zł",
+  jakosc_danych: ETAP,
+  deduplikacja: ETAP,
+  integracje: "formularz ze strony do CRM, 299 zł",
+};
+
 /* ──────────────── scoring ──────────────── */
 
 interface ScoreResult {
@@ -265,7 +280,7 @@ function scoreAnswers(answers: Record<number, Answer>): ScoreResult {
     category = "zdrowy";
     categoryHeadline = "Zdrowy pipeline, gotowy do skalowania";
     categoryNarrative =
-      "Twój CRM ma większość kluczowych filarów na miejscu. Automatyzacja na tym etapie to dokładanie sił do działającej maszyny, szybka reakcja, mniej ręcznej pracy, lepsze raporty. Dobry moment, żeby zająć się obszarami granicznymi i wycisnąć z procesu jeszcze 20–30%.";
+      "Twój CRM ma większość kluczowych filarów na miejscu. Automatyzacja na tym etapie to dokładanie sił do działającej maszyny, szybka reakcja, mniej ręcznej pracy, lepsze raporty. Dobry moment, żeby zająć się obszarami granicznymi.";
   } else if (score >= 5) {
     category = "solidny";
     categoryHeadline = "Solidny fundament, kilka brakujących filarów";
@@ -576,24 +591,23 @@ export default function AudytCRM() {
           )}
 
           {/* CTA */}
-          <div className="cta-koncowe">
-            <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-3">
-              Chcesz konkretną mapę automatyzacji dla tego pipeline'u?
-            </h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mb-6 max-w-xl mx-auto">
-              W diagnozie pokażemy, które z {result.problemAreas.length || "tych"}{" "}
-              obszarów warto załatać w 1. etapie, jak to zautomatyzować i ile to
-              realnie kosztuje.
+          {result.weakestArea && (
+            <p className="rounded-2xl border border-accent/30 bg-accent/5 p-5 text-center text-gray-700 dark:bg-accent/10 dark:text-gray-200">
+              Najbliższa naprawa: {CENA_OBSZARU[result.weakestArea]}. Ceny
+              netto.
             </p>
-            <TrackedCTA
-              href="/kontakt"
-              location="audit_crm_result"
-              eventName="cta_click_audit_crm"
-              className="btn-primary"
-            >
-              Bezpłatna diagnoza
-            </TrackedCTA>
-          </div>
+          )}
+          <FormularzKrotki
+            formId="audyt_crm"
+            zawsze
+            bezTelefonu
+            naglowek="Wyślij wynik, odpiszemy, co naprawić najpierw i za ile"
+            opisPlaceholder="Jaki CRM macie dziś?"
+            przycisk="Wyślij wynik"
+            dolacz={() =>
+              `Audyt CRM: ${result.score}/10. Do poprawy: ${result.problemAreas.map((x) => x.label).join(", ") || "brak"}.`
+            }
+          />
 
           <button
             type="button"
