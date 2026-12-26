@@ -6,7 +6,6 @@ import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
-import TrackedCTA from "@/components/TrackedCTA";
 import Tabs from "@/components/Tabs";
 import ProductGrid from "@/components/ProductGrid";
 import CzyDaSieSpiac from "@/components/CzyDaSieSpiac";
