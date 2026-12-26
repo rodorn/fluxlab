@@ -31,6 +31,10 @@ const PUNKTY: Punkt[] = [
     klucz: "poza-ksef",
     linki: [
       {
+        fraza: "zrobisz pliki XML do KSeF za darmo",
+        href: "/faktury-z-excela-do-ksef#narzedzie",
+      },
+      {
         fraza: "limit 10 tys. zł brutto miesięcznie",
         href: "/strefa-wiedzy/limit-10-tys-poza-ksef",
       },
@@ -43,7 +47,7 @@ const PUNKTY: Punkt[] = [
     zmiana:
       "1 stycznia 2027 znika limit 10 tys. zł brutto miesięcznie na faktury wystawiane poza KSeF. Od tego dnia każda faktura dla firmy musi przejść przez system.",
     zrobic:
-      "Jeżeli choć część faktur powstaje w Wordzie, w Excelu albo w programie bez KSeF, przenieś je do programu do faktur z wysyłką do KSeF jeszcze w 2026, kiedy pomyłka nic nie kosztuje.",
+      "Jeżeli choć część faktur powstaje w Wordzie, w Excelu albo w programie bez KSeF, przenieś je do programu do faktur z wysyłką do KSeF jeszcze w 2026, kiedy pomyłka nic nie kosztuje. Z arkusza Excela zrobisz pliki XML do KSeF za darmo.",
   },
   {
     klucz: "kasa",
@@ -56,17 +60,24 @@ const PUNKTY: Punkt[] = [
   },
   {
     klucz: "przelew",
-    linki: [{ fraza: "35-znakowy numer KSeF", href: "/numer-ksef" }],
+    linki: [
+      {
+        fraza: "gotowy tytuł przelewu z numerem KSeF",
+        href: "/strefa-wiedzy/numer-ksef-w-przelewie",
+      },
+      { fraza: "35-znakowy numer KSeF", href: "/numer-ksef" },
+    ],
     pytanie:
       "Czy numer KSeF faktury kosztowej jest pod ręką, kiedy robisz przelew?",
     zmiana:
       "Od 1 stycznia 2027 przelew za fakturę z KSeF między czynnymi podatnikami VAT ma zawierać jej 35-znakowy numer KSeF. Przy zapłacie za wiele faktur jednego kontrahenta wystarczy jeden identyfikator zbiorczy wygenerowany w KSeF. Nie dotyczy to płatności kartą, BLIK-iem ani gotówką.",
     zrobic:
-      "Sprawdź, czy numer KSeF trafia z programu księgowego do pliku przelewów albo do banku. Jeżeli przelewy robi ktoś, kto widzi tylko PDF faktury, numer będzie przepisywany ręcznie przy każdej płatności.",
+      "Sprawdź, czy numer KSeF trafia z programu księgowego do pliku przelewów albo do banku. Jeżeli przelewy robi ktoś, kto widzi tylko PDF faktury, numer będzie przepisywany ręcznie przy każdej płatności. Wtedy pomoże gotowy tytuł przelewu z numerem KSeF.",
   },
   {
     klucz: "koszty",
     linki: [
+      { fraza: "podgląd faktury KSeF", href: "/podglad-faktury-ksef" },
       {
         fraza: "uznana za otrzymaną w dniu nadania jej numeru",
         href: "/strefa-wiedzy/kiedy-odliczyc-vat-z-faktury-ksef",
@@ -80,11 +91,15 @@ const PUNKTY: Punkt[] = [
     zmiana:
       "Faktura od dostawcy jest uznana za otrzymaną w dniu nadania jej numeru w KSeF. Dostawca nie musi już wysyłać jej mailem, więc termin płatności biegnie także wtedy, gdy nikt do systemu nie zajrzał.",
     zrobic:
-      "Ustal, kto i jak często pobiera faktury zakupowe i dokąd one trafiają. Bez tego o fakturze dowiesz się dopiero z upomnienia dostawcy.",
+      "Ustal, kto i jak często pobiera faktury zakupowe i dokąd one trafiają. Bez tego o fakturze dowiesz się dopiero z upomnienia dostawcy. Pojedynczy plik XML otworzy podgląd faktury KSeF.",
   },
   {
     klucz: "offline",
     linki: [
+      {
+        fraza: "sprawdź, czy KSeF działa",
+        href: "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala",
+      },
       {
         fraza: "Gdy KSeF nie działa",
         href: "/strefa-wiedzy/faktura-gdy-ksef-nie-dziala",
@@ -94,7 +109,7 @@ const PUNKTY: Punkt[] = [
     zmiana:
       "Gdy KSeF nie działa albo nie ma internetu, fakturę wystawia się w trybie offline i wysyła do systemu później. Taka faktura przekazana klientowi poza systemem musi mieć dwa kody QR, a drugiego nie da się wygenerować bez certyfikatu KSeF typu 2, ważnego 2 lata.",
     zrobic:
-      "Wygeneruj certyfikat KSeF teraz, a nie w dniu awarii. Tokeny do logowania zostają: te sprzed 2027 roku działają do 30 listopada 2027 r. (Dz.U. 2026 poz. 1771), więc certyfikat to zapas na awarię i tryb offline.",
+      "Wygeneruj certyfikat KSeF teraz, a nie w dniu awarii. Tokeny do logowania zostają: te sprzed 2027 roku działają do 30 listopada 2027 r. (Dz.U. 2026 poz. 1771), więc certyfikat to zapas na awarię i tryb offline. W razie kłopotów sprawdź, czy KSeF działa.",
   },
   {
     klucz: "numeracja",

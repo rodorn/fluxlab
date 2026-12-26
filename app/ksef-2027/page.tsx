@@ -11,6 +11,7 @@ import WiadomoscKsefDlaKlientow from "@/components/WiadomoscKsefDlaKlientow";
 import RamkaKsefDoWstawienia from "@/components/RamkaKsefDoWstawienia";
 import CtaNadNarzedziem from "@/components/CtaNadNarzedziem";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
+import NarzedziaKsef from "@/components/NarzedziaKsef";
 
 export const metadata: Metadata = {
   title: "KSeF od 1 stycznia 2027: lista kontrolna dla firm | Fluxlab",
@@ -92,6 +93,10 @@ export default function Ksef2027Page() {
           <div className="max-w-4xl mx-auto">
             <NazwaNarzedzia href="/ksef-2027" />
             <ListaKsef2027 naglowek={false} />
+          </div>
+
+          <div className="mx-auto mt-14 max-w-3xl">
+            <NarzedziaKsef />
           </div>
 
           <div id="kontakt" className="mt-14 scroll-mt-20">

@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import NazwaNarzedzia from "@/components/NazwaNarzedzia";
+import NarzedziaKsef from "@/components/NarzedziaKsef";
 import PodgladXmlKsef from "@/components/PodgladXmlKsef";
 
 const TYTUL = "Podgląd faktury KSeF z XML: wizualizacja w PDF";
@@ -63,6 +64,10 @@ export default function Page() {
           <div className="mx-auto mt-8 max-w-3xl">
             <NazwaNarzedzia href="/podglad-faktury-ksef" dane />
             <PodgladXmlKsef />
+          </div>
+
+          <div className="mx-auto mt-14 max-w-3xl">
+            <NarzedziaKsef pomin="/podglad-faktury-ksef" />
           </div>
 
           <div className="mx-auto mt-14 max-w-3xl">
