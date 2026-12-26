@@ -4,7 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import TrackedCTA from "@/components/TrackedCTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
+import PodgladCrm from "@/components/PodgladCrm";
 import Tabs from "@/components/Tabs";
 
 export const metadata: Metadata = {
@@ -134,21 +135,29 @@ export default function AutomatyzacjaCrmLeasing() {
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
                 CRM dla firm leasingowych prowadzi wniosek od leada do wypłaty
-                prowizji: sam robi scoring BIK/KRD i wypełnia wniosek do
-                leasingodawcy. Zgodnie z RODO.
+                prowizji: uzupełnia dane po NIP, wypełnia wniosek do
+                leasingodawcy i pilnuje statusu decyzji.
               </p>
-              <TrackedCTA
-                href="#formularz"
-                location="article_automatyzacja-crm-leasing_hero"
-                label="Bezpłatna diagnoza"
-                eventName="cta_click_article_audit"
-                className="btn-primary"
-              >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
+              <p className="mb-6 font-semibold text-gray-900 dark:text-white">
+                Panel 499 zł netto miesięcznie za 3 osoby. Automatyzacja
+                wniosków od 8 000 zł.
+              </p>
+              <FormularzKrotki
+                formId="crm_leasing"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Zapytaj o CRM dla leasingu"
+                opisPlaceholder="Ilu brokerów, ile wniosków miesięcznie?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>
+
+        <div className="container-wide py-12">
+          <PodgladCrm wariant="leasing" />
+        </div>
 
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
