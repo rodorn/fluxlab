@@ -84,16 +84,6 @@ export default function Page() {
           ],
           featured: true,
         },
-        {
-          name: "Monitoring",
-          price: "39 zł/mies.",
-          kup: "google-monitoring",
-          desc: "Żeby nie wróciła niezauważona.",
-          features: [
-            "codzienne sprawdzanie trzech miejsc",
-            "wiadomość tego samego dnia, gdy coś się zmieni",
-          ],
-        },
       ]}
       faq={[
         {

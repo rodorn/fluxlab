@@ -50,7 +50,7 @@ export default function Page() {
         },
         {
           title: "Rejestr cen",
-          desc: "Codziennie zapisujemy ceny sklepu. Po 30 dniach masz niezależną historię na wypadek sporu.",
+          desc: "Chcesz mieć codzienną historię cen na wypadek sporu? Napisz w formularzu, ile masz produktów, a odpiszemy, czy i za ile to zrobimy.",
         },
       ]}
       pricing={[
@@ -73,16 +73,6 @@ export default function Page() {
             "wszystko ze skanu",
             "warianty i zestawy",
             "ponowny skan po zmianach",
-          ],
-        },
-        {
-          name: "Rejestr cen",
-          price: "99 zł/mies.",
-          kup: "ceny-rejestr",
-          desc: "Codzienny zapis cen jako dowód.",
-          features: [
-            "historia ceny każdego produktu",
-            "sygnał, gdy przecena rusza bez komunikatu",
           ],
         },
       ]}

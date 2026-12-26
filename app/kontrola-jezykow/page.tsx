@@ -76,17 +76,6 @@ export default function Page() {
           ],
           featured: true,
         },
-        {
-          name: "Monitoring",
-          price: "99 zł/mies.",
-          kup: "jezyki-monitoring",
-          desc: "Nowe podstrony wracają do polskiego same z siebie.",
-          features: [
-            "cykliczne sprawdzanie całego serwisu",
-            "sygnał, gdy pojawi się nowy polski tekst",
-            "krótkie zestawienie zmian",
-          ],
-        },
       ]}
       faq={[
         {

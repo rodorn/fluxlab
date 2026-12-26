@@ -406,10 +406,7 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Strona firmy z wizytówki Google](https://fluxlab.pl/strona-wizytowka): Strona firmy z wizytówki Google 99 zł; Utrzymanie strony z wizytówki Google 19 zł mies.
 - [Raport Google Analytics prostym językiem](https://fluxlab.pl/raport-google-analytics): Raport Google Analytics prostym językiem 29 zł mies.
 - [Raport Google Ads z alertem przepalania](https://fluxlab.pl/raport-google-ads): Raport Google Ads z alertem przepalania 49 zł mies.
-- [Monitoring wersji językowych](https://fluxlab.pl/kontrola-jezykow): Monitoring wersji językowych 99 zł mies.
-- [Skan przecen w sklepie](https://fluxlab.pl/rejestr-cen): Skan przecen w sklepie 49 zł; Rejestr cen 99 zł mies.
-- [Monitoring kart paliwowych](https://fluxlab.pl/kontrola-paliwa): Monitoring kart paliwowych 149 zł mies.
-- [Pilnowanie mapy strony](https://fluxlab.pl/mapa-strony): Pilnowanie mapy strony 99 zł mies.
+- [Skan przecen w sklepie](https://fluxlab.pl/rejestr-cen): Skan przecen w sklepie 49 zł
 - [Monitoring dostępności strony](https://fluxlab.pl/monitoring-dostepnosci): Monitoring dostępności strony 19 zł mies.
 - [Pilnowanie cen konkurencji](https://fluxlab.pl/pilnowanie-cen-konkurencji): Pilnowanie cen konkurencji 39 zł mies.
 - [Szybkość strony co miesiąc](https://fluxlab.pl/szybkosc-strony-co-miesiac): Szybkość strony co miesiąc 19 zł mies.
@@ -422,8 +419,6 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Alert wycieku haseł](https://fluxlab.pl/alert-wycieku-hasel): Alert wycieku haseł 19 zł mies.
 - [Strażnik formularza kontaktowego](https://fluxlab.pl/straznik-formularza): Strażnik formularza kontaktowego 19 zł mies.
 - [Pilnowanie ważności certyfikatu](https://fluxlab.pl/naprawa-https): Pilnowanie ważności certyfikatu 39 zł mies.
-- [Monitoring widoczności w Google](https://fluxlab.pl/widocznosc-w-google): Monitoring widoczności w Google 39 zł mies.
-- [Pilnowanie domeny](https://fluxlab.pl/wlasnosc-domeny): Pilnowanie domeny 49 zł mies.
 - [Landing na jedną kampanię](https://fluxlab.pl/landing-z-platnoscia): Landing na jedną kampanię 299 zł; Landing z płatnością 790 zł; Landing na kolejną kampanię 190 zł.
 - [Naprawa warunków wstępnych widoczności w AI](https://fluxlab.pl/widocznosc-w-ai): Naprawa warunków wstępnych widoczności w AI 890 zł.
 - [Wdrożenie pojedynczego przepływu n8n](https://fluxlab.pl/wdrozenie-n8n-cena): Wdrożenie pojedynczego przepływu n8n 790 zł; Opieka nad n8n 190 zł mies.

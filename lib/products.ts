@@ -631,7 +631,7 @@ export const PRODUCTS: Product[] = [
     bullets: [
       "lista polskich fragmentów z cytatem i adresem",
       "brakujące znaczniki wersji językowych",
-      "monitoring nowych podstron od 99 zł/mies.",
+      "pełny audyt od 99 zł",
     ],
   },
   {
@@ -663,7 +663,7 @@ export const PRODUCTS: Product[] = [
     bullets: [
       "sprawdzenie mapy i robots.txt za darmo",
       "przegląd wszystkich adresów, nie próbki",
-      "pilnowanie od 99 zł/mies.",
+      "naprawa od 240 zł",
     ],
   },
   {
@@ -695,7 +695,7 @@ export const PRODUCTS: Product[] = [
     bullets: [
       "sprawdzenie abonenta i terminu za darmo",
       "przeniesienie domeny na Twoją firmę",
-      "pilnowanie terminu od 49 zł/mies.",
+      "wskazanie operatora, u którego jest wykupiona",
     ],
   },
   {
@@ -711,7 +711,7 @@ export const PRODUCTS: Product[] = [
     bullets: [
       "sprawdzenie od ręki, za darmo",
       "wskazanie dokładnego miejsca blokady",
-      "monitoring, żeby nie wróciła, od 39 zł/mies.",
+      "naprawa i zgłoszenie do Google od 190 zł",
     ],
   },
   {
@@ -743,7 +743,7 @@ export const PRODUCTS: Product[] = [
     bullets: [
       "lista przecen bez wymaganej informacji, z linkami",
       "raport PDF do przekazania obsłudze sklepu",
-      "codzienny zapis cen jako materiał dowodowy",
+      "bez wyniku nie płacisz",
     ],
   },
   {

@@ -98,18 +98,6 @@ export default function Page() {
           ],
           featured: true,
         },
-        {
-          name: "Monitoring",
-          price: "149 zł/mies.",
-          kup: "paliwo-monitoring",
-          desc: "Chcesz wiedzieć na bieżąco, nie po roku.",
-          features: [
-            "comiesięczne przeliczenie reguł",
-            "alarm przy nowych anomaliach",
-            "śledzenie, czy blokady działają",
-            "krótkie podsumowanie miesiąca",
-          ],
-        },
       ]}
       faq={[
         {

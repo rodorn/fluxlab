@@ -5,7 +5,7 @@ import DomenaCheck from "@/components/DomenaCheck";
 export const metadata: Metadata = {
   title: "Do kogo należy domena i gdzie jest wykupiona? Test za darmo | Fluxlab",
   description:
-    "Sprawdź za darmo, do kogo należy domena, u którego operatora jest wykupiona, kiedy wygasa i jakie ma serwery DNS. Pilnowanie od 49 zł mies.",
+    "Sprawdź za darmo, do kogo należy domena, u którego operatora jest wykupiona, kiedy wygasa i jakie ma serwery DNS.",
   alternates: { canonical: "/wlasnosc-domeny" },
   openGraph: {
     title: "Do kogo należy domena i gdzie jest wykupiona? Test za darmo | Fluxlab",
@@ -76,17 +76,6 @@ export default function Page() {
             "odnawianie i blokada transferu",
           ],
           featured: true,
-        },
-        {
-          name: "Pilnowanie",
-          price: "49 zł/mies.",
-          kup: "domena-pilnowanie",
-          desc: "Dla firm z kilkoma domenami.",
-          features: [
-            "codzienne sprawdzanie abonenta",
-            "ostrzeżenie na 60 dni przed końcem",
-            "sygnał, gdy ktoś zmieni dane",
-          ],
         },
       ]}
       faq={[

@@ -74,16 +74,6 @@ export default function Page() {
           ],
           featured: true,
         },
-        {
-          name: "Pilnowanie",
-          price: "99 zł/mies.",
-          kup: "mapa-pilnowanie",
-          desc: "Dla serwisów, które rosną.",
-          features: [
-            "cykliczne sprawdzanie całej listy",
-            "sygnał, gdy adresy wypadają",
-          ],
-        },
       ]}
       faq={[
         {
