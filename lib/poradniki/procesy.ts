@@ -1013,10 +1013,10 @@ export const poradnikiProcesy: Poradnik[] = [
       { href: "/narzedzia/koszt-recznej-pracy", tytul: "Koszt ręcznej pracy" },
     ],
     cta: {
-      tytul: "Policz, ile godzin zjadają przypomnienia i zestawienia",
-      opis: "Wpisz liczbę klientów i czas na jednego, a zobaczysz miesięczny koszt pracy ręcznej w biurze.",
-      href: "/narzedzia/koszt-recznej-pracy",
-      przycisk: "Policz koszt pracy ręcznej",
+      tytul: "Chcesz to mieć w swoim biurze?",
+      opis: "Pierwszy etap, np. przypomnienia o dokumentach, od 900 zł netto w 5 dni roboczych.",
+      href: "/automatyzacja-dla-biur-rachunkowych",
+      przycisk: "Zobacz automatyzację dla biur",
     },
   },
   {

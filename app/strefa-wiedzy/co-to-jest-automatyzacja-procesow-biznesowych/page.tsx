@@ -81,8 +81,14 @@ export default function AutomatyzacjaProcesowArticle() {
 
           <h2 className={h2}>Czym jest w praktyce</h2>
           <p className={p}>
-            Dane same przechodzą między systemami, system tworzy zadanie
-            follow-up zamiast liczyć na pamięć handlowca, a raport składa się
+            Dane same przechodzą między systemami, system tworzy{" "}
+            <Link
+              href="/automatyzacja-follow-up"
+              className="text-accent hover:underline"
+            >
+              zadanie follow-up
+            </Link>{" "}
+            zamiast liczyć na pamięć handlowca, a raport składa się
             bez ręcznego łączenia arkuszy. Ludzie przestają robić nudną pracę,
             która nie daje przewagi.
           </p>

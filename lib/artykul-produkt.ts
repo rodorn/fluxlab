@@ -131,6 +131,12 @@ const LANDING: Usluga = {
   cena: "od 490 zł netto",
   strona: "/landing-page-na-zamowienie",
 };
+const BIURO: Usluga = {
+  id: "biuro",
+  nazwa: "Automatyzacja biura rachunkowego",
+  cena: "od 900 zł netto",
+  strona: "/automatyzacja-dla-biur-rachunkowych",
+};
 const ASYSTENT: Usluga = {
   id: "asystent",
   nazwa: "Asystent AI na Twojej stronie",
@@ -157,7 +163,7 @@ export const PASEK_USLUGA: Record<string, Usluga> = {
   "automatyzacja-fakturowania-w-malej-firmie": AUTOMATYZACJA,
   "jak-policzyc-roi-z-automatyzacji": AUTOMATYZACJA,
   "automatyzacja-kancelarii-prawnej": AUTOMATYZACJA,
-  "automatyzacja-biura-rachunkowego": AUTOMATYZACJA,
+  "automatyzacja-biura-rachunkowego": BIURO,
   "automatyzacja-obiegu-dokumentow": AUTOMATYZACJA,
   "automatyzacja-onboardingu-pracownika": AUTOMATYZACJA,
   "automatyzacja-gabinetu-medycznego": AUTOMATYZACJA,

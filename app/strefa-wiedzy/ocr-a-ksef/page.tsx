@@ -47,7 +47,10 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   {
     q: "Co z fakturami zagranicznych dostawców?",
     a: "Takie faktury powstają poza KSeF, więc nadal przychodzą jako PDF lub skan. To najczęstszy powód, dla którego biura rachunkowe zostawiają OCR.",
-    linki: [{ fraza: "poza KSeF", href: "/strefa-wiedzy/oznaczenia-jpk-ksef" }],
+    linki: [
+      { fraza: "poza KSeF", href: "/strefa-wiedzy/oznaczenia-jpk-ksef" },
+      { fraza: "biura rachunkowe zostawiają OCR", href: "/automatyzacja-dla-biur-rachunkowych" },
+    ],
   },
 ];
 

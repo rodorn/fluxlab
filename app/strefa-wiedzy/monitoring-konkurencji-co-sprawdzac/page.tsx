@@ -83,7 +83,7 @@ export default function Article() {
             <section>
               <h2 className="mb-4 h2-sekcji">Jak to robimy</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                <Link href="/benchmarking-konkurencji" className="text-accent hover:underline">Benchmarking konkurencji</Link> sprawdza ceny, nowe usługi, social media, szybkość stron i opinie Google firm, które wskażesz. Raport przychodzi co miesiąc za 39 zł netto, co tydzień za 49 zł netto albo codziennie za 69 zł netto, z rezygnacją w dowolnym dniu. Dane bierzemy z publicznych źródeł. Jeśli chcesz najpierw porównać samą swoją stronę, zrób <Link href="/audyt-strony" className="text-accent hover:underline">darmowy audyt strony</Link>.
+                <Link href="/benchmarking-konkurencji" className="text-accent hover:underline">Benchmarking konkurencji</Link> sprawdza ceny, nowe usługi, social media, szybkość stron i opinie Google firm, które wskażesz. Raport przychodzi co miesiąc za 39 zł netto, co tydzień za 49 zł netto albo codziennie za 69 zł netto, z rezygnacją w dowolnym dniu. Dane bierzemy z publicznych źródeł. Potrzebujesz całej listy ofert lub cen w Excelu? To <Link href="/scraping-danych" className="text-accent hover:underline">scraping danych</Link>, od 49 zł netto. Jeśli chcesz najpierw porównać samą swoją stronę, zrób <Link href="/audyt-strony" className="text-accent hover:underline">darmowy audyt strony</Link>.
               </p>
             </section>
             <section>

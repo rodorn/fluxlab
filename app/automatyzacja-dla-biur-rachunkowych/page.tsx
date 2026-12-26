@@ -96,7 +96,7 @@ const faq = [
   {
     question: "Ile kosztuje wdrożenie automatyzacji w biurze rachunkowym?",
     answer:
-      "Pojedynczy proces, np. przypomnienia albo spięcie SaldeoSmart z Optimą, to 1 do 2 tygodni pracy. Pełne wdrożenie robimy etapami w 2 do 4 miesięcy.",
+      "Pierwszy etap, np. przypomnienia o dokumentach, kosztuje od 900 zł netto i jest gotowy w 5 dni roboczych. Połączenie dwóch programów, np. SaldeoSmart z Optimą, trwa 1 do 2 tygodni, cenę podajemy przed startem. Pełne wdrożenie robimy etapami w 2 do 4 miesięcy.",
   },
 ];
 
@@ -137,7 +137,7 @@ export default function AutomatyzacjaDlaBiurRachunkowych() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Zapytaj o automatyzację biura"
+              naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
               opisPlaceholder="Program księgowy i co chcesz usprawnić"
               przycisk="Wyślij, odpiszemy z ceną"
             />
