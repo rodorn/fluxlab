@@ -87,7 +87,6 @@ export default function Ksef2027Page() {
           <div className="max-w-4xl mx-auto">
             <NazwaNarzedzia href="/ksef-2027" />
             <ListaKsef2027
-              formularz="/ksef-integracja#zamow"
               naglowek={false}
             />
           </div>

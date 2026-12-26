@@ -12,8 +12,10 @@
  * ksiegowej, czyli powod, zeby ktos te liste podal dalej.
  */
 
+import Link from "next/link";
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 
 type Punkt = {
@@ -104,11 +106,34 @@ const ADRES = "https://fluxlab.pl/ksef-2027?utm_source=lista-ksef-2027";
 
 type Odp = "tak" | "nie";
 
+/** Usługi z cennika na konkretne braki, ceny netto. Reszta punktów to praca po stronie firmy. */
+const USLUGI = [
+  {
+    braki: ["poza-ksef"],
+    nazwa: "Faktury z Excela do KSeF",
+    cena: "49 zł/mies., 14 dni za darmo",
+    opis: "Wgrywasz arkusz, wystawiamy faktury w KSeF. Najpierw sprawdź swój plik za darmo.",
+    href: "/faktury-z-excela-do-ksef#narzedzie",
+  },
+  {
+    braki: ["koszty", "przelew"],
+    nazwa: "Faktury kosztowe z KSeF na maila",
+    cena: "29 zł/mies., 14 dni za darmo",
+    opis: "Co rano nowe faktury od dostawców i zestawienie z numerami KSeF, które wpisujesz w przelewie.",
+    href: "/faktury-kosztowe-z-ksef-na-mail#przyklad-maila",
+  },
+  {
+    braki: ["odrzucenia"],
+    nazwa: "Połączenie Twojego programu z KSeF",
+    cena: "3 900 zł, wycena 0 zł",
+    opis: "Wystawianie i odbiór faktur prosto z programu, którego już używasz. Sam odbiór od 1 900 zł.",
+    href: "/ksef-integracja",
+  },
+];
+
 export default function ListaKsef2027({
-  formularz = "#zamow",
   naglowek = true,
 }: {
-  formularz?: string;
   // Na /ksef-2027 H1 i pierwszy akapit mowia to samo, a na telefonie ten
   // naglowek spychal pierwszy przycisk ponizej pierwszego ekranu.
   naglowek?: boolean;
@@ -126,6 +151,9 @@ export default function ListaKsef2027({
 
   const odpowiedziane = PUNKTY.filter((p) => odp[p.klucz]);
   const otwarte = PUNKTY.filter((p) => odp[p.klucz] === "nie");
+  const uslugi = USLUGI.filter((u) =>
+    otwarte.some((p) => u.braki.includes(p.klucz)),
+  );
   const domkniete = PUNKTY.filter((p) => odp[p.klucz] === "tak").length;
   const wszystkie = odpowiedziane.length === PUNKTY.length;
 
@@ -256,26 +284,45 @@ export default function ListaKsef2027({
                   ? "Skopiowane, wklej w maila"
                   : "Skopiuj listę do wysłania"}
               </button>
-              {otwarte.some((p) =>
-                ["przelew", "koszty", "odrzucenia"].includes(p.klucz),
-              ) && (
-                <p className="mt-4 text-sm text-gray-700 dark:text-gray-300">
-                  Punkty o przelewach, fakturach kosztowych i stanie faktur to
-                  miejsca, gdzie dane przechodzą między programami, i tam
-                  integracja oszczędza najwięcej ręcznej pracy. Jeżeli chcesz,
-                  napisz przez{" "}
-                  <a
-                    href={formularz}
-                    className="font-medium text-accent underline underline-offset-2"
-                  >
-                    {formularz.startsWith("#")
-                      ? "formularz niżej"
-                      : "formularz"}
-                  </a>
-                  , w czym dziś wystawiasz faktury, a odpiszemy, co da się
-                  spiąć.
-                </p>
+              {uslugi.length > 0 && (
+                <div className="mt-6">
+                  <p className="font-semibold text-gray-900 dark:text-white">
+                    Te braki zamkniemy za Ciebie
+                  </p>
+                  <ul className="mt-3 grid gap-3">
+                    {uslugi.map((u) => (
+                      <li key={u.href}>
+                        <Link
+                          href={u.href}
+                          onClick={() => zglosZdarzenie("klik_po_wyniku")}
+                          className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-accent dark:border-gray-700 dark:bg-gray-900"
+                        >
+                          <span className="font-semibold text-gray-900 dark:text-white">
+                            {u.nazwa}
+                          </span>
+                          <span className="font-semibold text-accent">
+                            {u.cena} →
+                          </span>
+                          <span className="basis-full text-sm text-gray-600 dark:text-gray-400">
+                            {u.opis}
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               )}
+              <FormularzKrotki
+                formId="lista_ksef_2027"
+                zawsze
+                bezTelefonu
+                naglowek="Wyślij wynik, podpowiemy, co zrobić przed 1 stycznia"
+                opisPlaceholder="W czym dziś wystawiasz faktury?"
+                przycisk="Wyślij wynik, odpowiedź za 0 zł"
+                dolacz={() =>
+                  `Lista KSeF 2027, braki: ${otwarte.map((p) => p.pytanie).join(" ")}`
+                }
+              />
             </>
           )}
         </div>
