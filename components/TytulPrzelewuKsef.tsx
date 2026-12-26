@@ -48,7 +48,11 @@ export default function TytulPrzelewuKsef() {
   const [vat, setVat] = useState("");
   const [nip, setNip] = useState("");
 
-  const n = numer.toUpperCase().replace(/\s/g, "");
+  const wpis = numer.toUpperCase();
+  // Wklejony cały opis faktury albo maila: bierzemy z niego sam numer.
+  const n =
+    /\d{10}-(?:\d{8}|IZ\d{6})-[0-9A-F]{12}-[0-9A-F]{2}/.exec(wpis)?.[0] ??
+    wpis.replace(/\s/g, "");
   const zbiorczy = ZBIORCZY.test(n);
   const czesci = NUMER.exec(n);
   const literowka = czesci && crc8(n.slice(0, 32)) !== czesci[4];
