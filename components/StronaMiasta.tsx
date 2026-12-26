@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import StronaOferty, { type Oferta } from "@/components/StronaOferty";
 import PodgladWGoogle from "@/components/PodgladWGoogle";
-import { MIASTA } from "@/lib/miasta";
+import { MIASTA, MIASTA_W_INDEKSIE } from "@/lib/miasta";
 
 const dane = (slug: string) => {
   const m = MIASTA.find((x) => x.slug === slug)!;
@@ -12,20 +12,6 @@ const dane = (slug: string) => {
   const opis = `Strony internetowe dla firm ${w}: projekt pod telefon, teksty pod frazy z Twojej dzielnicy, formularz. Do 5 podstron w 2 dni za 1 050 zł netto.`;
   return { m, w, href, tytul, opis };
 };
-
-export const MIASTA_W_INDEKSIE = new Set([
-  "krakow",
-  "wroclaw",
-  "lodz",
-  "poznan",
-  "gdansk",
-  "szczecin",
-  "bydgoszcz",
-  "lublin",
-  "bialystok",
-  "katowice",
-  "gdynia",
-]);
 
 export function metaMiasta(slug: string): Metadata {
   const { m, href, tytul, opis } = dane(slug);
@@ -127,6 +113,7 @@ export default function StronaMiasta({ slug }: { slug: string }) {
         <p className="text-sm text-gray-600 dark:text-gray-400">
           Strony dla firm z innych miast:{" "}
           {[["warszawa", "Warszawa"], ...MIASTA.map((x) => [x.slug, x.nazwa])]
+            .filter(([x]) => MIASTA_W_INDEKSIE.has(x))
             .filter(([s]) => s !== m.slug)
             .map(([s, n], i) => (
               <span key={s}>

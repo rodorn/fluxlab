@@ -1183,3 +1183,18 @@ export const MIASTA: Miasto[] = [
     zdarzenie: "gniezno_podglad",
   },
 ];
+
+export const MIASTA_W_INDEKSIE = new Set([
+  "warszawa",
+  "krakow",
+  "wroclaw",
+  "lodz",
+  "poznan",
+  "gdansk",
+  "szczecin",
+  "bydgoszcz",
+  "lublin",
+  "bialystok",
+  "katowice",
+  "gdynia",
+]);

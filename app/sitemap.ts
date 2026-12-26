@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import datyStron from "@/lib/daty-stron.json";
 import { wszystkieStrony } from "@/lib/sekcje";
 import { getAllCategorySlugs } from "@/lib/categories";
-import { MIASTA_W_INDEKSIE } from "@/components/StronaMiasta";
+import { MIASTA_W_INDEKSIE } from "@/lib/miasta";
 
 // Data ostatniej zmiany pochodzi z historii gita danej strony, a nie z momentu
 // budowania, zeby wyszukiwarka odrozniala strony faktycznie zmienione od calej
@@ -1827,7 +1827,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((p) => !NOINDEX.has(p.href) && !p.href.includes("["))
     .filter((p) => {
       const m = p.href.match(/^\/projektowanie-stron-internetowych-(.+)$/);
-      return !m || m[1] === "warszawa" || MIASTA_W_INDEKSIE.has(m[1]);
+      return !m || MIASTA_W_INDEKSIE.has(m[1]);
     })
     .map((p) => ({
       url: `${baseUrl}${p.href}`,

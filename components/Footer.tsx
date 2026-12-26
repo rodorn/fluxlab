@@ -5,7 +5,7 @@ import { categories } from "@/lib/categories";
 import ZnakFl from "./ZnakFl";
 import KolumnaStopki from "./KolumnaStopki";
 import { PRODUCTS } from "@/lib/products";
-import { MIASTA } from "@/lib/miasta";
+import { MIASTA, MIASTA_W_INDEKSIE } from "@/lib/miasta";
 import KopiujMail from "./KopiujMail";
 import StatusOnline from "./StatusOnline";
 import Kolofon from "./Kolofon";
@@ -90,6 +90,8 @@ const USLUGI_W_STOPCE = [
   "/automatyzacja-crm-leasing",
   "/asystent-ai-na-stronie",
   "/wdrozenie-n8n-cena",
+  "/automatyzacja-raportowania",
+  "/automatyzacja-follow-up",
 ];
 const NARZEDZIA_W_STOPCE = [
   "/numer-ksef",
@@ -191,7 +193,7 @@ export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
             className="mt-8 flex flex-wrap justify-center gap-x-3 gap-y-1.5 text-center text-sm text-gray-600 dark:text-gray-400"
           >
             <span>Projektowanie stron:</span>
-            {[{ slug: "warszawa", nazwa: "Warszawa" }, ...MIASTA].map((m) => (
+            {[{ slug: "warszawa", nazwa: "Warszawa" }, ...MIASTA].filter((m) => MIASTA_W_INDEKSIE.has(m.slug)).map((m) => (
               <Link
                 key={m.slug}
                 href={`/projektowanie-stron-internetowych-${m.slug}`}
