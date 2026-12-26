@@ -100,58 +100,74 @@ const lookupPubliczny: Lookup = (host, opcje, cb) => {
   });
 };
 
-/** Zamiennik fetch: bez IPv6, IP sprawdzane w chwili łączenia. */
-export function fetchPrzypiety(
-  url: URL,
-  init: { signal: AbortSignal; headers: Record<string, string> },
-): Promise<Response> {
+const agentHttp = new http.Agent({ keepAlive: true });
+const agentHttps = new https.Agent({ keepAlive: true });
+
+/** Zamiennik fetch bez podążania za przekierowaniami: bez IPv6, IP sprawdzane w chwili łączenia. */
+export function fetchPrzypiety(url: URL, init: RequestInit = {}): Promise<Response> {
   const host = url.hostname.replace(/^\[|\]$/g, "");
   if (net.isIPv6(host) || (net.isIPv4(host) && ipPrywatne(host))) {
     return Promise.reject(new BladAdresu("Ten adres jest niedostępny."));
   }
-  return new Promise((ok, zle) => {
-    const req = (url.protocol === "https:" ? https : http).request(
-      url,
-      {
-        lookup: lookupPubliczny,
-        signal: init.signal,
-        agent: false,
-        headers: { ...init.headers, "Accept-Encoding": "gzip, br, deflate" },
-      },
-      (res) => {
-        const kod = res.headers["content-encoding"];
-        const rozpakuj =
-          kod === "gzip" || kod === "deflate"
-            ? zlib.createUnzip()
-            : kod === "br"
-              ? zlib.createBrotliDecompress()
-              : null;
-        if (rozpakuj) {
-          res.on("error", (e) => rozpakuj.destroy(e));
-          res.pipe(rozpakuj);
-          rozpakuj.on("close", () => res.destroy());
-        }
-        const naglowki = new Headers();
-        for (const k of ["content-type", "location"] as const) {
-          const v = res.headers[k];
-          if (v) naglowki.set(k, v);
-        }
-        const status = res.statusCode ?? 502;
-        const bezTresci = status === 204 || status === 205 || status === 304;
-        if (bezTresci) res.resume();
-        ok(
-          new Response(
-            bezTresci
-              ? null
-              : (Readable.toWeb(rozpakuj ?? res) as ReadableStream<Uint8Array>),
-            { status, headers: naglowki },
-          ),
-        );
-      },
-    );
-    req.on("error", zle);
-    req.end();
-  });
+  const metoda = (init.method ?? "GET").toUpperCase();
+  const naglowki = new Headers(init.headers);
+  if (!naglowki.has("accept")) naglowki.set("accept", "*/*");
+  if (!naglowki.has("accept-encoding")) naglowki.set("accept-encoding", "gzip, br, deflate");
+
+  const wyslij = (ponowienie: boolean): Promise<Response> =>
+    new Promise((ok, zle) => {
+      const tls = url.protocol === "https:";
+      const req = (tls ? https : http).request(
+        url,
+        {
+          method: metoda,
+          lookup: lookupPubliczny,
+          agent: tls ? agentHttps : agentHttp,
+          signal: init.signal ?? undefined,
+          headers: Object.fromEntries(naglowki),
+        },
+        (res) => {
+          const status = res.statusCode ?? 502;
+          const odp = new Headers();
+          for (let i = 0; i < res.rawHeaders.length; i += 2) {
+            try {
+              odp.append(res.rawHeaders[i], res.rawHeaders[i + 1]);
+            } catch {}
+          }
+          const bezTresci = metoda === "HEAD" || [204, 205, 304].includes(status);
+          let tresc: Readable = res;
+          if (bezTresci) {
+            res.resume();
+          } else {
+            const kod = (res.headers["content-encoding"] ?? "").trim().toLowerCase();
+            const rozpakuj =
+              kod === "gzip" || kod === "x-gzip" || kod === "deflate"
+                ? zlib.createUnzip({ finishFlush: zlib.constants.Z_SYNC_FLUSH })
+                : kod === "br"
+                  ? zlib.createBrotliDecompress()
+                  : null;
+            if (rozpakuj) {
+              res.on("error", (e) => rozpakuj.destroy(e));
+              rozpakuj.on("close", () => res.destroy());
+              tresc = res.pipe(rozpakuj);
+            }
+          }
+          const wynik = new Response(
+            bezTresci ? null : (Readable.toWeb(tresc) as ReadableStream<Uint8Array>),
+            { status, headers: odp },
+          );
+          Object.defineProperty(wynik, "url", { value: url.href });
+          ok(wynik);
+        },
+      );
+      req.on("error", (e: NodeJS.ErrnoException) => {
+        // Serwer zamknął połączenie z puli, zanim doszło zapytanie.
+        if (req.reusedSocket && e.code === "ECONNRESET" && !ponowienie) wyslij(true).then(ok, zle);
+        else zle(e);
+      });
+      req.end(typeof init.body === "string" ? init.body : undefined);
+    });
+  return wyslij(false);
 }
 
 /** Pobiera HTML (max 1 MB, 8 s, przekierowania sprawdzane ręcznie). */
@@ -232,10 +248,10 @@ export async function fetchPubliczny(
   init: RequestInit = {},
 ): Promise<Response> {
   let url = await sprawdzAdres(adres.toString());
-  if (init.redirect && init.redirect !== "follow") return fetch(url, init);
+  if (init.redirect && init.redirect !== "follow") return fetchPrzypiety(url, init);
   let metoda = init.method ?? "GET";
   for (let i = 0; i <= 10; i++) {
-    const res = await fetch(url, { ...init, method: metoda, redirect: "manual" });
+    const res = await fetchPrzypiety(url, { ...init, method: metoda });
     const cel = res.headers.get("location");
     if (![301, 302, 303, 307, 308].includes(res.status) || !cel) return res;
     await res.body?.cancel();

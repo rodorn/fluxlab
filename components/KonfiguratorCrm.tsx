@@ -281,12 +281,13 @@ export default function KonfiguratorCrm() {
           </div>
 
           <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
-            Dziś 1,23&nbsp;zł brutto za wdrożenie, po 14 dniach{" "}
+            Dziś płacisz 0&nbsp;zł. Po 14 dniach{" "}
             <span className="font-semibold tabular-nums text-gray-900 dark:text-white">
               {brutto.toLocaleString("pl-PL", { minimumFractionDigits: 2 })}
               &nbsp;zł brutto
             </span>{" "}
-            miesięcznie.
+            miesięcznie, a przy pierwszej fakturze jednorazowo 1,23&nbsp;zł
+            brutto za wdrożenie.
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <button
