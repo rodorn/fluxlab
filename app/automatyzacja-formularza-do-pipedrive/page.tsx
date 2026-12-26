@@ -224,19 +224,19 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
               <table className="w-full text-left">
                 <thead className="bg-gray-50 dark:bg-gray-900/50 text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">
                   <tr>
-                    <th className="px-6 py-4 font-semibold">Zakres</th>
-                    <th className="px-6 py-4 font-semibold">Co dostajesz</th>
-                    <th className="px-6 py-4 font-semibold">Cena</th>
+                    <th className="px-3 sm:px-6 py-4 font-semibold">Zakres</th>
+                    <th className="px-3 sm:px-6 py-4 font-semibold">Co dostajesz</th>
+                    <th className="px-3 sm:px-6 py-4 font-semibold">Cena</th>
                   </tr>
                 </thead>
                 <tbody className="text-sm text-gray-700 dark:text-gray-300 divide-y divide-gray-100 dark:divide-gray-700">
                   {pricing.map((r) => (
                     <tr key={r.zakres}>
-                      <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
+                      <td className="px-3 sm:px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
                         {r.zakres}
                       </td>
-                      <td className="px-6 py-5 align-top">{r.opis}</td>
-                      <td className="px-6 py-5 align-top font-semibold text-accent">
+                      <td className="px-3 sm:px-6 py-5 align-top">{r.opis}</td>
+                      <td className="px-3 sm:px-6 py-5 align-top font-semibold text-accent">
                         {r.cena}
                       </td>
                     </tr>

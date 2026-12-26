@@ -319,8 +319,10 @@ export default function RaportowanieZPipedrive() {
                         ))}
                       </ul>
                       <p className="mt-6 text-gray-700 dark:text-gray-300 leading-relaxed">
-                        Po wdrożeniu mierzymy efekt przez 2 do 3 tygodni. Źródła
-                        leadów i prognoza idą w drugim etapie.
+                        Po wdrożeniu mierzymy efekt przez 2 do 3 tygodni. Sam
+                        raport to 790 do 1 500 zł netto, a dashboard, walidację pól,
+                        alerty, źródła leadów i prognozę wyceniamy po bezpłatnej
+                        diagnozie.
                       </p>
                     </div>
                   </div>
@@ -341,49 +343,49 @@ export default function RaportowanieZPipedrive() {
                         <table className="w-full text-left">
                           <thead className="bg-gray-50 dark:bg-gray-900/50 text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">
                             <tr>
-                              <th className="px-6 py-4 font-semibold">
+                              <th className="px-3 sm:px-6 py-4 font-semibold">
                                 Zakres
                               </th>
-                              <th className="px-6 py-4 font-semibold">
+                              <th className="px-3 sm:px-6 py-4 font-semibold">
                                 Co dostajesz
                               </th>
-                              <th className="px-6 py-4 font-semibold">
+                              <th className="px-3 sm:px-6 py-4 font-semibold">
                                 Cena
                               </th>
                             </tr>
                           </thead>
                           <tbody className="text-sm text-gray-700 dark:text-gray-300 divide-y divide-gray-100 dark:divide-gray-700">
                             <tr>
-                              <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
+                              <td className="px-3 sm:px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
                                 Raport z jednego źródła
                               </td>
-                              <td className="px-6 py-5 align-top">
+                              <td className="px-3 sm:px-6 py-5 align-top">
                                 Dane z Pipedrive układają się w raport i wysyłają same o stałej porze.
                               </td>
-                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                              <td className="px-3 sm:px-6 py-5 align-top font-semibold text-accent">
                                 790 do 1 500 zł netto
                               </td>
                             </tr>
                             <tr>
-                              <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
+                              <td className="px-3 sm:px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
                                 Pełne raportowanie
                               </td>
-                              <td className="px-6 py-5 align-top">
+                              <td className="px-3 sm:px-6 py-5 align-top">
                                 Raport oraz dashboard, walidacja pól, źródła leadów, czas reakcji, wyniki handlowców, prognoza i alerty.
                               </td>
-                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                              <td className="px-3 sm:px-6 py-5 align-top font-semibold text-accent">
                                 wycena po bezpłatnej diagnozie
                               </td>
                             </tr>
                             <tr>
-                              <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
+                              <td className="px-3 sm:px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
                                 Wieloźródłowe BI
                               </td>
-                              <td className="px-6 py-5 align-top">
+                              <td className="px-3 sm:px-6 py-5 align-top">
                                 Powyższe oraz marketing, księgowość, call center
                                 i dashboardy w Looker, Metabase lub Power BI.
                               </td>
-                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                              <td className="px-3 sm:px-6 py-5 align-top font-semibold text-accent">
                                 wycena po bezpłatnej diagnozie
                               </td>
                             </tr>
