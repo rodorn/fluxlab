@@ -5,7 +5,7 @@ const MAX_BAJTOW = 1_000_000;
 const TIMEOUT_MS = 8_000;
 const MAX_PRZEKIEROWAN = 3;
 
-function ipPrywatne(ip: string): boolean {
+export function ipPrywatne(ip: string): boolean {
   if (ip.startsWith("::ffff:")) return ipPrywatne(ip.slice(7));
   if (net.isIPv4(ip)) {
     const [a, b] = ip.split(".").map(Number);
@@ -75,6 +75,10 @@ export async function sprawdzAdres(surowy: string): Promise<URL> {
 /** Pobiera HTML (max 1 MB, 8 s, przekierowania sprawdzane ręcznie). */
 export async function pobierzStrone(
   surowy: string,
+  zadanie: (
+    url: URL,
+    init: { redirect: "manual"; signal: AbortSignal; headers: Record<string, string> },
+  ) => Promise<Response> = fetch,
 ): Promise<{ url: URL; html: string }> {
   const koniec = Date.now() + TIMEOUT_MS;
   let url = await sprawdzAdres(surowy);
@@ -83,7 +87,7 @@ export async function pobierzStrone(
     if (zostalo <= 0) throw new BladAdresu("Strona odpowiada zbyt wolno.");
     let res: Response;
     try {
-      res = await fetch(url, {
+      res = await zadanie(url, {
         redirect: "manual",
         signal: AbortSignal.timeout(zostalo),
         headers: {

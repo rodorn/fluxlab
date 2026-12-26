@@ -1,5 +1,9 @@
 import { NextResponse } from "next/server";
-import { pytaniaDoStrony, wiedzaZeStrony } from "@/lib/asystent-demo";
+import {
+  limitDobowy,
+  pytaniaDoStrony,
+  wiedzaZeStrony,
+} from "@/lib/asystent-demo";
 import { BladAdresu } from "@/lib/bezpieczny-fetch";
 import { czystaHistoria, odpowiedzCzatu } from "@/lib/leady/czat";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
@@ -10,16 +14,7 @@ export const maxDuration = 60;
 const limitStart = utworzLimit();
 const limitPytan = utworzLimit();
 
-// Wyłączone do czasu dodania dziennego limitu kosztu (PAW_wags 26.12).
-const WYLACZONE = true;
-
 export async function POST(req: Request) {
-  if (WYLACZONE) {
-    return NextResponse.json(
-      { error: "Demo jest chwilowo wyłączone. Napisz do nas, przygotujemy próbkę dla Twojej strony." },
-      { status: 503 },
-    );
-  }
   if (!originDozwolony(req.headers.get("origin"))) {
     return NextResponse.json(
       { error: "Niedozwolone źródło żądania." },
@@ -39,14 +34,28 @@ export async function POST(req: Request) {
     );
   }
   try {
+    const h = pytanie ? czystaHistoria(wej.historia) : null;
+    if (pytanie && !h)
+      return NextResponse.json(
+        { error: "Nieprawidłowe dane." },
+        { status: 400 },
+      );
+    const ip =
+      req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "nieznany";
+    const limit = await limitDobowy(ip, pytanie ? 1 : 2);
+    if (limit) {
+      return NextResponse.json(
+        {
+          error:
+            limit === "osoba"
+              ? "To już dzienny limit pytań w demo. Napisz do nas, pokażemy więcej."
+              : "Demo wyczerpało dzisiejszy limit. Napisz do nas, przygotujemy próbkę dla Twojej strony.",
+        },
+        { status: 429 },
+      );
+    }
     const { host, sciezki, wiedza } = await wiedzaZeStrony(adres);
-    if (pytanie) {
-      const h = czystaHistoria(wej.historia);
-      if (!h)
-        return NextResponse.json(
-          { error: "Nieprawidłowe dane." },
-          { status: 400 },
-        );
+    if (h) {
       return NextResponse.json({
         odpowiedz: await odpowiedzCzatu(host, wiedza, h),
       });
