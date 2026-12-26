@@ -257,6 +257,18 @@ export default function Footer({ bezCta = false }: { bezCta?: boolean }) {
               <span aria-hidden="true" className="hidden sm:inline">
                 ·
               </span>
+              <Link
+                href="/en/n8n-automation"
+                prefetch={false}
+                hrefLang="en"
+                lang="en"
+                className="hover:text-accent transition-colors"
+              >
+                English
+              </Link>
+              <span aria-hidden="true" className="hidden sm:inline">
+                ·
+              </span>
               <KopiujMail
                 adres="pawel@fluxlab.pl"
                 className="hover:text-accent transition-colors"

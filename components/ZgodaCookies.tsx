@@ -73,7 +73,7 @@ export default function ZgodaCookies() {
     setWidoczne(false);
   };
 
-  if (sciezka?.startsWith("/embed/")) return null;
+  if (sciezka?.startsWith("/embed/") || sciezka?.startsWith("/en/")) return null;
 
   return (
     <div

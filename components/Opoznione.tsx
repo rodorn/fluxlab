@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useState, type ComponentType } from "react";
+import { usePathname } from "next/navigation";
 
 /** Nakładki, bez których pierwszy ekran działa: ładują się przy pierwszym
  *  geście użytkownika (ruch, klawisz, dotyk) albo po 6 s, nie razem z pierwszym malowaniem. */
 export default function Opoznione() {
+  const sciezka = usePathname();
   const [gotowe, ustawGotowe] = useState(false);
   const [Nakladki, ustawNakladki] = useState<ComponentType | null>(null);
 
@@ -50,6 +52,8 @@ export default function Opoznione() {
     return posprzataj;
   }, []);
 
+  // Czat i głos są po polsku, na stronie angielskiej tylko formularz.
+  if (sciezka?.startsWith("/en/")) return null;
   return Nakladki ? <Nakladki /> : null;
 }
 

@@ -98,6 +98,7 @@ function faviconZKropka(href: string): Promise<string> {
 
 export default function TytulKarty() {
   useEffect(() => {
+    if (location.pathname.startsWith("/en/")) return;
     let zapamietany: string | null = null;
     let linkIkony: HTMLLinkElement | null = null;
     let staryHref: string | null = null;

@@ -37,6 +37,7 @@ Bezpłatna wycena: formularz https://fluxlab.pl/kontakt, e-mail pawel@fluxlab.pl
 - [Automatyzacja dla agencji marketingowych](https://fluxlab.pl/automatyzacja-dla-agencji-marketingowych): raporty z Google Ads, Meta Ads i GA4, onboarding klienta, rozliczanie retainerów.
 - [CRM dla firm leasingowych](https://fluxlab.pl/automatyzacja-crm-leasing): CRM na zamówienie: lead, wniosek, decyzja i prowizja w jednym miejscu, cena po bezpłatnej diagnozie.
 - [Automatyzacja Pipedrive](https://fluxlab.pl/automatyzacja-pipedrive) i [Salesforce](https://fluxlab.pl/automatyzacja-salesforce): API, webhooki, synchronizacja danych i raporty.
+- [n8n automation services, in English](https://fluxlab.pl/en/n8n-automation): n8n workflows and API integrations from 790 PLN net, quote by email.
 - [n8n](https://fluxlab.pl/n8n), [n8n dla CRM](https://fluxlab.pl/n8n-dla-crm), [Make czy n8n do CRM](https://fluxlab.pl/make-vs-n8n-crm), [Zapier czy Make](https://fluxlab.pl/zapier-make): kiedy które narzędzie i jak je wdrażamy.
 - [Automatyzacja z AI](https://fluxlab.pl/automatyzacja-ai): klasyfikacja zgłoszeń, streszczenia i analiza treści wpięte w CRM. Pierwszy krok od 900 zł netto.
 - [Asystent AI na stronę firmy](https://fluxlab.pl/asystent-ai-na-stronie): odpowiada klientom z cennika i regulaminu, wdrożenie od 790 zł netto; próba na własnej stronie bez rejestracji.

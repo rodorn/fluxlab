@@ -31,6 +31,11 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: "/n8n",
+    languages: {
+      pl: "/n8n",
+      en: "/en/n8n-automation",
+      "x-default": "/en/n8n-automation",
+    },
   },
 };
 
@@ -82,6 +87,16 @@ export default function N8nPage() {
               opisPlaceholder="Jakie systemy połączyć?"
               przycisk="Wyślij, bezpłatna wycena"
             />
+            <p className="mt-3 text-sm">
+              <Link
+                href="/en/n8n-automation"
+                hrefLang="en"
+                lang="en"
+                className="text-accent underline underline-offset-2"
+              >
+                English
+              </Link>
+            </p>
           </div>
         </section>
 
@@ -216,10 +231,10 @@ export default function N8nPage() {
             "Wybór aut do zakupu z tysięcy ogłoszeń",
             "Wniosek leasingowy wypełniany z CRM",
           ]}
-          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Narzędzie dobieramy do zadania: raz jest to n8n, raz własny kod."
+          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Oba przykłady to własny kod, nie n8n. Przykładowe przepływy n8n są na GitHubie."
           pod={
             <>
-              Kod przykładowego przepływu z oceną leadów:{" "}
+              Przykładowe przepływy n8n, ocena leadów i pilnowanie cen:{" "}
               <a
                 href="https://github.com/rodorn/fluxlab-n8n-lead-workflow"
                 target="_blank"

@@ -837,6 +837,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/en/n8n-automation`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/n8n`,
       changeFrequency: "monthly" as const,
       priority: 0.8,

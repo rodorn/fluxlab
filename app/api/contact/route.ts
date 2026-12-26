@@ -77,6 +77,16 @@ async function wyslijPrzezSmtp(
   await transport.sendMail({ from: SMTP_FROM, to, subject, text, html });
 }
 
+const POTWIERDZENIE_EN = `Hello,
+
+thank you, we have your request. We will reply to this email with scope, price and timeline. We answer every day between 11:00 and 24:00 Warsaw time.
+
+If you want to add anything, simply reply to this message.
+
+Paweł Iwanek
+FluxLab, https://fluxlab.pl/en/n8n-automation
+`;
+
 const POLECENIE = "polecenie_crm_posrednik";
 
 const FROM_PAWEL =
@@ -396,7 +406,19 @@ export async function POST(req: Request) {
     // nie uda (np. nadawca z piaskownicy Resend moze pisac tylko do wlasciciela
     // konta), leci alert do Pawla, zeby odpisal recznie. Bez tego lead wyglada
     // dla klienta jak wrzucony w prozne.
-    const htmlPotwierdzenia = potwierdzenieHtml(
+    const en = body.jezyk === "en";
+    const tematPotwierdzenia = en
+      ? "We received your request, FluxLab"
+      : "Dostaliśmy zgłoszenie, Fluxlab";
+    const tekstPotwierdzenia = en
+      ? POTWIERDZENIE_EN
+      : potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true);
+    const htmlPotwierdzenia = en
+      ? POTWIERDZENIE_EN.trim()
+          .split("\n\n")
+          .map((a) => `<p>${a.replace(/\n/g, "<br>")}</p>`)
+          .join("")
+      : potwierdzenieHtml(
       contactPref,
       termin,
       telefon,
@@ -408,8 +430,8 @@ export async function POST(req: Request) {
       const { error: replyError } = await resendKlient().emails.send({
         from: FROM_PAWEL,
         to: email,
-        subject: "Dostaliśmy zgłoszenie, Fluxlab",
-        text: potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
+        subject: tematPotwierdzenia,
+        text: tekstPotwierdzenia,
         html: htmlPotwierdzenia,
       });
 
@@ -424,8 +446,8 @@ export async function POST(req: Request) {
       try {
         await wyslijPrzezSmtp(
           email,
-          "Dostaliśmy zgłoszenie, Fluxlab",
-          potwierdzenie(contactPref, termin, telefon, polecenie, body.krotki === true),
+          tematPotwierdzenia,
+          tekstPotwierdzenia,
           htmlPotwierdzenia,
         );
         return true;

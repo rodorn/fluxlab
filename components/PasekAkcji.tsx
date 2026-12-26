@@ -5,6 +5,7 @@ import { useSciezka } from "@/lib/use-sciezka";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 const BEZ_PASKA = [
+  "/en",
   "/kontakt",
   "/dziekuje",
   "/panel",

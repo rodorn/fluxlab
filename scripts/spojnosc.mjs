@@ -338,6 +338,7 @@ for (const f of sourceFiles) {
 // stoi za strona. /cv jest osobnym dokumentem, nie czescia oferty.
 const BEZ_RAMY = new Set([
   "app/cv/page.tsx",
+  "app/en/n8n-automation/page.tsx",
   "app/wycena/page.tsx",
   "app/demo/nu-nrg/page.tsx",
   "app/demo/project-d/page.tsx",

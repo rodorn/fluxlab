@@ -223,7 +223,7 @@ export default function ZapierMake() {
             "Oferty firmy na stronie partnera, leady z etykietą źródła",
             "Wybór aut do zakupu z tysięcy ogłoszeń",
           ]}
-          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Narzędzie dobieramy do zadania: raz Zapier albo Make, raz własny kod."
+          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Oba przykłady to własny kod, nie Zapier ani Make."
         />
         <CTA naglowek="Sprawdź, które narzędzie lepiej obsłuży Twój proces" />
       </main>
