@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import { PrzykladKontroli } from "@/components/PrzykladyMailiKsef";
 
 export const metadata: Metadata = {
   title: "Kontrola faktur kosztowych, 39 zł/mies. | Fluxlab",
@@ -24,6 +25,7 @@ export default function Page() {
       lead="Podmieniony numer rachunku na fakturze to jedno z częstszych wyłudzeń, a zapłata na rachunek spoza białej listy odbiera prawo do kosztu podatkowego przy przelewie powyżej 15 tys. zł. Podajesz NIP i token KSeF, a my sprawdzamy rachunek z każdej nowej faktury kosztowej w Białej Liście MF i piszemy od razu, gdy coś się nie zgadza."
       ctaLabel="Włącz kontrolę faktur"
       ctaNote="39 zł netto miesięcznie, rezygnacja w dowolnym dniu"
+      podNaglowkiem={<PrzykladKontroli />}
       powiazane={[
         {
           przed: "Chcesz same faktury na skrzynkę? Zobacz",

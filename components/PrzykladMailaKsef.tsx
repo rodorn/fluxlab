@@ -7,10 +7,10 @@ import { zglosZdarzenie } from "@/lib/zdarzenie";
  *  (fluxlab-produkty/ksef/ksef-worker/paczka.py). */
 const FAKTURY = [
   {
-    ksef: "5260250274-20270107-A1B2C3D4E5F6-B8",
+    ksef: "2222222222-20270107-A1B2C3D4E5F6-B8",
     numer: "FV/118/01/2027",
     data: "2027-01-07",
-    nip: "5260250274",
+    nip: "2222222222",
     firma: "Hurtownia Przykładowa Sp. z o.o.",
     netto: "1840,00",
     vat: "423,20",
@@ -27,10 +27,10 @@ const FAKTURY = [
     brutto: "384,38",
   },
   {
-    ksef: "5260250274-20270108-77AA10C2D3E4-6E",
+    ksef: "2222222222-20270108-77AA10C2D3E4-6E",
     numer: "FV/121/01/2027",
     data: "2027-01-08",
-    nip: "5260250274",
+    nip: "2222222222",
     firma: "Hurtownia Przykładowa Sp. z o.o.",
     netto: "96,00",
     vat: "22,08",

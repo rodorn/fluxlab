@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import { PrzykladNaleznosci } from "@/components/PrzykladyMailiKsef";
 
 export const metadata: Metadata = {
   title: "Należności i przeterminowane faktury, 29 zł | Fluxlab",
@@ -24,6 +25,7 @@ export default function Page() {
       lead="Podajesz NIP i token KSeF, a my co poniedziałek rano wysyłamy zestawienie faktur sprzedażowych z ostatnich 90 dni: ile wystawiłeś w tygodniu, ile jest niezapłacone i które faktury są po terminie, od najstarszej. Pełna lista idzie w załączniku CSV, do otwarcia w Excelu."
       ctaLabel="Włącz zestawienie należności"
       ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
+      podNaglowkiem={<PrzykladNaleznosci />}
       powiazane={[
         {
           przed: "Zależy Ci na kontroli kosztów? Zobacz",

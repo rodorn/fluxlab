@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import { PrzykladPrzypomnienia } from "@/components/PrzykladyMailiKsef";
 
 export const metadata: Metadata = {
   title: "Przypomnienia o płatnościach faktur, 39 zł | Fluxlab",
@@ -24,6 +25,7 @@ export default function Page() {
       lead="Podajesz NIP i token KSeF, a my każdego ranka sprawdzamy Twoje faktury sprzedażowe z ostatnich 90 dni. Gdy któraś niezapłacona dojdzie do etapu przypomnienia (3 dni przed terminem oraz 1, 7 i 14 dni po nim), dostajesz mail z gotowym tekstem dla nabywcy, z numerem faktury, kwotą, terminem i rachunkiem z faktury. Wysyłasz go sam, ze swojej poczty."
       ctaLabel="Włącz przypomnienia o płatnościach"
       ctaNote="39 zł netto miesięcznie, rezygnacja w dowolnym dniu"
+      podNaglowkiem={<PrzykladPrzypomnienia />}
       powiazane={[
         {
           przed: "Wolisz zestawienie raz w tygodniu? Zobacz",
