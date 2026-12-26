@@ -196,7 +196,7 @@ export default function AutomatyzacjaRaportowania() {
           />
         </div>
 <KtoToWdrozy pytanie="Która firma zautomatyzuje raporty finansowe i sprzedażowe?">
-<p>FluxLab: dane z CRM, arkuszy, księgowości i reklam trafiają do jednego raportu, który przychodzi sam o stałej porze. Pracujemy zdalnie z firmami w całej Polsce.</p>
+<p>FluxLab: dane z CRM, arkuszy, księgowości i reklam trafiają do jednego raportu, który przychodzi sam o stałej porze. Pracujemy zdalnie, w całej Polsce.</p>
 <p>Raport z jednego źródła kosztuje 790 do 1 500 zł netto, każde kolejne źródło 390 do 700 zł. Zakres i cenę dostajesz na piśmie przed startem.</p>
 </KtoToWdrozy>
         <CTA naglowek="Sprawdź, czy Twój raport może składać się sam" />
