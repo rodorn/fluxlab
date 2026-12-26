@@ -762,7 +762,10 @@ async function zmierzKursor(
 /** naZywo: człowiek patrzy na pasek, więc testy w przeglądarce mają krótszy limit i wynik może wyjść bez nich. */
 export async function zmierz(
   domenaWejscie: string,
-  { naZywo = false }: { naZywo?: boolean } = {},
+  {
+    naZywo = false,
+    bezPrzegladarki = false,
+  }: { naZywo?: boolean; bezPrzegladarki?: boolean } = {},
 ): Promise<Pomiar> {
   const poczatek = Date.now();
   const domena = czystaDomena(domenaWejscie);
@@ -973,15 +976,16 @@ export async function zmierz(
     czasy[krok] = Date.now() - od;
     return w;
   };
-  // Dwie przeglądarki naraz dzielą jeden procesor i obie nie zdążają. Na żywo idą po kolei, razem najwyżej 30 s.
+  // Dwie przeglądarki naraz dzielą jeden procesor i obie nie zdążają. Na żywo idą po kolei: Lighthouse do 30 s, kontrast tylko gdy starczy czasu do 20. sekundy.
   const startTestow = Date.now();
-  const lighthousePraca = zmierzLighthouse(
-    adresKoncowy,
-    naZywo ? 30_000 : undefined,
-  );
-  const kontrastPo = naZywo
+  const lighthousePraca = bezPrzegladarki
+    ? Promise.resolve(null)
+    : zmierzLighthouse(adresKoncowy, naZywo ? 30_000 : undefined);
+  const kontrastPo = bezPrzegladarki
+    ? Promise.resolve(null)
+    : naZywo
     ? lighthousePraca.then(() => {
-        const zostalo = 30_000 - (Date.now() - startTestow);
+        const zostalo = 20_000 - (Date.now() - startTestow);
         return zostalo > 4_000 ? zmierzKontrast(adresKoncowy, zostalo) : null;
       })
     : zmierzKontrast(adresKoncowy);

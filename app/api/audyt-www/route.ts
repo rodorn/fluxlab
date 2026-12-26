@@ -20,7 +20,7 @@ export const maxDuration = 120;
  * tylko hamulec na przypadkowe zapętlenie i na kogoś, kto wkleiłby ten adres
  * do pętli. Pełny limit wymagałby wspólnej pamięci, a ta jeszcze tu nie stoi.
  */
-const LIMIT_NA_GODZINE = 12;
+const LIMIT_NA_GODZINE = 24;
 const licznik = new Map<string, { ile: number; od: number }>();
 
 function przekroczonyLimit(ip: string): boolean {
@@ -43,13 +43,13 @@ export async function POST(request: Request) {
       { status: 429 },
     );
   }
-  const odmowa = await limitAI(request, "audyt-www");
-  if (odmowa) return odmowa;
-
   let domena = "";
+  // Szybki przebieg bez przeglądarki idzie równolegle z pełnym, więc nie zużywa dobowego limitu drugi raz.
+  let szybko = false;
   try {
     const body = await request.json();
     domena = czystaDomena(body?.domena);
+    szybko = body?.szybko === true;
   } catch {
     return NextResponse.json({ error: "Nieprawidłowe zapytanie." }, { status: 400 });
   }
@@ -60,7 +60,15 @@ export async function POST(request: Request) {
     );
   }
 
-  const pomiar = await zmierz(domena, { naZywo: true });
+  if (!szybko) {
+    const odmowa = await limitAI(request, "audyt-www");
+    if (odmowa) return odmowa;
+  }
+
+  const pomiar = await zmierz(domena, {
+    naZywo: true,
+    bezPrzegladarki: szybko,
+  });
   const ustalenia = ocenStrone(pomiar);
   const wycena = wycenNaprawe(ustalenia);
   const punkty = punktacja(ustalenia);

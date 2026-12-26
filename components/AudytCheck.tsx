@@ -594,6 +594,9 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
   const [mailBlad, setMailBlad] = useState("");
 
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
+  const przebieg = useRef(0);
+  // Wynik już jest na ekranie, a test szybkości w przeglądarce jeszcze trwa.
+  const [dopelniany, setDopelniany] = useState(false);
   useEffect(
     () => () => {
       if (timer.current) clearInterval(timer.current);
@@ -643,6 +646,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
     setStan("ladowanie");
     setBlad("");
     setWynik(null);
+    setDopelniany(false);
     setZapisany(null);
     setMailStan("idle");
     setEtap(0);
@@ -656,6 +660,32 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
       const i = START_ETAPU.findLastIndex((st) => sek >= st);
       setEtap(Math.max(0, Math.min(i, ETAPY.length - 1)));
     }, 200);
+    const nr = ++przebieg.current;
+    let pokazany = false;
+    const zglosWynik = (punkty: number) =>
+      zglosZdarzenie(
+        `audyt_wynik_${punkty >= 75 ? "dobry" : punkty >= 45 ? "sredni" : "slaby"}`,
+      );
+    // Bez testów w przeglądarce wynik jest po kilku sekundach; pełny podmienia go, gdy się skończy.
+    if (!sklep)
+      void fetch("/api/audyt-www", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ domena: cel, szybko: true }),
+      })
+        .then(async (r) => (r.ok ? ((await r.json()) as Wynik) : null))
+        .then((d) => {
+          if (!d?.osiagalna || d.zablokowany || nr !== przebieg.current) return;
+          if (!timer.current) return;
+          clearInterval(timer.current);
+          timer.current = null;
+          pokazany = true;
+          setWynik(d);
+          setDopelniany(true);
+          setStan("gotowe");
+          zglosWynik(d.punkty ?? 0);
+        })
+        .catch(() => {});
     try {
       const res = await aiFetch(sklep ? "/api/audyt-sklepu" : "/api/audyt-www", {
         method: "POST",
@@ -663,8 +693,12 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
         body: JSON.stringify({ domena: cel }),
       });
       const dane = await res.json();
+      if (nr !== przebieg.current) return;
       if (timer.current) clearInterval(timer.current);
+      timer.current = null;
+      setDopelniany(false);
       if (!res.ok) {
+        if (pokazany) return;
         setBlad(dane?.error || "Nie udało się zbadać tego adresu.");
         setStan("blad");
         return;
@@ -685,11 +719,13 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
           JSON.stringify({ kiedy: new Date().toISOString(), dane }),
         );
       } catch {}
-      zglosZdarzenie(
-        `audyt_wynik_${dane.punkty >= 75 ? "dobry" : dane.punkty >= 45 ? "sredni" : "slaby"}`,
-      );
+      if (!pokazany) zglosWynik(dane.punkty);
     } catch {
+      if (nr !== przebieg.current) return;
       if (timer.current) clearInterval(timer.current);
+      timer.current = null;
+      setDopelniany(false);
+      if (pokazany) return;
       setBlad("Brak połączenia. Spróbuj ponownie za chwilę.");
       setStan("blad");
     }
@@ -861,6 +897,18 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
               podpis={`Wynik audytu sklepu ${wynik.domena}`}
               kategorie={punktyKategorii(wynik.ustalenia)}
             />
+          )}
+          {dopelniany && (
+            <p
+              role="status"
+              className="flex items-center justify-center gap-2 text-sm text-gray-600 dark:text-gray-300"
+            >
+              <span
+                aria-hidden="true"
+                className="h-2 w-2 animate-pulse rounded-full bg-accent"
+              />
+              Mierzymy jeszcze szybkość w przeglądarce, wynik dopełni się sam.
+            </p>
           )}
           {/* Nagłówek wyniku */}
           <div className="flex flex-col items-center gap-6 rounded-2xl border border-gray-200 bg-gray-50/60 p-6 dark:border-gray-800 dark:bg-gray-900/40 sm:flex-row sm:items-start">
