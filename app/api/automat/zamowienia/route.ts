@@ -82,7 +82,15 @@ export async function GET(req: Request) {
     return NextResponse.json({ subskrypcje: wynik });
   }
 
-  const prefiks = u.searchParams.get("prefiks") ?? "";
+  // Zamiast prefiksu: dokładna lista produktów i własny znacznik przyjęcia (karty dla usług robionych ręcznie).
+  const ids = new Set(
+    (u.searchParams.get("ids") ?? "")
+      .split(",")
+      .map((x) => x.trim())
+      .filter(Boolean),
+  );
+  const prefiks =
+    u.searchParams.get(ids.size ? "znacznik" : "prefiks") ?? "";
   if (prefiks.length < 3)
     return NextResponse.json(
       { error: "podaj prefiks, np. domeny-" },
@@ -105,7 +113,12 @@ export async function GET(req: Request) {
     if (po) q.set("starting_after", po);
     const lista = await stripe(`checkout/sessions?${q}`);
     for (const s of lista.data) {
-      if (!produkty(s.metadata).some((p) => p.startsWith(prefiks))) continue;
+      if (
+        !produkty(s.metadata).some((p) =>
+          ids.size ? ids.has(p) : p.startsWith(prefiks),
+        )
+      )
+        continue;
       if (s.payment_status === "unpaid") continue;
       if ((s.metadata?.zrodlo === "test") !== test) continue;
       if (!wszystkie && s.metadata?.[klucz]) continue;
