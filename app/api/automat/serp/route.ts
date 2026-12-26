@@ -16,43 +16,43 @@ const tekst = (h: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** Wyniki organiczne ze strony wyników Google: nagłówek h3, a adres z <cite> pod nim (href to przekierowanie /goto). */
-export function wyniki(html: string): Wynik[] {
-  const out: Wynik[] = [];
-  const widziane = new Set<string>();
-  const h3 = [...html.matchAll(/<h3\b[^>]*class="[^"]*LC20lb[^"]*"[^>]*>([\s\S]{0,400}?)<\/h3>/g)];
-  for (let i = 0; i < h3.length; i++) {
-    const od = h3[i].index! + h3[i][0].length;
-    const po = html.slice(od, h3[i + 1]?.index ?? od + 8000).slice(0, 8000);
-    const c = /<cite\b[^>]*>(?:<[^>]+>|\s)*(https?:\/\/[^<\s]+)/.exec(po);
-    if (!c) continue;
-    let url = c[1].replace(/&amp;/g, "&");
-    let host = "";
-    try {
-      host = new URL(url).hostname;
-    } catch {
-      continue;
+type Organiczny = { displayedUrlText?: string; name?: string };
+
+/** Jedna strona wyników (10 pozycji) z ekstrakcji serp. google.com, bo google.pl od grudnia 2026 daje Zyte blokadę 520. */
+async function strona(q: string, start: number, klucz: string): Promise<Organiczny[]> {
+  let ostatni = "";
+  for (let proba = 0; proba < 2; proba++) {
+    const odp = await fetch("https://api.zyte.com/v1/extract", {
+      method: "POST",
+      signal: AbortSignal.timeout(50_000),
+      headers: {
+        authorization: `Basic ${Buffer.from(`${klucz}:`).toString("base64")}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        url: `https://www.google.com/search?q=${q}&hl=pl&gl=pl&pws=0&start=${start}`,
+        serp: true,
+        geolocation: "PL",
+      }),
+    }).catch(() => null);
+    if (odp?.ok) {
+      const d = (await odp.json()) as { serp?: { organicResults?: Organiczny[] } };
+      return d.serp?.organicResults ?? [];
     }
-    if (/(^|\.)google\.[a-z.]+$/.test(host) || widziane.has(host + url)) continue;
-    widziane.add(host + url);
-    out.push({ pozycja: out.length + 1, url, tytul: tekst(h3[i][1]).slice(0, 160) });
+    ostatni = `zyte ${odp?.status ?? "brak odpowiedzi"}`;
   }
-  return out;
+  throw new Error(ostatni);
 }
 
-async function pobierz(url: string, klucz: string) {
-  const odp = await fetch("https://api.zyte.com/v1/extract", {
-    method: "POST",
-    signal: AbortSignal.timeout(50_000),
-    headers: {
-      authorization: `Basic ${Buffer.from(`${klucz}:`).toString("base64")}`,
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({ url, httpResponseBody: true, geolocation: "PL" }),
-  });
-  if (!odp.ok) throw new Error(`zyte ${odp.status}`);
-  const d = (await odp.json()) as { httpResponseBody?: string };
-  return Buffer.from(d.httpResponseBody ?? "", "base64").toString("utf8");
+export function zSerp(lista: Organiczny[]): Wynik[] {
+  const out: Wynik[] = [];
+  for (const x of lista) {
+    const adres = (x.displayedUrlText ?? "").split("›")[0].trim().replace(/\s.*$/, "");
+    if (!adres.includes(".")) continue;
+    const url = /^https?:/.test(adres) ? adres : `https://${adres}`;
+    out.push({ pozycja: out.length + 1, url, tytul: tekst(x.name ?? "").slice(0, 160) });
+  }
+  return out;
 }
 
 async function serper(fraza: string, klucz: string): Promise<Wynik[]> {
@@ -88,19 +88,12 @@ export async function POST(req: Request) {
     if (!klucz) return NextResponse.json({ error: "za mało wyników" }, { status: 502 });
   }
   const q = encodeURIComponent(fraza);
-  const adresy = [
-    `https://www.google.pl/search?q=${q}&hl=pl&gl=pl&num=20&pws=0`,
-    `https://www.google.pl/search?q=${q}&hl=pl&gl=pl`,
-  ];
-  let ostatni = "";
-  for (const url of adresy) {
-    try {
-      const w = wyniki(await pobierz(url, klucz!));
-      if (w.length >= 3) return NextResponse.json({ fraza, wyniki: w.slice(0, 20) });
-      ostatni = `za mało wyników (${w.length})`;
-    } catch (e) {
-      ostatni = e instanceof Error ? e.message : "błąd";
-    }
+  try {
+    const [pierwsza, druga] = await Promise.all([strona(q, 0, klucz!), strona(q, 10, klucz!)]);
+    const w = zSerp([...pierwsza, ...druga]);
+    if (w.length >= 3) return NextResponse.json({ fraza, wyniki: w.slice(0, 20) });
+    return NextResponse.json({ error: `za mało wyników (${w.length})` }, { status: 502 });
+  } catch (e) {
+    return NextResponse.json({ error: e instanceof Error ? e.message : "błąd" }, { status: 502 });
   }
-  return NextResponse.json({ error: ostatni }, { status: 502 });
 }
