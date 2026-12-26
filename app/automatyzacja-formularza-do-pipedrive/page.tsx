@@ -160,7 +160,7 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o formularz w Pipedrive"
+                naglowek="Samo wpięcie formularza w CRM: 299 zł netto"
                 opisPlaceholder="Adres strony z formularzem"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

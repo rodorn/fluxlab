@@ -93,7 +93,7 @@ export default function ZapierMake() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Zapytaj o wdrożenie Zapiera albo Make"
+              naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
               opisPlaceholder="Co ma się dziać samo?"
               przycisk="Wyślij, odpiszemy z ceną"
             />

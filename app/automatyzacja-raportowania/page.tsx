@@ -88,7 +88,7 @@ export default function AutomatyzacjaRaportowania() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Zapytaj o automatyczny raport"
+              naglowek="Bezpłatna wycena, raport od 790 zł netto"
               opisPlaceholder="Skąd dane i jak często raport?"
               przycisk="Wyślij, odpiszemy z ceną"
             />

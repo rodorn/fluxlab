@@ -87,7 +87,7 @@ export default function AutomatyzacjaAI() {
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Zapytaj o automatyzację AI"
+              naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
               opisPlaceholder="Co dziś robicie ręcznie?"
               przycisk="Wyślij, odpiszemy z ceną"
             />

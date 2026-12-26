@@ -139,7 +139,7 @@ export default function N8nDlaCrm() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o n8n do Twojego CRM"
+                naglowek="Bezpłatna wycena, przepływ n8n od 790 zł netto"
                 opisPlaceholder="Jaki CRM i co ma się dziać samo?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

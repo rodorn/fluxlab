@@ -94,7 +94,7 @@ export default function AutomatyzacjaSalesforce() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o Salesforce"
+                naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
                 opisPlaceholder="Z czym połączyć Salesforce?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

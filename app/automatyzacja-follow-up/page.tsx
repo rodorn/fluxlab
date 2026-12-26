@@ -169,7 +169,7 @@ export default function AutomatyzacjaFollowUp() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o automatyczne follow-upy"
+                naglowek="Bezpłatna wycena, sekwencja od 1 800 zł netto"
                 opisPlaceholder="Jaki CRM i ile ofert miesięcznie?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

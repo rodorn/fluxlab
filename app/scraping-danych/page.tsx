@@ -109,7 +109,7 @@ export default function ScrapingDanychPage() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o wyciągnięcie danych"
+                naglowek="Bezpłatna wycena, zbiór danych od 49 zł netto"
                 opisPlaceholder="Skąd i jakie dane?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

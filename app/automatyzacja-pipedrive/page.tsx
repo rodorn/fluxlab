@@ -75,7 +75,7 @@ export default function AutomatyzacjaPipedrive() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o automatyzację Pipedrive"
+                naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
                 opisPlaceholder="Co handlowcy klikają ręcznie?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />

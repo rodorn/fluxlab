@@ -174,7 +174,7 @@ export default function MakeVsN8nCrm() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o wdrożenie n8n albo Make"
+                naglowek="Bezpłatna wycena, wdrożenie n8n od 790 zł netto"
                 opisPlaceholder="Co ma się dziać samo?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />
