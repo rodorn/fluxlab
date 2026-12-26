@@ -324,7 +324,7 @@ export const poradnikiProcesy: Poradnik[] = [
     opis:
       "Z czego składa się koszt automatyzacji procesu: analiza, budowa, testy, abonament i utrzymanie. Przykład rachunku na 3 scenariuszach i okres zwrotu.",
     lead:
-      "Koszt automatyzacji jednego procesu to zwykle jednorazowe wdrożenie plus miesięczny abonament narzędzia i godziny utrzymania. Prosty scenariusz kosztuje kilka tysięcy złotych, złożony kilkanaście, a o rozstrzygnięciu decyduje liczba systemów, które trzeba połączyć, i liczba wyjątków.",
+      "Jeden krok procesu, na przykład sprzedażowego, automatyzujemy od 900 zł netto. Cały proces z kilkoma systemami to zwykle kilka do kilkunastu tysięcy złotych plus miesięczny abonament narzędzia. O cenie decydują liczba systemów do połączenia i liczba wyjątków.",
     klaster: "procesy",
     ilustracja: "przeplyw",
     opublikowano: "2026-12-05",

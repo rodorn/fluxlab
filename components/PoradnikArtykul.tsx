@@ -134,8 +134,8 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
           </div>
         </section>
 
-        <div className="mx-auto mt-10 max-w-5xl px-6 pb-20 lg:grid lg:grid-cols-[13rem_1fr] lg:gap-12 lg:px-8">
-          <nav aria-label="Spis treści" className="mb-8 lg:mb-0 print:hidden">
+        <div className="mx-auto mt-10 grid max-w-5xl grid-cols-1 px-6 pb-20 lg:grid-cols-[13rem_1fr] lg:grid-rows-[auto_1fr] lg:gap-x-12 lg:px-8">
+          <nav aria-label="Spis treści" className="order-2 mb-8 lg:order-none lg:row-span-2 lg:mb-0 print:hidden">
             <div className="lg:sticky lg:top-24">
               <p className="section-label mb-3">Spis treści</p>
               <ol className="space-y-1.5 border-l border-gray-200 text-sm dark:border-gray-800">
@@ -150,8 +150,11 @@ export default function PoradnikArtykul({ p }: { p: Poradnik }) {
             </div>
           </nav>
 
-          <article className="max-w-[44rem]">
+          <div className="order-1 mb-8 max-w-[44rem] empty:hidden lg:order-none lg:col-start-2">
             {oferta && <RamkaOferty {...oferta} />}
+          </div>
+
+          <article className="order-3 min-w-0 max-w-[44rem] lg:order-none lg:col-start-2">
             {p.sekcje.map((s) => (
               <RevealOnScroll key={s.h} as="section" className="mt-12 first:mt-0">
                 <h2 id={id(s.h)} className="scroll-mt-24 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">

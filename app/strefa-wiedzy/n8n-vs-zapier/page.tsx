@@ -74,9 +74,9 @@ export default function N8nVsZapierArticle() {
               n8n vs Zapier, kiedy warto iść w self-hosting
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Zapier jest szybki i wygodny, ale płacisz za każdy krok. n8n na
-              własnym serwerze wymaga więcej pracy, za to daje kontrolę i niższe
-              koszty przy dużym wolumenie. Pokazujemy, kiedy to się opłaca.
+              n8n kosztuje 0 zł na własnym serwerze (płacisz ok. 25 zł
+              miesięcznie za VPS) albo od 20 EUR miesięcznie w chmurze n8n.
+              Zapier liczy każdy krok, więc przy dużym ruchu wychodzi drożej.
             </p>
           </div>
         </section>
