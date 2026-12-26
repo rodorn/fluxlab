@@ -29,7 +29,11 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
     if (wariant !== "pasek") return;
     const f = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      setWidoczny(max > 0 && window.scrollY / max > 0.25);
+      const formularz = [...document.querySelectorAll("main form")].some((e) => {
+        const r = e.getBoundingClientRect();
+        return r.height > 0 && r.top < window.innerHeight && r.bottom > 0;
+      });
+      setWidoczny(max > 0 && window.scrollY / max > 0.25 && !formularz);
     };
     f();
     window.addEventListener("scroll", f, { passive: true });
