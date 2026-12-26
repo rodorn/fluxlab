@@ -4651,6 +4651,22 @@ export default function KreatorStrony({
             ? "Zmień branżę albo kolor, podgląd przebuduje się od razu."
             : "Podgląd zmienia się z każdą literą."}
       </p>
+      {!demo && (
+        <div className="scena-wjazd order-2 mx-auto mt-2 text-center">
+          <button
+            type="button"
+            onClick={() => {
+              raz("kreator_cta_gora");
+              const pole = document.getElementById("kreator-kontakt");
+              pole?.scrollIntoView({ behavior: "smooth", block: "center" });
+              window.setTimeout(() => pole?.focus({ preventScroll: true }), 600);
+            }}
+            className="btn-primary"
+          >
+            {landing ? "Chcę tę stronę, od 490 zł" : "Chcę tę stronę za 1 050 zł"}
+          </button>
+        </div>
+      )}
 
       <div className="relative order-3 mx-auto mt-3 w-full max-w-4xl">
         <div
