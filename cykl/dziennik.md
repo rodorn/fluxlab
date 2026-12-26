@@ -16239,3 +16239,11 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Dowód:** `sesja napisz FL_meta` doręczono 18:43; commit 25de41b4, title „Odliczenie VAT z faktury KSeF: od kiedy? | Fluxlab” (50 zn.) widoczny na produkcji, 200; IndexNow 16 adresów (Naver 200, 2 z 3 punktów). GSC: czy-firma-ma-adres-do-e-doreczen poz. 6,8 bez zmian od 24.12 (kliknięcia 19→11 to okno 28 dni), e-doreczenia-w-firmie 7,7→7,6.
 **Dla Pawła:**
 **Zostało otwarte:** Z13 od 19:40, Z14 od 20:40, Z15 od 21:40 (adres faktura-korygujaca-ksef błędny, użyć blad-w-fakturze-ksef), Z16-Z18 w nocy; lokalny build nadal pada (node_modules), jakosc.mjs nie uruchomiony.
+
+## 2026-12-26 20:50
+**Kanał:** KSeF jako magnes / widoczność w wyszukiwarce (plan Z13, Z14).
+**Co zrobione:** Z13 cztery linki z huba /ksef-2027 do poradników z pozycją ≤10 i 0 kliknięć (małej firmie, faktura wewnętrzna, oznaczenia JPK, numeracja); Z14 zgłoszenie zmian: IndexNow 7 adresów.
+**Ruch:** bez nowego odczytu, miara z planu: 38 sesji ludzi w 24 h.
+**Dowód:** commit 77d02b3f, Vercel READY, linki widoczne w HTML /ksef-2027; GSC „limit dnia", Bing limit 100/dobę wyczerpany, Naver 200.
+**Dla Pawła:**
+**Zostało otwarte:** Z15 od 21:40, Z16 od 23:40, Z17 od 03:40, Z18 od 05:40; lokalny build nadal pada (node_modules), jakosc.mjs nie uruchomiony; spojnosc.mjs zgłasza wartości spoza skali w UkladOnePage i WizytowkaPodglad (nie z tego cyklu).
