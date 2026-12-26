@@ -95,7 +95,7 @@ export default function ZawFaKsefArticle() {
             <section>
               <h2 className="mb-4 h2-sekcji">Księgowa, biuro i program</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Kolejne osoby, także z pełnymi uprawnieniami, dodaje ta pierwsza,
+                Kolejne <Link href="/strefa-wiedzy/uprawnienia-ksef" className="text-accent hover:underline">uprawnienia w KSeF</Link>, także pełne, nadaje ta pierwsza,
                 elektronicznie w KSeF, bez nowych zgłoszeń w urzędzie.{" "}
                 <Link href="/ksef-integracja" className="text-accent hover:underline">
                   Program księgowy

@@ -1998,6 +1998,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Faktura RR w KSeF nie jest obowiązkowa: od 1.04.2026 możesz ją tam wystawić, a gdy rolnik wskaże Cię w KSeF, wystawiasz tam wszystkie, aż cofnie wskazanie."
   },
   {
+    "url": "/strefa-wiedzy/uprawnienia-ksef",
+    "tytul": "Uprawnienia i pełnomocnictwa w KSeF",
+    "opis": "JDG ma dostęp do KSeF od razu, firma bez pieczęci kwalifikowanej składa ZAW-FA. Jak nadać uprawnienia pracownikowi i biuru rachunkowemu w 3 krokach."
+  },
+  {
     "url": "/strefa-wiedzy/zaw-fa-ksef",
     "tytul": "ZAW-FA w spółce: kogo wskazać i co, gdy odejdzie",
     "opis": "Spółka bez pieczęci kwalifikowanej wskazuje w ZAW-FA jedną osobę do KSeF. Ona nadaje uprawnienia innym. Gdy odejdzie, składasz nowe ZAW-FA z następcą."

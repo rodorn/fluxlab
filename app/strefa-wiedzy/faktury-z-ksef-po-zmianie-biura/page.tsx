@@ -91,7 +91,7 @@ export default function FakturyZKsefPoZmianieBiuraArticle() {
                   Osoba uprawniona
                 </Link>{" "}
                 nadaje biuru w Aplikacji Podatnika KSeF, po
-                NIP, uprawnienie do przeglądania faktur, tak jak nabywcy przy{" "}
+                NIP, <Link href="/strefa-wiedzy/uprawnienia-ksef" className="text-accent hover:underline">uprawnienie</Link> do przeglądania faktur, tak jak nabywcy przy{" "}
                 <Link
                   href="/strefa-wiedzy/samofakturowanie-ksef"
                   className="text-accent hover:underline"

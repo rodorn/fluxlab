@@ -516,6 +516,7 @@ export const SEKCJE: Sekcja[] = [
           s("/strefa-wiedzy/ksef-jdg-zwolniona-z-vat", "KSeF w JDG zwolnionej z VAT"),
           s("/strefa-wiedzy/zalacznik-do-faktury-ksef", "Załącznik do faktury w KSeF"),
           s("/strefa-wiedzy/zaw-fa-ksef", "ZAW-FA w spółce"),
+          s("/strefa-wiedzy/uprawnienia-ksef", "Uprawnienia w KSeF"),
           s("/strefa-wiedzy/gutschrift-ksef", "Gutschrift a KSeF"),
           s("/strefa-wiedzy/faktura-do-paragonu-ksef", "Faktura do paragonu a KSeF"),
           s("/strefa-wiedzy/oznaczenie-fp-faktura-do-paragonu-ksef", "Oznaczenie FP w KSeF"),

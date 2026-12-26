@@ -31,6 +31,7 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
   "program-do-faktur-przed-ksef-2027": KSEF_WYSTAW,
   "zalacznik-do-faktury-ksef": KSEF_WYSTAW,
   "zaw-fa-ksef": KSEF_WYSTAW,
+  "uprawnienia-ksef": KSEF_WYSTAW,
   "limit-10-tys-poza-ksef": KSEF_WYSTAW,
   "ksef-2027-w-malej-firmie": KSEF_WYSTAW,
   "ksef-jdg-zwolniona-z-vat": KSEF_WYSTAW,

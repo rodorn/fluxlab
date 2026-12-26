@@ -357,6 +357,12 @@ export const categories: Category[] = [
           "Dobrowolnie od 1 kwietnia 2026; obowiązek, gdy rolnik wskaże nabywcę.",
       },
       {
+        href: "/strefa-wiedzy/uprawnienia-ksef",
+        title: "Uprawnienia w KSeF",
+        description:
+          "Jak nadać dostęp pracownikowi i biuru rachunkowemu w 3 krokach.",
+      },
+      {
         href: "/strefa-wiedzy/zaw-fa-ksef",
         title: "ZAW-FA w spółce",
         description:

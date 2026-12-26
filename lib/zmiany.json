@@ -1,162 +1,162 @@
 [
   {
-    "data": "2026-12-23T20:44:02+01:00",
-    "opis": "Kafle z liczbami w hero prowadzą do formularza"
+    "data": "2026-12-26T14:45:20+01:00",
+    "opis": "Kalkulatory ZUS i form opodatkowania: linki do poradników o Małym ZUS Plus i ryczałcie"
   },
   {
-    "data": "2026-12-23T17:51:47+01:00",
-    "opis": "Tło kursora: szerokie kafelki też omijane przez kropki; pomijane tylko panele szerokie i wysokie"
+    "data": "2026-12-26T14:41:12+01:00",
+    "opis": "Faktury kosztowe z KSeF: przykład porannego maila z załącznikiem; usługi KSeF: dane podaje się po zamówieniu, nie po opłaceniu"
   },
   {
-    "data": "2026-12-23T08:45:21+01:00",
-    "opis": "Forma na ty na stronach branżowych i w poradniku o MVP"
+    "data": "2026-12-26T14:35:05+01:00",
+    "opis": "Sprawdzanie arkusza KSeF: reguły jak w poprawionym automacie"
   },
   {
-    "data": "2026-12-23T07:02:23+01:00",
-    "opis": "Poradnik o mapowaniu procesu: krótszy początek"
+    "data": "2026-12-26T14:27:53+01:00",
+    "opis": "Poradniki KSeF: pasek prowadzi do darmowego sprawdzenia arkusza"
   },
   {
-    "data": "2026-12-23T06:59:22+01:00",
-    "opis": "Słownik: Gutschrift i Oznaczenie FP z linkami w obie strony"
+    "data": "2026-12-26T14:25:02+01:00",
+    "opis": "Faktury z Excela do KSeF: darmowe sprawdzenie arkusza w przeglądarce, wzór do pobrania przed zakupem, dostęp od razu po zamówieniu"
   },
   {
-    "data": "2026-12-23T06:54:01+01:00",
-    "opis": "Linki wewnętrzne do 3 zeskanowanych, niezindeksowanych stron"
+    "data": "2026-12-26T14:15:12+01:00",
+    "opis": "Formularz: zapasowa droga przez SMTP ustawiona"
   },
   {
-    "data": "2026-12-23T04:44:26+01:00",
-    "opis": "Forma na ty tam, gdzie mówimy do klienta"
+    "data": "2026-12-26T14:11:15+01:00",
+    "opis": "Formularz: powiadomienie o zgłoszeniu ma zapasową drogę przez SMTP, potwierdzenie dla klienta od niej nie zależy"
   },
   {
-    "data": "2026-12-23T02:45:09+01:00",
-    "opis": "KSeF: kary od 2028 jako obowiązujące prawo, bez zapisów o projekcie"
+    "data": "2026-12-26T14:07:18+01:00",
+    "opis": "Strony usług: precyzyjniejsze zdanie o pracy zdalnej"
   },
   {
-    "data": "2026-12-22T22:14:41+01:00",
-    "opis": "WordPress 2027: film v3 i poprawiony rachunek kodu z asystentem AI"
+    "data": "2026-12-26T13:56:10+01:00",
+    "opis": "Strona EN: link pomijania nawigacji po angielsku"
   },
   {
-    "data": "2026-12-22T20:52:51+01:00",
-    "opis": "Polityka prywatności: logowanie Google/Facebook w formularzach i usuwanie danych"
+    "data": "2026-12-26T13:53:03+01:00",
+    "opis": "Strona po angielsku o automatyzacji n8n: formularz na e-mail, potwierdzenie po angielsku, hreflang; n8n i Zapier: przykłady opisane jako własny kod"
   },
   {
-    "data": "2026-12-22T20:47:35+01:00",
-    "opis": "Filtr formularza: odjeb/podjeb i spierdal/wypierdal"
+    "data": "2026-12-26T13:09:24+01:00",
+    "opis": "Formularz: potwierdzenie od razu po zapisie, maile w tle; błąd maila nie pokazuje porażki; pomiar prób wysłania"
   },
   {
-    "data": "2026-12-22T20:44:56+01:00",
-    "opis": "Filtr formularza: adresy typu mojebiuro.pl nie są już brane za wulgaryzm"
+    "data": "2026-12-26T12:49:25+01:00",
+    "opis": "Wizytówka Google: nagłówek formularza zgodny z wynikiem kontroli"
   },
   {
-    "data": "2026-12-22T20:36:51+01:00",
-    "opis": "Formularz leadów: filtr wulgaryzmów i spamu z bramą logowania Google, zapis IP i User-Agent, blokada IP w panelu"
+    "data": "2026-12-26T12:46:36+01:00",
+    "opis": "Klik w telefon na komputerze pokazuje numer zamiast martwego linku; kontrola wizytówki bez fałszywej uwagi o zdjęciach"
   },
   {
-    "data": "2026-12-22T13:22:41+01:00",
-    "opis": "Kreator strony i wyszukiwarka NIP: autocomplete off i data-bwignore, Bitwarden otwierał podpowiedź w polu nazwy firmy"
+    "data": "2026-12-26T12:43:40+01:00",
+    "opis": "Automatyzacja vs zatrudnienie: tabela porównania kosztów nad pierwszą sekcją"
   },
   {
-    "data": "2026-12-22T06:47:12+01:00",
-    "opis": "Title i description: Allegro API i e-Doręczenia dla firm"
+    "data": "2026-12-26T12:42:47+01:00",
+    "opis": "Wizytówka Google, marża sklepu i etat czy B2B: formularz z wynikiem narzędzia"
   },
   {
-    "data": "2026-12-22T04:47:40+01:00",
-    "opis": "Artykuły: spacje przed linkami, które JSX sklejał ze słowem obok"
+    "data": "2026-12-26T12:30:27+01:00",
+    "opis": "Koszt ręcznej pracy: formularz pod polami, żeby na telefonie nie zasłaniał danych"
   },
   {
-    "data": "2026-12-22T04:44:18+01:00",
-    "opis": "Audyt kurierski: wstęp jako bezpośrednia odpowiedź, jak sprawdzić dopłatę paliwową"
+    "data": "2026-12-26T12:26:57+01:00",
+    "opis": "Narzędzia koszt ręcznej pracy, koszt zamówienia i porównywarka ofert: formularz po wyniku; e-mail przed telefonem w sprawdzaniu NIP i e-Doręczeń"
   },
   {
-    "data": "2026-12-22T00:57:12+01:00",
-    "opis": "Własność domeny: w pakiecie sprawdzenia operator, hosting strony, poczta i SSL"
+    "data": "2026-12-26T12:14:43+01:00",
+    "opis": "CRM dla pośredników: demo przez e-mail zamiast pola na numer"
   },
   {
-    "data": "2026-12-22T00:57:00+01:00",
-    "opis": "Własność domeny: nazwy w kafelkach mapy adresu zawijane zamiast ucinane na telefonie"
+    "data": "2026-12-26T12:11:39+01:00",
+    "opis": "Strony WWW: jeden formularz w hero, oś czasu zgodna z terminem 2 dni i bez świąt"
   },
   {
-    "data": "2026-12-22T00:54:16+01:00",
-    "opis": "Własność domeny: mapa adresu firmy w wyniku, także dla domen spoza .pl"
+    "data": "2026-12-26T12:05:48+01:00",
+    "opis": "Kontakt: formularz jako pierwszy, oddzwonienie pod nim"
   },
   {
-    "data": "2026-12-22T00:49:35+01:00",
-    "opis": "Galeria: pełne tło powiększenia zdjęcia"
+    "data": "2026-12-26T11:55:05+01:00",
+    "opis": "Mapa procesów: wysyłka mapy do wyceny pierwszego procesu"
   },
   {
-    "data": "2026-12-22T00:47:17+01:00",
-    "opis": "Strona dla JDG: kwoty ze spacją tysięcy, kwoty bez łamania, przyciski w makiecie wyrównane"
+    "data": "2026-12-26T11:52:02+01:00",
+    "opis": "Kalkulator kosztu strony: kwoty ze spacją tysięcy"
   },
   {
-    "data": "2026-12-22T00:46:07+01:00",
-    "opis": "Strona z galerią zdjęć: zdjęcia zmniejszane w przeglądarce do WebP, waga przed i po, czas na 4G, galeria w 3 układach na makiecie telefonu"
+    "data": "2026-12-26T11:45:01+01:00",
+    "opis": "Kalkulator zakresu: wysyłka zaznaczonych pozycji do wyceny; raportowanie: konkretne przykłady raportów"
   },
   {
-    "data": "2026-12-22T00:44:10+01:00",
-    "opis": "Strona dla jednoosobowej działalności: podgląd strony po NIP z wykazu MF, wymogi prawne i realny koszt po VAT, PIT i składce; sitemap bez miast noindex z nawigacji"
+    "data": "2026-12-26T10:48:09+01:00",
+    "opis": "Strona główna: spójne terminy, przycisk w sekcji zasady, formularz przed kartami zakupu"
   },
   {
-    "data": "2026-12-22T00:40:04+01:00",
-    "opis": "Strony miast: noindex dla 28 mniejszych miast i usunięcie ich z sitemap; w indeksie zostaje 12 największych"
+    "data": "2026-12-26T10:43:38+01:00",
+    "opis": "Numer KSeF w przelewie: odpowiedź w pierwszym akapicie, fraza w H2, link do narzędzia"
   },
   {
-    "data": "2026-12-22T00:25:28+01:00",
-    "opis": "Nowa strona /czy-domena-jest-wolna: sprawdzenie .pl, .com.pl, .eu i .com naraz, przy zajętej .pl data wygaśnięcia i operator z rejestru, wolne podobne adresy, oferta…"
+    "data": "2026-12-26T10:31:46+01:00",
+    "opis": "Poradniki o chatbotach linkują do oferty asystenta AI dla firmy"
   },
   {
-    "data": "2026-12-22T00:22:39+01:00",
-    "opis": "Własność domeny: test pokazuje operatora i serwery DNS z nazwą hostingu; wykrywanie agencji po całych słowach"
+    "data": "2026-12-26T09:54:09+01:00",
+    "opis": "Numer KSeF: po wyniku faktury z KSeF na maila i sprawdzenie sprzedawcy po NIP"
   },
   {
-    "data": "2026-12-22T00:18:02+01:00",
-    "opis": "Strona one page: długość w ekranach telefonu liczona realnie, poprawna odmiana"
+    "data": "2026-12-26T09:48:02+01:00",
+    "opis": "Sprawdź auto i kontrola paliwa: formularz na pierwszym ekranie, darmowy skan przed abonamentem"
   },
   {
-    "data": "2026-12-22T00:09:04+01:00",
-    "opis": "Strony miast: projektowanie stron internetowych Szczecin, Bydgoszcz, Lublin, Białystok, Gdynia, Rzeszów, Toruń, Kielce, Olsztyn, Opole"
+    "data": "2026-12-26T09:44:03+01:00",
+    "opis": "Poradnik CRM dla pośrednika: nowy film i tekst zgodny z tym, co pokazuje"
   },
   {
-    "data": "2026-12-21T23:46:05+01:00",
-    "opis": "Strony branżowe: 8 pokrewnych branż zamiast listy 92 nazw w każdej stronie i link do wszystkich; mniej wspólnego tekstu między 93 stronami"
+    "data": "2026-12-26T09:37:25+01:00",
+    "opis": "Audyt kurierski: kalkulator liczy stawką DPD z dnia nadania, stawki pobierane z tabeli DPD, zgoda pod polem e-mail"
   },
   {
-    "data": "2026-12-21T23:41:23+01:00",
-    "opis": "Stopka: linki do stron miast i stron dla branż na każdej podstronie"
+    "data": "2026-12-26T09:31:51+01:00",
+    "opis": "Darmowe rozpoznanie i pierwsza faktura: przycisk prowadzi do formularza"
   },
   {
-    "data": "2026-12-21T23:22:06+01:00",
-    "opis": "Strony miast: projektowanie stron internetowych Kraków, Wrocław, Poznań, Gdańsk, Łódź, Katowice"
+    "data": "2026-12-26T09:26:40+01:00",
+    "opis": "Poradniki z filmami: 4 pytania w FAQ, zdjęte odpowiedzi powtarzające tekst"
   },
   {
-    "data": "2026-12-21T22:58:31+01:00",
-    "opis": "Nowa strona /projektowanie-stron-internetowych-warszawa: podgląd wyniku w Google dla branży i dzielnicy"
+    "data": "2026-12-26T09:22:27+01:00",
+    "opis": "FAQ na stronach ofert: najwyżej 4 pytania, reszta odpowiedzi w Jak to działa; bez powtórzonych pytań o fakturę i termin"
   },
   {
-    "data": "2026-12-21T22:57:23+01:00",
-    "opis": "Nowa strona /tania-strona-internetowa: kalkulator kosztu pierwszego roku i liczba klientów do zwrotu"
+    "data": "2026-12-26T09:11:45+01:00",
+    "opis": "Biała lista API: pasek prowadzi do formularza naprawy; pogotowie: formularz na pierwszym ekranie, bez obietnicy 2 godzin"
   },
   {
-    "data": "2026-12-21T22:47:45+01:00",
-    "opis": "Strona w 2 dni: data i pora kroku w dwóch liniach; przebudowa: +52 pkt zamiast procentu, animacja pasków od 10% widoczności"
+    "data": "2026-12-26T09:00:59+01:00",
+    "opis": "Kalkulator etat czy automat: dotknięcie pola zaznacza starą liczbę"
   },
   {
-    "data": "2026-12-21T22:36:20+01:00",
-    "opis": "Kreator: każda z 35 odmian ma własną etykietę branży"
+    "data": "2026-12-26T08:22:22+01:00",
+    "opis": "Poradniki: pasek z usługą w kolejnych 37 tekstach, MVP i współpraca IT do planera"
   },
   {
-    "data": "2026-12-21T22:33:24+01:00",
-    "opis": "Kreator, pomoc drogowa: przycisk Wyślij lokalizację zamiast drugiego Zadzwoń"
+    "data": "2026-12-26T08:02:30+01:00",
+    "opis": "Poradniki o integracjach: linki do usługi Integracja CRM z ERP"
   },
   {
-    "data": "2026-12-21T22:26:17+01:00",
-    "opis": "Biała lista VAT: cofnięty drugi formularz"
+    "data": "2026-12-26T07:29:26+01:00",
+    "opis": "Planer MVP: przy wyniku formularz, który wysyła ułożony plan do wyceny"
   },
   {
-    "data": "2026-12-21T22:15:20+01:00",
-    "opis": "Strona internetowa dla małej firmy"
+    "data": "2026-12-26T07:23:13+01:00",
+    "opis": "Poradniki: linki do wyceny prowadzą do właściwego kalkulatora albo formularza, pasek w poradnikach bez oferty"
   },
   {
-    "data": "2026-12-21T22:14:24+01:00",
-    "opis": "Menu Strony: kolumna Strony dla branż, kotwica #branze na /strony-www"
+    "data": "2026-12-26T07:02:33+01:00",
+    "opis": "Kody błędów KSeF: dokładniejszy opis 450, NIP innej firmy, film i pasek z produktem"
   }
 ]
