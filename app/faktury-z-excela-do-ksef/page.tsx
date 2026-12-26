@@ -3,13 +3,13 @@ import ProductLanding from "@/components/ProductLanding";
 import SprawdzArkuszKsef from "@/components/SprawdzArkuszKsef";
 
 export const metadata: Metadata = {
-  title: "Wyślij faktury z Excela do KSeF, 14 dni za darmo | Fluxlab",
+  title: "Faktury z Excela do KSeF: plik XML FA(3) za darmo | Fluxlab",
   description:
-    "Import faktur z Excela lub CSV do KSeF bez programu do faktur. Wgrywasz arkusz, dostajesz numery KSeF na maila. 14 dni za darmo, potem 49 zł netto/mies.",
+    "Excel na XML do KSeF za darmo: wgrywasz arkusz i pobierasz pliki FA(3). Możemy też wysyłać faktury za Ciebie: 14 dni za darmo, potem 49 zł netto/mies.",
   alternates: { canonical: "/faktury-z-excela-do-ksef" },
   openGraph: {
-    title: "Wyślij faktury z Excela do KSeF, 14 dni za darmo | Fluxlab",
-    description: "Arkusz z pozycjami zamieniamy na faktury w KSeF i odsyłamy zestawienie z numerami KSeF.",
+    title: "Faktury z Excela do KSeF: plik XML FA(3) za darmo | Fluxlab",
+    description: "Excel na XML do KSeF za darmo: wgrywasz arkusz i pobierasz pliki FA(3). Możemy też wysyłać faktury za Ciebie: 14 dni za darmo, potem 49 zł netto/mies.",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, faktury z Excela do KSeF" }],
   },

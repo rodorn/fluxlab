@@ -156,8 +156,8 @@ export default function DataWystawieniaFakturyKsefArticle() {
         </div>
         <CTA
           naglowek="Sprawdź, czy możesz wystawiać faktury w KSeF prosto z arkusza"
-          opis="Wgrywasz arkusz z pozycjami, a my wystawiamy faktury w KSeF i odsyłamy numery na maila. Bez programu fakturującego, 49 zł netto miesięcznie, rezygnacja w dowolnym dniu."
-          etykieta="Faktury z Excela do KSeF"
+          opis="Wgrywasz arkusz i za darmo pobierasz pliki XML do KSeF. Możemy też wystawiać faktury za Ciebie: 49 zł netto miesięcznie, rezygnacja w dowolnym dniu."
+          etykieta="Excel na XML do KSeF"
           href="/faktury-z-excela-do-ksef"
         />
       </main>
