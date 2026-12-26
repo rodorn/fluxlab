@@ -95,7 +95,15 @@ export default function FakturaKontrahentZagranicznyKsefArticle() {
                   PDF mailem
                 </Link>
                 . Na wydruku musi być kod QR,
-                po którym klient sprawdzi, że faktura naprawdę jest w KSeF.
+                po którym klient sprawdzi, że faktura naprawdę jest w KSeF. Taki
+                PDF z pliku XML zrobi nasz{" "}
+                <Link
+                  href="/podglad-faktury-ksef"
+                  className="text-accent hover:underline"
+                >
+                  podgląd faktury KSeF
+                </Link>
+                .
               </p>
             </section>
             <section>

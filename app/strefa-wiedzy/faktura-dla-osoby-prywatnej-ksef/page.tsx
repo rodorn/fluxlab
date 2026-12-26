@@ -92,7 +92,14 @@ export default function FakturaDlaOsobyPrywatnejKsefArticle() {
               <h2 className="mb-4 h2-sekcji">Gdy wystawisz ją w KSeF</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                 Konsument nie ma dostępu do KSeF, więc fakturę dostaje od ciebie jako
-                PDF albo wydruk z kodem QR. Numer takiej faktury i datę jego
+                PDF albo wydruk z kodem QR. Z pliku XML zrobi go nasz{" "}
+                <Link
+                  href="/podglad-faktury-ksef"
+                  className="text-accent hover:underline"
+                >
+                  podgląd faktury KSeF
+                </Link>
+                . Numer takiej faktury i datę jego
                 nadania odczyta nasze{" "}
                 <Link
                   href="/numer-ksef"
