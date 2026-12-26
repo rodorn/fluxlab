@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import FilmYoutube from "@/components/FilmYoutube";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import WalidatorKsef from "@/components/WalidatorKsef";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
@@ -120,6 +121,7 @@ export default function Page() {
                 />
               </div>
             </section>
+            <WalidatorKsef />
             <section>
               <h2 className="mb-4 h2-sekcji">Pytania</h2>
               <div className="space-y-4">

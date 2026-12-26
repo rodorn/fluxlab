@@ -198,6 +198,11 @@ const SYTUACJE: Sytuacja[] = [
           "Dostajesz faktury jako pliki XML z KSeF? Otworzysz je jak zwykłe faktury i zrobisz z nich zestawienie do Excela, bez przepisywania.",
       },
       {
+        href: "/walidator-ksef",
+        powod:
+          "KSeF odrzuca faktury z Twojego programu? Walidator pokaże, które pole jest złe i jak je poprawić.",
+      },
+      {
         href: "/sygnaly-automatyzacji",
         powod:
           "Dziewięć zdań do zaznaczenia i ocena, czy automatyzacja się zwróci, zanim zaczniesz cokolwiek liczyć.",

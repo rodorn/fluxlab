@@ -2,6 +2,11 @@ import Link from "next/link";
 
 const NARZEDZIA = [
   [
+    "/walidator-ksef",
+    "Walidator pliku XML",
+    "Czy KSeF przyjmie fakturę, błędy po polsku",
+  ],
+  [
     "/faktury-z-excela-do-ksef#narzedzie",
     "Excel na XML do KSeF",
     "Z arkusza powstają gotowe pliki faktur",

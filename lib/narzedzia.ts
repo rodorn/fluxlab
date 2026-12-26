@@ -148,6 +148,14 @@ export const businessTools: Narzedzie[] = [
     badge: "Nowość",
   },
   {
+    title: "Walidator KSeF",
+    description:
+      "Sprawdź plik XML ze schematem FA(3), zanim KSeF go odrzuci. Błędy opisane po polsku.",
+    href: "/walidator-ksef",
+    ikona: "faktura",
+    badge: "Nowość",
+  },
+  {
     title: "Podgląd faktury KSeF",
     description:
       "Otwórz plik XML z KSeF jak zwykłą fakturę, zapisz PDF albo zestawienie do Excela.",
