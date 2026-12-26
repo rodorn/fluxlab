@@ -7,13 +7,13 @@ const OFERTY_DZIALOW: Partial<Record<Poradnik["klaster"], NonNullable<Poradnik["
     tytul: "Zautomatyzujemy jeden proces od 900 zł netto",
     tekst: "Diagnoza za 0 zł, potem stała cena. Pierwszy krok gotowy w 5 dni roboczych.",
     href: "/automatyzacja-procesow-biznesowych",
-    przycisk: "Zobacz ofertę",
+    przycisk: "Automatyzacja procesów biznesowych",
   },
   integracje: {
     tytul: "Połączymy dwa systemy od 299 zł netto",
     tekst: "Integracja w jedną stronę to 299 do 990 zł. Wiążącą cenę podajemy po bezpłatnej diagnozie.",
     href: "/integracje-api",
-    przycisk: "Zobacz ofertę",
+    przycisk: "Integracje API i ceny",
   },
   sklepy: {
     tytul: "Podłączymy Twój sklep od 299 zł netto",
@@ -31,7 +31,7 @@ const OFERTY_DZIALOW: Partial<Record<Poradnik["klaster"], NonNullable<Poradnik["
     tytul: "Strona dla firmy za 1 050 zł netto, gotowa w 2 dni",
     tekst: "Cena stała, bez wyceny. Formularz i wersja na telefon w cenie.",
     href: "/strony-www",
-    przycisk: "Zobacz ofertę",
+    przycisk: "Strony internetowe dla firm",
   },
 };
 

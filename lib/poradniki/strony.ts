@@ -446,7 +446,7 @@ export const poradnikiStrony: Poradnik[] = [
       tytul: "Projektowanie landing page od 490 zł netto",
       tekst: "Jedna podstrona pod jedną akcję, formularz podpięty do CRM, hosting w cenie. Dokładną cenę znasz przed startem.",
       href: "/landing-page-na-zamowienie",
-      przycisk: "Zobacz ofertę",
+      przycisk: "Landing page na zamówienie",
     },
   },
   {

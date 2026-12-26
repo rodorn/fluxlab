@@ -530,6 +530,7 @@ export const poradnikiSklepy: Poradnik[] = [
       { href: "/strefa-wiedzy/synchronizacja-stanow-magazynowych", tytul: "Synchronizacja stanów magazynowych" },
       { href: "/strefa-wiedzy/koszt-integracji-sklepu", tytul: "Koszt integracji sklepu" },
       { href: "/n8n", tytul: "Automatyzacje w n8n" },
+      { href: "/automatyzacja-dla-ecommerce", tytul: "Automatyzacja dla e-commerce" },
     ],
     cta: {
       tytul: "Podłącz sklep do hurtowni",
