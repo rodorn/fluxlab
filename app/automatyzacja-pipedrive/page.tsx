@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
+import CennikIPrzyklady from "@/components/CennikIPrzyklady";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -56,16 +57,17 @@ export default function AutomatyzacjaPipedrive() {
     <>
       <Header />
       <main className="pt-16">
-        <Breadcrumbs href="/automatyzacja-pipedrive" items={[{ label: "Automatyzacja Pipedrive" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-pipedrive"
+          items={[{ label: "Automatyzacja Pipedrive" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl mx-auto relative text-center">
             <div>
               <p className="section-label mb-3">Usługa</p>
-              <h1 className="h1-strony mb-6">
-                Automatyzacja Pipedrive
-              </h1>
+              <h1 className="h1-strony mb-6">Automatyzacja Pipedrive</h1>
               <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl mx-auto">
                 Pipedrive to CRM do leadów i etapów sprzedaży. Automatyzacje
                 robią z niego silnik sprzedaży.
@@ -82,7 +84,6 @@ export default function AutomatyzacjaPipedrive() {
             </div>
           </div>
         </section>
-
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs
@@ -117,8 +118,8 @@ export default function AutomatyzacjaPipedrive() {
                         className="text-accent hover:underline"
                       >
                         follow-upów po ofercie
-                      </Link>
-                      {" "}i{" "}
+                      </Link>{" "}
+                      i{" "}
                       <Link
                         href="/czas-reakcji-na-leada"
                         className="text-accent hover:underline"
@@ -156,7 +157,42 @@ export default function AutomatyzacjaPipedrive() {
             ]}
           />
         </div>
-      <CTA naglowek="Sprawdź, co w Twoim Pipedrive wciąż robi się ręcznie" />
+        <CennikIPrzyklady
+          tytul="Cennik automatyzacji Pipedrive"
+          cennik={[
+            {
+              nazwa: "Formularz ze strony do CRM",
+              cena: "299 zł",
+              opis: "Zapytanie zakłada kontakt i szansę sprzedaży. Płatność jednorazowa.",
+            },
+            {
+              nazwa: "Pierwszy etap automatyzacji",
+              cena: "900–1 500 zł",
+              opis: "Jeden proces od początku do końca, gotowy w 5 dni roboczych.",
+            },
+            {
+              nazwa: "Połączenie CRM z ERP",
+              cena: "od 1 900 zł",
+              opis: "Klienci, oferty i zamówienia bez przepisywania między systemami.",
+            },
+          ]}
+          uwaga={
+            <>
+              Ceny netto. Cała ścieżka obsługi zapytania od 2 500 zł.{" "}
+              <Link
+                href="/integracja-crm-z-erp"
+                className="text-accent hover:underline"
+              >
+                Policz połączenie CRM z ERP
+              </Link>
+            </>
+          }
+          przyklady={[
+            "Oferty firmy na stronie partnera, leady z etykietą źródła",
+            "Wniosek leasingowy wypełniany z CRM",
+          ]}
+        />
+        <CTA naglowek="Sprawdź, co w Twoim Pipedrive wciąż robi się ręcznie" />
       </main>
 
       {/* Service Schema */}

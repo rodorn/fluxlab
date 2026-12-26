@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
+import CennikIPrzyklady from "@/components/CennikIPrzyklady";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -75,15 +77,16 @@ export default function ZapierMake() {
     <>
       <Header />
       <main>
-        <Breadcrumbs href="/zapier-make" items={[{ label: "Zapier vs Make" }]} />
+        <Breadcrumbs
+          href="/zapier-make"
+          items={[{ label: "Zapier vs Make" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Usługa</p>
-            <h1 className="h1-strony mb-6">
-              Zapier vs Make
-            </h1>
+            <h1 className="h1-strony mb-6">Zapier vs Make</h1>
             <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
               Pomagamy wybrać platformę i wdrażamy workflow, które oszczędzają
               czas.
@@ -136,9 +139,7 @@ export default function ZapierMake() {
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-10">
-                        Częste pytania
-                      </h2>
+                      <h2 className="h2-sekcji mb-10">Częste pytania</h2>
                       <div className="space-y-4">
                         {faq.map((item) => (
                           <details
@@ -188,7 +189,43 @@ export default function ZapierMake() {
             ]}
           />
         </div>
-      <CTA naglowek="Sprawdź, które narzędzie lepiej obsłuży Twój proces" />
+        <CennikIPrzyklady
+          tytul="Cennik wdrożenia"
+          cennik={[
+            {
+              nazwa: "Dwa systemy, jeden kierunek",
+              cena: "299–990 zł",
+              opis: "Np. zamówienie ze sklepu do arkusza albo faktura do księgowości.",
+            },
+            {
+              nazwa: "Pierwszy etap automatyzacji",
+              cena: "900–1 500 zł",
+              opis: "Jeden proces od początku do końca, gotowy w 5 dni roboczych.",
+            },
+            {
+              nazwa: "Cała ścieżka",
+              cena: "od 2 500 zł",
+              opis: "Kilka etapów, powiadomienia i obsługa błędów.",
+            },
+          ]}
+          uwaga={
+            <>
+              Ceny netto. Abonament Zapiera albo Make płacisz bezpośrednio im.{" "}
+              <Link
+                href="/strefa-wiedzy/zapier-make-n8n-porownanie"
+                className="text-accent hover:underline"
+              >
+                Porównanie Zapier, Make i n8n
+              </Link>
+            </>
+          }
+          przyklady={[
+            "Oferty firmy na stronie partnera, leady z etykietą źródła",
+            "Wybór aut do zakupu z tysięcy ogłoszeń",
+          ]}
+          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Narzędzie dobieramy do zadania: raz Zapier albo Make, raz własny kod."
+        />
+        <CTA naglowek="Sprawdź, które narzędzie lepiej obsłuży Twój proces" />
       </main>
 
       {/* Service Schema */}

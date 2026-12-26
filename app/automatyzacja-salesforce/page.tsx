@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
+import CennikIPrzyklady from "@/components/CennikIPrzyklady";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -75,7 +76,10 @@ export default function AutomatyzacjaSalesforce() {
     <>
       <Header />
       <main className="pt-16">
-        <Breadcrumbs href="/automatyzacja-salesforce" items={[{ label: "Automatyzacja Salesforce" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-salesforce"
+          items={[{ label: "Automatyzacja Salesforce" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
@@ -86,8 +90,8 @@ export default function AutomatyzacjaSalesforce() {
                 Automatyzacja i integracje Salesforce
               </h1>
               <p className="text-lg text-gray-500 dark:text-gray-400 mb-10 max-w-xl mx-auto">
-                Dokładamy do wdrożonego Salesforce to, czego nie da się wyklikać:
-                integracje przez API, Flow, Apex i raporty.
+                Dokładamy do wdrożonego Salesforce to, czego nie da się
+                wyklikać: integracje przez API, Flow, Apex i raporty.
               </p>
               <FormularzKrotki
                 formId="salesforce"
@@ -101,7 +105,6 @@ export default function AutomatyzacjaSalesforce() {
             </div>
           </div>
         </section>
-
 
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
           <Tabs
@@ -136,7 +139,9 @@ export default function AutomatyzacjaSalesforce() {
                 label: "FAQ",
                 content: (
                   <section className="py-10 lg:py-12 max-w-3xl mx-auto">
-                    <h2 className="h2-sekcji mb-8 text-center">Najczęstsze pytania</h2>
+                    <h2 className="h2-sekcji mb-8 text-center">
+                      Najczęstsze pytania
+                    </h2>
                     <div className="space-y-4">
                       {faq.map((item) => (
                         <details
@@ -201,7 +206,43 @@ export default function AutomatyzacjaSalesforce() {
             ]}
           />
         </div>
-      <CTA naglowek="Sprawdź, co w Twoim Salesforce da się zautomatyzować bez dużego wdrożenia" />
+        <CennikIPrzyklady
+          tytul="Cennik integracji z CRM"
+          cennik={[
+            {
+              nazwa: "Formularz ze strony do CRM",
+              cena: "299 zł",
+              opis: "Zapytanie zakłada kontakt i szansę sprzedaży. Płatność jednorazowa.",
+            },
+            {
+              nazwa: "Pierwszy etap automatyzacji",
+              cena: "900–1 500 zł",
+              opis: "Jeden proces od początku do końca, gotowy w 5 dni roboczych.",
+            },
+            {
+              nazwa: "Połączenie CRM z ERP",
+              cena: "od 1 900 zł",
+              opis: "Klienci, oferty i zamówienia bez przepisywania między systemami.",
+            },
+          ]}
+          uwaga={
+            <>
+              Ceny netto. Cała ścieżka obsługi zapytania od 2 500 zł.{" "}
+              <Link
+                href="/integracja-crm-z-erp"
+                className="text-accent hover:underline"
+              >
+                Policz połączenie CRM z ERP
+              </Link>
+            </>
+          }
+          przyklady={[
+            "Wniosek leasingowy wypełniany z CRM",
+            "Oferty firmy na stronie partnera, leady z etykietą źródła",
+          ]}
+          wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. W obu CRM-em był Pipedrive, zasada połączenia przez API jest ta sama."
+        />
+        <CTA naglowek="Sprawdź, co w Twoim Salesforce da się zautomatyzować bez dużego wdrożenia" />
       </main>
 
       {/* Service Schema */}
