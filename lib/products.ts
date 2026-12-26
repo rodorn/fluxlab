@@ -1038,7 +1038,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     category: "www",
-    name: "Asystent AI na stronie",
+    name: "Asystent AI dla firmy",
     tagline: "Odpowiedzi klientom z cennika, regulaminu i oferty",
     desc: "Asystent odpowiada klientom z cennika, regulaminu i oferty, a trudne rozmowy przekazuje człowiekowi. Przed zamówieniem wypróbujesz go na własnej stronie.",
     price: "od 790 zł",

@@ -35,7 +35,7 @@ export default function Page() {
         bezTelefonu: true,
       }}
       slug="asystent-ai-na-stronie"
-      breadcrumb="Asystent AI na stronie"
+      breadcrumb="Asystent AI dla firmy"
       typ="usluga"
       tool={<AsystentDemo />}
       narzedzieWyzej
@@ -121,7 +121,7 @@ export default function Page() {
       formIntro="Podaj adres strony i napisz, o co najczęściej pytają klienci."
       submitLabel="Wyślij zapytanie"
       microCopy="Odpisujemy codziennie w godz. 11–24. Ustalenia prowadzimy mailowo."
-      serviceName="Asystent AI na stronie"
+      serviceName="Asystent AI dla firmy"
       serviceDesc="Wdrożenie asystenta AI odpowiadającego z cennika, regulaminu i oferty firmy jako przepływ w n8n. Od 790 zł, opieka 190 zł miesięcznie."
       serviceType="Wdrożenie asystenta AI"
     />

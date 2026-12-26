@@ -147,7 +147,7 @@ export const poradnikiChatbot: Poradnik[] = [
         href: "/strefa-wiedzy/ai-w-automatyzacji-firm",
         tytul: "AI w automatyzacji firm",
       },
-      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI na stronie" },
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy" },
       { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
@@ -1113,7 +1113,7 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/strefa-wiedzy/agent-ai-a-chatbot-roznice", tytul: "Agent AI a chatbot" },
       { href: "/strefa-wiedzy/jak-mierzyc-skutecznosc-chatbota", tytul: "Jak mierzyć skuteczność chatbota" },
       { href: "/strefa-wiedzy/halucynacje-chatbota-jak-ograniczyc", tytul: "Halucynacje chatbota" },
-      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI na stronie" },
+      { href: "/asystent-ai-na-stronie", tytul: "Asystent AI dla firmy" },
       { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
