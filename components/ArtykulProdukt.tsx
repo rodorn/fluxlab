@@ -3,15 +3,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ARTYKUL_PRODUKT } from "@/lib/artykul-produkt";
+import { ARTYKUL_PRODUKT, PASEK_PRODUKT } from "@/lib/artykul-produkt";
 import { OFERTA } from "@/lib/sprzedaz";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { zl } from "@/lib/wycena";
 
-function produktArtykulu(sciezka: string) {
-  const m = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka);
-  const o = m ? OFERTA[ARTYKUL_PRODUKT[m[1]] ?? ""] : undefined;
-  return o ? { id: ARTYKUL_PRODUKT[m![1]], o } : null;
+function produktArtykulu(sciezka: string, pasek: boolean) {
+  const artykul = /^\/strefa-wiedzy\/([^/]+)\/?$/.exec(sciezka)?.[1] ?? "";
+  const id = (pasek && PASEK_PRODUKT[artykul]) || ARTYKUL_PRODUKT[artykul] || "";
+  const o = OFERTA[id];
+  return o ? { id, o } : null;
 }
 
 const cena = (netto: number, miesiecznie: boolean) =>
@@ -21,7 +22,7 @@ const cena = (netto: number, miesiecznie: boolean) =>
  *  pasek: pływający przycisk z ceną, pojawia się po przewinięciu jednej czwartej artykułu. */
 export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" }) {
   const sciezka = usePathname();
-  const p = produktArtykulu(sciezka);
+  const p = produktArtykulu(sciezka, wariant === "pasek");
   const [widoczny, setWidoczny] = useState(false);
   const [ukryty, setUkryty] = useState(false);
 

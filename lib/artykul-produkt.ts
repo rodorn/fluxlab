@@ -82,3 +82,13 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
   "automatyzacja-obslugi-klienta": "lead-czat",
   "od-czego-zaczac-automatyzacje-obslugi-klienta": "lead-czat",
 };
+
+/** Tylko dolny pasek (powstaje w przeglądarce, nie zmienia treści strony dla Google).
+ *  Produkt bliższy tematowi niż ten z linijki u góry. */
+export const PASEK_PRODUKT: Record<string, string> = {
+  "gutschrift-ksef": "faktury-excel",
+  "numer-ksef-w-przelewie": "weryfikacja-rachunkow",
+  "token-ksef": KSEF_ODBIOR,
+  "certyfikat-ksef": KSEF_ODBIOR,
+  "biala-lista-vat-nowe-api": "monitoring-kontrahentow",
+};
