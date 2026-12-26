@@ -4488,10 +4488,10 @@ export default function KreatorStrony({
       email: maEmail ? kontakt : "",
       company: firma,
       problemType: landing
-        ? "Landing page od 490 zł (kreator)"
-        : "Strona do 5 podstron, 1 050 zł (kreator)",
+        ? "Landing page od 490 zł netto (kreator)"
+        : "Strona do 5 podstron, 1 050 zł netto (kreator)",
       problemScale: "nie-wiemy",
-      message: `Kreator strony: firma „${firma || "nie podano"}”, branża: ${demo ? "nie wybrano (demo)" : b.etykieta}, kolor ${akcent}, adres ${adresZ(firma)}. Chce taką stronę za 1 050 zł.`,
+      message: `Kreator strony: firma „${firma || "nie podano"}”, branża: ${demo ? "nie wybrano (demo)" : b.etykieta}, kolor ${akcent}, adres ${adresZ(firma)}. Chce ${landing ? "taki landing page, od 490 zł netto" : "taką stronę za 1 050 zł netto"}.`,
       contactPref: maEmail ? "email" : "phone",
       phone: maEmail ? "" : kontakt,
       website: (f.elements.namedItem("website") as HTMLInputElement).value,
@@ -4663,7 +4663,7 @@ export default function KreatorStrony({
             }}
             className="btn-primary"
           >
-            {landing ? "Chcę tę stronę, od 490 zł" : "Chcę tę stronę za 1 050 zł"}
+            {landing ? "Chcę tę stronę, od 490 zł netto" : "Chcę tę stronę za 1 050 zł netto"}
           </button>
         </div>
       )}

@@ -7,9 +7,9 @@ import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import { kwotaBruttoSesji } from "@/lib/stripe";
 
 export const metadata: Metadata = {
-  title: "Dziękujemy, płatność przyjęta | Fluxlab",
+  title: "Dziękujemy, zamówienie przyjęte | Fluxlab",
   description:
-    "Płatność za FluxCRM przyjęta. Fakturę VAT i dostęp wyślemy w ciągu 1 dnia roboczego.",
+    "Zamówienie FluxCRM przyjęte. Dostęp wyślemy w ciągu 1 dnia roboczego.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/crm/dziekujemy" },
 };
@@ -31,10 +31,11 @@ export default async function CrmDziekujemy({
               <div className="flex justify-center">
                 <AnimacjaWyslania />
               </div>
-              <h1 className="h1-strony mb-4">Dziękujemy, płatność przyjęta</h1>
+              <h1 className="h1-strony mb-4">Dziękujemy, zamówienie przyjęte</h1>
               <p className="text-gray-600 dark:text-gray-300">
-                Fakturę VAT i dostęp do CRM wyślemy w ciągu 1 dnia roboczego na
-                adres e-mail podany przy płatności.
+                Dostęp do CRM wyślemy w ciągu 1 dnia roboczego na adres e-mail
+                podany w zamówieniu. Dziś nic nie pobraliśmy, pierwsza płatność
+                jest po 14 dniach próby. Fakturę VAT dostaniesz mailem.
               </p>
               <Link
                 href="/wlasny-crm"

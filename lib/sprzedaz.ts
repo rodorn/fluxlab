@@ -531,7 +531,7 @@ export const OFERTA: Record<string, Oferta> = {
     nazwa: "Audyt asystenta AI",
     netto: 69,
     miesiecznie: false,
-    strona: "/asystent-ai-na-stronie",
+    strona: "/audyt-chatbota",
     pole: ADRES,
   },
   "umowa-streszczenie": {

@@ -9,19 +9,20 @@
 ## Co robimy
 
 - [Automatyzacja leadów i CRM](https://fluxlab.pl/automatyzacja-leadow-crm): zgłoszenie z formularza trafia do CRM samo, z właścicielem i pierwszym zadaniem.
-- [Własny CRM (FluxCRM)](https://fluxlab.pl/wlasny-crm): lead z formularza, telefonu i poczty trafia sam do opiekuna z zadaniem „zadzwoń w 15 minut”; uruchomienie w trzy tygodnie, pilotaż wdrożenia za 1 zł, abonament 499 zł netto miesięcznie do 3 osób.
+- [Własny CRM (FluxCRM)](https://fluxlab.pl/wlasny-crm): lead z formularza i poczty trafia sam do opiekuna; dostęp w ciągu 1 dnia roboczego od zamówienia, 14 dni próby, wdrożenie 1 zł netto, abonament 499 zł netto miesięcznie do 3 osób.
 - [Integracje i dane](https://fluxlab.pl/scraping-danych): spinanie systemów przez interfejsy programistyczne, porządkowanie danych, raporty, które przychodzą same.
 - [Integracja CRM z systemem magazynowo-księgowym](https://fluxlab.pl/integracja-crm-z-erp): kontrahenci, dokumenty sprzedaży, stany i ceny, z kolejką ponowień.
 - [Wdrożenie n8n i jego koszt](https://fluxlab.pl/wdrozenie-n8n-cena): licencja, serwer, praca i opieka rozbite na osobne liczby.
-- [Integracje API](https://fluxlab.pl/integracje-api): CRM, ERP, sklep i hurtownie spięte tak, żeby dane przechodziły same. Spięcie dwóch systemów od 1 500 zł.
+- [Integracje API](https://fluxlab.pl/integracje-api): CRM, ERP, sklep i hurtownie spięte tak, żeby dane przechodziły same. Spięcie dwóch systemów w jedną stronę 299 do 990 zł netto.
 - [Automatyzacja raportowania](https://fluxlab.pl/automatyzacja-raportowania): raporty sprzedaży, marketingu i operacji, które powstają same o stałej porze. Jedno źródło od 790 zł.
 - [Automatyzacja dla biur rachunkowych](https://fluxlab.pl/automatyzacja-dla-biur-rachunkowych): OCR faktur do Optimy, Symfonii i Enovy, SaldeoSmart, KSeF, przypomnienia o brakujących dokumentach.
 - [Automatyzacja dla e-commerce](https://fluxlab.pl/automatyzacja-dla-ecommerce): stany, faktury, etykiety InPost i DPD, zwroty; Shopify, WooCommerce, PrestaShop, BaseLinker, Allegro.
 - [Automatyzacja dla agencji marketingowych](https://fluxlab.pl/automatyzacja-dla-agencji-marketingowych): raporty z Google Ads, Meta Ads i GA4, onboarding klienta, rozliczanie retainerów.
-- [CRM dla firm leasingowych](https://fluxlab.pl/automatyzacja-crm-leasing): przypisanie leada po regionie, dane po NIP z CEIDG i KRS, wniosek do leasingodawcy, prowizje.
+- [CRM dla firm leasingowych](https://fluxlab.pl/automatyzacja-crm-leasing): CRM na zamówienie: lead, wniosek, decyzja i prowizja w jednym miejscu, cena po bezpłatnej diagnozie.
 - [Automatyzacja Pipedrive](https://fluxlab.pl/automatyzacja-pipedrive) i [Salesforce](https://fluxlab.pl/automatyzacja-salesforce): API, webhooki, synchronizacja danych i raporty.
 - [n8n](https://fluxlab.pl/n8n), [n8n dla CRM](https://fluxlab.pl/n8n-dla-crm), [Make czy n8n do CRM](https://fluxlab.pl/make-vs-n8n-crm), [Zapier czy Make](https://fluxlab.pl/zapier-make): kiedy które narzędzie i jak je wdrażamy.
-- [Automatyzacja z AI](https://fluxlab.pl/automatyzacja-ai): klasyfikacja zgłoszeń, streszczenia i analiza treści wpięte w CRM.
+- [Automatyzacja z AI](https://fluxlab.pl/automatyzacja-ai): klasyfikacja zgłoszeń, streszczenia i analiza treści wpięte w CRM. Pierwszy krok od 900 zł netto.
+- [Asystent AI na stronę firmy](https://fluxlab.pl/asystent-ai-na-stronie): odpowiada klientom z cennika i regulaminu, wdrożenie od 790 zł netto; próba na własnej stronie bez rejestracji.
 - [Systemy i strony](https://fluxlab.pl/strony-www): aplikacje webowe, panele i formularze będące częścią procesu.
 - [Automatyzacja procesów biznesowych](https://fluxlab.pl/automatyzacja-procesow-biznesowych): od czego zaczynamy, jak liczymy zwrot i co wdrażamy najpierw.
 - [Automatyczne przypisywanie leadów](https://fluxlab.pl/automatyczne-przypisywanie-leadow): lead trafia do handlowca według regionu, źródła, produktu albo obciążenia.
@@ -420,7 +421,7 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Ankieta NPS](https://fluxlab.pl/ankieta-nps): Ankieta NPS 29 zł mies.
 - [Ocena leada przez AI](https://fluxlab.pl/ocena-leada-ai): Ocena leada przez AI 29 zł mies.
 - [Dane firmy do leada z NIP](https://fluxlab.pl/dane-firmy-z-nip): Dane firmy do leada z NIP 19 zł mies.
-- [Audyt asystenta AI](https://fluxlab.pl/asystent-ai-na-stronie): Audyt asystenta AI 69 zł.
+- [Audyt asystenta AI](https://fluxlab.pl/audyt-chatbota): Audyt asystenta AI 69 zł.
 - [Faktury PDF do Excela](https://fluxlab.pl/faktury-pdf-do-excela): Faktury PDF do Excela 49 zł mies.
 - [Tłumaczenie strony na angielski i niemiecki](https://fluxlab.pl/tlumaczenie-strony-en-de): Tłumaczenie strony na angielski i niemiecki 199 zł.
 - [Regulamin sklepu i polityka prywatności](https://fluxlab.pl/regulamin-sklepu-z-ankiety): Regulamin sklepu i polityka prywatności 99 zł.

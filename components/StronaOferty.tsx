@@ -183,7 +183,7 @@ export default function StronaOferty({
             </p>
           </div>
           <div className="mt-6">
-            <KreatorStrony />
+            <KreatorStrony landing={o.cena === "490"} />
           </div>
         </section>
 
