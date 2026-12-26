@@ -91,7 +91,7 @@
       "h2": "Własny CRM w FluxLab",
       "od": 601,
       "akapity": [
-        "W FluxLab dostęp do gotowego CRM dostajesz w ciągu 1 dnia roboczego od płatności. Termin CRM budowanego na zamówienie ustalamy przed startem, bo zależy od zakresu. Wdrożenie kosztuje 1 zł, a abonament zaczyna się od 499 zł miesięcznie netto za 3 konta. Każde kolejne konto to 99 zł miesięcznie. Serwer stoi w Unii, a kopie zapasowe i aktualizacje są w cenie abonamentu."
+        "W FluxLab dostęp do gotowego CRM dostajesz w ciągu 1 dnia roboczego od zamówienia. Termin CRM budowanego na zamówienie ustalamy przed startem, bo zależy od zakresu. Wdrożenie kosztuje 1 zł, a abonament zaczyna się od 499 zł miesięcznie netto za 3 konta. Każde kolejne konto to 99 zł miesięcznie. Serwer stoi w Unii, a kopie zapasowe i aktualizacje są w cenie abonamentu."
       ],
       "linki": [
         {
@@ -121,7 +121,7 @@
   ],
   "cta": {
     "naglowek": "Czas na własny CRM ułożony pod Twój proces?",
-    "opis": "Wdrożenie kosztuje 1 zł, abonament od 499 zł miesięcznie netto za 3 konta, dostęp w ciągu 1 dnia roboczego od płatności.",
+    "opis": "Wdrożenie kosztuje 1 zł, abonament od 499 zł miesięcznie netto za 3 konta, dostęp w ciągu 1 dnia roboczego od zamówienia.",
     "etykieta": "Zobacz własny CRM",
     "href": "/wlasny-crm"
   }

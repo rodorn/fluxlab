@@ -312,7 +312,7 @@ export default function KonfiguratorCrm() {
             </button>
           </div>
           <p className="mt-3 text-xs text-gray-600 dark:text-gray-400">
-            Konto zakładamy po płatności, dostęp dostajesz w ciągu 1 dnia
+            Konto zakładamy po zamówieniu, dostęp dostajesz w ciągu 1 dnia
             roboczego. Rezygnujesz jednym mailem.
           </p>
           {bladZakupu && (

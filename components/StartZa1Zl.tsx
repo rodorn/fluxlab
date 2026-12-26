@@ -41,7 +41,7 @@ export default function StartZa1Zl() {
         {laduje ? "Przechodzimy…" : "Testuj 14 dni, potem 499 zł/mies."}
       </button>
       <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
-        Ceny netto, wdrożenie 1 zł. Dostęp w ciągu 1 dnia roboczego od płatności, rezygnujesz jednym mailem.
+        Ceny netto, wdrożenie 1 zł. Dostęp w ciągu 1 dnia roboczego od zamówienia, rezygnujesz jednym mailem.
       </p>
       {blad && (
         <p role="alert" className="mt-1 text-sm text-red-700 dark:text-red-400">
