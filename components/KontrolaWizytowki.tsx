@@ -78,7 +78,7 @@ export default function KontrolaWizytowki() {
             formId="wizytowka_uwagi"
             zawsze
             bezTelefonu
-            naglowek="Poprawimy to za Ciebie i poprowadzimy wizytówkę, 349 zł netto/mies."
+            naglowek="Poprowadzimy Twoją wizytówkę, 349 zł netto miesięcznie"
             opisPlaceholder="Pytanie albo uwaga"
             przycisk="Wyślij, odpiszemy, od czego zacząć"
             dolacz={() =>
