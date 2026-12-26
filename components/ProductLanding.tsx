@@ -497,10 +497,10 @@ export default function ProductLanding(p: ProductLandingProps) {
                     </div>
                   ) : (
                     <a
-                      href={t.href ?? "#zamow"}
+                      href={t.href ?? (p.tool && t.price === "0 zł" ? "#narzedzie" : "#zamow")}
                       className="btn-primary mt-6 w-full text-center"
                     >
-                      {t.cta ?? "Zamawiam"}
+                      {t.cta ?? (p.tool && t.price === "0 zł" ? "Skorzystaj za darmo" : "Zamawiam")}
                     </a>
                   )}
                 </div>
