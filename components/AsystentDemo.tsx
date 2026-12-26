@@ -5,7 +5,13 @@ import { doFormularza } from "@/lib/doFormularza";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 type Wiad = { r: "u" | "a"; t: string };
-type Start = { host: string; sciezki: string[]; firma: string; odpowie: string[]; brak: string[] };
+type Start = {
+  host: string;
+  sciezki: string[];
+  firma: string;
+  odpowie: string[];
+  brak: string[];
+};
 
 async function wolaj<T>(tresc: object): Promise<T> {
   const r = await fetch("/api/asystent-demo", {
@@ -18,7 +24,8 @@ async function wolaj<T>(tresc: object): Promise<T> {
   return d as T;
 }
 
-const komunikat = (e: unknown) => (e instanceof Error ? e.message : "Nie udało się. Spróbuj za chwilę.");
+const komunikat = (e: unknown) =>
+  e instanceof Error ? e.message : "Nie udało się. Spróbuj za chwilę.";
 
 export default function AsystentDemo() {
   const [adres, setAdres] = useState("");
@@ -31,7 +38,14 @@ export default function AsystentDemo() {
   const okno = useRef<HTMLDivElement>(null);
 
   const naDol = () =>
-    window.setTimeout(() => okno.current?.scrollTo({ top: okno.current.scrollHeight, behavior: "smooth" }), 50);
+    window.setTimeout(
+      () =>
+        okno.current?.scrollTo({
+          top: okno.current.scrollHeight,
+          behavior: "smooth",
+        }),
+      50,
+    );
 
   async function wczytaj(e: React.FormEvent) {
     e.preventDefault();
@@ -63,7 +77,10 @@ export default function AsystentDemo() {
     naDol();
     if (!hist.length) zglosZdarzenie("asystent_demo_pytanie");
     try {
-      const d = await wolaj<{ odpowiedz: string }>({ adres: start.host, historia: nowa.slice(-11) });
+      const d = await wolaj<{ odpowiedz: string }>({
+        adres: start.host,
+        historia: nowa.slice(-11),
+      });
       setHist([...nowa, { r: "a", t: d.odpowiedz }]);
     } catch (err) {
       setHist(hist);
@@ -79,7 +96,10 @@ export default function AsystentDemo() {
     if (!start) return;
     zglosZdarzenie("asystent_demo_zamow");
     doFormularza(
-      `Chcę asystenta AI na stronie ${start.host}. Strona nie odpowiada dziś na pytania:\n- ${start.brak.join("\n- ")}`,
+      `Chcę asystenta AI na stronie ${start.host}.` +
+        (start.brak.length
+          ? ` Na stronie brakuje odpowiedzi na pytania:\n- ${start.brak.join("\n- ")}`
+          : ""),
     );
   }
 
@@ -94,7 +114,8 @@ export default function AsystentDemo() {
         Porozmawiaj z asystentem swojej strony
       </h2>
       <p className="mt-2 text-gray-600 dark:text-gray-300">
-        Wpisz adres. Asystent przeczyta stronę główną i do 5 podstron, a potem odpowie jak Twojemu klientowi.
+        Wpisz adres. Asystent przeczyta stronę główną i do 5 podstron, a potem
+        odpowie jak Twojemu klientowi.
       </p>
       <form onSubmit={wczytaj} className="mt-4 flex flex-col gap-2 sm:flex-row">
         <input
@@ -109,12 +130,19 @@ export default function AsystentDemo() {
           aria-label="Adres strony"
           className={pole}
         />
-        <button type="submit" disabled={czyta || !adres.trim()} className="btn-primary disabled:opacity-50">
+        <button
+          type="submit"
+          disabled={czyta || !adres.trim()}
+          className="btn-primary disabled:opacity-50"
+        >
           {czyta ? "Czytam stronę…" : "Uruchom asystenta"}
         </button>
       </form>
       {czyta && (
-        <p role="status" className="mt-3 animate-pulse text-sm text-gray-600 dark:text-gray-400">
+        <p
+          role="status"
+          className="mt-3 animate-pulse text-sm text-gray-600 dark:text-gray-400"
+        >
           Czytam ofertę, cennik i kontakt. To trwa zwykle kilkanaście sekund.
         </p>
       )}
@@ -128,8 +156,10 @@ export default function AsystentDemo() {
         <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem]">
           <div className="min-w-0">
             <p className="text-sm text-gray-600 dark:text-gray-400">
-              <b className="text-gray-900 dark:text-white">{start.firma || start.host}</b>, przeczytane podstrony:{" "}
-              {start.sciezki.length}
+              <b className="text-gray-900 dark:text-white">
+                {start.firma || start.host}
+              </b>
+              , przeczytane podstrony: {start.sciezki.length}
             </p>
             <div
               ref={okno}
@@ -151,13 +181,23 @@ export default function AsystentDemo() {
                   {m.t}
                 </p>
               ))}
-              {pisze && <p className="animate-pulse text-sm text-gray-600 dark:text-gray-400">Pisze…</p>}
+              {pisze && (
+                <p className="animate-pulse text-sm text-gray-600 dark:text-gray-400">
+                  Pisze…
+                </p>
+              )}
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
               {start.odpowie
                 .filter((q) => !hist.some((m) => m.t === q))
                 .map((q) => (
-                  <button key={q} type="button" disabled={pisze} onClick={() => zapytaj(q)} className={pytanieKlasa}>
+                  <button
+                    key={q}
+                    type="button"
+                    disabled={pisze}
+                    onClick={() => zapytaj(q)}
+                    className={pytanieKlasa}
+                  >
                     {q}
                   </button>
                 ))}
@@ -177,32 +217,58 @@ export default function AsystentDemo() {
                 aria-label="Pytanie do asystenta"
                 className={pole}
               />
-              <button type="submit" disabled={pisze || !tekst.trim()} className="btn-secondary disabled:opacity-50">
+              <button
+                type="submit"
+                disabled={pisze || !tekst.trim()}
+                className="btn-secondary disabled:opacity-50"
+              >
                 Zapytaj
               </button>
             </form>
           </div>
           <div className="rounded-xl border border-accent/40 p-4">
-            <p className="font-bold text-gray-900 dark:text-white">Tego klient u Ciebie nie znajdzie</p>
-            <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-              Na przeczytanych podstronach nie znaleźliśmy odpowiedzi na te pytania:
-            </p>
-            <ul className="mt-3 space-y-2 text-sm text-gray-800 dark:text-gray-200">
-              {start.brak.map((q) => (
-                <li key={q}>„{q}”</li>
-              ))}
-            </ul>
-            <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              We wdrożeniu uzupełniamy je z Twojego cennika i regulaminu.
-            </p>
-            <button type="button" onClick={zamow} className="btn-primary mt-4 w-full">
+            {start.brak.length > 0 ? (
+              <>
+                <p className="font-bold text-gray-900 dark:text-white">
+                  Tych odpowiedzi nie znaleźliśmy
+                </p>
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                  Klient może o to zapytać, a na przeczytanych podstronach tego
+                  nie ma:
+                </p>
+                <ul className="mt-3 space-y-2 text-sm text-gray-800 dark:text-gray-200">
+                  {start.brak.map((q) => (
+                    <li key={q}>„{q}”</li>
+                  ))}
+                </ul>
+                <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+                  We wdrożeniu uzupełniamy je z Twojego cennika i regulaminu.
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="font-bold text-gray-900 dark:text-white">
+                  Taki asystent na Twojej stronie
+                </p>
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                  We wdrożeniu dostaje też cennik i regulamin, a trudne rozmowy
+                  przekazuje człowiekowi.
+                </p>
+              </>
+            )}
+            <button
+              type="button"
+              onClick={zamow}
+              className="btn-primary mt-4 w-full"
+            >
               Chcę takiego, od 790 zł
             </button>
           </div>
         </div>
       )}
       <p className="mt-4 text-xs text-gray-600 dark:text-gray-400">
-        Odpowiada AI i może się pomylić. Treść strony i pytania przetwarza OpenAI, rozmowy nie zapisujemy.
+        Odpowiada AI i może się pomylić. Treść strony i pytania przetwarza
+        OpenAI, rozmowy nie zapisujemy.
       </p>
     </div>
   );
