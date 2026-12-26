@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 const UTM = "utm_source=narzedzie&utm_campaign=kalkulator-marzy";
 const CENA_SKLEPU = 9900;
@@ -563,13 +564,6 @@ export default function KalkulatorMarzySklepu() {
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Link
-              href={`/strony-www?${UTM}`}
-              onClick={() => zglosZdarzenie("klik_po_wyniku")}
-              className="btn-primary inline-block px-5 py-2.5 text-sm"
-            >
-              Zobacz, jak wyglądałby Twój sklep
-            </Link>
-            <Link
               href={`/narzedzia/czy-sklep-musi-miec-kase-fiskalna?${UTM}`}
               className="inline-block rounded-xl border border-white/30 px-4 py-2.5 text-sm font-medium text-white hover:border-white"
             >
@@ -577,6 +571,19 @@ export default function KalkulatorMarzySklepu() {
             </Link>
           </div>
         </div>
+        <FormularzKrotki
+          formId="marza_sklepu"
+          zawsze
+          bezTelefonu
+          naglowek="Wycenimy Twój sklep, od 9 900 zł netto, 7 dni"
+          opisPlaceholder="Co sprzedajesz?"
+          przycisk="Wyślij, odpiszemy z ceną"
+          dolacz={() =>
+            ruszony.current
+              ? `Kalkulator marży: cena ${zl(d.cena)}, ${n} zamówień miesięcznie. Zysk na zamówieniu: własny sklep ${zl(sklep.zysk)}, Allegro ${zl(allegro.zysk)}.`
+              : ""
+          }
+        />
         <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
           Marża liczona od przychodu netto po zwrotach, narzut od ceny zakupu.
           ROAS to przychód brutto z reklam podzielony przez wydatek. Prowizje i

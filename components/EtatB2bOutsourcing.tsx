@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import { useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
 import {
   DOMYSLNE,
@@ -1047,6 +1048,24 @@ export default function EtatB2bOutsourcing() {
 
         <div className="mt-6">
           <PrzyciskiWyniku tekst={tekstWyniku} adres />
+        </div>
+        <div className="print:hidden">
+          <FormularzKrotki
+            formId="etat_b2b"
+            zawsze
+            bezTelefonu
+            naglowek="Zamiast etatu: jedno zadanie, stała cena przed startem"
+            opisPlaceholder="Co ma być zrobione?"
+            przycisk="Wyślij, bezpłatna wycena"
+            dolacz={() =>
+              JSON.stringify(pola) === JSON.stringify(tekstyDomyslne())
+                ? ""
+                : tekstWyniku()
+            }
+          />
+          <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+            Jeśli zmienisz dane w kalkulatorze, dołączymy Twój wynik.
+          </p>
         </div>
       </div>
     </div>

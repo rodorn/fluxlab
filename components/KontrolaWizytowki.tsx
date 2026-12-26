@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import type { WynikWizytowki } from "@/lib/kontrola-wizytowki";
 
 const POLE =
@@ -73,6 +74,20 @@ export default function KontrolaWizytowki() {
           <a href="#cennik" className="mt-4 inline-block text-sm font-semibold text-accent hover:underline">
             Zobacz, co robimy co tydzień, 349 zł/mies.
           </a>
+          <FormularzKrotki
+            formId="wizytowka_uwagi"
+            zawsze
+            bezTelefonu
+            naglowek="Poprawimy to za Ciebie i poprowadzimy wizytówkę, 349 zł netto/mies."
+            opisPlaceholder="Pytanie albo uwaga"
+            przycisk="Wyślij, odpiszemy, od czego zacząć"
+            dolacz={() =>
+              `Kontrola wizytówki: ${w.nazwa}, ${w.adres}. Uwagi: ${w.uwagi.join(" ")}`
+            }
+          />
+          <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+            Do wiadomości dołączymy nazwę firmy i te uwagi.
+          </p>
         </div>
       )}
     </div>
