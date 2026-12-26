@@ -95,7 +95,7 @@ const faq = [
   },
   {
     q: "Dlaczego numer konta jest taki ważny?",
-    a: "Przelew powyżej 15 tysięcy złotych na rachunek spoza wykazu oznacza brak kosztu uzyskania przychodu i odpowiedzialność solidarną za VAT. To też najczęstszy sposób, w jaki znikają przelewy.",
+    a: "Po przelewie za transakcję powyżej 15 tysięcy złotych na rachunek spoza wykazu tracisz koszt podatkowy i odpowiadasz solidarnie za VAT sprzedawcy, chyba że w 7 dni złożysz zawiadomienie ZAW-NR. To też najczęstszy sposób, w jaki znikają przelewy.",
   },
   {
     q: "Czy zielony werdykt gwarantuje uczciwość firmy?",

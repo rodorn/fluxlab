@@ -56,6 +56,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
   const [wynik, setWynik] = useState<Wynik | null>(null);
   const [blad, setBlad] = useState("");
   const [email, setEmail] = useState("");
+  const [konto, setKonto] = useState("");
   const [leadStan, setLeadStan] = useState<"idle" | "wysylamy" | "ok" | "blad">(
     "idle",
   );
@@ -138,6 +139,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
             `Sprawdzany NIP: ${wynik.nip}`,
             wynik.name ? `Nazwa z rejestru: ${wynik.name}` : "",
             `Status VAT: ${wynik.statusVat || "brak danych"}`,
+            konto.trim() ? `Konto z faktury do sprawdzenia: ${konto.trim()}` : "",
             `Rachunki w wykazie: ${wynik.accountsCount ?? 0}`,
             wynik.warnings?.length
               ? `Ostrzeżenia: ${wynik.warnings.join(" | ")}`
@@ -320,31 +322,37 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
           <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
             <p className="text-sm text-gray-700 dark:text-gray-300">
               {wynik.verdict === "ZIELONY"
-                ? "Płacisz od 15 000 zł? Sprawdź też, czy konto z faktury jest w wykazie, bo przelew na inne odbiera koszt i VAT. Zostaw telefon albo maila, odeślemy to z odpisem KRS."
-                : "Zanim cokolwiek przelejesz, warto sprawdzić resztę. Pełny raport dokłada odpis KRS (likwidacja, zaległości, wykreślenie), wiek domeny oraz sprawdzenie, czy numer konta, na który masz zapłacić, rzeczywiście należy do tej firmy."}
+                ? "Płacisz ponad 15 000 zł? Podaj konto z faktury, za darmo sprawdzimy, czy jest w wykazie. Po przelewie na inne konto, bez zawiadomienia ZAW-NR w 7 dni, tracisz koszt i odpowiadasz za VAT sprzedawcy."
+                : "Zanim cokolwiek przelejesz, podaj konto z faktury. Za darmo sprawdzimy, czy należy do tej firmy."}
             </p>
 
             {leadStan === "ok" ? (
               <p className="mt-4 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                Mamy zgłoszenie. Odezwiemy się na {email.trim()} z pełnym raportem.
+                Mamy zgłoszenie. Wynik wyślemy na {email.trim()}, odpisujemy codziennie w godz. 11–24.
               </p>
             ) : (
               <form data-kontaktowy onSubmit={zamowRaport} className="mt-4">
-                <label
-                  htmlFor="nipcheck-email"
-                  className="block text-sm font-medium text-gray-900 dark:text-white"
-                >
-                  E-mail albo telefon, odezwiemy się z pełnym raportem dla tego numeru
-                </label>
-                <div className="mt-2 flex flex-col gap-3 sm:flex-row">
+                <div className="flex flex-col gap-3">
+                  <input
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="off"
+                    maxLength={40}
+                    value={konto}
+                    onChange={(e) => setKonto(e.target.value)}
+                    placeholder="Numer konta z faktury"
+                    aria-label="Numer konta z faktury"
+                    className="rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
+                  />
                   <input
                     id="nipcheck-email"
                     type="text" autoComplete="email" inputMode="email"
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="E-mail albo telefon"
-                    className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
+                    placeholder="E-mail albo telefon *"
+                    aria-label="E-mail albo telefon"
+                    className="rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-950 px-4 py-3 text-sm text-gray-900 dark:text-white outline-none focus:border-accent"
                   />
                   <button
                     type="submit"
@@ -353,7 +361,7 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                   >
                     {leadStan === "wysylamy"
                       ? "Wysyłamy..."
-                      : "Zamawiam pełny raport"}
+                      : "Sprawdźcie konto za darmo"}
                   </button>
                 </div>
                 {leadStan === "blad" && (
@@ -362,10 +370,22 @@ export default function NipCheck({ dalej = false }: { dalej?: boolean }) {
                   </p>
                 )}
                 <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
-                  Przesyłamy tylko sprawdzany numer i wynik. Bez zapisu na
-                  newsletter.
+                  Przesyłamy NIP, numer konta i wynik. Bez zapisu na newsletter.
                 </p>
               </form>
+            )}
+            {!dalej && (
+              <div className="mt-5 border-t border-gray-200/70 dark:border-gray-700/70 pt-4">
+                <p className="mb-3 text-sm text-gray-700 dark:text-gray-300">
+                  Większa umowa albo zaliczka? Raport PDF z 17 źródeł: odpis
+                  KRS, zaległości i wiek domeny.
+                </p>
+                <KupOnline
+                  id="raport-kontrahenta"
+                  className="btn-secondary w-full text-center text-sm"
+                  etykieta="Kup pełny raport: 19 zł netto"
+                />
+              </div>
             )}
           </div>
         </div>
