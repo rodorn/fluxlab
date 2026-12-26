@@ -175,13 +175,13 @@ const RAPORTY: Usluga = {
 
 /** Usługa w obu miejscach: linijka u góry i dolny pasek. */
 export const ARTYKUL_USLUGA: Record<string, Usluga> = {
-  "jak-zautomatyzowac-raportowanie-w-firmie": RAPORTY,
   "najczestsze-bledy-w-raportowaniu-sprzedazy": RAPORTY,
   "co-to-jest-automatyzacja-procesow-biznesowych": AUTOMATYZACJA,
 };
 
 /** Tylko dolny pasek. */
 export const PASEK_USLUGA: Record<string, Usluga> = {
+  "jak-zautomatyzowac-raportowanie-w-firmie": RAPORTY,
   "biala-lista-vat-nowe-api": NAPRAWA_API,
   "czy-firma-ma-adres-do-e-doreczen": E_DORECZENIA,
   "e-doreczenia-w-firmie": E_DORECZENIA,

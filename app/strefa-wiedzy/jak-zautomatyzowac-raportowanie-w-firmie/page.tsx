@@ -58,8 +58,8 @@ export default function AutomatyzacjaRaportowaniaArticle() {
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
               Ustal jedno źródło każdej liczby, połącz je w jednym miejscu i
-              ustaw wysyłkę raportu o stałej godzinie. Przykład:{" "}
-              <Link href="/automatyzacja-raportowania" className="text-accent hover:underline">automatyzacja raportowania</Link>.
+              ustaw wysyłkę raportu o stałej godzinie. Możemy to zrobić za Ciebie:{" "}
+              <Link href="/automatyzacja-raportowania" className="font-semibold text-accent underline underline-offset-2">automatyzacja raportowania od 790 zł netto</Link>.
             </p>
           </div>
         </section>
@@ -122,15 +122,7 @@ export default function AutomatyzacjaRaportowaniaArticle() {
                     </p>
 
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                      1. Ustal, co mierzysz
-                    </h3>
-                    <p className="text-gray-600 dark:text-gray-400 mb-4">
-                      Wybierz wskaźniki, które naprawdę są ważne, i ustal, dla
-                      kogo oraz jak często powstaje raport.
-                    </p>
-
-                    <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                      2. Zmapuj źródła danych
+                      1. Zmapuj źródła danych
                     </h3>
                     <p className="text-gray-600 dark:text-gray-400 mb-4">
                       CRM, formularze, kampanie, arkusze. Przy kilku źródłach
@@ -152,7 +144,7 @@ export default function AutomatyzacjaRaportowaniaArticle() {
                     </p>
 
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                      3. Ustal jedno źródło prawdy
+                      2. Ustal jedno źródło prawdy
                     </h3>
                     <p className="text-gray-600 dark:text-gray-400 mb-4">
                       Np. CRM dla statusów sprzedaży, system reklamowy dla
