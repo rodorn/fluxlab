@@ -115,6 +115,7 @@ export async function POST(request: Request) {
     powodBlokady: pomiar.powodBlokady,
     punkty,
     pomiar: {
+      czasy: { ...pomiar.czasy, zOpisem: Date.now() - start },
       ttfbMs: pomiar.ttfbMs,
       pelnyMs: pomiar.pelnyMs,
       statusHtml: pomiar.statusHtml,

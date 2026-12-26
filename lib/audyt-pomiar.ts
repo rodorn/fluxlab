@@ -143,6 +143,8 @@ export type Pomiar = {
    *  w rączkę. Null, gdy nie badaliśmy dokumentu. */
   /** Lighthouse na telefon (te same liczby co PageSpeed). Null, gdy pomiar się nie udał. */
   lighthouse: WynikLighthouse | null;
+  /** Czas kroków audytu w ms, do pilnowania, co wydłuża czekanie. */
+  czasy?: Record<string, number>;
   kursor: {
     klikalnych: number;
     bezRaczki: number;
@@ -758,6 +760,7 @@ async function zmierzKursor(
 }
 
 export async function zmierz(domenaWejscie: string): Promise<Pomiar> {
+  const poczatek = Date.now();
   const domena = czystaDomena(domenaWejscie);
   const wynik = pusty(domena);
   if (!domena) return wynik;
@@ -959,20 +962,27 @@ export async function zmierz(domenaWejscie: string): Promise<Pomiar> {
   ];
   // Strona kontaktu idzie równolegle z zasobami, więc nie wydłuża audytu.
   const adresKont = adresKontaktu(html, adresKoncowy);
+  const czasy: Record<string, number> = { doKontroli: Date.now() - poczatek };
+  const zegar = async <T>(krok: string, praca: Promise<T>): Promise<T> => {
+    const od = Date.now();
+    const w = await praca;
+    czasy[krok] = Date.now() - od;
+    return w;
+  };
   const [zasoby, kursor, domenowe, glowna, jezyki, kontakt, kontrast, lighthouse] = await Promise.all([
-    zmierzZasoby(zasobyZHtml(html, baza)),
-    zmierzKursor(html, adresKoncowy, tekstyCss),
-    kontroleDomeny({
+    zegar("zasoby", zmierzZasoby(zasobyZHtml(html, baza))),
+    zegar("kursor", zmierzKursor(html, adresKoncowy, tekstyCss)),
+    zegar("domenowe", kontroleDomeny({
       domena,
       baza: new URL(adresKoncowy).origin,
       html,
       naglowki: dok.odp.headers,
-    }).catch(() => [] as Znalezisko[]),
-    kontroleGlownej(html, adresKoncowy).catch(() => [] as Znalezisko[]),
-    kontroleJezykoweGlownej(domena, html, adresKoncowy).catch(() => null),
+    }).catch(() => [] as Znalezisko[])),
+    zegar("glowna", kontroleGlownej(html, adresKoncowy).catch(() => [] as Znalezisko[])),
+    zegar("jezyki", kontroleJezykoweGlownej(domena, html, adresKoncowy).catch(() => null)),
     adresKont ? pobierz(adresKont, CZAS_ZASOBU_MS) : Promise.resolve(null),
-    zmierzKontrast(adresKoncowy),
-    zmierzLighthouse(adresKoncowy),
+    zegar("kontrast", zmierzKontrast(adresKoncowy)),
+    zegar("lighthouse", zmierzLighthouse(adresKoncowy)),
   ]);
   wynik.lighthouse = lighthouse;
   const kontaktOk =
@@ -1016,6 +1026,8 @@ export async function zmierz(domenaWejscie: string): Promise<Pomiar> {
     )),
   ];
   const wagaZasobow = wynik.zasoby.reduce((s, z) => s + (z.bajty ?? 0), 0);
-  wynik.mobile = await zmierzMobile(baza, html, wagaZasobow);
+  wynik.mobile = await zegar("mobile", zmierzMobile(baza, html, wagaZasobow));
+  czasy.razem = Date.now() - poczatek;
+  wynik.czasy = czasy;
   return wynik;
 }
