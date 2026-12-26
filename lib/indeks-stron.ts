@@ -924,8 +924,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/scraping-danych",
-    "tytul": "Scraping danych: web, PDF, maile, dokumenty",
-    "opis": "Wyciągamy strukturalne dane ze stron, PDF-ów, maili i dokumentów. Rozpoznawanie pól, walidacja i przesył do CRM lub arkusza. Bez kopiowania ręcznie."
+    "tytul": "Scraping danych na zlecenie, od 49 zł netto",
+    "opis": "Web scraping stron, PDF-ów i maili: najpierw darmowa próbka, cały zbiór od 49 zł netto w Excelu lub CSV. Cykliczne odświeżanie od 99 zł netto miesięcznie."
   },
   {
     "url": "/kontakt",

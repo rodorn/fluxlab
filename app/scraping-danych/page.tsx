@@ -12,15 +12,15 @@ import { PRODUCTS } from "@/lib/products";
 import CzyDaSieSpiac from "@/components/CzyDaSieSpiac";
 
 export const metadata: Metadata = {
-  title: "Scraping danych: web, PDF, maile, dokumenty | Fluxlab",
+  title: "Scraping danych na zlecenie, od 49 zł netto | Fluxlab",
   description:
-    "Wyciągamy strukturalne dane ze stron, PDF-ów, maili i dokumentów. Rozpoznawanie pól, walidacja i przesył do CRM lub arkusza. Bez kopiowania ręcznie.",
+    "Web scraping stron, PDF-ów i maili: najpierw darmowa próbka, cały zbiór od 49 zł netto w Excelu lub CSV. Cykliczne odświeżanie od 99 zł netto miesięcznie.",
   alternates: { canonical: "/scraping-danych" },
   openGraph: {
     title:
-      "Scraping i ekstrakcja danych, web, PDF, maile, dokumenty | Fluxlab",
+      "Scraping danych na zlecenie, od 49 zł netto | Fluxlab",
     description:
-      "Wyciągamy strukturalne dane ze stron, PDF-ów, maili. AI rozpoznaje pola.",
+      "Web scraping stron, PDF-ów i maili: najpierw darmowa próbka, cały zbiór od 49 zł netto w Excelu lub CSV. Cykliczne odświeżanie od 99 zł netto miesięcznie.",
     locale: "pl_PL",
     type: "website",
     images: ["/og?t=Scraping%20i%20ekstrakcja%20danych%2C%20web%2C%20PDF%2C%20maile%2C%20dokumenty%20%7C%20Fluxlab"],
