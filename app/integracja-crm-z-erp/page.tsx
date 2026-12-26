@@ -24,6 +24,44 @@ export const metadata: Metadata = {
   },
 };
 
+const PROGRAMY = [
+  ["Subiekt nexo i Subiekt GT", "Sfera, interfejs producenta", "Czy Sfera jest w Twojej licencji"],
+  ["Comarch ERP Optima", "Dodatek na serwerze z programem albo import plików", "Wersja lokalna czy w chmurze"],
+  ["Symfonia", "WebAPI (REST)", "Czy WebAPI jest włączone"],
+  ["enova365", "WebAPI", "Wersja i moduły w licencji"],
+  ["wFirma, Fakturownia", "API w chmurze", "Dostęp do kluczy API na koncie"],
+  ["SAP Business One", "Service Layer (REST)", "Kto administruje serwerem"],
+  ["Dynamics 365 Business Central", "REST API", "Uprawnienia do środowiska"],
+  ["Inny program", "Interfejs programu, a gdy go nie ma, pliki CSV albo XML", "Jakie pliki program umie zapisać i wczytać"],
+];
+
+function TabelaErp() {
+  return (
+    <section aria-labelledby="programy-erp">
+      <h2 id="programy-erp" className="h2-sekcji text-center">
+        Jak połączyć CRM z Twoim ERP
+      </h2>
+      <p className="mx-auto mt-3 max-w-2xl text-center text-gray-600 dark:text-gray-300">
+        Sposób połączenia zależy od programu i licencji. Sprawdzamy to w
+        bezpłatnym rozpoznaniu, zanim cokolwiek zlecisz.
+      </p>
+      <dl className="mx-auto mt-6 max-w-3xl divide-y divide-gray-200/80 rounded-2xl border border-gray-200/80 dark:divide-gray-800/80 dark:border-gray-800/80">
+        {PROGRAMY.map(([program, sposob, sprawdz]) => (
+          <div key={program} className="grid gap-1 px-5 py-4 sm:grid-cols-[2fr_3fr] sm:gap-4">
+            <dt className="font-semibold text-gray-900 dark:text-white">{program}</dt>
+            <dd className="text-sm text-gray-700 dark:text-gray-300">
+              {sposob}
+              <span className="block text-gray-500 dark:text-gray-400">
+                Do sprawdzenia: {sprawdz.charAt(0).toLowerCase() + sprawdz.slice(1)}
+              </span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  );
+}
+
 export default function IntegracjaCrmZErp() {
   return (
     <ProductLanding
@@ -128,6 +166,9 @@ export default function IntegracjaCrmZErp() {
           <Link href="/integracje-api" className="font-semibold text-accent underline">
             integracje
           </Link>
+          <div className="mt-12 text-left">
+            <TabelaErp />
+          </div>
         </>
       }
       faq={[
