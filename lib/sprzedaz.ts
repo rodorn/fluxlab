@@ -891,6 +891,28 @@ export const brutto = (netto: number) => Math.round(netto * 123) / 100;
 export const zlGr = (kwota: number) =>
   `${kwota.toLocaleString("pl-PL", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} zł`;
 
+/** Automaty na VPS odbierają te zamówienia co 5 minut (crontab: fluxlab-it,
+ *  fluxlab-marketing, fluxlab-monitoring, fluxlab-rejestry). */
+export const WYNIK_OD_RAZU = [
+  "raport-kontrahenta",
+  "sprawdzenie-auta",
+  "porownanie-seo",
+  "spf-dkim-dmarc",
+  "cookies-skan",
+  "baner-cookies",
+  "wizytowka-strona",
+];
+export const START_OD_RAZU = [
+  "artykul-z-filmu",
+  "dns-pilnowanie",
+  "konkurenci-pilnowanie",
+  "kopia-wp",
+  "bezpieczny-odbior",
+  "wp-wtyczki",
+  "monitoring-audyt",
+  "ga4-raport",
+];
+
 /** Jedno zdanie: co klient dostaje zaraz po zapłacie (zgodne ze stroną /zakup/dziekujemy). */
 export function poZaplacie(id: string, o: Oferta): string {
   if (id === "crm-pakiet")
@@ -904,8 +926,13 @@ export function poZaplacie(id: string, o: Oferta): string {
     return "Zaraz po płatności wgrywasz dane, a wynik dostajesz mailem, najpóźniej w 1 dzień roboczy.";
   if (["omnibus-sklep", "firma-raport", "wcag-raport"].includes(id))
     return "Raport robi się sam i w kilka minut przychodzi na Twój adres e-mail.";
+  if (id === "wizytowka-strona")
+    return "Strona buduje się sama, jej adres w kilka minut przychodzi mailem.";
+  if (WYNIK_OD_RAZU.includes(id))
+    return "Wynik w kilka minut przychodzi na Twój adres e-mail.";
   if (
     [
+      ...START_OD_RAZU,
       "sprzedaz-stripe-dzien",
       "posty-z-artykulow",
       "transkrypcja-nagran",

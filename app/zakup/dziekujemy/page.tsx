@@ -6,7 +6,7 @@ import PomiarZakupu from "@/components/PomiarZakupu";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import CzyscOplacone from "@/components/CzyscOplacone";
 import KupOnline from "@/components/KupOnline";
-import { OFERTA } from "@/lib/sprzedaz";
+import { OFERTA, START_OD_RAZU, WYNIK_OD_RAZU } from "@/lib/sprzedaz";
 import { kwotaBruttoSesji } from "@/lib/stripe";
 
 export const metadata: Metadata = {
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 const ABONAMENT_AUTO = [
+  ...START_OD_RAZU,
   "sprzedaz-stripe-dzien",
   "posty-z-artykulow",
   "transkrypcja-nagran",
@@ -73,15 +74,13 @@ export default async function ZakupDziekujemy({
                       p === "firma-raport" ||
                       p === "wcag-raport"
                     ? "Raport robi się sam. W ciągu kilku minut wyślemy go na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                    : p === "sprzedaz-stripe-dzien" ||
-                        p === "posty-z-artykulow" ||
-                        p === "transkrypcja-nagran" ||
-                        p === "protokol-spotkania" ||
-                        p === "formularz-zgloszenia"
-                      ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                      : p.startsWith("lead-")
-                        ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
-                        : "W ciągu 1 dnia roboczego napiszemy na adres e-mail podany przy płatności: z pytaniami i listą rzeczy potrzebnych do startu (adres strony, dostępy, pliki, jeśli są potrzebne). Odpowiedz na tę wiadomość, a ruszamy z pracą. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."}
+                    : WYNIK_OD_RAZU.includes(p)
+                      ? `${p === "wizytowka-strona" ? "Adres strony" : "Wynik"} w ciągu kilku minut wyślemy na adres e-mail podany przy płatności. Fakturę VAT wyślemy w ciągu 1 dnia roboczego.`
+                      : ABONAMENT_AUTO.includes(p)
+                        ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności wiadomość startową. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                        : p.startsWith("lead-")
+                          ? "Usługa uruchamia się sama. W ciągu kilku minut wyślemy na adres e-mail podany przy płatności kod formularza i link do panelu. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."
+                          : "W ciągu 1 dnia roboczego napiszemy na adres e-mail podany przy płatności: z pytaniami i listą rzeczy potrzebnych do startu (adres strony, dostępy, pliki, jeśli są potrzebne). Odpowiedz na tę wiadomość, a ruszamy z pracą. Fakturę VAT wyślemy w ciągu 1 dnia roboczego."}
               </p>
               {o?.miesiecznie && (
                 <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
