@@ -380,8 +380,9 @@ export default function TesterBialejListy() {
       </div>
 
       <form
+        id="naprawa-api"
         onSubmit={wyslij}
-        className="border-t border-gray-200 bg-gray-50/80 p-5 sm:p-6 dark:border-gray-700 dark:bg-gray-900/50"
+        className="scroll-mt-24 border-t border-gray-200 bg-gray-50/80 p-5 sm:p-6 dark:border-gray-700 dark:bg-gray-900/50"
         noValidate
       >
         <p className="font-semibold text-gray-900 dark:text-white">

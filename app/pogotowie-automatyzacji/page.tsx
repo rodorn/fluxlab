@@ -32,7 +32,14 @@ export default function Page() {
       h1="Stanęła integracja, a wykonawca zniknął"
       lead="Scenariusz świeci na zielono, a zamówienia nie schodzą albo leady nie trafiają do CRM. Czytamy logi wykonań i znajdujemy wygasłe poświadczenia, zmienione API i ciche awarie."
       ctaLabel="Zgłoś awarię"
-      ctaNote="Odpowiedź do 2 godzin w godzinach pracy"
+      ctaNote="Odpowiadamy codziennie w godz. 11–24"
+      krotkiZawsze={{
+        naglowek: "Napisz, co przestało działać",
+        opis: "Narzędzie i od kiedy nie działa",
+        przycisk: "Zgłoś awarię",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       checks={[
         {
           title: "Ciche awarie",
@@ -108,7 +115,7 @@ export default function Page() {
       formHeading="Zgłoś awarię automatyzacji"
       formIntro="Napisz, na czym to działa, co przestało działać i od kiedy. Jeśli stoją zamówienia, zaznacz to."
       submitLabel="Zgłoś awarię"
-      microCopy="Odpowiedź do 2 godzin w godzinach pracy. Koszt diagnozy odliczamy od naprawy."
+      microCopy="Odpowiadamy codziennie w godz. 11–24. Koszt diagnozy odliczamy od naprawy."
       serviceName="Pogotowie automatyzacji, naprawa integracji"
       serviceDesc="Diagnoza i naprawa zepsutych automatyzacji: n8n, Make, Zapier, BaseLinker, WooCommerce, Allegro, webhooki. Diagnoza 49 zł, naprawa od 490 zł, opieka 299 zł miesięcznie."
       serviceType="Naprawa i utrzymanie automatyzacji"

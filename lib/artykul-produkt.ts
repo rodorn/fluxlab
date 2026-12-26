@@ -86,12 +86,12 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
 /** Tylko dolny pasek (powstaje w przeglądarce, nie zmienia treści strony dla Google).
  *  Produkt bliższy tematowi niż ten z linijki u góry. */
 export const PASEK_PRODUKT: Record<string, string> = {
+  "bledy-api-401-403-429": "pogotowie-diagnoza",
   "gutschrift-ksef": "faktury-excel",
   "numer-ksef-w-przelewie": "weryfikacja-rachunkow",
   "kody-bledow-ksef": KSEF_WYSTAW,
   "token-ksef": KSEF_ODBIOR,
   "certyfikat-ksef": KSEF_ODBIOR,
-  "biala-lista-vat-nowe-api": "monitoring-kontrahentow",
   "make-pierwszy-scenariusz": N8N,
   "n8n-docker-instalacja": N8N,
   "limity-api-rate-limit": N8N,
@@ -149,6 +149,12 @@ const APLIKACJA: Usluga = {
   cena: "zaplanuj zakres i koszt za darmo",
   strona: "/narzedzia/planer-mvp",
 };
+const NAPRAWA_API: Usluga = {
+  id: "naprawa_api",
+  nazwa: "Zmienimy adres API w Twoim programie",
+  cena: "diagnoza bezpłatna",
+  strona: "#naprawa-api",
+};
 const BIURO: Usluga = {
   id: "biuro",
   nazwa: "Automatyzacja biura rachunkowego",
@@ -163,6 +169,7 @@ const ASYSTENT: Usluga = {
 };
 
 export const PASEK_USLUGA: Record<string, Usluga> = {
+  "biala-lista-vat-nowe-api": NAPRAWA_API,
   "czy-firma-ma-adres-do-e-doreczen": E_DORECZENIA,
   "e-doreczenia-w-firmie": E_DORECZENIA,
   "e-doreczenia-adres-prywatny-i-firmowy": E_DORECZENIA,
@@ -215,7 +222,6 @@ export const PASEK_USLUGA: Record<string, Usluga> = {
   "jak-porownywac-oferty-it": APLIKACJA,
   "bezpieczenstwo-danych-w-automatyzacjach": AUTOMATYZACJA,
   "kiedy-ai-ma-sens-a-kiedy-nie": AUTOMATYZACJA,
-  "bledy-api-401-403-429": INTEGRACJA,
   "chatbot-a-rodo-i-dane-klientow": ASYSTENT,
   "baza-wiedzy-dla-chatbota": ASYSTENT,
   "chatbot-na-strone-czy-whatsapp": ASYSTENT,
