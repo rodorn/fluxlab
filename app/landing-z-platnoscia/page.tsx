@@ -31,7 +31,7 @@ export default function LandingZPlatnoscia() {
       eyebrow="Strony"
       h1="Landing z formularzem i płatnością"
       lead="Jedna strona pod jedną kampanię: opis, formularz, płatność. Zgłoszenie zapisuje się przed płatnością, a status potwierdza operator płatności."
-      cena="299 zł netto"
+      cena="Bez płatności 299 zł, z płatnością 790 zł netto"
       ctaLabel="Opisz, co sprzedajesz"
       ctaNote="Od 299 zł, wdrożenie zwykle w kilka dni"
       checks={[

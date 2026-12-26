@@ -203,7 +203,7 @@ export default function ProductLanding(p: ProductLandingProps) {
     });
   const kupEtykieta = kupId
     ? kupWiele
-      ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)} netto`
+      ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)}${OFERTA[kupId].miesiecznie ? "/mies." : ""} netto`
       : etykietaKup(kupId, OFERTA[kupId])
     : "";
   // `wprost`: przycisk płatności z polem e-mail (tylko jedna oferta); inaczej
@@ -247,7 +247,7 @@ export default function ProductLanding(p: ProductLandingProps) {
   );
   return (
     <>
-      <Header kup={kupId ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)}` : undefined} />
+      <Header kup={kupId ? `Kup ${kupOd ? "od" : "za"} ${zl(kupNetto)}${OFERTA[kupId].miesiecznie ? "/mies." : ""}` : undefined} />
       <main>
         <Breadcrumbs items={[{ label: p.breadcrumb }]} href={`/${p.slug}`} />
 
