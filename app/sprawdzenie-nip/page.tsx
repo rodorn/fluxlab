@@ -59,7 +59,7 @@ const faq = [
   },
   {
     q: "Jak sprawdzić firmę przed przelewem?",
-    a: "Wpisz NIP z faktury. Zobaczysz, czy numer jest poprawny, czy firma jest czynnym podatnikiem VAT i ile rachunków zgłosiła do wykazu. Od 15 000 zł brutto porównaj jeszcze numer konta z listą rachunków w wykazie, bo przelew na inne konto odbiera prawo do kosztów i odliczenia VAT.",
+    a: "Wpisz NIP z faktury. Zobaczysz, czy numer jest poprawny, czy firma jest czynnym podatnikiem VAT i ile rachunków zgłosiła do wykazu. Powyżej 15 000 zł brutto porównaj jeszcze numer konta z listą rachunków w wykazie. Po przelewie na inne konto tracisz koszt podatkowy i odpowiadasz za VAT sprzedawcy, chyba że w 7 dni złożysz zawiadomienie ZAW-NR.",
   },
 ];
 
