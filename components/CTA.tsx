@@ -67,6 +67,17 @@ function CTAFormularz() {
           heading="Napisz, czego potrzebujesz"
           intro="Odpiszemy mailem z ceną i terminem, codziennie w godz. 11–24, bez rozmowy."
           poWstepie={<OddzwonTelefon formId="kontakt" />}
+          opis={{
+            placeholder: "Jedno zdanie, np. „strona dla firmy budowlanej”",
+            podpowiedzi: [
+              "Rozmawialiśmy już na Useme",
+              "Piszę po mailu od Was",
+              "Nowa strona",
+              "Sklep internetowy",
+              "Automatyzacja",
+              "Nie wiem, doradźcie",
+            ],
+          }}
         />
         <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-gray-600 dark:text-gray-400">
           Wolisz zadzwonić? Odbieramy w godzinach pracy:{" "}
