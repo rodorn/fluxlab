@@ -88,7 +88,7 @@ export default function WystawianieKsef({
 
   if (gotowe)
     return (
-      <div aria-live="polite">
+      <div aria-live="polite" ref={(e) => e?.scrollIntoView({ block: "center" })}>
         <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
           {odnowa ? "Token zapisany" : "Plik przyjęty"}
         </h1>

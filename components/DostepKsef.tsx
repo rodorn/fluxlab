@@ -49,7 +49,7 @@ export default function DostepKsef({ sesja, codziennie = false, kontrola = false
 
   if (gotowe)
     return (
-      <div aria-live="polite">
+      <div aria-live="polite" ref={(e) => e?.scrollIntoView({ block: "center" })}>
         <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Dane zapisane</h1>
         <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
           {przypomnienia
