@@ -19,7 +19,7 @@ const PRZYKLAD = () =>
       netto: 0,
       brutto: 0,
       szczegoly: {
-        wystawiona: "2099-01-04",
+        wystawiona: "2030-01-04",
         termin: "",
         nip: "5260250275",
         ulica: "ul. Polna 1",

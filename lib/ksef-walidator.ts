@@ -124,6 +124,16 @@ export function poPolsku(k: string): { tytul: string; opis: string } | null {
       tytul: `${nazwa} jest za długie`,
       opis: `Ma ${m[1]} znaków, dozwolone jest ${m[2]}.`,
     };
+  if (
+    (m =
+      /facet '(?:min|max)(?:In|Ex)clusive'\] The value '(.*?)'.*?'([^']+)'\.?$/.exec(
+        t,
+      ))
+  )
+    return {
+      tytul: `${nazwa}: wartość „${m[1]}” jest poza zakresem`,
+      opis: `Granica w schemacie FA(3) to ${m[2]}.`,
+    };
   if (/facet 'minLength'\]/.test(t))
     return {
       tytul: `${nazwa} jest puste`,
