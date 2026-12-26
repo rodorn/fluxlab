@@ -112,7 +112,7 @@ export const poradnikiSklepy: Poradnik[] = [
       {
         h: "Przykład: pierwszy tydzień po uruchomieniu",
         p: [
-          "Założenia: 3 000 ofert, 40 zamówień dziennie z Allegro, 22 dni robocze. Ręczne przepisanie jednego zamówienia do systemu sklepu lub magazynu, wraz z wpisaniem numeru przesyłki z powrotem, zajmuje około 3 minuty. To 120 minut dziennie, czyli 44 godziny miesięcznie, a przy stawce 150 zł za godzinę 6 600 zł miesięcznie.",
+          "Założenia: 3 000 ofert, 40 zamówień dziennie z Allegro, 22 dni robocze. Ręczne przepisanie jednego zamówienia do systemu sklepu lub magazynu, wraz z wpisaniem numeru przesyłki z powrotem, zajmuje około 3 minuty. To 120 minut dziennie, czyli 44 godziny miesięcznie, a przy koszcie pracy 60 zł za godzinę 2 640 zł miesięcznie.",
           "Nie włączaj wszystkiego naraz. Rozkład uruchomienia, który ogranicza ryzyko, wygląda tak.",
         ],
         kroki: [
@@ -381,7 +381,7 @@ export const poradnikiSklepy: Poradnik[] = [
         p: [
           "Założenia: 40 zamówień dziennie, w tym 12 z fakturą na firmę, 22 dni robocze. Ręczne przepisanie danych, wystawienie i wysłanie faktury zajmuje przeciętnie 2 minuty. Zamówienia bez faktury też wymagają obsługi paragonu, uproszczone na 0,5 minuty.",
           "Ręcznie: 12 × 2 min + 28 × 0,5 min = 38 minut dziennie, czyli około 14 godzin miesięcznie. Jeśli ręcznie wystawiasz dokument dla wszystkich 40 zamówień po 2 minuty, wychodzi 80 minut dziennie i 29,3 godziny miesięcznie.",
-          "Przy kosztowej stawce 150 zł za godzinę to od 2 100 do 4 400 zł miesięcznie. Do tego dochodzą korekty po literówkach, których automat z walidacją NIP unika. Koszt wdrożenia porównaj z tą kwotą, nie z ceną samego programu do fakturowania.",
+          "Przy koszcie pracy 60 zł za godzinę to od 840 do 1 760 zł miesięcznie. Do tego dochodzą korekty po literówkach, których automat z walidacją NIP unika. Koszt wdrożenia porównaj z tą kwotą, nie z ceną samego programu do fakturowania.",
         ],
       },
       {
@@ -613,7 +613,7 @@ export const poradnikiSklepy: Poradnik[] = [
         h: "Rachunek: co daje automat przy 60 paczkach dziennie",
         p: [
           "Założenia: 60 paczek dziennie, 22 dni robocze. Ręcznie: przepisanie danych do panelu przewoźnika i pobranie etykiety to 2 minuty na paczkę, a wpisanie numeru do sklepu 0,5 minuty. Razem 150 minut dziennie, czyli 55 godzin miesięcznie.",
-          "Po integracji ręcznie zostaje kontrola wyjątków i wydruk, przyjmijmy 0,5 minuty na paczkę: 30 minut dziennie, 11 godzin miesięcznie. Oszczędność to 44 godziny, czyli przy stawce 150 zł za godzinę około 6 600 zł miesięcznie. Do tego mniej literówek w adresach, które kończą się zwrotem przesyłki.",
+          "Po integracji ręcznie zostaje kontrola wyjątków i wydruk, przyjmijmy 0,5 minuty na paczkę: 30 minut dziennie, 11 godzin miesięcznie. Oszczędność to 44 godziny, czyli przy koszcie pracy 60 zł za godzinę 2 640 zł miesięcznie. Do tego mniej literówek w adresach, które kończą się zwrotem przesyłki.",
           "Rachunek jest przykładowy: sprawdź własny czas na kilku paczkach, zanim zdecydujesz o zakresie. Do porównania z rachunkiem wdrożenia użyj narzędzia do liczenia kosztu obsługi zamówienia.",
         ],
       },
@@ -1085,16 +1085,16 @@ export const poradnikiSklepy: Poradnik[] = [
       {
         h: "Orientacyjne widełki godzin",
         p: [
-          "Widełki godzin to szacunki do rozmowy z wykonawcą, przy przykładowej stawce 150 zł za godzinę. W ostatniej kolumnie są nasze ceny netto.",
+          "Widełki godzin to szacunki do rozmowy z wykonawcą, przy przykładowej stawce 150 zł za godzinę. Obok są nasze ceny netto.",
         ],
         tabela: {
-          naglowki: ["Zakres", "Godziny", "Przy 150 zł/h", "U nas"],
+          naglowki: ["Zakres", "U nas", "Godziny", "Przy 150 zł/h"],
           wiersze: [
-            ["Gotowy konektor: konfiguracja i testy", "8 do 16", "1 200 do 2 400 zł", "299 do 990 zł"],
-            ["Integracja z jednym API w jedną stronę (kurier lub faktury)", "20 do 40", "3 000 do 6 000 zł", "299 do 990 zł"],
-            ["Hurtownia: feed, ceny, stany, reguły", "30 do 60", "4 500 do 9 000 zł", "wycena po bezpłatnej diagnozie"],
-            ["Allegro: oferty, stany, zamówienia, statusy", "40 do 80", "6 000 do 12 000 zł", "wycena po bezpłatnej diagnozie"],
-            ["ERP lub magazyn z dwukierunkową wymianą", "60 do 120", "9 000 do 18 000 zł", "wycena po bezpłatnej diagnozie"],
+            ["Gotowy konektor: konfiguracja i testy", "299 do 990 zł", "8 do 16", "1 200 do 2 400 zł"],
+            ["Integracja z jednym API w jedną stronę (kurier lub faktury)", "299 do 990 zł", "20 do 40", "3 000 do 6 000 zł"],
+            ["Hurtownia: feed, ceny, stany, reguły", "wycena po bezpłatnej diagnozie", "30 do 60", "4 500 do 9 000 zł"],
+            ["Allegro: oferty, stany, zamówienia, statusy", "wycena po bezpłatnej diagnozie", "40 do 80", "6 000 do 12 000 zł"],
+            ["ERP lub magazyn z dwukierunkową wymianą", "wycena po bezpłatnej diagnozie", "60 do 120", "9 000 do 18 000 zł"],
           ],
         },
         uwaga: "Nasza cena dotyczy połączenia dwóch systemów w jedną stronę. Przy każdej ofercie, także naszej, zapytaj, czy obejmuje obsługę błędów i testy.",
