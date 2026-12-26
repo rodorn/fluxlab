@@ -40,7 +40,6 @@ const POLA: Record<string, string> = {
   P_18A: "podzielona płatność",
   P_19: "zwolnienie z VAT",
   P_19A: "podstawa zwolnienia",
-  NIP: "NIP",
   Nazwa: "nazwa firmy",
   AdresL1: "adres, pierwsza linia",
   AdresL2: "adres, druga linia",

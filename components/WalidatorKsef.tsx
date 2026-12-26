@@ -144,11 +144,13 @@ export default function WalidatorKsef() {
                 <p className="mt-1 flex items-center gap-2 text-lg font-bold text-gray-900 dark:text-white">
                   <span
                     aria-hidden
-                    className={`h-3 w-3 shrink-0 rounded-full ${p.problemy.length ? "bg-red-500" : "bg-emerald-500"}`}
+                    className={`h-3 w-3 shrink-0 rounded-full ${p.problemy.length ? "bg-red-500" : p.uwagi.length ? "bg-amber-500" : "bg-emerald-500"}`}
                   />
                   {p.problemy.length
                     ? `KSeF odrzuci ten plik, do poprawy: ${p.problemy.length}`
-                    : "Nie znaleźliśmy błędów"}
+                    : p.uwagi.length
+                      ? "Schemat się zgadza, ale sprawdź uwagi"
+                      : "Nie znaleźliśmy błędów"}
                 </p>
                 <ul className="mt-3 space-y-3">
                   {p.problemy.slice(0, 20).map((x) => (
