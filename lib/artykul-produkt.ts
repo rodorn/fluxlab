@@ -88,6 +88,7 @@ export const ARTYKUL_PRODUKT: Record<string, string> = {
 export const PASEK_PRODUKT: Record<string, string> = {
   "gutschrift-ksef": "faktury-excel",
   "numer-ksef-w-przelewie": "weryfikacja-rachunkow",
+  "kody-bledow-ksef": KSEF_WYSTAW,
   "token-ksef": KSEF_ODBIOR,
   "certyfikat-ksef": KSEF_ODBIOR,
   "biala-lista-vat-nowe-api": "monitoring-kontrahentow",

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
+import FilmYoutube from "@/components/FilmYoutube";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { dataZmiany } from "@/lib/data-zmiany";
 
@@ -29,7 +30,7 @@ const kody = [
   ["430", "Błąd weryfikacji pliku faktury", "Sprawdź plik XML ze schematem FA(3)."],
   ["435", "Błąd odszyfrowania pliku", "To błąd programu: zaktualizuj go lub zgłoś dostawcy."],
   ["440", "Duplikat faktury", "Sprawdź, czy faktura już jest w KSeF. Jeśli to inna sprzedaż, nadaj nowy numer."],
-  ["450", "Błąd weryfikacji semantyki dokumentu", "Popraw dane wskazane w szczegółach błędu, np. datę lub NIP."],
+  ["450", "Błąd weryfikacji semantyki dokumentu", "Popraw pole wskazane w szczegółach błędu, np. datę wystawienia z przyszłości albo numer VAT UE w złym zapisie."],
   ["500", "Nieznany błąd", "Spróbuj ponownie później."],
   ["550", "Operacja anulowana przez system", "Wyślij jeszcze raz."],
 ];
@@ -92,7 +93,8 @@ export default function Page() {
                 , stan z grudnia 2026. Wskazówki „co zrobić” są nasze.
               </p>
               <p className="mt-3 text-gray-600 dark:text-gray-400">
-                Faktura przyjęta, ale z błędem? Zobacz{" "}
+                Prawidłowy NIP, ale innej firmy, przechodzi bez błędu, więc
+                sprawdź go przed wysłaniem. Faktura przyjęta, ale z błędem? Zobacz{" "}
                 <Link href="/strefa-wiedzy/blad-w-fakturze-ksef" className="text-accent hover:underline">
                   jak ją skorygować
                 </Link>
@@ -106,6 +108,13 @@ export default function Page() {
                 </Link>
                 .
               </p>
+              <div className="mt-8">
+                <FilmYoutube
+                  id="UQE_P4bFLa0"
+                  tytul="Błąd 440 albo 450 w KSeF? Co zrobić z odrzuconą fakturą"
+                  okladka="/okladki/film-kody-bledow-ksef.webp"
+                />
+              </div>
             </section>
             <section>
               <h2 className="mb-4 h2-sekcji">Pytania</h2>
@@ -141,6 +150,15 @@ export default function Page() {
               dateModified: dataZmiany("/strefa-wiedzy/kody-bledow-ksef", "2026-12-25"),
               author: { "@type": "Organization", name: "Fluxlab", url: "https://fluxlab.pl" },
               publisher: { "@type": "Organization", name: "Fluxlab", url: "https://fluxlab.pl" },
+              video: {
+                "@type": "VideoObject",
+                name: "Błąd 440 albo 450 w KSeF? Co zrobić z odrzuconą fakturą",
+                description: OPIS,
+                thumbnailUrl: "https://i.ytimg.com/vi/UQE_P4bFLa0/hqdefault.jpg",
+                uploadDate: "2026-12-26T06:48:31+01:00",
+                duration: "PT1M47S",
+                embedUrl: "https://www.youtube-nocookie.com/embed/UQE_P4bFLa0",
+              },
             },
             {
               "@context": "https://schema.org",
