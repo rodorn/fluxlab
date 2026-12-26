@@ -1,5 +1,5 @@
-import { OFERTA, brutto, poZaplacie, zlGr } from "@/lib/sprzedaz";
-import { DNI_PROBY } from "@/lib/stripe-opcje";
+import { OFERTA, brutto, maProbe, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import { BEZ_PROBY, DNI_PROBY } from "@/lib/stripe-opcje";
 import { zl } from "@/lib/wycena";
 
 const PUNKTY = [
@@ -24,9 +24,11 @@ const PUNKTY = [
 /** Punkty dla strony z płatnością online: kwota, faktura i to, co dzieje się po zapłacie. */
 function punktyKup(id: string) {
   const o = OFERTA[id];
-  const proba = o.miesiecznie
+  const proba = maProbe(o)
     ? ` Pierwsze ${DNI_PROBY} dni za darmo, rezygnujesz jednym mailem.`
-    : "";
+    : o.miesiecznie
+      ? ` ${BEZ_PROBY}`
+      : "";
   return PUNKTY.map(([t, tekst]) => {
     if (t === "Płatność")
       return [

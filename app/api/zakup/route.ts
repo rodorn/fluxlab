@@ -90,6 +90,7 @@ export async function POST(req: Request) {
       ? "Po płatności odezwiemy się w sprawie każdej pozycji z zamówienia."
       : poZaplacie(id, oferty[0]),
     miesiecznie && abonamentNetto <= LIMIT_BEZ_KARTY,
+    !oferty.some((o) => o.bezProby),
   );
   const test = dane.test === true;
   const meta: Record<string, string> = {

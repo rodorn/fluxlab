@@ -1,6 +1,10 @@
 /** Wspólne ustawienia Checkout: okres próbny, treści po polsku, odzyskiwanie porzuconych płatności. */
 export const DNI_PROBY = 14;
 
+/** To samo zdanie w Checkout, przy przycisku, w koszyku i na stronie po zakupie. */
+export const BEZ_PROBY =
+  "Płacisz od razu za pierwszy miesiąc. Rezygnujesz jednym mailem w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze.";
+
 /** Abonament do tej kwoty netto miesięcznie startuje bez karty. */
 export const LIMIT_BEZ_KARTY = 100;
 
@@ -9,8 +13,12 @@ export function opcjeCheckout(
   abonament: boolean,
   zaCoPlaci: string,
   bezKarty = false,
+  proba = true,
 ) {
-  if (abonament) {
+  if (abonament && !proba) {
+    p.set("payment_method_collection", "always");
+    p.set("custom_text[submit][message]", BEZ_PROBY);
+  } else if (abonament) {
     p.set("subscription_data[trial_period_days]", String(DNI_PROBY));
     if (bezKarty) {
       p.set("payment_method_collection", "if_required");

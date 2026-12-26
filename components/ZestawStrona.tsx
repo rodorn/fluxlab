@@ -38,8 +38,9 @@ export default function ZestawStrona() {
             </h3>
             <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
               {zl(STRONA.netto)} netto za stronę oraz {zl(OPIEKA.netto)} netto
-              miesięcznie za opiekę: 2 poprawki na kwartał i monitoring. Opieka
-              z 14 dniami za darmo.
+              miesięcznie za opiekę: 2 poprawki na kwartał i monitoring.
+              Pierwszy miesiąc opieki płacisz razem ze stroną, rezygnujesz w
+              dowolnym dniu.
             </p>
             <button
               type="button"

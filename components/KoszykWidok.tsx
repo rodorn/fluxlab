@@ -39,6 +39,7 @@ export default function KoszykWidok() {
   const platna = (p: PozycjaKoszyka) => !!p.oferta && !!OFERTA[p.oferta];
   const platne = koszyk.filter(platna);
   const reszta = koszyk.filter((p) => !platna(p));
+  const bezProby = platne.some((p) => OFERTA[p.oferta!].bezProby);
   const wKoszyku = new Set(platne.map((p) => p.oferta));
   const powiazanyId = platne
     .map((p) => POWIAZANE[p.oferta!])
@@ -293,14 +294,16 @@ export default function KoszykWidok() {
               </dl>
               <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
                 Kwoty netto, do zapłaty doliczamy 23% VAT:{" "}
-                {suma(false) > 0
-                  ? `teraz ${zlGr(brutto(suma(false)))} brutto`
+                {suma(false) + (bezProby ? suma(true) : 0) > 0
+                  ? `teraz ${zlGr(brutto(suma(false) + (bezProby ? suma(true) : 0)))} brutto`
                   : "teraz 0 zł"}
                 {suma(true) > 0 &&
                   `, abonamenty ${zlGr(brutto(suma(true)))} brutto miesięcznie`}
                 . Fakturę VAT wysyłamy w ciągu 1 dnia roboczego.
                 {suma(true) > 0 &&
-                  " Abonamenty mają 14 dni za darmo, pierwsza opłata abonamentowa dopiero po okresie próbnym."}
+                  (bezProby
+                    ? " W koszyku jest opieka nad stroną, więc pierwszy miesiąc wszystkich abonamentów płacisz od razu, bez okresu próbnego."
+                    : " Abonamenty mają 14 dni za darmo, pierwsza opłata abonamentowa dopiero po okresie próbnym.")}
                 {suma(true) > 0 &&
                   " Z abonamentu rezygnujesz w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze."}
               </p>

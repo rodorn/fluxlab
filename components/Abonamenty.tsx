@@ -26,7 +26,9 @@ export default function Abonamenty() {
                 {a.miesiecznie}
               </span>
               <span className="mt-1 block text-sm font-semibold text-gray-900 dark:text-white">
-                {DNI_PROBY} dni próby
+                {a.id === "strona"
+                  ? "rezygnacja w dowolnym dniu"
+                  : `${DNI_PROBY} dni próby`}
               </span>
             </Link>
             <ul className="mt-4 space-y-1 text-sm text-gray-700 dark:text-gray-300">

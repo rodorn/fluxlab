@@ -6,7 +6,8 @@ import PomiarZakupu from "@/components/PomiarZakupu";
 import AnimacjaWyslania from "@/components/AnimacjaWyslania";
 import CzyscOplacone from "@/components/CzyscOplacone";
 import KupOnline from "@/components/KupOnline";
-import { OFERTA, START_OD_RAZU, WYNIK_OD_RAZU } from "@/lib/sprzedaz";
+import { OFERTA, START_OD_RAZU, WYNIK_OD_RAZU, maProbe } from "@/lib/sprzedaz";
+import { BEZ_PROBY } from "@/lib/stripe-opcje";
 import { kwotaBruttoSesji } from "@/lib/stripe";
 
 export const metadata: Metadata = {
@@ -84,8 +85,9 @@ export default async function ZakupDziekujemy({
               </p>
               {o?.miesiecznie && (
                 <p className="mt-3 text-sm text-gray-600 dark:text-gray-300">
-                  Masz 14 dni za darmo. Pierwsza opłata abonamentowa dopiero po
-                  okresie próbnym, rezygnujesz jednym mailem.
+                  {maProbe(o)
+                    ? "Masz 14 dni za darmo. Pierwsza opłata abonamentowa dopiero po okresie próbnym, rezygnujesz jednym mailem."
+                    : BEZ_PROBY}
                 </p>
               )}
               {o?.miesiecznie && (
@@ -105,8 +107,10 @@ export default async function ZakupDziekujemy({
                     </li>
                     <li>
                       Rezygnujesz w dowolnym momencie jednym mailem na
-                      pawel@fluxlab.pl, przed końcem okresu próbnego bez żadnej
-                      opłaty.
+                      pawel@fluxlab.pl
+                      {maProbe(o)
+                        ? ", przed końcem okresu próbnego bez żadnej opłaty."
+                        : ". Za niewykorzystane dni zwracamy pieniądze."}
                     </li>
                   </ol>
                 </div>
@@ -134,7 +138,7 @@ export default async function ZakupDziekujemy({
                     Dołóż opiekę nad stroną
                   </p>
                   <p className="mt-1 mb-3 text-sm text-gray-600 dark:text-gray-300">
-                    {OFERTA["opieka-300"].nazwa}. Pierwsze 14 dni za darmo.
+                    {OFERTA["opieka-300"].nazwa}.
                   </p>
                   <KupOnline id="opieka-300" />
                 </div>

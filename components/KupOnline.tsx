@@ -2,9 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { przedzialOdWejscia, zglosZdarzenie } from "@/lib/zdarzenie";
-import { OFERTA, brutto, etykietaKup, poZaplacie, zlGr } from "@/lib/sprzedaz";
+import { OFERTA, brutto, etykietaKup, maProbe, poZaplacie, zlGr } from "@/lib/sprzedaz";
 import ZaufanieZakupu from "@/components/ZaufanieZakupu";
-import { DNI_PROBY, LIMIT_BEZ_KARTY } from "@/lib/stripe-opcje";
+import { BEZ_PROBY, DNI_PROBY, LIMIT_BEZ_KARTY } from "@/lib/stripe-opcje";
 import { zl } from "@/lib/wycena";
 import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
 import {
@@ -150,7 +150,7 @@ export default function KupOnline({
           : (etykieta ?? etykietaKup(id, o))}
       </button>
       <span className="mt-2 block text-center text-xs leading-snug text-gray-600 dark:text-gray-400">
-        {o.miesiecznie && (
+        {maProbe(o) && (
           <b className="block text-gray-900 dark:text-white">
             {DNI_PROBY} dni za darmo,{" "}
             {o.netto <= LIMIT_BEZ_KARTY
@@ -162,8 +162,9 @@ export default function KupOnline({
           {zlGr(brutto(o.netto))} z VAT 23%
         </b>{" "}
         ({zl(o.netto)} netto){o.miesiecznie ? " miesięcznie" : ""}.{" "}
+        {o.miesiecznie && !maProbe(o) ? `${BEZ_PROBY} ` : ""}
         {o.miesiecznie
-          ? o.netto <= LIMIT_BEZ_KARTY
+          ? maProbe(o) && o.netto <= LIMIT_BEZ_KARTY
             ? "Po okresie próbnym płacisz kartą przez Stripe, także Apple Pay."
             : "Płatność przez Stripe: karta, także Apple Pay."
           : "Płatność przez Stripe: BLIK, karta, Apple Pay."}{" "}

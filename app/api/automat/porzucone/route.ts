@@ -4,6 +4,7 @@ import { ramkaMaila } from "@/lib/dokumenty-mail";
 import { dane } from "@/lib/fl-dane";
 import { automatDozwolony } from "@/lib/fl-produkty";
 import { OFERTA } from "@/lib/sprzedaz";
+import { BEZ_PROBY } from "@/lib/stripe-opcje";
 import { stripe } from "@/lib/stripe";
 
 export const runtime = "nodejs";
@@ -44,6 +45,9 @@ export async function GET(req: Request) {
       .filter(Boolean)
       .join(", ");
     const abonament = s.mode === "subscription";
+    const bezProby = String(s.metadata.produkt)
+      .split(",")
+      .some((k) => OFERTA[k]?.bezProby);
     const w = await new Resend(process.env.RESEND_API_KEY).emails.send({
       from: FROM,
       to: email,
@@ -53,7 +57,7 @@ export async function GET(req: Request) {
         "Zamówienie czeka na dokończenie",
         `<p style="margin:0 0 12px">Zamówienie w sklepie Fluxlab${nazwy ? ` (${nazwy})` : ""} nie zostało opłacone do końca.</p>` +
           (abonament
-            ? `<p style="margin:0 0 12px">Abonament ma 14 dni za darmo. Kartę obciążymy dopiero po okresie próbnym, a rezygnujesz jednym mailem.</p>`
+            ? `<p style="margin:0 0 12px">${bezProby ? BEZ_PROBY : "Abonament ma 14 dni za darmo. Kartę obciążymy dopiero po okresie próbnym, a rezygnujesz jednym mailem."}</p>`
             : "") +
           `<p style="margin:0 0 16px"><a href="${url}" style="display:inline-block;background:#6e2cff;color:#fff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">Dokończ zamówienie</a></p>` +
           `<p style="margin:0">Jeśli czegoś zabrakło, odpowiedz na tę wiadomość, a pomożemy.</p>`,

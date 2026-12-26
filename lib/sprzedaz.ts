@@ -9,7 +9,11 @@ export type Oferta = {
   pole2?: string;
   wgraj?: "umowa" | "porownanie" | "pytanie" | "faktury" | "adres" | "ankieta";
   dostep?: string;
+  /** Abonament płatny od razu, bez okresu próbnego (pracę wykonuje człowiek). */
+  bezProby?: boolean;
 };
+
+export const maProbe = (o: Oferta) => o.miesiecznie && !o.bezProby;
 
 const ADRES = "Adres strony";
 const KONKURENCI = "Konkurenci: adresy po przecinku (opcjonalnie)";
@@ -589,6 +593,7 @@ export const OFERTA: Record<string, Oferta> = {
     miesiecznie: true,
     strona: "/opieka-nad-strona",
     pole: ADRES,
+    bezProby: true,
   },
   "opieka-600": {
     nazwa: "Opieka nad stroną: 5 poprawek na kwartał, monitoring",
@@ -596,6 +601,7 @@ export const OFERTA: Record<string, Oferta> = {
     miesiecznie: true,
     strona: "/opieka-nad-strona",
     pole: ADRES,
+    bezProby: true,
   },
   "opieka-1280": {
     nazwa: "Opieka nad stroną: 10 poprawek na kwartał, monitoring",
@@ -603,6 +609,7 @@ export const OFERTA: Record<string, Oferta> = {
     miesiecznie: true,
     strona: "/opieka-nad-strona",
     pole: ADRES,
+    bezProby: true,
   },
   "crm-pakiet": {
     nazwa: "Formularz, CRM i mail: gotowy pakiet",
@@ -964,13 +971,16 @@ const PRZYCISK: Record<string, string> = {
   "regulamin-ankieta": "Zamów regulamin sklepu",
   "crm-pakiet": "Zamów pakiet CRM",
   "spf-dkim-dmarc": "Zamów instrukcję poczty",
+  "opieka-300": "Zamów opiekę",
+  "opieka-600": "Zamów opiekę",
+  "opieka-1280": "Zamów opiekę",
   "polityka-hasel": "Zamów politykę haseł",
 };
 
 /** Domyślny napis przycisku zakupu: efekt zamiast „Kup online”. */
 export function etykietaKup(id: string, o: Oferta): string {
   const cena = `${zl(o.netto)}${o.miesiecznie ? "/mies." : ""} netto`;
-  if (o.miesiecznie) return `Zacznij 14 dni za darmo, potem ${cena}`;
+  if (maProbe(o)) return `Zacznij 14 dni za darmo, potem ${cena}`;
   return `${PRZYCISK[id] ?? "Zamów online"} za ${cena}`;
 }
 
