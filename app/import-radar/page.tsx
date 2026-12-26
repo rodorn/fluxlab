@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import LandingForm from "@/components/LandingForm";
 import RelatedProducts from "@/components/RelatedProducts";
 
@@ -114,11 +115,15 @@ export default function ImportRadarPage() {
               Liczymy pełny koszt sprowadzenia i porównujemy go z cenami w
               Polsce. Dostajesz jedną liczbę: ile zostaje na czysto.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a href="#zamow" className="btn-primary">
-                Zamawiam analizę za darmo
-              </a>
-            </div>
+            <FormularzKrotki
+              formId="import_radar"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Analiza jednego auta za 0 zł"
+              opisPlaceholder="Link do ogłoszenia albo budżet i typ auta"
+              przycisk="Zamawiam analizę za darmo"
+            />
           </div>
           </div>
         </section>
@@ -170,16 +175,16 @@ export default function ImportRadarPage() {
                   </p>
                 </div>
                 <span className="rounded-full bg-emerald-500/10 px-3 py-1 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                  Marża netto ok. 9 100 zł
+                  Marża netto ok. 15 400 zł
                 </span>
               </div>
               <dl className="mt-4 divide-y divide-gray-100 dark:divide-gray-700">
                 {[
                   ["Cena zakupu w Niemczech", "76 500 zł"],
-                  ["Akcyza (2.0 diesel)", "8 640 zł"],
+                  ["Akcyza 3,1% (1 995 cm³)", "2 370 zł"],
                   ["Transport i opłaty", "3 200 zł"],
                   ["Tłumaczenia i rejestracja", "1 060 zł"],
-                  ["Koszt końcowy", "89 400 zł"],
+                  ["Koszt końcowy", "83 130 zł"],
                   ["Mediana ceny w Polsce", "98 500 zł"],
                 ].map(([label, value], i, arr) => (
                   <div

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
@@ -128,17 +129,15 @@ export default function CzasReakcjiNaLeada() {
                 Automatyzujemy drogę leada tak, żeby handlowiec wiedział o nim w
                 kilka sekund.
               </p>
-              <div className="mt-8 flex">
-                <TrackedCTA
-                  href="#formularz"
-                  location="article_speed_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_article_audit"
-                  className="btn-primary"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
-              </div>
+              <FormularzKrotki
+                formId="czas_reakcji"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Powiadomienie o leadzie od 900 zł netto, 5 dni"
+                opisPlaceholder="Skąd przychodzą leady i kto je odbiera?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

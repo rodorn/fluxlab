@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import LandingForm from "@/components/LandingForm";
 import RelatedProducts from "@/components/RelatedProducts";
 
@@ -89,11 +90,15 @@ export default function AudytGoogleAdsPage() {
               tracisz co miesiąc, i dajemy gotową listę wykluczeń. 69 zł, z
               gwarancją zwrotu.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a href="#zamow" className="btn-primary">
-                Zamawiam mini-audyt za 69 zł
-              </a>
-            </div>
+            <FormularzKrotki
+              formId="google_ads"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Mini-audyt Google Ads za 69 zł"
+              opisPlaceholder="Budżet miesięczny i od kiedy działają kampanie"
+              przycisk="Zamawiam mini-audyt za 69 zł"
+            />
           </div>
         </section>
 
