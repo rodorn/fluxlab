@@ -672,7 +672,7 @@ export const poradnikiChatbot: Poradnik[] = [
           "Udział rozwiązanych przez bota: ułamek pytań zamkniętych bez człowieka. Na starcie przyjmij ostrożnie, potem zmierz.",
           "Koszty miesięczne bota: abonament lub opłaty za użycie, czas osoby, która go nadzoruje i uzupełnia wiedzę, oraz dodatkowe narzędzia.",
         ],
-        uwaga: "Osobno zapisz koszt jednorazowy wdrożenia i rozłóż go na wybrany okres, na przykład dwanaście miesięcy. Ceny konkretnych rozwiązań sprawdź u dostawców.",
+        uwaga: "Osobno zapisz koszt jednorazowy wdrożenia i rozłóż go na wybrany okres, na przykład dwanaście miesięcy. U nas wdrożenie asystenta kosztuje od 790 zł netto, opieka 190 zł netto miesięcznie albo zero, a gotowy czat na stronę 99 zł netto miesięcznie.",
       },
       {
         h: "Wzór na zysk i próg opłacalności",
@@ -684,34 +684,34 @@ export const poradnikiChatbot: Poradnik[] = [
       {
         h: "Przykład z założeniami: biuro podróży",
         p: [
-          "Wszystkie liczby poniżej to przykładowe założenia, a nie dane rynkowe ani wyniki żadnej firmy. Podstaw swoje. Koszty miesięczne 1200 zł składają się z abonamentu lub opłat za użycie (około 800 zł), czasu opiekuna bota (4 godziny po 60 zł, czyli 240 zł) i dodatkowych narzędzi (160 zł).",
+          "Opieka, serwer i wdrożenie to kwoty netto z naszego cennika. Liczba pytań, udział bota i opłata za model językowy to założenia, więc podstaw swoje. Koszty miesięczne 570 zł składają się z opieki (190 zł), serwera (90 zł), opłaty za model językowy (50 zł) i czasu opiekuna bota (4 godziny po 60 zł, czyli 240 zł).",
         ],
         tabela: {
-          naglowki: ["Wielkość", "Założenie przykładowe"],
+          naglowki: ["Wielkość", "W przykładzie"],
           wiersze: [
             ["Powtarzalne pytania miesięcznie", "600"],
             ["Czas na jedno pytanie", "5 minut (około 0,083 godziny)"],
             ["Koszt godziny pracy", "60 zł"],
             ["Udział rozwiązanych przez bota", "40%"],
-            ["Koszty miesięczne bota", "1200 zł"],
-            ["Koszt wdrożenia rozłożony na 12 miesięcy", "300 zł miesięcznie"],
+            ["Koszty miesięczne bota", "570 zł"],
+            ["Wdrożenie za 1500 zł rozłożone na 12 miesięcy", "125 zł miesięcznie"],
           ],
         },
       },
       {
         h: "Wynik i trzy warianty",
         p: [
-          "Rachunek dla założeń z tabeli: pytania rozwiązane przez bota to 600 × 40%, czyli 240 miesięcznie. Zaoszczędzony czas to 240 × 5 minut, czyli 1200 minut, w sumie 20 godzin. Oszczędność wynosi 20 godzin × 60 zł, czyli 1200 zł. Koszty razem to 1200 zł plus 300 zł, czyli 1500 zł. Wynik to minus 300 zł miesięcznie: na samej oszczędności czasu bot się jeszcze nie zwraca.",
-          "Próg opłacalności wynosi 1500 zł ÷ (0,083 godziny × 60 zł), czyli około 300 pytań rozwiązanych przez bota miesięcznie. Przy 240 jesteś poniżej, przy 360 powyżej. Dlatego licz zawsze trzy warianty udziału rozwiązanych pytań.",
+          "Rachunek dla założeń z tabeli: pytania rozwiązane przez bota to 600 × 40%, czyli 240 miesięcznie. Zaoszczędzony czas to 240 × 5 minut, czyli 1200 minut, w sumie 20 godzin. Oszczędność wynosi 20 godzin × 60 zł, czyli 1200 zł. Koszty razem to 570 zł plus 125 zł, czyli 695 zł. Wynik to plus 505 zł miesięcznie.",
+          "Jedno rozwiązane pytanie to 5 zł oszczędności, więc próg opłacalności wynosi 695 zł ÷ 5 zł, czyli około 140 pytań rozwiązanych przez bota miesięcznie. Udział bota jest niepewny, dlatego licz zawsze trzy warianty.",
         ],
         tabela: {
-          naglowki: ["Wariant", "Udział bota", "Pytania rozwiązane", "Oszczędność", "Wynik po kosztach 1500 zł"],
+          naglowki: ["Wariant", "Udział bota", "Pytania rozwiązane", "Oszczędność", "Wynik po kosztach 695 zł"],
           wiersze: [
-            ["Ostrożny", "25%", "150", "750 zł", "minus 750 zł"],
-            ["Środkowy", "40%", "240", "1200 zł", "minus 300 zł"],
-            ["Optymistyczny", "60%", "360", "1800 zł", "plus 300 zł"],
+            ["Ostrożny", "25%", "150", "750 zł", "plus 55 zł"],
+            ["Środkowy", "40%", "240", "1200 zł", "plus 505 zł"],
+            ["Optymistyczny", "60%", "360", "1800 zł", "plus 1105 zł"],
           ],
-          podpis: "Jeśli tylko wariant optymistyczny wychodzi na plus, to sygnał ostrzegawczy. Ten sam efekt da 900 pytań miesięcznie przy 40% udziału.",
+          podpis: "Przy 300 pytaniach miesięcznie i udziale 40% bot rozwiązuje ich 120, a wynik spada do minus 95 zł. Wtedy lepszy jest gotowy czat za 99 zł netto miesięcznie, bez wdrożenia.",
         },
       },
       {
@@ -747,7 +747,7 @@ export const poradnikiChatbot: Poradnik[] = [
     faq: [
       {
         q: "Od jakiej liczby pytań chatbot zaczyna się opłacać?",
-        a: "Jednej liczby nie ma, bo zależy od kosztów miesięcznych i wartości godziny pracy. Próg liczysz wzorem z tekstu: koszty miesięczne dzielone przez oszczędność na jednym pytaniu. W przykładzie z założeniami wychodzi około 300 pytań rozwiązanych przez bota miesięcznie.",
+        a: "Jednej liczby nie ma, bo zależy od kosztów miesięcznych i wartości godziny pracy. Próg liczysz wzorem z tekstu: koszty miesięczne dzielone przez oszczędność na jednym pytaniu. W przykładzie z naszym cennikiem wychodzi około 140 pytań rozwiązanych przez bota miesięcznie.",
       },
       {
         q: "Czy do rachunku wliczać koszt wdrożenia?",
@@ -770,10 +770,10 @@ export const poradnikiChatbot: Poradnik[] = [
       { href: "/automatyzacja-ai", tytul: "Automatyzacja AI dla firm" },
     ],
     cta: {
-      tytul: "Policz koszt powtarzalnej pracy",
-      opis: "Wpisz liczbę pytań, czas i stawkę, a zobaczysz, ile kosztuje ręczna obsługa miesięcznie.",
-      href: "/narzedzia/koszt-recznej-pracy",
-      przycisk: "Policz koszt ręcznej pracy",
+      tytul: "Wypróbuj asystenta na swojej stronie",
+      opis: "Wpisz adres strony i od razu porozmawiaj z asystentem, który ją przeczytał. Wdrożenie od 790 zł netto.",
+      href: "/asystent-ai-na-stronie#narzedzie",
+      przycisk: "Wypróbuj za darmo",
     },
   },
   {
@@ -923,7 +923,7 @@ export const poradnikiChatbot: Poradnik[] = [
         h: "Jak ustalić punkt odniesienia przed startem",
         p: [
           "Wskaźniki bez punktu odniesienia niewiele mówią. Przed startem policz, ile zapytań dziennie trafia do firmy, ile z nich to pytania powtarzalne i ile czasu zajmuje ich obsługa. Po starcie porównuj tygodnie między sobą, a nie z wartościami „z internetu”, bo każda firma ma inną mieszankę pytań. Dopóki nie masz kilku tygodni danych, cel wyrażaj kierunkiem (więcej rozmów zamkniętych, mniej nietrafnych przekazań), a nie sztywną liczbą.",
-          "Koszt rozmowy policz tak: jeśli bot kosztuje 1200 zł miesięcznie i obsłużył 800 rozmów, jedna rozmowa to 1,50 zł. Rozmowa obsłużona przez pracownika przy założeniu 5 minut i 60 zł za godzinę kosztuje 5 zł. To tylko ilustracja, ale pokazuje, że porównanie ma sens dopiero po doliczeniu rozmów, które bot przekazał człowiekowi. Jeśli z 800 rozmów bot przekazał człowiekowi 240, te 240 kosztuje tyle co zwykła obsługa, więc realny koszt średni to suma obu części podzielona przez wszystkie rozmowy. Pamiętaj też, że metrykę liczysz na tej samej próbie rozmów, na której oceniasz koszt, bo inaczej porównujesz niepasujące okresy. Dlatego zestawiaj koszt z odsetkiem rozmów zamkniętych bez człowieka: tani bot, który zamyka 20% rozmów, zmienia niewiele, a bot zamykający 60% zmienia dużo nawet przy wyższym abonamencie.",
+          "Koszt rozmowy policz tak: jeśli bot kosztuje 600 zł miesięcznie i obsłużył 800 rozmów, jedna rozmowa to 0,75 zł. Rozmowa obsłużona przez pracownika przy założeniu 5 minut i 60 zł za godzinę kosztuje 5 zł. To tylko ilustracja, ale pokazuje, że porównanie ma sens dopiero po doliczeniu rozmów, które bot przekazał człowiekowi. Jeśli z 800 rozmów bot przekazał człowiekowi 240, te 240 kosztuje tyle co zwykła obsługa, więc realny koszt średni to suma obu części podzielona przez wszystkie rozmowy. Pamiętaj też, że metrykę liczysz na tej samej próbie rozmów, na której oceniasz koszt, bo inaczej porównujesz niepasujące okresy. Dlatego zestawiaj koszt z odsetkiem rozmów zamkniętych bez człowieka: tani bot, który zamyka 20% rozmów, zmienia niewiele, a bot zamykający 60% zmienia dużo nawet przy wyższym abonamencie.",
         ],
       },
       {
