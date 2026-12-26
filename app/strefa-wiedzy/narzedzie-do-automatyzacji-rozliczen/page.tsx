@@ -38,7 +38,30 @@ const faq: { q: string; a: string }[] = [
   },
   {
     q: "Ile kosztuje takie wdrożenie?",
-    a: "Make albo Zapier to kilkadziesiąt do kilkuset złotych miesięcznie. Własny skrypt to jednorazowy koszt wykonania i utrzymania, który wycenia się po zobaczeniu procesu.",
+    a: "Abonament Make albo Zapiera to kilkadziesiąt do kilkuset złotych miesięcznie. Zbudowanie prostego przepływu kosztuje u nas 790 do 1 500 zł netto, rozbudowanego 1 500 do 3 500 zł netto.",
+  },
+];
+
+const POZIOMY = [
+  {
+    nazwa: "Funkcja w programie księgowym albo ERP",
+    kiedy: "Typowe zadania, na przykład faktury cykliczne i przypomnienia o płatności.",
+    koszt: "Często w cenie programu",
+  },
+  {
+    nazwa: "Make albo Zapier",
+    kiedy: "Kilkadziesiąt dokumentów miesięcznie i proste połączenie poczty z programem księgowym.",
+    koszt: "Kilkadziesiąt do kilkuset złotych miesięcznie",
+  },
+  {
+    nazwa: "n8n na własnym serwerze",
+    kiedy: "Kilka systemów, większa liczba dokumentów albo dane, które mają zostać w firmie.",
+    koszt: "Zbudowanie od 790 zł netto, serwer 30 do 90 zł miesięcznie",
+  },
+  {
+    nazwa: "Własny skrypt na API",
+    kiedy: "Złożone reguły albo program, którego nie obsługują gotowe narzędzia.",
+    koszt: "Wycena po opisie procesu",
   },
 ];
 
@@ -88,12 +111,43 @@ export default function NarzedzieDoAutomatyzacjiRozliczen() {
               </p>
             </section>
             <section>
-              <h2 className="mb-4 h2-sekcji">Trzy poziomy</h2>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Funkcje wbudowane w program księgowy lub ERP: najtańsze, ale
-                tylko dla przewidzianych scenariuszy. Make i Zapier: łączą
-                różne systemy bez kodu. Własny skrypt na API: pełna kontrola,
-                gdy reguły są złożone, a dokumentów dużo.
+              <h2 className="mb-4 h2-sekcji">Które narzędzie polecamy i dlaczego</h2>
+              <p className="mb-5 text-gray-600 dark:text-gray-400 leading-relaxed">
+                Najpierw sprawdź, czy Twój program księgowy nie robi tego sam.
+                Jeśli nie, przy kilku systemach polecamy n8n na własnym
+                serwerze: nie płacisz za każdą operację, a dane zostają u
+                Ciebie.
+              </p>
+              <ul className="space-y-3">
+                {POZIOMY.map((x) => (
+                  <li
+                    key={x.nazwa}
+                    className="rounded-2xl border border-gray-200 p-5 dark:border-gray-700"
+                  >
+                    <h3 className="font-semibold text-gray-900 dark:text-white">
+                      {x.nazwa}
+                    </h3>
+                    <p className="mt-1 text-gray-600 dark:text-gray-400">{x.kiedy}</p>
+                    <p className="mt-1 text-sm font-semibold text-accent">{x.koszt}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 text-gray-600 dark:text-gray-400 leading-relaxed">
+                Zobacz, co obejmuje{" "}
+                <Link
+                  href="/automatyzacja-procesow-biznesowych"
+                  className="text-accent hover:underline"
+                >
+                  automatyzacja procesów w firmie
+                </Link>{" "}
+                i{" "}
+                <Link
+                  href="/wdrozenie-n8n-cena"
+                  className="text-accent hover:underline"
+                >
+                  ile kosztuje wdrożenie n8n
+                </Link>
+                .
               </p>
             </section>
             <section>
@@ -135,7 +189,7 @@ export default function NarzedzieDoAutomatyzacjiRozliczen() {
             <PrevNextArticle currentHref="/strefa-wiedzy/narzedzie-do-automatyzacji-rozliczen" />
           </div>
         </div>
-        <CTA naglowek="Chcesz sprawdzić, który poziom pasuje do Twoich rozliczeń?" />
+        <CTA naglowek="Napisz, co dziś przepisujesz, odpiszemy z ceną" />
       </main>
       <Footer />
 
