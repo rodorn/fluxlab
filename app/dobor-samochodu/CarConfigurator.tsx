@@ -2746,7 +2746,7 @@ export default function CarConfigurator() {
                   ? "text-accent"
                   : i < step
                     ? "text-gray-600 dark:text-gray-400"
-                    : "text-gray-600 dark:text-gray-600"
+                    : "text-gray-600 dark:text-gray-400"
               }`}
             >
               {title}
