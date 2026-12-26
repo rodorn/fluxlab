@@ -950,7 +950,8 @@ export function poZaplacie(id: string, o: Oferta): string {
       "formularz-zgloszenia",
     ].includes(id) ||
     id.startsWith("lead-") ||
-    id.startsWith("monitoring-")
+    id.startsWith("monitoring-") ||
+    id === "https-pilnowanie"
   )
     return "Usługa uruchamia się sama, w kilka minut dostajesz mail startowy.";
   return "Dostajesz potwierdzenie mailem, a w 1 dzień roboczy odzywamy się, żeby zacząć pracę.";
