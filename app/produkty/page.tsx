@@ -32,11 +32,11 @@ const cenaProduktu = (href: string) =>
   PRODUCTS_ALL.find((p) => p.href === href)?.price ?? "";
 
 const CO_CHCESZ = [
-  { cel: "Zamówić stronę firmową", href: "/strony-www", cena: cenaProduktu("/strony-www") },
+  { cel: "Zamówić stronę firmową", href: "/strony-www", cena: "1 050 zł" },
+  { cel: "Zamówić landing page", href: "/landing-page-na-zamowienie", cena: "od 490 zł" },
   { cel: "Naprawić obecną stronę", href: "/naprawa-strony", cena: "od 150 zł" },
   { cel: "Zautomatyzować proces", href: "/automatyzacja-procesow-biznesowych", cena: "od 900 zł" },
-  { cel: "Połączyć formularz z CRM i mailem", href: "/pakiet-formularz-crm-mail", cena: cenaProduktu("/pakiet-formularz-crm-mail") },
-  { cel: "Dodać asystenta AI", href: "/asystent-ai-na-stronie", cena: cenaProduktu("/asystent-ai-na-stronie") },
+  { cel: "Połączyć dwa programy", href: "/integracje-api", cena: "od 299 zł" },
   { cel: "Podłączyć KSeF", href: "/ksef-integracja", cena: cenaProduktu("/ksef-integracja") },
 ];
 
@@ -199,8 +199,9 @@ export default function ProduktyPage() {
                 <p className="section-label mb-3">Cennik</p>
                 <h1 className="h1-strony">Usługi ze stałą ceną</h1>
                 <p className="mt-4 text-lg leading-relaxed text-gray-600 dark:text-gray-400">
-                  Od raportu za 19 zł po abonamenty i wdrożenia. Każda pozycja
-                  ma podaną kwotę wejścia i konkretny efekt.
+                  Strona w 2 dni, pierwszy zautomatyzowany proces w 5 dni
+                  roboczych. Cenę znasz przed startem. Pierwsze zlecenie przez
+                  Useme: pieniądze trafiają do nas dopiero po Twoim odbiorze.
                 </p>
                 <h2
                   id="co-chcesz"
@@ -246,16 +247,6 @@ export default function ProduktyPage() {
                   Narzędzia
                 </Link>
                 .
-              </p>
-              <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                Z darmowego narzędzia{" "}
-                <Link
-                  href="/adresy-do-edoreczen"
-                  className="font-semibold text-accent hover:underline"
-                >
-                  Adresy do e-Doręczeń
-                </Link>{" "}
-                wysłaliśmy 314 wyników na maile, od 6 listopada do 5 grudnia.
               </p>
             </div>
           </div>
@@ -345,20 +336,17 @@ export default function ProduktyPage() {
                 id="budzet-2026"
                 className="text-xl font-bold text-gray-900 dark:text-white md:text-2xl"
               >
-                Odbierz fakturę w grudniu i obniż podatek za 2026
+                Strona jeszcze w kosztach 2026
               </h2>
               <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-                Wydatek firmowy z fakturą do 31 grudnia trafia do kosztów 2026
-                (skala i liniowy, nie ryczałt). Zamawiasz online, fakturę VAT
-                dostajesz po opłaceniu, a start pracy ustalamy razem, także na
-                styczeń.
+                Stronę do 5 podstron robimy w 2 dni. Żeby trafiła do kosztów
+                2026 (skala i liniowy, nie ryczałt), praca i faktura muszą być
+                gotowe do 31 grudnia, sama przedpłata nie wystarczy. Datę
+                odbioru potwierdzimy, zanim zapłacisz.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
-                <Link
-                  href="/ksef-integracja"
-                  className="btn-primary inline-flex"
-                >
-                  Integracja z KSeF od 1 900 zł netto
+                <Link href="#krotki-cennik_gora" className="btn-primary inline-flex">
+                  Zapytaj o termin strony za 1 050 zł
                 </Link>
               </div>
             </div>
@@ -444,7 +432,7 @@ export default function ProduktyPage() {
             ))}
           </div>
           <p className="mt-4 text-center text-xs text-gray-500 dark:text-gray-400">
-            Ceny netto. Cennik aktualny na 5 listopada 2026.
+            Ceny netto. Cennik aktualny na 26 grudnia 2026.
           </p>
         </section>
 
