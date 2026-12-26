@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FaqSekcja from "@/components/FaqSekcja";
@@ -171,6 +172,15 @@ export default function PorownaniePage() {
                 znaczy dla kosztu, czasu i własności, także tam, gdzie wypadamy
                 słabiej.
               </p>
+              <FormularzKrotki
+                formId="porownanie"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Podpowiemy, która droga pasuje do Ciebie"
+                opisPlaceholder="Co dziś robicie ręcznie?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>

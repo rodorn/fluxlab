@@ -92,6 +92,10 @@ const OPISY: Record<string, OpisFormularza> = {
     podpowiedzi: ["ERP", "Sklep internetowy", "Własny program", "Excel"],
     placeholder: "np. faktury wystawiamy w Subiekcie, ok. 100 miesięcznie",
   },
+  diagnosis_oze: {
+    podpowiedzi: ["Pompa ciepła", "Fotowoltaika", "Magazyn energii", "Zapytania do CRM"],
+    placeholder: "np. kalkulator pomp ciepła, zapytania na maila handlowca",
+  },
   order_sprawdz_auto: {
     podpowiedzi: ["Price-check, 5 zł", "Pełny raport, 15 zł"],
     placeholder: "Link do ogłoszenia z Otomoto lub OLX",

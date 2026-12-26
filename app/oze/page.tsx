@@ -54,12 +54,18 @@ export default function OzePage() {
               zapytanie z jego wyborem, więc pierwsza rozmowa zaczyna się od
               konkretów. Wypróbuj poniżej.
             </p>
-            <a
-              href="#kontakt"
-              className="mt-5 inline-flex rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white"
-            >
-              Umów rozmowę
-            </a>
+            <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link href="/kalkulator-pv-z-magazynem#cennik" className="btn-primary">
+                Gotowy kalkulator za 99 zł/mies. netto
+              </Link>
+              <a href="#kontakt" className="text-sm font-semibold text-accent">
+                Wersja na zamówienie ↓
+              </a>
+            </div>
+            <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+              14 dni za darmo, bez podawania karty. Wstawiasz jeden kod, ceny i
+              kontakt są Twoje.
+            </p>
           </div>
         </section>
 
@@ -77,6 +83,12 @@ export default function OzePage() {
               Ceny i parametry w kalkulatorze są demonstracyjne, firma wpisuje
               własne. W tej wersji formularz niczego nie wysyła.
             </p>
+            <Link
+              href="/kalkulator-pv-z-magazynem#cennik"
+              className="btn-primary mt-5 w-full text-center sm:w-auto"
+            >
+              Chcę kalkulator na swojej stronie
+            </Link>
           </div>
         </section>
 
@@ -132,9 +144,9 @@ export default function OzePage() {
         <section id="kontakt" className="scroll-mt-20 container-wide pb-20">
           <LandingForm
             formId="diagnosis_oze"
-            heading="Chcę taki kalkulator na stronie mojej firmy"
-            intro="Napisz kilka słów o firmie, umówimy rozmowę o wersji dla Ciebie."
-            submitLabel="Umów rozmowę"
+            heading="Kalkulator na zamówienie dla firmy OZE"
+            intro="Napisz, co klient ma policzyć i dokąd ma trafiać zapytanie. Odpiszemy z ceną, codziennie w godz. 11–24."
+            submitLabel="Wyślij, odpiszemy z ceną"
           />
         </section>
       </main>

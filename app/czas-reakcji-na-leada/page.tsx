@@ -5,7 +5,6 @@ import Footer from "@/components/Footer";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import TrackedCTA from "@/components/TrackedCTA";
 import GraZlapLeada from "@/components/GraZlapLeada";
 import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 
