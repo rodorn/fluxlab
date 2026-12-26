@@ -150,7 +150,7 @@ export default function KsefIntegracja() {
       faq={[
         {
           q: "Od kiedy KSeF jest obowiązkowy?",
-          a: `${PODATNICY.map((p) => p.opis).join(" ")} Odbierać faktury w KSeF muszą wszyscy od 1 lutego 2026. Do 31 grudnia 2026 nie ma kar za błędy, a od 1 stycznia 2027 numer KSeF trzeba podawać przy płatności.`,
+          a: `${PODATNICY.map((p) => p.opis).join(" ")} Odbierać faktury w KSeF muszą wszyscy od 1 lutego 2026. Kary za błędy przesunięto na 1 stycznia 2028, ale od 1 stycznia 2027 numer KSeF trzeba podawać przy płatności.`,
         },
         {
           tytul: "Zmiany od 1 stycznia 2027",
@@ -177,7 +177,11 @@ export default function KsefIntegracja() {
         },
         {
           q: "Zdążymy przed 1 stycznia 2027?",
-          a: "Typowe wdrożenie zajmuje kilka tygodni, więc tak. Grudzień 2026 będzie jednak najgorszym momentem na start.",
+          a: "Połączenie Twojego programu z KSeF zajmuje kilka tygodni, więc przed 1 stycznia już nie. Od ręki włączysz za to wystawianie faktur z Excela (49 zł netto miesięcznie) i faktury kosztowe na maila (29 zł netto miesięcznie). Oba możesz zostawić tylko na czas wdrożenia i zrezygnować w dowolnym dniu.",
+          linki: [
+            { fraza: "wystawianie faktur z Excela", href: "/faktury-z-excela-do-ksef" },
+            { fraza: "faktury kosztowe na maila", href: "/faktury-kosztowe-z-ksef-na-mail" },
+          ],
         },
       ]}
       formId="ksef"

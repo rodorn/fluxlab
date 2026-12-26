@@ -91,7 +91,7 @@ const faq = [
   {
     question: "Od kiedy biuro musi odbierać faktury klientów w KSeF?",
     answer:
-      "Odbierać faktury w KSeF muszą wszyscy od 1 lutego 2026. Do 31 grudnia 2026 nie ma kar za błędy, a od 1 stycznia 2027 numer KSeF trzeba podawać przy płatności, więc pobieranie faktur warto spiąć z księgowością jeszcze w tym roku.",
+      "Odbierać faktury w KSeF muszą wszyscy od 1 lutego 2026. Kary za błędy przesunięto na 1 stycznia 2028, ale od 1 stycznia 2027 numer KSeF trzeba podawać przy płatności, więc pobieranie faktur warto spiąć z księgowością.",
   },
   {
     question: "Ile kosztuje wdrożenie automatyzacji w biurze rachunkowym?",
