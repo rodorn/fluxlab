@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import KupOnline from "@/components/KupOnline";
 import { OFERTA } from "@/lib/sprzedaz";
@@ -452,6 +453,10 @@ export default function AutomatyzacjaDlaEcommerce() {
             ))}
           </div>
         </div>
+<KtoToWdrozy pytanie="Kto połączy sklep, Allegro i magazyn?">
+<p>FluxLab: spinamy sklep z Allegro, magazynem, kurierem i programem do faktur, żeby stany i zamówienia zgadzały się bez przepisywania. Pracujemy zdalnie w całej Polsce.</p>
+<p>Stany między dwoma kanałami to 889 do 2 190 zł netto, faktury do zamówień 299 do 990 zł. Cenę dla Twojego sklepu podajemy przed startem.</p>
+</KtoToWdrozy>
       </main>
 
       {/* Service Schema */}

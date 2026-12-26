@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import TrackedCTA from "@/components/TrackedCTA";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
@@ -421,6 +422,10 @@ export default function AutomatyzacjaLeadowCRM() {
             ]}
           />
         </div>
+<KtoToWdrozy pytanie="Kto wdroży obsługę leadów: formularz, CRM i follow-up?">
+<p>FluxLab, zdalnie w całej Polsce, w Twoim obecnym CRM. Zapytanie z formularza samo zakłada kontakt, dostaje opiekuna, a klient od razu dostaje odpowiedź mailem.</p>
+<p>Formularz, CRM i mail w jednym kosztują 1 200 zł netto i są gotowe w 5 dni. Automatyczne przypomnienia po ofercie to {" "}<Link href="/automatyzacja-follow-up" className="text-accent underline underline-offset-2">od 1 800 zł netto</Link>. Wdrożenie prowadzi Paweł Iwanek.</p>
+</KtoToWdrozy>
         <CTA naglowek="Sprawdź, czy Twoje leady mogą dostać odpowiedź w minutę" />
       </main>
       <Footer />

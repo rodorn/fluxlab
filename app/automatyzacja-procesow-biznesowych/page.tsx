@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
@@ -259,6 +260,10 @@ export default function AutomatyzacjaProcesowBiznesowych() {
           <SkladajAutomatyzacje />
         </div>
 
+<KtoToWdrozy pytanie="Komu zlecić automatyzację procesów w firmie?">
+<p>FluxLab z Lublina automatyzuje procesy w małych i średnich firmach, zdalnie w całej Polsce. Najczęściej łączymy formularze, pocztę, CRM i program do faktur, które dziś działają osobno.</p>
+<p>Pierwszy etap to jeden proces za 900 do 1 500 zł netto, gotowy w 5 dni roboczych. Sprawdzasz nas na nim, zanim zlecisz resztę. Projekt od rozmowy do odbioru prowadzi Paweł Iwanek.</p>
+</KtoToWdrozy>
         <CTA naglowek="Sprawdź, ile godzin w tygodniu zwróci Ci automatyzacja" />
       </main>
 

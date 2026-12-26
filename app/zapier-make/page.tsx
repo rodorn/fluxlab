@@ -7,6 +7,7 @@ import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import CennikIPrzyklady from "@/components/CennikIPrzyklady";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
 
@@ -225,6 +226,10 @@ export default function ZapierMake() {
           ]}
           wstep="Zbudował je Paweł Iwanek, który prowadzi też Twoje wdrożenie. Oba przykłady to własny kod, nie Zapier ani Make."
         />
+<KtoToWdrozy pytanie="Kto wdraża automatyzacje w Make i Zapierze?">
+<p>FluxLab, zdalnie w całej Polsce. Najpierw sprawdzamy, czy przy Twojej liczbie operacji taniej wyjdzie Zapier, Make czy n8n, potem budujemy przepływ na Twoim koncie.</p>
+<p>Połączenie dwóch systemów w jedną stronę to 299 do 990 zł netto, pierwszy etap automatyzacji 900 do 1 500 zł. Wdrożenie prowadzi Paweł Iwanek.</p>
+</KtoToWdrozy>
         <CTA naglowek="Sprawdź, które narzędzie lepiej obsłuży Twój proces" />
       </main>
 

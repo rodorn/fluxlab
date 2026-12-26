@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
@@ -247,6 +248,10 @@ export default function N8nPage() {
             </>
           }
         />
+<KtoToWdrozy pytanie="Kto wdraża automatyzacje n8n dla firm?">
+<p>FluxLab z Lublina, zdalnie w całej Polsce. Stawiamy n8n na Twoim serwerze albo w chmurze, budujemy przepływy i zostawiamy Ci pełną konfigurację, więc nie jesteś od nas zależny.</p>
+<p>Prosty przepływ kosztuje 790 do 1 500 zł netto. Projekt prowadzi Paweł Iwanek, a przed zleceniem możesz obejrzeć nasz przykładowy przepływ na GitHubie.</p>
+</KtoToWdrozy>
         <CTA naglowek="Sprawdź, czy n8n pasuje do procesów w Twojej firmie" />
       </main>
 

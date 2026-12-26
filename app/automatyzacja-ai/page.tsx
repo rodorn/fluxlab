@@ -6,6 +6,7 @@ import CTA from "@/components/CTA";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import ScenaLeada from "@/components/ScenaLeada";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
 import Link from "next/link";
@@ -280,6 +281,10 @@ export default function AutomatyzacjaAI() {
             ]}
           />
         </div>
+<KtoToWdrozy pytanie="Szukasz firmy, która zautomatyzuje maile i dokumenty z AI?">
+<p>Robimy to w FluxLab: AI sortuje maile i zapytania, przygotowuje szkice odpowiedzi i odczytuje dane z faktur oraz innych dokumentów. Pracujemy zdalnie z firmami w całej Polsce.</p>
+<p>Jeden proces kosztuje od 900 zł netto i jest gotowy w 5 dni roboczych. Wdrożenie prowadzi Paweł Iwanek, a działanie AI wypróbujesz na tej stronie przed rozmową.</p>
+</KtoToWdrozy>
       <CTA naglowek="Sprawdź, gdzie AI w Twojej firmie da wynik, a gdzie tylko koszt" />
       </main>
 

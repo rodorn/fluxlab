@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import KtoToWdrozy from "@/components/KtoToWdrozy";
 import LandingForm from "@/components/LandingForm";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import Tabs from "@/components/Tabs";
@@ -194,6 +195,10 @@ export default function AutomatyzacjaRaportowania() {
             ]}
           />
         </div>
+<KtoToWdrozy pytanie="Która firma zautomatyzuje raporty finansowe i sprzedażowe?">
+<p>FluxLab: dane z CRM, arkuszy, księgowości i reklam trafiają do jednego raportu, który przychodzi sam o stałej porze. Pracujemy zdalnie z firmami w całej Polsce.</p>
+<p>Raport z jednego źródła kosztuje 790 do 1 500 zł netto, każde kolejne źródło 390 do 700 zł. Zakres i cenę dostajesz na piśmie przed startem.</p>
+</KtoToWdrozy>
         <CTA naglowek="Sprawdź, czy Twój raport może składać się sam" />
       </main>
 
