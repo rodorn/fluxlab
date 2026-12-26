@@ -16,6 +16,7 @@ const BEZ_PASKA = [
   "/demo",
   "/polityka",
   "/regulamin",
+  "/w",
 ];
 
 // Landingi z reklam: pasek z trzema drogami kontaktu zamiast jednego przycisku.
