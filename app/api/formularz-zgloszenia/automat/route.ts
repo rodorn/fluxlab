@@ -33,7 +33,7 @@ function powitanie(nazwa: string, token: string) {
     `1. Wyślij zgłoszenia na ten adres (POST, pola dowolne):\n${adres}\n\nGotowy formularz HTML do wklejenia na stronę:`;
   const po =
     `Pole _next to adres strony z podziękowaniem, a _honey to pułapka na boty, zostaw puste. Adres przyjmuje też JSON.\n\n` +
-    `2. Arkusz Google: w komórce A1 wpisz\n=IMPORTDATA("${adresArkusza(token)}")\nArkusz pokazuje nowe zgłoszenia (Google odświeża dane mniej więcej co godzinę).\n\n` +
+    `2. Arkusz Google: w komórce A1 wpisz\n=IMPORTDATA("${adresArkusza(token)}")\nPrzy pierwszym razie arkusz pokaże #REF! i poprosi o zgodę na pobieranie danych: kliknij „Zezwól na dostęp”. Potem pokazuje nowe zgłoszenia (Google odświeża dane mniej więcej co godzinę).\n\n` +
     `3. Teams albo Slack: wklej adres webhooka tutaj i sprawdź wiadomością testową:\n${adresUstawien(token)}\n\n` +
     `Adresy są tajne, nie publikuj ich poza stroną z formularzem. Zgłoszenia trzymamy ${DNI_ZGLOSZEN} dni. Po rezygnacji dane usuwamy po ${DNI_PO_ANULOWANIU} dniach.\n\nFluxlab`;
   const akapity = (t: string) => esc(t).replace(/\n/g, "<br>");
