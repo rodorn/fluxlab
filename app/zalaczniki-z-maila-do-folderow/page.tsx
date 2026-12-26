@@ -71,7 +71,7 @@ export default function Page() {
         },
         {
           q: "Dlaczego Google pokazuje ostrzeżenie?",
-          a: "Aplikacja nie przeszła jeszcze pełnej weryfikacji Google, więc pojawia się ekran „Aplikacja nie jest zweryfikowana”. Klikasz „Zaawansowane” i „Przejdź do fluxlab.pl”.",
+          a: "Aplikacja nie przeszła jeszcze pełnej weryfikacji Google, więc pojawia się ekran „Aplikacja nie jest zweryfikowana”. Klikasz „Zaawansowane” i link z nazwą aplikacji „FluxLab Automaty”.",
         },
         {
           tytul: "Odwołanie dostępu",

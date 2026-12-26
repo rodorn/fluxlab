@@ -38,7 +38,7 @@ export default async function Page({
             <li>Dostęp odwołasz w dowolnej chwili w ustawieniach konta Google.</li>
           </ul>
           <p className="mt-4 text-gray-600 dark:text-gray-300">
-            Google pokaże ostrzeżenie „Aplikacja nie jest zweryfikowana”. Kliknij „Zaawansowane”, a potem „Przejdź do fluxlab.pl”.
+            Google pokaże ostrzeżenie „Aplikacja nie jest zweryfikowana”. Kliknij „Zaawansowane”, a potem link z nazwą aplikacji „FluxLab Automaty”.
           </p>
           {poprawna ? (
             <a href={`/api/google/start?sesja=${sesja}`} className="btn-primary mt-8 inline-block">
