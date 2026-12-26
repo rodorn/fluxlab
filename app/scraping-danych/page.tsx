@@ -47,9 +47,9 @@ const sourceTypes = [
 ];
 
 const probka = [
-  ["Wiertarka A-100", "349,00 zł", "w magazynie", "26.12"],
-  ["Szlifierka B-20", "219,00 zł", "3 sztuki", "26.12"],
-  ["Pilarka C-7", "589,00 zł", "brak", "26.12"],
+  ["Wiertarka A-100", "349,00 zł", "w magazynie", "26.12"],
+  ["Szlifierka B-20", "219,00 zł", "3 sztuki", "26.12"],
+  ["Pilarka C-7", "589,00 zł", "brak", "26.12"],
 ];
 
 const gotowe = [
@@ -182,7 +182,7 @@ export default function ScrapingDanychPage() {
         </section>
 
         <section className="container-wide pb-16" aria-labelledby="probka-heading">
-          <h2 id="probka-heading" className="h2-sekcji text-center">
+          <h2 id="probka-heading" className="scroll-mt-24 h2-sekcji text-center">
             Tak wygląda próbka
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-gray-600 dark:text-gray-300">
@@ -194,7 +194,7 @@ export default function ScrapingDanychPage() {
               <thead className="bg-gray-50 dark:bg-gray-900/60">
                 <tr>
                   {["Produkt", "Cena", "Dostępność", "Pobrano"].map((k) => (
-                    <th key={k} scope="col" className="px-3 py-2.5 font-semibold">
+                    <th key={k} scope="col" className="px-2 py-2.5 font-semibold first:pl-3 last:pr-3 sm:px-3">
                       {k}
                     </th>
                   ))}
@@ -207,7 +207,7 @@ export default function ScrapingDanychPage() {
                     className="border-t border-gray-200/80 dark:border-gray-800/80"
                   >
                     {w.map((k, i) => (
-                      <td key={i} className="px-3 py-2.5 tabular-nums">
+                      <td key={i} className="px-2 py-2.5 tabular-nums first:pl-3 last:pr-3 sm:px-3">
                         {k}
                       </td>
                     ))}

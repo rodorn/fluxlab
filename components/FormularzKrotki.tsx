@@ -216,7 +216,7 @@ export default function FormularzKrotki({
         if ((t as HTMLInputElement).name === "kontakt") setBladKontakt(null);
         if ((t as HTMLInputElement).name === "message") setBladOpis(null);
       }}
-      className="relative mx-auto mt-6 w-full max-w-xl overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 text-left shadow-xl shadow-accent/10 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-accent-solid sm:p-5 dark:border-gray-700 dark:bg-gray-800"
+      className="relative scroll-mt-24 mx-auto mt-6 w-full max-w-xl overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 text-left shadow-xl shadow-accent/10 before:absolute before:inset-x-0 before:top-0 before:h-1 before:bg-accent-solid sm:p-5 dark:border-gray-700 dark:bg-gray-800"
     >
       <p className="text-base font-semibold text-gray-900 dark:text-white">
         {naglowek}
