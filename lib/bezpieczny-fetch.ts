@@ -53,6 +53,9 @@ export async function sprawdzAdres(surowy: string): Promise<URL> {
   if (url.protocol !== "http:" && url.protocol !== "https:") {
     throw new BladAdresu("Obsługujemy tylko adresy http i https.");
   }
+  if (url.port) {
+    throw new BladAdresu("Podaj adres bez numeru portu.");
+  }
   if (url.username || url.password) {
     throw new BladAdresu("Adres z hasłem jest niedozwolony.");
   }

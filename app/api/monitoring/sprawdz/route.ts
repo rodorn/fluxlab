@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { BladAdresu, sprawdzAdres } from "@/lib/bezpieczny-fetch";
+import { BladAdresu, fetchPrzypiety, sprawdzAdres } from "@/lib/bezpieczny-fetch";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 
 export const runtime = "nodejs";
@@ -20,8 +20,7 @@ export async function GET(req: Request) {
   }
   const t = Date.now();
   try {
-    const r = await fetch(url, {
-      redirect: "manual",
+    const r = await fetchPrzypiety(url, {
       signal: AbortSignal.timeout(15_000),
       headers: { "User-Agent": "FluxLab-Monitor/1.0 (+https://fluxlab.pl)" },
     });

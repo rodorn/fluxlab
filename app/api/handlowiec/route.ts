@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { BladAdresu, pobierzStrone } from "@/lib/bezpieczny-fetch";
+import { odmowaDobowa } from "@/lib/limit-dobowy";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { wykryjTechnologie } from "@/lib/audyt-technologie";
 import { daneliczbowe, zbadajCalosc } from "@/lib/audyt-calosc";
@@ -348,6 +349,8 @@ export async function POST(req: Request) {
       { status: 429 },
     );
   }
+  const odmowa = await odmowaDobowa(req, "handlowiec", { osoba: 10, razem: 100 });
+  if (odmowa) return NextResponse.json({ error: odmowa }, { status: 429 });
 
   let firma = "";
   try {

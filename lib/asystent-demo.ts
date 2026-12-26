@@ -1,13 +1,10 @@
-import { createHash } from "node:crypto";
 import { unstable_cache } from "next/cache";
 import { tekstStrony } from "@/lib/audyt-jezyki";
 import {
   BladAdresu,
-  fetchPrzypiety,
   pobierzStrone,
   sprawdzAdres,
 } from "@/lib/bezpieczny-fetch";
-import { dane } from "@/lib/fl-dane";
 import { openaiJson } from "@/lib/openai-json";
 
 const WAZNE =
@@ -18,38 +15,6 @@ const MAX_PODSTRON = 5;
 const NA_STRONE = 9_000;
 
 const NA_FIRME = 30_000;
-
-/** Wywołania modelu na dobę: razem i na jedną osobę. Uruchomienie demo to 2, pytanie 1. */
-const DOBA_RAZEM = 200;
-const DOBA_OSOBA = 30;
-const baza = dane("asystent-demo");
-
-/** Zapisuje użycie i sprawdza limity. Najpierw zapis, potem liczenie, żeby równoległe
- *  zapytania nie przekroczyły progu. Błąd bazy rzuca wyjątek, więc demo wtedy nie działa. */
-export async function limitDobowy(
-  ip: string,
-  wywolan: number,
-): Promise<"osoba" | "razem" | null> {
-  const dzien = new Date().toISOString().slice(0, 10);
-  const klucz = createHash("sha256")
-    .update(`${dzien}|${ip}|${process.env.DANE_SEKRET ?? ""}`)
-    .digest("hex")
-    .slice(0, 32);
-  const q = { od: dzien };
-  if ((await baza.licz("uzycia", { ...q, klucz })) + wywolan > DOBA_OSOBA)
-    return "osoba";
-  if ((await baza.licz("uzycia", q)) + wywolan > DOBA_RAZEM) return "razem";
-  for (let i = 0; i < wywolan; i++)
-    await baza.dodaj("uzycia", { klucz, dane: {} });
-  if ((await baza.licz("uzycia", { ...q, klucz })) > DOBA_OSOBA) return "osoba";
-  if ((await baza.licz("uzycia", q)) > DOBA_RAZEM) return "razem";
-  return null;
-}
-
-const tylkoZwyklePorty: typeof fetchPrzypiety = (url, init) =>
-  url.port
-    ? Promise.reject(new BladAdresu("Ten adres jest niedostępny."))
-    : fetchPrzypiety(url, init);
 
 const bezWww = (h: string) => h.replace(/^www\./, "");
 
@@ -79,9 +44,9 @@ function podstrony(html: string, baza: URL): string[] {
 }
 
 async function zbierz(adres: string) {
-  const { url, html } = await pobierzStrone(adres, tylkoZwyklePorty);
+  const { url, html } = await pobierzStrone(adres);
   const reszta = await Promise.allSettled(
-    podstrony(html, url).map((a) => pobierzStrone(a, tylkoZwyklePorty)),
+    podstrony(html, url).map((a) => pobierzStrone(a)),
   );
   const strony = [
     { sciezka: url.pathname, tekst: tekstStrony(html).slice(0, NA_STRONE) },
