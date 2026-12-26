@@ -2,16 +2,16 @@
 
 import { useEffect, useState } from "react";
 
+import KontaktBezAI from "@/components/KontaktBezAI";
 import KupOnline from "@/components/KupOnline";
-import { zglosZdarzenie } from "@/lib/zdarzenie";
 
 type Pozycja = { waga: string; tytul: string };
 
 const KOLEJNOSC = ["krytyczne", "wazne", "drobne"];
 
 /**
- * Blok pod wynikiem audytu. Przenosi wynik i główne problemy do formularza
- * kontaktu, żeby nie trzeba było ich przepisywać.
+ * Blok pod wynikiem audytu z polem kontaktu na miejscu. Wynik i główne problemy
+ * idą w treści zgłoszenia, klient podaje tylko e-mail albo telefon.
  */
 export default function PopravTo({
   domena,
@@ -38,7 +38,17 @@ export default function PopravTo({
     .slice(0, 3)
     .map((u) => u.tytul.replace(/\s+/g, " ").trim());
   const opis = `Audyt ${domena}${typeof punkty === "number" ? `, wynik ${punkty}/100` : ""}. Główne problemy: ${glowne.join("; ")}.`.slice(0, 400);
-  const hrefProsba = `/kontakt?opis=${encodeURIComponent(opis)}#kontakt`;
+  const kontakt = (naglowek: string) => (
+    <div className="mx-auto mt-5 max-w-md overflow-hidden rounded-xl border border-gray-200 bg-white text-left text-gray-900 dark:border-gray-700 dark:bg-gray-900 dark:text-white [&>*]:border-t-0">
+      <KontaktBezAI
+        id="audyt-kontakt"
+        naglowek={naglowek}
+        wiadomosc={`Prośba o wycenę po audycie. ${opis}`}
+        notka="Dołączymy wynik audytu, nie musisz nic opisywać."
+        typ="po_audycie"
+      />
+    </div>
+  );
 
   return (
     <div
@@ -65,19 +75,14 @@ export default function PopravTo({
             Kolejne kroki: audyt całej strony 10 zł, naprawa krytyczna od
             150 zł, komplet według raportu.
           </p>
+          {kontakt("Wolisz najpierw zapytać? Odpiszemy z ceną")}
         </>
       ) : (
         <>
           <p className="mx-auto mt-2 max-w-md text-sm text-gray-700 dark:text-gray-300">
             Wyślij wynik, odpiszemy z ceną poprawek, w godz. 11–24.
           </p>
-          <a
-            href={hrefProsba}
-            onClick={() => zglosZdarzenie("klik_po_wyniku")}
-            className="btn-primary mt-4"
-          >
-            Wyślij wynik do wyceny
-          </a>
+          {kontakt("Gdzie odpisać?")}
         </>
       )}
     </div>
