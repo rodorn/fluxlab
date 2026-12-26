@@ -75,7 +75,7 @@ export default function Page() {
       faq={[
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
         },
         {
           q: "Czy wysyłacie coś moim klientom?",
@@ -100,7 +100,7 @@ export default function Page() {
       ]}
       formId="order_przypomnienia"
       formHeading="Włącz przypomnienia o płatnościach"
-      formIntro="Po opłaceniu zamówienia podasz NIP i token KSeF."
+      formIntro="Zaraz po zamówieniu podasz NIP i token KSeF."
       submitLabel="Włącz przypomnienia"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Przypomnienia o płatnościach faktur z KSeF"

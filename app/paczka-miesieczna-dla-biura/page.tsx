@@ -64,7 +64,7 @@ export default function Page() {
       faq={[
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
         },
         {
           q: "Co z fakturami, gdy token przestanie działać?",
@@ -85,7 +85,7 @@ export default function Page() {
       ]}
       formId="order_paczka_biuro"
       formHeading="Włącz paczkę miesięczną"
-      formIntro="Po opłaceniu zamówienia podasz NIP, token KSeF i adres biura."
+      formIntro="Zaraz po zamówieniu podasz NIP, token KSeF i adres biura."
       submitLabel="Włącz paczkę"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Paczka miesięczna faktur z KSeF"

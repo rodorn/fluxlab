@@ -90,6 +90,8 @@ export interface ProductLandingProps {
   formId: string;
   /** Dodatkowy blok pod formularzem, na przykład płatny wariant narzędzia. */
   poFormularzu?: ReactNode;
+  /** Blok pod nagłówkiem, przed korzyściami i ceną, np. przykład wyniku usługi. */
+  podNaglowkiem?: ReactNode;
   /** Linijka pod kartami cennika, na przykład odnośnik do pełnego cennika produktu. */
   poCenniku?: ReactNode;
   /** Narzędzie tuż pod pierwszym ekranem także na stronie usługi. */
@@ -372,6 +374,7 @@ export default function ProductLanding(p: ProductLandingProps) {
           </div>
 
           {narzedzieNajpierw && narzedzie}
+          {p.podNaglowkiem}
 
           {p.start1zl && (
             <div data-tylko-reklama="">

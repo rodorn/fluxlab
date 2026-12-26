@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import PrzykladMailaKsef from "@/components/PrzykladMailaKsef";
 
 export const metadata: Metadata = {
   title: "Faktury kosztowe z KSeF na maila, 29 zł/mies. | Fluxlab",
@@ -39,6 +40,7 @@ export default function Page() {
           po: ".",
         },
       ]}
+      podNaglowkiem={<PrzykladMailaKsef />}
       checks={[
         {
           title: "Mail tylko wtedy, gdy jest co czytać",
@@ -76,7 +78,7 @@ export default function Page() {
         },
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
         },
         {
           q: "O której przychodzą faktury?",
@@ -97,7 +99,7 @@ export default function Page() {
       ]}
       formId="order_faktury_kosztowe"
       formHeading="Włącz faktury na maila"
-      formIntro="Po opłaceniu zamówienia podasz NIP i token KSeF."
+      formIntro="Zaraz po zamówieniu podasz NIP i token KSeF."
       submitLabel="Włącz faktury"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Faktury kosztowe z KSeF na maila"

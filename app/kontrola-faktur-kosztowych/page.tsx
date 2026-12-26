@@ -70,7 +70,7 @@ export default function Page() {
       faq={[
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Po opłaceniu zamówienia na stronie z formularzem znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
         },
         {
           tytul: "Rachunek spoza białej listy",
@@ -95,7 +95,7 @@ export default function Page() {
       ]}
       formId="order_kontrola_faktur"
       formHeading="Włącz kontrolę faktur"
-      formIntro="Po opłaceniu zamówienia podasz NIP i token KSeF."
+      formIntro="Zaraz po zamówieniu podasz NIP i token KSeF."
       submitLabel="Włącz kontrolę"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Kontrola faktur kosztowych przed zapłatą"
