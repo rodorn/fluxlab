@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import RamkaOferty from "@/components/RamkaOferty";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PrevNextArticle from "@/components/PrevNextArticle";
@@ -91,6 +92,15 @@ export default function PipedriveVsSalesforceArticle() {
             </p>
           </div>
         </section>
+
+        <div className="container-wide mx-auto max-w-3xl">
+          <RamkaOferty
+            tytul="Gotowy CRM dla firmy: 499 zł netto miesięcznie za 3 osoby"
+            tekst="Zapytania z formularza, telefonu i poczty trafiają same do handlowca. Wdrożenie 1 zł, rezygnujesz w dowolnym dniu."
+            href="/wlasny-crm"
+            przycisk="Zobacz CRM"
+          />
+        </div>
 
         <article className="container-wide max-w-3xl mx-auto px-6 lg:px-8 pb-20 prose-justify">
           <h2 className={h2}>Co właściwie kupujesz</h2>
