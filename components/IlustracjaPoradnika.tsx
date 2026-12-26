@@ -50,7 +50,7 @@ export default function IlustracjaPoradnika({ motyw }: { motyw: Motyw }) {
             [310, 160, "Arkusz"],
           ].map(([x, y, t]) => (
             <g key={String(t)}>
-              <Linia d={`M${x} ${y} L180 100`} ak />
+              <Linia d={`M${x} ${y} L${Number(x) < 180 ? 151 : 209} ${Number(y) < 100 ? 87 : 113}`} ak />
               <circle cx={Number(x)} cy={Number(y)} r="24" className={SZ} strokeWidth="1.5" />
               <text x={Number(x)} y={Number(y) + 4} textAnchor="middle" className="fill-gray-700 dark:fill-gray-200" fontSize="11" fontWeight="600">{t}</text>
             </g>
