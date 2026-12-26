@@ -11,8 +11,7 @@ export async function GET(
 ) {
   const token = tokenMaila((await params).id);
   const d = new URL(request.url).searchParams.get("d") ?? "/";
-  const wybrany = /^\/[a-z0-9\-/]*$/.test(d) && !d.startsWith("//") ? d : "/";
-  const cel = wybrany === "/" ? "/produkty" : wybrany;
+  const cel = /^\/[a-z0-9\-/]*$/.test(d) && !d.startsWith("//") ? d : "/";
   if (token) await zapiszZdarzenieMaila(token, "klik_maila", request, cel);
   const url = new URL(cel, "https://fluxlab.pl");
   const zapytanie = new URL(request.url).searchParams;
