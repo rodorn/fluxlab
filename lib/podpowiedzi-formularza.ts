@@ -88,6 +88,10 @@ const OPISY: Record<string, OpisFormularza> = {
     podpowiedzi: ["Obieg dokumentów", "CRM", "Skrzynka mailowa", "Kilka spółek"],
     placeholder: "np. 40 pism miesięcznie, chcemy je w obiegu dokumentów",
   },
+  ksef: {
+    podpowiedzi: ["ERP", "Sklep internetowy", "Własny program", "Excel"],
+    placeholder: "np. faktury wystawiamy w Subiekcie, ok. 100 miesięcznie",
+  },
   order_sprawdz_auto: {
     podpowiedzi: ["Price-check, 5 zł", "Pełny raport, 15 zł"],
     placeholder: "Link do ogłoszenia z Otomoto lub OLX",

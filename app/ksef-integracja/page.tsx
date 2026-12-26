@@ -48,6 +48,13 @@ export default function KsefIntegracja() {
         pytanie: "W czym wystawiasz faktury",
         opcje: ["ERP", "sklep internetowy", "własny program", "inne"],
       }}
+      krotkiZawsze={{
+        naglowek: "Odbiór faktur z KSeF 1 900 zł, z wystawianiem 3 900 zł netto",
+        opis: "W czym dziś wystawiasz faktury?",
+        przycisk: "Wyślij, odpiszemy z ceną",
+        kanal: true,
+        bezTelefonu: true,
+      }}
       lead="KSeF jest obowiązkowy, ale faktur nie trzeba przeklejać ręcznie. Spinamy z nim system, którego już używasz: wystawiasz faktury i odbierasz je w jednym miejscu, a numer KSeF i UPO zapisują się przy dokumencie."
       ctaLabel="Sprawdź, co cię obowiązuje"
       ctaZamow="Bezpłatna wycena, odpisujemy w godz. 11–24"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FormularzKrotki from "@/components/FormularzKrotki";
 import CTA from "@/components/CTA";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import TrackedCTA from "@/components/TrackedCTA";
@@ -153,18 +154,17 @@ export default function RaportowanieZPipedrive() {
                 Pipedrive zna każdy deal i każdą zmianę etapu, a raporty i tak
                 powstają ręcznie w piątek wieczorem. Ustawiamy to tak, żeby
                 zarząd dostawał raport codziennie rano bez klejenia arkuszy.
+                Raport z jednego źródła kosztuje 790 do 1 500 zł netto.
               </p>
-              <div className="mt-8 flex flex-col sm:flex-row gap-4">
-                <TrackedCTA
-                  href="#formularz"
-                  location="article_raportowanie_pipedrive_hero"
-                  label="Bezpłatna diagnoza"
-                  eventName="cta_click_article_audit"
-                  className="btn-primary btn-lg"
-                >
-                  Bezpłatna diagnoza
-                </TrackedCTA>
-              </div>
+              <FormularzKrotki
+                formId="raport_pipedrive"
+                zawsze
+                bezTelefonu
+                opisOpcjonalny
+                naglowek="Raport z Pipedrive od 790 zł netto"
+                opisPlaceholder="Co dziś składacie ręcznie i jak często?"
+                przycisk="Wyślij, odpiszemy z ceną"
+              />
             </div>
           </div>
         </section>
@@ -200,7 +200,7 @@ export default function RaportowanieZPipedrive() {
                       <div className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-6">
                         <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
                           <strong className="text-gray-900 dark:text-white">
-                            4 raporty w tygodniu × 1,5 h × 100 zł/h × 50 tygodni
+                            Przykład: 4 raporty w tygodniu × 1,5 h × 100 zł/h × 50 tygodni
                             ={" "}
                             <span className="text-accent">30 000 zł / rok</span>
                           </strong>{" "}
@@ -403,7 +403,7 @@ export default function RaportowanieZPipedrive() {
                           Zobacz pełną ofertę: automatyzacja leadów do CRM
                         </TrackedCTA>
                         <TrackedCTA
-                          href="/kontakt"
+                          href="#krotki-raport_pipedrive"
                           location="article_raportowanie_pipedrive_pricing_primary"
                           label="Bezpłatna diagnoza"
                           eventName="cta_click_article_audit"

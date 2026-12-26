@@ -331,7 +331,7 @@ export default function ProductLanding(p: ProductLandingProps) {
               formId={`krotki_${p.formId}`}
               {...(p.krotkiTelefon
                 ? {
-                    zawsze: p.krotkiZawsze ? true : false,
+                    zawsze: false,
                     naglowek: p.krotkiTelefon.naglowek,
                     przycisk: p.krotkiTelefon.przycisk,
                     telefon: { pytanie: p.krotkiTelefon.pytanie, opcje: p.krotkiTelefon.opcje },
@@ -349,6 +349,20 @@ export default function ProductLanding(p: ProductLandingProps) {
                   : {})}
               opcjeOpisu={p.krotkiZawsze?.kanal ? undefined : p.opisFormularza?.podpowiedzi}
             />
+            )}
+            {p.krotkiTelefon && p.krotkiZawsze && (
+              <div data-poza-reklama="">
+                <FormularzKrotki
+                  formId={`krotki_mail_${p.formId}`}
+                  zawsze
+                  naglowek={p.krotkiZawsze.naglowek}
+                  opisPlaceholder={p.krotkiZawsze.opis}
+                  przycisk={p.krotkiZawsze.przycisk}
+                  kanal={p.krotkiZawsze.kanal}
+                  bezTelefonu={p.krotkiZawsze.bezTelefonu}
+                  opisOpcjonalny={p.krotkiZawsze.kanal}
+                />
+              </div>
             )}
             {p.krotkiTelefon && (
               <div data-tylko-reklama="" className="mt-3">

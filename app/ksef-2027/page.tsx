@@ -91,12 +91,13 @@ export default function Ksef2027Page() {
             />
           </div>
 
-          <div className="mt-14 max-w-4xl mx-auto">
-            <WiadomoscKsefDlaKlientow />
-          </div>
-
-          <div className="mt-14 max-w-4xl mx-auto">
-            <RamkaKsefDoWstawienia />
+          <div id="kontakt" className="mt-14 scroll-mt-20">
+            <LandingForm
+              formId="ksef_2027_wycena"
+              heading="Chcesz, żebyśmy zrobili to za Ciebie?"
+              intro="Odbiór faktur z KSeF do Twojego systemu 1 900 zł netto, wystawianie i odbiór 3 900 zł. Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
+              submitLabel="Poproś o wycenę"
+            />
           </div>
 
           <div className="mt-14 max-w-3xl mx-auto">
@@ -148,19 +149,17 @@ export default function Ksef2027Page() {
               </Link>
             </p>
           </div>
+
+          <div className="mt-14 max-w-4xl mx-auto">
+            <WiadomoscKsefDlaKlientow />
+          </div>
+
+          <div className="mt-14 max-w-4xl mx-auto">
+            <RamkaKsefDoWstawienia />
+          </div>
         </section>
 
       </main>
-      <section id="kontakt" className="scroll-mt-16 py-4 lg:py-7">
-        <div className="container-wide">
-          <LandingForm
-            formId="ksef_2027_wycena"
-            heading="Chcesz, żebyśmy zrobili to za Ciebie?"
-            intro="Napisz, czego potrzebujesz. Odpiszemy z ceną i terminem, codziennie w godz. 11–24."
-            submitLabel="Poproś o wycenę"
-          />
-        </div>
-      </section>
       <CTA
         naglowek="Sprawdź, czy od 2027 wystarczy Ci arkusz zamiast programu do faktur"
         opis="Wgrywasz arkusz z pozycjami, a my wystawiamy faktury w KSeF i odsyłamy numery na maila. Bez programu fakturującego, 49 zł netto miesięcznie, rezygnacja w dowolnym dniu."
