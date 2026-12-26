@@ -6,6 +6,7 @@ import { useSciezka } from "@/lib/use-sciezka";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { czyOnline } from "@/components/StatusOnline";
 import GlosCzat from "@/components/GlosCzat";
+import CzatKontakt from "@/components/CzatKontakt";
 
 type Wiadomosc = {
   rola: "ja" | "bot";
@@ -407,6 +408,10 @@ export default function Czat() {
               </div>
             )}
           </div>
+
+          {historia.length > 2 && (
+            <CzatKontakt pytania={historia.filter((w) => w.rola === "ja").map((w) => w.tekst)} />
+          )}
 
           <form
             onSubmit={(e) => {

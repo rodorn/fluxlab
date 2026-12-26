@@ -43,6 +43,8 @@ export default function WdrozenieN8nCena() {
         cena="Wdrożenie od 790 zł netto"
         ctaLabel="Policz swój koszt"
         ctaNote="Kalkulator niżej, bez rejestracji"
+        typ="usluga"
+        narzedzieWyzej
         tool={<KalkulatorAutomatyzacji />}
         checks={[
           {
