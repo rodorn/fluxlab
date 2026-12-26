@@ -1,6 +1,6 @@
 "use client";
 
-import { aiFetch } from "@/lib/ai-fetch";
+import { otworzLimit } from "@/lib/ai-fetch";
 import { odmien } from "@/lib/odmiana";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -665,13 +665,15 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
     }, 200);
     const nr = ++przebieg.current;
     let pokazany = false;
+    let pelnyPadl = false;
     const zglosWynik = (punkty: number) =>
       zglosZdarzenie(
         `audyt_wynik_${punkty >= 75 ? "dobry" : punkty >= 45 ? "sredni" : "slaby"}`,
       );
     // Bez testów w przeglądarce wynik jest po kilku sekundach; pełny podmienia go, gdy się skończy.
-    if (!sklep)
-      void fetch("/api/audyt-www", {
+    const szybki: Promise<void> = sklep
+      ? Promise.resolve()
+      : fetch("/api/audyt-www", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ domena: cel, szybko: true }),
@@ -684,28 +686,45 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
           timer.current = null;
           pokazany = true;
           setWynik(d);
-          setDopelniany(true);
+          setDopelniany(!pelnyPadl);
           setStan("gotowe");
           zglosWynik(d.punkty ?? 0);
         })
         .catch(() => {});
-    try {
-      const res = await aiFetch(sklep ? "/api/audyt-sklepu" : "/api/audyt-www", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ domena: cel }),
-      });
-      const dane = await res.json();
+    // Pełny przebieg bywa odrzucony szybciej, niż skończy się szybki, więc błąd pokazujemy dopiero, gdy zawiodą oba.
+    const porazka = async (tekst: string, poPorazce?: () => void) => {
+      pelnyPadl = true;
+      await szybki;
       if (nr !== przebieg.current) return;
       if (timer.current) clearInterval(timer.current);
       timer.current = null;
       setDopelniany(false);
+      if (pokazany) return;
+      setBlad(tekst);
+      setStan("blad");
+      poPorazce?.();
+    };
+    try {
+      const zapytanie = {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ domena: cel }),
+      };
+      const res = await fetch(
+        sklep ? "/api/audyt-sklepu" : "/api/audyt-www",
+        zapytanie,
+      );
+      const dane = await res.json();
+      if (nr !== przebieg.current) return;
       if (!res.ok) {
-        if (pokazany) return;
-        setBlad(dane?.error || "Nie udało się zbadać tego adresu.");
-        setStan("blad");
+        await porazka(dane?.error || "Nie udało się zbadać tego adresu.", () =>
+          otworzLimit(dane, zapytanie),
+        );
         return;
       }
+      if (timer.current) clearInterval(timer.current);
+      timer.current = null;
+      setDopelniany(false);
       setWynik(dane);
       setStan("gotowe");
       try {
@@ -724,13 +743,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
       } catch {}
       if (!pokazany) zglosWynik(dane.punkty);
     } catch {
-      if (nr !== przebieg.current) return;
-      if (timer.current) clearInterval(timer.current);
-      timer.current = null;
-      setDopelniany(false);
-      if (pokazany) return;
-      setBlad("Brak połączenia. Spróbuj ponownie za chwilę.");
-      setStan("blad");
+      await porazka("Brak połączenia. Spróbuj ponownie za chwilę.");
     }
   }
 
