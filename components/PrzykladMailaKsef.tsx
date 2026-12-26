@@ -99,6 +99,28 @@ export default function PrzykladMailaKsef() {
             W załączniku ZIP: pliki XML i PDF faktur oraz zestawienie.csv
             (separator średnik, do otwarcia w Excelu).
           </p>
+          <div>
+            <p className="font-semibold text-gray-900 dark:text-white">
+              Dane do przelewu
+            </p>
+            <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 rounded-xl border border-gray-200 px-4 py-3 dark:border-gray-700">
+              {[
+                ["Odbiorca", FAKTURY[0].firma],
+                ["Konto", "00 1111 2222 3333 4444 5555 6666"],
+                ["Kwota", zl(FAKTURY[0].brutto)],
+                ["Termin", "21.01.2027"],
+                ["Numer KSeF", FAKTURY[0].ksef],
+              ].map(([k, v]) => (
+                <div key={k} className="contents">
+                  <dt className="text-gray-600 dark:text-gray-400">{k}</dt>
+                  <dd className="min-w-0 break-words">{v}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-2 text-gray-600 dark:text-gray-400">
+              i tak samo dla dwóch pozostałych faktur
+            </p>
+          </div>
           <button
             type="button"
             aria-expanded={otwarty}

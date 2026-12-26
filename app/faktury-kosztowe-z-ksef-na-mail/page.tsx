@@ -54,6 +54,10 @@ export default function Page() {
           desc: "Rano dostajesz wiadomość, jeśli w ciągu poprzedniej doby w KSeF pojawiła się faktura kosztowa. Bez nowych faktur nie wysyłamy nic.",
         },
         {
+          title: "Dane do przelewu od razu w mailu",
+          desc: "Przy każdej fakturze widzisz odbiorcę, konto, kwotę, termin i numer KSeF, który od 1 stycznia 2027 podaje się w przelewie między czynnymi podatnikami VAT.",
+        },
+        {
           title: "Pliki gotowe do księgowania",
           desc: "W załączniku ZIP: XML z KSeF i PDF każdej faktury oraz zestawienie CSV z numerami, kontrahentami i kwotami, do otwarcia w Excelu.",
         },
@@ -71,6 +75,7 @@ export default function Page() {
           desc: "Netto. Jedna firma, jeden NIP, jeden adres e-mail i opcjonalnie drugi, na przykład księgowej.",
           features: [
             "nowe faktury kosztowe z KSeF co rano",
+            "dane do przelewu w treści: konto, kwota, termin, numer KSeF",
             "XML, PDF i zestawienie CSV",
             "pierwszy mail od razu, z fakturami z ostatnich 7 dni",
             "rezygnacja w dowolnym dniu",
