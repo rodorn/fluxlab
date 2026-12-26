@@ -215,6 +215,23 @@ export default function StronaBranzowa({ slug }: { slug: string }) {
               Policz, ile strona kosztuje Cię po VAT, PIT i składce
             </Link>
           </p>
+          <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+            Masz już stronę?{" "}
+            <Link
+              href="/opieka-nad-strona"
+              className="font-semibold text-accent underline-offset-2 hover:underline"
+            >
+              Opieka nad stroną od 300&nbsp;zł miesięcznie
+            </Link>{" "}
+            albo{" "}
+            <Link
+              href="/naprawa-wordpress"
+              className="font-semibold text-accent underline-offset-2 hover:underline"
+            >
+              naprawa WordPressa od 150&nbsp;zł
+            </Link>
+            .
+          </p>
 
           <h2 className="h2-sekcji mt-14">Jak to wygląda</h2>
           <ol className="mt-6 grid gap-5 md:grid-cols-3">

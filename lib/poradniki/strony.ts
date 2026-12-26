@@ -113,6 +113,7 @@ export const poradnikiStrony: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/opieka-nad-strona", tytul: "Opieka nad stroną internetową, od 300 zł/mies." },
       {
         href: "/strefa-wiedzy/jak-zamowic-strone-brief",
         tytul: "Jak zamówić stronę i napisać brief",
@@ -596,6 +597,7 @@ export const poradnikiStrony: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/opieka-nad-strona", tytul: "Opieka nad stroną internetową, od 300 zł/mies." },
       { href: "/wlasnosc-domeny", tytul: "Sprawdzenie własności domeny" },
       { href: "/spf-dkim-dmarc", tytul: "SPF, DKIM i DMARC" },
       {
@@ -757,6 +759,7 @@ export const poradnikiStrony: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/naprawa-wordpress", tytul: "Naprawa WordPressa, od 150 zł" },
       { href: "/audyt-strony", tytul: "Audyt strony" },
       {
         href: "/szybkosc-strony-co-miesiac",
@@ -919,6 +922,7 @@ export const poradnikiStrony: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/opieka-nad-strona", tytul: "Opieka nad stroną internetową, od 300 zł/mies." },
       {
         href: "/strefa-wiedzy/umowa-na-strone-internetowa",
         tytul: "Umowa na stronę internetową",
