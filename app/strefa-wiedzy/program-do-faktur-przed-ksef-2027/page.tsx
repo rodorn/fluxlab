@@ -93,6 +93,14 @@ export default function ProgramDoFakturPrzedKsef2027Article() {
                 <HasloSlownika slug="ksef"> KSeF</HasloSlownika> 2.0. Starsza
                 integracja przestaje działać, więc zainstaluj ostatnią
                 aktualizację jeszcze w grudniu i wyślij fakturę próbną.
+                Plik XML z programu sprawdzi wcześniej nasz{" "}
+                <Link
+                  href="/walidator-ksef"
+                  className="text-accent hover:underline"
+                >
+                  walidator KSeF
+                </Link>
+                .
               </p>
             </section>
             <section>

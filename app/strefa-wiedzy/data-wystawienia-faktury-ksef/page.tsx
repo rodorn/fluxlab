@@ -88,7 +88,14 @@ export default function DataWystawieniaFakturyKsefArticle() {
                 <HasloSlownika slug="ksef">KSeF</HasloSlownika>
                 . Wysyłasz fakturę 1 lutego, a numer przychodzi 2 lutego: faktura
                 jest wystawiona 1 lutego. P_1 jest obowiązkowe, bez niego KSeF
-                faktury nie przyjmie.
+                faktury nie przyjmie. Brak pola albo datę z przyszłości wykryje{" "}
+                <Link
+                  href="/walidator-ksef"
+                  className="text-accent hover:underline"
+                >
+                  walidator KSeF
+                </Link>
+                .
               </p>
             </section>
             <section>

@@ -112,6 +112,13 @@ export default function UpoWKsefArticle() {
                 >
                   poprawić błąd
                 </Link>
+                . Plik przed ponowną wysyłką sprawdzi{" "}
+                <Link
+                  href="/walidator-ksef"
+                  className="text-accent hover:underline"
+                >
+                  walidator KSeF
+                </Link>
                 .
               </p>
             </section>

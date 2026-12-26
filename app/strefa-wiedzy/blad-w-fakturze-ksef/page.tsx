@@ -116,7 +116,14 @@ export default function BladWFakturzeKsefArticle() {
                     Plik odrzucony przez KSeF
                   </Link>
                   : faktura nie powstała, więc wysyłasz nowy, poprawny plik
-                  zamiast korekty.
+                  zamiast korekty. Błędy w pliku pokaże nasz{" "}
+                  <Link
+                    href="/walidator-ksef"
+                    className="text-accent hover:underline"
+                  >
+                    walidator KSeF
+                  </Link>
+                  .
                 </li>
               </ul>
             </section>

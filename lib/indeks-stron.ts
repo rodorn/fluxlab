@@ -1313,6 +1313,11 @@ export const INDEKS_STRON: WpisIndeksu[] = [
     "opis": "Codziennie rano mail z nowymi fakturami kosztowymi z KSeF (XML, PDF, zestawienie CSV), bez logowania do KSeF."
   },
   {
+    "url": "/walidator-ksef",
+    "tytul": "Walidator KSeF online: sprawdź plik XML FA(3)",
+    "opis": "Darmowy walidator faktur KSeF. Sprawdza plik XML ze schematem FA(3), datę i NIP, a błędy opisuje po polsku. Bez wysyłania pliku i bez logowania."
+  },
+  {
     "url": "/podglad-faktury-ksef",
     "tytul": "Podgląd faktury KSeF z XML: wizualizacja w PDF",
     "opis": "Wizualizacja faktury KSeF z pliku XML: otwórz ją, wydrukuj albo zapisz jako PDF. Kilka plików naraz i zestawienie do Excela. Za darmo, bez wysyłania pliku."
