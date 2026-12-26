@@ -335,8 +335,7 @@ export default function RaportowanieZPipedrive() {
                         Ile to kosztuje
                       </h2>
                       <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
-                        Stała cena za projekt, pierwsze zlecenie przez Useme. Widełki
-                        potwierdzamy po krótkim audycie.
+                        Stała cena za projekt, pierwsze zlecenie przez Useme. Większy zakres wyceniamy po bezpłatnej diagnozie.
                       </p>
                       <div className="overflow-x-auto rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60">
                         <table className="w-full text-left">
@@ -349,33 +348,31 @@ export default function RaportowanieZPipedrive() {
                                 Co dostajesz
                               </th>
                               <th className="px-6 py-4 font-semibold">
-                                Widełki
+                                Cena
                               </th>
                             </tr>
                           </thead>
                           <tbody className="text-sm text-gray-700 dark:text-gray-300 divide-y divide-gray-100 dark:divide-gray-700">
                             <tr>
                               <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
-                                Etap 1, minimalny
+                                Raport z jednego źródła
                               </td>
                               <td className="px-6 py-5 align-top">
-                                Codzienny pull deali, dashboard pipeline'u,
-                                walidacja pól, alert o stojących dealach.
+                                Dane z Pipedrive układają się w raport i wysyłają same o stałej porze.
                               </td>
-                              <td className="px-6 py-5 align-top whitespace-nowrap font-semibold text-accent">
-                                4 do 7 tys. zł
+                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                                790 do 1 500 zł netto
                               </td>
                             </tr>
                             <tr>
                               <td className="px-6 py-5 font-semibold text-gray-900 dark:text-white align-top">
-                                Etap 2, pełny
+                                Pełne raportowanie
                               </td>
                               <td className="px-6 py-5 align-top">
-                                Etap 1 oraz źródła leadów, czas reakcji, wyniki
-                                handlowców, prognoza, alerty anomalii.
+                                Raport oraz dashboard, walidacja pól, źródła leadów, czas reakcji, wyniki handlowców, prognoza i alerty.
                               </td>
-                              <td className="px-6 py-5 align-top whitespace-nowrap font-semibold text-accent">
-                                10 do 18 tys. zł
+                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                                wycena po bezpłatnej diagnozie
                               </td>
                             </tr>
                             <tr>
@@ -386,8 +383,8 @@ export default function RaportowanieZPipedrive() {
                                 Powyższe oraz marketing, księgowość, call center
                                 i dashboardy w Looker, Metabase lub Power BI.
                               </td>
-                              <td className="px-6 py-5 align-top whitespace-nowrap font-semibold text-accent">
-                                18 do 30 tys. zł
+                              <td className="px-6 py-5 align-top font-semibold text-accent">
+                                wycena po bezpłatnej diagnozie
                               </td>
                             </tr>
                           </tbody>

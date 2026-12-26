@@ -71,7 +71,7 @@ const faq = [
   {
     question: "Ile kosztuje integracja formularza z Pipedrive?",
     answer:
-      "Etap minimalny (osoba, organizacja, deal, walidacja, zadanie kontaktu, źródło i UTM w polach) to 3 do 6 tys. zł. Etap pełny z deduplikacją, routingiem i raportem źródeł 8 do 15 tys. zł. Stała cena za projekt, pierwsze zlecenie przez Useme, kolejne fakturą przed startem.",
+      "Wpięcie jednego formularza ze strony w CRM kosztuje 299 zł netto, płatne raz, bez abonamentu. Pierwszy etap rozbudowy od 900 zł netto. Większy zakres, np. deduplikację, routing i raport źródeł, wyceniamy po bezpłatnej diagnozie.",
   },
   {
     question: "Jakie dane z formularza trafiają do Pipedrive?",
@@ -82,19 +82,19 @@ const faq = [
 
 const pricing = [
   {
-    zakres: "Etap 1, minimalny",
-    opis: "Formularz do Pipedrive (osoba, organizacja, deal), walidacja, zadanie kontaktu, źródło i UTM w polach.",
-    cena: "3 do 6 tys. zł",
+    zakres: "Wpięcie formularza",
+    opis: "Jeden formularz z Twojej strony zapisuje zgłoszenia w Twoim CRM. Płacisz raz, bez abonamentu.",
+    cena: "299 zł netto",
   },
   {
-    zakres: "Etap 2, pełny",
-    opis: "Etap 1 plus deduplikacja po e-mailu i NIP, routing, eskalacja, alerty błędów, raport źródeł.",
-    cena: "8 do 15 tys. zł",
+    zakres: "Pierwszy etap rozbudowy",
+    opis: "Jeden etap procesu, który dziś zjada najwięcej czasu. Gotowy w 5 dni roboczych.",
+    cena: "od 900 zł netto",
   },
   {
-    zakres: "Wiele źródeł leadów",
-    opis: "Kilka formularzy i źródeł reklam, wzbogacanie po NIP, mapowanie kampanii.",
-    cena: "15 do 25 tys. zł",
+    zakres: "Większy zakres",
+    opis: "Kilka formularzy i źródeł reklam, deduplikacja po e-mailu i NIP, routing, eskalacja, alerty błędów, raport źródeł.",
+    cena: "wycena po bezpłatnej diagnozie",
   },
 ];
 
@@ -218,7 +218,7 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
             <h2 className={h2}>Ile to kosztuje</h2>
             <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
               Stała cena za projekt, pierwsze zlecenie przez Useme, kolejne fakturą przed startem.
-              Widełki potwierdzamy po krótkim audycie.
+              Większy zakres wyceniamy po bezpłatnej diagnozie.
             </p>
             <div className="overflow-x-auto rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60">
               <table className="w-full text-left">
@@ -226,7 +226,7 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
                   <tr>
                     <th className="px-6 py-4 font-semibold">Zakres</th>
                     <th className="px-6 py-4 font-semibold">Co dostajesz</th>
-                    <th className="px-6 py-4 font-semibold">Widełki</th>
+                    <th className="px-6 py-4 font-semibold">Cena</th>
                   </tr>
                 </thead>
                 <tbody className="text-sm text-gray-700 dark:text-gray-300 divide-y divide-gray-100 dark:divide-gray-700">
@@ -236,7 +236,7 @@ export default function AutomatyzacjaFormularzaDoPipedrive() {
                         {r.zakres}
                       </td>
                       <td className="px-6 py-5 align-top">{r.opis}</td>
-                      <td className="px-6 py-5 align-top whitespace-nowrap font-semibold text-accent">
+                      <td className="px-6 py-5 align-top font-semibold text-accent">
                         {r.cena}
                       </td>
                     </tr>

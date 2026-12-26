@@ -142,7 +142,7 @@ export default function AutomatycznePrzypisywanieLeadow() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Zapytaj o przypisywanie leadów"
+                naglowek="Bezpłatna wycena, pierwszy etap od 900 zł netto"
                 opisPlaceholder="Jaki CRM i ilu handlowców?"
                 przycisk="Wyślij, odpiszemy z ceną"
               />
@@ -327,17 +327,16 @@ export default function AutomatycznePrzypisywanieLeadow() {
                           Ile kosztuje wdrożenie routingu leadów
                         </h2>
                         <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                          Stała cena za projekt. Konkretną wycenę dostajesz po
-                          30-minutowej rozmowie.
+                          Stała cena za projekt. Większy zakres wyceniamy po bezpłatnej diagnozie.
                         </p>
                       </div>
                       <div className="grid md:grid-cols-2 gap-6 mb-8">
                         <div className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-6 lg:p-8">
                           <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                            Routing podstawowy
+                            Pierwszy etap
                           </h3>
                           <p className="text-3xl font-bold text-accent mb-3">
-                            3 000-6 000 zł
+                            od 900 zł netto
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                             Jedno źródło, 1-2 reguły, rekord w CRM, powiadomienie
@@ -346,10 +345,10 @@ export default function AutomatycznePrzypisywanieLeadow() {
                         </div>
                         <div className="bg-white dark:bg-gray-800/60 border border-accent/40 rounded-2xl p-6 lg:p-8 shadow-sm">
                           <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                            Routing zaawansowany
+                            Większy zakres
                           </h3>
-                          <p className="text-3xl font-bold text-accent mb-3">
-                            8 000-18 000 zł
+                          <p className="text-2xl font-bold text-accent mb-3">
+                            wycena po bezpłatnej diagnozie
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                             Kilka źródeł, wzbogacanie danych, reguły
