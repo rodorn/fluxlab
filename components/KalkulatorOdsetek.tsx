@@ -655,16 +655,17 @@ export default function KalkulatorOdsetek() {
               Faktury wracają po terminie co miesiąc?
             </p>
             <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
-              Przypomnienia wyjdą same: przed terminem, w dniu terminu i po 7
-              dniach, z odsetkami policzonymi na dziś. Od 39 zł miesięcznie.
+              Rano dostajesz mail, komu przypomnieć o płatności, z gotowym
+              tekstem dla klienta: 3 dni przed terminem oraz 1, 7 i 14 dni po
+              nim. Faktury bierzemy z KSeF. 39 zł netto miesięcznie.
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <Link
-                href="/przypomnienia-o-platnosciach"
+                href="/przypomnienia-o-platnosciach#przyklad-maila"
                 onClick={() => zglosZdarzenie("odsetki_cta_przypomnienia")}
                 className="btn-primary text-sm"
               >
-                Włącz przypomnienia
+                Zobacz taki mail
               </Link>
               <Link
                 href="/raport-kontrahenta"

@@ -16,7 +16,7 @@ function produktArtykulu(sciezka: string, pasek: boolean) {
   if (pasek && id === "faktury-z-excela")
     return {
       id,
-      nazwa: "Sprawdź za darmo, czy Twój Excel jest gotowy na KSeF",
+      nazwa: "Czy Twój Excel jest gotowy na KSeF?",
       cena: "wystawianie faktur 49 zł netto mies.",
       strona: "/faktury-z-excela-do-ksef#narzedzie",
     };
@@ -82,7 +82,9 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
     >
       <p className="min-w-0 flex-1 text-sm font-semibold text-gray-900 dark:text-white">
         <span className="block text-xs font-normal text-gray-600 dark:text-gray-300">
-          Zrobimy to za Ciebie
+          {p.strona.endsWith("#narzedzie")
+            ? "Darmowe sprawdzenie"
+            : "Zrobimy to za Ciebie"}
         </span>
         <span className="block line-clamp-2">{p.nazwa}</span>
         <span className="font-normal text-gray-600 dark:text-gray-300">
