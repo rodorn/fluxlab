@@ -238,6 +238,12 @@ const WYNIKI = [
   ["6,4×", "mniej danych do pobrania niż na starej stronie"],
 ];
 
+const USLUGI_HERO = [
+  { nazwa: "CRM od 499 zł/mies.", href: "/wlasny-crm" },
+  { nazwa: "Automatyzacja od 900 zł", href: "/automatyzacja-procesow-biznesowych" },
+  { nazwa: "Asystent AI od 790 zł", href: "/asystent-ai-na-stronie" },
+];
+
 export default function StronaGlowna({
   wariant = "strony",
 }: {
@@ -319,6 +325,23 @@ export default function StronaGlowna({
                 tekst={"Strona, która przynosi zapytania"}
               />
               <PodtytulZrodlo />
+              <p
+                data-poza-reklama=""
+                className="animate-fade-up-1 mt-4 flex flex-wrap items-center justify-center gap-x-4 text-sm font-semibold"
+              >
+                {USLUGI_HERO.map((u) => (
+                  <TrackedCTA
+                    key={u.href}
+                    href={u.href}
+                    location="home_hero_uslugi"
+                    label={u.nazwa}
+                    eventName="cta_click_hero_usluga"
+                    className="py-1.5 text-accent underline underline-offset-4"
+                  >
+                    {u.nazwa}
+                  </TrackedCTA>
+                ))}
+              </p>
               <KreatorStrony />
               <p
                 data-poza-reklama=""
