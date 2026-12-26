@@ -392,6 +392,7 @@ export async function POST(req: Request) {
       }${zReklamyGoogle ? "[Reklama Google] " : ""}${polecenie ? "Nowe polecenie" : "Nowa diagnoza"}: ${problemTypeLabel}${subjectCompany}`;
     const odbiorcy = testowe ? [SKRZYNKA_TESTOWA] : [DO_PAWLA, KOPIA_DO];
     // Powiadomienie do nas ma dwie drogi: Resend, a po błędzie własny SMTP.
+    // (SMTP_HOST, SMTP_USER i SMTP_PASS w Vercelu od 26.12.2026).
     // Potwierdzenie do klienta od wyniku nie zależy, bo zgłoszenie jest zapisane.
     let powiadomienie = true;
     try {
