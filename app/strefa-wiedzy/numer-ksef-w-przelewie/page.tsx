@@ -63,9 +63,14 @@ export default function NumerKsefWPrzelewieArticle() {
               płatnościach firmy
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Od nowego roku przelew za fakturę z KSeF niesie w tytule jej numer
-              KSeF albo zbiorczy identyfikator. Przygotuj to przed pierwszą
-              płatnością w styczniu.
+              Tak, od 1 stycznia 2027 numer KSeF w przelewie jest obowiązkowy:
+              wpisz go w tytule, gdy płacisz czynnemu podatnikowi VAT za
+              fakturę z KSeF. Przy kilku fakturach tego samego sprzedawcy
+              wpisz zbiorczy identyfikator. Numer sprawdzisz{" "}
+              <Link href="/numer-ksef" className="text-accent hover:underline">
+                w narzędziu do numeru KSeF
+              </Link>
+              .
             </p>
           </div>
         </section>
@@ -73,7 +78,7 @@ export default function NumerKsefWPrzelewieArticle() {
         <div className="container-wide pb-20">
           <div className="max-w-3xl mx-auto space-y-10">
             <section>
-              <h2 className="mb-4 h2-sekcji">Co mówi przepis</h2>
+              <h2 className="mb-4 h2-sekcji">Numer KSeF w przelewie: co mówi przepis</h2>
               <p className={akapit}>
                 Art. 108g ustawy o VAT stosuje się do płatności dokonanych od 1
                 stycznia 2027. Nabywca, który jest czynnym podatnikiem VAT i
