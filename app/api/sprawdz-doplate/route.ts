@@ -7,6 +7,13 @@ export const maxDuration = 20;
 const OPISY = ["do 20 kg", "powyżej 20 do 31,5 kg", "powyżej 31,5 kg"];
 const dataPl = (d: string) => d.split("-").reverse().join(".");
 
+/** Tabela stawek dla sprawdzenia całej faktury w przeglądarce. */
+export async function GET() {
+  return NextResponse.json(await stawkiDpd(), {
+    headers: { "Cache-Control": "public, max-age=3600, s-maxage=43200" },
+  });
+}
+
 export async function POST(request: Request) {
   let waga = 0;
   let baza = 0;

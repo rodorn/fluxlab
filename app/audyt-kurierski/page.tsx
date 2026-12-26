@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
 import DoplataCheck from "@/components/DoplataCheck";
+import DoplataArkusz from "@/components/DoplataArkusz";
 
 export const metadata: Metadata = {
   title: "Audyt faktur kurierskich i dopłat, od 290 zł | Fluxlab",
@@ -39,7 +40,12 @@ export default function Page() {
         kanal: true,
         bezTelefonu: true,
       }}
-      tool={<DoplataCheck />}
+      tool={
+        <>
+          <DoplataCheck />
+          <DoplataArkusz />
+        </>
+      }
       breadcrumb="Audyt kurierski"
       eyebrow="Koszty wysyłki"
       h1="Audyt faktur kurierskich i dopłat paliwowych"
