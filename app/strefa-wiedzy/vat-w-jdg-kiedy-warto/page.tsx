@@ -346,13 +346,11 @@ export default function VatWJdgArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
                       <PrevNextArticle currentHref="/strefa-wiedzy/vat-w-jdg-kiedy-warto" />
-
-                      <CTA naglowek="Sprawdź, czy faktury VAT i KSeF mogą obsługiwać się same" />
 
                       <div className="mt-12">
                         <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
@@ -400,6 +398,7 @@ export default function VatWJdgArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, czy faktury VAT i KSeF mogą obsługiwać się same" />
       </main>
       <Footer />
 

@@ -260,13 +260,11 @@ export default function RyczaltCzyLiniowyArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
                       <PrevNextArticle currentHref="/strefa-wiedzy/ryczalt-czy-liniowy" />
-
-                      <CTA naglowek="Sprawdź, czy faktury w Twojej JDG mogą wystawiać się same" />
 
                       <div className="mt-12">
                         <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
@@ -316,6 +314,7 @@ export default function RyczaltCzyLiniowyArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, czy faktury w Twojej JDG mogą wystawiać się same" />
       </main>
       <Footer />
 

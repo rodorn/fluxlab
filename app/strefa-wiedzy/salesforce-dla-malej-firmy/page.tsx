@@ -260,7 +260,7 @@ export default function SalesforceDlaMalejFirmyArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-6 lg:py-8">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
@@ -274,7 +274,6 @@ export default function SalesforceDlaMalejFirmyArticle() {
                         </Link>
                       </p>
 
-                      <CTA naglowek="Sprawdź, czy mała firma potrzebuje dużego CRM" />
                     </div>
                   </div>
                 ),
@@ -282,6 +281,7 @@ export default function SalesforceDlaMalejFirmyArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, czy mała firma potrzebuje dużego CRM" />
       </main>
       <Footer />
 

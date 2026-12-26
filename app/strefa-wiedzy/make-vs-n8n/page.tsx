@@ -274,13 +274,11 @@ export default function MakeVsN8nArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-6 lg:py-8">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
                       <PrevNextArticle currentHref="/strefa-wiedzy/make-vs-n8n" />
-
-                      <CTA naglowek="Sprawdź, czy do Twojego procesu lepiej pasuje Make, czy n8n" />
 
                       <div className="mt-12">
                         <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
@@ -320,6 +318,7 @@ export default function MakeVsN8nArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, czy do Twojego procesu lepiej pasuje Make, czy n8n" />
       </main>
       <Footer />
 

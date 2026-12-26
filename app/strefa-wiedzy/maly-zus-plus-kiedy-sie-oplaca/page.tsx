@@ -232,13 +232,11 @@ export default function MalyZusPlusArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
                       <PrevNextArticle currentHref="/strefa-wiedzy/maly-zus-plus-kiedy-sie-oplaca" />
-
-                      <CTA naglowek="Sprawdź, czy rozliczenia w Twojej JDG mogą zajmować mniej czasu" />
 
                       <div className="mt-12">
                         <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
@@ -278,6 +276,7 @@ export default function MalyZusPlusArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, czy rozliczenia w Twojej JDG mogą zajmować mniej czasu" />
       </main>
       <Footer />
 

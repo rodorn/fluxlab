@@ -289,13 +289,11 @@ export default function N8nVsZapierArticle() {
                 ),
               },
               {
-                label: "Kontakt",
+                label: "Powiązane",
                 content: (
                   <div className="py-10 lg:py-12">
                     <div className="max-w-3xl mx-auto px-6 lg:px-8">
                       <PrevNextArticle currentHref="/strefa-wiedzy/n8n-vs-zapier" />
-
-                      <CTA naglowek="Sprawdź, ile zaoszczędzisz po przejściu z Zapiera na n8n" />
 
                       <div className="mt-12">
                         <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
@@ -335,6 +333,7 @@ export default function N8nVsZapierArticle() {
             ]}
           />
         </div>
+        <CTA naglowek="Sprawdź, ile zaoszczędzisz po przejściu z Zapiera na n8n" />
       </main>
       <Footer />
 

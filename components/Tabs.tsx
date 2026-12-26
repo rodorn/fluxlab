@@ -33,21 +33,39 @@ export default function Tabs({ tabs, ariaLabel = "Sekcje strony" }: Props) {
   const kotwice = tabs.map((t) => t.kotwica ?? "").join("|");
   useEffect(() => {
     const lista = kotwice.split("|");
-    function zHasha() {
-      const hash = window.location.hash.slice(1);
+    function otworz(hash: string) {
       if (!hash) return;
+      const cel = document.getElementById(hash);
+      const panel = cel?.closest<HTMLElement>('[role="tabpanel"]');
+      const wPanelu =
+        cel && panel && wrapRef.current?.contains(panel)
+          ? Number(panel.id.replace("tabpanel-", ""))
+          : -1;
       const i = lista.indexOf(hash);
-      if (i === -1) return;
-      setActive(i);
-      if (wrapRef.current) {
-        const top =
-          wrapRef.current.getBoundingClientRect().top + window.scrollY - 80;
+      if (i === -1 && wPanelu === -1) return;
+      setActive(i === -1 ? wPanelu : i);
+      // Panel odsłania się dopiero po renderze, stąd klatka przerwy.
+      requestAnimationFrame(() => {
+        const blok = i === -1 ? cel : wrapRef.current;
+        if (!blok) return;
+        const top = blok.getBoundingClientRect().top + window.scrollY - 80;
         window.scrollTo({ top, behavior: "auto" });
-      }
+      });
     }
+    const zHasha = () => otworz(window.location.hash.slice(1));
+    // `Link` z Next.js zmienia adres bez zdarzenia hashchange.
+    const naKlik = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement | null)?.closest?.('a[href^="#"]');
+      const hash = a?.getAttribute("href")?.slice(1);
+      if (hash) window.setTimeout(() => otworz(hash), 0);
+    };
     zHasha();
     window.addEventListener("hashchange", zHasha);
-    return () => window.removeEventListener("hashchange", zHasha);
+    document.addEventListener("click", naKlik);
+    return () => {
+      window.removeEventListener("hashchange", zHasha);
+      document.removeEventListener("click", naKlik);
+    };
   }, [kotwice]);
 
   function select(i: number) {
