@@ -237,7 +237,14 @@ export default function NumerKsefCheck() {
                 </p>
                 {w.nip && (
                   <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-                    NIP sprzedawcy: {w.nip}
+                    NIP sprzedawcy:{" "}
+                    <Link
+                      href={`/sprawdz-kontrahenta?nip=${w.nip}`}
+                      onClick={() => zglosZdarzenie("numer_ksef_nip")}
+                      className="font-semibold text-accent underline underline-offset-2"
+                    >
+                      {w.nip}, sprawdź firmę
+                    </Link>
                     {w.data && <>, faktura przyjęta w KSeF {w.data}</>}
                   </p>
                 )}
@@ -254,16 +261,35 @@ export default function NumerKsefCheck() {
           </ul>
           <p className="mt-4 text-sm text-gray-700 dark:text-gray-300">
             Poprawna suma oznacza brak literówki, a istnienie faktury potwierdza
-            KSeF. Numery bez przepisywania daje{" "}
-            <Link
-              href="/ksef-integracja?utm_source=narzedzie&utm_campaign=numer-ksef"
-              onClick={() => zglosZdarzenie("klik_po_wyniku")}
-              className="font-semibold text-accent underline underline-offset-2"
-            >
-              integracja z KSeF
-            </Link>
-            .
+            KSeF.
           </p>
+          <div className="mt-4 rounded-xl border border-accent/30 bg-accent/5 p-4">
+            <p className="font-semibold text-gray-900 dark:text-white">
+              Nowe faktury z KSeF same na Twoim mailu, z listą do Excela
+            </p>
+            <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+              Codziennie rano nowe faktury od dostawców. 14 dni za darmo, potem
+              29 zł netto miesięcznie.
+            </p>
+            <Link
+              href="/faktury-kosztowe-z-ksef-na-mail?utm_source=narzedzie&utm_campaign=numer-ksef"
+              onClick={() => zglosZdarzenie("klik_po_wyniku")}
+              className="btn-primary mt-3 inline-flex"
+            >
+              Zobacz, jak to działa
+            </Link>
+            <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
+              Masz własny program?{" "}
+              <Link
+                href="/ksef-integracja?utm_source=narzedzie&utm_campaign=numer-ksef"
+                onClick={() => zglosZdarzenie("numer_ksef_integracja")}
+                className="font-semibold text-accent underline underline-offset-2"
+              >
+                Podłączymy go do KSeF
+              </Link>
+              .
+            </p>
+          </div>
           <BramkaEmail
             narzedzie="numer-ksef"
             tytul={`Poprawnych numerów KSeF: ${dobre} z ${wyniki.length}`}
