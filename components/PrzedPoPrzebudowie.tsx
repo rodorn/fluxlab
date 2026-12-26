@@ -130,7 +130,7 @@ export default function PrzedPoPrzebudowie() {
             zdarzenie="audyt_z_przebudowy"
             poczatek=""
             przycisk="Sprawdź moją stronę"
-            opis="Szybkość, certyfikat, widoczność w Google. Wynik w minutę, bez rejestracji."
+            opis="Szybkość, certyfikat, widoczność w Google. Wynik w kilkanaście sekund, bez rejestracji."
           />
         </div>
       </div>

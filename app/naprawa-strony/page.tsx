@@ -196,7 +196,7 @@ export default async function Page({
               szybkości: pokazujemy, co jest zepsute i co da się poprawić. Wolisz wynik od razu,
               bez rozmowy?{" "}
               <Link href="/audyt-strony" className="underline">
-                Automatyczny raport w minutę
+                Automatyczny raport w kilkanaście sekund
               </Link>
               .
             </p>

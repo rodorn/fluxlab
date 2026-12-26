@@ -150,7 +150,7 @@ const KARTY_START = [
     "/audyt-strony",
     "Darmowy audyt strony",
     "0 zł",
-    "Wpisz adres, wynik w minutę.",
+    "Wpisz adres, wynik w kilkanaście sekund.",
   ],
   [
     "/raport-kontrahenta",
@@ -267,7 +267,7 @@ export default function StronaGlowna({
                 tekst={"Ile zapytań gubi Twoja strona?"}
               />
               <p className="animate-fade-up-1 mx-auto mt-7 max-w-xl text-lg text-gray-600 sm:text-xl dark:text-white/65">
-                Wpisz adres i w minutę zobacz, co odstrasza klientów. Przy
+                Wpisz adres i w kilkanaście sekund zobacz, co odstrasza klientów. Przy
                 każdym problemie cena naprawy, od 150 zł.
               </p>
               <PoleAudytu zdarzenie="audyt_z_haka" />

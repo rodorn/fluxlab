@@ -346,7 +346,7 @@ export const OPIS_MENU: Record<string, string> = {
   "/mail-firmowy": "Adres w domenie, poczta bez spamu",
   "/naprawa-https": "Koniec z ostrzeżeniem w przeglądarce",
   "/kody-qr": "Kody QR, które liczą skany",
-  "/audyt-strony": "Wynik w minutę, lista poprawek z ceną",
+  "/audyt-strony": "Wynik w kilkanaście sekund, z ceną naprawy",
   "/audyt-sklepu": "Kategoria, produkt, koszyk i płatności",
   "/widocznosc-w-google": "Czy Google w ogóle Cię widzi",
   "/profil-firmy-google": "Wizytówka w Mapach, 349 zł/mies.",

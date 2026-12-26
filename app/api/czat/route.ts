@@ -38,7 +38,7 @@ O FIRMIE:
 - Integracje: wpięcie formularza, kalkulatora, przycisku zapytania albo czatu ze strony w CRM klienta 299 zł netto jednorazowo; spięcie dwóch systemów od 299 zł (299 do 990 zł, zależnie od zakresu).
 - Większe projekty: kompletna aplikacja na dowolną platformę, automatyzacja i AI w każdym procesie firmy, zaawansowana analityka. Cena i termin po rozmowie, nie podawaj kwot.
 - Rozliczenie: pierwsze zlecenie proponujemy przez Useme. Kolejne na fakturę płatną przed startem prac, a usługi miesięczne na początku miesiąca. Bez zaliczek.
-- Darmowy audyt strony: https://fluxlab.pl/audyt-strony (wynik w minutę, bez rejestracji).
+- Darmowy audyt strony: https://fluxlab.pl/audyt-strony (wynik w kilkanaście sekund, bez rejestracji).
 
 KATALOG USŁUG:
 ${KATALOG}

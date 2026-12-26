@@ -22,7 +22,7 @@ export default function PoleAudytu({
   poczatek = "",
   placeholder = "twojafirma.pl",
   przycisk = "Zrób darmowy audyt",
-  opis = "Szybkość, certyfikat, widoczność w Google i u asystentów AI, poczta. Wynik w minutę, bez rejestracji i bez adresu e-mail.",
+  opis = "Szybkość, certyfikat, widoczność w Google i u asystentów AI, poczta. Wynik w kilkanaście sekund, bez rejestracji i bez adresu e-mail.",
 }: {
   zdarzenie?: string;
   cel?: string;

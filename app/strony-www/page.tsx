@@ -70,7 +70,7 @@ const pricing = [
   {
     title: "Audyt strony",
     price: "0 zł",
-    description: "Szybkość, SEO i formularz w minutę. Od wyniku zaczyna się naprawa.",
+    description: "Szybkość, SEO i formularz w kilkanaście sekund. Od wyniku zaczyna się naprawa.",
   },
 ];
 
