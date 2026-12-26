@@ -300,37 +300,36 @@ export default function N8nDlaCrm() {
                       </h2>
                       <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
                         Stała cena, kamienie milowe, pierwsze zlecenie przez Useme.
-                        Zaczynamy od pętli, której efekt widać po dwóch
-                        tygodniach.
+                        Zaczynamy od jednego przepływu.
                       </p>
                       <div className="grid md:grid-cols-2 gap-6 mb-8">
                         <div className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-6">
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
-                            Pierwszy etap
+                            Prosty przepływ n8n
                           </p>
                           <p className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                            4 do 8 tys. zł
+                            790 do 1 500 zł netto
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                            Routing leadów, walidacja, zapis w CRM i prosty
-                            raport. 2 do 3 tygodni.
+                            Przepływ od zdarzenia do zapisu, obsługa błędów i powiadomienie, przekazanie pliku. Działa po 2 do 3 dniach roboczych.
                           </p>
                         </div>
                         <div className="bg-white dark:bg-gray-800/60 border border-accent/30 rounded-2xl p-6">
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
-                            Pełna warstwa nad CRM
+                            Rozbudowany przepływ n8n
                           </p>
                           <p className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                            12 do 25 tys. zł
+                            1 500 do 3 500 zł netto
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                            Do tego sync z innymi systemami, raporty, follow-up
-                            i onboarding. 4 do 8 tygodni etapami.
+                            Większy przepływ w stałej cenie. Zakres ustalamy przed startem.
                           </p>
                         </div>
                       </div>
-                      <Link
-                        href="/automatyzacja-leadow-crm"
+                      <p className="mb-8 text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Pełna warstwa nad CRM, czyli routing leadów, sync z innymi systemami, raporty, follow-up i onboarding: wycena po bezpłatnej diagnozie.
+                      </p>
+                      <Link href="/automatyzacja-leadow-crm"
                         className="btn-secondary"
                       >
                         Zobacz pełny cennik automatyzacji CRM

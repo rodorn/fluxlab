@@ -87,7 +87,7 @@ const faq: { question: string; answer: string; linki?: LinkWTekscie[] }[] = [
   {
     question: "Ile kosztuje i jak długo trwa skrócenie czasu reakcji na leada?",
     answer:
-      "Wariant podstawowy, czyli jedno źródło leadów, powiadomienia, auto-odpowiedź, termin z licznikiem i raport, to 4 000 do 8 000 zł i 3 do 5 dni wdrożenia. Wariant pełny z kilkoma źródłami, routingiem, eskalacjami i obsługą po godzinach to 10 000 do 20 000 zł i 2 do 4 tygodni. Cena za projekt jest stała, wycenę podajemy po 30-minutowej rozmowie.",
+      "Pierwszy etap, np. powiadomienie handlowca o leadzie z jednego źródła, kosztuje od 900 zł netto i jest gotowy w 5 dni roboczych. Większy zakres, np. auto-odpowiedź, routing, eskalacje i obsługę po godzinach, wyceniamy po bezpłatnej diagnozie. Cena za projekt jest stała.",
   },
 ];
 
@@ -202,33 +202,30 @@ export default function CzasReakcjiNaLeada() {
             <div className="text-center mb-10">
               <h2 className={h2}>Ile kosztuje wdrożenie</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                Stała cena za projekt. Konkretną wycenę podajemy po 30-minutowej
-                rozmowie.
+                Stała cena za projekt. Większy zakres wyceniamy po bezpłatnej diagnozie.
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-6 lg:p-8">
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                  Podstawowy
+                  Pierwszy etap
                 </h3>
                 <p className="text-3xl font-bold text-accent mb-3">
-                  4 000 do 8 000 zł
+                  od 900 zł netto
                 </p>
                 <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Jedno źródło leadów, powiadomienia, auto-odpowiedź, termin z
-                  licznikiem, raport. Wdrożenie 3 do 5 dni.
+                  Jedno źródło leadów i jeden etap, np. powiadomienie handlowca. Gotowy w 5 dni roboczych.
                 </p>
               </div>
               <div className="bg-white dark:bg-gray-800/60 border border-accent/40 rounded-2xl p-6 lg:p-8 shadow-sm">
                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                  Pełny
+                  Większy zakres
                 </h3>
                 <p className="text-3xl font-bold text-accent mb-3">
-                  10 000 do 20 000 zł
+                  wycena po bezpłatnej diagnozie
                 </p>
                 <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                  Kilka źródeł, routing, eskalacje, obsługa po godzinach,
-                  kalendarze, pełny raport. Wdrożenie 2 do 4 tygodni.
+                  Kilka źródeł, auto-odpowiedź, termin z licznikiem, routing, eskalacje, obsługa po godzinach, kalendarze, pełny raport. Wdrożenie 2 do 4 tygodni.
                 </p>
               </div>
             </div>

@@ -295,8 +295,8 @@ export default function AutomatyzacjaCrmLeasing() {
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
                             Pierwszy etap
                           </p>
-                          <p className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                            8-15 tys. zł
+                          <p className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+                            Wycena po diagnozie
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                             Przypisywanie leadów, wzbogacenie, integracja z 1
@@ -307,8 +307,8 @@ export default function AutomatyzacjaCrmLeasing() {
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
                             Pełna warstwa branżowa
                           </p>
-                          <p className="text-3xl font-bold text-gray-900 dark:text-white mb-2">
-                            25-60 tys. zł
+                          <p className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
+                            Wycena po diagnozie
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                             Wszyscy partnerzy, scoring BIK/KRD, prowizje,

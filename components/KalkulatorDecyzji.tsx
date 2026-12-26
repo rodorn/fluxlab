@@ -93,11 +93,9 @@ function miesiace(n: number): string {
 /* Etat orientacyjny: 168h/mies (zgodnie z briefem). */
 const FULL_TIME_HOURS = 168;
 
-/* Zakresy kosztu automatyzacji z briefu. */
-const AUTOMATION_ONE_OFF_MIN = 1500;
-const AUTOMATION_ONE_OFF_MAX = 8000;
-const AUTOMATION_MAINTENANCE_MIN = 0;
-const AUTOMATION_MAINTENANCE_MAX = 200;
+/* Przykład z /wdrozenie-n8n-cena: górna kwota rozbudowanego przepływu i opieka. */
+const WDROZENIE = 3500;
+const OPIEKA = 190;
 
 /* ──────────────── helpers ──────────────── */
 
@@ -107,8 +105,7 @@ const fmtPLN = (n: number) =>
     maximumFractionDigits: 0,
   });
 
-const fmtRange = (min: number, max: number) =>
-  `${fmtPLN(min)}–${fmtPLN(max)} zł`;
+
 
 /* ──────────────── recommendation logic ──────────────── */
 
@@ -415,6 +412,8 @@ function MetricCard({
 export default function KalkulatorDecyzji() {
   const [data, setData] = useState<Inputs>(DEFAULTS);
   const [wybrany, setWybrany] = useState<string | null>(null);
+  const [wdrozenie, setWdrozenie] = useState(WDROZENIE);
+  const [opieka, setOpieka] = useState(OPIEKA);
   const submittedRef = useRef(false);
   const userTouchedRef = useRef(false);
 
@@ -463,14 +462,26 @@ export default function KalkulatorDecyzji() {
     const monthlyManual = data.czasH * data.kosztH;
     const yearlyManual = monthlyManual * 12;
     const fullTimeMonthly = data.kosztH * FULL_TIME_HOURS;
-    const recommendation = recommend(data);
+    const oszczednosc = monthlyManual - opieka;
+    const zwrot = oszczednosc > 0 ? Math.max(1, Math.ceil(wdrozenie / oszczednosc)) : null;
+    // Koszt z wyceny ma pierwszeństwo przed regułą częstotliwości.
+    const recommendation: Recommendation =
+      data.repetitive && (zwrot === null || zwrot > 24)
+        ? {
+            kind: "manual",
+            headline: "Przy tych kwotach automatyzacja się nie opłaca.",
+            detail:
+              "Wdrożenie nie zwraca się w dwa lata. Zostań przy ręcznej pracy albo policz tańszy, mniejszy zakres.",
+          }
+        : recommend(data);
     return {
+      zwrot,
       monthlyManual,
       yearlyManual,
       fullTimeMonthly,
       recommendation,
     };
-  }, [data]);
+  }, [data, wdrozenie, opieka]);
 
   return (
     <div className="max-w-3xl mx-auto space-y-10">
@@ -509,6 +520,28 @@ export default function KalkulatorDecyzji() {
             unit="zł/h"
             hint="Stawka brutto osoby wykonującej proces. Standardowo 50–120 zł/h."
             onChange={(v) => set("kosztH", v)}
+          />
+          <NumberField
+            label="Koszt wdrożenia z Twojej wyceny"
+            value={wdrozenie}
+            min={0}
+            unit="zł netto"
+            hint="Przykład: 3 500 zł, górna kwota rozbudowanego przepływu n8n z naszego cennika."
+            onChange={(v) => {
+              userTouchedRef.current = true;
+              setWdrozenie(v);
+            }}
+          />
+          <NumberField
+            label="Utrzymanie automatu"
+            value={opieka}
+            min={0}
+            unit="zł/mies."
+            hint="Przykład: 190 zł, opieka nad n8n z naszego cennika."
+            onChange={(v) => {
+              userTouchedRef.current = true;
+              setOpieka(v);
+            }}
           />
         </div>
 
@@ -641,16 +674,11 @@ export default function KalkulatorDecyzji() {
               <span className="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-accent" />
               <p>
                 <strong className="text-gray-900 dark:text-white">
-                  Automatyzacja orientacyjnie:
+                  Koszt automatyzacji:
                 </strong>{" "}
-                {fmtRange(AUTOMATION_ONE_OFF_MIN, AUTOMATION_ONE_OFF_MAX)}{" "}
-                jednorazowo (wdrożenie) +{" "}
-                {fmtRange(
-                  AUTOMATION_MAINTENANCE_MIN,
-                  AUTOMATION_MAINTENANCE_MAX,
-                )}
-                /mies. (utrzymanie i licencje narzędzi). Konkretna kwota zależy
-                od liczby integracji i logiki.
+                {fmtPLN(wdrozenie)} zł jednorazowo i {fmtPLN(opieka)} zł miesięcznie,
+                w pierwszym roku {fmtPLN(wdrozenie + 12 * opieka)} zł. Wpisz
+                wyżej kwoty ze swojej wyceny.
               </p>
             </div>
             <div className="flex items-start gap-3">
@@ -659,22 +687,18 @@ export default function KalkulatorDecyzji() {
                 <strong className="text-gray-900 dark:text-white">
                   Punkt zwrotu:
                 </strong>{" "}
-                przy ręcznym koszcie {fmtPLN(result.monthlyManual)} zł/mies.
-                wdrożenie automatyzacji o średniej cenie ({fmtPLN(4750)} zł){" "}
-                zwraca się w{" "}
-                <strong className="text-accent">
-                  ~
-                  {result.monthlyManual > 0
-                    ? miesiace(
-                        Math.max(
-                          1,
-                          Math.round(4750 / Math.max(1, result.monthlyManual)),
-                        ),
-                      )
-                    : "brak danych"}
-                </strong>
-                . To bardzo zgrubny szacunek, w diagnozie liczymy konkretnie pod
-                Twój proces.
+                {result.zwrot ? (
+                  <>
+                    wdrożenie zwraca się w{" "}
+                    <strong className="text-accent">
+                      {miesiace(result.zwrot)}
+                    </strong>
+                    , jeśli automat przejmie całą tę pracę. Jeśli przejmie
+                    część, zwrot trwa dłużej.
+                  </>
+                ) : (
+                  "przy tych kwotach automat się nie zwraca, bo samo utrzymanie kosztuje tyle co ręczna praca albo więcej."
+                )}
               </p>
             </div>
           </div>

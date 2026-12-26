@@ -45,12 +45,12 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
     {
       question: "Ile kosztuje automatyzacja jednego procesu?",
       answer:
-        "Pierwszy krok, czyli jeden etap procesu, to u nas 900, 1 200 albo 1 500 zł netto, zależnie od liczby integracji i wyjątków. Narzędzia dla kilkunastu scenariuszy to zwykle 200 do 600 zł miesięcznie.",
+        "Pierwszy krok, czyli jeden etap procesu, to u nas 900, 1 200 albo 1 500 zł netto, zależnie od liczby integracji i wyjątków. To cena wejścia, cały proces może kosztować więcej. Narzędzia dla kilkunastu scenariuszy to zwykle 200 do 600 zł miesięcznie.",
     },
     {
       question: "Czy automatyzacja wymaga utrzymania?",
       answer:
-        "Tak. Kilkanaście scenariuszy to zwykle 2 do 6 godzin pracy miesięcznie: zmiany w API dostawców i drobne poprawki. U zewnętrznego partnera to 500 do 1 500 zł miesięcznie.",
+        "Tak. Kilkanaście scenariuszy to zwykle 2 do 6 godzin pracy miesięcznie: zmiany w API dostawców i drobne poprawki. U nas opieka nad n8n kosztuje 190 zł netto miesięcznie.",
     },
     {
       question: "Czy kalkulator zastępuje wycenę?",
@@ -78,9 +78,12 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
               Automatyzacja vs zatrudnienie, co się bardziej opłaca w MŚP
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Przy 10 do 40 godzinach powtarzalnej pracy miesięcznie taniej
-              wychodzi automat, wdrożenie od 900 zł netto, jednorazowo. Etat z pensją 6 000 zł kosztuje firmę
-              ok. 7 240 zł miesięcznie.
+              Przy 40 godzinach powtarzalnej pracy miesięcznie wdrożenie za 3 500 zł netto zwraca się w 2 miesiące, przy 10 godzinach w 9 miesięcy. Etat z pensją 6 000 zł kosztuje firmę ok. 7 240 zł miesięcznie.
+            </p>
+            <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
+              Liczymy 60 zł za godzinę pracy i 190 zł opieki miesięcznie. 3 500 zł to
+              górna kwota rozbudowanego przepływu z naszego{" "}
+              <Link href="/wdrozenie-n8n-cena" className="text-accent hover:underline">cennika n8n</Link>.
             </p>
             <div className="mt-6">
               <a href="#kalkulator" className="btn-primary">
@@ -137,16 +140,26 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
                         rocznie.
                       </p>
                       <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400 mb-6">
-                        <li>Prosty proces: 1 500 do 3 000 zł jednorazowo</li>
+                        <li>Pierwszy etap automatyzacji: od 900 zł netto</li>
+                        <li>Prosty przepływ n8n: 790 do 1 500 zł netto</li>
                         <li>
-                          Średnio złożony, z logiką warunkową: 3 000 do 5 000 zł
+                          Rozbudowany przepływ n8n: 1 500 do 3 500 zł netto
                         </li>
-                        <li>Złożony, bez gotowego API: 5 000 do 8 000 zł</li>
+                        <li>Większy zakres: wycena po bezpłatnej diagnozie</li>
                         <li>
-                          Narzędzia i utrzymanie: kilkaset zł do 1 500 zł
-                          miesięcznie
+                          Opieka nad n8n: 190 zł netto miesięcznie albo zero, jeśli
+                          prowadzisz go sam
                         </li>
                       </ul>
+                      <p className="text-gray-600 dark:text-gray-400 mb-4">
+                        Przykład: 40 godzin po 60 zł to 2 400 zł miesięcznie.
+                        Wdrożenie za 3 500 zł netto, czyli górna kwota
+                        rozbudowanego przepływu z naszego{" "}
+                        <Link href="/wdrozenie-n8n-cena" className="text-accent hover:underline">cennika n8n</Link>
+                        , z opieką za 190 zł miesięcznie kosztuje w pierwszym
+                        roku 5 780 zł. Ta sama praca ręcznie to 28 800 zł.
+                        Zakładamy, że automat przejmuje całą tę pracę.
+                      </p>
                       <p className="text-gray-600 dark:text-gray-400">
                         Ten sam rachunek z drugiej strony:{" "}
                         <Link
@@ -173,8 +186,8 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
                       <ul className="list-disc pl-5 space-y-3 text-gray-600 dark:text-gray-400 mb-6">
                         <li>
                           <strong>Ile godzin miesięcznie?</strong> Poniżej 10
-                          zostaw ręcznie. Od 10 do 40 automatyzacja prawie
-                          zawsze wygrywa. Powyżej 80 zautomatyzuj większość i
+                          zostaw ręcznie. Od 10 do 40 wdrożenie za 3 500 zł
+                          zwraca się w 2 do 9 miesięcy, licząc 60 zł za godzinę. Powyżej 80 zautomatyzuj większość i
                           dopełnij części etatu.
                         </li>
                         <li>

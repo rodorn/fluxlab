@@ -105,14 +105,6 @@ const comparison = [
   },
 ];
 
-const firstStage = [
-  "jedno wejście dla wszystkich źródeł leadów",
-  "wzbogacenie, deduplikacja i deal w CRM",
-  "przypisanie handlowca i zadanie „kontakt w X minut”",
-  "sync statusu z najpilniejszym systemem",
-  "prosty raport KPI co rano",
-];
-
 const faq = [
   {
     question: "Make czy n8n, które jest lepsze do automatyzacji CRM?",
@@ -396,32 +388,31 @@ export default function MakeVsN8nCrm() {
                       <div className="grid md:grid-cols-2 gap-6 mb-8">
                         <div className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-6">
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
-                            Pierwszy etap, 2 do 3 tygodni
+                            Prosty przepływ n8n
                           </p>
                           <p className="text-3xl font-bold text-gray-900 dark:text-white mb-3">
-                            4-8 tys. zł
+                            790 do 1 500 zł netto
                           </p>
-                          <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-gray-400">
-                            {firstStage.map((s) => (
-                              <li key={s}>{s}</li>
-                            ))}
-                          </ul>
+                          <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                            Przepływ od zdarzenia do zapisu, obsługa błędów i powiadomienie, przekazanie pliku. Działa po 2 do 3 dniach roboczych.
+                          </p>
                         </div>
                         <div className="bg-white dark:bg-gray-800/60 border border-accent/30 rounded-2xl p-6">
                           <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
-                            Pełna warstwa nad CRM, 4 do 8 tygodni
+                            Rozbudowany przepływ n8n
                           </p>
                           <p className="text-3xl font-bold text-gray-900 dark:text-white mb-3">
-                            12-25 tys. zł
+                            1 500 do 3 500 zł netto
                           </p>
                           <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                            Pierwszy etap plus sync z systemami, raporty,
-                            follow-up i onboarding.
+                            Większy przepływ w stałej cenie. Zakres ustalamy przed startem.
                           </p>
                         </div>
                       </div>
-                      <Link
-                        href="/automatyzacja-leadow-crm"
+                      <p className="mb-8 text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Pełna warstwa nad CRM, czyli sync z systemami, raporty, follow-up i onboarding: wycena po bezpłatnej diagnozie.
+                      </p>
+                      <Link href="/automatyzacja-leadow-crm"
                         className="btn-secondary"
                       >
                         Zobacz pełny cennik automatyzacji CRM
