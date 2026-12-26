@@ -26,6 +26,7 @@ export default function WlasnyCrm() {
   return (
     <ProductLanding
       slug="wlasny-crm"
+      harmonogram="Konto gotowego CRM zakładamy w ciągu 1 dnia roboczego od zamówienia. Termin integracji na życzenie ustalamy przed startem."
       typ="usluga"
       narzedzieWyzej
       tool={
