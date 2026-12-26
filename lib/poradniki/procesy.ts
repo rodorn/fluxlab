@@ -320,7 +320,7 @@ export const poradnikiProcesy: Poradnik[] = [
   },
   {
     slug: "ile-kosztuje-automatyzacja-procesu",
-    tytul: "Ile kosztuje automatyzacja procesu w firmie: rachunek krok po kroku",
+    tytul: "Ile kosztuje automatyzacja procesu? Od 900 zł netto",
     akcent: "Ile kosztuje automatyzacja",
     opis:
       "Z czego składa się koszt automatyzacji procesu: analiza, budowa, testy, abonament i utrzymanie. Przykład rachunku na 3 scenariuszach i okres zwrotu.",
