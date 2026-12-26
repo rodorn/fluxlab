@@ -17,20 +17,30 @@ const pozaGodzinami = () =>
     }).format(new Date()),
   ) < 11;
 
-/** Kliknięcie numeru poza godzinami pracy otwiera okno z polem na numer
- *  zamiast połączenia, którego nikt nie odbierze. */
+/** Komputer z myszą: link tel: zwykle nic nie robi, więc pokazujemy numer. */
+const komputer = () =>
+  window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+/** Kliknięcie numeru otwiera okno zamiast połączenia: poza godzinami pracy
+ *  z polem na numer, na komputerze z numerem do przepisania albo skopiowania. */
 export default function TelefonPozaGodzinami() {
   const okno = useRef<HTMLDialogElement>(null);
   const [otwarte, setOtwarte] = useState(false);
+  const [poza, setPoza] = useState(false);
+  const [skopiowano, setSkopiowano] = useState(false);
   const sciezka = usePathname();
 
   useEffect(() => {
     const naKlik = (e: MouseEvent) => {
       const a = (e.target as HTMLElement | null)?.closest?.(`a[href="${NUMER}"]`);
-      if (!a || okno.current?.contains(a) || !pozaGodzinami()) return;
+      if (!a || okno.current?.contains(a)) return;
+      const noc = pozaGodzinami();
+      if (!noc && !komputer()) return;
       e.preventDefault();
+      setPoza(noc);
+      setSkopiowano(false);
       setOtwarte(true);
-      zglosZdarzenie("telefon_poza_godzinami");
+      zglosZdarzenie(noc ? "telefon_poza_godzinami" : "telefon_okno_komputer");
     };
     document.addEventListener("click", naKlik, true);
     return () => document.removeEventListener("click", naKlik, true);
@@ -57,15 +67,36 @@ export default function TelefonPozaGodzinami() {
       {otwarte && (
         <div className="p-5">
           <p id="poza-godzinami-tytul" className="text-lg font-bold">
-            Telefon odbieramy w godz. 11–24
+            {poza ? "Telefon odbieramy w godz. 11–24" : "Zadzwoń, odbieramy do 24"}
           </p>
-          <p className="mb-4 mt-1 text-gray-700 dark:text-gray-300">
-            Zostaw numer, oddzwonimy.
+          {!poza && (
+            <div className="mt-2 flex flex-wrap items-center gap-3">
+              <span className="select-all whitespace-nowrap text-3xl font-bold tabular-nums">
+                665 466 565
+              </span>
+              <button
+                type="button"
+                className="btn-secondary !px-3 !py-2 text-sm"
+                onClick={() =>
+                  navigator.clipboard
+                    ?.writeText("665466565")
+                    .then(() => setSkopiowano(true))
+                    .catch(() => undefined)
+                }
+              >
+                {skopiowano ? "Skopiowano" : "Kopiuj"}
+              </button>
+            </div>
+          )}
+          <p className="mb-4 mt-2 text-gray-700 dark:text-gray-300">
+            {poza
+              ? "Zostaw numer, oddzwonimy."
+              : "Albo zostaw swój numer, oddzwonimy."}
           </p>
           <OddzwonTelefon formId="poza_godzinami" zawsze />
           <div className="flex items-center justify-between text-sm">
             <a href={NUMER} className="py-2 text-accent underline">
-              Zadzwoń mimo to
+              {poza ? "Zadzwoń mimo to" : "Połącz z tego komputera"}
             </a>
             <button
               type="button"

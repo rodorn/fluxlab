@@ -40,9 +40,9 @@ export function uwagiOWizytowce(m: Miejsce): string[] {
     u.push("Wizytówka nie ma adresu strony, więc klient z Map nie przejdzie do Twojej oferty.");
   if (!m.regularOpeningHours)
     u.push("Brakuje godzin otwarcia. Bez nich Google nie pokaże, że jesteś teraz otwarty.");
-  const zdjecia = m.photos?.length ?? 0;
-  if (zdjecia < 10)
-    u.push(`Google pokazuje tylko ${zdjecia} ${zdjecia === 1 ? "zdjęcie" : "zdjęć"} z wizytówki, a dla pełnego widoku wystarczy co najmniej 10.`);
+  const zdjecia = m.photos?.length;
+  if (zdjecia && zdjecia < 10)
+    u.push(`Google pokazuje tylko ${zdjecia} ${zdjecia === 1 ? "zdjęcie" : zdjecia < 5 ? "zdjęcia" : "zdjęć"} z wizytówki, a dla pełnego widoku wystarczy co najmniej 10.`);
   const liczba = m.userRatingCount ?? 0;
   const ocena = m.rating ?? 0;
   if (liczba < 20)
