@@ -250,20 +250,6 @@ export default function KosztRecznejPracy() {
             </button>
             {skopiowano === "blad" && <span className="self-center text-sm text-rose-600">Przeglądarka nie pozwoliła skopiować.</span>}
           </div>
-          <div className="print:hidden">
-            <FormularzKrotki
-              formId="koszt_recznej"
-              zawsze
-              bezTelefonu
-              naglowek="Podamy prawdziwą cenę automatu dla tej pracy"
-              opisPlaceholder="Co robicie ręcznie?"
-              przycisk="Wyślij, odpiszemy z ceną"
-              dolacz={() => (uzyte.current ? tekst : "")}
-            />
-            <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
-              Do wiadomości dołączymy Twój wynik z kalkulatora.
-            </p>
-          </div>
         </div>
 
         {/* POLA */}
@@ -319,6 +305,21 @@ export default function KosztRecznejPracy() {
             <p className="text-xs text-gray-500 dark:text-gray-400">Dane zostają w przeglądarce i w adresie strony. Dostajemy je tylko wtedy, gdy wyślesz formularz.</p>
           </div>
         </div>
+      </div>
+
+      <div className="print:hidden">
+        <FormularzKrotki
+          formId="koszt_recznej"
+          zawsze
+          bezTelefonu
+          naglowek="Podamy prawdziwą cenę automatu dla tej pracy"
+          opisPlaceholder="Co robicie ręcznie?"
+          przycisk="Wyślij, odpiszemy z ceną"
+          dolacz={() => (uzyte.current ? tekst : "")}
+        />
+        <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
+          Do wiadomości dołączymy Twój wynik z kalkulatora.
+        </p>
       </div>
 
       <details className="mt-6 rounded-xl border border-gray-200 p-4 text-sm text-gray-700 open:bg-gray-50 dark:border-gray-800 dark:text-gray-300 dark:open:bg-gray-900 print:open">
