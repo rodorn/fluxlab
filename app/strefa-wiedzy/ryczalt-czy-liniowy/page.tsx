@@ -80,9 +80,9 @@ export default function RyczaltCzyLiniowyArticle() {
               przychód masz w styczniu.
             </p>
             <div className="mt-8">
-              <Link href="#kalkulator" className="btn-primary">
+              <a href="#kalkulator" className="btn-primary">
                 Policz w kalkulatorze JDG 2026
-              </Link>
+              </a>
             </div>
           </div>
         </section>
@@ -211,9 +211,9 @@ export default function RyczaltCzyLiniowyArticle() {
                         <p className="text-gray-600 dark:text-gray-400 mb-4">
                           Wpisz przychód, koszty i stawkę ryczałtu, a kalkulator pokaże, która forma jest tańsza.
                         </p>
-                        <Link href="#kalkulator" className="btn-primary">
+                        <a href="#kalkulator" className="btn-primary">
                           Sprawdź w kalkulatorze JDG 2026
-                        </Link>
+                        </a>
                       </div>
                     </div>
                   </div>
@@ -298,12 +298,12 @@ export default function RyczaltCzyLiniowyArticle() {
                             </Link>
                           </li>
                           <li>
-                            <Link
+                            <a
                               href="#kalkulator"
                               className="text-accent hover:underline"
                             >
                               Kalkulator JDG 2026
-                            </Link>
+                            </a>
                           </li>
                         </ul>
                       </div>

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -144,9 +143,9 @@ export default function Pilotaz() {
                 tajemnic handlowych.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="#formularz" className="btn-primary">
+                <a href="#formularz" className="btn-primary">
                   Aplikuj do programu case study
-                </Link>
+                </a>
               </div>
             </div>
           </div>

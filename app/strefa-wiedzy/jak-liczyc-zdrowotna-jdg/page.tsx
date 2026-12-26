@@ -201,12 +201,12 @@ export default function SkladkaZdrowotnaJDGArticle() {
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         Sprawdź wpływ zdrowotnej na Twój wynik
                       </p>
-                      <Link
+                      <a
                         href="#kalkulator"
                         className="btn-primary"
                       >
                         Sprawdź w kalkulatorze JDG 2026
-                      </Link>
+                      </a>
                     </div>
                   </div>
                 ),
@@ -270,12 +270,12 @@ export default function SkladkaZdrowotnaJDGArticle() {
                           </Link>
                         </li>
                         <li>
-                          <Link
+                          <a
                             href="#kalkulator"
                             className="text-accent hover:underline"
                           >
                             Kalkulator podatkowy JDG 2026
-                          </Link>
+                          </a>
                         </li>
                       </ul>
                     </div>

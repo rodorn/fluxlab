@@ -211,9 +211,9 @@ export default function JakaFormaOpodatkowaniaJdgArticle() {
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         Porównaj trzy formy razem ze składką zdrowotną.
                       </p>
-                      <Link href="#kalkulator" className="btn-primary">
+                      <a href="#kalkulator" className="btn-primary">
                         Sprawdź w kalkulatorze JDG 2026
-                      </Link>
+                      </a>
                     </div>
                   </div>
                 ),

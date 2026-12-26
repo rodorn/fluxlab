@@ -83,9 +83,9 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
               ok. 7 240 zł miesięcznie.
             </p>
             <div className="mt-6">
-              <Link href="#kalkulator" className="btn-primary">
+              <a href="#kalkulator" className="btn-primary">
                 Otwórz kalkulator
-              </Link>
+              </a>
             </div>
             <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
               Do policzenia na kartce:{" "}

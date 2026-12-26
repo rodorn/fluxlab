@@ -192,9 +192,9 @@ export default function SkalaCzyLiniowyJdgArticle() {
                         <h2 className="h2-sekcji mb-6">
                           Porównaj na swoich danych
                         </h2>
-                        <Link href="#kalkulator" className="btn-primary">
+                        <a href="#kalkulator" className="btn-primary">
                           Sprawdź w kalkulatorze JDG 2026
-                        </Link>
+                        </a>
                       </div>
                     </div>
                   </div>
@@ -320,12 +320,12 @@ export default function SkalaCzyLiniowyJdgArticle() {
                           </h3>
                           <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400">
                             <li>
-                              <Link
+                              <a
                                 href="#kalkulator"
                                 className="text-accent hover:underline"
                               >
                                 Kalkulator JDG 2026
-                              </Link>
+                              </a>
                             </li>
                           </ul>
                         </div>

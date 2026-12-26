@@ -169,9 +169,9 @@ export default function VatWJdgArticle() {
                         <p className="text-gray-600 dark:text-gray-400 mb-4">
                           Sprawdź wpływ VAT na Twoje rozliczenie
                         </p>
-                        <Link href="#kalkulator" className="btn-primary">
+                        <a href="#kalkulator" className="btn-primary">
                           Sprawdź w kalkulatorze JDG 2026
-                        </Link>
+                        </a>
                       </div>
                     </div>
                   </div>
@@ -358,12 +358,12 @@ export default function VatWJdgArticle() {
                         </h3>
                         <ul className="list-disc pl-5 space-y-2 text-gray-600 dark:text-gray-400">
                           <li>
-                            <Link
+                            <a
                               href="#kalkulator"
                               className="text-accent hover:underline"
                             >
                               Kalkulator podatkowy JDG 2026
-                            </Link>
+                            </a>
                           </li>
                           <li>
                             <Link
