@@ -76,8 +76,8 @@ const AUTOMATY: Record<Etap, { skrot: string; kroki: string[] }> = {
     kroki: ["Przypisano opiekuna: Marek", "Opiekun dostał powiadomienie"],
   },
   kontakt: {
-    skrot: "szkic SMS i zadanie",
-    kroki: ["Szkic SMS czeka na zatwierdzenie: dziękujemy, oddzwonimy dziś", "Zadanie: rozmowa do 16:00, przypomnienie 15 min wcześniej"],
+    skrot: "zadanie i przypomnienie",
+    kroki: ["Zadanie: rozmowa do 16:00, przypomnienie 15 min wcześniej"],
   },
   oferta: {
     skrot: "oferta PDF i follow-up",

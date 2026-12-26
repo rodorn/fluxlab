@@ -62,7 +62,7 @@ export default function WlasnyCrm() {
       krotkiPierwszyEkranTel
       linkPodFormularzem={{ href: "#kup", tekst: "Policz abonament dla swojego zespołu ↓" }}
       punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
-      lead="Zapytanie z formularza, telefonu i maila trafia do handlowca z powiadomieniem. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
+      lead="Zapytanie z formularza i maila trafia do handlowca z powiadomieniem. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
       podLeadem={
         <>
           Pośrednik kredytowy?{" "}
@@ -91,7 +91,7 @@ export default function WlasnyCrm() {
         },
         {
           title: "Cała historia w jednej karcie",
-          desc: "Rozmowy, SMS, maile i dokumenty klienta w jednym miejscu, także kilka wniosków w jednej sprawie.",
+          desc: "Rozmowy, maile i dokumenty klienta w jednym miejscu, także kilka wniosków w jednej sprawie. Skrzynkę pocztową podłączasz przy starcie, bramkę SMS włączamy na życzenie.",
         },
         {
           title: "Wspólna skrzynka odpowiedzi",
@@ -99,7 +99,7 @@ export default function WlasnyCrm() {
         },
         {
           title: "Telefony z Twojej centrali",
-          desc: "Centrala (Twilio, CloudTalk, Cisco albo inna z webhookiem) przekazuje każdą rozmowę do CRM. Rozmowa trafia do leada po numerze, a nieodebrane połączenie daje opiekunowi zadanie „Oddzwonić”.",
+          desc: "Podłączamy Twoją centralę (Twilio, CloudTalk, Cisco albo inną z webhookiem) i każda rozmowa trafia do CRM. Zapisuje się przy leadzie po numerze, a nieodebrane połączenie daje opiekunowi zadanie „Oddzwonić”.",
         },
         {
           title: "Kalendarz zespołu",
@@ -107,7 +107,7 @@ export default function WlasnyCrm() {
         },
         {
           title: "Własny landing, import leadów i reguły",
-          desc: "Landing z własnymi pytaniami, także krok po kroku, i wybór lejka dla nowego leada. Leady z TikToka i LinkedIna wgrywasz z CSV, kontakty z innego CRM kreatorem importu (CSV, XLSX, JSON). Reguły automatyczne przenoszą leada do innego lejka i powiadamiają opiekuna.",
+          desc: "Landing z własnymi pytaniami, także krok po kroku, włączamy na życzenie. Leady z TikToka i LinkedIna wgrywasz z CSV, kontakty z innego CRM kreatorem importu (CSV, XLSX, JSON). Reguły automatyczne przenoszą leada do innego lejka i powiadamiają opiekuna.",
         },
         {
           title: "WhatsApp, Messenger i Instagram",
@@ -218,7 +218,7 @@ export default function WlasnyCrm() {
       submitLabel="Wyślij opis i sprawdź cenę"
       microCopy="Ustalenia prowadzimy mailowo."
       serviceName="Własny CRM (FluxCRM)"
-      serviceDesc="Własny system CRM w abonamencie, bez opłaty za wdrożenie, na osobnym serwerze w UE: przydział leadów z formularza, telefonu i poczty, karta klienta z historią rozmów i dokumentów, aplikacja na komputer i telefon."
+      serviceDesc="Własny system CRM w abonamencie, wdrożenie 1 zł, na osobnym serwerze w UE: opiekun dla każdego leada z formularza i poczty, karta klienta z historią rozmów i dokumentów, aplikacja na komputer i telefon."
       serviceType="Wdrożenie systemu CRM"
     />
   );
