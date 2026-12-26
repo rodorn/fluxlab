@@ -22,7 +22,7 @@ export const OPIS_STRONY: OpisFormularza = {
     "Mam domenę",
     "Mam logo i zdjęcia",
   ],
-  placeholder: "Jedno zdanie, np. „strona dla firmy budowlanej, 5 podstron”",
+  placeholder: "Jedno zdanie, np. „strona dla firmy budowlanej z cennikiem”",
 };
 
 /** Formularz bez wpisu poniżej nie pokazuje podpowiedzi, bo ogólne
