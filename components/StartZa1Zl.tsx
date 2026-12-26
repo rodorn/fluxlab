@@ -3,12 +3,14 @@
 import { useEffect, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import ZgodaRegulamin from "@/components/ZgodaRegulamin";
 import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
 /** Checkout CRM: 14 dni próby, potem 499 zł netto miesięcznie (wdrożenie 1 zł). */
 export default function StartZa1Zl() {
   const [laduje, setLaduje] = useState(false);
   const [blad, setBlad] = useState("");
+  const [regulamin, setRegulamin] = useState(false);
   const powrot = usePowrotZPlatnosci("crm");
 
   useEffect(() => {
@@ -16,6 +18,10 @@ export default function StartZa1Zl() {
   }, [powrot]);
 
   async function start() {
+    if (!regulamin) {
+      setBlad("Zaakceptuj regulamin.");
+      return;
+    }
     setLaduje(true);
     setBlad("");
     gaEvent("klik_start_1zl", { oferta: "crm_pilotaz", location: location.pathname });
@@ -24,11 +30,11 @@ export default function StartZa1Zl() {
       const r = await fetch("/api/crm-zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ wariant: "pilotaz", osoby: 3, moduly: [], nasze: naszeUrzadzenie() }),
+        body: JSON.stringify({ wariant: "pilotaz", osoby: 3, regulamin, nasze: naszeUrzadzenie() }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
-      zapiszWyjscie("crm", d.url, { wariant: "pilotaz", osoby: 3, moduly: [] });
+      zapiszWyjscie("crm", d.url, { wariant: "pilotaz", osoby: 3 });
       window.location.href = d.url;
     } catch (e) {
       setBlad((e as Error).message || "Płatność chwilowo niedostępna. Zadzwoń: 665 466 565.");
@@ -38,6 +44,9 @@ export default function StartZa1Zl() {
 
   return (
     <div className="mt-6 text-center">
+      <div className="mb-2 flex justify-center">
+        <ZgodaRegulamin zaznaczona={regulamin} onZmiana={setRegulamin} className="" />
+      </div>
       <button
         type="button"
         onClick={start}

@@ -65,8 +65,8 @@ const punkty = [
     opis: "CRM liczy maksymalną ratę i kwotę kredytu z dochodu, zobowiązań i kosztów utrzymania (DSTI, bufor na wzrost stóp) i pokazuje, czy wnioskowana kwota się mieści. To szacunek bez BIK i scoringu banku, decyzję podejmuje bank.",
   },
   {
-    tytul: "Szkice AI, aplikacja na telefon, prowizje",
-    opis: "AI przygotowuje szkic wiadomości do klienta, a doradca zatwierdza go przed wysyłką. Doradca pracuje z telefonu, a prowizje liczą się same.",
+    tytul: "Aplikacja na telefon i prowizje",
+    opis: "Doradca pracuje z telefonu, a prowizje liczą się same.",
   },
 ];
 

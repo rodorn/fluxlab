@@ -1,5 +1,5 @@
 import { stripe } from "@/lib/stripe";
-import { MODULY_CRM, WARIANTY_CRM, abonamentCrm, type WariantCrm } from "@/lib/modulyCrm";
+import { WARIANTY_CRM, abonamentCrm, type WariantCrm } from "@/lib/modulyCrm";
 
 /** Wartości metadata.plan z /api/crm-zakup. */
 const PLAN: Record<string, WariantCrm> = { gotowy: "pilotaz", integracje: "integracje" };
@@ -8,7 +8,6 @@ const WDROZENIE_NETTO = 1;
 export type ZamowienieCrm = {
   plan: string;
   konta: number;
-  moduly: string[];
   miesiecznie: number;
   pierwszaFaktura: number;
 };
@@ -17,12 +16,10 @@ export function zamowienieZMetadanych(m: Record<string, string> | null | undefin
   const wariant = PLAN[m?.plan ?? ""];
   const konta = Number(m?.uzytkownicy);
   if (!wariant || !Number.isInteger(konta) || konta < 1) return null;
-  const ids = (m?.dodatki ?? "").split(",").filter((id) => MODULY_CRM.some((x) => x.id === id));
-  const { miesiecznie } = abonamentCrm(wariant, konta, ids);
+  const { miesiecznie } = abonamentCrm(wariant, konta);
   return {
     plan: WARIANTY_CRM.find((w) => w.id === wariant)!.nazwa,
     konta,
-    moduly: MODULY_CRM.filter((x) => ids.includes(x.id)).map((x) => x.nazwa),
     miesiecznie: Math.round(miesiecznie * 123) / 100,
     pierwszaFaktura: Math.round((miesiecznie + WDROZENIE_NETTO) * 123) / 100,
   };

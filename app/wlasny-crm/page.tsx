@@ -63,7 +63,7 @@ export default function WlasnyCrm() {
       krotkiPierwszyEkranTel
       linkPodFormularzem={{ href: "#kup", tekst: "Policz abonament dla swojego zespołu ↓" }}
       punktyHero={["14 dni testu", "Wdrożenie 1 zł", "Bez umowy na czas określony"]}
-      lead="Zapytanie z formularza i maila trafia do handlowca z powiadomieniem. 14 dni testu na Twoich leadach, rezygnujesz jednym mailem."
+      lead="Zapytanie z formularza i maila trafia do handlowca z zadaniem „odpowiedz w 15 minut”. 14 dni próby od wydania dostępu, rezygnujesz jednym mailem."
       podLeadem={
         <>
           Pośrednik kredytowy?{" "}
@@ -88,7 +88,7 @@ export default function WlasnyCrm() {
       checks={[
         {
           title: "Żaden lead nie ginie",
-          desc: "Każde zgłoszenie dostaje źródło i opiekuna. Gdy nikt nie odezwie się na czas, CRM przypomina zadaniem.",
+          desc: "Każde zgłoszenie dostaje źródło i opiekuna, według źródła albo po równo. Gdy nikt nie odpowie w 30 minut, sprawa trafia do właściciela konta. Domyślnie w godz. 8–22.",
         },
         {
           title: "Cała historia w jednej karcie",
@@ -112,7 +112,7 @@ export default function WlasnyCrm() {
         },
         {
           title: "WhatsApp, Messenger i Instagram",
-          desc: "WhatsApp Business (Cloud API Meta) podłączasz sam w Ustawieniach, w zakładce Kanały. Odpowiedź do klienta wychodzi dopiero po akceptacji człowieka. Messengera i Instagrama konfigurujemy przy wdrożeniu.",
+          desc: "Działają po konfiguracji przez nas. Odpowiedź do klienta wychodzi dopiero po akceptacji człowieka.",
         },
         {
           title: "Planer postów i pulpit opinii",
@@ -140,7 +140,11 @@ export default function WlasnyCrm() {
         },
         {
           title: "Procedura oceny rozmowy",
-          desc: "Ustawiasz kroki rozmowy (nazwa, waga, frazy kluczowe, do 30 kroków), a system sprawdza w transkrypcji, czy doradca je spełnił. Potwierdzenie przez AI z cytatem jest opcjonalne i domyślnie wyłączone, włączasz je sam.",
+          desc: "Ustawiasz kroki rozmowy (nazwa, waga, frazy kluczowe, do 30 kroków), a system sprawdza w przepisanej rozmowie, czy doradca je spełnił. Warunek: włączone nagrywanie i komunikat o nagrywaniu dla rozmówcy.",
+        },
+        {
+          title: "Oferta z podpisem i proforma",
+          desc: "Oferta PDF z danymi Twojej firmy idzie do klienta jako link. Klient akceptuje ją podpisem na telefonie, a szansa sama przechodzi do etapu „Kontrakt”. Proformę PDF wystawiasz z karty klienta.",
         },
         {
           title: "Kiedy to się nie opłaca",
@@ -169,25 +173,16 @@ export default function WlasnyCrm() {
           features: [
             "Dowolne integracje i automatyzacje, jakich potrzebujesz",
             "Lejek pod Twoją branżę, także leady z telefonu",
-            "Przydział opiekuna i przypomnienie, gdy nikt nie odpowiada",
+            "Przydział opiekuna i eskalacja po 30 minutach",
             "Szkolenie zespołu",
           ],
           featured: true,
-        },
-        {
-          name: "Moduły AI",
-          price: "od 99 zł / mies.",
-          desc: "Dokładasz do dowolnego wariantu i wyłączasz w każdej chwili.",
-          features: [
-            "Ocena handlowców przez AI z notatek, SMS-ów, maili i rozmów: 199 zł/mies.",
-            "Szkice maili i SMS-ów dopasowane do sytuacji klienta: 99 zł/mies.",
-          ],
         },
       ]}
       faq={[
         {
           q: "Ile kosztuje własny CRM?",
-          a: "Wdrożenie 1 zł, płacisz tylko abonament za 3 konta i 99 zł za każde kolejne: gotowy CRM 499 zł miesięcznie, z dowolnymi integracjami i automatyzacjami 1 490 zł, do każdego wariantu możesz dołożyć moduły AI: ocenę handlowców za 199 zł i szkice maili i SMS-ów za 99 zł miesięcznie. Ceny netto. W abonamencie są serwer w UE, kopie, aktualizacje i rozwój.",
+          a: "Wdrożenie 1 zł, płacisz tylko abonament za 3 konta i 99 zł za każde kolejne: gotowy CRM 499 zł miesięcznie, z dowolnymi integracjami i automatyzacjami 1 490 zł. Ceny netto. W abonamencie są serwer w UE, kopie, aktualizacje i rozwój.",
         },
         {
           q: "Czym to się różni od Pipedrive?",

@@ -10,22 +10,22 @@ export default function WarunkiZamowieniaCrm({ z }: { z: ZamowienieCrm | null })
       {z && (
         <p className="rounded-xl bg-gray-50 px-4 py-3 font-semibold text-gray-900 dark:bg-gray-900/50 dark:text-white">
           FluxCRM, {z.plan}, liczba kont: {z.konta}
-          {z.moduly.length > 0 && `, moduły: ${z.moduly.join(", ")}`}
         </p>
       )}
       <p>
-        <b>Dostęp:</b> wyślemy w ciągu 1 dnia roboczego na adres z zamówienia.
+        <b>Dostęp:</b> wyślemy w ciągu 1 dnia roboczego na adres z zamówienia. Od wydania
+        dostępu liczy się 14 dni bezpłatnej próby.
       </p>
       <p>
         <b>Płatność:</b> dziś nic nie pobraliśmy.{" "}
         {z
-          ? `Po 14 dniach próby pobierzemy ${zl(z.pierwszaFaktura)}: abonament za pierwszy miesiąc i jednorazowe wdrożenie. Potem ${zl(z.miesiecznie)} miesięcznie.`
-          : "Po 14 dniach próby pobierzemy abonament za pierwszy miesiąc i jednorazowo 1,23\u00a0zł brutto za wdrożenie."}
+          ? `Po próbie pobierzemy ${zl(z.pierwszaFaktura)}: abonament za pierwszy miesiąc i jednorazowe wdrożenie. Potem ${zl(z.miesiecznie)} miesięcznie.`
+          : "Po próbie pobierzemy abonament za pierwszy miesiąc i jednorazowo 1,23\u00a0zł brutto za wdrożenie."}
       </p>
       <p>
         <b>Rezygnacja:</b> w dowolnym dniu, wystarczy mail na{" "}
-        <a href="mailto:kontakt@fluxlab.com.pl" className="text-accent underline underline-offset-2">
-          kontakt@fluxlab.com.pl
+        <a href="mailto:pawel@fluxlab.pl" className="text-accent underline underline-offset-2">
+          pawel@fluxlab.pl
         </a>
         .
       </p>

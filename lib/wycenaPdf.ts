@@ -1,4 +1,4 @@
-import { MODULY_CRM, OSOBA_DODATKOWA, W_ABONAMENCIE, WARIANTY_CRM, abonamentCrm } from "@/lib/modulyCrm";
+import { OSOBA_DODATKOWA, W_ABONAMENCIE, WARIANTY_CRM, abonamentCrm } from "@/lib/modulyCrm";
 import { OPCJE_STRONY, wycenStrone, terminTekst, type KonfiguracjaStrony } from "@/lib/opcjeStrony";
 // Konfiguracja wyceny przekazywana w linku /wycena?d=<base64url(JSON)>.
 // Ceny zgodne z components/KonfiguratorStrony.tsx i components/KonfiguratorCrm.tsx.
@@ -73,8 +73,8 @@ export function dekodujWycene(d: string | undefined): Wycena | null {
     const n = c.n;
     const w = WARIANTY_CRM.find((x) => x.id === c.w);
     if (typeof n !== "number" || !Number.isInteger(n) || n < 1 || n > 30 || !w) return null;
-    const ids: string[] = Array.isArray(c.m) ? c.m : [];
-    const { baza, miesiecznie } = abonamentCrm(w.id, n, ids);
+    const zModulem = Array.isArray(c.m) && c.m.length > 0;
+    const { baza, miesiecznie } = abonamentCrm(w.id, n);
     return {
       tytul: "FluxCRM",
       pozycje: [
@@ -87,15 +87,11 @@ export function dekodujWycene(d: string | undefined): Wycena | null {
               : `${n} osób: ${String(baza).replace(/\B(?=(\d{3})+$)/g, "\u00a0")} zł za ${W_ABONAMENCIE} osoby plus ${n - W_ABONAMENCIE} × ${OSOBA_DODATKOWA} zł`,
           netto: miesiecznie,
         },
-        ...MODULY_CRM.filter((m) => ids.includes(m.id)).map((m) => ({
-          nazwa: m.nazwa,
-          info: `${m.miesiecznie} zł/mies., doliczone wyżej`,
-        })),
       ],
       sumaEtykieta: "Pierwszy rok (wdrożenie plus 12 miesięcy abonamentu, rezygnacja w dowolnym dniu)",
       sumaOd: false,
       suma: 1 + 12 * miesiecznie,
-      kup: `/wlasny-crm?osoby=${n}${ids.length ? `&moduly=${ids.join(",")}` : ""}#kup-${w.id}`,
+      kup: `/wlasny-crm?osoby=${n}${zModulem ? "&moduly=1" : ""}#kup-${w.id}`,
     };
   }
   return null;

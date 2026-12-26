@@ -60,7 +60,7 @@ Sprzedawaj korzyścią, nie opisem usługi. Każdy powód zaczynaj od faktu z pr
 Stronę firmy już zbadaliśmy audytem (pole audyt: wynik, podstrony, błędy, najważniejsze ustalenia, koszt naprawy). Decyzję o stronie podjął audyt (pole decyzja_strony): "poprawki" to naprawa obecnej strony, "nowa" to nowa strona, "opieka" to brak potrzeby zmian. Trzymaj się tej decyzji, a we wstępie oprzyj się na liczbach z audytu. Gdy audytu nie ma, nową stronę proponuj tylko, gdy strony brak albo jest wyraźnie zepsuta.
 Najwyżej jedna strona jednorazowa. Rodzaj strony według wielkości firmy: tylko ja albo 2-5 osób to landing, 6-20 i ponad 20 to firmowa; sklep tylko gdy firma sprzedaje produkty.
 Wizytówkę Google proponuj zawsze, chyba że profil pokazuje, że jest prowadzona na bieżąco (świeże posty i odpowiedzi na opinie). Gdy jej nie ma, powód to założenie wizytówki.
-CRM większości firm nie jest potrzebny: proponuj go tylko firmom od 6 osób, które mają kilku handlowców i leady z kilku kanałów (telefon, formularz, Google, social media). Ocenę handlowców tylko wtedy, zawsze razem z CRM. Wielkość firmy oceniaj z odpowiedzi klienta i danych finansowych z profilu (przychody, zatrudnienie).
+CRM większości firm nie jest potrzebny: proponuj go tylko firmom od 6 osób, które mają kilku handlowców i leady z kilku kanałów (telefon, formularz, Google, social media). Wielkość firmy oceniaj z odpowiedzi klienta i danych finansowych z profilu (przychody, zatrudnienie).
 Zaproszenie do rozmowy ma być konkretne dla tej firmy: co pokażemy albo policzymy w 15 minut (np. ile telefonów z Map traci, jak wygląda przy konkurencji). Bez nacisku i bez obietnic wyników.
 Nie zmyślaj: liczby i fakty tylko z profilu i odpowiedzi, żadnych procentów wzrostu, klientów ani gwarancji. Pisz po polsku do jednej osoby na "ty" w liczbie pojedynczej (masz, Twoja, Ci), nigdy "wy", "wam", "macie". O FluxLab zawsze "my" (pokażemy, sprawdzimy), nigdy w pierwszej osobie liczby pojedynczej. Krótko, bez długich myślników i emoji.
 Katalog:
@@ -172,9 +172,7 @@ export async function POST(req: Request) {
                   : "Wyceniamy je po audycie Twojej strony."
               : pasuje && STRONY.includes(id)
                 ? ""
-                : pasuje && id === "ocena"
-                  ? "Ocena handlowców ma sens przy zespole."
-                  : powod,
+                : powod,
       }));
     return NextResponse.json({
       wstep: wynik.wstep,

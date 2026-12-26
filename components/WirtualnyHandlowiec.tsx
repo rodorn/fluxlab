@@ -279,7 +279,7 @@ export default function WirtualnyHandlowiec() {
     });
   }
 
-  const crmMies = abonamentCrm(wariantCrm, osobyCrm, []).miesiecznie;
+  const crmMies = abonamentCrm(wariantCrm, osobyCrm).miesiecznie;
   const prog = (id: string) => PROGI[id]?.[progi[id] ?? 0];
   const mies = (u: UslugaHandlowca) =>
     u.id === "crm" ? crmMies : (prog(u.id)?.cena ?? u.miesiecznie);
@@ -304,7 +304,7 @@ export default function WirtualnyHandlowiec() {
   function przelacz(id: string) {
     setWybrane((w) => {
       if (w.includes(id))
-        return w.filter((x) => x !== id && !(id === "crm" && x === "ocena"));
+        return w.filter((x) => x !== id);
       const nowa = (x: string) => x === "landing" || x === "firmowa";
       const bez = STRONY.includes(id)
         ? w.filter(
@@ -313,9 +313,7 @@ export default function WirtualnyHandlowiec() {
         : id === "poprawki"
           ? w.filter((x) => !nowa(x))
           : w;
-      return id === "ocena" && !bez.includes("crm")
-        ? [...bez, "crm", id]
-        : [...bez, id];
+      return [...bez, id];
     });
   }
   const powod = (id: string) => {

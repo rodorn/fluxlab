@@ -72,8 +72,8 @@ const IKONA: Record<Zdarzenie["typ"], string> = {
 /** Co CRM robi sam po wejściu karty do etapu. */
 const AUTOMATY: Record<Etap, { skrot: string; kroki: string[] }> = {
   nowy: {
-    skrot: "opiekun i powiadomienie",
-    kroki: ["Przypisano opiekuna: Marek", "Opiekun dostał powiadomienie"],
+    skrot: "opiekun i zadanie",
+    kroki: ["Przypisano opiekuna według źródła: Marek", "Zadanie: odpowiedz w 15 minut"],
   },
   kontakt: {
     skrot: "zadanie i przypomnienie",

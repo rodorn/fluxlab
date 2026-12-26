@@ -14,6 +14,9 @@ const FROM =
   process.env.RESEND_FROM_FORMULARZ ?? "Fluxlab <formularz@fluxlab.pl>";
 const db = () => dane("porzucone");
 
+/** Wyłączone 26.12.2026 do zgody Pawła na treść maila (PAW_wags). Trasa podaje wtedy tylko, ilu by czekało. */
+const WYSYLKA = false;
+
 /** Sesje Checkout wygasłe bez płatności, z podanym adresem e-mail: jedno przypomnienie z linkiem do dokończenia. */
 export async function GET(req: Request) {
   if (!automatDozwolony(req))
@@ -23,6 +26,7 @@ export async function GET(req: Request) {
     `checkout/sessions?limit=100&status=expired&created[gte]=${od}`,
   );
   const wyslane: string[] = [];
+  let czeka = 0;
   for (const s of sesje.data as any[]) {
     const email: string | undefined =
       s.customer_details?.email ?? s.customer_email ?? undefined;
@@ -30,6 +34,10 @@ export async function GET(req: Request) {
     if (!email || !url || !s.metadata?.produkt || s.metadata?.zrodlo === "test" || s.metadata?.nasze)
       continue;
     if (await db().pobierz("wyslane", s.id)) continue;
+    if (!WYSYLKA) {
+      czeka++;
+      continue;
+    }
     const nazwy = String(s.metadata.produkt)
       .split(",")
       .map((k) => OFERTA[k]?.nazwa)
@@ -57,5 +65,5 @@ export async function GET(req: Request) {
     });
     wyslane.push(s.id);
   }
-  return NextResponse.json({ wyslano: wyslane });
+  return NextResponse.json({ wyslano: wyslane, wysylka: WYSYLKA, czeka });
 }

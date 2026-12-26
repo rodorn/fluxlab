@@ -69,7 +69,7 @@ const OFERTA = [
     opis: "Lead z formularza i poczty trafia sam do handlowca, z powiadomieniem.",
     punkty: [
       "wdrożenie 1 zł, abonament 499 zł/mies. za 3 osoby, potem 99 zł za osobę",
-      "z integracjami 1 490 zł/mies., moduły AI od 99 zł/mies.",
+      "z integracjami 1 490 zł/mies.",
       "rezygnujesz w dowolnym dniu, płacisz za dni korzystania",
     ],
     cta: "Zobacz CRM",

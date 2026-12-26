@@ -42,11 +42,10 @@
       "h2": "Jak szybko odpowiadać klientowi i nie tracić informacji z rozmowy",
       "od": 51,
       "akapity": [
-        "Asystent AI w kilka sekund pisze odpowiedź na podstawie zapytania i szablonów biura. Doradca czyta tekst, poprawia go i zatwierdza. Do klienta wychodzi tylko zatwierdzona wiadomość.",
+        "Odpowiedź powstaje z szablonów biura. Doradca czyta tekst, poprawia go i zatwierdza. Do klienta wychodzi tylko zatwierdzona wiadomość.",
         "Dzięki temu nowe zapytanie dostaje odpowiedź w kilka minut, a Ty nie piszesz każdej wiadomości od zera.",
         "Rozmowa z klientem trafia do karty sprawy razem z nagraniem i streszczeniem. Dochód, wkład własny i termin dokumentów zapisują się same, więc nie musisz ich wpisywać po rozmowie.",
-        "Agent AI ocenia też samą rozmowę. Wiesz, co poprawić następnym razem.",
-        "Szablony biura sprawiają, że odpowiedzi są spójne, a Ty zachowujesz kontrolę nad tym, co widzi klient. Asystent AI skraca przygotowanie tekstu, ale ostatnie słowo należy do doradcy.",
+        "Szablony biura sprawiają, że odpowiedzi są spójne, a Ty zachowujesz kontrolę nad tym, co widzi klient. Ostatnie słowo należy do doradcy.",
         "Zapisane automatycznie dane z rozmowy oznaczają, że po spotkaniu lub telefonie nie wracasz do notatek. Karta sprawy ma od razu dochód, wkład własny i termin dokumentów."
       ]
     },
@@ -85,7 +84,7 @@
       "h2": "CRM dla biura z kilkoma doradcami i przejście z Excela",
       "od": 109,
       "akapity": [
-        "Gdy biuro ma kilku doradców, właściciel widzi, kto ile spraw prowadzi. Ma też grafik zespołu i poranny raport przygotowany przez agentów AI. Widać koszt zapytania z każdej kampanii, więc wiadomo, gdzie dokładać budżet.",
+        "Gdy biuro ma kilku doradców, właściciel widzi, kto ile spraw prowadzi. Ma też grafik zespołu i poranny raport. Widać koszt zapytania z każdej kampanii, więc wiadomo, gdzie dokładać budżet.",
         "Doradca u klienta ma wszystko w telefonie. Mówi: „Przypomnij jutro o zaświadczeniu o dochodach”, a zadanie pojawia się w sprawie.",
         "Przejście jest proste. Klientów przenosi się z Excela albo innego CRM-u. Role, kopie zapasowe i integracje działają od pierwszego dnia, a szkolenie odbywa się na Twoich sprawach.",
         "W biurze pokazanym w filmie dało to 168 tys. zł prognozowanej prowizji z 25 spraw.",
@@ -104,8 +103,8 @@
       "a": "Tak, orientacyjnie. FluxCRM liczy maksymalną ratę i kwotę kredytu z dochodu, zobowiązań i kosztów utrzymania. To szacunek bez BIK i scoringu banku, a decyzję podejmuje bank."
     },
     {
-      "q": "Czy AI wysyła wiadomości do klientów bez wiedzy doradcy?",
-      "a": "Nie. Asystent AI przygotowuje szkic odpowiedzi na podstawie zapytania i szablonów biura. Doradca go czyta, poprawia i zatwierdza, a do klienta wychodzi tylko zatwierdzona wiadomość."
+      "q": "Czy CRM wysyła wiadomości do klientów bez wiedzy doradcy?",
+      "a": "Nie. Odpowiedź powstaje z szablonów biura, doradca ją czyta, poprawia i zatwierdza, a do klienta wychodzi tylko zatwierdzona wiadomość."
     },
     {
       "q": "Jak przenieść klientów z Excela do CRM?",

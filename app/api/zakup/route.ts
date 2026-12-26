@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { stripe } from "@/lib/stripe";
+import { zgodaRegulaminu } from "@/lib/regulamin";
 import { urzadzenie } from "@/lib/urzadzenie";
 import { OFERTA, poZaplacie } from "@/lib/sprzedaz";
 import { LIMIT_BEZ_KARTY, opcjeCheckout } from "@/lib/stripe-opcje";
@@ -107,7 +108,7 @@ export async function POST(req: Request) {
   };
   for (const [k, v] of Object.entries(pochodzenie))
     if (krotki(v)) meta[k] = krotki(v);
-  if (koszyk) meta.regulamin = new Date().toISOString();
+  if (koszyk) Object.assign(meta, zgodaRegulaminu());
   const cel = miesiecznie ? "subscription_data" : "payment_intent_data";
   for (const [k, v] of Object.entries(meta)) {
     p.set(`metadata[${k}]`, v);

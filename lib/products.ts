@@ -1767,7 +1767,7 @@ export const PRODUCTS: Product[] = [
     category: "automatyzacja",
     name: "Własny CRM (FluxCRM)",
     tagline: "FluxCRM: gotowy lejek, leady z formularza i poczty",
-    desc: "Netto, miesięcznie. Gotowy CRM za 499 zł miesięcznie za 3 osoby, wdrożenie 1 zł. Z dowolnymi integracjami i automatyzacjami 1 490 zł miesięcznie, moduły AI od 99 zł miesięcznie.",
+    desc: "Netto, miesięcznie. Gotowy CRM za 499 zł miesięcznie za 3 osoby, wdrożenie 1 zł. Z dowolnymi integracjami i automatyzacjami 1 490 zł miesięcznie.",
     price: "od 499 zł/mies.",
     href: "/wlasny-crm",
     grupa: "wdrozenia",

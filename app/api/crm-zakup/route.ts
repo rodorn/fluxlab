@@ -3,18 +3,14 @@ import { originDozwolony, utworzLimit } from "@/lib/limit-ip";
 import { opcjeCheckout } from "@/lib/stripe-opcje";
 import { stripe } from "@/lib/stripe";
 import { urzadzenie } from "@/lib/urzadzenie";
-import { MODULY_CRM, W_ABONAMENCIE, type WariantCrm } from "@/lib/modulyCrm";
+import { W_ABONAMENCIE, type WariantCrm } from "@/lib/modulyCrm";
+import { zgodaRegulaminu } from "@/lib/regulamin";
 
 const limit = utworzLimit();
 
 const PLAN: Record<WariantCrm, { klucz: string; nazwa: string }> = {
   pilotaz: { klucz: "crm_pilotaz_mies", nazwa: "gotowy" },
   integracje: { klucz: "crm_integracje_mies", nazwa: "integracje" },
-};
-
-const MODUL_KLUCZ: Record<string, string> = {
-  ocena: "crm_ocena_mies",
-  drafty: "crm_drafty_mies",
 };
 
 export async function POST(req: Request) {
@@ -26,22 +22,30 @@ export async function POST(req: Request) {
       { status: 429 },
     );
 
-  const { wariant, osoby, moduly, test, nasze } = await req.json().catch(() => ({}));
+  const { wariant, osoby, moduly, regulamin, test, nasze } = await req.json().catch(() => ({}));
   const plan = PLAN[wariant as WariantCrm];
   const konta = Math.round(Number(osoby));
-  const dodatki = MODULY_CRM.map((m) => m.id).filter(
-    (id) => Array.isArray(moduly) && moduly.includes(id),
-  );
   if (!plan || !(konta >= 1 && konta <= 500))
     return NextResponse.json(
       { error: "Nieprawidłowa konfiguracja." },
       { status: 400 },
     );
 
+  // Stary link albo zapisany wybór: odmowa zamiast cichego pominięcia, bo klient myślałby, że moduł kupił.
+  if (Array.isArray(moduly) ? moduly.length > 0 : moduly)
+    return NextResponse.json(
+      { error: "Tego modułu nie można teraz zamówić." },
+      { status: 400 },
+    );
+  if (regulamin !== true)
+    return NextResponse.json(
+      { error: "Zaakceptuj regulamin." },
+      { status: 400 },
+    );
+
   const pozycje: [string, number][] = [
     [plan.klucz, 1],
     ["crm_osoba_mies", Math.max(0, konta - W_ABONAMENCIE)],
-    ...dodatki.map((id): [string, number] => [MODUL_KLUCZ[id], 1]),
     ["crm_wdrozenie", 1],
   ].filter(([, q]) => (q as number) > 0) as [string, number][];
 
@@ -60,7 +64,7 @@ export async function POST(req: Request) {
       "phone_number_collection[enabled]": "true",
       success_url:
         "https://fluxlab.pl/crm/dziekujemy?sesja={CHECKOUT_SESSION_ID}",
-      cancel_url: `https://fluxlab.pl/wlasny-crm?platnosc=przerwana&osoby=${konta}${dodatki.length ? `&moduly=${dodatki.join(",")}` : ""}#kup-${wariant}`,
+      cancel_url: `https://fluxlab.pl/wlasny-crm?platnosc=przerwana&osoby=${konta}#kup-${wariant}`,
     });
     opcjeCheckout(
       p,
@@ -70,9 +74,9 @@ export async function POST(req: Request) {
     const meta: Record<string, string> = {
       plan: plan.nazwa,
       uzytkownicy: String(konta),
-      dodatki: dodatki.join(","),
       zrodlo: test === true ? "test" : "strona",
       urzadzenie: urzadzenie(req),
+      ...zgodaRegulaminu(),
       ...(test === true ? { test: "1" } : {}),
       ...(nasze === true ? { nasze: "1" } : {}),
     };

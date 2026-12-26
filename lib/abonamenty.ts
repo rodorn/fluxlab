@@ -84,25 +84,6 @@ export const ABONAMENTY: Abonament[] = [
       "serwer w UE, kopie i aktualizacje",
       "aplikacja na komputer i telefon",
     ],
-    dodatki: [
-      {
-        nazwa: "Szkice maili i SMS-ów przez AI",
-        href: "/wlasny-crm#konf-crm-h",
-        cena: "99 zł/mies.",
-      },
-    ],
-  },
-  {
-    id: "ocena",
-    nazwa: "Ocena handlowców przez AI",
-    href: "/wlasny-crm#konf-crm-h",
-    miesiecznie: "199 zł/mies.",
-    kwota: 199,
-    wCenie: [
-      "notatki, SMS-y, maile i transkrypcje rozmów",
-      "zestawienie z wiedzą firmy",
-      "ocena pracy każdej osoby w zespole",
-    ],
     dodatki: [],
   },
   {

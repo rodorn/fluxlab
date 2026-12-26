@@ -7,6 +7,7 @@ import { dodaj, usun, useKoszyk, type PozycjaKoszyka } from "@/lib/koszyk";
 import { OFERTA, POWIAZANE, brutto, zlGr } from "@/lib/sprzedaz";
 import { zl } from "@/lib/wycena";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import ZgodaRegulamin from "@/components/ZgodaRegulamin";
 import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
 import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
@@ -303,33 +304,7 @@ export default function KoszykWidok() {
                 {suma(true) > 0 &&
                   " Z abonamentu rezygnujesz w dowolnym dniu, a za niewykorzystane dni zwracamy pieniądze."}
               </p>
-              <label className="mt-4 flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300">
-                <input
-                  type="checkbox"
-                  required
-                  checked={regulamin}
-                  onChange={(e) => setRegulamin(e.target.checked)}
-                  className="mt-0.5 h-4 w-4 shrink-0 accent-[rgb(var(--accent-solid))]"
-                />
-                <span>
-                  Akceptuję {/* // głos klienta */}
-                  <Link
-                    href="/regulamin"
-                    target="_blank"
-                    className="font-medium text-accent hover:underline"
-                  >
-                    regulamin
-                  </Link>{" "}
-                  i{" "}
-                  <Link
-                    href="/polityka-prywatnosci"
-                    target="_blank"
-                    className="font-medium text-accent hover:underline"
-                  >
-                    politykę prywatności
-                  </Link>
-                </span>
-              </label>
+              <ZgodaRegulamin zaznaczona={regulamin} onZmiana={setRegulamin} />
               <button
                 type="submit"
                 disabled={placi}

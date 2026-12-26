@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import { kodujWycene } from "@/lib/wycenaKod";
 import {
-  MODULY_CRM,
   OSOBA_DODATKOWA,
   W_ABONAMENCIE,
   WARIANTY_CRM,
@@ -13,6 +12,7 @@ import {
 } from "@/lib/modulyCrm";
 import { doFormularza } from "@/lib/doFormularza";
 import PytaniePrzedZakupem from "@/components/PytaniePrzedZakupem";
+import ZgodaRegulamin from "@/components/ZgodaRegulamin";
 import { naszeUrzadzenie, usePowrotZPlatnosci, zapiszWyjscie } from "@/lib/powrot-platnosci";
 
 const zl = (n: number) =>
@@ -43,10 +43,11 @@ function useAnimowana(cel: number) {
 
 export default function KonfiguratorCrm() {
   const [osoby, setOsoby] = useState(3);
-  const [moduly, setModuly] = useState<string[]>([]);
+  const [regulamin, setRegulamin] = useState(false);
+  const [bezModulow, setBezModulow] = useState(false);
 
   const [wariant, setWariant] = useState<WariantCrm>("pilotaz");
-  const { baza, platne, miesiecznie } = abonamentCrm(wariant, osoby, moduly);
+  const { baza, miesiecznie } = abonamentCrm(wariant, osoby);
   const rok = 1 + 12 * miesiecznie;
 
   const aMies = useAnimowana(miesiecznie);
@@ -54,18 +55,21 @@ export default function KonfiguratorCrm() {
   const brutto = Math.round(miesiecznie * 123) / 100;
   const [kupuje, setKupuje] = useState(false);
   const [bladZakupu, setBladZakupu] = useState("");
-  const powrot = usePowrotZPlatnosci("crm");
+  const zapisany = usePowrotZPlatnosci("crm");
+  // Dawna płatność z modułem AI: tego zamówienia nie da się już dokończyć.
+  const zModulem = !!(zapisany?.wybor?.moduly as string[] | undefined)?.length;
+  const powrot = zModulem ? null : zapisany;
 
   // Powrót z ekranu płatności: ten sam wybór i czynny przycisk.
   useEffect(() => {
-    if (!powrot) return;
+    if (!zapisany) return;
     setKupuje(false);
-    const w = powrot.wybor as { wariant?: WariantCrm; osoby?: number; moduly?: string[] } | undefined;
+    if (zModulem) setBezModulow(true);
+    const w = zapisany.wybor as { wariant?: WariantCrm; osoby?: number } | undefined;
     if (!w) return;
     if (w.wariant) setWariant(w.wariant);
     if (w.osoby) setOsoby(w.osoby);
-    if (w.moduly) setModuly(w.moduly);
-  }, [powrot]);
+  }, [zapisany, zModulem]);
 
   useEffect(() => {
     const zHasha = () => {
@@ -74,10 +78,7 @@ export default function KonfiguratorCrm() {
       const q = new URLSearchParams(window.location.search);
       const n = Number(q.get("osoby"));
       if (Number.isInteger(n) && n >= 1 && n <= 30) setOsoby(n);
-      const m = (q.get("moduly") ?? "")
-        .split(",")
-        .filter((id) => MODULY_CRM.some((x) => x.id === id));
-      if (m.length) setModuly(m);
+      if (q.get("moduly")) setBezModulow(true);
       setWariant(w as WariantCrm);
       document.getElementById("kup")?.scrollIntoView({ behavior: "smooth" });
     };
@@ -87,6 +88,11 @@ export default function KonfiguratorCrm() {
   }, []);
 
   async function kup() {
+    if (!regulamin) {
+      setBladZakupu("Zaakceptuj regulamin.");
+      document.getElementById("crm-regulamin")?.focus();
+      return;
+    }
     zglosZdarzenie("kup_crm");
     setKupuje(true);
     setBladZakupu("");
@@ -94,11 +100,11 @@ export default function KonfiguratorCrm() {
       const r = await fetch("/api/crm-zakup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ wariant, osoby, moduly, nasze: naszeUrzadzenie() }),
+        body: JSON.stringify({ wariant, osoby, regulamin, nasze: naszeUrzadzenie() }),
       });
       const d = await r.json();
       if (!d.url) throw new Error(d.error);
-      zapiszWyjscie("crm", d.url, { wariant, osoby, moduly });
+      zapiszWyjscie("crm", d.url, { wariant, osoby });
       window.location.href = d.url;
     } catch (e) {
       setBladZakupu(
@@ -109,7 +115,7 @@ export default function KonfiguratorCrm() {
   }
 
   function pobierzPdf() {
-    const d = kodujWycene({ t: "c", n: osoby, w: wariant, m: moduly });
+    const d = kodujWycene({ t: "c", n: osoby, w: wariant });
     window.open(`/wycena?d=${d}`, "_blank", "noopener");
   }
 
@@ -118,11 +124,6 @@ export default function KonfiguratorCrm() {
     const nazwa = WARIANTY_CRM.find((w) => w.id === wariant)!.nazwa;
     const tekst =
       `Konfiguracja FluxCRM: ${osoby} ${osoby === 1 ? "osoba" : "osób"}, wariant: ${nazwa}. ` +
-      (moduly.length
-        ? `Moduły AI: ${MODULY_CRM.filter((m) => moduly.includes(m.id))
-            .map((m) => m.nazwa)
-            .join(", ")}. `
-        : "") +
       `Abonament ${zl(miesiecznie)} zł netto miesięcznie, wdrożenie 1 zł, ` +
       `rok ${zl(rok)} zł netto.`;
     doFormularza(tekst);
@@ -203,60 +204,11 @@ export default function KonfiguratorCrm() {
               );
             })}
           </div>
-          <p className="mt-8 text-sm font-medium text-gray-700 dark:text-gray-300">
-            Moduły AI
-          </p>
-          <div className="mt-3 grid gap-3 text-left sm:grid-cols-2">
-            {MODULY_CRM.map((m) => {
-              const aktywny = moduly.includes(m.id);
-              return (
-                <button
-                  key={m.id}
-                  type="button"
-                  role="switch"
-                  aria-checked={aktywny}
-                  onClick={() =>
-                    setModuly((x) =>
-                      x.includes(m.id)
-                        ? x.filter((y) => y !== m.id)
-                        : [...x, m.id],
-                    )
-                  }
-                  className={`flex items-start justify-between gap-3 rounded-xl border px-4 py-3 transition disabled:cursor-default ${
-                    aktywny
-                      ? "border-accent bg-accent/10"
-                      : "border-gray-200 bg-white hover:border-accent dark:border-gray-700 dark:bg-gray-900"
-                  }`}
-                >
-                  <span>
-                    <span className="block text-sm font-semibold text-gray-900 dark:text-white">
-                      {m.nazwa}
-                    </span>
-                    <span className="mt-1 block text-xs text-gray-600 dark:text-gray-400">
-                      {m.opis}
-                    </span>
-                    <span className="mt-2 block text-xs font-semibold tabular-nums text-accent">
-                      +{m.miesiecznie} zł/mies.
-                    </span>
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className={`relative mt-0.5 h-6 w-11 shrink-0 rounded-full transition-all duration-200 ${
-                      aktywny
-                        ? "bg-accent-solid"
-                        : "bg-gray-300 dark:bg-gray-600"
-                    }`}
-                  >
-                    <span
-                      className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all duration-200 ${
-                        aktywny ? "left-[22px]" : "left-0.5"
-                      }`}
-                    />
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+          {bezModulow && (
+            <p role="status" className="mt-6 text-sm text-gray-700 dark:text-gray-300">
+              Modułów AI nie można teraz zamówić. Cena poniżej jest bez nich.
+            </p>
+          )}
 
           <div className="mt-8 border-t border-gray-200/80 pt-6 dark:border-gray-800/80">
             <p className="text-sm text-gray-600 dark:text-gray-400">
@@ -272,7 +224,6 @@ export default function KonfiguratorCrm() {
               {osoby <= W_ABONAMENCIE
                 ? `${zl(baza)} zł obejmuje do ${W_ABONAMENCIE} osób`
                 : `${zl(baza)} zł za ${W_ABONAMENCIE} osoby plus ${osoby - W_ABONAMENCIE} × ${OSOBA_DODATKOWA} zł`}
-              {platne.map((m) => `, ${m.miesiecznie} zł ${m.skrot}`).join("")}
             </p>
 
             <div className="mx-auto mt-6 grid max-w-md grid-cols-1 gap-4 sm:grid-cols-2">
@@ -296,7 +247,7 @@ export default function KonfiguratorCrm() {
           </div>
 
           <p className="mt-6 text-sm text-gray-600 dark:text-gray-400">
-            Dziś płacisz 0&nbsp;zł. Po 14 dniach{" "}
+            Dziś płacisz 0&nbsp;zł. Masz 14 dni próby od wydania dostępu, potem{" "}
             <span className="font-semibold tabular-nums text-gray-900 dark:text-white">
               {brutto.toLocaleString("pl-PL", { minimumFractionDigits: 2 })}
               &nbsp;zł brutto
@@ -309,10 +260,21 @@ export default function KonfiguratorCrm() {
               <PytaniePrzedZakupem
                 id="crm"
                 url={powrot.url}
-                zamowienie={`${WARIANTY_CRM.find((w) => w.id === wariant)!.nazwa}, liczba osób: ${osoby}${platne.length ? `, ${platne.map((m) => m.nazwa).join(", ")}` : ""}`}
+                zamowienie={`${WARIANTY_CRM.find((w) => w.id === wariant)!.nazwa}, liczba osób: ${osoby}`}
               />
             </div>
           )}
+          <div className="mt-5 flex justify-center">
+            <ZgodaRegulamin
+              id="crm-regulamin"
+              zaznaczona={regulamin}
+              onZmiana={(v) => {
+                setRegulamin(v);
+                if (v) setBladZakupu("");
+              }}
+              className=""
+            />
+          </div>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <button
               type="button"
@@ -337,7 +299,7 @@ export default function KonfiguratorCrm() {
           </div>
           <p className="mt-3 text-xs text-gray-600 dark:text-gray-400">
             Konto zakładamy po zamówieniu, dostęp dostajesz w ciągu 1 dnia
-            roboczego. Rezygnujesz jednym mailem.
+            roboczego. Rezygnujesz jednym mailem na pawel@fluxlab.pl.
           </p>
           {bladZakupu && (
             <p
