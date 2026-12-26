@@ -107,14 +107,6 @@
       "a": "Nie. Odpowiedź powstaje z szablonów biura, doradca ją czyta, poprawia i zatwierdza, a do klienta wychodzi tylko zatwierdzona wiadomość."
     },
     {
-      "q": "Jak przenieść klientów z Excela do CRM?",
-      "a": "Import z arkusza albo z eksportu z dotychczasowego systemu jest częścią wdrożenia. Role, kopie zapasowe i integracje działają od pierwszego dnia."
-    },
-    {
-      "q": "Jak pilnować, czego brakuje w dokumentach klienta?",
-      "a": "CRM tworzy listę dokumentów do hipoteki i prosi klienta jednym SMS-em o resztę. Każdy dosłany dokument odhacza się na liście, więc widzisz braki w sprawie."
-    },
-    {
       "q": "Czy dane klientów w CRM są bezpieczne?",
       "a": "Instancja działa na serwerze w Unii Europejskiej, a przetwarzanie danych jest objęte umową powierzenia. Zgody klientów i rejestr czynności przetwarzania są w systemie."
     }

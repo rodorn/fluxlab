@@ -68,10 +68,6 @@
       "a": "To suma otwartych spraw, w której każda sprawa jest pomnożona przez szansę wygranej. Zamiast pytać, ile jest w lejku, odpowiada na pytanie, ile z niego realnie wpłynie."
     },
     {
-      "q": "Czym różni się suma lejka od wyniku po ważeniu?",
-      "a": "Suma lejka zakłada, że zamkniesz każdą sprawę. Wynik po ważeniu uwzględnia, że część spraw nie dojdzie do umowy. W przykładzie z filmu to 159 780 zł wobec 34 218 zł w tych samych 25 sprawach."
-    },
-    {
       "q": "Jak policzyć prognozę prowizji w biurze pośrednika kredytowego?",
       "a": "Dla każdej sprawy pomnóż prowizję przez szansę wygranej i zsumuj wyniki. Prowizję liczysz z kwoty kredytu i stawki, a szansa zależy od etapu sprawy: im bliżej umowy, tym wyższa."
     },

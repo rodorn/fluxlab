@@ -92,7 +92,7 @@ export default function Page() {
         },
         {
           tytul: "Odrzucona faktura",
-          a: "Pozostałe faktury z pliku zostają wystawione, a w zestawieniu dostajesz opis powodu przy odrzuconej. Poprawiasz tylko ten wiersz i wgrywasz go ponownie.",
+          a: "Gdy plik przejdzie naszą kontrolę, a KSeF mimo to odrzuci fakturę, pozostałe zostają wystawione, a w zestawieniu dostajesz opis powodu przy odrzuconej. Poprawiasz tylko ten wiersz i wgrywasz go ponownie.",
         },
         {
           tytul: "Dane po rezygnacji",

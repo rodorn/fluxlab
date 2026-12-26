@@ -136,10 +136,6 @@
     {
       "q": "Czy Zapier jest zgodny z RODO?",
       "a": "Zapier to firma z USA, więc dane klienta przechodzą przez jej serwery. Potrzebujesz umowy powierzenia z zapisem o transferze poza Unię. Szczegóły swojej sytuacji sprawdź z prawnikiem."
-    },
-    {
-      "q": "Czym różni się zadanie w Zapierze od wykonania w n8n?",
-      "a": "Zapier liczy każdy udany krok akcji jako jedno zadanie, a wyzwalacz, filtry i formatowanie są darmowe. n8n liczy całe uruchomienie procesu jako jedno wykonanie, bez względu na liczbę kroków."
     }
   ],
   "cta": {

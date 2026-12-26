@@ -90,10 +90,6 @@
       "a": "Nie. Otwarcie liczy się wtedy, gdy poczta pobierze obrazek śledzący, a robi to także serwer Gmaila czy Apple. W naszym logu było 20 otwarć i 0 wejść na ofertę. Otwarcie to sygnał słaby."
     },
     {
-      "q": "Dlaczego statystyki pokazują otwarcia, skoro nikt nie czytał maila?",
-      "a": "Gmail pobiera obrazki przez własny serwer pośredniczący i zapisuje je w pamięci podręcznej. Apple Mail z ochroną prywatności (od iOS 15) pobiera je z wyprzedzeniem, nawet gdy człowiek maila nie otworzył. Dla nadawcy wygląda to jak otwarcie."
-    },
-    {
       "q": "Po czym poznać, że klient naprawdę interesuje się ofertą?",
       "a": "Po wejściu na stronę oferty i działaniach na niej. Klient A zmieniał konfigurację ceny 4 razy: od 43 680 zł przez 45 460 zł i 37 660 zł do 42 560 zł. To mówi o jego zainteresowaniu i budżecie więcej niż liczba otwarć."
     },
