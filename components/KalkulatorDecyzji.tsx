@@ -93,9 +93,10 @@ function miesiace(n: number): string {
 /* Etat orientacyjny: 168h/mies (zgodnie z briefem). */
 const FULL_TIME_HOURS = 168;
 
-/* Przykład z /wdrozenie-n8n-cena: górna kwota rozbudowanego przepływu i opieka. */
+/* Przykład z /wdrozenie-n8n-cena: górna kwota rozbudowanego przepływu,
+   opieka 190 zł i serwer do 90 zł. */
 const WDROZENIE = 3500;
-const OPIEKA = 190;
+const OPIEKA = 280;
 
 /* ──────────────── helpers ──────────────── */
 
@@ -538,7 +539,7 @@ export default function KalkulatorDecyzji() {
             value={opieka}
             min={0}
             unit="zł/mies."
-            hint="Przykład: 190 zł, opieka nad n8n z naszego cennika."
+            hint="Przykład: 280 zł, czyli opieka nad n8n 190 zł i serwer do 90 zł z naszego cennika."
             onChange={(v) => {
               userTouchedRef.current = true;
               setOpieka(v);

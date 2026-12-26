@@ -78,10 +78,10 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
               Automatyzacja vs zatrudnienie, co się bardziej opłaca w MŚP
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Przy 40 godzinach powtarzalnej pracy miesięcznie wdrożenie za 3 500 zł netto zwraca się w 2 miesiące, przy 10 godzinach w 9 miesięcy. Etat z pensją 6 000 zł kosztuje firmę ok. 7 240 zł miesięcznie.
+              Wdrożenie za 3 500 zł netto kosztuje tyle, ile 2 miesiące ręcznej pracy po 40 godzin albo 11 miesięcy po 10 godzin, już po odjęciu utrzymania. Etat z pensją 6 000 zł kosztuje firmę ok. 7 240 zł miesięcznie.
             </p>
             <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
-              Liczymy 60 zł za godzinę pracy i 190 zł opieki miesięcznie. 3 500 zł to
+              Liczymy 60 zł za godzinę pracy i 280 zł utrzymania miesięcznie: opieka 190 zł, serwer do 90 zł. 3 500 zł to
               górna kwota rozbudowanego przepływu z naszego{" "}
               <Link href="/wdrozenie-n8n-cena" className="text-accent hover:underline">cennika n8n</Link>.
             </p>
@@ -148,7 +148,7 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
                         <li>Większy zakres: wycena po bezpłatnej diagnozie</li>
                         <li>
                           Opieka nad n8n: 190 zł netto miesięcznie albo zero, jeśli
-                          prowadzisz go sam
+                          prowadzisz go sam. Serwer: 30 do 90 zł miesięcznie
                         </li>
                       </ul>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
@@ -156,8 +156,8 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
                         Wdrożenie za 3 500 zł netto, czyli górna kwota
                         rozbudowanego przepływu z naszego{" "}
                         <Link href="/wdrozenie-n8n-cena" className="text-accent hover:underline">cennika n8n</Link>
-                        , z opieką za 190 zł miesięcznie kosztuje w pierwszym
-                        roku 5 780 zł. Ta sama praca ręcznie to 28 800 zł.
+                        , z opieką za 190 zł i serwerem za 90 zł miesięcznie
+                        kosztuje w pierwszym roku 6 860 zł. Ta sama praca ręcznie to 28 800 zł.
                         Zakładamy, że automat przejmuje całą tę pracę.
                       </p>
                       <p className="text-gray-600 dark:text-gray-400">
@@ -187,7 +187,8 @@ export default function AutomatyzacjaVsZatrudnienieArticle() {
                         <li>
                           <strong>Ile godzin miesięcznie?</strong> Poniżej 10
                           zostaw ręcznie. Od 10 do 40 wdrożenie za 3 500 zł
-                          zwraca się w 2 do 9 miesięcy, licząc 60 zł za godzinę. Powyżej 80 zautomatyzuj większość i
+                          kosztuje tyle, ile 11 do 2 miesięcy tej pracy, licząc 60 zł
+                          za godzinę i odejmując utrzymanie. Powyżej 80 zautomatyzuj większość i
                           dopełnij części etatu.
                         </li>
                         <li>

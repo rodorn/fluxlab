@@ -1734,8 +1734,8 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/strefa-wiedzy/automatyzacja-vs-zatrudnienie",
-    "tytul": "Porównanie kosztów: etat 7 240 zł vs automat",
-    "opis": "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł kosztu miesięcznie, automat od 990 zł."
+    "tytul": "Automatyzacja vs zatrudnienie: porównanie kosztów",
+    "opis": "Porównanie kosztów automatyzacji vs zatrudniania: pensja 6 000 zł to ok. 7 240 zł kosztu miesięcznie, wdrożenie 3 500 zł netto jednorazowo."
   },
   {
     "url": "/strefa-wiedzy/kody-bledow-ksef",

@@ -24,7 +24,9 @@ export default function PomiarFormularzy() {
       const t = e.target as HTMLElement | null;
       return t?.matches?.("input, textarea, select") ? t : null;
     };
-    const start = (form: HTMLFormElement) => {
+    const start = (form: HTMLFormElement, p: HTMLElement | null) => {
+      // Zaznaczenie zgody to nie początek zgłoszenia.
+      if (kontaktowy(form) && p?.matches("input[type=checkbox]")) return;
       if (form.dataset.pomiar === "wlasny" || zaczete.has(form)) return;
       zaczete.add(form);
       const id =
@@ -39,13 +41,15 @@ export default function PomiarFormularzy() {
     // dopiero po puszczeniu palca w promieniu 10 px (przewijanie kończy się
     // pointercancel) albo po wpisanym znaku.
     let dotykForm: HTMLFormElement | null = null;
+    let dotykPole: HTMLElement | null = null;
     let dotykX = 0;
     let dotykY = 0;
     let dotykZgloszony = false;
     const naDotyk = (e: PointerEvent) => {
       if (!e.isTrusted) return;
       ostatniDotyk = Date.now();
-      const form = pole(e)?.closest("form") ?? null;
+      dotykPole = pole(e);
+      const form = dotykPole?.closest("form") ?? null;
       dotykForm = form;
       dotykX = e.clientX;
       dotykY = e.clientY;
@@ -58,7 +62,7 @@ export default function PomiarFormularzy() {
       if (!e.isTrusted || !dotykForm) return;
       const form = dotykForm;
       dotykForm = null;
-      if (Math.hypot(e.clientX - dotykX, e.clientY - dotykY) <= 10) start(form);
+      if (Math.hypot(e.clientX - dotykX, e.clientY - dotykY) <= 10) start(form, dotykPole);
     };
     const naAnulowanie = () => {
       dotykForm = null;
@@ -68,8 +72,9 @@ export default function PomiarFormularzy() {
     };
     const naWpis = (e: Event) => {
       if (!e.isTrusted) return;
-      const form = pole(e)?.closest("form");
-      if (form) start(form);
+      const p = pole(e);
+      const form = p?.closest("form");
+      if (form) start(form, p);
     };
     const naFokus = (e: FocusEvent) => {
       const p = pole(e);
