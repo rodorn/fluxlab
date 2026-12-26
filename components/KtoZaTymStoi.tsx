@@ -26,8 +26,8 @@ export default function KtoZaTymStoi() {
           osobiście, od rozpoznania do wdrożenia.
         </p>
         <p className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold sm:justify-start">
-          <Link href="/o-nas" className="text-accent hover:underline">
-            Więcej o nas
+          <Link href="/jak-pracuje" className="text-accent hover:underline">
+            Jak pracujemy
           </Link>
           <Link href="/realizacje" className="text-accent hover:underline">
             Wdrożenia i efekty
