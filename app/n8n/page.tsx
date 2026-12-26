@@ -76,9 +76,11 @@ export default function N8nPage() {
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Usługa</p>
-            <h1 className="h1-strony mb-6">Automatyzacja z n8n</h1>
+            <h1 className="h1-strony mb-6">Wdrożenie n8n w firmie</h1>
             <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300">
-              Łączymy systemy i API: workflow od 790 zł netto, diagnoza gratis.
+              Instalujemy n8n na Twoim serwerze albo w chmurze i budujemy przepływy
+              między Twoimi programami. Prosty przepływ od 790 zł netto, bez opłaty
+              za licencję na własnym serwerze. Diagnoza gratis.
             </p>
             <FormularzKrotki
               formId="krotki_n8n"
@@ -198,7 +200,7 @@ export default function N8nPage() {
           />
         </div>
         <CennikIPrzyklady
-          tytul="Cennik n8n"
+          tytul="Cennik wdrożenia n8n"
           cennik={[
             {
               nazwa: "Prosty przepływ",
