@@ -173,6 +173,17 @@ export default function RealizacjePage() {
           </div>
 
           <RealizacjaFinreal />
+          <div className="mx-auto max-w-xl">
+            <FormularzKrotki
+              formId="realizacje_strona"
+              zawsze
+              bezTelefonu
+              opisOpcjonalny
+              naglowek="Twoja strona od 1 050 zł netto, gotowa w 2 dni"
+              opisPlaceholder="Adres obecnej strony albo czym się zajmujesz"
+              przycisk="Wyślij, odpiszemy z ceną"
+            />
+          </div>
           <RealizacjaFinrealSzczegoly />
           <GaleriaRealizacji />
 
