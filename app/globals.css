@@ -3420,3 +3420,23 @@ h1 .szeryf-ciag + .szeryf-ciag {
   -webkit-background-clip: text;
   background-clip: text;
 }
+
+/* Pasek z produktem w poradnikach: stoi nad oknem zgody, a na węższych ekranach
+   zastępuje pasek akcji i podnosi czat, żeby nic nie zasłaniało przycisku. */
+.pasek-produktu {
+  bottom: calc(var(--zgoda-h, 0px) + max(0.75rem, env(safe-area-inset-bottom)));
+}
+@media (max-width: 1023px) {
+  body[data-pasek-produktu] .pasek-akcji,
+  body[data-pasek-produktu] .przycisk-do-gory,
+  body[data-pasek-produktu] .glos-przycisk,
+  body[data-pasek-produktu] .czat-dymek {
+    display: none;
+  }
+  body[data-pasek-produktu] .przycisk-czatu {
+    bottom: 8.5rem;
+  }
+  body[data-pasek-produktu]:has(.czat-okno) .pasek-produktu {
+    display: none;
+  }
+}

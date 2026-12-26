@@ -36,6 +36,12 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
     return () => window.removeEventListener("scroll", f);
   }, [wariant]);
 
+  const pokazany = wariant === "pasek" && !!p && widoczny && !ukryty;
+  useEffect(() => {
+    document.body.toggleAttribute("data-pasek-produktu", pokazany);
+    return () => document.body.removeAttribute("data-pasek-produktu");
+  }, [pokazany]);
+
   if (!p) return null;
   const { id, o } = p;
 
@@ -54,12 +60,12 @@ export default function ArtykulProdukt({ wariant }: { wariant: "gora" | "pasek" 
     );
   }
 
-  if (!widoczny || ukryty) return null;
+  if (!pokazany) return null;
   return (
     <div
       role="complementary"
       aria-label="Powiązany produkt"
-      className="fixed inset-x-3 bottom-3 z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl border border-accent/30 bg-white p-3 shadow-lg dark:bg-gray-800 sm:inset-x-auto sm:right-4"
+      className="pasek-produktu fixed inset-x-3 z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl border border-accent/30 bg-white p-3 shadow-lg dark:bg-gray-800"
     >
       <p className="min-w-0 flex-1 text-sm font-semibold text-gray-900 dark:text-white">
         <span className="block text-xs font-normal text-gray-600 dark:text-gray-300">
