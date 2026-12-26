@@ -40,6 +40,12 @@ const GRUPY_KOLEJNOSC = [
   ),
 ];
 
+// Audyt strony ma własne pole wyżej, więc skróty zaczynają się od drugiej pozycji.
+const NAJCZESCIEJ_KAFELKI = NAJCZESCIEJ.slice(1).flatMap((href) => {
+  const n = GRUPY_KOLEJNOSC.flatMap((g) => narzedziaGrupy(g)).find((x) => x.href === href);
+  return n ? [n] : [];
+});
+
 export const metadata: Metadata = {
   title: "Darmowe narzędzia dla firm: KSeF, ZUS, audyt WWW | Fluxlab",
   description:
@@ -187,15 +193,15 @@ function KafelekNarzedzia({ tool }: { tool: Narzedzie }) {
   return (
     <Link
       href={tool.href}
-      className="group relative flex flex-col rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 hover:border-accent/40 dark:hover:border-accent/50 transition-colors"
+      className="group relative flex flex-col rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-6 max-md:py-3.5 max-md:pl-[4.25rem] max-md:pr-4 hover:border-accent/40 dark:hover:border-accent/50 transition-colors"
     >
       {tool.badge && (
-        <span className="absolute top-3 right-3 inline-flex items-center gap-1 bg-accent-solid text-white text-xs font-semibold px-2.5 py-1 rounded-full">
+        <span className="absolute top-3 right-3 max-md:static max-md:mb-1 max-md:self-start inline-flex items-center gap-1 bg-accent-solid text-white text-xs font-semibold px-2.5 py-1 rounded-full">
           <span className="w-1.5 h-1.5 rounded-full bg-white" />
           {tool.badge}
         </span>
       )}
-      <div className="w-10 h-10 rounded-xl bg-accent-light dark:bg-accent-dark-light text-accent flex items-center justify-center mb-4">
+      <div className="w-10 h-10 rounded-xl bg-accent-light dark:bg-accent-dark-light text-accent flex items-center justify-center mb-4 max-md:absolute max-md:left-4 max-md:top-3.5 max-md:mb-0">
         <svg
           width="22"
           height="22"
@@ -209,18 +215,18 @@ function KafelekNarzedzia({ tool }: { tool: Narzedzie }) {
           {IKONY[tool.ikona ?? "lista"] ?? IKONY.lista}
         </svg>
       </div>
-      <h3 className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-accent transition-colors mb-2">
+      <h3 className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-accent transition-colors mb-2 max-md:mb-0.5 max-md:text-base">
         {tool.title}
       </h3>
       {tool.pytanie && (
-        <p className="text-sm font-medium text-gray-800 dark:text-gray-200 mb-2">
+        <p className="text-sm font-medium text-gray-800 dark:text-gray-200 mb-2 max-md:hidden">
           {tool.pytanie}
         </p>
       )}
-      <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed flex-1 mb-5">
+      <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed flex-1 mb-5 max-md:mb-0 max-md:line-clamp-2 max-md:leading-snug">
         {tool.description}
       </p>
-      <span className="text-sm font-medium text-accent inline-flex items-center gap-1.5">
+      <span className="text-sm font-medium text-accent inline-flex items-center gap-1.5 max-md:hidden">
         Otwórz narzędzie
         <svg
           width="14"
@@ -291,6 +297,23 @@ export default function Narzedzia() {
 
         <div id="sekcje" className="scroll-mt-20 container-wide py-12 pb-20">
           <div className="max-w-5xl mx-auto">
+            <nav aria-label="Najczęściej używane narzędzia" className="mb-8">
+              <p className="mb-3 text-center text-sm font-semibold text-gray-900 dark:text-white">
+                Najczęściej używane
+              </p>
+              <ul className="flex flex-wrap justify-center gap-2">
+                {NAJCZESCIEJ_KAFELKI.map((n) => (
+                  <li key={n.href}>
+                    <Link
+                      href={n.href}
+                      className="inline-block rounded-full border border-gray-200 px-4 py-2 text-sm font-medium text-gray-900 transition-colors hover:border-accent hover:text-accent dark:border-white/15 dark:text-white"
+                    >
+                      {n.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
             <CtaNadNarzedziem miejsce="narzedzia" />
             {/* Na telefonie pastylki idą w jednym rzędzie z przewijaniem, żeby
                 nie spychały kafli pod krawędź ekranu. */}
@@ -306,7 +329,7 @@ export default function Narzedzia() {
                   <p className="mt-1 mb-6 text-sm text-gray-600 dark:text-gray-400 max-w-2xl">
                     {GRUPA_INTRO_NARZEDZI[grupa]}
                   </p>
-                  <div className="sierota-md-3 grid md:grid-cols-3 gap-6">
+                  <div className="sierota-md-3 grid md:grid-cols-3 gap-6 max-md:gap-2.5">
                     {wGrupie.map((tool) => (
                       <KafelekNarzedzia key={tool.href} tool={tool} />
                     ))}
