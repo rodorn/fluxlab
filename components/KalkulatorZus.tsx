@@ -121,6 +121,17 @@ export default function KalkulatorZus() {
     ],
   );
 
+  // Kto policzył własne składki na 2027, od stycznia wystawia faktury firmom w KSeF.
+  const ofertaKsef =
+    rok === 2027 &&
+    (wariant !== "maly-zus-plus" ||
+      forma !== "skala" ||
+      chorobowa ||
+      dochod !== "10000" ||
+      przychod !== "100000" ||
+      dochodPoprzedni !== "48000" ||
+      dniPoprzedni !== "365");
+
   const wiersze: { nazwa: string; kwota: number; stopa?: string }[] = [
     {
       nazwa: "Emerytalna",
@@ -348,19 +359,31 @@ export default function KalkulatorZus() {
           )}
           <div className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 dark:bg-accent/10">
             <p className="text-sm font-semibold text-gray-900 dark:text-white">
-              Na ZUS idzie {zl(w.razemMies)} miesięcznie. Te pieniądze muszą
-              przyjść od klientów.
+              {ofertaKsef
+                ? "Od 1 stycznia 2027 faktury dla firm wystawiasz w KSeF, także na małym ZUS-ie."
+                : `Na ZUS idzie ${zl(w.razemMies)} miesięcznie. Te pieniądze muszą przyjść od klientów.`}
             </p>
             <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
-              Strona firmowa, z której klienci sami piszą i dzwonią: do 5
-              podstron, gotowa w 2 dni, 1 050 zł netto jednorazowo.
+              {ofertaKsef
+                ? "Masz faktury w Excelu? Pliki do KSeF zrobisz z arkusza za darmo, a za 49 zł netto miesięcznie wystawimy je za Ciebie."
+                : "Strona firmowa, z której klienci sami piszą i dzwonią: do 5 podstron, gotowa w 2 dni, 1 050 zł netto jednorazowo."}
             </p>
             <a
-              href="/strony-www?utm_source=narzedzie&utm_campaign=kalkulator-zus"
-              onClick={() => zglosZdarzenie("klik_po_wyniku")}
+              href={
+                ofertaKsef
+                  ? "/faktury-z-excela-do-ksef#narzedzie"
+                  : "/strony-www?utm_source=narzedzie&utm_campaign=kalkulator-zus"
+              }
+              onClick={() =>
+                zglosZdarzenie(
+                  ofertaKsef ? "klik_po_wyniku_ksef" : "klik_po_wyniku",
+                )
+              }
               className="btn-primary mt-3 inline-block text-sm"
             >
-              Zobacz, jak wyglądałaby Twoja strona
+              {ofertaKsef
+                ? "Zamień Excela na faktury do KSeF"
+                : "Zobacz, jak wyglądałaby Twoja strona"}
             </a>
           </div>
         </div>
