@@ -45,7 +45,7 @@ function linkiWewnetrzne(html: string, baza: URL): string[] {
 function wyciagnij(html: string, adres: string): Podstrona {
   const tytul = zdekoduj(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? "");
   const opis = zdekoduj(html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["']/i)?.[1] ?? "");
-  const bloki = [...new Set([tytul, opis, ...blokiTekstu(html)].filter((b) => b.length >= 3))].slice(0, MAX_BLOKOW);
+  const bloki = [...new Set([tytul, opis, ...blokiTekstu(html.replace(/<nav\b[\s\S]*?<\/nav>/gi, " "))].filter((b) => b.length >= 3))].slice(0, MAX_BLOKOW);
   return { adres, tytul, bloki };
 }
 
