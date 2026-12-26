@@ -163,7 +163,7 @@ export default function TytulPrzelewuKsef() {
             >
               Co rano przyślemy je na maila razem z kontem i kwotą
             </Link>
-            , 29&nbsp;zł netto miesięcznie.
+            , 19&nbsp;zł netto miesięcznie.
           </p>
         )}
       </div>

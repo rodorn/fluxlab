@@ -254,7 +254,7 @@ export default function PodgladXmlKsef() {
               </p>
               <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
                 Co rano przyślemy Ci nowe faktury od dostawców: PDF, XML i
-                zestawienie. 29&nbsp;zł netto miesięcznie, 14 dni za darmo bez
+                zestawienie. 19&nbsp;zł netto miesięcznie, 14 dni za darmo bez
                 karty.
               </p>
               <Link

@@ -10,7 +10,7 @@ const CO_CHCESZ = [
   { cel: "Naprawić obecną stronę", href: "/naprawa-strony", cena: "od 150 zł" },
   { cel: "Zautomatyzować proces", href: "/automatyzacja-procesow-biznesowych", cena: "od 900 zł" },
   { cel: "Połączyć dwa programy", href: "/integracje-api", cena: "od 299 zł" },
-  { cel: "Przygotować małą firmę na KSeF", href: "/ksef-2027", cena: "od 29 zł/mies." },
+  { cel: "Przygotować małą firmę na KSeF", href: "/ksef-2027", cena: "od 19 zł/mies." },
   { cel: "Połączyć swój program z KSeF", href: "/ksef-integracja", cena: cenaProduktu("/ksef-integracja") },
 ];
 

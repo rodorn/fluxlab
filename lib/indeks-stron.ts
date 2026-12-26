@@ -1310,7 +1310,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/faktury-kosztowe-z-ksef-na-mail",
     "tytul": "Powiadomienia z KSeF na maila o nowych fakturach",
-    "opis": "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies."
+    "opis": "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 19 zł netto/mies."
   },
   {
     "url": "/walidator-ksef",

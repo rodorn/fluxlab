@@ -6,11 +6,11 @@ import PrzykladMailaKsef from "@/components/PrzykladMailaKsef";
 export const metadata: Metadata = {
   title: "Powiadomienia z KSeF na maila o nowych fakturach | Fluxlab",
   description:
-    "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies.",
+    "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 19 zł netto/mies.",
   alternates: { canonical: "/faktury-kosztowe-z-ksef-na-mail" },
   openGraph: {
     title: "Powiadomienia z KSeF na maila o nowych fakturach | Fluxlab",
-    description: "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 29 zł netto/mies.",
+    description: "Powiadomienia o nowych fakturach z KSeF na maila, codziennie rano, z PDF, XML i zestawieniem do Excela. Bez logowania. 14 dni za darmo, potem 19 zł netto/mies.",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Fluxlab, faktury kosztowe z KSeF na maila" }],
   },
@@ -25,8 +25,8 @@ export default function Page() {
       h1="Faktury z KSeF na maila, codziennie rano"
       lead="KSeF nie wysyła powiadomień o nowych fakturach, my tak. Podajesz NIP i token, a rano dostajesz nowe faktury od dostawców jako PDF i XML, z danymi do przelewu i zestawieniem do Excela. Bez logowania do KSeF. 14 dni za darmo, bez podawania karty."
       ctaLabel="Włącz faktury na maila"
-      ctaZamow="Włącz faktury na maila, 29 zł/mies."
-      ctaNote="29 zł netto miesięcznie, rezygnacja w dowolnym dniu"
+      ctaZamow="Włącz faktury na maila, 19 zł/mies."
+      ctaNote="19 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {
           przed: "Masz już plik XML i chcesz go tylko przeczytać? Otwórz",
@@ -70,7 +70,7 @@ export default function Page() {
       pricing={[
         {
           name: "Faktury kosztowe codziennie",
-          price: "29 zł/mies.",
+          price: "19 zł/mies.",
           kup: "faktury-kosztowe",
           desc: "Netto. Jedna firma, jeden NIP, jeden adres e-mail i opcjonalnie drugi, na przykład księgowej.",
           features: [
@@ -86,7 +86,7 @@ export default function Page() {
       faq={[
         {
           q: "Ile to kosztuje?",
-          a: "29 zł netto miesięcznie, bez opłaty na start i bez umowy na czas określony. Rezygnujesz w dowolnym dniu. Więcej o tym, co zmienia KSeF, piszemy w artykułach o KSeF.",
+          a: "19 zł netto miesięcznie, bez opłaty na start i bez umowy na czas określony. Rezygnujesz w dowolnym dniu. Więcej o tym, co zmienia KSeF, piszemy w artykułach o KSeF.",
           linki: [{ fraza: "artykułach o KSeF", href: "/strefa-wiedzy/kategoria/ksef" }],
         },
         {
@@ -116,7 +116,7 @@ export default function Page() {
       submitLabel="Włącz faktury"
       microCopy="Rezygnacja w dowolnym dniu, płacisz za dni korzystania."
       serviceName="Faktury kosztowe z KSeF na maila"
-      serviceDesc="Codziennie rano mail z nowymi fakturami kosztowymi z KSeF (XML, PDF, zestawienie CSV). 29 zł netto miesięcznie."
+      serviceDesc="Codziennie rano mail z nowymi fakturami kosztowymi z KSeF (XML, PDF, zestawienie CSV). 19 zł netto miesięcznie."
       serviceType="Automatyzacja księgowości"
     />
   );

@@ -1132,7 +1132,7 @@ export const PRODUCTS: Product[] = [
     name: "Faktury kosztowe z KSeF na maila",
     tagline: "Nowe faktury kosztowe same przychodzą co rano",
     desc: "Netto, miesięcznie. Co rano mail z nowymi fakturami kosztowymi z KSeF: XML, PDF i zestawienie CSV. Mail przychodzi tylko wtedy, gdy jest co czytać. Token jest tylko do odczytu faktur i znika po rezygnacji.",
-    price: "29 zł/mies.",
+    price: "19 zł/mies.",
     href: "/faktury-kosztowe-z-ksef-na-mail",
     grupa: "raporty",
     cta: "Zobacz faktury z KSeF na mail",

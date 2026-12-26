@@ -324,7 +324,7 @@ export const categories: Category[] = [
       "Faktury w KSeF krok po kroku: wystawianie, faktury kosztowe, korekty, numer KSeF w przelewie i terminy na 2026 i 2027 rok.",
     wstep: [
       "Od 2026 roku faktury między firmami przechodzą przez KSeF (duże firmy od 1 lutego, pozostałe od 1 kwietnia), a od 1 stycznia 2027 obowiązek obejmuje też najmniejsze firmy i faktury z kas. Artykuły poniżej odpowiadają na pytania, które padają przy konkretnej fakturze: kiedy odliczyć VAT, jak wystawić zaliczkową albo korektę, co zrobić, gdy KSeF nie działa.",
-      "Gdy faktur jest kilka miesięcznie, wystarczy darmowa Aplikacja Podatnika KSeF. Gdy ktoś przenosi je ręcznie, pomaga mail z fakturami kosztowymi za 29 zł miesięcznie, wystawianie z Excela za 49 zł albo integracja z programem od 1 900 zł.",
+      "Gdy faktur jest kilka miesięcznie, wystarczy darmowa Aplikacja Podatnika KSeF. Gdy ktoś przenosi je ręcznie, pomaga mail z fakturami kosztowymi za 19 zł miesięcznie, wystawianie z Excela za 49 zł albo integracja z programem od 1 900 zł.",
     ],
     articles: [
       {

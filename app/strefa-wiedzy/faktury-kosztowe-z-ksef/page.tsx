@@ -212,7 +212,7 @@ export default function FakturyKosztoweZKsefArticle() {
         </div>
         <CTA
           naglowek="Sprawdź, czy faktury kosztowe z KSeF mogą przychodzić same na maila"
-          opis="Codziennie rano mail z nowymi fakturami kosztowymi z KSeF: XML, PDF i zestawienie CSV. Pierwszy mail od razu, 29 zł netto miesięcznie, rezygnacja w dowolnym dniu."
+          opis="Codziennie rano mail z nowymi fakturami kosztowymi z KSeF: XML, PDF i zestawienie CSV. Pierwszy mail od razu, 19 zł netto miesięcznie, rezygnacja w dowolnym dniu."
           etykieta="Faktury kosztowe na maila"
           href="/faktury-kosztowe-z-ksef-na-mail"
         />

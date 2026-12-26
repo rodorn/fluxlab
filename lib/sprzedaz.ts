@@ -593,7 +593,7 @@ OFERTA["dotacje-oze"] = {
 };
 OFERTA["faktury-kosztowe"] = {
   nazwa: "Faktury kosztowe z KSeF na maila, codziennie",
-  netto: 29,
+  netto: 19,
   miesiecznie: true,
   strona: "/faktury-kosztowe-z-ksef-na-mail",
   dostep: "/ksef-dostep",

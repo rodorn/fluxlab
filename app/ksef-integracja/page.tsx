@@ -174,7 +174,7 @@ export default function KsefIntegracja() {
         },
         {
           q: "Ile kosztuje integracja z KSeF?",
-          a: "Rozpoznanie jest bezpłatne, odpowiedź z wyceną wysyłamy codziennie w godz. 11–24. Wdrożenie kosztuje od 1 900 zł netto. Gdy wystarczy gotowe narzędzie, faktury kosztowe na maila kosztują 29 zł, a wystawianie faktur z Excela 49 zł netto miesięcznie. Czy zostaje Ci jeszcze coś dla OCR, wyjaśnia tekst OCR a KSeF.",
+          a: "Rozpoznanie jest bezpłatne, odpowiedź z wyceną wysyłamy codziennie w godz. 11–24. Wdrożenie kosztuje od 1 900 zł netto. Gdy wystarczy gotowe narzędzie, faktury kosztowe na maila kosztują 19 zł, a wystawianie faktur z Excela 49 zł netto miesięcznie. Czy zostaje Ci jeszcze coś dla OCR, wyjaśnia tekst OCR a KSeF.",
           linki: [
             { fraza: "faktury kosztowe na maila", href: "/faktury-kosztowe-z-ksef-na-mail" },
             { fraza: "wystawianie faktur z Excela", href: "/faktury-z-excela-do-ksef" },
@@ -183,7 +183,7 @@ export default function KsefIntegracja() {
         },
         {
           q: "Zdążymy przed 1 stycznia 2027?",
-          a: "Połączenie Twojego programu z KSeF zajmuje kilka tygodni, więc przed 1 stycznia już nie. Od ręki włączysz za to wystawianie faktur z Excela (49 zł netto miesięcznie) i faktury kosztowe na maila (29 zł netto miesięcznie). Oba możesz zostawić tylko na czas wdrożenia i zrezygnować w dowolnym dniu.",
+          a: "Połączenie Twojego programu z KSeF zajmuje kilka tygodni, więc przed 1 stycznia już nie. Od ręki włączysz za to wystawianie faktur z Excela (49 zł netto miesięcznie) i faktury kosztowe na maila (19 zł netto miesięcznie). Oba możesz zostawić tylko na czas wdrożenia i zrezygnować w dowolnym dniu.",
           linki: [
             { fraza: "wystawianie faktur z Excela", href: "/faktury-z-excela-do-ksef" },
             { fraza: "faktury kosztowe na maila", href: "/faktury-kosztowe-z-ksef-na-mail" },

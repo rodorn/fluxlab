@@ -441,7 +441,7 @@ Ceny netto, bez VAT. Zakup online przez Stripe na stronie produktu.
 - [Opieka nad stroną: 2 poprawki na kwartał, monitoring](https://fluxlab.pl/strony-www): Opieka nad stroną: 2 poprawki na kwartał, monitoring 300 zł mies.; Opieka nad stroną: 5 poprawek na kwartał, monitoring 600 zł mies.; Opieka nad stroną: 10 poprawek na kwartał, monitoring 1 280 zł mies.
 - [Formularz, CRM i mail: gotowy pakiet](https://fluxlab.pl/pakiet-formularz-crm-mail): Formularz, CRM i mail: gotowy pakiet 1 200 zł.
 - [Nabory dotacji OZE: alert o zmianach na stronach programów](https://fluxlab.pl/nabory-dotacji-oze): Nabory dotacji OZE: alert o zmianach na stronach programów 19 zł mies.
-- [Faktury kosztowe z KSeF na maila, codziennie](https://fluxlab.pl/faktury-kosztowe-z-ksef-na-mail): Faktury kosztowe z KSeF na maila, codziennie 29 zł mies.
+- [Faktury kosztowe z KSeF na maila, codziennie](https://fluxlab.pl/faktury-kosztowe-z-ksef-na-mail): Faktury kosztowe z KSeF na maila, codziennie 19 zł mies.
 - [Kontrola faktur kosztowych z KSeF przed zapłatą](https://fluxlab.pl/kontrola-faktur-kosztowych): Kontrola faktur kosztowych z KSeF przed zapłatą 39 zł mies.
 - [Faktury z Excela do KSeF](https://fluxlab.pl/faktury-z-excela-do-ksef): Faktury z Excela do KSeF 49 zł mies.
 - [Paragon do arkusza](https://fluxlab.pl/paragon-do-arkusza): Paragon do arkusza 29 zł mies.

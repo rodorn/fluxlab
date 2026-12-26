@@ -159,7 +159,7 @@ const USLUGI = [
   {
     braki: ["koszty", "przelew"],
     nazwa: "Faktury kosztowe z KSeF na maila",
-    cena: "29 zł/mies., 14 dni za darmo",
+    cena: "19 zł/mies., 14 dni za darmo",
     opis: "Co rano nowe faktury od dostawców i zestawienie z numerami KSeF, które wpisujesz w przelewie.",
     href: "/faktury-kosztowe-z-ksef-na-mail#przyklad-maila",
   },

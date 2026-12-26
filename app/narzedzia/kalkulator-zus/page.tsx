@@ -63,7 +63,7 @@ export default function KalkulatorZusPage() {
             <NazwaNarzedzia href="/narzedzia/kalkulator-zus" />
             <KalkulatorZus />
             <RamkaOferty
-              tytul="Faktury od dostawców są już w KSeF. Przyślemy Ci je na maila, 29 zł/mies. netto"
+              tytul="Faktury od dostawców są już w KSeF. Przyślemy Ci je na maila, 19 zł/mies. netto"
               tekst="Codziennie rano nowe faktury kosztowe jako PDF i XML z zestawieniem w CSV. Nie logujesz się do KSeF i nie pilnujesz, czy coś przyszło."
               href="/faktury-kosztowe-z-ksef-na-mail"
               przycisk="Zobacz, jak to działa"

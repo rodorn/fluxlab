@@ -269,7 +269,7 @@ export default function NumerKsefCheck() {
             </p>
             <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
               Codziennie rano nowe faktury od dostawców. 14 dni za darmo, potem
-              29 zł netto miesięcznie.
+              19 zł netto miesięcznie.
             </p>
             <Link
               href="/faktury-kosztowe-z-ksef-na-mail?utm_source=narzedzie&utm_campaign=numer-ksef"

@@ -62,7 +62,7 @@ export default function KalkulatorPitPage() {
             <NazwaNarzedzia href="/narzedzia/kalkulator-pit" />
             <KalkulatorPit />
             <RamkaOferty
-              tytul="Faktury od dostawców są już w KSeF. Przyślemy Ci je na maila, 29 zł/mies. netto"
+              tytul="Faktury od dostawców są już w KSeF. Przyślemy Ci je na maila, 19 zł/mies. netto"
               tekst="Codziennie rano nowe faktury kosztowe jako PDF i XML z zestawieniem w CSV. Koszty do PIT masz w jednym miejscu, bez logowania do KSeF."
               href="/faktury-kosztowe-z-ksef-na-mail"
               przycisk="Zobacz, jak to działa"
