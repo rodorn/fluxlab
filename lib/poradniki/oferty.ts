@@ -23,9 +23,9 @@ const OFERTY_DZIALOW: Partial<Record<Poradnik["klaster"], NonNullable<Poradnik["
   },
   chatbot: {
     tytul: "Asystent AI na Twojej stronie od 790 zł netto",
-    tekst: "Odpowiada klientom na podstawie Twoich dokumentów i cennika. Wdrożenie robimy my.",
-    href: "/asystent-ai-na-stronie",
-    przycisk: "Zobacz ofertę",
+    tekst: "Wpisz adres swojej strony i od razu porozmawiaj z asystentem, który ją przeczytał. Bez rejestracji.",
+    href: "/asystent-ai-na-stronie#narzedzie",
+    przycisk: "Wypróbuj na swojej stronie",
   },
   strony: {
     tytul: "Strona dla firmy za 1 050 zł netto, gotowa w 2 dni",

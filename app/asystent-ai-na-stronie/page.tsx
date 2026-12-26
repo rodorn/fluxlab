@@ -41,8 +41,9 @@ export default function Page() {
       narzedzieWyzej
       bezNazwyNarzedzia
       h1="Asystent AI dla firmy na stronie"
-      lead="Asystent AI dla firmy to program, który odpowiada klientom z Twojego cennika i regulaminu, np. „ile kosztuje dostawa?”. Wdrożenie od 790 zł, opieka 190 zł miesięcznie."
-      ctaLabel="Zapytaj o asystenta"
+      lead="Asystent AI dla firmy to program, który odpowiada klientom z Twojego cennika i regulaminu, np. „ile kosztuje dostawa?”. Wpisz niżej adres swojej strony i od razu z nim porozmawiaj."
+      cena="Wdrożenie od 790 zł netto"
+      ctaLabel="Wypróbuj na swojej stronie"
       ctaNote="Odpisujemy codziennie w godz. 11–24"
       checks={[
         {
@@ -76,7 +77,6 @@ export default function Page() {
         {
           name: "Audyt asystenta",
           price: "69 zł",
-          kup: "asystent-audyt",
           desc: "Dla bota, który już działa.",
           features: [
             "150 realnych pytań klienta",
