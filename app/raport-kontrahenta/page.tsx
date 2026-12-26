@@ -23,7 +23,7 @@ export default function Page() {
       tool={<PodgladRaportu />}
       typ="usluga"
       breadcrumb="Raport kontrahenta"
-      h1="Sprawdź nowego kontrahenta, zanim podpiszesz umowę albo zapłacisz"
+      h1="Raport o kontrahencie w PDF, zanim podpiszesz umowę albo zapłacisz"
       lead="Podajesz NIP, a my sprawdzamy firmę w 17 źródłach: rejestrach, listach sankcyjnych, wyrokach, mediach i w jej domenie. Na pierwszej stronie PDF dostajesz werdykt, wskaźnik ryzyka od 0 do 100 i 3 rzeczy do sprawdzenia przed przelewem."
       podLeadem={
         <a href="/pobierz/przyklad-raport-kontrahenta.pdf" target="_blank" className="font-semibold text-accent underline underline-offset-2">

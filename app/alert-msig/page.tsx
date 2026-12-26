@@ -23,7 +23,7 @@ export default function Page() {
       slug="alert-msig"
       typ="usluga"
       breadcrumb="Alert MSiG"
-      h1="Upadłość albo likwidacja kontrahenta jest w Monitorze Sądowym i Gospodarczym. Dowiesz się pierwszy"
+      h1="Alert MSiG o upadłości albo likwidacji kontrahenta"
       lead="Podajesz NIP albo numer KRS do 20 firm. Raz na dobę pytamy wyszukiwarkę MSiG i piszemy o każdym nowym obwieszczeniu, z działem i rodzajem: upadłość, restrukturyzacja, likwidacja, połączenie."
       ctaLabel="Włącz alert MSiG"
       ctaNote="39 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"

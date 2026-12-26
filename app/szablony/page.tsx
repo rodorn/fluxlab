@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/szablony" },
 };
 
+const RAPORT = OFERTA["raport-kontrahenta"]!;
+
 const SZABLONY = [
   {
     plik: "/szablony/brief-strony-internetowej.md",
@@ -78,6 +80,20 @@ export default function Szablony() {
                 </div>
                 );
               })}
+            </div>
+            <div className="max-w-5xl mx-auto mt-10 rounded-2xl border border-accent/40 bg-accent/5 p-6 sm:flex sm:items-center sm:justify-between sm:gap-6">
+              <div>
+                <h2 className="text-lg font-semibold text-gray-900 dark:text-white">
+                  Raport o kontrahencie w PDF, {cenaOferty(RAPORT)} netto
+                </h2>
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                  Podajesz NIP, a na maila przychodzi PDF z werdyktem z 17 źródeł:
+                  rejestrów, list sankcyjnych, wyroków i mediów. Bez abonamentu.
+                </p>
+              </div>
+              <a href={RAPORT.strona} className="btn-primary mt-4 shrink-0 sm:mt-0">
+                Zamów raport
+              </a>
             </div>
           </div>
         </section>
