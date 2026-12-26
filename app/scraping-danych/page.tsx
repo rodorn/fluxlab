@@ -109,9 +109,9 @@ export default function ScrapingDanychPage() {
                 zawsze
                 bezTelefonu
                 opisOpcjonalny
-                naglowek="Bezpłatna wycena, zbiór danych od 49 zł netto"
-                opisPlaceholder="Skąd i jakie dane?"
-                przycisk="Wyślij, odpiszemy z ceną"
+                naglowek="Najpierw darmowa próbka, cały zbiór od 49 zł netto"
+                opisPlaceholder="Link albo opis: skąd i jakie dane"
+                przycisk="Zamawiam darmową próbkę"
               />
             </div>
           </div>
@@ -173,7 +173,7 @@ export default function ScrapingDanychPage() {
             ))}
           </div>
           <p className="mt-5 max-w-2xl text-sm text-gray-500 dark:text-gray-400">
-            Na start darmowa próbka kilkunastu rekordów, żebyś ocenili jakość
+            Na start darmowa próbka kilkunastu rekordów, żebyś ocenił jakość
             przed zapłatą.
           </p>
         </section>
