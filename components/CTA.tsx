@@ -66,7 +66,6 @@ function CTAFormularz() {
           h1
           heading="Napisz, czego potrzebujesz"
           intro="Odpiszemy mailem z ceną i terminem, codziennie w godz. 11–24, bez rozmowy."
-          poWstepie={<OddzwonTelefon formId="kontakt" />}
           opis={{
             placeholder: "Jedno zdanie, np. „strona dla firmy budowlanej”",
             podpowiedzi: [
@@ -104,6 +103,9 @@ function CTAFormularz() {
             pawel@fluxlab.pl
           </a>
         </p>
+        <div className="mx-auto mt-6 max-w-xl">
+          <OddzwonTelefon formId="kontakt" />
+        </div>
       </div>
     </section>
   );
