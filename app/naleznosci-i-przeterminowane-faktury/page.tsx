@@ -28,6 +28,12 @@ export default function Page() {
       podNaglowkiem={<PrzykladNaleznosci />}
       powiazane={[
         {
+          przed: "Chcesz od razu gotowy tekst do klienta, który zalega? Włącz",
+          kotwica: "przypomnienia o płatnościach dla klientów",
+          href: "/przypomnienia-o-platnosciach",
+          po: ", 39 zł netto miesięcznie.",
+        },
+        {
           przed: "Zależy Ci na kontroli kosztów? Zobacz",
           kotwica: "kontrolę faktur kosztowych przed zapłatą",
           href: "/kontrola-faktur-kosztowych",

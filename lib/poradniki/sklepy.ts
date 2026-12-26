@@ -285,6 +285,7 @@ export const poradnikiSklepy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/scraping-danych", tytul: "Web scraping cen na zlecenie, od 49 zł" },
       {
         href: "/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem",
         tytul: "Allegro API: synchronizacja ofert ze sklepem",

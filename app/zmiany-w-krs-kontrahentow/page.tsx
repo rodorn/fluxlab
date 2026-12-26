@@ -27,6 +27,14 @@ export default function Page() {
       lead="Podajesz NIP albo numer KRS do 20 firm. Raz na dobę czytamy odpis aktualny z oficjalnego API Krajowego Rejestru Sądowego i piszemy tylko wtedy, gdy coś się zmieniło."
       ctaLabel="Włącz pilnowanie KRS"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
+      powiazane={[
+        {
+          przed: "Sprawdzasz firmę pierwszy raz, przed umową? Kup",
+          kotwica: "raport o kontrahencie w PDF",
+          href: "/raport-kontrahenta",
+          po: ", 19 zł netto.",
+        },
+      ]}
       checks={[
         {
           title: "Stan wyjściowy od razu",

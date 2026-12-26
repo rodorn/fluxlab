@@ -27,6 +27,14 @@ export default function Page() {
       lead="Wklejasz adresy do trzech stron produktów konkurencji. Raz na dobę odczytujemy z nich cenę i piszemy, gdy któraś się zmieni, z kwotą przed i po oraz zmianą w procentach."
       ctaLabel="Włącz pilnowanie cen"
       ctaNote="39 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
+      powiazane={[
+        {
+          przed: "Potrzebujesz jednorazowej listy cen albo innych danych ze stron? Zamów",
+          kotwica: "web scraping na zlecenie",
+          href: "/scraping-danych",
+          po: ", od 49 zł netto.",
+        },
+      ]}
       checks={[
         {
           title: "Pierwsze ceny od razu",

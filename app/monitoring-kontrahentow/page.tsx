@@ -27,6 +27,14 @@ export default function Page() {
       lead="Wpisujesz NIP-y firm, z którymi pracujesz. Codziennie porównujemy je z wykazem podatników VAT Ministerstwa Finansów i piszemy do Ciebie tylko wtedy, gdy u którejś zmieni się status VAT albo lista rachunków."
       ctaLabel="Włącz monitoring"
       ctaNote="29 zł netto miesięcznie, płatność kartą, rezygnacja w dowolnym dniu"
+      powiazane={[
+        {
+          przed: "Chcesz sprawdzić jedną firmę przed umową? Kup",
+          kotwica: "raport o kontrahencie w PDF",
+          href: "/raport-kontrahenta",
+          po: ", 19 zł netto.",
+        },
+      ]}
       checks={[
         {
           title: "Status VAT każdego kontrahenta",

@@ -32,6 +32,12 @@ export default function Page() {
       ctaNote="Potem 49 zł netto miesięcznie, rezygnacja w dowolnym dniu"
       powiazane={[
         {
+          przed: "Klient nie zapłacił w terminie? Pomogą",
+          kotwica: "przypomnienia o płatnościach faktur",
+          href: "/przypomnienia-o-platnosciach",
+          po: ".",
+        },
+        {
           przed: "Chcesz też dostawać faktury od dostawców? Zobacz",
           kotwica: "faktury kosztowe z KSeF na maila",
           href: "/faktury-kosztowe-z-ksef-na-mail",

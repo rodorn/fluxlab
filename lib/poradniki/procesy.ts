@@ -144,6 +144,7 @@ export const poradnikiProcesy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/przypomnienia-o-platnosciach", tytul: "Przypomnienia o płatnościach faktur, 39 zł/mies." },
       {
         href: "/strefa-wiedzy/co-to-jest-automatyzacja-procesow-biznesowych",
         tytul: "Co to jest automatyzacja procesów biznesowych",
@@ -549,6 +550,8 @@ export const poradnikiProcesy: Poradnik[] = [
       },
     ],
     powiazane: [
+      { href: "/faktury-z-excela-do-ksef", tytul: "Faktury z Excela do KSeF, 49 zł/mies." },
+      { href: "/przypomnienia-o-platnosciach", tytul: "Przypomnienia o płatnościach dla klientów, 39 zł/mies." },
       { href: "/strefa-wiedzy/ile-kosztuje-automatyzacja-procesu", tytul: "Ile kosztuje automatyzacja procesu" },
       { href: "/strefa-wiedzy/numeracja-faktur-ksef-2027", tytul: "Numeracja faktur w KSeF" },
       { href: "/strefa-wiedzy/blad-w-fakturze-ksef", tytul: "Błąd w fakturze w KSeF" },
