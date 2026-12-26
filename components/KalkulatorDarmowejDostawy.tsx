@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 const UTM = "utm_source=narzedzie&utm_campaign=prog-darmowej-dostawy";
 const PROBKI = 400;
@@ -520,13 +521,6 @@ export default function KalkulatorDarmowejDostawy() {
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Link
-              href={`/strony-www?${UTM}#cennik`}
-              onClick={() => zglosZdarzenie("klik_po_wyniku")}
-              className="btn-primary inline-block px-5 py-2.5 text-sm"
-            >
-              Zobacz sklep z progiem dostawy
-            </Link>
-            <Link
               href={`/audyt-marz?${UTM}`}
               onClick={() => zglosZdarzenie("klik_po_wyniku")}
               className="inline-block rounded-xl border border-white/30 px-4 py-2.5 text-sm font-medium text-white hover:border-white"
@@ -535,6 +529,19 @@ export default function KalkulatorDarmowejDostawy() {
             </Link>
           </div>
         </div>
+        <FormularzKrotki
+          formId="prog_dostawy"
+          zawsze
+          bezTelefonu
+          naglowek="Wycenimy Twój sklep, od 9 900 zł netto, 7 dni"
+          opisPlaceholder="Co sprzedajesz?"
+          przycisk="Wyślij, odpiszemy z ceną"
+          dolacz={() =>
+            ruszony.current && w
+              ? `Kalkulator progu dostawy: koszyk ${zl(d.koszyk)}, ${d.zamowien} zamówień miesięcznie, proponowany próg ${zl(w.propozycja.T)}.`
+              : ""
+          }
+        />
         <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
           Koszyki rozkładają się wokół średniej jak w typowym sklepie: dużo
           małych zamówień i coraz mniej dużych. Kwoty brutto. Klient, który
