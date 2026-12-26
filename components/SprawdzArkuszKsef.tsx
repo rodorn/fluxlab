@@ -8,7 +8,9 @@ import {
 } from "@/lib/arkusz-ksef";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 
+/** Przykład do pokazania na stronie. Do pobrania dajemy pusty arkusz, żeby przykładowe faktury nie trafiły do KSeF. */
 const WZOR = "/pobierz/szablon-faktur-ksef.csv";
+const SZABLON = "/pobierz/szablon-faktur-ksef.xlsx";
 
 const zl = (n: number) => {
   const [c, g] = n.toFixed(2).split(".");
@@ -112,7 +114,7 @@ export default function SprawdzArkuszKsef() {
           Pokaż na przykładzie
         </button>
         <a
-          href={WZOR}
+          href={SZABLON}
           download
           onClick={() => zglosZdarzenie("arkusz_ksef_wzor")}
           className="font-semibold text-accent underline underline-offset-2"

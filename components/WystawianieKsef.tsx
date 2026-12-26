@@ -234,8 +234,8 @@ export default function WystawianieKsef({
         />
         <span className={POMOC}>
           Wzór kolumn:{" "}
-          <a href="/pobierz/szablon-faktur-ksef.csv" className="underline">
-            szablon-faktur-ksef.csv
+          <a href="/pobierz/szablon-faktur-ksef.xlsx" download className="underline">
+            szablon-faktur-ksef.xlsx
           </a>
           . Jeden wiersz to jedna pozycja faktury, wiersze o tym samym numerze
           tworzą jedną fakturę.
