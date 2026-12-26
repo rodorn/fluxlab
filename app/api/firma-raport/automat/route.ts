@@ -1,4 +1,6 @@
 import { resolveTxt } from "node:dns/promises";
+import { domainToASCII, domainToUnicode } from "node:url";
+
 import { NextResponse } from "next/server";
 
 import { wyslij } from "@/lib/audyt-wyslij";
@@ -16,13 +18,14 @@ const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 function domena(raw: string) {
-  return raw
+  const d = raw
     .trim()
     .toLowerCase()
     .replace(/^https?:\/\//, "")
     .replace(/^www\./, "")
     .replace(/[/?#].*$/, "")
     .replace(/:\d+$/, "");
+  return domainToASCII(d) || d;
 }
 
 async function sprawdz(sciezka: string, dom: string) {
@@ -100,10 +103,11 @@ function zloz(dom: string, k: Kontrola[]) {
         `<section style="border-left:5px solid ${x.kol};padding:4px 0 4px 14px;margin:0 0 18px;break-inside:avoid"><div style="font-size:12px;font-weight:700;color:${x.kol};text-transform:uppercase;letter-spacing:.04em">${esc(x.et)}</div><h2 style="font-size:17px;margin:2px 0 4px">${esc(x.tytul)}: ${esc(x.naglowek)}</h2>${x.opis ? `<p style="margin:0;color:#333">${esc(x.opis)}</p>` : ""}</section>`,
     )
     .join("");
-  const zle = wiersze.filter((x) => x.et !== "W porządku").length;
-  const podsumowanie = zle
-    ? `Do uwagi: ${zle} z ${wiersze.length} kontroli.`
-    : `Bez uwag we wszystkich ${wiersze.length} kontrolach.`;
+  const zle = wiersze.filter((x) => x.et === "Do sprawdzenia" || x.et === "Do poprawy").length;
+  const bezOceny = wiersze.filter((x) => x.et === "Brak oceny").length;
+  const podsumowanie =
+    `Kontrole: ${wiersze.length}, do uwagi: ${zle}` +
+    (bezOceny ? `, bez oceny: ${bezOceny}.` : ".");
   const tekst = `Raport o firmie w internecie: ${dom} (${data})\n${podsumowanie}\n\n${wiersze.map((x) => `${x.et}. ${x.tytul}: ${x.naglowek}. ${x.opis}`).join("\n\n")}`;
   const cialo = `<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.5;color:#111"><h1 style="font-size:24px;margin:0">Raport o firmie w internecie</h1><p style="margin:4px 0 6px;color:#555">${esc(dom)} · ${data}</p><p style="margin:0 0 22px;font-weight:700">${esc(podsumowanie)}</p>${sekcje}<p style="margin-top:26px;font-size:12px;color:#666">To automatyczne sprawdzenie publicznie dostępnych informacji, wykonane ${data}. Fluxlab, fluxlab.pl</p></div>`;
   return { tekst, cialo, podsumowanie };
@@ -188,7 +192,7 @@ async function obsluz() {
           log(znacznik);
         };
 
-        if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(dom)) {
+        if (!/^[a-z0-9.-]+\.([a-z]{2,}|xn--[a-z0-9-]+)$/.test(dom)) {
           await zwrot(
             "Zwrot za raport o firmie: nie rozpoznaliśmy adresu strony",
             "Dzień dobry,\n\nw zamówieniu nie było poprawnego adresu strony, więc nie mogliśmy zrobić raportu. Zwróciliśmy całą kwotę. Możesz zamówić ponownie, wpisując sam adres, np. twojafirma.pl.\n\nFluxlab",
@@ -211,13 +215,14 @@ async function obsluz() {
         ) {
           await zwrot(
             "Zwrot za raport o firmie: strona nie odpowiedziała",
-            `Dzień dobry,\n\nadres ${dom} nie odpowiedział stroną, więc nie mogliśmy zrobić raportu. Zwróciliśmy całą kwotę. Po sprawdzeniu adresu możesz zamówić ponownie.\n\nFluxlab`,
+            `Dzień dobry,\n\nadres ${domainToUnicode(dom)} nie odpowiedział stroną, więc nie mogliśmy zrobić raportu. Zwróciliśmy całą kwotę. Po sprawdzeniu adresu możesz zamówić ponownie.\n\nFluxlab`,
             "zwrot: strona nie odpowiada",
           );
           continue;
         }
 
-        const r = zloz(dom, [
+        const nazwa = domainToUnicode(dom);
+        const r = zloz(nazwa, [
           { tytul: "Domena", w: dm },
           { tytul: "Certyfikat", w: ht },
           { tytul: "Widoczność w wyszukiwarce", w: wid },
@@ -225,14 +230,14 @@ async function obsluz() {
           { tytul: "Poczta", w: pocz },
         ]);
         const plik = await pdf(r.cialo);
-        const mail = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#111;max-width:600px"><p>Dzień dobry,</p><p>w załączniku raport o firmie w internecie dla <b>${esc(dom)}</b>. ${esc(r.podsumowanie)}</p><p>To automatyczne sprawdzenie publicznie dostępnych informacji.</p><p>Fluxlab</p></div>`;
+        const mail = `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#111;max-width:600px"><p>Dzień dobry,</p><p>w załączniku raport o firmie w internecie dla <b>${esc(nazwa)}</b>. ${esc(r.podsumowanie)}</p><p>To automatyczne sprawdzenie publicznie dostępnych informacji.</p><p>Fluxlab</p></div>`;
         const ok = await wyslij(
           email,
-          `Raport o firmie w internecie: ${dom}`,
+          `Raport o firmie w internecie: ${nazwa}`,
           mail,
-          `Raport o firmie w internecie dla ${dom} jest w załączniku. ${r.podsumowanie}`,
+          `Raport o firmie w internecie dla ${nazwa} jest w załączniku. ${r.podsumowanie}`,
           undefined,
-          [{ filename: `raport-${dom}.pdf`, content: plik }],
+          [{ filename: `raport-${nazwa}.pdf`, content: plik }],
         );
         if (!ok) throw new Error("mail nie wyszedł");
         await oznacz(new Date().toISOString());
