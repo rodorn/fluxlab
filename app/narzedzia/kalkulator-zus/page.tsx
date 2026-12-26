@@ -81,6 +81,12 @@ export default function KalkulatorZusPage() {
             </p>
           </div>
 
+          <p className="mt-10 max-w-3xl mx-auto text-sm text-gray-600 dark:text-gray-400">
+            Powiązane:{" "}
+            <Link href="/strefa-wiedzy/maly-zus-plus-kiedy-sie-oplaca" className="text-accent hover:underline">Mały ZUS Plus: kiedy się opłaca</Link>,{" "}
+            <Link href="/strefa-wiedzy/ryczalt-czy-liniowy" className="text-accent hover:underline">ryczałt czy liniowy</Link>.
+          </p>
+
           <div className="mt-14 max-w-3xl mx-auto">
             <h2 className="h2-sekcji">Częste pytania</h2>
             <dl className="mt-6 space-y-5">
