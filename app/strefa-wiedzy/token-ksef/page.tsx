@@ -10,12 +10,12 @@ import { zLinkami, type LinkWTekscie } from "@/lib/zLinkami";
 import { dataZmiany } from "@/lib/data-zmiany";
 
 const OPIS =
-  "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Od 1 stycznia nowe tokeny są ważne 90 dni albo do 365 dni. Rozporządzenie Dz.U. 2026 poz. 1771.";
+  "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Nowe tokeny od 1 stycznia są ważne 90 dni albo do 365 dni.";
 
 export const metadata: Metadata = {
   title: "Token KSeF: do kiedy jest ważny w 2027? | Fluxlab",
   description:
-    "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Od 1 stycznia nowe tokeny są ważne 90 dni albo do 365 dni. Rozporządzenie Dz.U. 2026 poz. 1771.",
+    "Token KSeF wygenerowany przed 2027 rokiem działa do 30 listopada 2027 r. Nowe tokeny od 1 stycznia są ważne 90 dni albo do 365 dni.",
   openGraph: {
     title: "Token KSeF: do kiedy jest ważny w 2027? | Fluxlab",
     description: OPIS,

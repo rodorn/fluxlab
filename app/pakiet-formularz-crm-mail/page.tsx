@@ -8,7 +8,7 @@ import PakietCrmFilm from "@/components/PakietCrmFilm";
 
 const TYTUL = "Formularz, CRM i mail w 5 dni, 1 200 zł netto | Fluxlab";
 const OPIS =
-  "Gotowy pakiet: formularz na Twojej stronie wpięty w CRM, mail potwierdzający dla klienta i powiadomienie dla Ciebie. Płacisz online kartą albo BLIK-iem, gotowe w 5 dni roboczych.";
+  "Formularz na Twojej stronie wpięty w CRM, mail do klienta i powiadomienie dla Ciebie. Płacisz online kartą albo BLIK-iem, gotowe w 5 dni roboczych.";
 
 export const metadata: Metadata = {
   title: TYTUL,

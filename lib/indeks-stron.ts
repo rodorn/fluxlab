@@ -1595,7 +1595,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/audyt-sklepu",
     "tytul": "Darmowy audyt sklepu internetowego, raport w 3 minuty",
-    "opis": "Wpisz adres sklepu: rozpoznamy platformę, zmierzymy stronę główną, kategorię i produkt na telefonie, sprawdzimy cache, obrazy, schema produktu, koszyk, regulamin i płatności. Za darmo, z ceną naprawy."
+    "opis": "Wpisz adres sklepu. Zmierzymy na telefonie stronę główną, kategorię i produkt, sprawdzimy koszyk, regulamin i płatności. Za darmo, z ceną naprawy."
   },
   {
     "url": "/regulamin-sklepu-z-ankiety",
@@ -2170,7 +2170,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/strefa-wiedzy/kalkulator-oze-formularz-wycena-czy-kalkulator",
     "tytul": "Kalkulator OZE na stronie: formularz, wycena czy kalkulator?",
-    "opis": "Jak zbierać zapytania do firmy OZE? Formularz z numerem, ręczna wycena w arkuszu i kalkulator z automatyczną odpowiedzią i portalem: plusy, minusy, czas pracy, wdrożenie i reguła wyboru."
+    "opis": "Jak zbierać zapytania do firmy OZE? Formularz, ręczna wycena czy kalkulator: plusy, minusy, czas pracy, wdrożenie i reguła wyboru."
   },
   {
     "url": "/strefa-wiedzy/klient-nie-odpowiada-na-oferte",
@@ -2180,7 +2180,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   {
     "url": "/strefa-wiedzy/obiekcje-klienta",
     "tytul": "Obiekcje klienta: jak na nie odpowiadać",
-    "opis": "Obiekcje klienta w sprzedaży B2B: trzy rodzaje, zasada „nie kontrargumentuj”, zdania, które zgadzają się z klientem, i sposób na odpowiedzi umieszczone na stronie, zanim klient zadzwoni."
+    "opis": "Obiekcje klienta w sprzedaży B2B: trzy rodzaje, zasada „nie kontrargumentuj”, gotowe zdania i odpowiedzi na stronie, zanim klient zadzwoni."
   },
   {
     "url": "/strefa-wiedzy/klient-mowi-za-drogo",

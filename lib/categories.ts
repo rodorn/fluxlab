@@ -567,7 +567,7 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/obiekcje-klienta",
         title: "Obiekcje klienta: jak na nie odpowiadać",
         description:
-          "Obiekcje klienta w sprzedaży B2B: trzy rodzaje, zasada „nie kontrargumentuj”, zdania, które zgadzają się z klientem, i sposób na odpowiedzi umieszczone na stronie, zanim klient zadzwoni.",
+          "Obiekcje klienta w sprzedaży B2B: trzy rodzaje, zasada „nie kontrargumentuj”, gotowe zdania i odpowiedzi na stronie, zanim klient zadzwoni.",
       },
       {
         href: "/strefa-wiedzy/klient-mowi-za-drogo",
@@ -593,7 +593,7 @@ export const categories: Category[] = [
     name: "Wideo",
     slug: "wideo",
     description:
-      "Filmy FluxLab w formie artykułów: KSeF 2027, e-Doręczenia, automatyzacja obsługi, statystyki ofert, CRM i lejek ważony dla pośrednika. Film i pełny tekst na jednej stronie.",
+      "Filmy FluxLab jako artykuły: KSeF 2027, e-Doręczenia, automatyzacja obsługi, CRM i lejek pośrednika. Film i pełny tekst na jednej stronie.",
     articles: [
       {
         href: "/strefa-wiedzy/wordpress-w-2027-koszt-strony-na-5-lat",
@@ -701,7 +701,7 @@ export const categories: Category[] = [
         href: "/strefa-wiedzy/kalkulator-oze-formularz-wycena-czy-kalkulator",
         title: "Kalkulator OZE: formularz, wycena, kalkulator",
         description:
-          "Jak zbierać zapytania do firmy OZE? Formularz z numerem, ręczna wycena w arkuszu i kalkulator z automatyczną odpowiedzią i portalem: plusy, minusy, czas pracy, wdrożenie i reguła wyboru.",
+          "Jak zbierać zapytania do firmy OZE? Formularz, ręczna wycena czy kalkulator: plusy, minusy, czas pracy, wdrożenie i reguła wyboru.",
       },
     ],
   },

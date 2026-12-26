@@ -8,12 +8,12 @@ import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 export const metadata: Metadata = {
   title: "Darmowy audyt sklepu internetowego, raport w 3 minuty | Fluxlab",
   description:
-    "Wpisz adres sklepu: rozpoznamy platformę, zmierzymy stronę główną, kategorię i produkt na telefonie, sprawdzimy cache, obrazy, schema produktu, koszyk, regulamin i płatności. Za darmo, z ceną naprawy.",
+    "Wpisz adres sklepu. Zmierzymy na telefonie stronę główną, kategorię i produkt, sprawdzimy koszyk, regulamin i płatności. Za darmo, z ceną naprawy.",
   alternates: { canonical: "/audyt-sklepu" },
   openGraph: {
     title: "Darmowy audyt sklepu internetowego | Fluxlab",
     description:
-      "Szybkość kategorii i produktu na telefonie, cache, obrazy, dane produktu dla Google, koszyk, regulamin i płatności. Lista poprawek z ceną naprawy, za darmo.",
+      "Wpisz adres sklepu. Zmierzymy na telefonie stronę główną, kategorię i produkt, sprawdzimy koszyk, regulamin i płatności. Za darmo, z ceną naprawy.",
     locale: "pl_PL",
     type: "website",
     images: [
