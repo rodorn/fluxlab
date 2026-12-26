@@ -130,7 +130,7 @@ export function PrzykladPrzypomnienia() {
       id="przyklad-maila"
       naglowek="Wzór przypomnienia o płatności faktury"
       temat={`Przypomnienia o płatnościach: 1 do wysłania, ${data}`}
-      podpis="Numer, kwotę i termin bierzemy z KSeF, niczego nie wpisujesz. Żadna faktura nie wymaga przypomnienia, nie ma maila."
+      podpis="W usłudze numer, kwotę i termin bierzemy z KSeF, niczego nie wpisujesz. Gdy żadna faktura nie wymaga przypomnienia, nie ma maila."
       przed={
         <div className="mt-6">
           <p className="text-sm text-gray-700 dark:text-gray-300">
