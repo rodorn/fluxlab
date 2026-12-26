@@ -148,6 +148,38 @@ export default function Ksef2027Page() {
                 Sprawdź numery KSeF z przelewów
               </Link>
             </p>
+            <p className="mt-2">
+              <Link
+                href="/strefa-wiedzy/ksef-2027-w-malej-firmie"
+                className="font-semibold text-accent hover:underline"
+              >
+                KSeF 2027 w małej firmie
+              </Link>
+            </p>
+            <p className="mt-2">
+              <Link
+                href="/strefa-wiedzy/faktura-wewnetrzna-ksef"
+                className="font-semibold text-accent hover:underline"
+              >
+                Faktura wewnętrzna w KSeF
+              </Link>
+            </p>
+            <p className="mt-2">
+              <Link
+                href="/strefa-wiedzy/oznaczenia-jpk-ksef"
+                className="font-semibold text-accent hover:underline"
+              >
+                Oznaczenia JPK w fakturze z KSeF
+              </Link>
+            </p>
+            <p className="mt-2">
+              <Link
+                href="/strefa-wiedzy/numeracja-faktur-ksef-2027"
+                className="font-semibold text-accent hover:underline"
+              >
+                Numeracja faktur w KSeF
+              </Link>
+            </p>
           </div>
 
           <div className="mt-14 max-w-4xl mx-auto">
