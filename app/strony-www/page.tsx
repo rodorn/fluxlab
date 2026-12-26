@@ -44,7 +44,7 @@ const pricing = [
   {
     title: "Strona w 2 dni",
     price: "1 050 zł",
-    description: "Do 5 podstron, formularz, kalendarz spotkań. Gotowa w 2 dni, płatność przez Useme albo fakturą z góry.",
+    description: "Do 5 podstron z tekstami, formularz, kalendarz spotkań. Gotowa w 2 dni, płatność przez Useme albo fakturą z góry.",
     accent: true,
   },
   {
@@ -88,7 +88,7 @@ const faq = [
   {
     question: "Co jest w cenie strony w 2 dni (1 050 zł)?",
     answer:
-      "Do 5 podstron, formularz kontaktowy, kalendarz spotkań i hosting w cenie wdrożenia. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Płatność przez Useme albo fakturą z góry.",
+      "Projekt i teksty do 5 podstron, formularz kontaktowy, kalendarz spotkań i hosting. Krótkie teksty o firmie i usługach piszemy po 15 minutach rozmowy albo na podstawie wizytówki Google. Artykuły na blog i tłumaczenia liczymy osobno. Domenę kupujesz na siebie (50-150 zł/rok), jej konfigurację robimy my. Płatność przez Useme albo fakturą z góry.",
   },
   {
     question: "Co dzieje się po odbiorze strony?",

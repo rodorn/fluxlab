@@ -73,7 +73,7 @@ export default function StronaMiasta({ slug }: { slug: string }) {
       ],
       [
         "Teksty piszemy my",
-        "Po 15 minutach rozmowy piszemy opis usług, nagłówki i dane kontaktowe. Formularz wysyła zapytania na maila.",
+        "Po 15 minutach rozmowy albo na podstawie wizytówki Google piszemy krótkie teksty o firmie i usługach. Formularz wysyła zapytania na maila.",
       ],
     ],
     faq: [

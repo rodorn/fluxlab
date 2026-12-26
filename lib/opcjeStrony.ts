@@ -16,6 +16,8 @@ export type Rodzaj = {
   cena: number;
   podstron: number;
   dni: number;
+  /** Ile podstron ma teksty w cenie (decyzja 26.12.2026); brak = teksty płatne od pierwszej. */
+  tekstyWCenie?: number;
   /** Co zwykle wchodzi w pakiet podstron. */
   przyklad: string;
 };
@@ -27,6 +29,7 @@ export const RODZAJE: Rodzaj[] = [
     opis: "Jedna podstrona, formularz podpięty do CRM, hosting w cenie wdrożenia.",
     cena: 490,
     podstron: 1,
+    tekstyWCenie: 1,
     dni: 2,
     przyklad: "jedna strona: oferta, argumenty, formularz kontaktowy",
   },
@@ -36,6 +39,7 @@ export const RODZAJE: Rodzaj[] = [
     opis: "Formularz i kalendarz spotkań.",
     cena: 1050,
     podstron: 5,
+    tekstyWCenie: 5,
     dni: 2,
     przyklad: "strona główna, oferta, o nas, realizacje, kontakt",
   },
@@ -156,6 +160,9 @@ export const TRESCI = [
   { id: "piszemy", nazwa: "Teksty piszemy od zera", zaPodstrone: 150 },
 ] as const;
 
+export const TEKSTY_ZAKRES =
+  "Krótkie teksty o firmie i usługach piszemy po 15 minutach rozmowy albo na podstawie wizytówki Google. Artykuły na blog i tłumaczenia liczymy osobno.";
+
 export const PRODUKTY = [
   { id: "do100", nazwa: "do 100", cena: 0 },
   { id: "do1000", nazwa: "do 1 000 (import z pliku)", cena: 1500 },
@@ -245,11 +252,13 @@ export function wycenStrone(k: KonfiguracjaStrony): WynikWyceny | null {
       opis: `tłumaczenie i kopia ${p} podstron, ${JEZYK_PROCENT * 100}% strony za język`,
       netto: j * sto(strona * JEZYK_PROCENT),
     });
-  if (tresci.zaPodstrone)
+  const tekstyWCenie = Math.min(p, rodzaj.tekstyWCenie ?? 0);
+  const tekstyPlatne = tresci.zaPodstrone ? p - tekstyWCenie : 0;
+  if (tekstyPlatne)
     pozycje.push({
       nazwa: tresci.nazwa,
-      opis: `${p} × ${tresci.zaPodstrone} zł`,
-      netto: p * tresci.zaPodstrone,
+      opis: `${tekstyPlatne} × ${tresci.zaPodstrone} zł${tekstyWCenie ? `, pierwsze ${tekstyWCenie} podstron w cenie` : ""}`,
+      netto: tekstyPlatne * tresci.zaPodstrone,
     });
   if (produkty?.cena)
     pozycje.push({
@@ -260,6 +269,10 @@ export function wycenStrone(k: KonfiguracjaStrony): WynikWyceny | null {
   const wCenie = Object.values(OPCJE_STRONY)
     .filter((o) => o.wCenie.includes(rodzaj.id))
     .map((o) => o.nazwa);
+  if (tresci.zaPodstrone && tekstyWCenie)
+    wCenie.push(
+      `Krótkie teksty o firmie i usługach${tekstyPlatne ? ` na ${tekstyWCenie} podstron` : ""}`,
+    );
   const abonamenty: PozycjaWyceny[] = opieka.cena
     ? [{ nazwa: "Opieka nad stroną", netto: opieka.cena }]
     : [];
@@ -274,7 +287,7 @@ export function wycenStrone(k: KonfiguracjaStrony): WynikWyceny | null {
     rodzaj.dni +
     5 * (
     Math.ceil(ponad / 10) +
-    (tresci.id === "piszemy" ? 1 : 0) +
+    (tresci.id === "piszemy" && tekstyPlatne ? 1 : 0) +
     (j ? 1 : 0) +
     (k.o.includes("projekt") ? 1 : 0) +
     (k.o.includes("chatbot") ? 1 : 0) +

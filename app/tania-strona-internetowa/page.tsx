@@ -53,7 +53,7 @@ const OFERTA: Oferta = {
     ],
     [
       "Teksty piszemy my",
-      "Po 15 minutach rozmowy piszemy opis usług, nagłówki i dane kontaktowe. Nie płacisz osobno copywriterowi.",
+      "Po 15 minutach rozmowy albo na podstawie wizytówki Google piszemy krótkie teksty o firmie i usługach. Nie płacisz osobno copywriterowi.",
     ],
     [
       "Formularz i kalendarz spotkań",

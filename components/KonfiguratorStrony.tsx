@@ -7,6 +7,7 @@ import {
   OPCJE_STRONY,
   RODZAJE,
   TRESCI,
+  TEKSTY_ZAKRES,
   PRODUKTY,
   OPIEKA,
   MAX_PODSTRON,
@@ -307,9 +308,18 @@ export default function KonfiguratorStrony() {
               opcje={TRESCI.map((t) => ({
                 id: t.id,
                 nazwa: t.nazwa,
-                notka: t.zaPodstrone ? `${t.zaPodstrone} zł za podstronę` : undefined,
+                notka: !t.zaPodstrone
+                  ? undefined
+                  : !rodzaj.tekstyWCenie
+                    ? `${t.zaPodstrone} zł za podstronę`
+                    : podstron <= rodzaj.tekstyWCenie
+                      ? "w cenie"
+                      : `${rodzaj.tekstyWCenie} podstron w cenie, kolejne po ${t.zaPodstrone} zł`,
               }))}
             />
+            <p className="mt-2 text-center text-xs text-gray-500 dark:text-gray-400">
+              {TEKSTY_ZAKRES}
+            </p>
           </div>
 
           <div>

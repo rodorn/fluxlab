@@ -50,7 +50,7 @@ const OFERTA: Oferta = {
     ],
     [
       "Teksty i zdjęcia",
-      "Po 15 minutach rozmowy piszemy opis usług i nagłówki. Zdjęcia dajesz swoje albo dobieramy z banku zdjęć.",
+      "Po 15 minutach rozmowy albo na podstawie wizytówki Google piszemy krótkie teksty o firmie i usługach. Zdjęcia dajesz swoje albo dobieramy z banku zdjęć.",
     ],
     [
       "Kontakt w zasięgu kciuka",
