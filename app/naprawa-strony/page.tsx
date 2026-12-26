@@ -134,7 +134,7 @@ export default async function Page({
                     href="/realizacje"
                     className="font-semibold text-accent underline underline-offset-2"
                   >
-                    Przykład: finreal.pl, audyt 45 → 97
+                    Nasza realizacja: nowa strona finreal.pl, audyt 45 → 97
                   </Link>
                 </p>
               )}
