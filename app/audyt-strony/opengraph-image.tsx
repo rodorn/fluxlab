@@ -7,5 +7,5 @@ export const size = ogRozmiar;
 export const contentType = "image/png";
 
 export default function OGImage() {
-  return ogObraz("Darmowy audyt strony, raport w minutę", "Audyt techniczny");
+  return ogObraz("Darmowy audyt strony, wynik w kilkanaście sekund", "Audyt techniczny");
 }

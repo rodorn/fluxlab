@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { porownajUstalenia } from "@/lib/audyt-kolejnosc";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { readUtm } from "@/lib/zrodlo";
@@ -24,7 +25,7 @@ export default function AudytCoDalej({
 }: {
   domena: string;
   punkty: number | null;
-  ustalenia: { waga: Waga; tytul: string; skutek: string }[];
+  ustalenia: { klucz?: string; obszar?: string; koszt?: number; waga: Waga; tytul: string; skutek: string }[];
   pakiet: number;
   dni: number;
   sklep: boolean;
@@ -34,9 +35,8 @@ export default function AudytCoDalej({
   const [wysylka, setWysylka] = useState(false);
   const zaczete = useRef(false);
 
-  const kolejnosc: Waga[] = ["krytyczne", "wazne", "drobne"];
   const top = [...ustalenia]
-    .sort((a, b) => kolejnosc.indexOf(a.waga) - kolejnosc.indexOf(b.waga))
+    .sort(porownajUstalenia)
     .slice(0, 3);
   const slaba = punkty !== null && punkty < 50;
   if (!top.length && pakiet <= 0) return null;

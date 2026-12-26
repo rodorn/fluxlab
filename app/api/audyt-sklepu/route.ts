@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { porownajUstalenia } from "@/lib/audyt-kolejnosc";
 import { limitAI } from "@/lib/limit-dobowy";
 
 import { czystaDomena, zmierz } from "@/lib/audyt-pomiar";
@@ -81,8 +82,7 @@ export async function POST(request: Request) {
       ? [...(sklepowe?.ustalenia ?? []).filter((x) => !(maWebp && x.klucz === "sklep_brak_webp")), ...szybkosc]
       : []),
   ];
-  const waga = { krytyczne: 0, wazne: 1, drobne: 2 } as const;
-  ustalenia.sort((a, b) => waga[a.waga] - waga[b.waga] || b.koszt - a.koszt);
+  ustalenia.sort(porownajUstalenia);
   const wycena = wycenNaprawe(ustalenia);
   const punkty = punktacja(ustalenia);
   const dostepy = potrzebneDostepy(ustalenia);

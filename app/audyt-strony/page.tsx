@@ -5,7 +5,7 @@ import ProductLanding from "@/components/ProductLanding";
 import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 
 export const metadata: Metadata = {
-  title: "Darmowy audyt techniczny strony, raport w minutę | Fluxlab",
+  title: "Darmowy audyt techniczny strony, wynik w kilkanaście sekund | Fluxlab",
   description:
     "Wpisz adres, a zmierzymy szybkość, certyfikat, widoczność w wyszukiwarce, dostęp dla asystentów AI i zabezpieczenia poczty. Bez rejestracji i bez e-maila.",
   alternates: { canonical: "/audyt-strony" },
@@ -36,7 +36,7 @@ export default function Page() {
       cena=""
       eyebrow="Darmowy audyt techniczny"
       h1="Zobacz, co jest nie tak z Twoją stroną, zanim komukolwiek zapłacisz"
-      lead="Wpisz adres, a w minutę dostaniesz listę poprawek z ceną naprawy. Raport 0 zł, naprawa od 150 zł."
+      lead="Wpisz adres, a w kilkanaście sekund dostaniesz listę poprawek z ceną naprawy. Raport 0 zł, naprawa od 150 zł."
       bezPrzyciskowHero
       bezKrotkiego
       ctaLabel="Zrób darmowy audyt"

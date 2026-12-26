@@ -1594,7 +1594,7 @@ export const INDEKS_STRON: WpisIndeksu[] = [
   },
   {
     "url": "/audyt-strony",
-    "tytul": "Darmowy audyt techniczny strony, raport w minutę",
+    "tytul": "Darmowy audyt techniczny strony, wynik w kilkanaście sekund",
     "opis": "Wpisz adres, a zmierzymy szybkość, certyfikat, widoczność w wyszukiwarce, dostęp dla asystentów AI i zabezpieczenia poczty. Bez rejestracji i bez e-maila."
   },
   {

@@ -9,6 +9,7 @@
  */
 
 import { odmien, orzeczenieMnogie } from "./odmiana";
+import { porownajUstalenia } from "./audyt-kolejnosc";
 import type { Pomiar } from "./audyt-pomiar";
 import { KATALOG, type Znalezisko } from "./audyt-kontrole";
 import { zyskZaNaprawe } from "./audyt-zysk";
@@ -926,7 +927,6 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
     });
   }
 
-  const kolejnosc: Record<Waga, number> = { krytyczne: 0, wazne: 1, drobne: 2 };
   for (const x of u) {
     x.zysk ??= zyskZaNaprawe(x.klucz, x.obszar);
     if (!x.skalowane) {
@@ -934,9 +934,7 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
       x.skalowane = true;
     }
   }
-  return u.sort(
-    (a, b) => kolejnosc[a.waga] - kolejnosc[b.waga] || b.koszt - a.koszt,
-  );
+  return u.sort(porownajUstalenia);
 }
 
 export type Wycena = {
