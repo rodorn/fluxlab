@@ -6,7 +6,6 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import FormularzKrotki from "@/components/FormularzKrotki";
 import LandingForm from "@/components/LandingForm";
 import RelatedProducts from "@/components/RelatedProducts";
-import NazwaNarzedzia from "@/components/NazwaNarzedzia";
 
 export const metadata: Metadata = {
   title: "Sprawdź auto z Otomoto/OLX przed kupnem od 5 zł | Fluxlab",
@@ -102,8 +101,7 @@ export default function SprawdzAutoPage() {
         {/* Hero */}
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl text-center">
-            <p className="section-label mb-3">Narzędzie</p>
-            <NazwaNarzedzia href="/sprawdz-auto" dane />
+            <p className="section-label mb-3">Usługa</p>
             <h1 className="h1-strony text-gray-900 dark:text-white">
               Nie przepłać za używane auto
             </h1>
