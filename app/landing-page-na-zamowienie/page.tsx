@@ -121,7 +121,12 @@ export default function LandingNaZamowieniePage() {
             </div>
           </div>
 
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
+          <h2 className="h2-sekcji mt-12">Ile kosztuje landing page</h2>
+          <p className="mt-2 max-w-2xl text-gray-600 dark:text-gray-300">
+            Od 490 zł netto, płatne raz. Cenę i termin dostajesz na piśmie przed
+            startem, bez stawki za godzinę.
+          </p>
+          <div className="mt-6 grid gap-5 md:grid-cols-3">
             <div className="rounded-2xl border border-accent/50 bg-accent/5 p-6 dark:bg-accent/10">
               <p className="text-sm font-semibold text-gray-900 dark:text-white">
                 Landing page
