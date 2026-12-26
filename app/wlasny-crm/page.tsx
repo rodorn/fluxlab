@@ -8,12 +8,12 @@ import PodgladCrm from "@/components/PodgladCrm";
 export const metadata: Metadata = {
   title: "Gotowy CRM dla firmy: 499 zł/mies. za 3 osoby | Fluxlab",
   description:
-    "Własny CRM: lead z formularza, telefonu i poczty sam trafia do handlowca. Wdrożenie 1 zł, abonament od 499 zł miesięcznie za 3 osoby.",
+    "Własny CRM: lead z formularza i poczty sam trafia do handlowca. Wdrożenie 1 zł, abonament od 499 zł miesięcznie za 3 osoby.",
   alternates: { canonical: "/wlasny-crm" },
   openGraph: {
     title: "Gotowy CRM dla firmy: 499 zł/mies. za 3 osoby | Fluxlab",
     description:
-      "Lead z każdego źródła trafia sam do opiekuna z zadaniem na 15 minut. Pierwsza wersja w 3 tygodnie, pełne wdrożenie 4⁠–⁠8 tygodni, dane zawsze Twoje.",
+      "Własny CRM: lead z formularza i poczty sam trafia do handlowca. Wdrożenie 1 zł, abonament od 499 zł miesięcznie za 3 osoby.",
     locale: "pl_PL",
     type: "website",
     images: [
