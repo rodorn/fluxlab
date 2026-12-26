@@ -18,6 +18,8 @@ export type SzczegolyFaktury = {
   ulica: string;
   miasto: string;
   podstawa: string;
+  /** Faktura do paragonu, w XML oznaczenie FP. */
+  fp: boolean;
   pozycje: {
     opis: string;
     ilosc: number;
@@ -50,6 +52,7 @@ const KOLUMNY = {
   vat: ["vat", "stawkavat"],
   termin: ["terminplatnosci", "termin"],
   zwolnienie: ["podstawazwolnienia", "zwolnienie"],
+  fp: ["doparagonufp", "doparagonu", "fp"],
 } as const;
 type Pole = keyof typeof KOLUMNY;
 
@@ -96,6 +99,16 @@ function vat(v: Komorka): string {
   if (!["23", "8", "5", "0", "zw", "np i", "np ii", "oo"].includes(s))
     throw new Error(`stawka VAT „${v}” (dozwolone: 23, 8, 5, 0, zw, np, oo)`);
   return s;
+}
+
+/** Wystarczy „tak” w jednym wierszu faktury. */
+function doParagonu(v: Komorka): boolean {
+  const t = String(v ?? "")
+    .trim()
+    .toLowerCase();
+  if (["tak", "t", "1", "x", "fp"].includes(t)) return true;
+  if (["", "nie", "n", "0"].includes(t)) return false;
+  throw new Error(`pole FP „${v}” (wpisz tak albo zostaw puste)`);
 }
 
 /** CSV z cudzysłowami; separator jak w automacie: średnik, gdy jest go co najmniej tyle co przecinków. */
@@ -338,6 +351,7 @@ export function sprawdzArkusz(
         );
       const termin = pusta(pole("termin")) ? "" : data(pole("termin"));
       const podstawa = tekst("zwolnienie");
+      const fp = doParagonu(pole("fp"));
       const wspolny = JSON.stringify([wyst, termin, nabywca, nip, podstawa]);
       const g = grupy.get(numer) ?? {
         naglowek: wspolny,
@@ -356,6 +370,7 @@ export function sprawdzArkusz(
             ulica: tekst("ulica"),
             miasto: tekst("miasto"),
             podstawa,
+            fp: false,
             pozycje: [],
           },
         },
@@ -366,6 +381,7 @@ export function sprawdzArkusz(
         );
       const netto = ilosc * cena;
       g.f.pozycji++;
+      g.f.szczegoly.fp ||= fp;
       g.f.szczegoly.pozycje.push({
         opis: tekst("opis"),
         ilosc,

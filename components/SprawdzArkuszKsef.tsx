@@ -160,6 +160,7 @@ export default function SprawdzArkuszKsef() {
                         </span>
                         <span className="block truncate text-gray-600 dark:text-gray-400">
                           {f.nabywca}, pozycji: {f.pozycji}
+                          {f.szczegoly.fp && ", do paragonu (FP)"}
                         </span>
                       </span>
                       <span className="shrink-0 whitespace-nowrap font-semibold tabular-nums text-gray-900 dark:text-white">
@@ -204,7 +205,7 @@ export default function SprawdzArkuszKsef() {
                 <p className="mt-3 text-sm text-gray-700 dark:text-gray-300">
                   Przy takim pliku automat nie wystawi żadnej faktury. Popraw
                   wiersze i wybierz plik jeszcze raz. Kolumny są we{" "}
-                  <a href={WZOR} download className="text-accent underline">
+                  <a href={SZABLON} download className="text-accent underline">
                     wzorze arkusza
                   </a>
                   .

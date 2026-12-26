@@ -103,7 +103,7 @@ export function xmlFaktury(
     `<Adnotacje>${t("P_16", "2")}${t("P_17", "2")}${t("P_18", "2")}${t("P_18A", "2")}` +
     `<Zwolnienie>${zw ? t("P_19", "1") + t("P_19A", d.podstawa) : t("P_19N", "1")}</Zwolnienie>` +
     `<NoweSrodkiTransportu>${t("P_22N", "1")}</NoweSrodkiTransportu>${t("P_23", "2")}<PMarzy>${t("P_PMarzyN", "1")}</PMarzy></Adnotacje>` +
-    `${t("RodzajFaktury", "VAT")}${wiersze.join("")}<Platnosc>` +
+    `${t("RodzajFaktury", "VAT")}${d.fp ? t("FP", "1") : ""}${wiersze.join("")}<Platnosc>` +
     `${d.termin ? `<TerminPlatnosci>${t("Termin", d.termin)}</TerminPlatnosci>` : ""}${t("FormaPlatnosci", "6")}` +
     `${s.konto ? `<RachunekBankowy>${t("NrRB", s.konto)}</RachunekBankowy>` : ""}</Platnosc></Fa></Faktura>`
   );
