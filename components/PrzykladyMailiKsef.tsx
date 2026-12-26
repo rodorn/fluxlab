@@ -341,7 +341,7 @@ const KONTROLA = [
     numer: "FV/118/01/2027",
     firma: "Hurtownia Przykładowa Sp. z o.o., NIP 2222222222",
     brutto: 18450,
-    wynik: "NIE ZAPŁACAJ",
+    wynik: "NIE PŁAĆ",
     opis: "rachunku nie ma na białej liście tego sprzedawcy",
     zly: true,
   },

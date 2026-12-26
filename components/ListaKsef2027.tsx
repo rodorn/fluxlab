@@ -268,7 +268,7 @@ export default function ListaKsef2027({
           ) : (
             <>
               <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-                Zostało do zrobienia przed 1 stycznia 2027:
+                Zostało do zrobienia:
               </p>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-700 dark:text-gray-300">
                 {otwarte.map((p) => (
@@ -319,7 +319,7 @@ export default function ListaKsef2027({
                 formId="lista_ksef_2027"
                 zawsze
                 bezTelefonu
-                naglowek="Wyślij wynik, podpowiemy, co zrobić przed 1 stycznia"
+                naglowek="Wyślij wynik, podpowiemy, od czego zacząć"
                 opisPlaceholder="W czym dziś wystawiasz faktury?"
                 przycisk="Wyślij wynik, odpowiedź za 0 zł"
                 dolacz={() =>
