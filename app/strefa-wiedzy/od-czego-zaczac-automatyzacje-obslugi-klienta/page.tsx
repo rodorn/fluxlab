@@ -38,7 +38,7 @@ const faq: { q: string; a: string; linki?: LinkWTekscie[] }[] = [
   {
     q: "Czy na start potrzebny jest chatbot?",
     a: "Nie. Zwykle wystarczy automatyczna odpowiedź na jedno powtarzalne pytanie i szablon odpowiedzi dla reszty. Chatbot ma sens, gdy pytań jest dużo i powtarzają się w ten sam sposób.",
-    linki: [{ fraza: "Chatbot", href: "/generator-promptu-chatbota" }],
+    linki: [{ fraza: "Chatbot", href: "/narzedzia/generator-promptu-chatbota" }],
   },
   {
     q: "Ile to kosztuje?",
