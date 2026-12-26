@@ -8,8 +8,6 @@ import TrackedCTA from "@/components/TrackedCTA";
 import LandingForm from "@/components/LandingForm";
 import Tabs from "@/components/Tabs";
 import Link from "next/link";
-import ProductCard from "@/components/ProductCard";
-import { PRODUCTS } from "@/lib/products";
 import DrogaLeada from "@/components/DrogaLeada";
 import FormularzKrotki from "@/components/FormularzKrotki";
 
@@ -88,10 +86,37 @@ const faq = [
   },
 ];
 
-const POWIAZANE_Z_CRM = [
-  "/pakiet-formularz-crm-mail",
-  "/integracja-crm-z-erp",
-  "/automatyzacja-raportowania",
+const DO_AUTOMATYZACJI = [
+  {
+    co: "Zapytanie ze strony zapisuje się w CRM",
+    zamiast: "Zamiast przepisywać kontakt z maila.",
+    cena: "299 zł",
+    href: "/integracje-api",
+  },
+  {
+    co: "Klient od razu dostaje odpowiedź, a handlowiec zadanie",
+    zamiast: "Formularz, CRM i mail w jednym, gotowe w 5 dni.",
+    cena: "1 200 zł",
+    href: "/pakiet-formularz-crm-mail",
+  },
+  {
+    co: "Przypomnienia po wysłanej ofercie",
+    zamiast: "Po 2, 5 i 10 dniach, do chwili, gdy klient odpowie.",
+    cena: "od 1 800 zł",
+    href: "/automatyzacja-follow-up",
+  },
+  {
+    co: "Raport sprzedaży składa się sam",
+    zamiast: "Zamiast eksportu z CRM do Excela.",
+    cena: "790 do 1 500 zł",
+    href: "/automatyzacja-raportowania",
+  },
+  {
+    co: "Wygrana sprzedaż przechodzi do ERP",
+    zamiast: "Zamiast wpisywać klienta i zamówienie drugi raz.",
+    cena: "1 900 lub 3 500 zł",
+    href: "/integracja-crm-z-erp",
+  },
 ];
 
 export default function AutomatyzacjaLeadowCRM() {
@@ -145,7 +170,7 @@ export default function AutomatyzacjaLeadowCRM() {
             <div className="max-w-3xl mx-auto text-center">
               <span className="section-label">Usługa</span>
               <h1 className="h1-strony mt-4">
-                Automatyzacja leadów i CRM z AI
+                Automatyzacja CRM i leadów z AI
               </h1>
               <p className="mt-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
                 <Link
@@ -198,13 +223,36 @@ export default function AutomatyzacjaLeadowCRM() {
         </section>
 
         <section className="container-wide pb-16">
-          <h2 className="h2-sekcji text-center">Zobacz, jak to wdrażamy</h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {PRODUCTS.filter((p) => POWIAZANE_Z_CRM.includes(p.href)).map(
-              (p) => (
-                <ProductCard key={p.name} p={p} />
-              ),
-            )}
+          <div className="max-w-3xl mx-auto">
+            <h2 className="h2-sekcji text-center">
+              Co można zautomatyzować w CRM i za ile
+            </h2>
+            <ul className="mt-6 divide-y divide-gray-100 dark:divide-gray-700 rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60">
+              {DO_AUTOMATYZACJI.map((w) => (
+                <li
+                  key={w.href}
+                  className="flex flex-col gap-1 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
+                >
+                  <div>
+                    <Link
+                      href={w.href}
+                      className="font-semibold text-gray-900 dark:text-white underline decoration-accent/40 underline-offset-4 hover:text-accent"
+                    >
+                      {w.co}
+                    </Link>
+                    <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                      {w.zamiast}
+                    </p>
+                  </div>
+                  <span className="flex-shrink-0 font-bold text-accent">
+                    {w.cena}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-center text-sm text-gray-500 dark:text-gray-400">
+              Ceny netto za wdrożenie, w CRM-ie, którego już używasz.
+            </p>
           </div>
         </section>
 

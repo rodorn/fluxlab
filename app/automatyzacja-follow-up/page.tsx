@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 
 const problemPoints = [
   "Handlowiec sam pamięta, do kogo i kiedy się odezwać.",
-  "Połowa leadów nie dostaje drugiego kontaktu w ogóle.",
+  "Po wysłaniu oferty nikt nie dzwoni drugi raz.",
   "W pipeline siedzą deale bez aktywności od miesięcy.",
   "Po urlopie handlowca część leadów przepada.",
 ];
@@ -63,6 +63,27 @@ const workflowSteps = [
     n: "5",
     title: "Raport tygodniowy",
     desc: "Manager widzi liczbę follow-upów, odpowiedzi i miejsca, gdzie sekwencja się zacina.",
+  },
+];
+
+const szablony = [
+  {
+    kiedy: "Po 2 dniach",
+    temat: "Oferta na regały: czy wszystko jasne?",
+    tresc:
+      "Dzień dobry, we wtorek wysłałem ofertę na 12 regałów. Czy zakres się zgadza? Jeśli coś zmienić, poprawię ją jeszcze dziś.",
+  },
+  {
+    kiedy: "Po 5 dniach",
+    temat: "Montaż regałów: wolny termin",
+    tresc:
+      "Dzień dobry, pytał Pan o montaż przed końcem miesiąca. Mamy jeszcze wolny termin 24 dnia. Czy mam go zarezerwować?",
+  },
+  {
+    kiedy: "Po 10 dniach",
+    temat: "Czy zamknąć ofertę na regały?",
+    tresc:
+      "Dzień dobry, nie chcę zawracać głowy. Proszę o jedno słowo: aktualne, później albo nie. Przy „później” odezwę się we wskazanym terminie.",
   },
 ];
 
@@ -157,7 +178,7 @@ export default function AutomatyzacjaFollowUp() {
             <div className="max-w-3xl mx-auto text-center">
               <span className="section-label">Usługa</span>
               <h1 className="h1-strony mt-4 mb-6">
-                Automatyczne follow-upy w CRM bez utraty kontroli nad sprzedażą
+                Automatyzacja follow-upów w CRM: oferta nie zostaje bez odpowiedzi
               </h1>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
                 Ustawiamy sekwencje przypomnień i eskalacje, które pilnują
@@ -207,18 +228,6 @@ export default function AutomatyzacjaFollowUp() {
           </section>
 
           <section className="max-w-3xl mx-auto">
-            <h2 className="h2-sekcji mb-4">
-              Ile kosztuje zaniedbany follow-up
-            </h2>
-            <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              Przykład: 4 handlowców, po 30 deali za 15 000 zł. Spadek konwersji
-              z 22% do 9% przez brak drugiego kontaktu to 234 000 zł niepodjętej
-              sprzedaży kwartalnie. Wdrożenie dla takiego zespołu zwraca się
-              przy odzyskaniu jednej transakcji.
-            </p>
-          </section>
-
-          <section className="max-w-3xl mx-auto">
             <h2 className="h2-sekcji mb-6">
               Jak działa sekwencja po wysłanej ofercie
             </h2>
@@ -242,6 +251,30 @@ export default function AutomatyzacjaFollowUp() {
                 </li>
               ))}
             </ol>
+          </section>
+
+          <section className="max-w-3xl mx-auto">
+            <h2 className="h2-sekcji mb-4">Co dostaje klient po ofercie</h2>
+            <p className="text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
+              Przykładowe szablony. Handlowiec widzi gotową treść w zadaniu,
+              może ją zmienić przed wysłaniem.
+            </p>
+            <div className="space-y-3">
+              {szablony.map((w) => (
+                <div
+                  key={w.kiedy}
+                  className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-5"
+                >
+                  <p className="text-sm font-semibold text-accent">{w.kiedy}</p>
+                  <p className="mt-2 font-semibold text-gray-900 dark:text-white">
+                    {w.temat}
+                  </p>
+                  <p className="mt-1 text-gray-600 dark:text-gray-400 leading-relaxed">
+                    {w.tresc}
+                  </p>
+                </div>
+              ))}
+            </div>
           </section>
 
           <section className="max-w-4xl mx-auto">
@@ -284,7 +317,7 @@ export default function AutomatyzacjaFollowUp() {
                 Zobacz pełną ofertę
               </TrackedCTA>
               <TrackedCTA
-                href="/kontakt"
+                href="#krotki-follow_up"
                 location="article_automatyzacja-follow-up_pricing"
                 label="Bezpłatna diagnoza"
                 eventName="cta_click_article_audit"

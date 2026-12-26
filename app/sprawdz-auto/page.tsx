@@ -103,7 +103,7 @@ export default function SprawdzAutoPage() {
           <div className="container-wide max-w-3xl text-center">
             <p className="section-label mb-3">Usługa</p>
             <h1 className="h1-strony text-gray-900 dark:text-white">
-              Nie przepłać za używane auto
+              Sprawdź auto z Otomoto lub OLX, zanim przepłacisz
             </h1>
             <p className="mt-6 text-lg text-gray-600 dark:text-gray-300">
               Wklejasz link z Otomoto lub OLX. Sprawdzamy cenę i dane oferty,
