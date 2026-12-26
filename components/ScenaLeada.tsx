@@ -653,7 +653,7 @@ export default function ScenaLeada() {
               <div className="scena-wjazd flex min-h-0 flex-col rounded-2xl bg-white/90 p-3 shadow-lg ring-1 ring-gray-900/5 backdrop-blur dark:bg-white/10 dark:ring-white/10">
                 <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-accent">
                   <span className="h-1.5 w-1.5 rounded-full bg-accent-solid" />
-                  CRM · zadzwoń w 15 min
+                  CRM · nowy lead
                 </p>
                 <p className="mt-1 text-sm font-semibold text-gray-900 dark:text-white">
                   {karta.temat}
