@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import LandingForm from "@/components/LandingForm";
 import KreatorStrony from "@/components/KreatorStrony";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 type Karta = { t: string; liczba: string; o: string; href?: string };
 
@@ -36,8 +37,10 @@ const POLE =
 export default function StronaOferty({
   o,
   children,
+  formularzGora = true,
 }: {
   o: Oferta;
+  formularzGora?: boolean;
   children?: React.ReactNode;
 }) {
   const [pierwsza, druga] = o.karty;
@@ -62,14 +65,35 @@ export default function StronaOferty({
             <p className="mt-5 text-lg text-gray-600 dark:text-gray-300">
               {o.wstep}
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href="#kontakt" className="btn-primary text-center">
-                Zapytaj o termin
-              </a>
-              <a href="#kreator" className="btn-secondary text-center">
-                Zobacz podgląd swojej strony
-              </a>
-            </div>
+            {formularzGora ? (
+              <div className="max-w-xl">
+                <FormularzKrotki
+                  formId={`${o.form.id}_gora`}
+                  zawsze
+                  bezTelefonu
+                  naglowek={`${o.cena === "490" ? "Od 490 zł" : "Od 1 050 zł"} netto, gotowa w 2 dni robocze`}
+                  opisPlaceholder="Czym zajmuje się firma?"
+                  przycisk="Wyślij, odpiszemy z ceną i terminem"
+                />
+                <p className="mt-3 text-center text-sm">
+                  <a
+                    href="#kreator"
+                    className="text-accent underline underline-offset-2"
+                  >
+                    Najpierw zobacz podgląd swojej strony
+                  </a>
+                </p>
+              </div>
+            ) : (
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href="#kontakt" className="btn-primary text-center">
+                  Zapytaj o termin
+                </a>
+                <a href="#kreator" className="btn-secondary text-center">
+                  Zobacz podgląd swojej strony
+                </a>
+              </div>
+            )}
           </div>
 
           <div className="mt-12 grid gap-5 md:grid-cols-3">

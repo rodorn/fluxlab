@@ -89,7 +89,7 @@ const OFERTA: Oferta = {
 
 export default function StronaDlaJdgPage() {
   return (
-    <StronaOferty o={OFERTA}>
+    <StronaOferty o={OFERTA} formularzGora={false}>
       <StronaJdg />
     </StronaOferty>
   );

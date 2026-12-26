@@ -127,6 +127,13 @@ export default function KosztTaniejStrony() {
                 Przy {zl(klient)} zarobku na kliencie. Każdy następny to już
                 czysty zysk.
               </p>
+              <a
+                href="#kontakt"
+                data-cta="tania_kalkulator_zamow"
+                className="btn-primary mt-4 w-full text-center"
+              >
+                Zapytaj o stronę za 1 050 zł
+              </a>
             </div>
           </div>
 

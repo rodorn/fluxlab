@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
 import Scenariusze, { type Scenariusz } from "@/components/Scenariusze";
-import TrackedCTA from "@/components/TrackedCTA";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 /* ──────────────── types & defaults ──────────────── */
 
@@ -715,24 +715,23 @@ export default function KalkulatorDecyzji() {
       </div>
 
       {/* ── CTA, primary ── */}
-      <div className="cta-koncowe">
-        <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-3">
-          Chcesz konkretnie sprawdzić, ile zaoszczędzisz?
-        </h3>
-        <p className="text-sm text-gray-600 dark:text-gray-400 mb-6 max-w-xl mx-auto">
-          W diagnozie 30-minutowej liczymy pełny koszt obecnego procesu, koszt
-          wdrożenia automatyzacji i punkt zwrotu, pod Twoje konkretne narzędzia
-          i wolumen.
-        </p>
-        <TrackedCTA
-          href="/kontakt"
-          location="calc_choice_result"
-          eventName="cta_click_calc_choice"
-          className="btn-primary"
-        >
-          Sprawdź, ile zaoszczędzisz konkretnie
-        </TrackedCTA>
-      </div>
+      <FormularzKrotki
+        formId="automat_czy_etat"
+        zawsze
+        bezTelefonu
+        naglowek={
+          result.recommendation.kind === "manual"
+            ? "Masz inny proces? Sprawdzimy, czy warto"
+            : "Podamy cenę automatu dla tego procesu"
+        }
+        opisPlaceholder="Co dokładnie robicie ręcznie?"
+        przycisk="Wyślij, odpiszemy z ceną"
+        dolacz={() =>
+          userTouchedRef.current
+            ? `Kalkulator automat czy etat${wybrany ? ` (${wybrany})` : ""}: ${data.czasH} h miesięcznie po ${data.kosztH} zł, ${FREQUENCY_LABELS[data.frequency]}, ${TEAM_LABELS[data.team]}, proces ${data.repetitive ? "powtarzalny" : "niestabilny"}. Ręcznie ${fmtPLN(result.monthlyManual)} zł miesięcznie.`
+            : ""
+        }
+      />
 
       {/* ── CTA, secondary ── */}
       <div className="text-center">

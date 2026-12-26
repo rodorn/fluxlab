@@ -13,6 +13,8 @@
 import { useRef, useState } from "react";
 import { event as gaEvent } from "@/lib/gtag";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
+import { zl } from "@/lib/wycena";
+import FormularzKrotki from "@/components/FormularzKrotki";
 
 const TYGODNIE = 4.33;
 
@@ -43,7 +45,6 @@ const UKLADY = [
   },
 ];
 
-const zl = (n: number) => `${Math.round(n).toLocaleString("pl-PL")} zł`;
 const h = (n: number) => `${Math.round(n).toLocaleString("pl-PL")} h`;
 
 export default function CzasRaportowAgencji() {
@@ -138,7 +139,7 @@ export default function CzasRaportowAgencji() {
                   Koszt czasu
                 </p>
                 <p className="mt-1 text-2xl font-bold tabular-nums text-accent">
-                  {zl(koszt)}
+                  {zl(Math.round(koszt))}
                 </p>
                 <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
                   miesięcznie, przy {u.stawka} zł za godzinę
@@ -156,6 +157,22 @@ export default function CzasRaportowAgencji() {
               dopisuje komentarz, więc nie cały ten czas znika. Rachunek
               pokazuje skalę, od której warto zacząć rozmowę.
             </p>
+            <p className="mt-4 text-sm font-medium text-gray-900 dark:text-white">
+              Automatyczny raport z jednego źródła kosztuje 790 do 1 500 zł
+              netto jednorazowo, każde kolejne źródło 390 do 700 zł. Jeden
+              szablon obsługuje wszystkich klientów.
+            </p>
+            <FormularzKrotki
+              formId="agencje_raporty"
+              zawsze
+              bezTelefonu
+              naglowek="Podamy cenę raportu dla Twojej agencji"
+              opisPlaceholder="Z jakich źródeł? Np. Google Ads, Meta Ads, GA4"
+              przycisk="Wyślij, odpiszemy z ceną"
+              dolacz={() =>
+                `Kalkulator raportów: ${u.etykieta}, ${u.opis}. Wyszło ${h(godzin)} i ${zl(Math.round(koszt))} miesięcznie.`
+              }
+            />
           </div>
         )}
       </div>

@@ -91,7 +91,7 @@ const OFERTA: Oferta = {
 
 export default function CzyDomenaJestWolnaPage() {
   return (
-    <StronaOferty o={OFERTA}>
+    <StronaOferty o={OFERTA} formularzGora={false}>
       <CzyDomenaWolna />
     </StronaOferty>
   );
