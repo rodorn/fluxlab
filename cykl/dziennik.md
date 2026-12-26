@@ -16182,3 +16182,60 @@ Po raporcie: Bing 00:10 trafił na limit 0, ponowienie 9 adresów: timer fluxlab
 **Trzy najważniejsze zadania dziś:** Z3/Z4/Z5 odpowiedzi i snippety na stronach z wyświetleniami bez kliknięć (`numer-ksef-w-przelewie`, `automatyzacja-vs-zatrudnienie`, zapytania „chcę zautomatyzować obsługę klientów"), Z7 nowa krótka strona `faktura-korygujaca-ksef` (po rezerwacji frazy), Z2 sprawdzenie DU przed 1.01.
 **Plan:** 18 zadań (cykl/plan-ruchu.md), 26.12 07:40 do 27.12 05:40. Sobota i niedziela, bez maili; strony zmienione 22-25.12 nietykane do 29.12.
 **Dla Pawła:** brak zadań blokujących. Rekomendacja bez zmian: nie wznawiać outreachu przed 4.01 (https://biuro.fluxlab.pl/decyzje/).
+
+## 2026-12-26 06:45
+**Kanał:** widoczność w wyszukiwarce (plan Z1, odczyt GSC i Bing).
+**Co zrobione:** policzona lista 14 stron z ≥50 wyświetleń, 0 kliknięć i pozycją ≤12 (`cykl/okazje-2026-12-26.txt`), wejście do zadań Z3-Z8.
+**Ruch:** wg planu strategicznego z 06:15: 38 sesji ludzi w 24 h (25.12: 65), bez odsyłacza 30, Facebook 5, Google 3, Threads 1, Bing 1; `raport_ruchu.py` ok. 360 odsłon / 125 osób zawyża o boty i otwarcia maili.
+**Dowód:** cykl/okazje-2026-12-26.txt; Bing zgłoszone 24.12: 85, 25.12: 90, 26.12: 55 adresów; journal fluxlab-bing-2612 jeszcze pusty.
+**Dla Pawła:**
+**Zostało otwarte:** Z2 (08:40), Z3-Z8 wg godzin w planie; Z1 wykonane przed 07:40, bo dane wejściowe już były.
+<!-- WYSLANO 2026-12-26 07:05 -->
+
+## 2026-12-26 08:50
+**Kanał:** KSeF jako magnes (plan Z2, odczyt Dz.U. przed 1.01).
+**Co zrobione:** sprawdzone API Sejmu (Dz.U. 2026, KSeF i ustawy o podatku): brak nowych pozycji z ostatnich 7 dni dotyczących KSeF; poz. 1745 (VAT, wejście 31.12) już jest w /ksef-2027, poz. 1762 (CIT i porty) nieistotna. Strony nietknięte, bez commita.
+**Ruch:** bez zmian względem wpisu 06:45 (38 sesji ludzi w 24 h wg planu).
+**Dowód:** api.sejm.gov.pl/eli/acts/DU/2026/1745, `rg 1745 app` trafia w app/ksef-2027/page.tsx.
+**Dla Pawła:**
+**Zostało otwarte:** Z3-Z18 wg godzin w planie (następne po 09:40).
+
+## 2026-12-26 10:55
+**Kanał:** KSeF jako magnes / widoczność w asystentach (plan Z3).
+**Co zrobione:** `numer-ksef-w-przelewie`: pierwszy akapit odpowiada w dwóch zdaniach na „numer ksef w przelewie" (obowiązek od 1.01.2027, zbiorczy identyfikator), link do `/numer-ksef`, fraza w pierwszym H2; strona nie dłuższa.
+**Ruch:** bez zmian względem planu z 06:15 (38 sesji ludzi w 24 h).
+**Dowód:** commit 6c1ca51a, https://fluxlab.pl/strefa-wiedzy/numer-ksef-w-przelewie 200, IndexNow 5 adresów. Lokalny build pada (dowiązanie node_modules), więc weryfikacja na deployu Vercela (READY).
+**Dla Pawła:**
+**Zostało otwarte:** Z4 (od 10:40), Z5-Z18 wg godzin; ocena Z3 od 5.01.
+
+## 2026-12-26 13:20
+**Kanał:** widoczność w wyszukiwarce / asystentach (plan Z4).
+**Co zrobione:** `automatyzacja-vs-zatrudnienie`: title i description były już z frazą i liczbami (f4aa50f4, 09:05); dodana tabela 2 wierszy (koszt miesięczny, jednorazowy: etat vs automat) nad pierwszą sekcją, bez dłuższej strony (usunięte zdanie powtarzające 7 240 zł).
+**Ruch:** bez zmian względem planu z 06:15 (38 sesji ludzi w 24 h).
+**Dowód:** commit 4dc68366, https://fluxlab.pl/strefa-wiedzy/automatyzacja-vs-zatrudnienie 200, tabela w HTML (grep 1), Vercel READY, IndexNow. Lokalny build pada (dowiązanie node_modules), spójność bez nowych błędów.
+**Dla Pawła:**
+**Zostało otwarte:** Z5-Z18 wg godzin; CTR Z4 do oceny od 5.01.
+
+## 2026-12-26 14:50
+**Kanał:** widoczność w wyszukiwarce / KSeF (plan Z5-Z8).
+**Co zrobione:** nowy poradnik o uprawnieniach w KSeF, lepszy tytuł i opis strony o automatyzacji obsługi klienta, linki wewnętrzne z kalkulatorów i poradników.
+**Ruch:** raport_ruchu.py z 14:43 liczy też maile i boty; ludzie wg planu z 06:15: 38 sesji w 24 h (bez odsyłacza 30, Facebook 5, Google 3, Threads 1, Bing 1).
+**Dowód:** https://fluxlab.pl/strefa-wiedzy/uprawnienia-ksef, commity 30fbb798, b00b3ae9, 1bf9352c, IndexNow 15 adresów (Yandex i Naver przyjęły).
+**Dla Pawła:**
+**Zostało otwarte:** Z9 od 15:40 (gsc-indeksuj dla uprawnienia-ksef, bing-zglos), dalej Z10-Z18. Obraz public/og/zaw-fa-ksef.jpg ma kwadrat zamiast „ł” (brak znaku w czcionce); sprawdzić pozostałe public/og i wygenerować zepsute od nowa.
+
+## 2026-12-26 16:50
+**Kanał:** widoczność w wyszukiwarce / KSeF (plan Z9).
+**Co zrobione:** prośby indeksowania w GSC dla uprawnienia-ksef i automatyzacja-vs-zatrudnienie (przyjęte), potem limit dnia GSC; w Bing zgłoszono 8 zmienionych adresów.
+**Ruch:** bez zmian względem planu z 06:15 (38 sesji ludzi w 24 h); raport_ruchu.py liczy też maile i boty, nie używam go jako miary.
+**Dowód:** gsc-indeksuj 16:46-16:48 (2 przyjęte, numer-ksef-w-przelewie i blad-w-fakturze-ksef: limit dnia); bing-zglos: 8 adresów, 80/100 zużyte, lista w cykl/bing-zgloszone-2026-12-26.txt.
+**Dla Pawła:**
+**Zostało otwarte:** w planie jest błędny adres faktura-korygujaca-ksef (404; temat obsługuje blad-w-fakturze-ksef), Z15 do poprawienia przy wykonaniu; numer-ksef-w-przelewie i blad-w-fakturze-ksef bez prośby GSC (limit dnia, ponowić 27.12); Z10 od 16:40 (FL_meta), dalej Z11-Z18.
+
+## 2026-12-26 18:50
+**Kanał:** widoczność w wyszukiwarce i Facebook / KSeF (plan Z10, Z11, Z12).
+**Co zrobione:** Z10 zlecenie posta o numerze KSeF w przelewie do FL_meta (utm_campaign=ksef-przelew, bez powtarzania wpisów 759 i 1248 z kolejki); Z11 nowy title i description strony kiedy-odliczyc-vat-z-faktury-ksef; Z12 pomiar dwóch stron e-Doręczeń, bez edycji.
+**Ruch:** bez nowego odczytu, miara z planu: 38 sesji ludzi w 24 h (raport_ruchu.py zawyża o maile i boty).
+**Dowód:** `sesja napisz FL_meta` doręczono 18:43; commit 25de41b4, title „Odliczenie VAT z faktury KSeF: od kiedy? | Fluxlab” (50 zn.) widoczny na produkcji, 200; IndexNow 16 adresów (Naver 200, 2 z 3 punktów). GSC: czy-firma-ma-adres-do-e-doreczen poz. 6,8 bez zmian od 24.12 (kliknięcia 19→11 to okno 28 dni), e-doreczenia-w-firmie 7,7→7,6.
+**Dla Pawła:**
+**Zostało otwarte:** Z13 od 19:40, Z14 od 20:40, Z15 od 21:40 (adres faktura-korygujaca-ksef błędny, użyć blad-w-fakturze-ksef), Z16-Z18 w nocy; lokalny build nadal pada (node_modules), jakosc.mjs nie uruchomiony.
