@@ -170,6 +170,9 @@ export default function RealizacjePage() {
               to strona finreal.pl dla klienta Fluxlab, pozostałe to wdrożenia Pawła
               Iwanka w Carmore, firmie z branży leasingu samochodów.
             </p>
+            <a href="#krotki-realizacje_strona" className="btn-primary mt-6">
+              Wyceń moją stronę, od 1 050 zł netto
+            </a>
           </div>
 
           <RealizacjaFinreal />

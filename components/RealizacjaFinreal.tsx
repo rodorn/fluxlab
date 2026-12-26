@@ -54,7 +54,7 @@ function Akt({
 
 function Linia() {
   return (
-    <div aria-hidden="true" className="mx-auto my-16 h-16 w-px bg-gradient-to-b from-transparent via-gray-300 to-transparent dark:via-gray-700 md:my-20" />
+    <div aria-hidden="true" className="mx-auto my-8 h-10 w-px bg-gradient-to-b from-transparent via-gray-300 to-transparent dark:via-gray-700 md:my-20 md:h-16" />
   );
 }
 
@@ -78,7 +78,7 @@ export default function RealizacjaFinreal() {
   }, []);
 
   return (
-    <section aria-labelledby="finreal-reportaz" className="mt-20">
+    <section aria-labelledby="finreal-reportaz" className="mt-12 md:mt-20">
       <div className="mx-auto max-w-3xl text-center">
         <p className="section-label mb-3">Reportaż: finreal.pl</p>
         <h2 id="finreal-reportaz" className="h2-sekcji">
@@ -86,7 +86,7 @@ export default function RealizacjaFinreal() {
         </h2>
       </div>
 
-      <div className="mt-16">
+      <div className="mt-8 md:mt-16">
         <Akt numer="I" etykieta="Problem klienta" tytul="Strona, która ważyła 6,2 megabajta">
           <p className="mt-4 text-base text-gray-600 dark:text-gray-400">
             Blog na telefonie pokazywał treść po 11 sekundach. Audyt techniczny dawał 45 punktów na 100.
