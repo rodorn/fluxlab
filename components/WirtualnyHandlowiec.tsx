@@ -1,5 +1,6 @@
 "use client";
 
+import { zdanieTerminu } from "@/lib/audyt-termin";
 import { aiFetch } from "@/lib/ai-fetch";
 import { useEffect, useRef, useState } from "react";
 import { zglosZdarzenie } from "@/lib/zdarzenie";
@@ -44,7 +45,7 @@ type Pakiet = {
   zaproszenie: string;
   pakiet: { id: string; powod: string }[];
   odrzucone: { id: string; powod: string }[];
-  poprawki: { cena: number; dni: number } | null;
+  poprawki: { cena: number; dni: number; dniWazne?: number } | null;
 };
 
 const PYTANIA = [
@@ -289,7 +290,7 @@ export default function WirtualnyHandlowiec() {
   const cena = (u: UslugaHandlowca) => {
     const p = prog(u.id);
     if (u.id === "poprawki" && poprawki)
-      return `${zl(poprawki.cena)} jednorazowo, ${odm(poprawki.dni, "dzień roboczy", "dni robocze", "dni roboczych")}`;
+      return `${zl(poprawki.cena)} jednorazowo, ${zdanieTerminu({ dniRobocze: poprawki.dni, dniWazne: poprawki.dniWazne })}`;
     return u.id === "crm"
       ? `${zl(crmMies)}/mies., ${osobyCrm} ${osobyCrm === 1 ? "osoba" : osobyCrm < 5 ? "osoby" : "osób"}`
       : p

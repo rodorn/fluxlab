@@ -887,7 +887,7 @@ export function poZaplacie(id: string, o: Oferta): string {
   if (id === "crm-pakiet")
     return "Po płatności dostajesz mailem krótką listę dostępów, a gotowe jest w 5 dni roboczych od ich otrzymania.";
   if (id === "naprawa-krytyczna")
-    return "Po płatności odpisujemy, jakich dostępów potrzebujemy. Gdy zakres krytycznych poprawek z raportu jest większy niż 150 zł, piszemy o tym przed pracą i dopłacasz różnicę tylko za Twoją zgodą.";
+    return "Po płatności odpisujemy, jakich dostępów potrzebujemy. Termin z raportu liczymy od ich otrzymania. Gdy zakres krytycznych poprawek z raportu jest większy niż 150 zł, piszemy o tym przed pracą i dopłacasz różnicę tylko za Twoją zgodą.";
   if (id === "ksef-erp-odbior" || id === "ksef-erp-wystawianie")
     return "Po płatności dostajesz mailem listę dostępów, a 5 dni roboczych liczymy od ich otrzymania. Gdy integracja mimo dostępów nie ruszy, zwracamy pieniądze.";
   if (o.dostep) return "Dostęp otwiera się od razu po zamówieniu.";

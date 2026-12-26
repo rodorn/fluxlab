@@ -65,6 +65,7 @@ async function audytuj(
     naprawa: wycena.pakiet,
     pozycji: w.domenowe.filter((u) => u.koszt > 0).length,
     dni: wycena.dniRobocze,
+    dniWazne: wycena.dniWazne,
   };
 }
 

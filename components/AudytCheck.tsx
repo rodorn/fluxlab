@@ -14,6 +14,7 @@ import { event as gaEvent, konwersjaAds } from "@/lib/gtag";
 import { readUtm } from "@/lib/zrodlo";
 import { identyfikatoryKlikniecia } from "@/components/PomiarAds";
 import AudytCoDalej from "@/components/AudytCoDalej";
+import { propozycjaCrm, zdanieTerminu } from "@/lib/audyt-termin";
 import DalejPoWyniku from "@/components/DalejPoWyniku";
 import ZamowAudytCalosci from "@/components/ZamowAudytCalosci";
 import PopravTo from "@/components/PopravTo";
@@ -133,6 +134,7 @@ type Wynik = {
       formularz: boolean;
       typyFormularza: string[];
       wlasnySkrypt: boolean;
+      doSkrzynki: boolean;
       crm: { nazwa: string; formularz: boolean }[];
       marketing: string[];
       czat: string[];
@@ -159,6 +161,7 @@ type Wynik = {
     rabat: number;
     pilne: number;
     dniRobocze: number;
+    dniWazne?: number;
   };
   dostepy: string[];
   sklep?: DaneSklepu | null;
@@ -970,7 +973,8 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
             punkty={wynik.punkty}
             ustalenia={wynik.ustalenia}
             pakiet={wynik.wycena.pakiet}
-            dni={wynik.wycena.dniRobocze}
+            terminy={wynik.wycena}
+            crm={propozycjaCrm(wynik.pomiar.zapytania, wynik.ustalenia)}
             sklep={sklep}
           />
 
@@ -1590,11 +1594,7 @@ export default function AudytCheck({ sklep = false, bezPola = false }: { sklep?:
                 </p>
               )}
               <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
-                Czas: około {wynik.wycena.dniRobocze}{" "}
-                {wynik.wycena.dniRobocze === 1
-                  ? "dzień roboczy"
-                  : "dni roboczych"}{" "}
-                od otrzymania dostępów. Ceny netto, doliczamy 23% VAT.
+                Termin: {zdanieTerminu(wynik.wycena)}, od otrzymania dostępów. Ceny netto, doliczamy 23% VAT.
                 Wycena jest wiążąca przez 30 dni.
               </p>
               {wynik.wycena.pilne > 0 && (

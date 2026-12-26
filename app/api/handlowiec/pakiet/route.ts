@@ -181,7 +181,7 @@ export async function POST(req: Request) {
       odrzucone,
       poprawki:
         decyzja?.decyzja === "poprawki" && audyt
-          ? { cena: audyt.naprawa, dni: audyt.dni }
+          ? { cena: audyt.naprawa, dni: audyt.dni, dniWazne: audyt.dniWazne }
           : null,
     });
   } catch {

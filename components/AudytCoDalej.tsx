@@ -2,6 +2,8 @@
 
 import { useRef, useState } from "react";
 import { porownajUstalenia } from "@/lib/audyt-kolejnosc";
+import { dniRoboczych, dwaTerminy, zdanieTerminu, type Terminy } from "@/lib/audyt-termin";
+import { OFERTA } from "@/lib/sprzedaz";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { readUtm } from "@/lib/zrodlo";
@@ -20,14 +22,17 @@ export default function AudytCoDalej({
   punkty,
   ustalenia,
   pakiet,
-  dni,
+  terminy,
+  crm,
   sklep,
 }: {
   domena: string;
   punkty: number | null;
   ustalenia: { klucz?: string; obszar?: string; koszt?: number; waga: Waga; tytul: string; skutek: string }[];
   pakiet: number;
-  dni: number;
+  terminy: Terminy;
+  /** Formularz idzie do skrzynki: osobna propozycja, poza ceną naprawy. */
+  crm: boolean;
   sklep: boolean;
 }) {
   const router = useRouter();
@@ -82,7 +87,7 @@ export default function AudytCoDalej({
       message:
         `Audyt ${sklep ? "sklepu" : "strony"} ${domena}: wynik ${punkty ?? "brak"}/100, krytyczne ${ile("krytyczne")}, ważne ${ile("wazne")}, drobne ${ile("drobne")}.` +
         (pakiet > 0
-          ? ` Wycena naprawy ${pakiet} zł netto, ok. ${dni} dni roboczych.`
+          ? ` Wycena naprawy ${pakiet} zł netto. Termin od dostępów: ${zdanieTerminu(terminy)}.`
           : "") +
         (top.length
           ? ` Najważniejsze: ${top.map((u) => u.tytul).join("; ")}.`
@@ -191,14 +196,40 @@ export default function AudytCoDalej({
               <span className="whitespace-nowrap text-2xl font-extrabold">
                 {pakiet} zł
               </span>{" "}
-              netto, w około {dni}{" "}
-              {dni === 1 ? "dzień roboczy" : "dni roboczych"}
+              netto
             </>
           ) : (
             "Naprawimy to za Ciebie"
           )}
         </p>
-        <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+        {pakiet > 0 && (
+          <>
+            <dl className="mt-3 grid grid-cols-2 gap-2">
+              {(dwaTerminy(terminy)
+                ? [
+                    ["Krytyczne i ważne", terminy.dniWazne],
+                    ["Całość, z drobnymi", terminy.dniRobocze],
+                  ] as const
+                : [["Całość", terminy.dniRobocze]] as const
+              ).map(([n, d]) => (
+                <div
+                  key={n}
+                  className="rounded-lg border border-gray-200 bg-white p-3 dark:border-gray-700 dark:bg-gray-900"
+                >
+                  <dt className="text-xs text-gray-600 dark:text-gray-400">{n}</dt>
+                  <dd className="mt-0.5 font-bold text-gray-900 dark:text-white">
+                    {terminy.dniWazne === undefined && "około "}
+                    {dniRoboczych(d)}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-1.5 text-xs text-gray-600 dark:text-gray-400">
+              Licząc od otrzymania dostępu do strony.
+            </p>
+          </>
+        )}
+        <p className="mt-3 text-sm text-gray-600 dark:text-gray-400">
           Zostaw numer albo e-mail. Odpiszemy z planem naprawy {domena}.
         </p>
         <label className="sr-only" htmlFor="acd-kontakt">
@@ -247,6 +278,18 @@ export default function AudytCoDalej({
         <p className="mt-2 text-center text-xs text-gray-600 dark:text-gray-400">
           Odpiszemy w dniu roboczym. Nie dzwonimy bez Twojej zgody.
         </p>
+        {crm && (
+          <p className="mt-4 border-t border-gray-200 pt-4 text-sm text-gray-700 dark:border-gray-700 dark:text-gray-300">
+            Osobno, poza naprawą strony: zapytania z formularza mogą trafiać
+            prosto do Twojego CRM, {OFERTA["wpiecie-formularza-crm"].netto} zł netto.{" "}
+            <Link
+              href="/integracje-api?utm_source=audyt-strony&utm_campaign=crm"
+              className="font-semibold text-accent hover:underline"
+            >
+              Zobacz wpięcie w CRM
+            </Link>
+          </p>
+        )}
         {slaba && !sklep && (
           <p className="mt-4 border-t border-gray-200 pt-4 text-sm text-gray-700 dark:border-gray-700 dark:text-gray-300">
             Przy takim wyniku prościej bywa postawić nową stronę: do 5 podstron w 2 dni za 1 050 zł netto.{" "}

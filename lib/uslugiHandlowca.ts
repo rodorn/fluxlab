@@ -1,3 +1,4 @@
+import { zdanieTerminu } from "./audyt-termin";
 /** Katalog wirtualnego handlowca na stronie głównej: strony jednorazowo
  *  z RODZAJE i usługi miesięczne z ABONAMENTY, więc ceny mają jedno źródło. */
 
@@ -139,6 +140,7 @@ export type AudytHandlowca = {
   naprawa: number;
   pozycji: number;
   dni: number;
+  dniWazne?: number;
 };
 
 export type DecyzjaStrony = {
@@ -185,7 +187,7 @@ export function decyzjaStrony(
   return {
     decyzja: "poprawki",
     strona,
-    powod: `${audyt}, ${odm(a.pozycji, "rzecz", "rzeczy", "rzeczy")} do poprawy. Naprawa za ${zl(a.naprawa)} w ${odm(a.dni, "dzień roboczy", "dni robocze", "dni roboczych")} zamiast nowej strony za ${zl(cena)}.`,
+    powod: `${audyt}, ${odm(a.pozycji, "rzecz", "rzeczy", "rzeczy")} do poprawy. Naprawa za ${zl(a.naprawa)} zamiast nowej strony za ${zl(cena)}. Termin od dostępów: ${zdanieTerminu({ dniRobocze: a.dni, dniWazne: a.dniWazne })}.`,
   };
 }
 

@@ -8,6 +8,8 @@
  * nie dwa osobne, które po miesiącu rozjechałyby się treścią.
  */
 
+import { propozycjaCrm, zdanieTerminu } from "./audyt-termin";
+import { OFERTA } from "./sprzedaz";
 import { odmien } from "./odmiana";
 import type { Ustalenie, Wycena } from "./audyt-ocena";
 import type { RaportAI } from "./audyt-raport";
@@ -249,7 +251,12 @@ export function zlozRaportHtml(
           ? `<div style="font-size:13px;color:#4338ca;margin-top:6px">Osobno każda z tych poprawek kosztowałaby razem ${d.wycena.osobno} zł. Za komplet jest taniej o ${d.wycena.rabat} zł, bo dostępy, wdrożenie i testy robi się raz, a nie przy każdej pozycji od nowa.</div>`
           : ""
       }
-      <div style="font-size:13px;color:#4b5563;margin-top:10px">Czas: około ${d.wycena.dniRobocze} ${d.wycena.dniRobocze === 1 ? "dzień roboczy" : "dni roboczych"} od otrzymania dostępów.</div>
+      <div style="font-size:13px;color:#4b5563;margin-top:10px">Termin: ${zdanieTerminu(d.wycena)}, od otrzymania dostępów.</div>
+      ${
+        propozycjaCrm(d.pomiar.zapytania, d.ustalenia)
+          ? `<div style="font-size:13px;color:#4b5563;margin-top:10px">Osobno, poza tą ceną: zapytania z formularza prosto do Twojego CRM, ${OFERTA["wpiecie-formularza-crm"].netto} zł netto. <a href="${BAZA}/integracje-api?utm_source=mail-audytu&utm_medium=email&utm_campaign=crm" style="color:#4338ca">Zobacz</a></div>`
+          : ""
+      }
       ${
         d.wycena.pilne
           ? `<div style="font-size:13px;color:#4b5563;margin-top:10px;padding-top:10px;border-top:1px solid #c7d2fe">Jeżeli budżet ma być mniejszy, sama warstwa krytyczna to <strong>${d.wycena.pilne} zł</strong>. Reszta może poczekać, te rzeczy nie mogą.</div>`
@@ -445,13 +452,12 @@ export function zlozRaportTekst(d: DaneRaportu): string {
       );
     }
     l.push(
-      `Czas: około ${d.wycena.dniRobocze} ${odmien(
-        d.wycena.dniRobocze,
-        "dzień roboczy",
-        "dni robocze",
-        "dni roboczych",
-      )} od dostępów.`,
+      `Termin: ${zdanieTerminu(d.wycena)}, od otrzymania dostępów.`,
     );
+    if (propozycjaCrm(d.pomiar.zapytania, d.ustalenia))
+      l.push(
+        `Osobno, poza tą ceną: zapytania z formularza prosto do Twojego CRM, ${OFERTA["wpiecie-formularza-crm"].netto} zł netto: ${BAZA}/integracje-api`,
+      );
   }
   if (d.dostepy.length) {
     l.push("");

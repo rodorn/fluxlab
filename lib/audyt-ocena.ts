@@ -809,24 +809,9 @@ export function ocenStrone(p: Pomiar): Ustalenie[] {
     });
   }
 
-  // --- zapytania i CRM: co dzieje się z zapytaniem klienta ----------------
+  // --- zapytania: czy klient ma jak napisać; CRM to osobna propozycja ------
   const zq = p.zapytania;
   if (zq) {
-    if (zq.formularz && zq.doSkrzynki && !zq.crm.length) {
-      dodaj({
-        klucz: "formularz_bez_crm",
-        obszar: "zapytania",
-        waga: "wazne",
-        tytul: "Zapytania z formularza trafiają do skrzynki, nie do CRM",
-        fakt: `Formularz: ${zq.typyFormularza.join(", ")}. W kodzie strony nie widać żadnego CRM${zq.marketing.length ? ` (jest tylko ${zq.marketing.join(", ")}, czyli narzędzie do newslettera)` : ""}.`,
-        skutek:
-          "Zapytanie czeka w mailu, nikt nie dostaje zadania ani przypomnienia, więc odpowiedź przychodzi po godzinach, a klient w tym czasie pisze do konkurencji.",
-        koszt: 1500,
-        samodzielnie: false,
-        dostep: "dostęp do panelu strony",
-        zysk: "Każde zapytanie od razu ląduje w CRM z przypisanym handlowcem i przypomnieniem, więc odpowiadasz szybciej i żadne nie ginie w skrzynce.",
-      });
-    }
     if (!zq.formularz && !zq.czat.length && !zq.rezerwacje.length) {
       dodaj({
         klucz: "tylko_telefon_mail",
@@ -946,7 +931,10 @@ export type Wycena = {
   rabat: number;
   /** Sam zestaw krytycznych, dla kogoś, kto chce zacząć od najtańszego kroku. */
   pilne: number;
+  /** Pełny termin, razem z drobnymi. */
   dniRobocze: number;
+  /** Krytyczne i ważne, najmniej 2 dni; 0, gdy takich nie ma. */
+  dniWazne?: number;
 };
 
 /**
@@ -959,7 +947,7 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
   const platne = ustalenia.filter((x) => x.koszt > 0);
   const osobno = platne.reduce((s, x) => s + x.koszt, 0);
   if (!osobno)
-    return { osobno: 0, pakiet: 0, rabat: 0, pilne: 0, dniRobocze: 0 };
+    return { osobno: 0, pakiet: 0, rabat: 0, pilne: 0, dniRobocze: 0, dniWazne: 0 };
 
   const mnoznik =
     platne.length >= 8
@@ -977,6 +965,9 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
     .filter((x) => x.waga === "krytyczne")
     .reduce((s, x) => s + x.koszt, 0);
 
+  const wazne = platne.filter((x) => x.waga !== "drobne").length;
+  const dniWazne = wazne ? Math.max(2, Math.ceil(wazne / 3)) : 0;
+
   return {
     osobno,
     pakiet,
@@ -984,7 +975,8 @@ export function wycenNaprawe(ustalenia: Ustalenie[]): Wycena {
     pilne: pilne
       ? Math.min(pakiet, Math.max(PAKIET_MIN, Math.round((pilne * 0.9) / 10) * 10))
       : 0,
-    dniRobocze: Math.max(1, Math.ceil(platne.length / 3)),
+    dniRobocze: Math.max(1, dniWazne, Math.ceil(platne.length / 3)),
+    dniWazne,
   };
 }
 
