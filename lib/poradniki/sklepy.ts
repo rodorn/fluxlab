@@ -782,6 +782,7 @@ export const poradnikiSklepy: Poradnik[] = [
       { href: "/strefa-wiedzy/allegro-api-synchronizacja-ze-sklepem", tytul: "Allegro API: synchronizacja ofert ze sklepem" },
       { href: "/strefa-wiedzy/integracja-sklepu-z-hurtownia", tytul: "Integracja sklepu z hurtownią" },
       { href: "/strefa-wiedzy/integracje-api-w-firmie-kiedy-warto", tytul: "Integracje API w firmie: kiedy warto" },
+      { href: "/integracja-crm-z-erp", tytul: "Integracja CRM z ERP" },
       { href: "/automatyzacja-dla-ecommerce", tytul: "Automatyzacja dla e-commerce" },
     ],
     cta: {

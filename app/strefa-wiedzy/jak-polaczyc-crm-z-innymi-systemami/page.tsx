@@ -118,7 +118,14 @@ export default function CrmIntegracjaArticle() {
                       >
                         integracje API
                       </Link>
-                      .
+                      . Połączenie z programem magazynowym lub księgowym to{" "}
+                      <Link
+                        href="/integracja-crm-z-erp"
+                        className="text-accent hover:underline"
+                      >
+                        integracja CRM z ERP
+                      </Link>
+                      , od 1 900 zł netto za jeden kierunek.
                     </p>
                   </div>
                 ),

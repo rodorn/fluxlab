@@ -221,7 +221,14 @@ export default function N8nVsZapierArticle() {
                       </h2>
                       <p className="text-gray-600 dark:text-gray-400 mb-4">
                         Zapier lub Make do prostych automatyzacji w działach, n8n
-                        do leadów, CRM z ERP i raportów.
+                        do leadów,{" "}
+                        <Link
+                          href="/integracja-crm-z-erp"
+                          className="text-accent hover:underline"
+                        >
+                          integracji CRM z ERP
+                        </Link>{" "}
+                        i raportów.
                         Narzędzie wybieramy dopiero po rozpisaniu procesu, od
                         tego zaczyna się{" "}
                         <Link

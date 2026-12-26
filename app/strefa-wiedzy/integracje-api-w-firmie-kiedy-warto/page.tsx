@@ -170,7 +170,13 @@ export default function IntegracjeApiArticle() {
                           .
                         </li>
                         <li>
-                          CRM i ERP: dane klienta i status zamówienia są
+                          <Link
+                            href="/integracja-crm-z-erp"
+                            className="text-accent hover:underline"
+                          >
+                            Integracja CRM z ERP
+                          </Link>
+                          : dane klienta i status zamówienia są
                           zsynchronizowane.
                         </li>
                         <li>

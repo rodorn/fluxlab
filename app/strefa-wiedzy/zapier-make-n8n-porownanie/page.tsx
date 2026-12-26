@@ -263,10 +263,10 @@ export default function ZapierMakeN8nPorownanieArticle() {
                         Make do prostych integracji działów, n8n do sprzedaży,
                         raportowania i{" "}
                         <Link
-                          href="/strefa-wiedzy/jak-polaczyc-crm-z-innymi-systemami"
+                          href="/integracja-crm-z-erp"
                           className="text-accent hover:underline"
                         >
-                          integracji z ERP lub CRM
+                          integracji CRM z ERP
                         </Link>
                         .
                       </p>
