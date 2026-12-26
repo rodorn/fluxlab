@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import NotaTokenKsef from "@/components/NotaTokenKsef";
 import { PrzykladPrzypomnienia } from "@/components/PrzykladyMailiKsef";
 
 export const metadata: Metadata = {
@@ -58,6 +59,7 @@ export default function Page() {
           desc: "Token zapisujemy zaszyfrowany i używamy wyłącznie do pobrania faktur. Po anulowaniu subskrypcji usuwamy go przy najbliższym przebiegu.",
         },
       ]}
+      poCenniku={<NotaTokenKsef />}
       pricing={[
         {
           name: "Przypomnienia o płatnościach",
@@ -77,7 +79,7 @@ export default function Page() {
       faq={[
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienie do przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję. Token sprzed 2027 roku działa do 30 listopada 2027 r., a gdy przestanie działać, dostaniesz od nas maila.",
         },
         {
           q: "Czy wysyłacie coś moim klientom?",

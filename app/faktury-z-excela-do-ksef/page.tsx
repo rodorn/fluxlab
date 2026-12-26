@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ProductLanding from "@/components/ProductLanding";
+import NotaTokenKsef from "@/components/NotaTokenKsef";
 import SprawdzArkuszKsef from "@/components/SprawdzArkuszKsef";
 
 export const metadata: Metadata = {
@@ -64,6 +65,7 @@ export default function Page() {
           desc: "Po wystawieniu przychodzi mail z zestawieniem CSV: numer faktury, nabywca, kwota brutto i numer KSeF. Dopisujesz je do swojego arkusza.",
         },
       ]}
+      poCenniku={<NotaTokenKsef />}
       pricing={[
         {
           name: "Faktury z Excela do KSeF",
@@ -87,7 +89,7 @@ export default function Page() {
         },
         {
           q: "Skąd wziąć token KSeF?",
-          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienia do wystawiania i przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję.",
+          a: "W Aplikacji Podatnika KSeF, w zakładce Tokeny, wybierz Generuj token i zaznacz uprawnienia do wystawiania i przeglądania faktur. Zaraz po zamówieniu, przy polu na token, znajdziesz krótką instrukcję. Token sprzed 2027 roku działa do 30 listopada 2027 r., a gdy przestanie działać, dostaniesz od nas maila.",
         },
         {
           q: "Jakie dane muszą być w pliku?",
