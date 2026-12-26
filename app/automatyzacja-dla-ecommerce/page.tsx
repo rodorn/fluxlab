@@ -36,29 +36,46 @@ export const metadata: Metadata = {
 
 const useCases = [
   {
-    title: "Stany magazynowe w każdym kanale",
-    description:
-      "Sprzedaż w sklepie albo na Allegro od razu zmniejsza stan we wszystkich kanałach. Koniec ze sprzedawaniem towaru, którego nie ma.",
-  },
-  {
     title: "Faktury bez przepisywania",
     description:
       "Opłacone zamówienie tworzy fakturę w Fakturowni, iFirmie lub InFakcie, z NIP-em sprawdzonym w GUS. Klient dostaje PDF, księgowa kopię.",
+    cena: "299 do 990 zł netto",
+    href: "/integracje-api",
   },
   {
     title: "Etykiety InPost, DPD, Poczta Polska",
     description:
       "Po opłaceniu powstaje etykieta, numer listu trafia do zamówienia, a klient dostaje link do śledzenia.",
+    cena: "od 299 zł netto za jednego kuriera",
+    href: "/strefa-wiedzy/integracja-z-kurierami",
+  },
+  {
+    title: "Stany magazynowe w każdym kanale",
+    description:
+      "Sprzedaż w sklepie albo na Allegro od razu zmniejsza stan w drugim kanale. Koniec ze sprzedawaniem towaru, którego nie ma.",
+    cena: "889 do 2 190 zł netto za dwa kanały",
+    href: "/integracje-api",
   },
   {
     title: "Zwroty i reklamacje",
     description:
       "Zgłoszenie z formularza tworzy etykietę zwrotną, informuje magazyn i po przyjęciu paczki wystawia korektę faktury.",
+    cena: "od 989 zł netto",
+    href: "#krotki-ecommerce_gora",
   },
   {
     title: "Raport marży z kanałów",
     description:
-      "Sprzedaż, koszty reklam i wysyłki w jednym zestawieniu, aktualnym codziennie zamiast eksportu CSV raz w miesiącu.",
+      "Sprzedaż, koszty reklam i wysyłki w jednym zestawieniu, zamiast eksportu CSV raz w miesiącu.",
+    cena: "od 790 zł netto, kolejne źródło od 390 zł",
+    href: "/automatyzacja-raportowania",
+  },
+  {
+    title: "Naprawa integracji, która przestała działać",
+    description:
+      "Sprawdzamy, dlaczego zamówienia, stany albo faktury nie przechodzą, i podajemy cenę naprawy.",
+    cena: "diagnoza 49 zł, naprawa od 490 zł netto",
+    href: "/pogotowie-automatyzacji",
   },
 ];
 
@@ -85,7 +102,7 @@ const faq = [
   {
     question: "Ile kosztuje automatyzacja typowego sklepu internetowego?",
     answer:
-      "Połączenie dwóch systemów w jedną stronę, np. sklepu z programem do faktur, to 299 do 990 zł netto. Pełne spięcie sklepu z 5 do 6 systemami trwa zwykle od 2 do 6 tygodni. Dokładną wycenę dajemy po diagnozie.",
+      "Połączenie dwóch systemów w jedną stronę, np. sklepu z programem do faktur, to 299 do 990 zł netto. Gdy dane mają płynąć w obie strony, dochodzi 590 do 1 200 zł, a każdy kolejny system to 690 do 1 400 zł. Spięcie 5 do 6 systemów trwa zwykle od 2 do 6 tygodni. Dokładną cenę znasz przed startem.",
   },
   {
     question: "Czy sklep potrzebuje systemu ticketowego dla e-commerce?",
@@ -110,48 +127,32 @@ export default function AutomatyzacjaDlaEcommerce() {
     <>
       <Header />
       <main>
-        <Breadcrumbs href="/automatyzacja-dla-ecommerce" items={[{ label: "Automatyzacja dla e-commerce" }]} />
+        <Breadcrumbs
+          href="/automatyzacja-dla-ecommerce"
+          items={[{ label: "Automatyzacja dla e-commerce" }]}
+        />
 
         {/* Hero, kompaktowy */}
         <section className="relative overflow-hidden pt-24 pb-12">
           <div className="container-wide max-w-3xl mx-auto text-center">
             <p className="section-label mb-3">Branża</p>
-            <h1 className="h1-strony mb-6">
-              Automatyzacja dla e-commerce
-            </h1>
+            <h1 className="h1-strony mb-6">Automatyzacja dla e-commerce</h1>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-8">
-              Magazyn, faktury, etykiety, Allegro, BaseLinker. Spinamy te
-                  systemy tak, żeby zamówienie przeszło całą drogę bez
-                  ręcznego przepisywania danych.
+              Łączymy sklep z Allegro, kurierem, magazynem i programem do
+              faktur, żeby nikt nie przepisywał zamówień ręcznie. Dwa systemy od
+              299 zł netto.
             </p>
             <FormularzKrotki
               formId="ecommerce_gora"
               zawsze
               bezTelefonu
               opisOpcjonalny
-              naglowek="Bezpłatna wycena, połączenie dwóch systemów od 299 zł netto"
+              naglowek="Bezpłatna wycena, od 299 zł netto"
               opisPlaceholder="Jaka platforma i co chcesz połączyć?"
               przycisk="Wyślij, odpiszemy z ceną"
             />
-            <div id="oferta" className="mt-8 grid gap-4 sm:grid-cols-2 text-left scroll-mt-20">
-              {["omnibus-sklep", "ceny-skan"].map((id) => (
-                <div key={id} className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5">
-                  <p className="font-semibold text-gray-900 dark:text-white">{OFERTA[id].nazwa}</p>
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                    {zl(OFERTA[id].netto)} netto, jednorazowo. Wpisujesz adres sklepu, resztę robimy my.
-                  </p>
-                  <KupOnline id={id} className="btn-primary mt-3 inline-block" />
-                </div>
-              ))}
-            </div>
-            <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
-              Połączenie dwóch systemów kosztuje od 299 zł netto, większy zakres wyceniamy po bezpłatnej diagnozie. Jak działa{" "}
-              <Link href="/strefa-wiedzy/integracja-z-kurierami" className="text-accent hover:underline">integracja z kurierami</Link>, opisujemy w poradniku.{" "}
-              <a href="#sekcje" className="text-accent hover:underline">Zobacz zakres</a>
-            </p>
           </div>
         </section>
-
 
         {/* Treść w zakładkach */}
         <div id="sekcje" className="scroll-mt-20 container-wide pb-20">
@@ -162,73 +163,35 @@ export default function AutomatyzacjaDlaEcommerce() {
                 content: (
                   <div className="py-6 lg:py-8">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-4">
-                        Co automatyzujemy w e-commerce
+                      <h2 className="h2-sekcji mb-8">
+                        Co automatyzujemy w e-commerce i za ile
                       </h2>
-                      <p className="text-gray-500 dark:text-gray-400 mb-10">
-                        Sklep traci też pieniądze po cichu: na dopłatach
-                        kurierskich (sprawdza to{" "}
-                        <Link
-                          href="/audyt-kurierski"
-                          className="text-accent hover:underline"
-                        >
-                          audyt faktur kurierskich
-                        </Link>
-                        ) i na braku danych firmy na stronie, przez który klient
-                        B2B wstrzymuje przelew (pokaże to{" "}
-                        <Link
-                          href="/dane-sprzedawcy"
-                          className="text-accent hover:underline"
-                        >
-                          sprawdzenie danych sprzedawcy
-                        </Link>
-                        ). Ile zostaje na sztuce po prowizji i zwrocie, liczy{" "}
-                        <Link
-                          href="/audyt-marz"
-                          className="text-accent hover:underline"
-                        >
-                          audyt marży
-                        </Link>
-                        , a braki w cenie z 30 dni, zasadach zwrotu i
-                        odpowiedziach bota pokażą{" "}
-                        <Link
-                          href="/rejestr-cen"
-                          className="text-accent hover:underline"
-                        >
-                          kontrola cen
-                        </Link>
-                        ,{" "}
-                        <Link
-                          href="/panel-zwrotow"
-                          className="text-accent hover:underline"
-                        >
-                          kontrola zwrotów
-                        </Link>{" "}
-                        i{" "}
-                        <Link
-                          href="/audyt-chatbota"
-                          className="text-accent hover:underline"
-                        >
-                          audyt chatbota
-                        </Link>
-                        .
-                      </p>
-
-                      <div className="space-y-6">
-                        {useCases.map((useCase) => (
-                          <div
-                            key={useCase.title}
-                            className="bg-white dark:bg-gray-800/60 border border-gray-100 dark:border-gray-700 rounded-2xl p-5"
-                          >
-                            <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                              {useCase.title}
-                            </h3>
-                            <p className="text-sm text-gray-600 dark:text-gray-400">
-                              {useCase.description}
-                            </p>
-                          </div>
+                      <ul className="grid gap-4 sm:grid-cols-2">
+                        {useCases.map((x) => (
+                          <li key={x.title}>
+                            <Link
+                              href={x.href}
+                              className="card-lift block h-full rounded-2xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800/60 p-5"
+                            >
+                              <h3 className="font-semibold text-gray-900 dark:text-white">
+                                {x.title}
+                              </h3>
+                              <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                                {x.description}
+                              </p>
+                              <p className="mt-2 text-sm font-semibold text-accent">
+                                {x.cena} →
+                              </p>
+                            </Link>
+                          </li>
                         ))}
-                      </div>
+                      </ul>
+                      <a
+                        href="#krotki-ecommerce_gora"
+                        className="btn-primary mt-8 inline-block"
+                      >
+                        Zapytaj o cenę dla swojego sklepu
+                      </a>
                     </div>
                   </div>
                 ),
@@ -278,9 +241,7 @@ export default function AutomatyzacjaDlaEcommerce() {
                 content: (
                   <div className="py-6 lg:py-8">
                     <div className="max-w-3xl mx-auto">
-                      <h2 className="h2-sekcji mb-4">
-                        Dla kogo
-                      </h2>
+                      <h2 className="h2-sekcji mb-4">Dla kogo</h2>
                       <p className="text-gray-500 dark:text-gray-400">
                         Dla sklepów od kilkudziesięciu zamówień miesięcznie,
                         zwłaszcza sprzedających w kilku kanałach naraz. W B2B
@@ -293,6 +254,89 @@ export default function AutomatyzacjaDlaEcommerce() {
                         </Link>{" "}
                         i procesem ofertowania.
                       </p>
+                    </div>
+                  </div>
+                ),
+              },
+              {
+                label: "Kontrola sklepu",
+                content: (
+                  <div className="py-6 lg:py-8">
+                    <div className="max-w-3xl mx-auto">
+                      <h2 className="h2-sekcji mb-4">
+                        Kontrola sklepu bez wdrożenia
+                      </h2>
+                      <p className="text-gray-500 dark:text-gray-400 mb-6">
+                        Sklep traci też pieniądze po cichu: na dopłatach
+                        kurierskich (sprawdza to{" "}
+                        <Link
+                          href="/audyt-kurierski"
+                          className="text-accent hover:underline"
+                        >
+                          audyt faktur kurierskich
+                        </Link>
+                        ) i na braku danych firmy na stronie, przez który klient
+                        B2B wstrzymuje przelew (pokaże to{" "}
+                        <Link
+                          href="/dane-sprzedawcy"
+                          className="text-accent hover:underline"
+                        >
+                          sprawdzenie danych sprzedawcy
+                        </Link>
+                        ). Ile zostaje na sztuce po prowizji i zwrocie, liczy{" "}
+                        <Link
+                          href="/audyt-marz"
+                          className="text-accent hover:underline"
+                        >
+                          audyt marży
+                        </Link>
+                        , a braki w cenie z 30 dni, zasadach zwrotu i
+                        odpowiedziach bota pokażą{" "}
+                        <Link
+                          href="/rejestr-cen"
+                          className="text-accent hover:underline"
+                        >
+                          kontrola cen
+                        </Link>
+                        ,{" "}
+                        <Link
+                          href="/panel-zwrotow"
+                          className="text-accent hover:underline"
+                        >
+                          kontrola zwrotów
+                        </Link>{" "}
+                        i{" "}
+                        <Link
+                          href="/audyt-chatbota"
+                          className="text-accent hover:underline"
+                        >
+                          audyt chatbota
+                        </Link>
+                        .
+                      </p>
+                      <div
+                        id="oferta"
+                        className="grid gap-4 sm:grid-cols-2 text-left scroll-mt-20"
+                      >
+                        {["omnibus-sklep", "ceny-skan"].map((id) => (
+                          <div
+                            key={id}
+                            className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-5"
+                          >
+                            <p className="font-semibold text-gray-900 dark:text-white">
+                              {OFERTA[id].nazwa}
+                            </p>
+                            <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
+                              {zl(OFERTA[id].netto)} netto, jednorazowo.
+                              Wpisujesz adres sklepu, resztę robimy my.
+                            </p>
+                            <KupOnline
+                              id={id}
+                              className="btn-primary mt-3 inline-block"
+                            />
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 ),
@@ -334,11 +378,17 @@ export default function AutomatyzacjaDlaEcommerce() {
                       </div>
                       <p className="mt-6 text-sm text-gray-500 dark:text-gray-400">
                         Zepsuta integracja: zobacz{" "}
-                        <Link href="/pogotowie-automatyzacji" className="text-accent hover:underline">
+                        <Link
+                          href="/pogotowie-automatyzacji"
+                          className="text-accent hover:underline"
+                        >
                           pogotowie automatyzacji
                         </Link>
                         . Nie wiesz, co zostaje po prowizji i wysyłce: zobacz{" "}
-                        <Link href="/audyt-marz" className="text-accent hover:underline">
+                        <Link
+                          href="/audyt-marz"
+                          className="text-accent hover:underline"
+                        >
                           audyt marż sklepu
                         </Link>
                         .
